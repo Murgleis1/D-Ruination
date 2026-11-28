@@ -24128,3 +24128,147 @@ F_TRAINER_FEMALE |
             },
         },
     },
+#line 11495
+    [DIFFICULTY_NORMAL][TRAINER_DR_HH_GOON_BEND] =
+    {
+#line 11496
+        .trainerName = _("Bend"),
+#line 11497
+        .trainerClass = TRAINER_CLASS_GOON,
+#line 11498
+        .trainerPic = TRAINER_PIC_DR_GOON,
+        .encounterMusic_gender =
+#line 11500
+            TRAINER_ENCOUNTER_MUSIC_AQUA,
+#line 11501
+        .doubleBattle = FALSE,
+#line 11502
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11504
+            .species = SPECIES_POOCHYENA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11506
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11505
+            .lvl = 10,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11508
+            .species = SPECIES_ZUBAT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11510
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11509
+            .lvl = 10,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 11512
+    [DIFFICULTY_NORMAL][TRAINER_DR_HH_BANDIT_DOVER] =
+    {
+#line 11513
+        .trainerName = _("Dover"),
+#line 11514
+        .trainerClass = TRAINER_CLASS_BANDIT,
+#line 11515
+        .trainerPic = TRAINER_PIC_DR_BANDIT,
+        .encounterMusic_gender =
+#line 11516
+F_TRAINER_FEMALE | 
+#line 11517
+            TRAINER_ENCOUNTER_MUSIC_AQUA,
+#line 11518
+        .doubleBattle = FALSE,
+#line 11519
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11521
+            .species = SPECIES_PURRLOIN,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11523
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11522
+            .lvl = 10,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11525
+            .species = SPECIES_MURKROW,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11527
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11526
+            .lvl = 11,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 11529
+    [DIFFICULTY_NORMAL][TRAINER_DR_HH_MARAUDER_RIP] =
+    {
+#line 11530
+        .trainerName = _("Rip"),
+#line 11531
+        .trainerClass = TRAINER_CLASS_MARAUDER,
+#line 11532
+        .trainerPic = TRAINER_PIC_DR_MARAUDER,
+        .encounterMusic_gender =
+#line 11534
+            TRAINER_ENCOUNTER_MUSIC_AQUA,
+#line 11535
+        .doubleBattle = FALSE,
+#line 11536
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 3,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11538
+            .species = SPECIES_PALPITOAD,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11540
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11539
+            .lvl = 13,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11542
+            .species = SPECIES_HERDIER,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11544
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11543
+            .lvl = 13,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11546
+            .species = SPECIES_PANCHAM,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11549
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11547
+            .lvl = 15,
+            .nature = NATURE_HARDY,
+#line 11548
+            .isShiny = TRUE,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },

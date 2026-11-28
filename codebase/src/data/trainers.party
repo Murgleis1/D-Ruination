@@ -11491,3 +11491,59 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Klefki
 Level: 8
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_HH_GOON_BEND ===
+Name: Bend
+Class: Goon
+Pic: DR Goon
+Gender: Male
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Poochyena
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Zubat
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_HH_BANDIT_DOVER ===
+Name: Dover
+Class: Bandit
+Pic: DR Bandit
+Gender: Female
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Purrloin
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Murkrow
+Level: 11
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_HH_MARAUDER_RIP ===
+Name: Rip
+Class: Marauder
+Pic: DR Marauder
+Gender: Male
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Palpitoad
+Level: 13
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Herdier
+Level: 13
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Pancham
+Level: 15
+Shiny: Yes
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
