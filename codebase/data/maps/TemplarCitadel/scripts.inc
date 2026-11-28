@@ -1,46 +1,175 @@
 TemplarCitadel_MapScripts::
+# 2 "data/maps/TemplarCitadel/scripts.pory"
+	map_script MAP_SCRIPT_ON_TRANSITION, TemplarCitadel_MapScripts_MAP_SCRIPT_ON_TRANSITION
 	.byte 0
+
+TemplarCitadel_MapScripts_MAP_SCRIPT_ON_TRANSITION:
+# 3 "data/maps/TemplarCitadel/scripts.pory"
+	call DR_Citadel_LoulanFlags
+	return
 
 
 TemplarCitadel_EventScript_ToRoute13_18::
-# 4 "data/maps/TemplarCitadel/scripts.pory"
+# 8 "data/maps/TemplarCitadel/scripts.pory"
 	setvar VAR_TEMP_1, 1
-# 5 "data/maps/TemplarCitadel/scripts.pory"
+# 9 "data/maps/TemplarCitadel/scripts.pory"
 	warp MAP_ROUTE13, 32, 1
 	return
 
 
 TemplarCitadel_EventScript_ToRoute13_19::
-# 9 "data/maps/TemplarCitadel/scripts.pory"
+# 13 "data/maps/TemplarCitadel/scripts.pory"
 	setvar VAR_TEMP_1, 1
-# 10 "data/maps/TemplarCitadel/scripts.pory"
+# 14 "data/maps/TemplarCitadel/scripts.pory"
 	warp MAP_ROUTE13, 33, 1
 	return
 
 
 TemplarCitadel_EventScript_ToRoute13_20::
-# 14 "data/maps/TemplarCitadel/scripts.pory"
+# 18 "data/maps/TemplarCitadel/scripts.pory"
 	setvar VAR_TEMP_1, 1
-# 15 "data/maps/TemplarCitadel/scripts.pory"
+# 19 "data/maps/TemplarCitadel/scripts.pory"
 	warp MAP_ROUTE13, 34, 1
 	return
 
 
 TemplarCitadel_EventScript_Route15Guard::
-# 20 "data/maps/TemplarCitadel/scripts.pory"
+# 24 "data/maps/TemplarCitadel/scripts.pory"
 	speakername TemplarCitadel_EventScript_Route15Guard_Text_0
-# 21 "data/maps/TemplarCitadel/scripts.pory"
+# 25 "data/maps/TemplarCitadel/scripts.pory"
 	msgbox TemplarCitadel_EventScript_Route15Guard_Text_1, MSGBOX_NPC
 	end
 
 
+DR_Citadel_LoulanFlags::
+# 33 "data/maps/TemplarCitadel/scripts.pory"
+	setflag FLAG_DR_HIDE_HQ_LOULAN
+# 34 "data/maps/TemplarCitadel/scripts.pory"
+	goto_if_set FLAG_DR_R11_THEFT_SEEN, DR_Citadel_LoulanFlags_1
+	return
+
+DR_Citadel_LoulanFlags_1:
+# 35 "data/maps/TemplarCitadel/scripts.pory"
+	clearflag FLAG_DR_HIDE_HQ_LOULAN
+	return
+
+
+DR_Citadel_Loulan::
+# 40 "data/maps/TemplarCitadel/scripts.pory"
+	lock
+# 41 "data/maps/TemplarCitadel/scripts.pory"
+	faceplayer
+# 42 "data/maps/TemplarCitadel/scripts.pory"
+	speakername TemplarCitadel_EventScript_Route15Guard_Text_0
+# 43 "data/maps/TemplarCitadel/scripts.pory"
+	goto_if_set FLAG_DR_LOULAN_REWARD_GIVEN, DR_Citadel_Loulan_2
+# 45 "data/maps/TemplarCitadel/scripts.pory"
+	goto_if_set FLAG_DR_RUFFLET_RESCUED, DR_Citadel_Loulan_3
+# 61 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_Loulan_Text_5
+DR_Citadel_Loulan_1:
+# 63 "data/maps/TemplarCitadel/scripts.pory"
+	speakername NULL
+# 64 "data/maps/TemplarCitadel/scripts.pory"
+	release
+	end
+
+DR_Citadel_Loulan_2:
+# 44 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_Loulan_Text_0
+	goto DR_Citadel_Loulan_1
+
+DR_Citadel_Loulan_3:
+# 46 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_Loulan_Text_1
+# 47 "data/maps/TemplarCitadel/scripts.pory"
+	speakername TemplarCitadel_EventScript_Route15Guard_Text_0
+# 48 "data/maps/TemplarCitadel/scripts.pory"
+	message DR_Citadel_Loulan_Text_2
+# 49 "data/maps/TemplarCitadel/scripts.pory"
+	waitmessage
+# 50 "data/maps/TemplarCitadel/scripts.pory"
+	dynmultichoice 17, 6, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, DR_Citadel_Loulan_Text_3, DR_Citadel_Loulan_Text_4
+# 51 "data/maps/TemplarCitadel/scripts.pory"
+	speakername NULL
+# 52 "data/maps/TemplarCitadel/scripts.pory"
+	compare VAR_RESULT, 0
+	goto_if_eq DR_Citadel_Loulan_8
+# 55 "data/maps/TemplarCitadel/scripts.pory"
+	giveitem ITEM_QUICK_CLAW
+DR_Citadel_Loulan_7:
+# 57 "data/maps/TemplarCitadel/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq DR_Citadel_Loulan_11
+	goto DR_Citadel_Loulan_1
+
+DR_Citadel_Loulan_8:
+# 53 "data/maps/TemplarCitadel/scripts.pory"
+	giveitem ITEM_METRONOME
+	goto DR_Citadel_Loulan_7
+
+DR_Citadel_Loulan_11:
+# 58 "data/maps/TemplarCitadel/scripts.pory"
+	setflag FLAG_DR_LOULAN_REWARD_GIVEN
+	goto DR_Citadel_Loulan_1
+
+
+DR_Citadel_Eiscue::
+# 69 "data/maps/TemplarCitadel/scripts.pory"
+	lock
+# 70 "data/maps/TemplarCitadel/scripts.pory"
+	faceplayer
+# 71 "data/maps/TemplarCitadel/scripts.pory"
+	playmoncry SPECIES_EISCUE, CRY_MODE_NORMAL
+# 72 "data/maps/TemplarCitadel/scripts.pory"
+	waitmoncry
+# 73 "data/maps/TemplarCitadel/scripts.pory"
+	release
+	end
+
+
 TemplarCitadel_EventScript_Route15Guard_Text_0:
-# 20 "data/maps/TemplarCitadel/scripts.pory"
+# 24 "data/maps/TemplarCitadel/scripts.pory"
 	.string "Templar$"
 
 TemplarCitadel_EventScript_Route15Guard_Text_1:
-# 21 "data/maps/TemplarCitadel/scripts.pory"
+# 25 "data/maps/TemplarCitadel/scripts.pory"
 	.string "There's been an incident on Route 15.\n"
 	.string "We're observing the situation.\p"
 	.string "Until something changes, nobody is\n"
 	.string "allowed in or out that way.$"
+
+DR_Citadel_Loulan_Text_0:
+# 44 "data/maps/TemplarCitadel/scripts.pory"
+	.string "It does my heart good to see that chick\n"
+	.string "thriving at your side. The Archbishop\l"
+	.string "says such a bird chooses one master in\l"
+	.string "its life, and never a second. Keep a\l"
+	.string "hand on your purse besides; Rip and his\l"
+	.string "sort turn up wherever coin travels.$"
+
+DR_Citadel_Loulan_Text_1:
+# 46 "data/maps/TemplarCitadel/scripts.pory"
+	.string "You brought it back! And look at it,\n"
+	.string "perched on your arm as if it were born\l"
+	.string "there.$"
+
+DR_Citadel_Loulan_Text_2:
+# 48 "data/maps/TemplarCitadel/scripts.pory"
+	.string "The Archbishop and I are agreed: it has\n"
+	.string "chosen you, and it would only pine in our\l"
+	.string "cages. Keep it, and take one of these\l"
+	.string "for your trouble.$"
+
+DR_Citadel_Loulan_Text_3:
+# 50 "data/maps/TemplarCitadel/scripts.pory"
+	.string "Metronome$"
+
+DR_Citadel_Loulan_Text_4:
+# 50 "data/maps/TemplarCitadel/scripts.pory"
+	.string "Quick Claw$"
+
+DR_Citadel_Loulan_Text_5:
+# 61 "data/maps/TemplarCitadel/scripts.pory"
+	.string "Any sign of the Rufflet? Those\n"
+	.string "Marauders can't have gone far.$"

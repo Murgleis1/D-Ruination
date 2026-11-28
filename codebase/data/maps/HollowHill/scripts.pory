@@ -1,4 +1,8 @@
-mapscripts HollowHill_MapScripts {}
+mapscripts HollowHill_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        call(DR_HH_MarauderFlags)
+    }
+}
 
 script HollowHill_EventScript_ToMirroh16 {
     setvar(VAR_TEMP_1, 1)          # (else the trigger fires again every frame of the fade)
@@ -49,5 +53,147 @@ script DR_HH_Denth {
 
 script DR_HH_Grave {
     msgbox(format("The headstone reads: ALPHONSE. The earth before it has been dug open, from below."), MSGBOX_SIGN)
+    end
+}
+
+// ============ Stage 5: the far side, Rip takes the chick (Beat 6, 2026-11-28) ============
+// Lines: docs/route11_hollowhill_draft.md §3 (approved). The north clearing (x 16-21, rows 8-13) is entered only by the
+// steps at x 20-21; stepping onto row 13 there sets it off. The double (Goon Bend and Bandit Dover) and Rip follow
+// with no break between them (user 2026-11-28: "a mini gauntlet"). Rip's band runs north up the corridor out of sight,
+// the chick joins the party, and the band's Nugget is left where Rip stood.
+
+const LOCALID_HH_RIP = 10
+const LOCALID_HH_PANCHAM = 11
+const LOCALID_HH_CHICK = 12
+const LOCALID_HH_BEND = 13
+const LOCALID_HH_POOCHYENA = 14
+const LOCALID_HH_DOVER = 15
+const LOCALID_HH_PURRLOIN = 16
+const LOCALID_HH_STASH = 17
+
+script DR_HH_MarauderFlags {
+    setflag(FLAG_DR_HIDE_HH_MARAUDERS)
+    if (flag(FLAG_DR_R11_THEFT_SEEN) && !flag(FLAG_DR_RUFFLET_RESCUED)) {
+        clearflag(FLAG_DR_HIDE_HH_MARAUDERS)
+        setvar(VAR_TEMP_2, 1)          // arms the steps at (20-21, 13)
+    }
+    if (!flag(FLAG_DR_RUFFLET_RESCUED)) {
+        setflag(FLAG_DR_HIDE_HH_STASH) // appears only when Rip drops it
+    }
+}
+
+script DR_HH_Gauntlet {
+    lockall
+    setvar(VAR_TEMP_2, 0)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_up))      // up off the steps, so the clearing is on screen
+    waitmovement(0)
+    playbgm(MUS_ENCOUNTER_AQUA, FALSE)
+    delay(20)
+    speakername("Rip")
+    msgbox(format("Cor, lookit this! A black-an'-white Rufflet, an' not another like it in all Cormoria, so 'elp me. The Beads'd cough up a king's ransom for this little beauty, or some posh lord wiv more coin than sense. Ol' Rip's gonna be rollin' in it, innit!"))
+    closemessage
+    applymovement(LOCALID_HH_BEND, moves(face_right emote_exclamation_mark))
+    waitmovement(0)
+    speakername("Goon")
+    msgbox(format("Boss! The masked one followed us."))
+    closemessage
+    applymovement(LOCALID_HH_RIP, moves(emote_exclamation_mark face_down))
+    applymovement(LOCALID_HH_PANCHAM, moves(face_down))
+    applymovement(LOCALID_HH_DOVER, moves(face_right))
+    applymovement(LOCALID_HH_PURRLOIN, moves(face_down))
+    applymovement(LOCALID_HH_POOCHYENA, moves(face_right))
+    waitmovement(LOCALID_HH_RIP)
+    // after a whiteout the pair are already beaten: straight on to Rip
+    if (!defeated(TRAINER_DR_HH_GOON_BEND)) {
+        speakername("Rip")
+        msgbox(format("Oi oi! Show the Rainhawk 'ow Marauders say 'ello, you two!"))
+        speakername(NULL)
+        closemessage
+        trainerbattle_two_trainers(TRAINER_DR_HH_GOON_BEND, format("Should've stayed a cooper."), TRAINER_DR_HH_BANDIT_DOVER, format("Rip's going to skin us."))
+    }
+    speakername("Rip")
+    msgbox(format("Gormless, the pair o' yer! Couldn't fight yer way out of a wet sack. Stand aside an' let ol' Rip sort out this bleedin' mess."))
+    speakername(NULL)
+    closemessage
+    trainerbattle_no_intro(TRAINER_DR_HH_MARAUDER_RIP, format("Strike me pink! You beat the unholy piss outta me!"))
+    speakername("Rip")
+    msgbox(format("Right, keep the bloomin' bird, guv'nor. Ol' Rip knows when 'e's been 'ad, but I've got more schemes than a mangy Poochyena's got fleas. Toodle-pip, Rainhawk, you ain't seen the last o' Rip!"))
+    speakername(NULL)
+    closemessage
+    // Rip runs north with his Pancham right behind him; the stash he sat on is left lying
+    applymovement(LOCALID_HH_RIP, moves(face_up walk_fast_up * 4))
+    applymovement(LOCALID_HH_PANCHAM, moves(walk_fast_left face_up walk_fast_up * 3))
+    waitmovement(LOCALID_HH_RIP)
+    waitmovement(LOCALID_HH_PANCHAM)
+    removeobject(LOCALID_HH_RIP)
+    removeobject(LOCALID_HH_PANCHAM)
+    clearflag(FLAG_DR_HIDE_HH_STASH)
+    addobject(LOCALID_HH_STASH)
+    // Bend and Dover after him
+    applymovement(LOCALID_HH_BEND, moves(face_up walk_fast_up * 6))
+    applymovement(LOCALID_HH_POOCHYENA, moves(face_up walk_fast_up * 6))
+    applymovement(LOCALID_HH_DOVER, moves(face_up walk_fast_up * 6))
+    applymovement(LOCALID_HH_PURRLOIN, moves(face_up walk_fast_up * 3 walk_fast_left * 2 walk_fast_up * 3))
+    waitmovement(LOCALID_HH_BEND)
+    waitmovement(LOCALID_HH_POOCHYENA)
+    waitmovement(LOCALID_HH_DOVER)
+    waitmovement(LOCALID_HH_PURRLOIN)
+    removeobject(LOCALID_HH_BEND)
+    removeobject(LOCALID_HH_POOCHYENA)
+    removeobject(LOCALID_HH_DOVER)
+    removeobject(LOCALID_HH_PURRLOIN)
+    fadedefaultbgm
+    // the chick cries and hops over to the player
+    delay(20)
+    playmoncry(SPECIES_RUFFLET_EMERGENT, CRY_MODE_NORMAL)
+    applymovement(LOCALID_HH_CHICK, moves(face_down emote_exclamation_mark))
+    waitmovement(0)
+    waitmoncry
+    getplayerxy(VAR_0x8004, VAR_0x8005)
+    if (var(VAR_0x8004) == 20) {
+        applymovement(LOCALID_HH_CHICK, moves(walk_right * 2 walk_down face_down jump_in_place_down))
+    } else {
+        applymovement(LOCALID_HH_CHICK, moves(walk_right * 3 walk_down face_down jump_in_place_down))
+    }
+    waitmovement(0)
+    applymovement(LOCALID_HH_CHICK, moves(emote_heart))
+    waitmovement(0)
+    setflag(FLAG_DR_RUFFLET_RESCUED)
+    givemon(SPECIES_RUFFLET_EMERGENT, 12, ITEM_ABILITY_PATCH, ITEM_POKE_BALL, NATURE_ADAMANT, hpIv=31, atkIv=31, defIv=31, speedIv=31, spAtkIv=31, spDefIv=31)
+    if (var(VAR_RESULT) == MON_GIVEN_TO_PARTY) {
+        removeobject(LOCALID_HH_CHICK)
+        call(DR_HH_RuffletFanfare)
+        msgbox(gText_NicknameThisPokemon, MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            call(Common_EventScript_GetGiftMonPartySlot)
+            call(Common_EventScript_NameReceivedPartyMon)
+        }
+    } elif (var(VAR_RESULT) == MON_GIVEN_TO_PC) {
+        removeobject(LOCALID_HH_CHICK)
+        call(DR_HH_RuffletFanfare)
+        msgbox(gText_NicknameThisPokemon, MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            call(Common_EventScript_NameReceivedBoxMon)
+        }
+        call(Common_EventScript_TransferredToPC)
+    } else {
+        msgbox(gText_NoMoreRoomForPokemon)    // every box full: not reachable in Chapter 1 (14 boxes)
+    }
+    setflag(FLAG_DR_HIDE_HH_MARAUDERS)
+    releaseall
+    end
+}
+
+script DR_HH_RuffletFanfare {
+    playfanfare(MUS_OBTAIN_ITEM)
+    message(format("{PLAYER} received the Rufflet!"))
+    waitmessage
+    waitfanfare
+    bufferspeciesname(STR_VAR_1, SPECIES_RUFFLET_EMERGENT)
+    return
+}
+
+script DR_HH_Stash {
+    finditem(ITEM_NUGGET)
     end
 }

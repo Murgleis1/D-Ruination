@@ -1794,6 +1794,13 @@
 #define FLAG_DR_HIDE_BURGLAR_KEY                    (DR_FLAGS_START + 0x1C)
 #define FLAG_DR_HIDE_BURGLAR                        (DR_FLAGS_START + 0x1D)
 #define FLAG_DR_HIDE_EGG_OLD_MAN                    (DR_FLAGS_START + 0x1E)
+// The Marauders (Beat 5-6, 2026-11-28): Route 11's theft, Hollow Hill's gauntlet, Loulan's reward at Templar HQ
+#define FLAG_DR_HIDE_R11_LOULAN                     (DR_FLAGS_START + 0x1F)   // set when she leaves Route 11 for HQ
+#define FLAG_DR_HIDE_HH_MARAUDERS                   (DR_FLAGS_START + 0x20)   // Rip's band at Hollow Hill's north clearing (on-transition)
+#define FLAG_DR_RUFFLET_RESCUED                     (DR_FLAGS_START + 0x21)
+#define FLAG_DR_HIDE_HH_STASH                       (DR_FLAGS_START + 0x22)   // the Marauders' dropped Nugget; also its picked-up flag
+#define FLAG_DR_HIDE_HQ_LOULAN                      (DR_FLAGS_START + 0x23)   // Loulan in the Citadel courtyard (on-transition)
+#define FLAG_DR_LOULAN_REWARD_GIVEN                 (DR_FLAGS_START + 0x24)   // Metronome or Quick Claw
 #define DR_FLAGS_END                                (DR_FLAGS_START + 0x1FF)
 
 #define FLAGS_COUNT (DR_FLAGS_END + 1)

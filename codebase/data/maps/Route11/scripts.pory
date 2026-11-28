@@ -1,8 +1,116 @@
 // ============ DREAMSTONE RUINATION - Route 11 ============
 // Stage 2 (people and dialogue, 2026-11-27): the farmer in his rows and Fisher Tam on the west beach.
-// Lines: docs/route11_hollowhill_draft.md §2 (bible §16.15 rules). The theft scene (Beat 5) is a later layer.
+// Lines: docs/route11_hollowhill_draft.md §2 (bible §16.15 rules).
+// Stage 5 (story beats, 2026-11-28): the theft (Beat 5). Loulan and her shiny Eiscue face Goon Bend and Bandit Dover at
+// the track's west end; the player crossing x 9 (rows 16-23, the only way west) sets it off. The thieves run west into
+// Hollow Hill out of sight; the player then speaks to Loulan, who leaves east for Templar HQ.
 
-mapscripts Route11_MapScripts {}
+mapscripts Route11_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        call(DR_R11_TheftFlags)
+    }
+}
+
+const LOCALID_R11_LOULAN = 6
+const LOCALID_R11_EISCUE = 7
+const LOCALID_R11_BEND = 8
+const LOCALID_R11_POOCHYENA = 9
+const LOCALID_R11_DOVER = 10
+const LOCALID_R11_PURRLOIN = 11
+const LOCALID_R11_CHICK = 12
+
+script DR_R11_TheftFlags {
+    if (!flag(FLAG_DR_R11_THEFT_SEEN)) {
+        setvar(VAR_TEMP_1, 1)      // arms the trigger line at x 9
+    }
+    if (flag(FLAG_DR_RUFFLET_RESCUED)) {
+        setflag(FLAG_DR_HIDE_R11_LOULAN)   // she has gone back to Templar HQ, spoken to or not
+    }
+}
+
+script DR_R11_Theft {
+    lockall
+    setvar(VAR_TEMP_1, 0)
+    // bring the player level with the standoff (row 20) so the whole of it is on screen
+    getplayerxy(VAR_0x8004, VAR_0x8005)
+    while (var(VAR_0x8005) < 20) {
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down))
+        waitmovement(0)
+        addvar(VAR_0x8005, 1)
+    }
+    while (var(VAR_0x8005) > 20) {
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_up))
+        waitmovement(0)
+        subvar(VAR_0x8005, 1)
+    }
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_left))
+    waitmovement(0)
+    playbgm(MUS_ENCOUNTER_AQUA, FALSE)
+    delay(20)
+    speakername("Templar")
+    msgbox(format("Give it back! That chick is in the Archbishop's own keeping!"))
+    speakername("Goon")
+    msgbox(format("Then the Archbishop ought to keep it better. Rip will pay well for a bird like this."))
+    closemessage
+    applymovement(LOCALID_R11_DOVER, moves(emote_exclamation_mark))
+    waitmovement(0)
+    speakername("Bandit")
+    msgbox(format("A Templar and now a Rainhawk? Time we were gone."))
+    speakername(NULL)
+    closemessage
+    // west into Hollow Hill, off the left edge of the screen
+    applymovement(LOCALID_R11_CHICK, moves(face_left walk_fast_left * 3))
+    applymovement(LOCALID_R11_DOVER, moves(face_left walk_fast_left * 4))
+    applymovement(LOCALID_R11_PURRLOIN, moves(face_left walk_fast_left * 5))
+    applymovement(LOCALID_R11_BEND, moves(face_left walk_fast_left * 4))
+    applymovement(LOCALID_R11_POOCHYENA, moves(face_left walk_fast_left * 5))
+    waitmovement(LOCALID_R11_PURRLOIN)
+    waitmovement(LOCALID_R11_POOCHYENA)
+    removeobject(LOCALID_R11_CHICK)
+    removeobject(LOCALID_R11_DOVER)
+    removeobject(LOCALID_R11_PURRLOIN)
+    removeobject(LOCALID_R11_BEND)
+    removeobject(LOCALID_R11_POOCHYENA)
+    setflag(FLAG_DR_R11_THEFT_SEEN)
+    fadedefaultbgm
+    releaseall
+    end
+}
+
+// Spoken to after the theft: she asks the Rainhawk to give chase, then leaves east along row 19 or row 21, whichever
+// side the player is not on (the player can only stand north, east or south of her: her Eiscue is to the west).
+script DR_R11_Loulan {
+    lock
+    faceplayer
+    speakername("Templar")
+    msgbox(format("Rainhawk, thank Arceus. Those were Marauders, and they've taken a Rufflet chick unlike any other living, one I was raising for Archbishop Ambrose.\pI took a blow to the arm and can't give chase. Please, bring it back to me. I'll be waiting for you at Templar HQ, north of Mirroh."))
+    speakername(NULL)
+    closemessage
+    getplayerxy(VAR_0x8004, VAR_0x8005)
+    if (var(VAR_0x8005) < 20) {
+        applymovement(LOCALID_R11_LOULAN, moves(walk_down walk_right * 10))
+        applymovement(LOCALID_R11_EISCUE, moves(walk_right walk_down walk_right * 9))
+    } else {
+        applymovement(LOCALID_R11_LOULAN, moves(walk_up walk_right * 10))
+        applymovement(LOCALID_R11_EISCUE, moves(walk_right walk_up walk_right * 9))
+    }
+    waitmovement(LOCALID_R11_LOULAN)
+    waitmovement(LOCALID_R11_EISCUE)
+    removeobject(LOCALID_R11_LOULAN)
+    removeobject(LOCALID_R11_EISCUE)
+    setflag(FLAG_DR_HIDE_R11_LOULAN)
+    release
+    end
+}
+
+script DR_R11_Eiscue {
+    lock
+    faceplayer
+    playmoncry(SPECIES_EISCUE, CRY_MODE_NORMAL)
+    waitmoncry
+    release
+    end
+}
 
 script DR_R11_Farmer {
     msgbox(format("Marauders took two of my Mareep last moon. The drovers say their chief is a rogue called Rougehand."), MSGBOX_NPC)
