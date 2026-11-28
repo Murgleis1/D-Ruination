@@ -1183,6 +1183,26 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrBurglar = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// Templar Loulan: the female Templar's hooded sheet with the hood and robe turned teal
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrLoulan = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DR_LOULAN,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .compressed = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_DrLoulan,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PaleVeluza = {
     .tileTag = TAG_NONE,
     .paletteTag = OBJ_EVENT_PAL_TAG_DR_SHIPS,

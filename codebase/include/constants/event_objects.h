@@ -344,8 +344,9 @@
 #define OBJ_EVENT_GFX_DR_GRAVE                        323   // Alphonse's grave, Hollow Hill (tools/art/hollowhill/grave)
 #define OBJ_EVENT_GFX_DR_COIN                         324   // a dropped silver coin, the Burglar Egg's trail (tools/art/pelluca/burglar)
 #define OBJ_EVENT_GFX_DR_BURGLAR                      325   // Burglar Fenwick (tools/art/pelluca/burglar/fenwick_ow.py)
+#define OBJ_EVENT_GFX_DR_LOULAN                       326   // Templar Loulan, the teal sister (tools/art/route11/loulan/loulan_ow.py)
 
-#define NUM_OBJ_EVENT_GFX                          326
+#define NUM_OBJ_EVENT_GFX                          327
 
 
 // These are dynamic object gfx ids.
@@ -495,6 +496,7 @@
 #define OBJ_EVENT_PAL_TAG_DR_GRAVE              0x1134
 #define OBJ_EVENT_PAL_TAG_DR_COIN               0x1135
 #define OBJ_EVENT_PAL_TAG_DR_BURGLAR            0x1136
+#define OBJ_EVENT_PAL_TAG_DR_LOULAN             0x1137
 #define OBJ_EVENT_PAL_TAG_DR_SHIPS              0x1131
 #define OBJ_EVENT_PAL_TAG_DR_BOATS              0x1132
 #define OBJ_EVENT_PAL_TAG_TEMPLAR_MALE          0x1133
