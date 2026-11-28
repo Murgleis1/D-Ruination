@@ -119,7 +119,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_DR_GOON",
       "x": 4,
-      "y": 20,
+      "y": 21,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
@@ -132,7 +132,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(POOCHYENA)",
       "x": 5,
-      "y": 20,
+      "y": 21,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,

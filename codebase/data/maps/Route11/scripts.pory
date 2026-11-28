@@ -1,8 +1,8 @@
 // ============ DREAMSTONE RUINATION - Route 11 ============
 // Stage 2 (people and dialogue, 2026-11-27): the farmer in his rows and Fisher Tam on the west beach.
 // Lines: docs/route11_hollowhill_draft.md §2 (bible §16.15 rules).
-// Stage 5 (story beats, 2026-11-28): the theft (Beat 5). Loulan and her shiny Eiscue face Goon Bend and Bandit Dover at
-// the track's west end; the player crossing x 9 (rows 16-23, the only way west) sets it off. The thieves run west into
+// Stage 5 (story beats, 2026-11-28): the theft (Beat 5). Loulan (7,20) and her shiny Eiscue (6,20) face Bandit Dover
+// (4,19; Purrloin at 5,19, the chick behind her at 3,19) and Goon Bend (4,21; Poochyena at 5,21) at the track's west end; the player crossing x 9 (rows 16-23, the only way west) sets it off. The thieves run west into
 // Hollow Hill out of sight; the player then speaks to Loulan, who leaves east for Templar HQ.
 
 mapscripts Route11_MapScripts {

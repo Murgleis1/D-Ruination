@@ -24231,7 +24231,7 @@ F_TRAINER_FEMALE |
 #line 11535
         .doubleBattle = FALSE,
 #line 11536
-        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .aiFlags = AI_FLAG_BASIC_TRAINER | AI_FLAG_ACE_POKEMON,
         .partySize = 3,
         .party = (const struct TrainerMon[])
         {
