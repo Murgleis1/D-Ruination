@@ -120,7 +120,7 @@ crimson shiny Bagon, its overworld sprite already in the game) walks out of the 
 plays. After the fight they walk back out through the exit together. A loss sends the player to the Tavern, and the
 scene plays again on return.
 
-**Lines, v3** (user 2026-11-28: Osrid's face and fame as the war hero of Sevii have spread across Cormoria, so Glaive
+**Lines, v4** (user 2026-11-28: Glaive mocks the mask, a soldier ought to bare his scars with pride for the empire he served, not hide them behind a strange mask; Osrid's face and fame as the war hero of Sevii have spread across Cormoria, so Glaive
 knows the masked Rainhawk at first glance; he fights out of hot-blooded pride, to test his mettle against a true
 veteran, not because he takes him for a cultist or a Marauder. Osrid remembers his childhood friend; Glaive does not
 know him. Osrid is not passive, has a sardonic streak, and speaks again after giving his name, right before the fight).
@@ -129,8 +129,8 @@ Rip's band ran north through this exit moments before.
 - **Osrid:** The other half want their coin back. Was there something you needed, or do you just enjoy standing in the way?
 - **Glaive:** I'm seeing Officer Denth safely through these woods, and I've been hoping our roads would cross. I am Glaive Valic, son of Gideon Valic, the late Vizier of War. By the custom of Northpoint, a challenge is given name to name.
 - **Osrid:** ... Nomad Alban. Rainhawk.
-- **Glaive:** A Nomad with no house behind him, made Rainhawk at twenty, while the sons of the great houses wait their turn. I mean to see whether you earned that mask, or whether the empire simply needed a song.
-- **Osrid:** The mask came with the burns, not the song. Still, it's been a while since anyone was this eager to lose to me.
+- **Glaive:** A Nomad with no house behind him, made Rainhawk at twenty, while the sons of the great houses wait their turn. And he hides behind a mummer's mask, when my father's soldiers bared every scar they took for the empire with pride. I mean to see what kind of hero is ashamed of his own face.
+- **Osrid:** Some faces are best left hidden, Valic. Trust me on that one. Still, it's been a while since anyone was this eager to lose to me.
 - **Glaive:** We'll see who loses. Blackthorn! *(Blackthorn comes out of the exit to his side; its cry)*
 - **Glaive:** I caught him the winter they told me the prince was dead. He hasn't lost a fight since, and he won't start with you.
 - **Osrid:** ...
@@ -138,7 +138,7 @@ Rip's band ran north through this exit moments before.
   - Frigibax: And a Frigibax at your side. Blackthorn can feel it, a dragon's heart in that little frame. Raise it well, Rainhawk; there are few enough of us.
   - Tinkatink: A Tinkatink, of all things. Its kin in the deep desert have hunted dragons since before the empire had a name. It's only a hatchling, and I'll not hold its blood against it, but Blackthorn may.
 - **Defeated:** Blackthorn, beaten? Not like this. Not by anyone.
-- **Glaive:** Enjoy your song while it lasts, Rainhawk. I'll not forget this, and I swear on my father's grave I'll never suffer such a disgrace again. Blackthorn, with me! *(he stomps off through the exit, Blackthorn after him)*
+- **Glaive:** Hide behind that mask and enjoy your song while it lasts, Rainhawk. I'll not forget this, and I swear on my father's grave I'll never suffer such a disgrace again. Blackthorn, with me! *(he stomps off through the exit, Blackthorn after him)*
 - **Osrid** (alone): Still stamping off when he loses, after all these years. He always swore he'd tame a dragon, when nobody in Cormoria had laid eyes on one in an age. And he caught that one mourning a grave with nobody in it. I hope we meet again, old friend.
 
 **Team** (class Dragonmaster, trainer picture and walker already in the game; IVs 20; Blackthorn last, Ace flag):
@@ -147,4 +147,4 @@ Rip's band ran north through this exit moments before.
 (For scale: Rip's ace is 15, Denth's 14, Kimaris's cap 18.)
 
 ## Open points
-- Glaive G1: approve lines v3, the levels and movesets.
+- Glaive G1: approve lines v4, the levels and movesets.
