@@ -120,26 +120,27 @@ crimson shiny Bagon, its overworld sprite already in the game) walks out of the 
 plays. After the fight they walk back out through the exit together. A loss sends the player to the Tavern, and the
 scene plays again on return.
 
-**Lines, v4** (user 2026-11-28: Glaive mocks the mask, a soldier ought to bare his scars with pride for the empire he served, not hide them behind a strange mask; Osrid's face and fame as the war hero of Sevii have spread across Cormoria, so Glaive
-knows the masked Rainhawk at first glance; he fights out of hot-blooded pride, to test his mettle against a true
-veteran, not because he takes him for a cultist or a Marauder. Osrid remembers his childhood friend; Glaive does not
-know him. Osrid is not passive, has a sardonic streak, and speaks again after giving his name, right before the fight).
-Rip's band ran north through this exit moments before.
-- **Glaive:** So you're what sent three Marauders bolting up the mountain road like scalded Mankey. The Rainhawk of the Sevii beach, mask and all. Half the taverns in Cormoria sing about you.
-- **Osrid:** The other half want their coin back. Was there something you needed, or do you just enjoy standing in the way?
-- **Glaive:** I'm seeing Officer Denth safely through these woods, and I've been hoping our roads would cross. I am Glaive Valic, son of Gideon Valic, the late Vizier of War. By the custom of Northpoint, a challenge is given name to name.
+**Lines, v5** (user 2026-11-28: Glaive knows the famous masked Rainhawk at first glance and fights from hot-blooded
+pride, to test himself against a true veteran; he mocks the mask, a soldier should bare his scars with pride for the
+empire he served; Osrid remembers his childhood friend, is not passive, has a sardonic streak, and speaks again after
+giving his name; **no "if X, then Y" shapes**: no paired setup-and-payoff clauses ("X, while Y", "X, not Y", "X, and he
+won't Y"), so the lines are built from fragments, questions, images and reactions instead). Rip's band ran north
+through this exit moments before; Blackthorn waits in the passage behind Glaive until called.
+- **Glaive:** Three Marauders just went past me up the mountain road, white as their own bones. Now I see why. The masked Rainhawk of Sevii beach, in the flesh. Every tavern from here to the capital has a song about you.
+- **Osrid:** They get most of the verses wrong. You're standing in my road.
+- **Glaive:** Your road can wait. I've walked Officer Denth through every barrow in these woods, praying for a real fight. Glaive Valic, son of Gideon Valic, the late Vizier of War. Northpoint custom: a challenge is given name to name.
 - **Osrid:** ... Nomad Alban. Rainhawk.
-- **Glaive:** A Nomad with no house behind him, made Rainhawk at twenty, while the sons of the great houses wait their turn. And he hides behind a mummer's mask, when my father's soldiers bared every scar they took for the empire with pride. I mean to see what kind of hero is ashamed of his own face.
-- **Osrid:** Some faces are best left hidden, Valic. Trust me on that one. Still, it's been a while since anyone was this eager to lose to me.
-- **Glaive:** We'll see who loses. Blackthorn! *(Blackthorn comes out of the exit to his side; its cry)*
-- **Glaive:** I caught him the winter they told me the prince was dead. He hasn't lost a fight since, and he won't start with you.
+- **Glaive:** Twenty years old, no house, no name worth the ink, and already a Rainhawk. Then he hides it all behind a mummer's mask. My father's men wore their scars like medals. What are you ashamed of, Alban?
+- **Osrid:** Some faces are best left hidden, Valic. Trust me on that one. Now call out whatever's been growling in that passage behind you.
+- **Glaive:** Sharp ears. Blackthorn, come! *(Blackthorn comes out of the exit to his side; its cry)*
+- **Glaive:** I found him in the frost the winter they told us the prince was dead. Wild, half-starved, and angrier than I was. Neither of us has lost a fight since.
 - **Osrid:** ...
 - Starter lines (bible 7: the Frigibax with respect, the Tinkatink with wariness, Teddiursa none):
-  - Frigibax: And a Frigibax at your side. Blackthorn can feel it, a dragon's heart in that little frame. Raise it well, Rainhawk; there are few enough of us.
-  - Tinkatink: A Tinkatink, of all things. Its kin in the deep desert have hunted dragons since before the empire had a name. It's only a hatchling, and I'll not hold its blood against it, but Blackthorn may.
-- **Defeated:** Blackthorn, beaten? Not like this. Not by anyone.
-- **Glaive:** Hide behind that mask and enjoy your song while it lasts, Rainhawk. I'll not forget this, and I swear on my father's grave I'll never suffer such a disgrace again. Blackthorn, with me! *(he stomps off through the exit, Blackthorn after him)*
-- **Osrid** (alone): Still stamping off when he loses, after all these years. He always swore he'd tame a dragon, when nobody in Cormoria had laid eyes on one in an age. And he caught that one mourning a grave with nobody in it. I hope we meet again, old friend.
+  - Frigibax: Is that a Frigibax? Look at Blackthorn, staring at it like a long-lost brother. Raise it well, Rainhawk. There are few enough of us.
+  - Tinkatink: Blackthorn knows that smell. That hammer's kin have hunted dragons in the deep desert since before the empire had a name. Easy, boy. It's only a hatchling.
+- **Defeated:** Blackthorn? Get up. Get up!
+- **Glaive:** Keep your mask, then, and your songs. I'll be back for both. By my father's grave, nobody shames me like this twice. Blackthorn, with me! *(he stomps off through the exit, Blackthorn after him)*
+- **Osrid** (alone): Still stomps off when he loses. Ten years, and he's tamed a dragon in a land that hasn't seen one in an age. Caught it grieving at a grave with no one in it. Until next time, old friend.
 
 **Team** (class Dragonmaster, trainer picture and walker already in the game; IVs 20; Blackthorn last, Ace flag):
 - Turtonator Lv 15, Dragon's Maw: Incinerate, Dragon Breath, Smog, Protect.
@@ -147,4 +148,4 @@ Rip's band ran north through this exit moments before.
 (For scale: Rip's ace is 15, Denth's 14, Kimaris's cap 18.)
 
 ## Open points
-- Glaive G1: approve lines v4, the levels and movesets.
+- Glaive G1: approve lines v5, the levels and movesets.
