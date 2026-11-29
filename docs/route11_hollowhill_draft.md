@@ -120,19 +120,25 @@ crimson shiny Bagon, its overworld sprite already in the game) walks out of the 
 plays. After the fight they walk back out through the exit together. A loss sends the player to the Tavern, and the
 scene plays again on return.
 
-**Lines**
-- **Glaive:** Hold there. Officer Denth sent me ahead to scout the mountain road, and with thieves on every track, the dead astir round this Hill and talk of some cult on Mirroh's slopes, I'll not let a masked stranger pass unasked. Your name and rank.
-- **Osrid** (portrait): Nomad Alban. Rainhawk.
-- **Glaive:** A Nomad, wearing a Rainhawk's mask? My father gave that rank to men who had bled for it, not to wanderers with no house behind them. Masks are for mummers and cutthroats, and I've no patience left for either.
-- **Glaive:** Blackthorn! Come and show this pretender what a true dragon looks like. *(Blackthorn comes out; its cry)*
-- Starter lines (bible 7: the Frigibax is acknowledged with respect, the Tinkatink with wariness, Teddiursa the baseline):
-  - Frigibax: Your Frigibax feels it too; see how it stands its ground before Blackthorn. A dragon that brave deserves better than to follow a Nomad.
-  - Tinkatink: And a Tinkatink, of all things. I know what that hammer's kin have done to dragons in the deep desert. It's only a hatchling, so I'll not hold its blood against it, but Blackthorn may.
-  - Teddiursa: no extra line.
-- **Defeated:** Blackthorn, brought low by a Nomad? This cannot be.
-- **Glaive:** Don't think this is over, Rainhawk. I'll remember that mask, and I swear by my father's name I'll never suffer a disgrace like this again. Blackthorn, with me! *(he stomps off through the exit, Blackthorn after him)*
-- **Osrid** (portrait, alone), option A: A Bagon black as pitch, and a Turtonator to boot. Most folk in Cormoria go their whole lives without setting eyes on a single dragon. I hope I get the chance to face him again.
-- **Osrid**, option B (he knows his childhood friend; bible 7, Glaive arc point 1): Glaive... the boy who chased me along the palace walls, taming dragons now. He didn't know me behind the mask. Dragons are so rare in Cormoria; I hope I get the chance to face him again.
+**Lines, v2** (user 2026-11-28: more emotional weight, since Osrid remembers his childhood friend and Glaive does not
+know him; Glaive's lines more dynamic; Osrid not passive under challenge, with his sardonic streak, and a word of his
+own after giving his name, right before the fight). Rip's band ran north through this exit moments before, so Glaive
+has just passed them on the road.
+- **Glaive:** Three Marauders just came tearing up the mountain road as though the dead of this Hill were at their heels. And now a fourth, in a mask, come to see where his friends got to?
+- **Osrid:** Wrong on the count, and wrong on the company. They were running from me.
+- **Glaive:** Bold talk from a man who hides his face. Officer Denth has me scouring these woods for thieves, walking dead and cultists, and you could pass for any of the three. Your name and rank, masked one.
+- **Osrid:** Nomad Alban. Rainhawk.
+- **Glaive:** A Nomad, made Rainhawk? My father was Gideon Valic, Vizier of War, and he would never have pinned that rank on a wanderer with no house to his name. They must be handing out Rainhawk masks like alms these days.
+- **Osrid:** The mask came with the burns, not the rank. And Gideon Valic never once had to tell a man who his father was.
+- **Glaive:** ...What would a Nomad know of my father? Enough. Blackthorn! *(Blackthorn comes out of the exit to his side; its cry)*
+- **Glaive:** I caught him the winter they told me the prince was dead. He hasn't lost a fight since, and he won't start with you.
+- **Osrid:** ...
+- Starter lines (bible 7: the Frigibax with respect, the Tinkatink with wariness, Teddiursa none):
+  - Frigibax: And you keep a Frigibax. Blackthorn feels it, a dragon's heart in that little frame. It deserves a master who shows his face.
+  - Tinkatink: A Tinkatink, of all things. Its kin in the deep desert have hunted dragons since before the empire had a name. It's only a hatchling, and I'll not hold its blood against it, but Blackthorn may.
+- **Defeated:** Blackthorn... beaten? By a Nomad with no house to his name?
+- **Glaive:** Laugh behind that mask while you can, Rainhawk. I'll remember it, and I swear on my father's grave I'll never suffer a disgrace like this again. Blackthorn, with me! *(he stomps off through the exit, Blackthorn after him)*
+- **Osrid** (alone): Still stamping off when he loses, after all these years. He always swore he'd tame a dragon, when nobody in Cormoria had laid eyes on one in an age. And he caught that one mourning a grave with nobody in it. I hope we meet again, old friend.
 
 **Team** (class Dragonmaster, trainer picture and walker already in the game; IVs 20; Blackthorn last, Ace flag):
 - Turtonator Lv 15, Dragon's Maw: Incinerate, Dragon Breath, Smog, Protect.
@@ -140,4 +146,4 @@ scene plays again on return.
 (For scale: Rip's ace is 15, Denth's 14, Kimaris's cap 18.)
 
 ## Open points
-- Glaive G1: approve the lines, Osrid's closing line (A or B), the levels and movesets.
+- Glaive G1: approve lines v2, the levels and movesets.
