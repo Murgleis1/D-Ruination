@@ -110,3 +110,7 @@ For scale: Glaive's ace is 16, Kimaris's cap 18. Dale and Gram (also cap 18) are
    for help with the creature on his roof and round the ice: **Deliklaws**, an undead **Ghost/Ice emergent deviation of
    Delibird**, a unique catchable Pokémon. It comes from the game **AlteRed**, where it is called **Krampird**; the user
    will provide the game for its assets when the time comes.
+7. **The gate guards (user 2026-11-29):** Mirroh's own city guard, from the user's guard sprite (halved to the cast's
+   size, lavender hair), in **House Langerin's black and violet** (option B). `OBJ_EVENT_GFX_DR_MIRROH_GUARD`; the four
+   gatehouse guards use it.
+

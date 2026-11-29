@@ -346,8 +346,9 @@
 #define OBJ_EVENT_GFX_DR_BURGLAR                      325   // Burglar Fenwick (tools/art/pelluca/burglar/fenwick_ow.py)
 #define OBJ_EVENT_GFX_DR_LOULAN                       326   // Templar Loulan, the teal sister (tools/art/route11/loulan/loulan_ow.py)
 #define OBJ_EVENT_GFX_DR_TEMPLAR_CLERIC               327   // the male Templar clergyman (tools/art/templar/cleric/cleric_ow.py)
+#define OBJ_EVENT_GFX_DR_MIRROH_GUARD                 328   // Mirroh's city guard, House Langerin's black and violet (tools/art/mirroh/guard/guard_ow.py)
 
-#define NUM_OBJ_EVENT_GFX                          328
+#define NUM_OBJ_EVENT_GFX                          329
 
 
 // These are dynamic object gfx ids.
@@ -499,6 +500,7 @@
 #define OBJ_EVENT_PAL_TAG_DR_BURGLAR            0x1136
 #define OBJ_EVENT_PAL_TAG_DR_LOULAN             0x1137
 #define OBJ_EVENT_PAL_TAG_DR_TEMPLAR_CLERIC     0x1138
+#define OBJ_EVENT_PAL_TAG_DR_MIRROH_GUARD       0x1139
 #define OBJ_EVENT_PAL_TAG_DR_SHIPS              0x1131
 #define OBJ_EVENT_PAL_TAG_DR_BOATS              0x1132
 #define OBJ_EVENT_PAL_TAG_TEMPLAR_MALE          0x1133
