@@ -128,6 +128,9 @@ $(OBJEVENTGFXDIR)/people/dr_mirroh_guard.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/dr_scholar.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/dr_anselm.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 $(OBJEVENTGFXDIR)/people/dr_mariner.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 

@@ -348,8 +348,9 @@
 #define OBJ_EVENT_GFX_DR_TEMPLAR_CLERIC               327   // the male Templar clergyman (tools/art/templar/cleric/cleric_ow.py)
 #define OBJ_EVENT_GFX_DR_MIRROH_GUARD                 328   // Mirroh's city guard, House Langerin's black and violet (tools/art/mirroh/guard/guard_ow.py)
 #define OBJ_EVENT_GFX_DR_SCHOLAR                      329   // Scholar Edric, brown gown and beret (tools/art/mirroh/scholar/scholar_ow.py)
+#define OBJ_EVENT_GFX_DR_ANSELM                       330   // Brother Anselm, the Templar priest with a russet lower robe (tools/art/necropolis/anselm)
 
-#define NUM_OBJ_EVENT_GFX                          330
+#define NUM_OBJ_EVENT_GFX                          331
 
 
 // These are dynamic object gfx ids.
@@ -503,6 +504,7 @@
 #define OBJ_EVENT_PAL_TAG_DR_TEMPLAR_CLERIC     0x1138
 #define OBJ_EVENT_PAL_TAG_DR_MIRROH_GUARD       0x1139
 #define OBJ_EVENT_PAL_TAG_DR_SCHOLAR            0x113A
+#define OBJ_EVENT_PAL_TAG_DR_ANSELM             0x113B
 #define OBJ_EVENT_PAL_TAG_DR_SHIPS              0x1131
 #define OBJ_EVENT_PAL_TAG_DR_BOATS              0x1132
 #define OBJ_EVENT_PAL_TAG_TEMPLAR_MALE          0x1133

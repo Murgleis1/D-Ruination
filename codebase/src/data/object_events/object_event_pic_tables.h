@@ -1424,6 +1424,7 @@ static const struct SpriteFrameImage sPicTable_DrLoulan[] = { overworld_ascendin
 static const struct SpriteFrameImage sPicTable_DrTemplarCleric[] = { overworld_ascending_frames(gObjectEventPic_DrTemplarCleric, 2, 4), };
 static const struct SpriteFrameImage sPicTable_DrMirrohGuard[] = { overworld_ascending_frames(gObjectEventPic_DrMirrohGuard, 2, 4), };
 static const struct SpriteFrameImage sPicTable_DrScholar[] = { overworld_ascending_frames(gObjectEventPic_DrScholar, 2, 4), };
+static const struct SpriteFrameImage sPicTable_DrAnselm[] = { overworld_ascending_frames(gObjectEventPic_DrAnselm, 2, 4), };
 static const struct SpriteFrameImage sPicTable_PaleVeluza[] = { obj_frame_tiles(gObjectEventPic_PaleVeluza), };
 static const struct SpriteFrameImage sPicTable_Merchantman[] = { obj_frame_tiles(gObjectEventPic_Merchantman), };
 static const struct SpriteFrameImage sPicTable_FishingSloop[] = { obj_frame_tiles(gObjectEventPic_FishingSloop), };

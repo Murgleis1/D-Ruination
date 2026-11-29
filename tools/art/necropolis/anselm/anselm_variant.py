@@ -1,7 +1,8 @@
 """Brother Anselm: a ruddier variant of the Templar priest (front and walker), so he stands apart from the Order's
 other priests. Two options mocked: 1, the gold lower robe turned russet red; 2, the blue upper robe and stole turned
 crimson, gold kept, the staff left blue.
-Usage: python3 anselm_variant.py OPTION OUT_FRONT.png OUT_WALKER.png"""
+Usage: python3 anselm_variant.py OPTION OUT_FRONT.png OUT_WALKER.png  (mock)
+       python3 anselm_variant.py install                               (option 1 into the game)"""
 import sys
 import numpy as np
 from PIL import Image
@@ -35,5 +36,13 @@ def walker(opt):
     out = Image.fromarray(a, 'P'); out.putpalette(pal); return out
 
 
-if __name__ == '__main__':
+def install():
+    """Option 1, chosen by the user (2026-11-29): the russet lower robe. Writes dr_anselm.png (front and walker)."""
+    front(1).save(G + 'trainers/front_pics/dr_anselm.png')
+    walker(1).save(G + 'object_events/pics/people/dr_anselm.png', transparency=0)
+
+
+if __name__ == "__main__" and sys.argv[1:] == ["install"]:
+    install(); sys.exit()
+if __name__ == "__main__":
     o = int(sys.argv[1]); front(o).save(sys.argv[2]); walker(o).save(sys.argv[3], transparency=0)

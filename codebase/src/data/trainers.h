@@ -24435,7 +24435,7 @@ F_TRAINER_FEMALE |
 #line 11617
         .trainerClass = TRAINER_CLASS_TEMPLAR,
 #line 11618
-        .trainerPic = TRAINER_PIC_DR_TEMPLAR_PRIEST,
+        .trainerPic = TRAINER_PIC_DR_ANSELM,
         .encounterMusic_gender =
 #line 11620
             TRAINER_ENCOUNTER_MUSIC_MALE,

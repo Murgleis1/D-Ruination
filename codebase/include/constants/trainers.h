@@ -182,7 +182,8 @@
 // DR_CAST end [defineTRAINER_PIC_TEMPLAR_MALE]
 #define TRAINER_PIC_DR_BURGLAR              155   // Burglar Fenwick (Odyssey's ragged hooded thief, recoloured)
 #define TRAINER_PIC_DR_SCHOLAR             156   // Scholar Edric (Fantasma field scholar, medieval brown with a beret; tools/art/mirroh/scholar)
-#define TRAINER_PIC_COUNT                 157
+#define TRAINER_PIC_DR_ANSELM              157   // Brother Anselm: the Templar priest with a russet lower robe (tools/art/necropolis/anselm)
+#define TRAINER_PIC_COUNT                 158
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
