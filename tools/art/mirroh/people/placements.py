@@ -60,6 +60,6 @@ P = {
         (31, 'Langerin keeper', 'DR_COMMONER_MAN_C', 23, 17, 'L'),
         (32, 'Pilgrim at a grave', 'DR_COMMONER_WOMAN_A', 6, 21, 'U'),
         (33, 'Witch Morwen (trainer, sight 5)', 'DR_WITCH', 14, 31, 'R'),
-        (34, 'Templar Brother Anselm (trainer, sight 5)', 'DR_TEMPLAR_CLERIC', 29, 31, 'L'),
+        (34, 'Templar Brother Anselm (trainer, sight 5)', 'DR_TEMPLAR_PRIEST', 29, 31, 'L'),
     ],
 }

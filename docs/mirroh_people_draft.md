@@ -87,7 +87,7 @@ of Lament** (the frozen catacomb lake, Trial 1).
   - Before: My Ghosts have been whispering to me since you arrived in town. Let's see what your Pokémon make of them.
   - Defeated: You are rather fearless. That's admirable.
   - After: The old wives say Lord Kimaris's Spiritomb was bound from a hundred and eight lost souls. Fairy-types are your best answer to its sinister strengths, so it wouldn't hurt for you to have one before you descend into the catacombs.
-- **Templar Brother Anselm** *(trainer; Templar class, the clergyman sprite; Meditite Lv 16, Spritzee Lv 17)*
+- **Templar Brother Anselm** *(trainer; Templar class, the Templar priest sprite (front and walker); Meditite Lv 16, Spritzee Lv 17)*
   - Before: Lord Kimaris has asked the Templars to test every challenger on the way down to his lake. Prepare yourself, Rainhawk.
   - Defeated: Arceus has judged you worthy.
   - After: Ghostly attacks pass straight through Normal-type Pokémon. The mundanity of their flesh rejects the forces of the supernatural. Bring one with you and you'll give Lord Kimaris's spirits a real struggle.
@@ -118,4 +118,5 @@ For scale: Glaive's ace is 16, Kimaris's cap 18. Dale and Gram (also cap 18) are
    gown, linen shirt, wool hose, leather boots, an amber tincture in his flask, and a soft brown beret (the user chose
    the beret version). `TRAINER_PIC_DR_SCHOLAR` (156) and `OBJ_EVENT_GFX_DR_SCHOLAR` (329, palette tag 0x113A); art from
    `tools/art/mirroh/scholar/` (`install.py` writes both). Walked: `tools/playtest/edric_look_walk.py` (he spots the
-   player, the intro shows the new front; ALL OK). Brother Anselm's battle picture is still the elder's stand-in.
+   player, the intro shows the new front; ALL OK). Brother Anselm now walks as the Templar priest, matching his battle picture (user 2026-11-29; the chapel's
+   priest keeps the clergyman).
