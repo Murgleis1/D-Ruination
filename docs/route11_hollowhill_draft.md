@@ -111,6 +111,33 @@ Engine note: the Patch swaps a normal ability for the hidden one, and from the h
 
 **Glaive at the north exit (Beat 6b, user)**: as the player leaves Hollow Hill northward, **Glaive** stops them. He has been escorting a Royal Officer, Denth, to look into reports of thieves, the Revenants rising round the Hill, and whispers of a strange cult round the Hill and Mt. Mirroh. He sees the mask, asks the player's name and rank, scoffs at the answer, and fights. Beaten, he lashes out: he will remember the player, and he will not suffer such a disgrace again; he stomps off. Osrid, alone (his portrait), wonders whether he will get to fight him again, dragons being so rare. **This is G1 of his five-fight ladder (bible §7): Bagon "Blackthorn" (the black-and-crimson shiny) and Turtonator (Ruination buff).** His sprites are already in the game. *Levels and lines to draft next.*
 
+### Glaive G1, draft v1 (2026-11-28, for approval)
+**Staging (user 2026-11-28: the player reaches the spot right in front of the north exit, and Glaive comes through it and
+blocks the path; Blackthorn appears beside him before the fight, with its cry).** The trigger is the corridor's row 3
+(x 16-19), three steps short of the exit, armed once the Rufflet is rescued and until Glaive is beaten. Glaive walks in
+through the exit and stops face to face with the player ("!" over the player). At his call Blackthorn (the black-and-
+crimson shiny Bagon, its overworld sprite already in the game) walks out of the exit to stand beside him, and its cry
+plays. After the fight they walk back out through the exit together. A loss sends the player to the Tavern, and the
+scene plays again on return.
+
+**Lines**
+- **Glaive:** Hold there. Officer Denth sent me ahead to scout the mountain road, and with thieves on every track, the dead astir round this Hill and talk of some cult on Mirroh's slopes, I'll not let a masked stranger pass unasked. Your name and rank.
+- **Osrid** (portrait): Nomad Alban. Rainhawk.
+- **Glaive:** A Nomad, wearing a Rainhawk's mask? My father gave that rank to men who had bled for it, not to wanderers with no house behind them. Masks are for mummers and cutthroats, and I've no patience left for either.
+- **Glaive:** Blackthorn! Come and show this pretender what a true dragon looks like. *(Blackthorn comes out; its cry)*
+- Starter lines (bible 7: the Frigibax is acknowledged with respect, the Tinkatink with wariness, Teddiursa the baseline):
+  - Frigibax: Your Frigibax feels it too; see how it stands its ground before Blackthorn. A dragon that brave deserves better than to follow a Nomad.
+  - Tinkatink: And a Tinkatink, of all things. I know what that hammer's kin have done to dragons in the deep desert. It's only a hatchling, so I'll not hold its blood against it, but Blackthorn may.
+  - Teddiursa: no extra line.
+- **Defeated:** Blackthorn, brought low by a Nomad? This cannot be.
+- **Glaive:** Don't think this is over, Rainhawk. I'll remember that mask, and I swear by my father's name I'll never suffer a disgrace like this again. Blackthorn, with me! *(he stomps off through the exit, Blackthorn after him)*
+- **Osrid** (portrait, alone), option A: A Bagon black as pitch, and a Turtonator to boot. Most folk in Cormoria go their whole lives without setting eyes on a single dragon. I hope I get the chance to face him again.
+- **Osrid**, option B (he knows his childhood friend; bible 7, Glaive arc point 1): Glaive... the boy who chased me along the palace walls, taming dragons now. He didn't know me behind the mask. Dragons are so rare in Cormoria; I hope I get the chance to face him again.
+
+**Team** (class Dragonmaster, trainer picture and walker already in the game; IVs 20; Blackthorn last, Ace flag):
+- Turtonator Lv 15, Dragon's Maw: Incinerate, Dragon Breath, Smog, Protect.
+- Blackthorn (shiny Bagon) Lv 16, Rock Head, Oran Berry: Dragon Breath, Bite, Ember, Leer.
+(For scale: Rip's ace is 15, Denth's 14, Kimaris's cap 18.)
+
 ## Open points
-- Glaive's G1 levels.
-- Glaive's lines (next draft).
+- Glaive G1: approve the lines, Osrid's closing line (A or B), the levels and movesets.
