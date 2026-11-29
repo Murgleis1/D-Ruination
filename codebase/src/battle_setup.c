@@ -532,6 +532,7 @@ static void CB2_EndScriptedWildBattle(void)
 // (user 2026-11-29; the Chapter 1 audit). Maps not listed keep the rules below.
 static const struct { u16 map; u8 terrain; } sDrMapBattleTerrain[] =
 {
+    { MAP_PELLUCA_UMBRA_LAB,   BATTLE_TERRAIN_DR_STUDY },
     { MAP_HOLLOW_HILL,         BATTLE_TERRAIN_DR_FOREST },
     { MAP_HOLLOW_HILL_SUMMIT,  BATTLE_TERRAIN_DR_FOREST },
     { MAP_MIRROH_GATE,         BATTLE_TERRAIN_SNOW },

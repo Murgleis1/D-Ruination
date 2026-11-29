@@ -496,8 +496,9 @@ enum MoveEffects
 #define BATTLE_TERRAIN_ULTRA_SPACE      21
 #define BATTLE_TERRAIN_TOWN             22
 #define BATTLE_TERRAIN_DR_FOREST        23  //Hollow Hill: Fantasma's painted forest, red webbing (tools/art/battle_bg/hollow_forest.py)
+#define BATTLE_TERRAIN_DR_STUDY         24  //Umbra's lab: Fantasma's panelled room, warmed, plank floor (tools/art/battle_bg/umbra_study.py)
 
-#define BATTLE_TERRAIN_COUNT            24
+#define BATTLE_TERRAIN_COUNT            25
 
 #define B_WAIT_TIME_LONG        (B_WAIT_TIME_MULTIPLIER * 3)
 #define B_WAIT_TIME_MED         (B_WAIT_TIME_MULTIPLIER * 3)

@@ -1047,6 +1047,7 @@ static const u16 sNaturePowerMoves[BATTLE_TERRAIN_COUNT] =
     [BATTLE_TERRAIN_SPACE]            = MOVE_DRACO_METEOR,
     [BATTLE_TERRAIN_ULTRA_SPACE]      = MOVE_PSYSHOCK,
     [BATTLE_TERRAIN_DR_FOREST]        = MOVE_ENERGY_BALL,
+    [BATTLE_TERRAIN_DR_STUDY]         = MOVE_TRI_ATTACK,
 };
 
 #define _ 0
@@ -1112,6 +1113,7 @@ static const u8 sTerrainToType[BATTLE_TERRAIN_COUNT] =
     [BATTLE_TERRAIN_MOUNTAIN]         = (B_CAMOUFLAGE_TYPES >= GEN_5 ? TYPE_GROUND : TYPE_ROCK),
     [BATTLE_TERRAIN_PLAIN]            = (B_CAMOUFLAGE_TYPES >= GEN_4 ? TYPE_GROUND : TYPE_NORMAL),
     [BATTLE_TERRAIN_DR_FOREST]        = TYPE_GRASS,
+    [BATTLE_TERRAIN_DR_STUDY]         = TYPE_NORMAL,
 };
 
 static bool32 NoTargetPresent(u8 battler, u32 move)
