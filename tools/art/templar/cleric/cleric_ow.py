@@ -2,9 +2,10 @@
 [MonoMyth's blue-robed monk, overworld #60] is the ideal male Templar clergyman"). With the female Templar, the Templar
 warrior and the elder, the four Templar clergy are complete.
 The source sheet (mm_ow60_src.png, MonoMyth by its team, extracted with tools/monomyth/mm_overworld.py) is recoloured
-by palette role: the skin ramp takes the elder's pale skin; the robe takes the female Templar's dark blues; the brows
-and moustache (which shared the robe's pale lilac; the eyes are the black pixels under them) get their own slot in a
-brown that reads on pale skin.
+by palette role: the skin ramp takes the elder's pale skin; the robe takes the female Templar's dark blues; the face's
+grey brows and moustache (they shared the robe's pale lilac; the closed eyes are the black pixels under them) keep that
+lilac-grey in a slot of their own, so the face stays the original's (user 2026-11-29: a darker brown read as one
+cyclops eye).
 Usage: python3 tools/art/templar/cleric/cleric_ow.py [--write]   (mock: /tmp/cleric_mock.png)"""
 import os, sys
 from PIL import Image
@@ -14,7 +15,7 @@ OUT = os.path.join(HERE, '..', '..', '..', '..', 'codebase/graphics/object_event
 SKIN = {4: (240, 208, 184), 3: (224, 176, 144), 2: (192, 136, 112), 1: (112, 64, 64)}   # the elder's pale skin
 ROBE = {7: (70, 82, 160), 9: (46, 54, 116), 8: (29, 33, 73)}                            # the female Templar's blues
 EYES = 10                                                                                 # a new slot: brows and moustache
-EYE_COLOUR = (128, 92, 70)
+EYE_COLOUR = (176, 168, 200)
 
 def build():
     im = Image.open(SRC); P = im.getpalette()[:48]
