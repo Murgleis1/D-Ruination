@@ -103,8 +103,8 @@ For scale: Glaive's ace is 16, Kimaris's cap 18. Dale and Gram (also cap 18) are
 ## Open for the user
 1. ~~The roster and the lines~~: approved (final, above).
 2. ~~The male priest sprite~~: done (MonoMyth's blue-robed monk, pale, dark blue; `OBJ_EVENT_GFX_DR_TEMPLAR_CLERIC`).
-3. The specialty shop's stock.
-4. **The chapel Litwick (stage 3), two ideas to choose from or replace:** (a) **the candle that never burns down**: one votive candle among the chapel's stands has burned for weeks without shrinking; the player finds it by checking the stands, and the "candle" is a Litwick feeding on the mourners' grief; (b) **the midnight vigil**: the priest lets the player keep vigil; the candles go out one by one until a single violet flame is left, which flees round the chapel and must be cornered.
+3. ~~The specialty shop's stock~~: approved as proposed (Charcoal, Fairy Feather, Spell Tag, Cleanse Tag, Smoke Ball, Ice Heal, Escape Rope).
+4. **The chapel Litwick (stage 3): the user chose (b), the midnight vigil (2026-11-29),** "set up as some kind of quest sequence with some spooky candle lights going out and all that". The two ideas were: (a) **the candle that never burns down**: one votive candle among the chapel's stands has burned for weeks without shrinking; the player finds it by checking the stands, and the "candle" is a Litwick feeding on the mourners' grief; (b) **the midnight vigil**: the priest lets the player keep vigil; the candles go out one by one until a single violet flame is left, which flees round the chapel and must be cornered.
 5. Route 13's two trainers (the bible lists them as built but none are on the map) come with the next layer, after Mirroh.
 6. **Later layer, the Deliklaws quest (user 2026-11-29):** after the Wraith Badge, the woodsman in the snowy house asks
    for help with the creature on his roof and round the ice: **Deliklaws**, an undead **Ghost/Ice emergent deviation of
