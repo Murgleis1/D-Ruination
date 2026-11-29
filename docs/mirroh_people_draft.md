@@ -19,76 +19,78 @@ gate); the thin veil in Mirroh (the reflecting ice, the Langerins); the Sword Cu
 his two elder brothers; Crowley the Spiritomb and the Trial's needs (fire, light, Normal-types); Gideon Valic and Boran
 Surge; the Rainhawk's own song; the chapel's Litwick.
 
-## Lines v2 (user 2026-11-29: still too much "if X then Y", e.g. "To the dead, they say. Never to the living.")
-The shape to avoid is wider than conditionals: **no antithesis, no reversal, no twist or punchline last sentence, no
-mirrored pairs** ("X. Never Y.", "X, not Y", "came for X and stayed for Y", "the quiet isn't quiet", "I looked. It
-looked back.", "Four used to be two"). People say what they saw, what they know and what they want, plainly and
-specifically, in a medieval manner.
+## Lines, final (the user's own revision, 2026-11-29, with the agreed fixes; APPROVED)
+The user rewrote the v2 set; agreed fixes: the typos; the Langerin keeper's line (the bonfires are cold until the four
+necromancers are beaten); "visitors" for the herald; "chronicle" for Edric. Kept as written by choice: the woodsman's
+direct "If you can show me..." (it gates a post-Trial quest, below); "bureaucrats" in the gardener's jab (deliberate:
+see the Concordance note in bible 01). New names: **the Fiend's Gate** (the skull gate to the Necropolis) and **the Lake
+of Lament** (the frozen catacomb lake, Trial 1).
 
-### Mirroh Gate (outside the south gate)
+### Outside the south gate
 - **Scholar Edric** *(trainer; Scholar; Natu Lv 15, Elgyem Lv 16)*
-  - Before: Hollow Hill's barrows reach all the way to Mirroh's walls. I've spent the autumn copying the names off their stones for the Langerin archive. My Pokémon could do with the exercise. Have at you!
-  - Defeated: Well fought, Rainhawk.
-  - After: The Langerins keep a record of every soul buried in these hills, four hundred years of names. Lord Kimaris reads them aloud in the Necropolis on the longest night of winter. Half of Mirroh comes to listen.
+  - Before: They say the miasma of Hollow Hill's barrows reaches all the way to Mirroh's walls. I've spent the autumn measuring the vapours to submit for the Langerin Archives' next chronicle. My Pokémon could do with some exercise. Have at you!
+  - Defeated: Well fought, warrior.
+  - After: The Archives here represent centuries of knowledge. And the Langerins also keep the epitaphs of every soul buried in these hills. Lord Kimaris will read them aloud in the Necropolis on the eve of the solstice, and half of Mirroh comes to listen.
 
 ### The south gatehouse
-- **Guard:** State your business in Mirroh. ...The Rainhawk himself! Go on through, sir. Mind the ice on the steps up to the lower town.
-- **Guard:** We count every soul through this gate since the Marauders took to the hill roads. Three of them ran round our walls through the pines last night, headed north. The Royal Officers have been told.
+- **Guard:** State your business in Mirroh. ...well I'll be damned, you're that masked war hero everyone's talking about. Go on through, and thank you for your service. Mind the ice on the steps up to the lower town.
+- **Guard:** We are being more vigilant on gate duty this season since the Marauders took to the hill roads. There has also been talk of strange robed figures gathering at Mt. Mirroh. Watch yourself if you intend to make that climb.
 
 ### Lower Mirroh
-- **Old woman at the reflecting ice:** I come down to the ice every morning. Some days I see my boy's face in it, the one the sea took at Sevii. The Langerins say the veil between the living and the dead runs thin in Mirroh.
-- **Child skating:** Watch me spin! Mama won't let me skate on the ice by the graves. Can Rainhawks skate?
-- **Gardener:** Frost took every cabbage in the row overnight. My grandfather kept a garden here for fifty winters and never lost a crop this early. The old folk blame the mountain.
-- **Woodsman:** Nobody cuts timber on the north slope anymore. Strangers in grey robes have pitched camp among the pines and won't answer a greeting. My wife calls them cultists.
-- **Townsman:** You'll see violet and black hung from every window this month. The Langerins mourn their dead all winter, and the whole town keeps the mourning with them. Keep your voice low near the chapel.
+- **Old woman at the reflecting ice:** I come down to the ice every morning. Some days I see my boy's face in it... he perished in Kanto and his body was laid to rest here in town. The Langerins say the veil between the living and the dead runs thin in Mirroh. I believe it.
+- **Child skating:** Watch me spin! Mama won't let me skate on the ice by the graves. She's 'fraid something might reach out and grab me, she said. She worries too much!
+- **Gardener:** Frost took every cabbage in the row overnight. My grandfather kept a garden here for fifty winters and never lost a crop this early. The old folk blame the spirits of Hollow Hill and the young folk blame the bureaucrats who lead the Concordance, hah!
+- **Woodsman:** Nobody cuts timber on the north slope anymore. Strangers in grey robes have pitched camp among the pines and slink about the quarries in the dead of night. My wife calls them godless heretics.
+- **Townsman:** You'll see violet and black hung from every window this month. The Langerins mourn their dead all winter, and the whole town mourns with them. Keep your voice low near the chapel.
 
-### Upper Mirroh: the square and the sacred terrace
-- **Minstrel:** ♪ The Rainhawk stood on Sevii sand, his mask aflame, his blade in hand... ♪ Forty nights I've sung that one here in the square. It's the only song anyone asks for.
+### Upper Mirroh
+- **Minstrel:** ♪ The Rainhawk stood on Sevii sand, his hair aflame, his blade in hand... ♪ Forty nights I've recited that song here in the square. And now here you are. How are you enjoying your newfound fame?
+  - **Nomad** (portrait): I'd rather be obscure and happy, truth be told.
+  - **Minstrel:** There are far worse things than a legend's mantle, lad. You'll understand one day.
+  - **Nomad:** I hope not.
 - **Stallholder:** Furs from the Ashlands, candles from the chapel, salt up from Pelluca. Prices have doubled since the Marauders took the hill road. Not a cart has come up from the south in a week.
-- **Royal Officer:** By order of the Crown, report any Marauder seen within a day's ride of Mirroh. Officer Denth went down to Hollow Hill with young Valic two days ago. We've had no word from either of them.
-- **Gravedigger:** Three graves opened this month, and I never touched them. The earth was pushed up from underneath. I told Lord Kimaris, and he only nodded, as though he'd been expecting it.
+- **Royal Officer:** By order of the Crown, report any Marauder seen within a day's ride of Mirroh. Officer Denth went down to Hollow Hill with the Valic heir two days ago. We've had no word from either of them.
+- **Gravedigger:** Three graves opened this month, and I never touched them. The earth was pushed up from underneath. I told Lord Kimaris... yet he only nodded, as though he'd been expecting it.
 - **Child by the graveyard:** My sister says the chapel candles blow out by themselves at night. She thinks a ghost drinks the flames! I'm going to sneak in and catch it. *(seeds the Litwick)*
-- **Langerin herald:** House Langerin receives no petitioners while its lord keeps watch at the Necropolis. Challengers for the Trial should take the skull gate on the east side of the terrace.
+- **Langerin herald:** House Langerin receives no visitors while its lord keeps watch at the Necropolis. Challengers for the Trial should take the Fiend's Gate on the east side of the terrace.
 
 ### The north-west gatehouse
-- **Guard:** The road north forks a little way past this gate, one branch for Templar HQ and one for the mountain. Lord Kimaris has closed the mountain to any Trainer who hasn't earned his Wraith badge. The Templars will receive you at any hour.
-- **Guard:** A Templar patrol rides down this road every evening. Since the grey robes came to the slopes, they ride four to a patrol. I'd not walk that road alone after dark.
+- **Guard:** The road north forks a little way past this gate, one branch for Templar Citadel and one for Mt. Mirroh. Lord Kimaris has closed the mountain pass to any Trainer who hasn't earned his Wraith Badge. The Templars, however, are ready to receive visitors at their headquarters any time.
+- **Guard:** A Templar patrol rides down this road every evening. Even so, since the grey robes have intruded upon the mountains, I'd not walk that road alone after dark. You shouldn't either. Why risk your life over nothing?
 
 ### The Tavern
-- **Barkeep:** Mirroh's cold gets into the bones. Stock up before you head for the Necropolis. *(the mart)* ... Stay warm, Rainhawk.
-- **Healer, cook, sage and caretaker:** rewritten in the same plain voice at build time (placeholders today).
+- **Barkeep:** Mirroh's cold invades the flesh and chills the bones. Stock up before you head for the Necropolis. *(the mart)* ... Stay warm, Rainhawk.
 
 ### The chapel
-- **Priest** (the new clergyman): Peace be with you, Rainhawk. This chapel has sung Mirroh's dead to their rest for longer than the Necropolis has stood. For a fortnight now our candles have gone out on their own each night. I don't know what to make of it. *(Litwick hook)*
+- **Priest** (the clergyman): Peace be with you, Rainhawk. This chapel is a stronghold against the insidious malice that encroaches each night from Hollow Hill. Eerie happenings here are common. For instance, our candles have gone out on their own almost every night for weeks, and I don't know what to make of it. *(Litwick hook)*
 - **Templar sister:** Archbishop Ambrose sends two of us to Mirroh every winter to help Lord Kimaris with the dead. He holds Lord Kimaris in the highest regard of anyone in the empire. I'm grateful to be chosen.
-- **Mourner, kneeling:** Every winter the Langerins read out the names of the dead. My father's name comes near the end of the reading. I come here each day beforehand to sit with him a while.
+- **Mourner, kneeling:** Every winter the Langerins read out the names of the dead. My father's epitaph will be at the end of the reading this year. I come here each day beforehand to sit with him a while.
 
 ### House Langerin's hall
-- **Steward:** Lord Kimaris spends the dark months at the Necropolis and receives challengers beside the lake. His elder brothers, Dale and Gram, keep the way down to him. Townsfolk call them the lesser Langerins. Both are fine Trainers in their own right.
-- **Maid:** I polish the silver every week for a lord who hasn't dined at home since autumn. He sleeps at the Necropolis more nights than not. Somebody has to keep the house fit for him.
+- **Steward:** Lord Kimaris spends the winter months at the Necropolis and receives challengers in his private chamber across the frozen Lake of Lament beneath the Necropolis. His elder brothers, Dale and Gram, keep watch over the spectral firepits that bar the way. Townsfolk call them the lesser Langerins, but both are fine Trainers and most aspiring champions never even make it across the ice.
+- **Maid:** I clean this estate from top to bottom in spite of the fact that Lord Kimaris hasn't dined at home since autumn... we miss him during the winter months. He sleeps at the Necropolis more nights than not, I hear. Somebody has to keep the house fit for him when he eventually returns in early spring.
 
 ### The specialty shop
-- **Shopkeeper:** Charms against the restless dead, tags, and fire for the cold nights. All of it made here in Mirroh. Take a look.
-- **Proposed stock** (Trial 1 preparation: Kimaris's team wants Fire and Fairy): Charcoal, Fairy Feather, Spell Tag, Cleanse Tag, Smoke Ball, Ice Heal, Escape Rope.
+- **Shopkeeper:** Charms against the restless dead, tags, and fire for the cold nights. All of it crafted right here in Mirroh. Take a look!
 
 ### The three homes
-- **The cottage, a widow:** I leave a loaf at the skull gate every night for my Harald. He's lain in the Necropolis grounds these three years. The loaf is always gone by morning.
+- **The cottage, a widow:** I leave a loaf at the gate every night for my Harald. He's lain in the Necropolis grounds these three years. The loaf is always gone by morning.
 - **The snowy house, a woodsman's family**
-  - Father: We moved up from Pelluca for the timber trade three years back. This winter something has taken to walking on our roof at night. I've gone up with a lantern twice and found no tracks in the snow.
-  - Child: Papa says I mustn't look into the ice sheet after dark. I did once, and there was a lady in it. She had a crown on.
-- **The townhouse, an old soldier:** I served under Gideon Valic when the Vizier of War still led his men from the front. Sevii was after my time, but I heard what happened on that beach. By all accounts Boran Surge drove you lads hard there.
+  - Father: We moved up from Pelluca for the timber trade three years back. This winter something has taken to walking on our roof at night and around the ice outside. I've gone up with a lantern twice and found no tracks in the snow. I must protect my family from whatever it is. If you can show me that you have obtained a Wraith Badge, perhaps I will trust you and request your assistance. *(opens the Deliklaws quest after Trial 1, a later layer)*
+  - Child: Papa says I mustn't look out at the ice after dark. I did once, and there was a bird with white eyes staring at me from the snow. It had bloody claws and a mouth full of teeth.
+- **The townhouse, an old soldier:** I served under Gideon Valic during the Sinnoh campaign when the Vizier of War was at his most tenacious. Sevii was after my time, but I heard what happened at the northern beaches. By all accounts Boran Surge drove you lads hard there. A vile man, so they say... you are lucky to be alive.
 
 ### The Necropolis grounds
-- **Langerin keeper:** Beyond this door lies the Trial lake, where Lord Kimaris waits for any Trainer seeking the Wraith badge. The bonfires along the way are lit for the dead. Please don't warm your hands at them.
+- **Langerin keeper:** Beyond this door lies the Lake of Lament. Four bonfires stand cold on the ice below, and Lord Kimaris's chamber opens to the Trainer who lights them all.
 - **Pilgrim:** I walked here all the way from the capital to lay flowers for my grandmother. Every great family in the empire has someone buried in the Necropolis. The Langerins tend them all.
 - **Witch Morwen** *(trainer; Witch; Shuppet Lv 16, Misdreavus Lv 17)*
-  - Before: The spirits have been whispering all evening. Let's see what your Pokémon make of them.
-  - Defeated: Oh, well done.
-  - After: The old wives say Lord Kimaris's Spiritomb was bound from a hundred and eight lost souls. Fire and light drive spirits back. Bring plenty of both down to the lake.
-- **Templar Brother Anselm** *(trainer; Templar class, the new clergyman sprite; Meditite Lv 16, Spritzee Lv 17)*
+  - Before: My Ghosts have been whispering to me since you arrived in town. Let's see what your Pokémon make of them.
+  - Defeated: You are rather fearless. That's admirable.
+  - After: The old wives say Lord Kimaris's Spiritomb was bound from a hundred and eight lost souls. Fairy-types are your best answer to its sinister strengths, so it wouldn't hurt for you to have one before you descend into the catacombs.
+- **Templar Brother Anselm** *(trainer; Templar class, the clergyman sprite; Meditite Lv 16, Spritzee Lv 17)*
   - Before: Lord Kimaris has asked the Templars to test every challenger on the way down to his lake. Prepare yourself, Rainhawk.
   - Defeated: Arceus has judged you worthy.
-  - After: Ghostly attacks pass straight through a Normal-type Pokémon. Bring one down to the lake and give Lord Kimaris's spirits something they can't harm.
+  - After: Ghostly attacks pass straight through Normal-type Pokémon. The mundanity of their flesh rejects the forces of the supernatural. Bring one with you and you'll give Lord Kimaris's spirits a real struggle.
 
 ## Trainers in this layer
 | Trainer | Where | Team | Levels |
@@ -99,8 +101,12 @@ specifically, in a medieval manner.
 For scale: Glaive's ace is 16, Kimaris's cap 18. Dale and Gram (also cap 18) are Trial 1, stage 4.
 
 ## Open for the user
-1. The roster and every line above (v2).
+1. ~~The roster and the lines~~: approved (final, above).
 2. ~~The male priest sprite~~: done (MonoMyth's blue-robed monk, pale, dark blue; `OBJ_EVENT_GFX_DR_TEMPLAR_CLERIC`).
 3. The specialty shop's stock.
 4. **The chapel Litwick (stage 3), two ideas to choose from or replace:** (a) **the candle that never burns down**: one votive candle among the chapel's stands has burned for weeks without shrinking; the player finds it by checking the stands, and the "candle" is a Litwick feeding on the mourners' grief; (b) **the midnight vigil**: the priest lets the player keep vigil; the candles go out one by one until a single violet flame is left, which flees round the chapel and must be cornered.
 5. Route 13's two trainers (the bible lists them as built but none are on the map) come with the next layer, after Mirroh.
+6. **Later layer, the Deliklaws quest (user 2026-11-29):** after the Wraith Badge, the woodsman in the snowy house asks
+   for help with the creature on his roof and round the ice: **Deliklaws**, an undead **Ghost/Ice emergent deviation of
+   Delibird**, a unique catchable Pokémon. It comes from the game **AlteRed**, where it is called **Krampird**; the user
+   will provide the game for its assets when the time comes.

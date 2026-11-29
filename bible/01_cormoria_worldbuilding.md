@@ -561,6 +561,8 @@ The cults need *three* aligned conditions to incarnate a Treasure:
 
 ### The Nobility Concordance — The Empire's Legislative Senate `[LOCKED]`
 
+**Its character in our era (user 2026-11-29):** many of the Concordance's members are **lazy, entitled late-generation nobles**: incompetent, spoiled, petty and very rich, long out of touch with the citizenry. Commoners mock them as "the bureaucrats who lead the Concordance" (a Mirroh gardener, Chapter 1).
+
 The **Nobility Concordance** is the Cormorian Empire's senate-equivalent legislative body. It is the formal mechanism through which the noble houses *check and balance* the power of the Crown and the Viziers.
 
 **Composition:**

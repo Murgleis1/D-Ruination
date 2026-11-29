@@ -413,3 +413,5 @@ These items emerged from the v0.9.7 character-expansion and parallel-quest patch
 
 ---
 
+- `[PLANNED, user 2026-11-29]` **Deliklaws, a Chapter 1 post-Trial quest.** An undead **Ghost/Ice emergent deviation of Delibird**, a unique catchable Pokémon, originally **Krampird** from the game **AlteRed** (the user will provide the game for its assets). The quest opens after the Wraith Badge: the woodsman in Mirroh's snowy house asks the Rainhawk for help with the thing that walks his roof and the ice at night (his child has seen "a bird with white eyes... bloody claws and a mouth full of teeth"). Lines in `docs/mirroh_people_draft.md`. Design and assets: later.
+
