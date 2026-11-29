@@ -19,3 +19,13 @@ script MirrohGate_EventScript_ToHollowHill19 {
     setvar(VAR_TEMP_1, 1)
     warp(MAP_HOLLOW_HILL, 19, 1)
 }
+
+// ---- Mirroh people, stage 2 (tools/art/mirroh/people/build_people.py) ----
+// Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
+
+script DR_MP_Edric {
+    trainerbattle_single(TRAINER_DR_MIRROH_SCHOLAR_EDRIC, format("They say the miasma of Hollow Hill's barrows reaches all the way to Mirroh's walls. I've spent the autumn measuring the vapours to submit for the Langerin Archives' next chronicle. My Pokémon could do with some exercise. Have at you!"), format("Well fought, warrior."))
+    msgbox(format("The Archives here represent centuries of knowledge. And the Langerins also keep the epitaphs of every soul buried in these hills. Lord Kimaris will read them aloud in the Necropolis on the eve of the solstice, and half of Mirroh comes to listen."), MSGBOX_AUTOCLOSE)
+    end
+}
+// ---- end of Mirroh people ----

@@ -1,1 +1,10 @@
 mapscripts MirrohCottage_MapScripts {}
+
+// ---- Mirroh people, stage 2 (tools/art/mirroh/people/build_people.py) ----
+// Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
+
+script DR_MP_Widow {
+    msgbox(format("I leave a loaf at the gate every night for my Harald. He's lain in the Necropolis grounds these three years. The loaf is always gone by morning."), MSGBOX_NPC)
+    end
+}
+// ---- end of Mirroh people ----

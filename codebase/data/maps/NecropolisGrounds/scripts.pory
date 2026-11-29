@@ -1,1 +1,27 @@
 mapscripts NecropolisGrounds_MapScripts {}
+
+// ---- Mirroh people, stage 2 (tools/art/mirroh/people/build_people.py) ----
+// Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
+
+script DR_MP_Keeper {
+    msgbox(format("Beyond this door lies the Lake of Lament. Four bonfires stand cold on the ice below, and Lord Kimaris's chamber opens to the Trainer who lights them all."), MSGBOX_NPC)
+    end
+}
+
+script DR_MP_Pilgrim {
+    msgbox(format("I walked here all the way from the capital to lay flowers for my grandmother. Every great family in the empire has someone buried in the Necropolis. The Langerins tend them all."), MSGBOX_NPC)
+    end
+}
+
+script DR_MP_Morwen {
+    trainerbattle_single(TRAINER_DR_NECRO_WITCH_MORWEN, format("My Ghosts have been whispering to me since you arrived in town. Let's see what your Pokémon make of them."), format("You are rather fearless. That's admirable."))
+    msgbox(format("The old wives say Lord Kimaris's Spiritomb was bound from a hundred and eight lost souls. Fairy-types are your best answer to its sinister strengths, so it wouldn't hurt for you to have one before you descend into the catacombs."), MSGBOX_AUTOCLOSE)
+    end
+}
+
+script DR_MP_Anselm {
+    trainerbattle_single(TRAINER_DR_NECRO_TEMPLAR_ANSELM, format("Lord Kimaris has asked the Templars to test every challenger on the way down to his lake. Prepare yourself, Rainhawk."), format("Arceus has judged you worthy."))
+    msgbox(format("Ghostly attacks pass straight through Normal-type Pokémon. The mundanity of their flesh rejects the forces of the supernatural. Bring one with you and you'll give Lord Kimaris's spirits a real struggle."), MSGBOX_AUTOCLOSE)
+    end
+}
+// ---- end of Mirroh people ----

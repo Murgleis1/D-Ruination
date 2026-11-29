@@ -1,1 +1,50 @@
 mapscripts MirrohUpper_MapScripts {}
+
+// ---- Mirroh people, stage 2 (tools/art/mirroh/people/build_people.py) ----
+// Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
+
+script DR_MP_Minstrel {
+    lock
+    faceplayer
+    msgbox(format("{EMOJI_NOTE} The Rainhawk stood on Sevii sand, his hair aflame, his blade in hand... {EMOJI_NOTE}\pForty nights I've recited that song here in the square. And now here you are. How are you enjoying your newfound fame?"))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("I'd rather be obscure and happy, truth be told."))
+    hideportrait
+    speakername(NULL)
+    msgbox(format("There are far worse things than a legend's mantle, lad. You'll understand one day."))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("I hope not."))
+    hideportrait
+    speakername(NULL)
+    closemessage
+    release
+    end
+}
+
+script DR_MP_Stallholder {
+    msgbox(format("Furs from the Ashlands, candles from the chapel, salt up from Pelluca. Prices have doubled since the Marauders took the hill road. Not a cart has come up from the south in a week."), MSGBOX_NPC)
+    end
+}
+
+script DR_MP_RoyalOfficer {
+    msgbox(format("By order of the Crown, report any Marauder seen within a day's ride of Mirroh. Officer Denth went down to Hollow Hill with the Valic heir two days ago. We've had no word from either of them."), MSGBOX_NPC)
+    end
+}
+
+script DR_MP_Gravedigger {
+    msgbox(format("Three graves opened this month, and I never touched them. The earth was pushed up from underneath. I told Lord Kimaris... yet he only nodded, as though he'd been expecting it."), MSGBOX_NPC)
+    end
+}
+
+script DR_MP_GraveChild {
+    msgbox(format("My sister says the chapel candles blow out by themselves at night. She thinks a ghost drinks the flames! I'm going to sneak in and catch it."), MSGBOX_NPC)
+    end
+}
+
+script DR_MP_Herald {
+    msgbox(format("House Langerin receives no visitors while its lord keeps watch at the Necropolis. Challengers for the Trial should take the Fiend's Gate on the east side of the terrace."), MSGBOX_NPC)
+    end
+}
+// ---- end of Mirroh people ----

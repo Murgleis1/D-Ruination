@@ -6,3 +6,17 @@ script MirrohGatehouse_EventScript_Guard {
     msgbox("Mirroh's gate. Keep to the road, traveller.")
     release
 }
+
+// ---- Mirroh people, stage 2 (tools/art/mirroh/people/build_people.py) ----
+// Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
+
+script DR_MP_SouthGuard1 {
+    msgbox(format("State your business in Mirroh. ...well I'll be damned, you're that masked war hero everyone's talking about. Go on through, and thank you for your service. Mind the ice on the steps up to the lower town."), MSGBOX_NPC)
+    end
+}
+
+script DR_MP_SouthGuard2 {
+    msgbox(format("We are being more vigilant on gate duty this season since the Marauders took to the hill roads. There has also been talk of strange robed figures gathering at Mt. Mirroh. Watch yourself if you intend to make that climb."), MSGBOX_NPC)
+    end
+}
+// ---- end of Mirroh people ----

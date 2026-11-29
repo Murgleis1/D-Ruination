@@ -24339,3 +24339,134 @@ F_TRAINER_FEMALE |
             },
         },
     },
+#line 11579
+    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_SCHOLAR_EDRIC] =
+    {
+#line 11580
+        .trainerName = _("Edric"),
+#line 11581
+        .trainerClass = TRAINER_CLASS_SCHOLAR,
+#line 11582
+        .trainerPic = TRAINER_PIC_DR_ADVENTURER,
+        .encounterMusic_gender =
+#line 11584
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 11585
+        .doubleBattle = FALSE,
+#line 11586
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11588
+            .species = SPECIES_NATU,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11590
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11589
+            .lvl = 15,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11592
+            .species = SPECIES_ELGYEM,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11594
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11593
+            .lvl = 16,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 11597
+    [DIFFICULTY_NORMAL][TRAINER_DR_NECRO_WITCH_MORWEN] =
+    {
+#line 11598
+        .trainerName = _("Morwen"),
+#line 11599
+        .trainerClass = TRAINER_CLASS_WITCH,
+#line 11600
+        .trainerPic = TRAINER_PIC_DR_WITCH,
+        .encounterMusic_gender =
+#line 11601
+F_TRAINER_FEMALE | 
+#line 11602
+            TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
+#line 11603
+        .doubleBattle = FALSE,
+#line 11604
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11606
+            .species = SPECIES_SHUPPET,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11608
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11607
+            .lvl = 16,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11610
+            .species = SPECIES_MISDREAVUS,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11612
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11611
+            .lvl = 17,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 11615
+    [DIFFICULTY_NORMAL][TRAINER_DR_NECRO_TEMPLAR_ANSELM] =
+    {
+#line 11616
+        .trainerName = _("Anselm"),
+#line 11617
+        .trainerClass = TRAINER_CLASS_TEMPLAR,
+#line 11618
+        .trainerPic = TRAINER_PIC_DR_TEMPLAR_PRIEST,
+        .encounterMusic_gender =
+#line 11620
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 11621
+        .doubleBattle = FALSE,
+#line 11622
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11624
+            .species = SPECIES_MEDITITE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11626
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11625
+            .lvl = 16,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11628
+            .species = SPECIES_SPRITZEE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11630
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11629
+            .lvl = 17,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },

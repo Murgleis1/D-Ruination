@@ -1,1 +1,20 @@
 mapscripts MirrohChapel_MapScripts {}
+
+// ---- Mirroh people, stage 2 (tools/art/mirroh/people/build_people.py) ----
+// Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
+
+script DR_MP_Priest {
+    msgbox(format("Peace be with you, Rainhawk. This chapel is a stronghold against the insidious malice that encroaches each night from Hollow Hill. Eerie happenings here are common. For instance, our candles have gone out on their own almost every night for weeks, and I don't know what to make of it."), MSGBOX_NPC)
+    end
+}
+
+script DR_MP_TemplarSister {
+    msgbox(format("Archbishop Ambrose sends two of us to Mirroh every winter to help Lord Kimaris with the dead. He holds Lord Kimaris in the highest regard of anyone in the empire. I'm grateful to be chosen."), MSGBOX_NPC)
+    end
+}
+
+script DR_MP_Mourner {
+    msgbox(format("Every winter the Langerins read out the names of the dead. My father's epitaph will be at the end of the reading this year. I come here each day beforehand to sit with him a while."), MSGBOX_NPC)
+    end
+}
+// ---- end of Mirroh people ----

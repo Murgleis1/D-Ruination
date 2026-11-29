@@ -11575,3 +11575,57 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Bite
 - Ember
 - Leer
+
+=== TRAINER_DR_MIRROH_SCHOLAR_EDRIC ===
+Name: Edric
+Class: Scholar
+Pic: DR Adventurer
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Natu
+Level: 15
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Elgyem
+Level: 16
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+
+=== TRAINER_DR_NECRO_WITCH_MORWEN ===
+Name: Morwen
+Class: Witch
+Pic: DR Witch
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+Shuppet
+Level: 16
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Misdreavus
+Level: 17
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+
+=== TRAINER_DR_NECRO_TEMPLAR_ANSELM ===
+Name: Anselm
+Class: Templar
+Pic: DR Templar Priest
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Meditite
+Level: 16
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Spritzee
+Level: 17
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+

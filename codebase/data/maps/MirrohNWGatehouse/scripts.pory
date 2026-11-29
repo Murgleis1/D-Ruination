@@ -11,3 +11,17 @@ script MirrohNWGatehouse_EventScript_RoadClosed {
 movement MirrohNWGatehouse_Movement_StepBack {
     walk_down
 }
+
+// ---- Mirroh people, stage 2 (tools/art/mirroh/people/build_people.py) ----
+// Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
+
+script DR_MP_NWGuard1 {
+    msgbox(format("The road north forks a little way past this gate, one branch for Templar Citadel and one for Mt. Mirroh. Lord Kimaris has closed the mountain pass to any Trainer who hasn't earned his Wraith Badge. The Templars, however, are ready to receive visitors at their headquarters any time."), MSGBOX_NPC)
+    end
+}
+
+script DR_MP_NWGuard2 {
+    msgbox(format("A Templar patrol rides down this road every evening. Even so, since the grey robes have intruded upon the mountains, I'd not walk that road alone after dark. You shouldn't either. Why risk your life over nothing?"), MSGBOX_NPC)
+    end
+}
+// ---- end of Mirroh people ----

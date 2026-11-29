@@ -338,12 +338,15 @@
 #define TRAINER_DR_HH_BANDIT_DOVER          239 // the double with Bend
 #define TRAINER_DR_HH_MARAUDER_RIP          240 // straight after the double, no break; shiny Pancham
 #define TRAINER_DR_HH_GLAIVE_1              241 // Glaive G1 at Hollow Hill's north exit (Beat 6b): Turtonator, shiny Bagon Blackthorn
+#define TRAINER_DR_MIRROH_SCHOLAR_EDRIC     242 // outside Mirroh's south gate (stage 2, 2026-11-29); picture: the Adventurer's, a stand-in
+#define TRAINER_DR_NECRO_WITCH_MORWEN       243 // the Necropolis grounds, the west way
+#define TRAINER_DR_NECRO_TEMPLAR_ANSELM     244 // the Necropolis grounds, the east way; picture: the elder's, a stand-in
 
 // NOTE: each Trainer uses a flag to mark it defeated; MAX_TRAINERS_COUNT sets how many flags are reserved (raised to 1024, 2026-11-27)
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT                      242
+#define TRAINERS_COUNT                      245
 #define MAX_TRAINERS_COUNT                  1024 // Dreamstone Ruination (user 2026-11-27): raised from 864; old saves need not load
 #define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)
 

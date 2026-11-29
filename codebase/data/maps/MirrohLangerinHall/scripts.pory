@@ -1,1 +1,15 @@
 mapscripts MirrohLangerinHall_MapScripts {}
+
+// ---- Mirroh people, stage 2 (tools/art/mirroh/people/build_people.py) ----
+// Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
+
+script DR_MP_Steward {
+    msgbox(format("Lord Kimaris spends the winter months at the Necropolis and receives challengers in his private chamber across the frozen Lake of Lament beneath the Necropolis. His elder brothers, Dale and Gram, keep watch over the spectral firepits that bar the way.\pTownsfolk call them the lesser Langerins, but both are fine Trainers and most aspiring champions never even make it across the ice."), MSGBOX_NPC)
+    end
+}
+
+script DR_MP_Maid {
+    msgbox(format("I clean this estate from top to bottom in spite of the fact that Lord Kimaris hasn't dined at home since autumn... we miss him during the winter months. He sleeps at the Necropolis more nights than not, I hear. Somebody has to keep the house fit for him when he eventually returns in early spring."), MSGBOX_NPC)
+    end
+}
+// ---- end of Mirroh people ----

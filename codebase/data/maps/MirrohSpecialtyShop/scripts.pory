@@ -1,1 +1,26 @@
 mapscripts MirrohSpecialtyShop_MapScripts {}
+
+// ---- Mirroh people, stage 2 (tools/art/mirroh/people/build_people.py) ----
+// Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
+
+script DR_MP_Shopkeeper {
+    lock
+    faceplayer
+    message(format("Charms against the restless dead, tags, and fire for the cold nights. All of it crafted right here in Mirroh. Take a look!"))
+    waitmessage
+    pokemart(DR_MP_ShopStock)
+    msgbox(format("Mind the cold out there."))
+    release
+    end
+}
+
+mart DR_MP_ShopStock {
+    ITEM_CHARCOAL
+    ITEM_FAIRY_FEATHER
+    ITEM_SPELL_TAG
+    ITEM_CLEANSE_TAG
+    ITEM_SMOKE_BALL
+    ITEM_ICE_HEAL
+    ITEM_ESCAPE_ROPE
+}
+// ---- end of Mirroh people ----
