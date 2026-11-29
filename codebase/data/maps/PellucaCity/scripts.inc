@@ -4109,7 +4109,7 @@ DR_PellucaCity_Arrival_Text_5:
 
 DR_PellucaCity_Arrival_Text_6:
 # 1460 "data/maps/PellucaCity/scripts.pory"
-	.string "“Nomad”$"
+	.string "Nomad$"
 
 DR_PellucaCity_Arrival_Text_7:
 # 1461 "data/maps/PellucaCity/scripts.pory"

@@ -613,7 +613,7 @@ PellucaHarbour_Arrival_Text_5:
 
 PellucaHarbour_Arrival_Text_6:
 # 40 "data/maps/PellucaHarbour/scripts.pory"
-	.string "“Nomad”$"
+	.string "Nomad$"
 
 PellucaHarbour_Arrival_Text_7:
 # 41 "data/maps/PellucaHarbour/scripts.pory"

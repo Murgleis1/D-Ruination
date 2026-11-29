@@ -500,7 +500,7 @@ DR_HH_Glaive_5:
 # 297 "data/maps/HollowHill/scripts.pory"
 	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
 # 298 "data/maps/HollowHill/scripts.pory"
-	speakername DR_HH_Glaive_Text_2
+	special DrSetPrinceNameplate
 # 299 "data/maps/HollowHill/scripts.pory"
 	msgbox DR_HH_Glaive_Text_18
 # 300 "data/maps/HollowHill/scripts.pory"
@@ -874,7 +874,7 @@ DR_HH_Glaive_Text_1:
 
 DR_HH_Glaive_Text_2:
 # 240 "data/maps/HollowHill/scripts.pory"
-	.string "“Nomad”$"
+	.string "Nomad$"
 
 DR_HH_Glaive_Text_3:
 # 241 "data/maps/HollowHill/scripts.pory"

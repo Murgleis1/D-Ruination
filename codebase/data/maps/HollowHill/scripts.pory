@@ -207,7 +207,7 @@ script DR_HH_Stash {
 // corridor (x 16-19) leads to the exit at row 0 (the fade to Mirroh Gate); stepping onto row 6 sets it off (row 0 then lies
 // just off the top of the screen, so he walks into view). Glaive comes in through the exit in the player's column and stops face to face; at his call Blackthorn (the black-and-crimson
 // shiny Bagon) comes out beside him and cries. He is the rival: the rival encounter theme here, the rival battle theme.
-// Osrid speaks as "Nomad" (his nameplate in every scene so far); Glaive is "Soldier" until he gives his name.
+// Osrid speaks as Nomad in public and under his own name alone (bible 20); Glaive is "Soldier" until he gives his name.
 
 const LOCALID_HH_GLAIVE = 18
 const LOCALID_HH_BLACKTHORN = 19
@@ -237,7 +237,7 @@ script DR_HH_Glaive {
     speakername("Soldier")
     msgbox(format("Halt, stranger. Three Marauders just went past me up the mountain road, white as death itself... and now I see why.\pThe famous masked war-hero of Sevii beach, as I live and breathe. Every tavern from here to the capital has a song about you."))
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
-    speakername("“Nomad”")
+    speakername("Nomad")
     msgbox(format("I'd wager none of them are listenable. Why are you blocking the road?"))
     showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_POSITIVE)
     speakername("Soldier")
@@ -245,14 +245,14 @@ script DR_HH_Glaive {
     showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_POSITIVE)
     msgbox(format("My name is Glaive Valic, son of Gideon, the late Vizier of War. As is customary for those of us who graduated from Northpoint, I must have your name before I destroy you in battle. Indulge me."))
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
-    speakername("“Nomad”")
+    speakername("Nomad")
     msgbox(format("... Nomad. Nomad Alban."))
     showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEGATIVE)
     msgbox(format("Nomad... a bastard of that ailing house, and yet somehow a Rainhawk at the age of twenty. Discharged over injuries that prove you shed good blood for this empire... yet now you hide it all behind a mummer's mask."))
     showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEGATIVE)
     msgbox(format("My father and the men who served him wore their scars like medals. What are you ashamed of, Alban?"))
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
-    speakername("“Nomad”")
+    speakername("Nomad")
     msgbox(format("...Some faces are best left hidden, Valicsson. Trust me on that one.\pNow call out whatever's been growling in that passage behind you. You are a Trainer, yes?"))
     showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_POSITIVE)
     msgbox(format("Sharp ears. At least your wounds have not dulled your senses. Blackthorn, come!"))
@@ -269,7 +269,7 @@ script DR_HH_Glaive {
     showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEUTRAL)
     msgbox(format("Blackthorn is the only one of his kind that I know of. We met in the wastelands after I was forced to attend the funeral of the Prince... my best friend.\pHe was wild, half-starved, and angrier than I was. But neither of us has ever lost a fight, and we never will."))
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
-    speakername("“Nomad”")
+    speakername("Nomad")
     msgbox(format("..."))
     showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_POSITIVE)
     if (var(VAR_UNUSED_0x4083) == 1) {         // Frigibax
@@ -295,7 +295,7 @@ script DR_HH_Glaive {
     fadedefaultbgm
     delay(30)
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
-    speakername("“Nomad”")
+    special(DrSetPrinceNameplate)              // alone: his own name, as in every private scene (bible 20)
     msgbox(format("...He still stomps off when he loses. How nostalgic.\pIn ten years he's tamed two powerful dragons in a land that has hardly any of them... I'm a little envious. I hope to fight you again soon, old friend."))
     hideportrait
     closemessage

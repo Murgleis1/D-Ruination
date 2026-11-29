@@ -37,7 +37,7 @@ script PellucaHarbour_Arrival {
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
     msgbox(format("And the burns? Are they healing?"))
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
-    speakername("“Nomad”")
+    speakername("Nomad")
     msgbox(format("Slowly. The mask helps."))
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
     msgbox(format("Good. Walk with me. We will talk somewhere quieter."))
