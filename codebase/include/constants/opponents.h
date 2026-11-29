@@ -337,12 +337,13 @@
 #define TRAINER_DR_HH_GOON_BEND             238 // the Marauders' gauntlet, Hollow Hill's far side: the double with Dover
 #define TRAINER_DR_HH_BANDIT_DOVER          239 // the double with Bend
 #define TRAINER_DR_HH_MARAUDER_RIP          240 // straight after the double, no break; shiny Pancham
+#define TRAINER_DR_HH_GLAIVE_1              241 // Glaive G1 at Hollow Hill's north exit (Beat 6b): Turtonator, shiny Bagon Blackthorn
 
 // NOTE: each Trainer uses a flag to mark it defeated; MAX_TRAINERS_COUNT sets how many flags are reserved (raised to 1024, 2026-11-27)
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT                      241
+#define TRAINERS_COUNT                      242
 #define MAX_TRAINERS_COUNT                  1024 // Dreamstone Ruination (user 2026-11-27): raised from 864; old saves need not load
 #define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)
 

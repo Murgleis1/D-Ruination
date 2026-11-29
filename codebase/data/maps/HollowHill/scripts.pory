@@ -80,6 +80,10 @@ script DR_HH_MarauderFlags {
     if (!flag(FLAG_DR_RUFFLET_RESCUED)) {
         setflag(FLAG_DR_HIDE_HH_STASH) // appears only when Rip drops it
     }
+    setflag(FLAG_DR_HIDE_HH_GLAIVE)
+    if (flag(FLAG_DR_RUFFLET_RESCUED) && !defeated(TRAINER_DR_HH_GLAIVE_1)) {
+        setvar(VAR_TEMP_3, 1)          // arms Glaive's row in the north corridor
+    }
 }
 
 script DR_HH_Gauntlet {
@@ -195,5 +199,106 @@ script DR_HH_RuffletFanfare {
 
 script DR_HH_Stash {
     finditem(ITEM_NUGGET)
+    end
+}
+
+// ============ Beat 6b: Glaive at the north exit (G1, 2026-11-28) ============
+// Lines: docs/route11_hollowhill_draft.md, Glaive G1 (the user's own revision, approved 2026-11-28). The north
+// corridor (x 16-19) leads to the exit at row 0 (the fade to Mirroh Gate); stepping onto row 5 sets it off. Glaive comes
+// in through the exit in the player's column and stops face to face; at his call Blackthorn (the black-and-crimson
+// shiny Bagon) comes out beside him and cries. He is the rival: the rival encounter theme here, the rival battle theme.
+// Osrid speaks as "Nomad" (his nameplate in every scene so far); Glaive is "Soldier" until he gives his name.
+
+const LOCALID_HH_GLAIVE = 18
+const LOCALID_HH_BLACKTHORN = 19
+
+script DR_HH_Glaive {
+    lockall
+    setvar(VAR_TEMP_3, 0)
+    getplayerxy(VAR_0x8004, VAR_0x8005)
+    // Glaive in the player's column, Blackthorn in the next one (west of him at the corridor's east wall)
+    setobjectxyperm(LOCALID_HH_GLAIVE, VAR_0x8004, 0)
+    copyvar(VAR_0x8006, VAR_0x8004)
+    if (var(VAR_0x8004) == 19) {
+        subvar(VAR_0x8006, 1)
+    } else {
+        addvar(VAR_0x8006, 1)
+    }
+    setobjectxyperm(LOCALID_HH_BLACKTHORN, VAR_0x8006, 0)
+    clearflag(FLAG_DR_HIDE_HH_GLAIVE)
+    addobject(LOCALID_HH_GLAIVE)
+    playbgm(MUS_ENCOUNTER_BRENDAN, FALSE)
+    applymovement(LOCALID_HH_GLAIVE, moves(walk_down * 4))
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
+    waitmovement(LOCALID_HH_GLAIVE)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(emote_exclamation_mark))
+    waitmovement(0)
+    showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Soldier")
+    msgbox(format("Halt, stranger. Three Marauders just went past me up the mountain road, white as death itself... and now I see why.\pThe famous masked war-hero of Sevii beach, as I live and breathe. Every tavern from here to the capital has a song about you."))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("“Nomad”")
+    msgbox(format("I'd wager none of them are listenable. Why are you blocking the road?"))
+    showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_POSITIVE)
+    speakername("Soldier")
+    msgbox(format("The road can wait, Rainhawk. I've walked Officer Denth through every barrow in these woods, praying for a real fight. And now it appears I've got one."))
+    showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_POSITIVE)
+    msgbox(format("My name is Glaive Valic, son of Gideon, the late Vizier of War. As is customary for those of us who graduated from Northpoint, I must have your name before I destroy you in battle. Indulge me."))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("“Nomad”")
+    msgbox(format("... Nomad. Nomad Alban."))
+    showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEGATIVE)
+    msgbox(format("Nomad... a bastard of that ailing house, and yet somehow a Rainhawk at the age of twenty. Discharged over injuries that prove you shed good blood for this empire... yet now you hide it all behind a mummer's mask."))
+    showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEGATIVE)
+    msgbox(format("My father and the men who served him wore their scars like medals. What are you ashamed of, Alban?"))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("“Nomad”")
+    msgbox(format("...Some faces are best left hidden, Valicsson. Trust me on that one.\pNow call out whatever's been growling in that passage behind you. You are a Trainer, yes?"))
+    showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_POSITIVE)
+    msgbox(format("Sharp ears. At least your wounds have not dulled your senses. Blackthorn, come!"))
+    hideportrait
+    closemessage
+    // Blackthorn comes out of the exit to stand beside him, and cries
+    addobject(LOCALID_HH_BLACKTHORN)
+    applymovement(LOCALID_HH_BLACKTHORN, moves(walk_down * 4))
+    waitmovement(0)
+    playmoncry(SPECIES_BAGON, CRY_MODE_ENCOUNTER)
+    applymovement(LOCALID_HH_BLACKTHORN, moves(emote_exclamation_mark))
+    waitmovement(0)
+    waitmoncry
+    showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEUTRAL)
+    msgbox(format("Blackthorn is the only one of his kind that I know of. We met in the wastelands after I was forced to attend the funeral of the Prince... my best friend.\pHe was wild, half-starved, and angrier than I was. But neither of us has ever lost a fight, and we never will."))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("“Nomad”")
+    msgbox(format("..."))
+    showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_POSITIVE)
+    if (var(VAR_UNUSED_0x4083) == 1) {         // Frigibax
+        msgbox(format("Is that... a Frigibax? By the stars... What an auspicious battle this will be, worthy of a new legend.\pRaise it well, Rainhawk... dragons only serve the strongest. Now let us clash, drake to drake!"))
+    } elif (var(VAR_UNUSED_0x4083) == 3) {     // Tinkatink
+        showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEGATIVE)
+        msgbox(format("Blackthorn knows that smell. That hammer's kin have hunted dragons in the deep desert since before the empire had a name.\pDo not fear it, Blackthorn... shatter your natural enemy!"))
+    } else {                                    // Teddiursa
+        msgbox(format("What a curious looking Teddiursa you have there. We will have to see how it holds up against true power. Crush it, Blackthorn!"))
+    }
+    hideportrait
+    closemessage
+    trainerbattle_no_intro(TRAINER_DR_HH_GLAIVE_1, format("Blackthorn? Get up. Get up!"))
+    showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEGATIVE)
+    msgbox(format("The power you hold... you are worthy of being called a true adversary. Upon my father's grave, I swear that this will be the only loss I shall ever suffer.\pYou will not prevail in our next skirmish, Nomad... of that, you can be certain. Blackthorn, return!"))
+    hideportrait
+    closemessage
+    removeobject(LOCALID_HH_BLACKTHORN)        // called back to its ball
+    delay(16)
+    applymovement(LOCALID_HH_GLAIVE, moves(face_up walk_up * 4))
+    waitmovement(0)
+    removeobject(LOCALID_HH_GLAIVE)
+    fadedefaultbgm
+    delay(30)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("“Nomad”")
+    msgbox(format("...He still stomps off when he loses. How nostalgic.\pIn ten years he's tamed two powerful dragons in a land that has hardly any of them... I'm a little envious. I hope to fight you again soon, old friend."))
+    hideportrait
+    closemessage
+    releaseall
     end
 }

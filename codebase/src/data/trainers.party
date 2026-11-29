@@ -11547,3 +11547,31 @@ Pancham
 Level: 15
 Shiny: Yes
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_HH_GLAIVE_1 ===
+Name: Glaive
+Class: Glaive
+Pic: Glaive
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer / Ace Pokemon
+
+Turtonator
+Level: 15
+Ability: Dragons Maw
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Incinerate
+- Dragon Breath
+- Smog
+- Protect
+
+Blackthorn (Bagon) @ Oran Berry
+Level: 16
+Shiny: Yes
+Ability: Rock Head
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Dragon Breath
+- Bite
+- Ember
+- Leer

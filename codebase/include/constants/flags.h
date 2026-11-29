@@ -1801,6 +1801,7 @@
 #define FLAG_DR_HIDE_HH_STASH                       (DR_FLAGS_START + 0x22)   // the Marauders' dropped Nugget; also its picked-up flag
 #define FLAG_DR_HIDE_HQ_LOULAN                      (DR_FLAGS_START + 0x23)   // Loulan in the Citadel courtyard (on-transition)
 #define FLAG_DR_LOULAN_REWARD_GIVEN                 (DR_FLAGS_START + 0x24)   // Metronome or Quick Claw
+#define FLAG_DR_HIDE_HH_GLAIVE                      (DR_FLAGS_START + 0x25)   // Glaive and Blackthorn at Hollow Hill's north exit (Beat 6b)
 #define DR_FLAGS_END                                (DR_FLAGS_START + 0x1FF)
 
 #define FLAGS_COUNT (DR_FLAGS_END + 1)

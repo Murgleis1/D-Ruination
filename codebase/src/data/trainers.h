@@ -24272,3 +24272,70 @@ F_TRAINER_FEMALE |
             },
         },
     },
+#line 11551
+    [DIFFICULTY_NORMAL][TRAINER_DR_HH_GLAIVE_1] =
+    {
+#line 11552
+        .trainerName = _("Glaive"),
+#line 11553
+        .trainerClass = TRAINER_CLASS_GLAIVE,
+#line 11554
+        .trainerPic = TRAINER_PIC_GLAIVE,
+        .encounterMusic_gender =
+#line 11556
+            TRAINER_ENCOUNTER_MUSIC_INTENSE,
+#line 11557
+        .doubleBattle = FALSE,
+#line 11558
+        .aiFlags = AI_FLAG_BASIC_TRAINER | AI_FLAG_ACE_POKEMON,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11560
+            .species = SPECIES_TURTONATOR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11563
+            .iv = TRAINER_PARTY_IVS(20, 20, 20, 20, 20, 20),
+#line 11562
+            .ability = ABILITY_DRAGONS_MAW,
+#line 11561
+            .lvl = 15,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 11564
+                MOVE_INCINERATE,
+                MOVE_DRAGON_BREATH,
+                MOVE_SMOG,
+                MOVE_PROTECT,
+            },
+            },
+            {
+#line 11569
+            .nickname = COMPOUND_STRING("Blackthorn"),
+#line 11569
+            .species = SPECIES_BAGON,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11569
+            .heldItem = ITEM_ORAN_BERRY,
+#line 11573
+            .iv = TRAINER_PARTY_IVS(20, 20, 20, 20, 20, 20),
+#line 11572
+            .ability = ABILITY_ROCK_HEAD,
+#line 11570
+            .lvl = 16,
+            .nature = NATURE_HARDY,
+#line 11571
+            .isShiny = TRUE,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 11574
+                MOVE_DRAGON_BREATH,
+                MOVE_BITE,
+                MOVE_EMBER,
+                MOVE_LEER,
+            },
+            },
+        },
+    },

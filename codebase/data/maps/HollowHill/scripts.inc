@@ -86,7 +86,12 @@ DR_HH_MarauderFlags::
 	goto_if_set FLAG_DR_R11_THEFT_SEEN, DR_HH_MarauderFlags_3
 DR_HH_MarauderFlags_1:
 # 80 "data/maps/HollowHill/scripts.pory"
-	goto_if_unset FLAG_DR_RUFFLET_RESCUED, DR_HH_MarauderFlags_6
+	goto_if_unset FLAG_DR_RUFFLET_RESCUED, DR_HH_MarauderFlags_7
+DR_HH_MarauderFlags_6:
+# 83 "data/maps/HollowHill/scripts.pory"
+	setflag FLAG_DR_HIDE_HH_GLAIVE
+# 84 "data/maps/HollowHill/scripts.pory"
+	goto_if_set FLAG_DR_RUFFLET_RESCUED, DR_HH_MarauderFlags_10
 	return
 
 DR_HH_MarauderFlags_2:
@@ -101,382 +106,611 @@ DR_HH_MarauderFlags_3:
 	goto_if_unset FLAG_DR_RUFFLET_RESCUED, DR_HH_MarauderFlags_2
 	goto DR_HH_MarauderFlags_1
 
-DR_HH_MarauderFlags_6:
+DR_HH_MarauderFlags_7:
 # 81 "data/maps/HollowHill/scripts.pory"
 	setflag FLAG_DR_HIDE_HH_STASH
+	goto DR_HH_MarauderFlags_6
+
+DR_HH_MarauderFlags_9:
+# 85 "data/maps/HollowHill/scripts.pory"
+	setvar VAR_TEMP_3, 1
+	return
+
+DR_HH_MarauderFlags_10:
+# 84 "data/maps/HollowHill/scripts.pory"
+	checktrainerflag TRAINER_DR_HH_GLAIVE_1
+	goto_if 0, DR_HH_MarauderFlags_9
 	return
 
 
 DR_HH_Gauntlet::
-# 86 "data/maps/HollowHill/scripts.pory"
-	lockall
-# 87 "data/maps/HollowHill/scripts.pory"
-	setvar VAR_TEMP_2, 0
-# 88 "data/maps/HollowHill/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, DR_HH_Gauntlet_Movement_0
-# 89 "data/maps/HollowHill/scripts.pory"
-	waitmovement 0
 # 90 "data/maps/HollowHill/scripts.pory"
-	playbgm MUS_ENCOUNTER_AQUA, FALSE
+	lockall
 # 91 "data/maps/HollowHill/scripts.pory"
-	delay 20
+	setvar VAR_TEMP_2, 0
 # 92 "data/maps/HollowHill/scripts.pory"
-	speakername DR_HH_Gauntlet_Text_0
+	applymovement OBJ_EVENT_ID_PLAYER, DR_HH_Gauntlet_Movement_0
 # 93 "data/maps/HollowHill/scripts.pory"
-	msgbox DR_HH_Gauntlet_Text_1
-# 94 "data/maps/HollowHill/scripts.pory"
-	closemessage
-# 95 "data/maps/HollowHill/scripts.pory"
-	applymovement 13, DR_HH_Gauntlet_Movement_1
-# 96 "data/maps/HollowHill/scripts.pory"
 	waitmovement 0
+# 94 "data/maps/HollowHill/scripts.pory"
+	playbgm MUS_ENCOUNTER_AQUA, FALSE
+# 95 "data/maps/HollowHill/scripts.pory"
+	delay 20
+# 96 "data/maps/HollowHill/scripts.pory"
+	speakername DR_HH_Gauntlet_Text_0
 # 97 "data/maps/HollowHill/scripts.pory"
-	speakername DR_HH_Gauntlet_Text_2
+	msgbox DR_HH_Gauntlet_Text_1
 # 98 "data/maps/HollowHill/scripts.pory"
-	msgbox DR_HH_Gauntlet_Text_3
-# 99 "data/maps/HollowHill/scripts.pory"
 	closemessage
+# 99 "data/maps/HollowHill/scripts.pory"
+	applymovement 13, DR_HH_Gauntlet_Movement_1
 # 100 "data/maps/HollowHill/scripts.pory"
-	applymovement 10, DR_HH_Gauntlet_Movement_2
+	waitmovement 0
 # 101 "data/maps/HollowHill/scripts.pory"
-	applymovement 11, DR_HH_Gauntlet_Movement_3
+	speakername DR_HH_Gauntlet_Text_2
 # 102 "data/maps/HollowHill/scripts.pory"
-	applymovement 15, DR_HH_Gauntlet_Movement_4
+	msgbox DR_HH_Gauntlet_Text_3
 # 103 "data/maps/HollowHill/scripts.pory"
-	applymovement 16, DR_HH_Gauntlet_Movement_3
+	closemessage
 # 104 "data/maps/HollowHill/scripts.pory"
-	applymovement 14, DR_HH_Gauntlet_Movement_4
+	applymovement 10, DR_HH_Gauntlet_Movement_2
 # 105 "data/maps/HollowHill/scripts.pory"
-	waitmovement 10
+	applymovement 11, DR_HH_Gauntlet_Movement_3
+# 106 "data/maps/HollowHill/scripts.pory"
+	applymovement 15, DR_HH_Gauntlet_Movement_4
 # 107 "data/maps/HollowHill/scripts.pory"
+	applymovement 16, DR_HH_Gauntlet_Movement_3
+# 108 "data/maps/HollowHill/scripts.pory"
+	applymovement 14, DR_HH_Gauntlet_Movement_4
+# 109 "data/maps/HollowHill/scripts.pory"
+	waitmovement 10
+# 111 "data/maps/HollowHill/scripts.pory"
 	checktrainerflag TRAINER_DR_HH_GOON_BEND
 	goto_if 0, DR_HH_Gauntlet_2
 DR_HH_Gauntlet_1:
-# 114 "data/maps/HollowHill/scripts.pory"
-	speakername DR_HH_Gauntlet_Text_0
-# 115 "data/maps/HollowHill/scripts.pory"
-	msgbox DR_HH_Gauntlet_Text_7
-# 116 "data/maps/HollowHill/scripts.pory"
-	speakername NULL
-# 117 "data/maps/HollowHill/scripts.pory"
-	closemessage
 # 118 "data/maps/HollowHill/scripts.pory"
-	trainerbattle_no_intro TRAINER_DR_HH_MARAUDER_RIP, DR_HH_Gauntlet_Text_8
-# 119 "data/maps/HollowHill/scripts.pory"
 	speakername DR_HH_Gauntlet_Text_0
+# 119 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Gauntlet_Text_7
 # 120 "data/maps/HollowHill/scripts.pory"
-	msgbox DR_HH_Gauntlet_Text_9
-# 121 "data/maps/HollowHill/scripts.pory"
 	speakername NULL
-# 122 "data/maps/HollowHill/scripts.pory"
+# 121 "data/maps/HollowHill/scripts.pory"
 	closemessage
+# 122 "data/maps/HollowHill/scripts.pory"
+	trainerbattle_no_intro TRAINER_DR_HH_MARAUDER_RIP, DR_HH_Gauntlet_Text_8
+# 123 "data/maps/HollowHill/scripts.pory"
+	speakername DR_HH_Gauntlet_Text_0
 # 124 "data/maps/HollowHill/scripts.pory"
-	applymovement 10, DR_HH_Gauntlet_Movement_5
+	msgbox DR_HH_Gauntlet_Text_9
 # 125 "data/maps/HollowHill/scripts.pory"
-	applymovement 11, DR_HH_Gauntlet_Movement_6
+	speakername NULL
 # 126 "data/maps/HollowHill/scripts.pory"
-	waitmovement 10
-# 127 "data/maps/HollowHill/scripts.pory"
-	waitmovement 11
+	closemessage
 # 128 "data/maps/HollowHill/scripts.pory"
-	removeobject 10
+	applymovement 10, DR_HH_Gauntlet_Movement_5
 # 129 "data/maps/HollowHill/scripts.pory"
-	removeobject 11
+	applymovement 11, DR_HH_Gauntlet_Movement_6
 # 130 "data/maps/HollowHill/scripts.pory"
-	clearflag FLAG_DR_HIDE_HH_STASH
+	waitmovement 10
 # 131 "data/maps/HollowHill/scripts.pory"
-	addobject 17
+	waitmovement 11
+# 132 "data/maps/HollowHill/scripts.pory"
+	removeobject 10
 # 133 "data/maps/HollowHill/scripts.pory"
-	applymovement 13, DR_HH_Gauntlet_Movement_7
+	removeobject 11
 # 134 "data/maps/HollowHill/scripts.pory"
-	applymovement 14, DR_HH_Gauntlet_Movement_7
+	clearflag FLAG_DR_HIDE_HH_STASH
 # 135 "data/maps/HollowHill/scripts.pory"
-	applymovement 15, DR_HH_Gauntlet_Movement_7
-# 136 "data/maps/HollowHill/scripts.pory"
-	applymovement 16, DR_HH_Gauntlet_Movement_8
+	addobject 17
 # 137 "data/maps/HollowHill/scripts.pory"
-	waitmovement 13
+	applymovement 13, DR_HH_Gauntlet_Movement_7
 # 138 "data/maps/HollowHill/scripts.pory"
-	waitmovement 14
+	applymovement 14, DR_HH_Gauntlet_Movement_7
 # 139 "data/maps/HollowHill/scripts.pory"
-	waitmovement 15
+	applymovement 15, DR_HH_Gauntlet_Movement_7
 # 140 "data/maps/HollowHill/scripts.pory"
-	waitmovement 16
+	applymovement 16, DR_HH_Gauntlet_Movement_8
 # 141 "data/maps/HollowHill/scripts.pory"
-	removeobject 13
+	waitmovement 13
 # 142 "data/maps/HollowHill/scripts.pory"
-	removeobject 14
+	waitmovement 14
 # 143 "data/maps/HollowHill/scripts.pory"
-	removeobject 15
+	waitmovement 15
 # 144 "data/maps/HollowHill/scripts.pory"
-	removeobject 16
+	waitmovement 16
 # 145 "data/maps/HollowHill/scripts.pory"
-	fadedefaultbgm
+	removeobject 13
+# 146 "data/maps/HollowHill/scripts.pory"
+	removeobject 14
 # 147 "data/maps/HollowHill/scripts.pory"
-	delay 20
+	removeobject 15
 # 148 "data/maps/HollowHill/scripts.pory"
-	playmoncry SPECIES_RUFFLET_EMERGENT, CRY_MODE_NORMAL
+	removeobject 16
 # 149 "data/maps/HollowHill/scripts.pory"
-	applymovement 12, DR_HH_Gauntlet_Movement_9
-# 150 "data/maps/HollowHill/scripts.pory"
-	waitmovement 0
+	fadedefaultbgm
 # 151 "data/maps/HollowHill/scripts.pory"
-	waitmoncry
+	delay 20
 # 152 "data/maps/HollowHill/scripts.pory"
-	getplayerxy VAR_0x8004, VAR_0x8005
+	playmoncry SPECIES_RUFFLET_EMERGENT, CRY_MODE_NORMAL
 # 153 "data/maps/HollowHill/scripts.pory"
+	applymovement 12, DR_HH_Gauntlet_Movement_9
+# 154 "data/maps/HollowHill/scripts.pory"
+	waitmovement 0
+# 155 "data/maps/HollowHill/scripts.pory"
+	waitmoncry
+# 156 "data/maps/HollowHill/scripts.pory"
+	getplayerxy VAR_0x8004, VAR_0x8005
+# 157 "data/maps/HollowHill/scripts.pory"
 	compare VAR_0x8004, 20
 	goto_if_eq DR_HH_Gauntlet_5
-# 156 "data/maps/HollowHill/scripts.pory"
+# 160 "data/maps/HollowHill/scripts.pory"
 	applymovement 12, DR_HH_Gauntlet_Movement_11
 DR_HH_Gauntlet_4:
-# 158 "data/maps/HollowHill/scripts.pory"
-	waitmovement 0
-# 159 "data/maps/HollowHill/scripts.pory"
-	applymovement 12, DR_HH_Gauntlet_Movement_12
-# 160 "data/maps/HollowHill/scripts.pory"
-	waitmovement 0
-# 161 "data/maps/HollowHill/scripts.pory"
-	setflag FLAG_DR_RUFFLET_RESCUED
 # 162 "data/maps/HollowHill/scripts.pory"
-	givemon SPECIES_RUFFLET_EMERGENT, 12, ITEM_ABILITY_PATCH, ITEM_POKE_BALL, NATURE_ADAMANT, hpIv = 31, atkIv = 31, defIv = 31, speedIv = 31, spAtkIv = 31, spDefIv = 31
+	waitmovement 0
 # 163 "data/maps/HollowHill/scripts.pory"
+	applymovement 12, DR_HH_Gauntlet_Movement_12
+# 164 "data/maps/HollowHill/scripts.pory"
+	waitmovement 0
+# 165 "data/maps/HollowHill/scripts.pory"
+	setflag FLAG_DR_RUFFLET_RESCUED
+# 166 "data/maps/HollowHill/scripts.pory"
+	givemon SPECIES_RUFFLET_EMERGENT, 12, ITEM_ABILITY_PATCH, ITEM_POKE_BALL, NATURE_ADAMANT, hpIv = 31, atkIv = 31, defIv = 31, speedIv = 31, spAtkIv = 31, spDefIv = 31
+# 167 "data/maps/HollowHill/scripts.pory"
 	compare VAR_RESULT, MON_GIVEN_TO_PARTY
 	goto_if_eq DR_HH_Gauntlet_9
-# 171 "data/maps/HollowHill/scripts.pory"
+# 175 "data/maps/HollowHill/scripts.pory"
 	compare VAR_RESULT, MON_GIVEN_TO_PC
 	goto_if_eq DR_HH_Gauntlet_10
-# 180 "data/maps/HollowHill/scripts.pory"
+# 184 "data/maps/HollowHill/scripts.pory"
 	msgbox gText_NoMoreRoomForPokemon
 DR_HH_Gauntlet_8:
-# 182 "data/maps/HollowHill/scripts.pory"
+# 186 "data/maps/HollowHill/scripts.pory"
 	setflag FLAG_DR_HIDE_HH_MARAUDERS
-# 183 "data/maps/HollowHill/scripts.pory"
+# 187 "data/maps/HollowHill/scripts.pory"
 	releaseall
 	end
 
 DR_HH_Gauntlet_2:
-# 108 "data/maps/HollowHill/scripts.pory"
-	speakername DR_HH_Gauntlet_Text_0
-# 109 "data/maps/HollowHill/scripts.pory"
-	msgbox DR_HH_Gauntlet_Text_4
-# 110 "data/maps/HollowHill/scripts.pory"
-	speakername NULL
-# 111 "data/maps/HollowHill/scripts.pory"
-	closemessage
 # 112 "data/maps/HollowHill/scripts.pory"
+	speakername DR_HH_Gauntlet_Text_0
+# 113 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Gauntlet_Text_4
+# 114 "data/maps/HollowHill/scripts.pory"
+	speakername NULL
+# 115 "data/maps/HollowHill/scripts.pory"
+	closemessage
+# 116 "data/maps/HollowHill/scripts.pory"
 	trainerbattle_two_trainers TRAINER_DR_HH_GOON_BEND, DR_HH_Gauntlet_Text_5, TRAINER_DR_HH_BANDIT_DOVER, DR_HH_Gauntlet_Text_6
 	goto DR_HH_Gauntlet_1
 
 DR_HH_Gauntlet_5:
-# 154 "data/maps/HollowHill/scripts.pory"
+# 158 "data/maps/HollowHill/scripts.pory"
 	applymovement 12, DR_HH_Gauntlet_Movement_10
 	goto DR_HH_Gauntlet_4
 
 DR_HH_Gauntlet_9:
-# 164 "data/maps/HollowHill/scripts.pory"
+# 168 "data/maps/HollowHill/scripts.pory"
 	removeobject 12
-# 165 "data/maps/HollowHill/scripts.pory"
+# 169 "data/maps/HollowHill/scripts.pory"
 	call DR_HH_RuffletFanfare
-# 166 "data/maps/HollowHill/scripts.pory"
+# 170 "data/maps/HollowHill/scripts.pory"
 	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
-# 167 "data/maps/HollowHill/scripts.pory"
+# 171 "data/maps/HollowHill/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq DR_HH_Gauntlet_14
 	goto DR_HH_Gauntlet_8
 
 DR_HH_Gauntlet_10:
-# 172 "data/maps/HollowHill/scripts.pory"
+# 176 "data/maps/HollowHill/scripts.pory"
 	removeobject 12
-# 173 "data/maps/HollowHill/scripts.pory"
+# 177 "data/maps/HollowHill/scripts.pory"
 	call DR_HH_RuffletFanfare
-# 174 "data/maps/HollowHill/scripts.pory"
+# 178 "data/maps/HollowHill/scripts.pory"
 	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
-# 175 "data/maps/HollowHill/scripts.pory"
+# 179 "data/maps/HollowHill/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq DR_HH_Gauntlet_17
 DR_HH_Gauntlet_16:
-# 178 "data/maps/HollowHill/scripts.pory"
+# 182 "data/maps/HollowHill/scripts.pory"
 	call Common_EventScript_TransferredToPC
 	goto DR_HH_Gauntlet_8
 
 DR_HH_Gauntlet_14:
-# 168 "data/maps/HollowHill/scripts.pory"
+# 172 "data/maps/HollowHill/scripts.pory"
 	call Common_EventScript_GetGiftMonPartySlot
-# 169 "data/maps/HollowHill/scripts.pory"
+# 173 "data/maps/HollowHill/scripts.pory"
 	call Common_EventScript_NameReceivedPartyMon
 	goto DR_HH_Gauntlet_8
 
 DR_HH_Gauntlet_17:
-# 176 "data/maps/HollowHill/scripts.pory"
+# 180 "data/maps/HollowHill/scripts.pory"
 	call Common_EventScript_NameReceivedBoxMon
 	goto DR_HH_Gauntlet_16
 
 
 DR_HH_RuffletFanfare::
-# 188 "data/maps/HollowHill/scripts.pory"
-	playfanfare MUS_OBTAIN_ITEM
-# 189 "data/maps/HollowHill/scripts.pory"
-	message DR_HH_RuffletFanfare_Text_0
-# 190 "data/maps/HollowHill/scripts.pory"
-	waitmessage
-# 191 "data/maps/HollowHill/scripts.pory"
-	waitfanfare
 # 192 "data/maps/HollowHill/scripts.pory"
+	playfanfare MUS_OBTAIN_ITEM
+# 193 "data/maps/HollowHill/scripts.pory"
+	message DR_HH_RuffletFanfare_Text_0
+# 194 "data/maps/HollowHill/scripts.pory"
+	waitmessage
+# 195 "data/maps/HollowHill/scripts.pory"
+	waitfanfare
+# 196 "data/maps/HollowHill/scripts.pory"
 	bufferspeciesname STR_VAR_1, SPECIES_RUFFLET_EMERGENT
 	return
 
 
 DR_HH_Stash::
-# 197 "data/maps/HollowHill/scripts.pory"
+# 201 "data/maps/HollowHill/scripts.pory"
 	finditem ITEM_NUGGET
 	end
 
 
-# 88 "data/maps/HollowHill/scripts.pory"
+DR_HH_Glaive::
+# 216 "data/maps/HollowHill/scripts.pory"
+	lockall
+# 217 "data/maps/HollowHill/scripts.pory"
+	setvar VAR_TEMP_3, 0
+# 218 "data/maps/HollowHill/scripts.pory"
+	getplayerxy VAR_0x8004, VAR_0x8005
+# 220 "data/maps/HollowHill/scripts.pory"
+	setobjectxyperm 18, VAR_0x8004, 0
+# 221 "data/maps/HollowHill/scripts.pory"
+	copyvar VAR_0x8006, VAR_0x8004
+# 222 "data/maps/HollowHill/scripts.pory"
+	compare VAR_0x8004, 19
+	goto_if_eq DR_HH_Glaive_2
+# 225 "data/maps/HollowHill/scripts.pory"
+	addvar VAR_0x8006, 1
+DR_HH_Glaive_1:
+# 227 "data/maps/HollowHill/scripts.pory"
+	setobjectxyperm 19, VAR_0x8006, 0
+# 228 "data/maps/HollowHill/scripts.pory"
+	clearflag FLAG_DR_HIDE_HH_GLAIVE
+# 229 "data/maps/HollowHill/scripts.pory"
+	addobject 18
+# 230 "data/maps/HollowHill/scripts.pory"
+	playbgm MUS_ENCOUNTER_BRENDAN, FALSE
+# 231 "data/maps/HollowHill/scripts.pory"
+	applymovement 18, DR_HH_Glaive_Movement_0
+# 232 "data/maps/HollowHill/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, DR_HH_Glaive_Movement_1
+# 233 "data/maps/HollowHill/scripts.pory"
+	waitmovement 18
+# 234 "data/maps/HollowHill/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, DR_HH_Glaive_Movement_2
+# 235 "data/maps/HollowHill/scripts.pory"
+	waitmovement 0
+# 236 "data/maps/HollowHill/scripts.pory"
+	showportrait PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEUTRAL
+# 237 "data/maps/HollowHill/scripts.pory"
+	speakername DR_HH_Glaive_Text_0
+# 238 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_1
+# 239 "data/maps/HollowHill/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 240 "data/maps/HollowHill/scripts.pory"
+	speakername DR_HH_Glaive_Text_2
+# 241 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_3
+# 242 "data/maps/HollowHill/scripts.pory"
+	showportrait PORTRAIT_GLAIVE, PORTRAIT_EXPR_POSITIVE
+# 243 "data/maps/HollowHill/scripts.pory"
+	speakername DR_HH_Glaive_Text_0
+# 244 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_4
+# 245 "data/maps/HollowHill/scripts.pory"
+	showportrait PORTRAIT_GLAIVE, PORTRAIT_EXPR_POSITIVE
+# 246 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_5
+# 247 "data/maps/HollowHill/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 248 "data/maps/HollowHill/scripts.pory"
+	speakername DR_HH_Glaive_Text_2
+# 249 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_6
+# 250 "data/maps/HollowHill/scripts.pory"
+	showportrait PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEGATIVE
+# 251 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_7
+# 252 "data/maps/HollowHill/scripts.pory"
+	showportrait PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEGATIVE
+# 253 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_8
+# 254 "data/maps/HollowHill/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 255 "data/maps/HollowHill/scripts.pory"
+	speakername DR_HH_Glaive_Text_2
+# 256 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_9
+# 257 "data/maps/HollowHill/scripts.pory"
+	showportrait PORTRAIT_GLAIVE, PORTRAIT_EXPR_POSITIVE
+# 258 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_10
+# 259 "data/maps/HollowHill/scripts.pory"
+	hideportrait
+# 260 "data/maps/HollowHill/scripts.pory"
+	closemessage
+# 262 "data/maps/HollowHill/scripts.pory"
+	addobject 19
+# 263 "data/maps/HollowHill/scripts.pory"
+	applymovement 19, DR_HH_Glaive_Movement_0
+# 264 "data/maps/HollowHill/scripts.pory"
+	waitmovement 0
+# 265 "data/maps/HollowHill/scripts.pory"
+	playmoncry SPECIES_BAGON, CRY_MODE_ENCOUNTER
+# 266 "data/maps/HollowHill/scripts.pory"
+	applymovement 19, DR_HH_Glaive_Movement_2
+# 267 "data/maps/HollowHill/scripts.pory"
+	waitmovement 0
+# 268 "data/maps/HollowHill/scripts.pory"
+	waitmoncry
+# 269 "data/maps/HollowHill/scripts.pory"
+	showportrait PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEUTRAL
+# 270 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_11
+# 271 "data/maps/HollowHill/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 272 "data/maps/HollowHill/scripts.pory"
+	speakername DR_HH_Glaive_Text_2
+# 273 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_12
+# 274 "data/maps/HollowHill/scripts.pory"
+	showportrait PORTRAIT_GLAIVE, PORTRAIT_EXPR_POSITIVE
+# 275 "data/maps/HollowHill/scripts.pory"
+	compare VAR_UNUSED_0x4083, 1
+	goto_if_eq DR_HH_Glaive_6
+# 277 "data/maps/HollowHill/scripts.pory"
+	compare VAR_UNUSED_0x4083, 3
+	goto_if_eq DR_HH_Glaive_7
+# 281 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_15
+DR_HH_Glaive_5:
+# 283 "data/maps/HollowHill/scripts.pory"
+	hideportrait
+# 284 "data/maps/HollowHill/scripts.pory"
+	closemessage
+# 285 "data/maps/HollowHill/scripts.pory"
+	trainerbattle_no_intro TRAINER_DR_HH_GLAIVE_1, DR_HH_Glaive_Text_16
+# 286 "data/maps/HollowHill/scripts.pory"
+	showportrait PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEGATIVE
+# 287 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_17
+# 288 "data/maps/HollowHill/scripts.pory"
+	hideportrait
+# 289 "data/maps/HollowHill/scripts.pory"
+	closemessage
+# 290 "data/maps/HollowHill/scripts.pory"
+	removeobject 19
+# 291 "data/maps/HollowHill/scripts.pory"
+	delay 16
+# 292 "data/maps/HollowHill/scripts.pory"
+	applymovement 18, DR_HH_Glaive_Movement_3
+# 293 "data/maps/HollowHill/scripts.pory"
+	waitmovement 0
+# 294 "data/maps/HollowHill/scripts.pory"
+	removeobject 18
+# 295 "data/maps/HollowHill/scripts.pory"
+	fadedefaultbgm
+# 296 "data/maps/HollowHill/scripts.pory"
+	delay 30
+# 297 "data/maps/HollowHill/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 298 "data/maps/HollowHill/scripts.pory"
+	speakername DR_HH_Glaive_Text_2
+# 299 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_18
+# 300 "data/maps/HollowHill/scripts.pory"
+	hideportrait
+# 301 "data/maps/HollowHill/scripts.pory"
+	closemessage
+# 302 "data/maps/HollowHill/scripts.pory"
+	releaseall
+	end
+
+DR_HH_Glaive_2:
+# 223 "data/maps/HollowHill/scripts.pory"
+	subvar VAR_0x8006, 1
+	goto DR_HH_Glaive_1
+
+DR_HH_Glaive_6:
+# 276 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_13
+	goto DR_HH_Glaive_5
+
+DR_HH_Glaive_7:
+# 278 "data/maps/HollowHill/scripts.pory"
+	showportrait PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEGATIVE
+# 279 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Glaive_Text_14
+	goto DR_HH_Glaive_5
+
+
+# 92 "data/maps/HollowHill/scripts.pory"
 DR_HH_Gauntlet_Movement_0:
-# 88 "data/maps/HollowHill/scripts.pory"
+# 92 "data/maps/HollowHill/scripts.pory"
 	walk_up
 	step_end
 
-# 95 "data/maps/HollowHill/scripts.pory"
+# 99 "data/maps/HollowHill/scripts.pory"
 DR_HH_Gauntlet_Movement_1:
-# 95 "data/maps/HollowHill/scripts.pory"
+# 99 "data/maps/HollowHill/scripts.pory"
 	face_right
-# 95 "data/maps/HollowHill/scripts.pory"
+# 99 "data/maps/HollowHill/scripts.pory"
 	emote_exclamation_mark
 	step_end
 
-# 100 "data/maps/HollowHill/scripts.pory"
+# 104 "data/maps/HollowHill/scripts.pory"
 DR_HH_Gauntlet_Movement_2:
-# 100 "data/maps/HollowHill/scripts.pory"
+# 104 "data/maps/HollowHill/scripts.pory"
 	emote_exclamation_mark
-# 100 "data/maps/HollowHill/scripts.pory"
+# 104 "data/maps/HollowHill/scripts.pory"
 	face_down
 	step_end
 
-# 101 "data/maps/HollowHill/scripts.pory"
+# 105 "data/maps/HollowHill/scripts.pory"
 DR_HH_Gauntlet_Movement_3:
-# 101 "data/maps/HollowHill/scripts.pory"
+# 105 "data/maps/HollowHill/scripts.pory"
 	face_down
 	step_end
 
-# 102 "data/maps/HollowHill/scripts.pory"
+# 106 "data/maps/HollowHill/scripts.pory"
 DR_HH_Gauntlet_Movement_4:
-# 102 "data/maps/HollowHill/scripts.pory"
+# 106 "data/maps/HollowHill/scripts.pory"
 	face_right
 	step_end
 
-# 124 "data/maps/HollowHill/scripts.pory"
+# 128 "data/maps/HollowHill/scripts.pory"
 DR_HH_Gauntlet_Movement_5:
-# 124 "data/maps/HollowHill/scripts.pory"
+# 128 "data/maps/HollowHill/scripts.pory"
 	face_up
-# 124 "data/maps/HollowHill/scripts.pory"
+# 128 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
-# 124 "data/maps/HollowHill/scripts.pory"
+# 128 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
-# 124 "data/maps/HollowHill/scripts.pory"
+# 128 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
-# 124 "data/maps/HollowHill/scripts.pory"
+# 128 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
 	step_end
 
-# 125 "data/maps/HollowHill/scripts.pory"
+# 129 "data/maps/HollowHill/scripts.pory"
 DR_HH_Gauntlet_Movement_6:
-# 125 "data/maps/HollowHill/scripts.pory"
+# 129 "data/maps/HollowHill/scripts.pory"
 	walk_fast_left
-# 125 "data/maps/HollowHill/scripts.pory"
+# 129 "data/maps/HollowHill/scripts.pory"
 	face_up
-# 125 "data/maps/HollowHill/scripts.pory"
+# 129 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
-# 125 "data/maps/HollowHill/scripts.pory"
+# 129 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
-# 125 "data/maps/HollowHill/scripts.pory"
+# 129 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
 	step_end
 
-# 133 "data/maps/HollowHill/scripts.pory"
+# 137 "data/maps/HollowHill/scripts.pory"
 DR_HH_Gauntlet_Movement_7:
-# 133 "data/maps/HollowHill/scripts.pory"
+# 137 "data/maps/HollowHill/scripts.pory"
 	face_up
-# 133 "data/maps/HollowHill/scripts.pory"
+# 137 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
-# 133 "data/maps/HollowHill/scripts.pory"
+# 137 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
-# 133 "data/maps/HollowHill/scripts.pory"
+# 137 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
-# 133 "data/maps/HollowHill/scripts.pory"
+# 137 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
-# 133 "data/maps/HollowHill/scripts.pory"
+# 137 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
-# 133 "data/maps/HollowHill/scripts.pory"
+# 137 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
 	step_end
 
-# 136 "data/maps/HollowHill/scripts.pory"
+# 140 "data/maps/HollowHill/scripts.pory"
 DR_HH_Gauntlet_Movement_8:
-# 136 "data/maps/HollowHill/scripts.pory"
+# 140 "data/maps/HollowHill/scripts.pory"
 	face_up
-# 136 "data/maps/HollowHill/scripts.pory"
+# 140 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
-# 136 "data/maps/HollowHill/scripts.pory"
+# 140 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
-# 136 "data/maps/HollowHill/scripts.pory"
+# 140 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
-# 136 "data/maps/HollowHill/scripts.pory"
+# 140 "data/maps/HollowHill/scripts.pory"
 	walk_fast_left
-# 136 "data/maps/HollowHill/scripts.pory"
+# 140 "data/maps/HollowHill/scripts.pory"
 	walk_fast_left
-# 136 "data/maps/HollowHill/scripts.pory"
+# 140 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
-# 136 "data/maps/HollowHill/scripts.pory"
+# 140 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
-# 136 "data/maps/HollowHill/scripts.pory"
+# 140 "data/maps/HollowHill/scripts.pory"
 	walk_fast_up
 	step_end
 
-# 149 "data/maps/HollowHill/scripts.pory"
+# 153 "data/maps/HollowHill/scripts.pory"
 DR_HH_Gauntlet_Movement_9:
-# 149 "data/maps/HollowHill/scripts.pory"
+# 153 "data/maps/HollowHill/scripts.pory"
 	face_down
-# 149 "data/maps/HollowHill/scripts.pory"
+# 153 "data/maps/HollowHill/scripts.pory"
 	emote_exclamation_mark
 	step_end
 
-# 154 "data/maps/HollowHill/scripts.pory"
+# 158 "data/maps/HollowHill/scripts.pory"
 DR_HH_Gauntlet_Movement_10:
-# 154 "data/maps/HollowHill/scripts.pory"
+# 158 "data/maps/HollowHill/scripts.pory"
 	walk_right
-# 154 "data/maps/HollowHill/scripts.pory"
+# 158 "data/maps/HollowHill/scripts.pory"
 	walk_right
-# 154 "data/maps/HollowHill/scripts.pory"
+# 158 "data/maps/HollowHill/scripts.pory"
 	walk_down
-# 154 "data/maps/HollowHill/scripts.pory"
+# 158 "data/maps/HollowHill/scripts.pory"
 	face_down
-# 154 "data/maps/HollowHill/scripts.pory"
+# 158 "data/maps/HollowHill/scripts.pory"
 	jump_in_place_down
 	step_end
 
-# 156 "data/maps/HollowHill/scripts.pory"
+# 160 "data/maps/HollowHill/scripts.pory"
 DR_HH_Gauntlet_Movement_11:
-# 156 "data/maps/HollowHill/scripts.pory"
+# 160 "data/maps/HollowHill/scripts.pory"
 	walk_right
-# 156 "data/maps/HollowHill/scripts.pory"
+# 160 "data/maps/HollowHill/scripts.pory"
 	walk_right
-# 156 "data/maps/HollowHill/scripts.pory"
+# 160 "data/maps/HollowHill/scripts.pory"
 	walk_right
-# 156 "data/maps/HollowHill/scripts.pory"
+# 160 "data/maps/HollowHill/scripts.pory"
 	walk_down
-# 156 "data/maps/HollowHill/scripts.pory"
+# 160 "data/maps/HollowHill/scripts.pory"
 	face_down
-# 156 "data/maps/HollowHill/scripts.pory"
+# 160 "data/maps/HollowHill/scripts.pory"
 	jump_in_place_down
 	step_end
 
-# 159 "data/maps/HollowHill/scripts.pory"
+# 163 "data/maps/HollowHill/scripts.pory"
 DR_HH_Gauntlet_Movement_12:
-# 159 "data/maps/HollowHill/scripts.pory"
+# 163 "data/maps/HollowHill/scripts.pory"
 	emote_heart
+	step_end
+
+# 231 "data/maps/HollowHill/scripts.pory"
+DR_HH_Glaive_Movement_0:
+# 231 "data/maps/HollowHill/scripts.pory"
+	walk_down
+# 231 "data/maps/HollowHill/scripts.pory"
+	walk_down
+# 231 "data/maps/HollowHill/scripts.pory"
+	walk_down
+# 231 "data/maps/HollowHill/scripts.pory"
+	walk_down
+	step_end
+
+# 232 "data/maps/HollowHill/scripts.pory"
+DR_HH_Glaive_Movement_1:
+# 232 "data/maps/HollowHill/scripts.pory"
+	face_up
+	step_end
+
+# 234 "data/maps/HollowHill/scripts.pory"
+DR_HH_Glaive_Movement_2:
+# 234 "data/maps/HollowHill/scripts.pory"
+	emote_exclamation_mark
+	step_end
+
+# 292 "data/maps/HollowHill/scripts.pory"
+DR_HH_Glaive_Movement_3:
+# 292 "data/maps/HollowHill/scripts.pory"
+	face_up
+# 292 "data/maps/HollowHill/scripts.pory"
+	walk_up
+# 292 "data/maps/HollowHill/scripts.pory"
+	walk_up
+# 292 "data/maps/HollowHill/scripts.pory"
+	walk_up
+# 292 "data/maps/HollowHill/scripts.pory"
+	walk_up
 	step_end
 
 DR_HH_Finn_Text_0:
@@ -561,11 +795,11 @@ DR_HH_Grave_Text_0:
 	.string "below.$"
 
 DR_HH_Gauntlet_Text_0:
-# 92 "data/maps/HollowHill/scripts.pory"
+# 96 "data/maps/HollowHill/scripts.pory"
 	.string "Rip$"
 
 DR_HH_Gauntlet_Text_1:
-# 93 "data/maps/HollowHill/scripts.pory"
+# 97 "data/maps/HollowHill/scripts.pory"
 	.string "Cor, lookit this! A black-an'-white\n"
 	.string "Rufflet, an' not another like it in all\l"
 	.string "Cormoria, so 'elp me. The Beads'd cough\l"
@@ -575,40 +809,40 @@ DR_HH_Gauntlet_Text_1:
 	.string "it, innit!$"
 
 DR_HH_Gauntlet_Text_2:
-# 97 "data/maps/HollowHill/scripts.pory"
+# 101 "data/maps/HollowHill/scripts.pory"
 	.string "Goon$"
 
 DR_HH_Gauntlet_Text_3:
-# 98 "data/maps/HollowHill/scripts.pory"
+# 102 "data/maps/HollowHill/scripts.pory"
 	.string "Boss! The masked one followed us.$"
 
 DR_HH_Gauntlet_Text_4:
-# 109 "data/maps/HollowHill/scripts.pory"
+# 113 "data/maps/HollowHill/scripts.pory"
 	.string "Oi oi! Show the Rainhawk 'ow Marauders\n"
 	.string "say 'ello, you two!$"
 
 DR_HH_Gauntlet_Text_5:
-# 112 "data/maps/HollowHill/scripts.pory"
+# 116 "data/maps/HollowHill/scripts.pory"
 	.string "Should've stayed a cooper.$"
 
 DR_HH_Gauntlet_Text_6:
-# 112 "data/maps/HollowHill/scripts.pory"
+# 116 "data/maps/HollowHill/scripts.pory"
 	.string "Rip's going to skin us.$"
 
 DR_HH_Gauntlet_Text_7:
-# 115 "data/maps/HollowHill/scripts.pory"
+# 119 "data/maps/HollowHill/scripts.pory"
 	.string "Gormless, the pair o' yer! Couldn't fight\n"
 	.string "yer way out of a wet sack. Stand aside\l"
 	.string "an' let ol' Rip sort out this bleedin'\l"
 	.string "mess.$"
 
 DR_HH_Gauntlet_Text_8:
-# 118 "data/maps/HollowHill/scripts.pory"
+# 122 "data/maps/HollowHill/scripts.pory"
 	.string "Strike me pink! You beat the unholy piss\n"
 	.string "outta me!$"
 
 DR_HH_Gauntlet_Text_9:
-# 120 "data/maps/HollowHill/scripts.pory"
+# 124 "data/maps/HollowHill/scripts.pory"
 	.string "Right, keep the bloomin' bird, guv'nor.\n"
 	.string "Ol' Rip knows when 'e's been 'ad, but I've\l"
 	.string "got more schemes than a mangy\l"
@@ -616,5 +850,141 @@ DR_HH_Gauntlet_Text_9:
 	.string "Rainhawk, you ain't seen the last o' Rip!$"
 
 DR_HH_RuffletFanfare_Text_0:
-# 189 "data/maps/HollowHill/scripts.pory"
+# 193 "data/maps/HollowHill/scripts.pory"
 	.string "{PLAYER} received the Rufflet!$"
+
+DR_HH_Glaive_Text_0:
+# 237 "data/maps/HollowHill/scripts.pory"
+	.string "Soldier$"
+
+DR_HH_Glaive_Text_1:
+# 238 "data/maps/HollowHill/scripts.pory"
+	.string "Halt, stranger. Three Marauders just\n"
+	.string "went past me up the mountain road,\l"
+	.string "white as death itself... and now I see\l"
+	.string "why.\p"
+	.string "The famous masked war-hero of Sevii\n"
+	.string "beach, as I live and breathe. Every\l"
+	.string "tavern from here to the capital has a\l"
+	.string "song about you.$"
+
+DR_HH_Glaive_Text_2:
+# 240 "data/maps/HollowHill/scripts.pory"
+	.string "“Nomad”$"
+
+DR_HH_Glaive_Text_3:
+# 241 "data/maps/HollowHill/scripts.pory"
+	.string "I'd wager none of them are listenable.\n"
+	.string "Why are you blocking the road?$"
+
+DR_HH_Glaive_Text_4:
+# 244 "data/maps/HollowHill/scripts.pory"
+	.string "The road can wait, Rainhawk. I've walked\n"
+	.string "Officer Denth through every barrow in\l"
+	.string "these woods, praying for a real fight.\l"
+	.string "And now it appears I've got one.$"
+
+DR_HH_Glaive_Text_5:
+# 246 "data/maps/HollowHill/scripts.pory"
+	.string "My name is Glaive Valic, son of Gideon,\n"
+	.string "the late Vizier of War. As is customary\l"
+	.string "for those of us who graduated from\l"
+	.string "Northpoint, I must have your name\l"
+	.string "before I destroy you in battle. Indulge\l"
+	.string "me.$"
+
+DR_HH_Glaive_Text_6:
+# 249 "data/maps/HollowHill/scripts.pory"
+	.string "... Nomad. Nomad Alban.$"
+
+DR_HH_Glaive_Text_7:
+# 251 "data/maps/HollowHill/scripts.pory"
+	.string "Nomad... a bastard of that ailing house,\n"
+	.string "and yet somehow a Rainhawk at the age\l"
+	.string "of twenty. Discharged over injuries\l"
+	.string "that prove you shed good blood for this\l"
+	.string "empire... yet now you hide it all behind a\l"
+	.string "mummer's mask.$"
+
+DR_HH_Glaive_Text_8:
+# 253 "data/maps/HollowHill/scripts.pory"
+	.string "My father and the men who served him\n"
+	.string "wore their scars like medals. What are\l"
+	.string "you ashamed of, Alban?$"
+
+DR_HH_Glaive_Text_9:
+# 256 "data/maps/HollowHill/scripts.pory"
+	.string "...Some faces are best left hidden,\n"
+	.string "Valicsson. Trust me on that one.\p"
+	.string "Now call out whatever's been growling in\n"
+	.string "that passage behind you. You are a\l"
+	.string "Trainer, yes?$"
+
+DR_HH_Glaive_Text_10:
+# 258 "data/maps/HollowHill/scripts.pory"
+	.string "Sharp ears. At least your wounds have\n"
+	.string "not dulled your senses. Blackthorn,\l"
+	.string "come!$"
+
+DR_HH_Glaive_Text_11:
+# 270 "data/maps/HollowHill/scripts.pory"
+	.string "Blackthorn is the only one of his kind\n"
+	.string "that I know of. We met in the\l"
+	.string "wastelands after I was forced to\l"
+	.string "attend the funeral of the Prince... my\l"
+	.string "best friend.\p"
+	.string "He was wild, half-starved, and angrier\n"
+	.string "than I was. But neither of us has ever\l"
+	.string "lost a fight, and we never will.$"
+
+DR_HH_Glaive_Text_12:
+# 273 "data/maps/HollowHill/scripts.pory"
+	.string "...$"
+
+DR_HH_Glaive_Text_13:
+# 276 "data/maps/HollowHill/scripts.pory"
+	.string "Is that... a Frigibax? By the stars...\n"
+	.string "What an auspicious battle this will be,\l"
+	.string "worthy of a new legend.\p"
+	.string "Raise it well, Rainhawk... dragons only\n"
+	.string "serve the strongest. Now let us clash,\l"
+	.string "drake to drake!$"
+
+DR_HH_Glaive_Text_14:
+# 279 "data/maps/HollowHill/scripts.pory"
+	.string "Blackthorn knows that smell. That\n"
+	.string "hammer's kin have hunted dragons in the\l"
+	.string "deep desert since before the empire\l"
+	.string "had a name.\p"
+	.string "Do not fear it, Blackthorn... shatter\n"
+	.string "your natural enemy!$"
+
+DR_HH_Glaive_Text_15:
+# 281 "data/maps/HollowHill/scripts.pory"
+	.string "What a curious looking Teddiursa you\n"
+	.string "have there. We will have to see how it\l"
+	.string "holds up against true power. Crush it,\l"
+	.string "Blackthorn!$"
+
+DR_HH_Glaive_Text_16:
+# 285 "data/maps/HollowHill/scripts.pory"
+	.string "Blackthorn? Get up. Get up!$"
+
+DR_HH_Glaive_Text_17:
+# 287 "data/maps/HollowHill/scripts.pory"
+	.string "The power you hold... you are worthy of\n"
+	.string "being called a true adversary. Upon my\l"
+	.string "father's grave, I swear that this will be\l"
+	.string "the only loss I shall ever suffer.\p"
+	.string "You will not prevail in our next\n"
+	.string "skirmish, Nomad... of that, you can be\l"
+	.string "certain. Blackthorn, return!$"
+
+DR_HH_Glaive_Text_18:
+# 299 "data/maps/HollowHill/scripts.pory"
+	.string "...He still stomps off when he loses. How\n"
+	.string "nostalgic.\p"
+	.string "In ten years he's tamed two powerful\n"
+	.string "dragons in a land that has hardly any of\l"
+	.string "them... I'm a little envious. I hope to\l"
+	.string "fight you again soon, old friend.$"
