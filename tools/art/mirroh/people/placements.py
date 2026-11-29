@@ -3,7 +3,7 @@
 Facing: D, U, L, R. Trainers carry their sight in the who field ("... (sight N)")."""
 P = {
     'MirrohGate': [
-        (1, 'Scholar Edric (trainer, sight 5)', 'DR_STUDENT_C', 25, 13, 'R'),
+        (1, 'Scholar Edric (trainer, sight 5)', 'DR_SCHOLAR', 25, 13, 'R'),
     ],
     'MirrohSouthGatehouse': [
         (2, 'Guard: "State your business..."', 'DR_MIRROH_GUARD', 3, 6, 'R'),

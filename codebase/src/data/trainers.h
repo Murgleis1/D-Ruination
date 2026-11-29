@@ -24347,7 +24347,7 @@ F_TRAINER_FEMALE |
 #line 11581
         .trainerClass = TRAINER_CLASS_SCHOLAR,
 #line 11582
-        .trainerPic = TRAINER_PIC_DR_ADVENTURER,
+        .trainerPic = TRAINER_PIC_DR_SCHOLAR,
         .encounterMusic_gender =
 #line 11584
             TRAINER_ENCOUNTER_MUSIC_MALE,

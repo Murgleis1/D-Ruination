@@ -114,3 +114,8 @@ For scale: Glaive's ace is 16, Kimaris's cap 18. Dale and Gram (also cap 18) are
    size, lavender hair), in **House Langerin's black and violet** (option B). `OBJ_EVENT_GFX_DR_MIRROH_GUARD`; the four
    gatehouse guards use it.
 
+8. **Scholar Edric's look (user 2026-11-29):** Fantasma's field scholar (front 62, walker 525) made medieval: brown
+   gown, linen shirt, wool hose, leather boots, an amber tincture in his flask, and a soft brown beret (the user chose
+   the beret version). `TRAINER_PIC_DR_SCHOLAR` (156) and `OBJ_EVENT_GFX_DR_SCHOLAR` (329, palette tag 0x113A); art from
+   `tools/art/mirroh/scholar/` (`install.py` writes both). Walked: `tools/playtest/edric_look_walk.py` (he spots the
+   player, the intro shows the new front; ALL OK). Brother Anselm's battle picture is still the elder's stand-in.
