@@ -120,27 +120,29 @@ crimson shiny Bagon, its overworld sprite already in the game) walks out of the 
 plays. After the fight they walk back out through the exit together. A loss sends the player to the Tavern, and the
 scene plays again on return.
 
-**Lines, v5** (user 2026-11-28: Glaive knows the famous masked Rainhawk at first glance and fights from hot-blooded
-pride, to test himself against a true veteran; he mocks the mask, a soldier should bare his scars with pride for the
-empire he served; Osrid remembers his childhood friend, is not passive, has a sardonic streak, and speaks again after
-giving his name; **no "if X, then Y" shapes**: no paired setup-and-payoff clauses ("X, while Y", "X, not Y", "X, and he
-won't Y"), so the lines are built from fragments, questions, images and reactions instead). Rip's band ran north
-through this exit moments before; Blackthorn waits in the passage behind Glaive until called.
-- **Glaive:** Three Marauders just went past me up the mountain road, white as their own bones. Now I see why. The masked Rainhawk of Sevii beach, in the flesh. Every tavern from here to the capital has a song about you.
-- **Osrid:** They get most of the verses wrong. You're standing in my road.
-- **Glaive:** Your road can wait. I've walked Officer Denth through every barrow in these woods, praying for a real fight. Glaive Valic, son of Gideon Valic, the late Vizier of War. Northpoint custom: a challenge is given name to name.
-- **Osrid:** ... Nomad Alban. Rainhawk.
-- **Glaive:** Twenty years old, no house, no name worth the ink, and already a Rainhawk. Then he hides it all behind a mummer's mask. My father's men wore their scars like medals. What are you ashamed of, Alban?
-- **Osrid:** Some faces are best left hidden, Valic. Trust me on that one. Now call out whatever's been growling in that passage behind you.
-- **Glaive:** Sharp ears. Blackthorn, come! *(Blackthorn comes out of the exit to his side; its cry)*
-- **Glaive:** I found him in the frost the winter they told us the prince was dead. Wild, half-starved, and angrier than I was. Neither of us has lost a fight since.
+**Lines, final (the user's own revision, approved 2026-11-28, with the agreed fixes; BUILT).** Glaive knows the famous
+masked Rainhawk at first glance and fights from hot-blooded pride; he mocks the mask; Osrid remembers his childhood
+friend; Glaive was the prince's best friend and stood at his (empty) funeral. Nameplates: Glaive is "Soldier" until he
+gives his name; Osrid is "Nomad" as in every scene so far.
+- **Glaive:** Halt, stranger. Three Marauders just went past me up the mountain road, white as death itself... and now I see why. ¶ The famous masked war-hero of Sevii beach, as I live and breathe. Every tavern from here to the capital has a song about you.
+- **Osrid:** I'd wager none of them are listenable. Why are you blocking the road?
+- **Glaive:** The road can wait, Rainhawk. I've walked Officer Denth through every barrow in these woods, praying for a real fight. And now it appears I've got one.
+- **Glaive:** My name is Glaive Valic, son of Gideon, the late Vizier of War. As is customary for those of us who graduated from Northpoint, I must have your name before I destroy you in battle. Indulge me.
+- **Osrid:** ... Nomad. Nomad Alban.
+- **Glaive:** Nomad... a bastard of that ailing house, and yet somehow a Rainhawk at the age of twenty. Discharged over injuries that prove you shed good blood for this empire... yet now you hide it all behind a mummer's mask.
+- **Glaive:** My father and the men who served him wore their scars like medals. What are you ashamed of, Alban?
+- **Osrid:** ...Some faces are best left hidden, Valicsson. Trust me on that one. ¶ Now call out whatever's been growling in that passage behind you. You are a Trainer, yes? *("Valicsson": a deliberate sardonic jab, user)*
+- **Glaive:** Sharp ears. At least your wounds have not dulled your senses. Blackthorn, come! *(Blackthorn comes out of the exit to his side; its cry)*
+- **Glaive:** Blackthorn is the only one of his kind that I know of. We met in the wastelands after I was forced to attend the funeral of the Prince... my best friend. ¶ He was wild, half-starved, and angrier than I was. But neither of us has ever lost a fight, and we never will.
 - **Osrid:** ...
-- Starter lines (bible 7: the Frigibax with respect, the Tinkatink with wariness, Teddiursa none):
-  - Frigibax: Is that a Frigibax? Look at Blackthorn, staring at it like a long-lost brother. Raise it well, Rainhawk. There are few enough of us.
-  - Tinkatink: Blackthorn knows that smell. That hammer's kin have hunted dragons in the deep desert since before the empire had a name. Easy, boy. It's only a hatchling.
+- By starter:
+  - Frigibax: Is that... a Frigibax? By the stars... What an auspicious battle this will be, worthy of a new legend. ¶ Raise it well, Rainhawk... dragons only serve the strongest. Now let us clash, drake to drake!
+  - Tinkatink: Blackthorn knows that smell. That hammer's kin have hunted dragons in the deep desert since before the empire had a name. ¶ Do not fear it, Blackthorn... shatter your natural enemy!
+  - Teddiursa: What a curious looking Teddiursa you have there. We will have to see how it holds up against true power. Crush it, Blackthorn!
 - **Defeated:** Blackthorn? Get up. Get up!
-- **Glaive:** Keep your mask, then, and your songs. I'll be back for both. By my father's grave, nobody shames me like this twice. Blackthorn, with me! *(he stomps off through the exit, Blackthorn after him)*
-- **Osrid** (alone): Still stomps off when he loses. Ten years, and he's tamed a dragon in a land that hasn't seen one in an age. Caught it grieving at a grave with no one in it. Until next time, old friend.
+- **Glaive:** The power you hold... you are worthy of being called a true adversary. Upon my father's grave, I swear that this will be the only loss I shall ever suffer. ¶ You will not prevail in our next skirmish, Nomad... of that, you can be certain. Blackthorn, return! *(Blackthorn is called back; Glaive walks out through the exit)*
+- **Osrid** (alone): ...He still stomps off when he loses. How nostalgic. ¶ In ten years he's tamed two powerful dragons in a land that has hardly any of them... I'm a little envious. I hope to fight you again soon, old friend.
+- **Lore set here (user, "Ok"):** Glaive found Blackthorn **in the wastelands** after the prince's funeral; his later trip after "a true dragon in the desert" (G2) must read as a return or another region.
 
 **Team** (class Dragonmaster, trainer picture and walker already in the game; IVs 20; Blackthorn last, Ace flag):
 - Turtonator Lv 15, Dragon's Maw: Incinerate, Dragon Breath, Smog, Protect.
@@ -148,4 +150,4 @@ through this exit moments before; Blackthorn waits in the passage behind Glaive 
 (For scale: Rip's ace is 15, Denth's 14, Kimaris's cap 18.)
 
 ## Open points
-- Glaive G1: approve lines v5, the levels and movesets.
+- (none for Beat 6b: built 2026-11-28)

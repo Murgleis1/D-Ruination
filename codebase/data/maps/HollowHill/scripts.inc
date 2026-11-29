@@ -685,6 +685,8 @@ DR_HH_Glaive_Movement_0:
 	walk_down
 # 231 "data/maps/HollowHill/scripts.pory"
 	walk_down
+# 231 "data/maps/HollowHill/scripts.pory"
+	walk_down
 	step_end
 
 # 232 "data/maps/HollowHill/scripts.pory"
@@ -703,6 +705,8 @@ DR_HH_Glaive_Movement_2:
 DR_HH_Glaive_Movement_3:
 # 292 "data/maps/HollowHill/scripts.pory"
 	face_up
+# 292 "data/maps/HollowHill/scripts.pory"
+	walk_up
 # 292 "data/maps/HollowHill/scripts.pory"
 	walk_up
 # 292 "data/maps/HollowHill/scripts.pory"

@@ -204,8 +204,8 @@ script DR_HH_Stash {
 
 // ============ Beat 6b: Glaive at the north exit (G1, 2026-11-28) ============
 // Lines: docs/route11_hollowhill_draft.md, Glaive G1 (the user's own revision, approved 2026-11-28). The north
-// corridor (x 16-19) leads to the exit at row 0 (the fade to Mirroh Gate); stepping onto row 5 sets it off. Glaive comes
-// in through the exit in the player's column and stops face to face; at his call Blackthorn (the black-and-crimson
+// corridor (x 16-19) leads to the exit at row 0 (the fade to Mirroh Gate); stepping onto row 6 sets it off (row 0 then lies
+// just off the top of the screen, so he walks into view). Glaive comes in through the exit in the player's column and stops face to face; at his call Blackthorn (the black-and-crimson
 // shiny Bagon) comes out beside him and cries. He is the rival: the rival encounter theme here, the rival battle theme.
 // Osrid speaks as "Nomad" (his nameplate in every scene so far); Glaive is "Soldier" until he gives his name.
 
@@ -228,7 +228,7 @@ script DR_HH_Glaive {
     clearflag(FLAG_DR_HIDE_HH_GLAIVE)
     addobject(LOCALID_HH_GLAIVE)
     playbgm(MUS_ENCOUNTER_BRENDAN, FALSE)
-    applymovement(LOCALID_HH_GLAIVE, moves(walk_down * 4))
+    applymovement(LOCALID_HH_GLAIVE, moves(walk_down * 5))
     applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
     waitmovement(LOCALID_HH_GLAIVE)
     applymovement(OBJ_EVENT_ID_PLAYER, moves(emote_exclamation_mark))
@@ -260,7 +260,7 @@ script DR_HH_Glaive {
     closemessage
     // Blackthorn comes out of the exit to stand beside him, and cries
     addobject(LOCALID_HH_BLACKTHORN)
-    applymovement(LOCALID_HH_BLACKTHORN, moves(walk_down * 4))
+    applymovement(LOCALID_HH_BLACKTHORN, moves(walk_down * 5))
     waitmovement(0)
     playmoncry(SPECIES_BAGON, CRY_MODE_ENCOUNTER)
     applymovement(LOCALID_HH_BLACKTHORN, moves(emote_exclamation_mark))
@@ -289,7 +289,7 @@ script DR_HH_Glaive {
     closemessage
     removeobject(LOCALID_HH_BLACKTHORN)        // called back to its ball
     delay(16)
-    applymovement(LOCALID_HH_GLAIVE, moves(face_up walk_up * 4))
+    applymovement(LOCALID_HH_GLAIVE, moves(face_up walk_up * 5))
     waitmovement(0)
     removeobject(LOCALID_HH_GLAIVE)
     fadedefaultbgm
