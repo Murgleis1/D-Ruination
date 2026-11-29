@@ -773,7 +773,15 @@ const struct BattleBackground sBattleTerrainTable[] =
         .entryTilemap = gBattleTerrainAnimTilemap_Sand,
         .palette = gBattleTerrainPalette_Town,
     },
-    
+
+    [BATTLE_TERRAIN_DR_FOREST] =
+    {
+        .tileset = gBattleTerrainTiles_DrForest,
+        .tilemap = gBattleTerrainTilemap_DrForest,
+        .entryTileset = gBattleTerrainAnimTiles_TallGrass,
+        .entryTilemap = gBattleTerrainAnimTilemap_TallGrass,
+        .palette = gBattleTerrainPalette_DrForest,
+    },
 };
 
 void BattleInitBgsAndWindows(void)

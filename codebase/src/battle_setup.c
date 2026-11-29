@@ -528,10 +528,35 @@ static void CB2_EndScriptedWildBattle(void)
     }
 }
 
+// Dreamstone: each Chapter 1 place its own battle background, whatever the map type or the tile underfoot
+// (user 2026-11-29; the Chapter 1 audit). Maps not listed keep the rules below.
+static const struct { u16 map; u8 terrain; } sDrMapBattleTerrain[] =
+{
+    { MAP_HOLLOW_HILL,         BATTLE_TERRAIN_DR_FOREST },
+    { MAP_HOLLOW_HILL_SUMMIT,  BATTLE_TERRAIN_DR_FOREST },
+    { MAP_MIRROH_GATE,         BATTLE_TERRAIN_SNOW },
+    { MAP_MIRROH_LOWER,        BATTLE_TERRAIN_SNOW },
+    { MAP_MIRROH_UPPER,        BATTLE_TERRAIN_SNOW },
+    { MAP_ROUTE13,             BATTLE_TERRAIN_SNOW },
+    { MAP_MT_MIRROH_EXTERIOR,  BATTLE_TERRAIN_SNOW },
+    { MAP_MIRROH_PEAK,         BATTLE_TERRAIN_SNOW },
+    { MAP_ANCIENT_MIRROH,      BATTLE_TERRAIN_SNOW },
+    { MAP_NECROPOLIS_GROUNDS,  BATTLE_TERRAIN_BURIAL_GROUND },
+    { MAP_NECROPOLIS_LAKE,     BATTLE_TERRAIN_ICE },
+};
+
 u8 BattleSetup_GetTerrainId(void)
 {
     u16 tileBehavior;
     s16 x, y;
+    u32 i;
+    u16 here = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+
+    for (i = 0; i < ARRAY_COUNT(sDrMapBattleTerrain); i++)
+    {
+        if (sDrMapBattleTerrain[i].map == here)
+            return sDrMapBattleTerrain[i].terrain;
+    }
 
     if (I_FISHING_ENVIRONMENT >= GEN_4 && gIsFishingEncounter)
         GetXYCoordsOneStepInFrontOfPlayer(&x, &y);

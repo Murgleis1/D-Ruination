@@ -1,0 +1,36 @@
+# Chapter 1 battle backgrounds (audit, user 2026-11-29)
+
+Every Chapter 1 place gets a battle background that fits it, set per map in `sDrMapBattleTerrain`
+(`codebase/src/battle_setup.c`, at the top of `BattleSetup_GetTerrainId`). Maps not in the table keep the engine's
+rules (by map type, then by the tile underfoot).
+
+| Place | Background | Chosen by |
+|---|---|---|
+| Hollow Hill, Hollow Hill Summit | `BATTLE_TERRAIN_DR_FOREST`: Fantasma's painted Forest (bg 69) with subtle red webbing on the trees | user |
+| Mirroh Gate, Lower and Upper Mirroh | Snow (our snowy pines and crag) | user ("Mirroh town outdoors") |
+| Mt. Mirroh exterior, Peak, Ancient Mirroh | Snow | user |
+| Route 13 | Snow | assumed (the snowy road up to the mountain): confirm |
+| Necropolis grounds | Graveyard (our bare trees, headstones and iron fence) | user |
+| Necropolis lake (Trial 1) | Ice cave | user ("a cave of some kind" for the catacombs and lake); to test once the Trial's fights exist |
+
+Not yet set (open): Pelluca City and Harbour (stone courtyard today), Umbra's lab, the Templar Sanctum and Kimaris's
+chamber (white marble hall today), Pelluca Ice Path and Mt. Mirroh's insides (cave or ice cave by tile), Route 11
+(green summer path), the Necropolis catacombs (not built yet).
+
+## The forest (`tools/art/battle_bg/hollow_forest.py`)
+Fantasma's Forest uses palette banks 2 (violet distance) and 3 (teal foreground); bank 4 was empty. Bank 4 is bank 3
+with its two least-used colours made the web's reds (92,30,40) and (140,44,54); every foreground tile the web
+crosses moves to bank 4. The web is only drawn on bank-3 tiles used once, so the set stays at 512 tiles. Two orb webs
+strung to the canopy boughs (a little torn, spokes thinning into the bark), loose threads over both trees' roots, two
+faint threads from the canopy. Pulled from the ROM by `tools/art/battle_bg/fantasma_bg.py 69`. About 11 KB
+compressed. Fantasma's art is public assets (user 2026-11-22).
+
+## Sources surveyed
+- Fantasma: 76 painted scenes, `assets/fantasma_reference/battle_bgs_sheet_1..3.png`.
+- MonoMyth (user asked for its Webbed Woods background with webs): its one battle background table (0x84EC24C,
+  44 entries, `tools/art/battle_bg/lz_bgs.py`) holds only the Platinum-style gradient skies with a platform; none
+  has webs, nor any painted forest. Sheet: `assets/battle_bg/monomyth/mm_sheet.png`.
+- Not yet looked at: Crown, Odyssey, Ghost Grey (FireRed tables at 0x824EE9C/0x824EE74), Pisces, Lazarus.
+
+Walked (2026-11-29): Hollow Hill (Bend and Dover, Rip, Glaive, a wild Phantump), Mirroh Gate (Edric), the
+Necropolis grounds (Morwen); `assets/battle_bg/ingame_ch1_battle_bgs_v1.png`.

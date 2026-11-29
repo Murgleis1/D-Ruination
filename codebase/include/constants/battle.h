@@ -495,8 +495,9 @@ enum MoveEffects
 #define BATTLE_TERRAIN_SPACE            20
 #define BATTLE_TERRAIN_ULTRA_SPACE      21
 #define BATTLE_TERRAIN_TOWN             22
+#define BATTLE_TERRAIN_DR_FOREST        23  //Hollow Hill: Fantasma's painted forest, red webbing (tools/art/battle_bg/hollow_forest.py)
 
-#define BATTLE_TERRAIN_COUNT            23
+#define BATTLE_TERRAIN_COUNT            24
 
 #define B_WAIT_TIME_LONG        (B_WAIT_TIME_MULTIPLIER * 3)
 #define B_WAIT_TIME_MED         (B_WAIT_TIME_MULTIPLIER * 3)

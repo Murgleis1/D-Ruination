@@ -41,6 +41,9 @@ const u32 gBattleTerrainTilemap_Volcano[] = INCBIN_U32("graphics/battle_terrain/
 const u32 gBattleTerrainTiles_Snow[] = INCBIN_U32("graphics/battle_terrain/snow/tiles.4bpp.lz");
 const u32 gBattleTerrainPalette_Snow[] = INCBIN_U32("graphics/battle_terrain/snow/tiles.gbapal.lz");
 const u32 gBattleTerrainTilemap_Snow[] = INCBIN_U32("graphics/battle_terrain/snow/map.bin.lz");
+const u32 gBattleTerrainTiles_DrForest[] = INCBIN_U32("graphics/battle_terrain/dr_forest/tiles.4bpp.lz");
+const u32 gBattleTerrainPalette_DrForest[] = INCBIN_U32("graphics/battle_terrain/dr_forest/tiles.gbapal.lz");
+const u32 gBattleTerrainTilemap_DrForest[] = INCBIN_U32("graphics/battle_terrain/dr_forest/map.bin.lz");
 
 const u32 gBattleTerrainTiles_Graveyard[] = INCBIN_U32("graphics/battle_terrain/graveyard/tiles.4bpp.lz");
 const u32 gBattleTerrainPalette_Graveyard[] = INCBIN_U32("graphics/battle_terrain/graveyard/tiles.gbapal.lz");
