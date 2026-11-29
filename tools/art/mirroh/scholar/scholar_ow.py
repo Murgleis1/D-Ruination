@@ -1,6 +1,6 @@
 """Scholar Edric's overworld walker: Fantasma's field scholar walker (525) to match the medieval front.
 Coat to the front's gown browns, shoes to dark leather boots, and (optionally) the front's soft beret stamped on each
-of the 9 frames, aligned to each frame's head.
+of the 9 frames (hand-drawn per facing).
 Usage: python3 scholar_ow.py OUT_NOCAP.png OUT_CAP.png"""
 import sys
 import numpy as np
@@ -10,16 +10,25 @@ SRC = 'tools/art/mirroh/scholar/fa525_ow_src.png'
 PAL = {14: (196, 152, 104), 11: (162, 118, 74), 12: (126, 86, 50), 13: (86, 56, 32),
        8: (40, 26, 18), 9: (64, 46, 34), 10: (0, 0, 0)}
 FEET, BOOT = 4, 9
-CAP = {'K': 15, 'D': 8, 'M': 9, 'L': 13}
-CAP_ROWS = [  # 13 wide, centred on the head; its last row sits on the head's first hair row
-    '....KKKKK....',
-    '..KKMMLLMKK..',
-    '.KMMMMLLMMMK.',
-    'KDMMMMMMMMMDK',
-    '.KDDDDDDDDDK.',
-]
-
-
+# The beret, hand-drawn per facing (v2, 2026-11-29: the stamped v1 sat on the head like a separate band).
+# A soft, puffy beret a little wider than the head, tilted: lower on his right, so more hair shows on the other side;
+# in profile it is pushed back and droops over the back of the head. Rows from y 9; '.' is cleared above the hair
+# line, '_' keeps the source pixel. Walk frames (3-8) are their facing's head one row lower.
+CAP = {'o': 8, 's': 9, 'm': 13, 'h': 12, 'K': 15}
+FRONT=['......ooooo.....',
+       '...ooomhhhmoo...',
+       '..ommmmmhmmmmo..',
+       '.ommmmmmmmmmmmo.',
+       '.osmmmmmmmmmmso.',
+       '..ossssssoo__K..']
+HEADS={0:(9,FRONT),
+       1:(9,[r[::-1] for r in FRONT]),
+       2:(9,['.......ooooo....',
+             '.....ooohhhmoo..',
+             '...oommmhmmmmmo.',
+             '..ommmmmmmmmmmmo',
+             '..osmmmmmmmmmmso',
+             '..K__oossssssso.'])}
 def build(cap):
     im = Image.open(SRC)
     pal = im.getpalette()[:48]
@@ -28,23 +37,17 @@ def build(cap):
     a = np.array(im)
     a[28:, :][a[28:, :] == FEET] = BOOT
     if cap:
-        for f in range(a.shape[1] // 16):
-            fr = a[:, f * 16:(f + 1) * 16]
-            ys, xs = np.nonzero(fr[:17])
-            top = ys.min()
-            cx = (xs[ys <= top + 2].min() + xs[ys <= top + 2].max()) / 2
-            x0 = int(round(cx - 6))
-            y0 = top + 2 - (len(CAP_ROWS) - 1)
-            for j, row in enumerate(CAP_ROWS):
+        for f in range(9):
+            base = (0, 1, 2, 0, 0, 1, 1, 2, 2)[f]; dy = 0 if f < 3 else 1
+            y0, rows = HEADS[base]; fr = a[:, f * 16:(f + 1) * 16]
+            for j, row in enumerate(rows):
                 for i, ch in enumerate(row):
-                    x = x0 + i
-                    if ch != '.' and 0 <= x < 16:
-                        fr[y0 + j, x] = CAP[ch]
-            # hair poking out above the beret's brim
-            for y in range(top, y0 + len(CAP_ROWS) - 1):
-                for x in range(16):
-                    if fr[y, x] and not (x0 <= x < x0 + 13 and CAP_ROWS[y - y0][x - x0] != '.'):
-                        fr[y, x] = 0
+                    y = y0 + j + dy
+                    if ch == '.':
+                        if y < 14 + dy:
+                            fr[y, i] = 0
+                    elif ch != '_':
+                        fr[y, i] = CAP[ch]
     out = Image.fromarray(a, 'P')
     out.putpalette(pal)
     out.info['transparency'] = 0
