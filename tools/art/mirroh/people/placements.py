@@ -6,8 +6,8 @@ P = {
         (1, 'Scholar Edric (trainer, sight 5)', 'DR_STUDENT_C', 25, 13, 'R'),
     ],
     'MirrohSouthGatehouse': [
-        (2, 'Guard: "State your business..."', 'DR_MIRROH_GUARD', 0, 6, 'R'),
-        (3, 'Guard: "...more vigilant on gate duty..."', 'DR_MIRROH_GUARD', 9, 6, 'L'),
+        (2, 'Guard: "State your business..."', 'DR_MIRROH_GUARD', 3, 6, 'R'),
+        (3, 'Guard: "...more vigilant on gate duty..."', 'DR_MIRROH_GUARD', 6, 6, 'L'),
     ],
     'MirrohLower': [
         (4, 'Old woman at the reflecting ice', 'DR_OLD_WOMAN', 48, 13, 'R'),
@@ -25,8 +25,8 @@ P = {
         (14, 'Langerin herald', 'DR_STUDENT_A', 46, 27, 'D'),
     ],
     'MirrohNWGatehouse': [
-        (15, 'Guard: "The road north forks..."', 'DR_MIRROH_GUARD', 0, 6, 'R'),
-        (16, 'Guard: "A Templar patrol rides..."', 'DR_MIRROH_GUARD', 9, 6, 'L'),
+        (15, 'Guard: "The road north forks..."', 'DR_MIRROH_GUARD', 3, 6, 'R'),
+        (16, 'Guard: "A Templar patrol rides..."', 'DR_MIRROH_GUARD', 6, 6, 'L'),
     ],
     'MirrohTavern': [
         (17, 'Healer (DR sprite, was a placeholder)', 'DR_HEALER', 4, 3, 'D'),

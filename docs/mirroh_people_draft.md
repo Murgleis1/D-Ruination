@@ -1,4 +1,4 @@
-# Mirroh, stage 2: people, dialogue and trainers (draft v1, 2026-11-29, for approval)
+# Mirroh, stage 2: people, dialogue and trainers (BUILT and walked 2026-11-29; the user's audit next)
 
 The layered order (bible 16.10): the maps are built and walked; this is the people layer for **Mirroh Gate, the two
 gatehouse hallways, Lower and Upper Mirroh, the Tavern, the chapel, House Langerin's hall, the specialty shop, the three
