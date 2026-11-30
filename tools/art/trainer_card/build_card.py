@@ -1,8 +1,10 @@
-"""Dreamstone Ruination parchment Trainer Card (layout A, approved 2026-11-18) -> ROM assets.
+"""Dreamstone Ruination parchment Trainer Card (layout A, approved 2026-11-18; the back, 2026-11-30) -> ROM assets.
 Outputs (OUT = codebase/graphics/trainer_card/dr):
   card_bg.png + card_bg.bin   parchment sheet, name/labels/frame/boxes baked in (4bpp tiles + 32x32 map)
   stamps.png                  9 Trial stamps, 2x2 tiles each, transparent background
   digits.png                  Jacquarda Bastarda 9 digits 0-9 and ':' in 8x16 cells
+  card_bg_back.bin            the back's map (its tiles in card_bg.png with the front's): border, "Blessings", rule
+  back_text.png               the back's rows as lines of text (names faint and dark, the blessings), blitted at run time
 and HDR (src/data/dr_trainer_card.h): tile counts, digit advances, layout constants.
 Fonts (OFL): Jacquard 12 (name), Jacquarda Bastarda 9 (labels, digits)."""
 import os, sys, pickle, numpy as np
@@ -35,6 +37,7 @@ tones_ref = np.array([[230, 212, 170], [214, 192, 148], [196, 170, 126], [172, 1
 B4 = np.array([[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]) / 16 - 0.5
 lum = v.mean(-1) + B4[yy % 4, xx % 4] * 14
 idx = np.abs(lum[..., None] - tones_ref.mean(-1)[None, None]).argmin(-1).astype(np.uint8)
+paper = idx.copy()                                    # (the clean parchment: the back starts from it)
 # ---- ink layer: draw in an RGB scratch then stamp ink indices ------------------------------------
 L = {'name': (12, 8), 'rule': (12, 30, 150), 'labels_x': 14, 'rows_y': (38, 55, 72), 'values_right': 128,
      'frame': (158, 14, 225, 81), 'pic_tile': (20, 2), 'trials': (14, 98), 'box0': (14, 118), 'box_step': 24, 'box': 20}
@@ -62,6 +65,43 @@ for ty in range(32):
         k = t.tobytes()
         if k not in index: index[k] = len(tiles); tiles.append(t.copy())
         tmap[ty, tx] = index[k]
+# ---- the back (user 2026-11-30): the same parchment, the border, "Blessings" and its rule baked in; the nine
+# rows (each Trial's name and its blessing, faint until won) are drawn at run time from a text atlas -----------
+BACK = {'title': (14, 6), 'rule': (12, 30, 228), 'name_x': 16, 'text_x': 100, 'row_y0': 33, 'row_step': 13,
+        'win': (2, 4, 24, 16)}                         # the rows' window: tile left, top, width, height
+bidx = paper.copy()
+def ink_b(draw_fn, index):
+    m = Image.new('L', (W, H), 0); d = ImageDraw.Draw(m); d.fontmode = '1'; draw_fn(d)
+    bidx[np.array(m) > 0] = index
+ink_b(lambda d: d.rectangle([5, 5, 234, 154], outline=255), I_INK2)
+ink_b(lambda d: d.text(BACK['title'], 'Blessings', font=FJ, fill=255), I_INK)
+ink_b(lambda d: d.line([BACK['rule'][0], BACK['rule'][1], BACK['rule'][2], BACK['rule'][1]], fill=255), I_INK2)
+bfull = np.zeros((256, 256), np.uint8); bfull[:H, :W] = bidx
+bmap = np.zeros((32, 32), np.uint16)
+for ty in range(32):
+    for tx in range(32):
+        t = bfull[ty * 8:ty * 8 + 8, tx * 8:tx * 8 + 8]
+        if ty >= 20 or tx >= 30: t = np.zeros((8, 8), np.uint8)
+        k = t.tobytes()
+        if k not in index: index[k] = len(tiles); tiles.append(t.copy())
+        bmap[ty, tx] = index[k]
+bmap.astype('<u2').tofile(os.path.join(OUT, 'card_bg_back.bin'))
+# the blessings' text, from src/dr_blessings.c (one source)
+import re as _re
+_c = open(os.path.join(HERE, '../../../codebase/src/dr_blessings.c')).read()
+_k = open(os.path.join(HERE, '../../../codebase/include/constants/dr_blessings.h')).read()
+_ids = {m.group(1): int(m.group(2)) for m in _re.finditer(r'#define (DR_TRIAL_\w+)\s+(\d+)', _k)}
+BLESS = {_ids[m.group(1)]: m.group(2) for m in _re.finditer(r'\[(DR_TRIAL_\w+)\] = COMPOUND_STRING\("([^"]*)"\)', _c)}
+# the atlas: 16 px a line, 128 px wide; lines: the names faint (0-8), dark (9-17), "Not yet earned", "No blessing",
+# then each blessing's text
+ATLAS = [(n, I_INK2) for n in STAMP_ORDER] + [(n, I_INK) for n in STAMP_ORDER] + [('Not yet earned', I_INK2), ('No blessing', I_INK)]
+bless_line = {}
+for t in sorted(BLESS): bless_line[t] = len(ATLAS); ATLAS.append((BLESS[t], I_INK))
+at = np.zeros((16 * len(ATLAS), 128), np.uint8)
+for i, (txt, ink) in enumerate(ATLAS):
+    m = Image.new('L', (128, 16), 0); d = ImageDraw.Draw(m); d.fontmode = '1'; d.text((0, 0), txt, font=FB, fill=255)
+    a = np.array(m) > 0; assert not a[:, 120:].any(), 'atlas line too long: %r' % txt
+    at[i * 16:(i + 1) * 16][a] = ink
 def save(arr, path):
     im = Image.fromarray(arr.astype(np.uint8), 'P'); im.putpalette([c for rgb in PAL for c in rgb] + [0] * (768 - 48)); im.save(path)
 cols = 16; rows = (len(tiles) + cols - 1) // cols
@@ -87,6 +127,7 @@ for i, ch in enumerate(GLYPHS):
     assert not (np.array(big)[16:, :].any() or np.array(big)[:, 8:].any()), 'glyph %r does not fit 8x16' % ch
     dg[:, i * 8:(i + 1) * 8][a] = I_INK; adv.append(int(round(FB.getlength(ch))))
 save(dg, os.path.join(OUT, 'digits.png'))
+save(at, os.path.join(OUT, 'back_text.png'))
 with open(HDR, 'w') as h:
     h.write('// Generated by tools/art/trainer_card/build_card.py -- do not edit.\n')
     h.write('#define DR_CARD_BG_TILES %d\n#define DR_CARD_STAMP_TILE_BASE %d\n' % (NBG, NBG))
@@ -95,6 +136,13 @@ with open(HDR, 'w') as h:
     h.write('static const u8 sDrCardDigitAdvance[%d] = {%s}; // "%s"\n' % (len(GLYPHS), ', '.join(map(str, adv)), GLYPHS))
     h.write('#define DR_CARD_DIGITS_WIDTH %d\n' % (8 * len(GLYPHS)))
     h.write('#define DR_CARD_PIC_TILE_X %d\n#define DR_CARD_PIC_TILE_Y %d\n' % L['pic_tile'])
+    h.write('#define DR_CARD_BACK_WIN_LEFT %d\n#define DR_CARD_BACK_WIN_TOP %d\n#define DR_CARD_BACK_WIN_WIDTH %d\n#define DR_CARD_BACK_WIN_HEIGHT %d\n' % BACK['win'])
+    h.write('#define DR_CARD_BACK_NAME_X %d\n#define DR_CARD_BACK_TEXT_X %d\n#define DR_CARD_BACK_ROW_Y0 %d\n#define DR_CARD_BACK_ROW_STEP %d\n'
+            % (BACK['name_x'] - BACK['win'][0] * 8, BACK['text_x'] - BACK['win'][0] * 8, BACK['row_y0'] - BACK['win'][1] * 8, BACK['row_step']))
+    h.write('#define DR_CARD_ATLAS_NAME_FAINT 0\n#define DR_CARD_ATLAS_NAME_DARK 9\n#define DR_CARD_ATLAS_NOT_EARNED 18\n#define DR_CARD_ATLAS_NO_BLESSING 19\n')
+    h.write('#define DR_CARD_ATLAS_LINES %d\n' % len(ATLAS))
+    h.write('static const u8 sDrCardBlessingLine[9] = {%s}; // the atlas line of each Trial\'s blessing, 0xFF: none\n'
+            % ', '.join(str(bless_line.get(t, 255)) for t in range(9)))
     h.write('#define DR_CARD_STAMP_TILE_X0 %d\n#define DR_CARD_STAMP_TILE_STEP %d\n#define DR_CARD_STAMP_TILE_Y %d\n' % ((L['box0'][0] + 2) // 8, L['box_step'] // 8, (L['box0'][1] + 2) // 8))
 assert (L['box0'][0] + 2) % 8 == 0 and L['box_step'] % 8 == 0 and (L['box0'][1] + 2) % 8 == 0
 print('bg tiles', len(tiles), 'sheet tiles', NBG, 'digit advances', adv)
