@@ -80,8 +80,9 @@ most, no setup-and-payoff shapes; people say what they saw, know and want.
 ## Open for the user
 1. Who keeps which fire (above), the teams and the levels.
 2. The lines (above), Kimaris's especially.
-3. The four keepers' looks: a candidate board of sprites comes next (Servitor twins: one look in two colours, or two
-   looks?; Necromancer brothers: one look or two?).
+3. The four keepers' looks. **Dale: Odyssey's trainer 37** (the silver-haired man in the dark suit with violet; user
+   2026-11-30). **The twins: one look, Lugh's hair dark brown, Felix's very pale brown** (user). Gram's look and the
+   twins' are being chosen (`assets/necropolis_reference/twins_gram_fronts_v3.png`).
 4. ~~Crowley's item~~: **Leftovers** (user 2026-11-29).
 5. **Teams approved (user 2026-11-29).** No regular trainer may share a species with Kimaris's Trial team: Denth's Honedge
    became a Corvisquire (Lv 12), Alphonse's Gastly a Cubone (Lv 12) and his Shedinja a Mimikyu (Lv 20).
