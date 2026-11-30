@@ -10414,170 +10414,80 @@ const struct Item gItemsInfo[] =
 
     [ITEM_TM01] =
     {
-        .name = _("Giga Impact"),
+        .name = _("Fire Fang"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Powerful, but needs\n"
-            "recharging on\n"
-            "the next turn."),
+            "May cause flinching\n"
+            "or leave the foe\n"
+            "with a burn."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_GIGA_IMPACT,
+        .secondaryId = MOVE_FIRE_FANG,
     },
 
     [ITEM_TM02] =
     {
-        .name = _("Hyper Beam"),
+        .name = _("Thunder Fang"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Powerful, but needs\n"
-            "recharging on\n"
-            "the next turn."),
+            "May cause flinching\n"
+            "or leave the foe\n"
+            "paralyzed."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_HYPER_BEAM,
+        .secondaryId = MOVE_THUNDER_FANG,
     },
 
     [ITEM_TM03] =
     {
-        .name = _("Scorching Sands"),
+        .name = _("Ice Fang"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Throws scorching\n"
-            "sand at the foe.\n"
-            "May leave a burn."),
+            "May cause flinching\n"
+            "or leave the foe\n"
+            "frozen."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_SCORCHING_SANDS,
+        .secondaryId = MOVE_ICE_FANG,
     },
 
     [ITEM_TM04] =
     {
-        .name = _("Triple Axel"),
+        .name = _("Water Pulse"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A 3-kick attack\n"
-            "that gets stronger\n"
-            "with each hit."),
+            "Generates an\n"
+            "ultrasonic wave\n"
+            "that may confuse."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_TRIPLE_AXEL,
+        .secondaryId = MOVE_WATER_PULSE,
     },
 
     [ITEM_TM05] =
     {
-        .name = _("Electroweb"),
-        .price = 1000,
+        .name = _("Trailblaze"),
+        .price = 3000,
         .description = COMPOUND_STRING(
-            "Snares the foe\n"
-            "with an electric\n"
-            "net. Lowers Speed."),
+            "The user attacks\n"
+            "suddenly, raising\n"
+            "its Speed."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_ELECTROWEB,
+        .secondaryId = MOVE_TRAILBLAZE,
     },
 
     [ITEM_TM06] =
-    {
-        .name = _("Endeavour"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Gains power it the\n"
-            "user's HP is lower\n"
-            "than the foe's HP."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_ENDEAVOR,
-    },
-
-    [ITEM_TM07] =
-    {
-        .name = _("Dual Wingbeat"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "User slams the\n"
-            "foe with wings\n"
-            "twice in a row."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_DUAL_WINGBEAT,
-    },
-
-    [ITEM_TM08] =
-    {
-        .name = _("Burning Jealousy"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Foes that have\n"
-            "stats upped this\n"
-            "turn get burned."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_BURNING_JEALOUSY,
-    },
-
-    [ITEM_TM09] =
-    {
-        .name = _("Scald"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Shoots boiling\n"
-            "water at the foe.\n"
-            "May leave a burn."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_SCALD,
-    },
-
-    [ITEM_TM10] =
-    {
-        .name = _("Vacuum Wave"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Whirls fists to\n"
-            "send a wave that\n"
-            "strikes first."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_VACUUM_WAVE,
-    },
-
-    [ITEM_TM11] =
-    {
-        .name = _("Knock Off"),
-        .price = 2000,
-        .description = COMPOUND_STRING(
-            "Knocks away a\n"
-            "foe's held item.\n"
-            "and stops use."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_KNOCK_OFF,
-    },
-
-    [ITEM_TM12] =
     {
         .name = _("Toxic"),
         .price = 3000,
@@ -10592,279 +10502,104 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_TOXIC,
     },
 
+    [ITEM_TM07] =
+    {
+        .name = _("Rock Tomb"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Stops the foe from\n"
+            "moving with rocks\n"
+            "and cuts Speed."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_ROCK_TOMB,
+    },
+
+    [ITEM_TM08] =
+    {
+        .name = _("Low Sweep"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Attacks the foe's\n"
+            "legs lowering its\n"
+            "Speed."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_LOW_SWEEP,
+    },
+
+    [ITEM_TM09] =
+    {
+        .name = _("Pounce"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Pounces on the\n"
+            "foe and lowers\n"
+            "its Speed."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_POUNCE,
+    },
+
+    [ITEM_TM10] =
+    {
+        .name = _("Draining Kiss"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "A kiss that drains\n"
+            "HP. Heals by 3/4 of\n"
+            "the damage dealt."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_DRAINING_KISS,
+    },
+
+    [ITEM_TM11] =
+    {
+        .name = _("Thief"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "While attacking,\n"
+            "it may steal the\n"
+            "foe's held item."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_THIEF,
+    },
+
+    [ITEM_TM12] =
+    {
+        .name = _("Breaking Swipe"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Swings its tail to\n"
+            "attack. Lowers the\n"
+            "Atk of those hit."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_BREAKING_SWIPE,
+    },
+
     [ITEM_TM13] =
-    {
-        .name = _("Haze"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Creates a black\n"
-            "haze that resets\n"
-            "all stat changes."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_HAZE,
-    },
-
-    [ITEM_TM14] =
-    {
-        .name = _("Roar"),
-        .price = 5500,
-        .description = COMPOUND_STRING(
-            "Makes the foe\n"
-            "flee to end\n"
-            "the battle."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_ROAR,
-    },
-
-    [ITEM_TM15] =
-    {
-        .name = _("Close Combat"),
-        .price = 7500,
-        .description = COMPOUND_STRING(
-            "Powerful but\n"
-            "lowers the user's\n"
-            "defenses."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_CLOSE_COMBAT,
-    },
-
-    [ITEM_TM16] =
-    {
-        .name = _("Thunder"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "An immense electric\n"
-            "attack that may\n"
-            "cause paralysis."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_THUNDER,
-    },
-
-    [ITEM_TM17] =
-    {
-        .name = _("Flare Blitz"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "A reckless charge\n"
-            "that hurts the user.\n"
-            "May burn the foe."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_FLARE_BLITZ,
-    },
-
-    [ITEM_TM18] =
-    {
-        .name = _("Brave Bird"),
-        .price = 2000,
-        .description = COMPOUND_STRING(
-            "A low-altitude\n"
-            "charge that also\n"
-            "hurts the user."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_BRAVE_BIRD,
-    },
-
-    [ITEM_TM19] =
-    {
-        .name = _("Bug Buzz"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "A damaging sound\n"
-            "wave that may\n"
-            "lower Sp. Def."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_BUG_BUZZ,
-    },
-
-    [ITEM_TM20] =
-    {
-        .name = _("Hurricane"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Traps the foe\n"
-            "in a fierce wind.\n"
-            "May confuse."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_HURRICANE,
-    },
-
-    [ITEM_TM21] =
-    {
-        .name = _("Focus Blast"),
-        .price = 1000,
-        .description = COMPOUND_STRING(
-            "Attacks with full\n"
-            "power. May lower\n"
-            "target's Sp. Def."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_FOCUS_BLAST,
-    },
-
-    [ITEM_TM22] =
-    {
-        .name = _("Outrage"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "A rampage of 2-3\n"
-            "turns that leaves\n"
-            "the user confused."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_OUTRAGE,
-    },
-
-    [ITEM_TM23] =
-    {
-        .name = _("Phantom Force"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Vanishes on the\n"
-            "first turn. Strikes\n"
-            "on the next turn."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_PHANTOM_FORCE,
-    },
-
-    [ITEM_TM24] =
-    {
-        .name = _("Stone Edge"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Stabs the foe with\n"
-            "stones. High\n"
-            "critical-hit ratio."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_STONE_EDGE,
-    },
-
-    [ITEM_TM25] =
-    {
-        .name = _("Earthquake"),
-        .price = 5500,
-        .description = COMPOUND_STRING(
-            "Causes a quake\n"
-            "that has no effect\n"
-            "on flying foes."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_EARTHQUAKE,
-    },
-
-    [ITEM_TM26] =
-    {
-        .name = _("Sludge Bomb"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Hurls sludge at the\n"
-            "foe. It may poison\n"
-            "the foe."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_SLUDGE_BOMB,
-    },
-
-    [ITEM_TM27] =
-    {
-        .name = _("Wild Charge"),
-        .price = 1000,
-        .description = COMPOUND_STRING(
-            "An electrical\n"
-            "tackle that also\n"
-            "hurts the user."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_WILD_CHARGE,
-    },
-
-    [ITEM_TM28] =
-    {
-        .name = _("Blizzard"),
-        .price = 2000,
-        .description = COMPOUND_STRING(
-        #if B_USE_FROSTBITE == TRUE
-            "A snow-and-wind\n"
-            "attack that may\n"
-            "inflict frostbite."),
-        #else
-            "A brutal snow-and-\n"
-            "wind attack that\n"
-            "may freeze the foe."),
-        #endif
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_BLIZZARD,
-    },
-
-    [ITEM_TM29] =
-    {
-        .name = _("Nasty Plot"),
-        .price = 2000,
-        .description = COMPOUND_STRING(
-            "Thinks bad thoughts\n"
-            "to sharply boost\n"
-            "Sp. Atk."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_NASTY_PLOT,
-    },
-
-    [ITEM_TM30] =
     {
         .name = _("Ice Beam"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Fires an icy cold\n"
-            "beam that may\n"
-        #if B_USE_FROSTBITE == TRUE
-            "inflict frostbite."),
-        #else
-            "freeze the foe."),
-        #endif
+            "Blasts the foe with\n"
+            "an icy beam that may\n"
+            "freeze it."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -10872,37 +10607,157 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ICE_BEAM,
     },
 
-    [ITEM_TM31] =
+    [ITEM_TM14] =
     {
-        .name = _("Baton Pass"),
+        .name = _("Blizzard"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Switches out the\n"
-            "user while keeping\n"
-            "effects in play."),
+            "Hits the foe with an\n"
+            "icy storm that may\n"
+            "freeze it."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_BATON_PASS,
+        .secondaryId = MOVE_BLIZZARD,
     },
 
-    [ITEM_TM32] =
+    [ITEM_TM15] =
     {
-        .name = _("Calm Mind"),
-        .price = 2000,
+        .name = _("Hyper Beam"),
+        .price = 3000,
         .description = COMPOUND_STRING(
-            "Raises Sp. Atk and\n"
-            "Sp. Def by focusing\n"
-            "the mind."),
+            "Powerful, but needs\n"
+            "recharging on\n"
+            "the next turn."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_CALM_MIND,
+        .secondaryId = MOVE_HYPER_BEAM,
     },
 
-    [ITEM_TM33] =
+    [ITEM_TM16] =
+    {
+        .name = _("Mud Shot"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Hurls mud at\n"
+            "the foe and\n"
+            "reduces Speed."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_MUD_SHOT,
+    },
+
+    [ITEM_TM17] =
+    {
+        .name = _("Protect"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Evades attack, but\n"
+            "may fail if used in\n"
+            "succession."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_PROTECT,
+    },
+
+    [ITEM_TM18] =
+    {
+        .name = _("Infernal Parade"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Hurts a foe harder\n"
+            "if it has a status\n"
+            "ailment. May burn."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_INFERNAL_PARADE,
+    },
+
+    [ITEM_TM19] =
+    {
+        .name = _("Aerial Ace"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "An extremely fast\n"
+            "and unavoidable\n"
+            "attack."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_AERIAL_ACE,
+    },
+
+    [ITEM_TM20] =
+    {
+        .name = _("False Swipe"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "An attack that\n"
+            "leaves the foe\n"
+            "with at least 1 HP."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_FALSE_SWIPE,
+    },
+
+    [ITEM_TM21] =
+    {
+        .name = _("Knock Off"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Knocks away a\n"
+            "foe's held item.\n"
+            "and stops use."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_KNOCK_OFF,
+    },
+
+    [ITEM_TM22] =
+    {
+        .name = _("Will-O-Wisp"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Inflicts a burn\n"
+            "on the foe with\n"
+            "intense fire."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_WILL_O_WISP,
+    },
+
+    [ITEM_TM23] =
+    {
+        .name = _("Body Press"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Does more damage the\n"
+            "higher the user's\n"
+            "Def."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_BODY_PRESS,
+    },
+
+    [ITEM_TM24] =
     {
         .name = _("Thunderbolt"),
         .price = 3000,
@@ -10917,7 +10772,157 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_THUNDERBOLT,
     },
 
+    [ITEM_TM25] =
+    {
+        .name = _("Thunder"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "An immense electric\n"
+            "attack that may\n"
+            "cause paralysis."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_THUNDER,
+    },
+
+    [ITEM_TM26] =
+    {
+        .name = _("Earthquake"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Causes a quake\n"
+            "that has no effect\n"
+            "on flying foes."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_EARTHQUAKE,
+    },
+
+    [ITEM_TM27] =
+    {
+        .name = _("Psychic Fangs"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Chomps with psychic\n"
+            "fangs. Destroys any\n"
+            "barriers."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_PSYCHIC_FANGS,
+    },
+
+    [ITEM_TM28] =
+    {
+        .name = _("Throat Chop"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Chops the throat to\n"
+            "disable sound moves\n"
+            "for a while."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_THROAT_CHOP,
+    },
+
+    [ITEM_TM29] =
+    {
+        .name = _("Psychic"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "A powerful psychic\n"
+            "attack that may\n"
+            "lower Sp. Def."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_PSYCHIC,
+    },
+
+    [ITEM_TM30] =
+    {
+        .name = _("Shadow Ball"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Hurls a black\n"
+            "blob that may\n"
+            "lower Sp. Def."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_SHADOW_BALL,
+    },
+
+    [ITEM_TM31] =
+    {
+        .name = _("Bitter Blade"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "An attack that\n"
+            "absorbs half the\n"
+            "damage inflicted."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_BITTER_BLADE,
+    },
+
+    [ITEM_TM32] =
+    {
+        .name = _("Shadow Claw"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Strikes with a\n"
+            "shadow claw. High\n"
+            "critical-hit ratio."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_SHADOW_CLAW,
+    },
+
+    [ITEM_TM33] =
+    {
+        .name = _("Icicle Crash"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Drops large icicles\n"
+            "on the foe. May\n"
+            "cause flinching."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_ICICLE_CRASH,
+    },
+
     [ITEM_TM34] =
+    {
+        .name = _("Icy Wind"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "A chilling attack\n"
+            "that lowers the\n"
+            "foe's Speed."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_ICY_WIND,
+    },
+
+    [ITEM_TM35] =
     {
         .name = _("Flamethrower"),
         .price = 3000,
@@ -10932,82 +10937,52 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FLAMETHROWER,
     },
 
-    [ITEM_TM35] =
-    {
-        .name = _("Encore"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "The foe repeats\n"
-            "its last move\n"
-            "over 2-6 turns."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_ENCORE,
-    },
-
     [ITEM_TM36] =
     {
-        .name = _("Psychic"),
-        .price = 1000,
+        .name = _("Fire Blast"),
+        .price = 3000,
         .description = COMPOUND_STRING(
-            "A powerful psychic\n"
-            "attack that may\n"
-            "lower Sp. Def."),
+            "A huge blast of fire\n"
+            "that may also leave\n"
+            "the foe burned."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_PSYCHIC,
+        .secondaryId = MOVE_FIRE_BLAST,
     },
 
     [ITEM_TM37] =
     {
-        .name = _("Stealth Rock"),
-        .price = 2000,
+        .name = _("Flare Blitz"),
+        .price = 3000,
         .description = COMPOUND_STRING(
-            "Stones float\n"
-            "and hurt foes\n"
-            "switching in."),
+            "A reckless charge\n"
+            "that hurts the user.\n"
+            "May burn the foe."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_STEALTH_ROCK,
+        .secondaryId = MOVE_FLARE_BLITZ,
     },
 
     [ITEM_TM38] =
     {
-        .name = _("Shadow Ball"),
-        .price = 5500,
+        .name = _("Scald"),
+        .price = 3000,
         .description = COMPOUND_STRING(
-            "Hurls a black\n"
-            "blob that may\n"
-            "lower Sp. Def."),
+            "Shoots boiling\n"
+            "water at the foe.\n"
+            "May leave a burn."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_SHADOW_BALL,
+        .secondaryId = MOVE_SCALD,
     },
 
     [ITEM_TM39] =
-    {
-        .name = _("Giga Drain"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "An attack that\n"
-            "steals half the\n"
-            "damage dealt."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_GIGA_DRAIN,
-    },
-
-    [ITEM_TM40] =
     {
         .name = _("Liquidation"),
         .price = 3000,
@@ -11022,126 +10997,232 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_LIQUIDATION,
     },
 
-    [ITEM_TM41] =
+    [ITEM_TM40] =
     {
-        .name = _("Trick"),
+        .name = _("Hydro Pump"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Switches held items\n"
-            "with the foe."),
+            "Blasts water at high\n"
+            "power to strike the\n"
+            "foe."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_TRICK,
+        .secondaryId = MOVE_HYDRO_PUMP,
+    },
+
+    [ITEM_TM41] =
+    {
+        .name = _("Volt Switch"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Does damage then\n"
+            "switches the user\n"
+            "out."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_VOLT_SWITCH,
     },
 
     [ITEM_TM42] =
     {
-        .name = _("Will-o-Wisp"),
+        .name = _("Wild Charge"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Inflicts a burn\n"
-            "on the foe with\n"
-            "intense fire."),
+            "An electrical\n"
+            "tackle that also\n"
+            "hurts the user."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_WILL_O_WISP,
+        .secondaryId = MOVE_WILD_CHARGE,
     },
 
     [ITEM_TM43] =
     {
-        .name = _("X-Scissor"),
+        .name = _("Thunder Wave"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Slashes the foe\n"
-            "with crossed\n"
-            "scythes/claws..."),
+            "A weak jolt of\n"
+            "electricity that\n"
+            "paralyses the foe."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_X_SCISSOR,
+        .secondaryId = MOVE_THUNDER_WAVE,
     },
 
     [ITEM_TM44] =
     {
-        .name = _("Substitute"),
+        .name = _("Giga Drain"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Creates a decoy\n"
-            "using 1/4 of the\n"
-            "user's max HP."),
+            "An attack that\n"
+            "steals half the\n"
+            "damage dealt."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_SUBSTITUTE,
+        .secondaryId = MOVE_GIGA_DRAIN,
     },
 
     [ITEM_TM45] =
     {
-        .name = _("Dragon Dance"),
+        .name = _("Energy Ball"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A mystical dance\n"
-            "that increases\n"
-            "Attack and Speed."),
+            "Draws power from\n"
+            "nature to attack.\n"
+            "May lower Sp. Def."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_DRAGON_DANCE,
+        .secondaryId = MOVE_ENERGY_BALL,
     },
 
     [ITEM_TM46] =
     {
-        .name = _("Iron Head"),
+        .name = _("Seed Bomb"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Slams the foe with\n"
-            "a hard head. May\n"
-            "cause flinching."),
+            "A barrage of\n"
+            "seeds is fired\n"
+            "at the foe."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_IRON_HEAD,
+        .secondaryId = MOVE_SEED_BOMB,
     },
 
     [ITEM_TM47] =
     {
-        .name = _("Dark Pulse"),
+        .name = _("Sappy Seed"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Attacks with a\n"
-            "horrible aura. May\n"
-            "cause flinching."),
+            "Giant stalk scatters\n"
+            "seeds that drain HP\n"
+            "every turn."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_DARK_PULSE,
+        .secondaryId = MOVE_SAPPY_SEED,
     },
 
     [ITEM_TM48] =
     {
-        .name = _("Flash Cannon"),
+        .name = _("Triple Axel"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Releases a blast\n"
-            "of light that may\n"
-            "lower Sp. Def."),
+            "A 3-kick attack\n"
+            "that gets stronger\n"
+            "with each hit."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_FLASH_CANNON,
+        .secondaryId = MOVE_TRIPLE_AXEL,
     },
 
     [ITEM_TM49] =
+    {
+        .name = _("Drain Punch"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "An attack that\n"
+            "steals half the\n"
+            "damage dealt."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_DRAIN_PUNCH,
+    },
+
+    [ITEM_TM50] =
+    {
+        .name = _("Close Combat"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Powerful but\n"
+            "lowers the user's\n"
+            "defenses."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_CLOSE_COMBAT,
+    },
+
+    [ITEM_TM51] =
+    {
+        .name = _("Focus Blast"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Attacks with full\n"
+            "power. May lower\n"
+            "target's Sp. Def."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_FOCUS_BLAST,
+    },
+
+    [ITEM_TM52] =
+    {
+        .name = _("Bulk Up"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Bulks up the body\n"
+            "to boost both\n"
+            "Attack & Defense."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_BULK_UP,
+    },
+
+    [ITEM_TM53] =
+    {
+        .name = _("Sludge Bomb"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Hurls sludge at the\n"
+            "foe. It may poison\n"
+            "the foe."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_SLUDGE_BOMB,
+    },
+
+    [ITEM_TM54] =
+    {
+        .name = _("Poison Jab"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "A stabbing attack\n"
+            "that may poison the\n"
+            "foe."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_POISON_JAB,
+    },
+
+    [ITEM_TM55] =
     {
         .name = _("Toxic Spikes"),
         .price = 3000,
@@ -11156,52 +11237,217 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_TOXIC_SPIKES,
     },
 
-    [ITEM_TM50] =
+    [ITEM_TM56] =
     {
-        .name = _("Spikes"),
+        .name = _("Earth Power"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Sets spikes that\n"
-            "damage foes on\n"
-            "switch-in."),
+            "Makes the ground\n"
+            "erupt with power.\n"
+            "May lower Sp. Def."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_SPIKES,
+        .secondaryId = MOVE_EARTH_POWER,
     },
 
-    [ITEM_TM51] =
+    [ITEM_TM57] =
     {
-        .name = _("Swords Dance"),
+        .name = _("Stomping Tantrum"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A fighting dance\n"
-            "that sharply\n"
-            "raises Attack."),
+            "Stomps around\n"
+            "angrily. Stronger\n"
+            "after a failure."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_SWORDS_DANCE, // Todo
+        .secondaryId = MOVE_STOMPING_TANTRUM,
     },
 
-    [ITEM_TM52] =
+    [ITEM_TM58] =
     {
-        .name = _("Taunt"),
+        .name = _("Acrobatics"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Taunts the foe\n"
-            "into using only\n"
-            "attack moves."),
+            "Does double damage\n"
+            "if the user has no\n"
+            "held item."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_TAUNT, // Todo
+        .secondaryId = MOVE_ACROBATICS,
     },
 
-    [ITEM_TM53] =
+    [ITEM_TM59] =
+    {
+        .name = _("Dual Wingbeat"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "User slams the\n"
+            "foe with wings\n"
+            "twice in a row."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_DUAL_WINGBEAT,
+    },
+
+    [ITEM_TM60] =
+    {
+        .name = _("Hurricane"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Traps the foe\n"
+            "in a fierce wind.\n"
+            "May confuse."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_HURRICANE,
+    },
+
+    [ITEM_TM61] =
+    {
+        .name = _("Zen Headbutt"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Hits with a strong\n"
+            "headbutt. May\n"
+            "cause flinching."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_ZEN_HEADBUTT,
+    },
+
+    [ITEM_TM62] =
+    {
+        .name = _("Psyshock"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "A psychic wave that\n"
+            "hits the foe's\n"
+            "physical Defense."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_PSYSHOCK,
+    },
+
+    [ITEM_TM63] =
+    {
+        .name = _("Calm Mind"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Raises Sp. Atk and\n"
+            "Sp. Def by focusing\n"
+            "the mind."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_CALM_MIND,
+    },
+
+    [ITEM_TM64] =
+    {
+        .name = _("Trick Room"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Slower Pokémon get\n"
+            "to move first for 5\n"
+            "turns."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_TRICK_ROOM,
+    },
+
+    [ITEM_TM65] =
+    {
+        .name = _("Reflect"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Creates a wall of\n"
+            "light that weakens\n"
+            "physical attacks."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_REFLECT,
+    },
+
+    [ITEM_TM66] =
+    {
+        .name = _("Light Screen"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Creates a wall of\n"
+            "light that lowers\n"
+            "Sp. Atk damage."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_LIGHT_SCREEN,
+    },
+
+    [ITEM_TM67] =
+    {
+        .name = _("U-turn"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Does damage then\n"
+            "switches the user\n"
+            "out."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_U_TURN,
+    },
+
+    [ITEM_TM68] =
+    {
+        .name = _("X-Scissor"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Slashes the foe\n"
+            "with crossed\n"
+            "scythes/claws..."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_X_SCISSOR,
+    },
+
+    [ITEM_TM69] =
+    {
+        .name = _("Bug Buzz"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "A damaging sound\n"
+            "wave that may\n"
+            "lower Sp. Def."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_BUG_BUZZ,
+    },
+
+    [ITEM_TM70] =
     {
         .name = _("Rock Slide"),
         .price = 3000,
@@ -11213,10 +11459,279 @@ const struct Item gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_ROCK_SLIDE, // Todo
+        .secondaryId = MOVE_ROCK_SLIDE,
     },
 
-    [ITEM_TM54] =
+    [ITEM_TM71] =
+    {
+        .name = _("Stone Edge"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Stabs the foe with\n"
+            "stones. High\n"
+            "critical-hit ratio."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_STONE_EDGE,
+    },
+
+    [ITEM_TM72] =
+    {
+        .name = _("Stealth Rock"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Stones float\n"
+            "and hurt foes\n"
+            "switching in."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_STEALTH_ROCK,
+    },
+
+    [ITEM_TM73] =
+    {
+        .name = _("Power Gem"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Attacks with rays of\n"
+            "light that sparkle\n"
+            "like diamonds."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_POWER_GEM,
+    },
+
+    [ITEM_TM74] =
+    {
+        .name = _("Poltergeist"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Control foe's item\n"
+            "to attack. Fails if\n"
+            "foe has no item."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_POLTERGEIST,
+    },
+
+    [ITEM_TM75] =
+    {
+        .name = _("Phantom Force"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Vanishes on the\n"
+            "first turn. Strikes\n"
+            "on the next turn."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_PHANTOM_FORCE,
+    },
+
+    [ITEM_TM76] =
+    {
+        .name = _("Dragon Claw"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Slashes the foe\n"
+            "with sharp claws."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_DRAGON_CLAW,
+    },
+
+    [ITEM_TM77] =
+    {
+        .name = _("Dragon Pulse"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Generates a shock\n"
+            "wave to damage the\n"
+            "foe."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_DRAGON_PULSE,
+    },
+
+    [ITEM_TM78] =
+    {
+        .name = _("Outrage"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "A rampage of 2-3\n"
+            "turns that leaves\n"
+            "the user confused."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_OUTRAGE,
+    },
+
+    [ITEM_TM79] =
+    {
+        .name = _("Dragon Dance"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "A mystical dance\n"
+            "that increases\n"
+            "Attack and Speed."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_DRAGON_DANCE,
+    },
+
+    [ITEM_TM80] =
+    {
+        .name = _("Dark Pulse"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Attacks with a\n"
+            "horrible aura. May\n"
+            "cause flinching."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_DARK_PULSE,
+    },
+
+    [ITEM_TM81] =
+    {
+        .name = _("Nasty Plot"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Thinks bad thoughts\n"
+            "to sharply boost\n"
+            "Sp. Atk."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_NASTY_PLOT,
+    },
+
+    [ITEM_TM82] =
+    {
+        .name = _("Taunt"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Taunts the foe\n"
+            "into using only\n"
+            "attack moves."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_TAUNT,
+    },
+
+    [ITEM_TM83] =
+    {
+        .name = _("Iron Head"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Slams the foe with\n"
+            "a hard head. May\n"
+            "cause flinching."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_IRON_HEAD,
+    },
+
+    [ITEM_TM84] =
+    {
+        .name = _("Flash Cannon"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Releases a blast\n"
+            "of light that may\n"
+            "lower Sp. Def."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_FLASH_CANNON,
+    },
+
+    [ITEM_TM85] =
+    {
+        .name = _("Play Rough"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Plays rough with the\n"
+            "foe. May lower\n"
+            "Attack."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_PLAY_ROUGH,
+    },
+
+    [ITEM_TM86] =
+    {
+        .name = _("Dazzling Gleam"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Damages foes by\n"
+            "emitting a bright\n"
+            "flash."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_DAZZLING_GLEAM,
+    },
+
+    [ITEM_TM87] =
+    {
+        .name = _("Swords Dance"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "A fighting dance\n"
+            "that sharply\n"
+            "raises Attack."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_SWORDS_DANCE,
+    },
+
+    [ITEM_TM88] =
+    {
+        .name = _("Substitute"),
+        .price = 3000,
+        .description = COMPOUND_STRING(
+            "Creates a decoy\n"
+            "using 1/4 of the\n"
+            "user's max HP."),
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .secondaryId = MOVE_SUBSTITUTE,
+    },
+
+    [ITEM_TM89] =
     {
         .name = _("Rest"),
         .price = 3000,
@@ -11231,81 +11746,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_REST,
     },
 
-    [ITEM_TM55] =
-    {
-        .name = _("Thunder Wave"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "A weak jolt of\n"
-            "electricity that\n"
-            "paralyses the foe."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_THUNDER_WAVE, // Todo
-    },
-
-    [ITEM_TM56] =
-    {
-        .name = _("Dazzling Gleam"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Damages foes by\n"
-            "emitting a bright\n"
-            "flash."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_DAZZLING_GLEAM, // Todo
-    },
-
-    [ITEM_TM57] =
-    {
-        .name = _("Dragon Claw"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Slashes the foe\n"
-            "with sharp claws."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_DRAGON_CLAW, // Todo
-    },
-
-    [ITEM_TM58] =
-    {
-        .name = _("Drain Punch"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "An attack that\n"
-            "steals half the\n"
-            "damage dealt."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_DRAIN_PUNCH, // Todo
-    },
-
-    [ITEM_TM59] =
-    {
-        .name = _("Seed Bomb"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "A barrage of\n"
-            "seeds is fired\n"
-            "at the foe."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_SEED_BOMB, // Todo
-    },
-
-    [ITEM_TM60] =
+    [ITEM_TM90] =
     {
         .name = _("Sleep Talk"),
         .price = 3000,
@@ -11316,427 +11757,7 @@ const struct Item gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_SLEEP_TALK, // Todo
-    },
-
-    [ITEM_TM61] =
-    {
-        .name = _("Bulk Up"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Bulks up the body\n"
-            "to boost both\n"
-            "Attack & Defense."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_BULK_UP, // Todo
-    },
-
-    [ITEM_TM62] =
-    {
-        .name = _("Shadow Claw"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Strikes with a\n"
-            "shadow claw. High\n"
-            "critical-hit ratio."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_SHADOW_CLAW, // Todo
-    },
-
-    [ITEM_TM63] =
-    {
-        .name = _("U-Turn"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Does damage then\n"
-            "switches the user\n"
-            "out."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_U_TURN, // Todo
-    },
-
-    [ITEM_TM64] =
-    {
-        .name = _("Zen Headbutt"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Hits with a strong\n"
-            "headbutt. May\n"
-            "cause flinching."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_ZEN_HEADBUTT, // Todo
-    },
-
-    [ITEM_TM65] =
-    {
-        .name = _("False Swipe"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "An attack that\n"
-            "leaves the foe\n"
-            "with at least 1 HP."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_FALSE_SWIPE, // Todo
-    },
-
-    [ITEM_TM66] =
-    {
-        .name = _("Volt Switch"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Does damage then\n"
-            "switches the user\n"
-            "out."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_VOLT_SWITCH, // Todo
-    },
-
-    [ITEM_TM67] =
-    {
-        .name = _("Endure"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Endures attacks\n"
-            "for 1 turn,\n"
-            "leaving 1 HP."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_ENDURE, // Todo
-    },
-
-    [ITEM_TM68] =
-    {
-        .name = _("Stored Power"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Stronger if the\n"
-            "user has more\n"
-            "stat boosts."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_STORED_POWER, // Todo
-    },
-
-    [ITEM_TM69] =
-    {
-        .name = _("Mud Shot"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Hurls mud at\n"
-            "the foe and\n"
-            "reduces Speed."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_MUD_SHOT, // Todo
-    },
-
-    [ITEM_TM70] =
-    {
-        .name = _("Icy Wind"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "A chilling attack\n"
-            "that lowers the\n"
-            "foe's Speed."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_ICY_WIND, // Todo
-    },
-
-    [ITEM_TM71] =
-    {
-        .name = _("Hex"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Does damage on\n"
-            "foes with a\n"
-            "status ailment."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_HEX, // Todo
-    },
-
-    [ITEM_TM72] =
-    {
-        .name = _("Aerial Ace"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "An extremely fast\n"
-            "and unavoidable\n"
-            "attack."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_AERIAL_ACE, // Todo
-    },
-
-    [ITEM_TM73] =
-    {
-        .name = _("Facade"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Boosts damage when\n"
-            "burned, poisoned,\n"
-            "or paralysed."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_FACADE, // Todo
-    },
-
-    [ITEM_TM74] =
-    {
-        .name = _("Pounce"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Pounces on the\n"
-            "foe and lowers\n"
-            "its Speed."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_POUNCE, // Todo
-    },
-
-    [ITEM_TM75] =
-    {
-        .name = _("Trailblaze"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "The user attacks\n"
-            "suddenly, raising\n"
-            "its Speed."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_TRAILBLAZE, // Todo
-    },
-
-    [ITEM_TM76] =
-    {
-        .name = _("Thief"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "While attacking,\n"
-            "it may steal the\n"
-            "foe's held item."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_THIEF, // Todo
-    },
-
-    [ITEM_TM77] =
-    {
-        .name = _("Confuse Ray"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "A sinister ray\n"
-            "that confuses\n"
-            "the foe."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_CONFUSE_RAY, // Todo
-    },
-
-    [ITEM_TM78] =
-    {
-        .name = _("Acrobatics"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Does double damage\n"
-            "if the user has no\n"
-            "held item."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_ACROBATICS, // Todo
-    },
-
-    [ITEM_TM79] =
-    {
-        .name = _("Acid Spray"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Sprays a toxic\n"
-            "acid. Sharply\n"
-            "lowers Sp. Def."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_ACID_SPRAY, // Todo
-    },
-
-    [ITEM_TM80] =
-    {
-        .name = _("Water Pulse"),
-        .price = 3000,
-        .description = COMPOUND_STRING(
-            "Generates an\n"
-            "ultrasonic wave\n"
-            "that may confuse."),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_WATER_PULSE, // Todo
-    },
-
-    [ITEM_TM81] =
-    {
-        .name = _("TM81"),
-        .price = 3000,
-        .description = sQuestionMarksDesc, // Todo
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_NONE, // Todo
-    },
-
-    [ITEM_TM82] =
-    {
-        .name = _("TM82"),
-        .price = 3000,
-        .description = sQuestionMarksDesc, // Todo
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_NONE, // Todo
-    },
-
-    [ITEM_TM83] =
-    {
-        .name = _("TM83"),
-        .price = 3000,
-        .description = sQuestionMarksDesc, // Todo
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_NONE, // Todo
-    },
-
-    [ITEM_TM84] =
-    {
-        .name = _("TM84"),
-        .price = 3000,
-        .description = sQuestionMarksDesc, // Todo
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_NONE, // Todo
-    },
-
-    [ITEM_TM85] =
-    {
-        .name = _("TM85"),
-        .price = 3000,
-        .description = sQuestionMarksDesc, // Todo
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_NONE, // Todo
-    },
-
-    [ITEM_TM86] =
-    {
-        .name = _("TM86"),
-        .price = 3000,
-        .description = sQuestionMarksDesc, // Todo
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_NONE, // Todo
-    },
-
-    [ITEM_TM87] =
-    {
-        .name = _("TM87"),
-        .price = 3000,
-        .description = sQuestionMarksDesc, // Todo
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_NONE, // Todo
-    },
-
-    [ITEM_TM88] =
-    {
-        .name = _("TM88"),
-        .price = 3000,
-        .description = sQuestionMarksDesc, // Todo
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_NONE, // Todo
-    },
-
-    [ITEM_TM89] =
-    {
-        .name = _("TM89"),
-        .price = 3000,
-        .description = sQuestionMarksDesc, // Todo
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_NONE, // Todo
-    },
-
-    [ITEM_TM90] =
-    {
-        .name = _("TM90"),
-        .price = 3000,
-        .description = sQuestionMarksDesc, // Todo
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_NONE, // Todo
+        .secondaryId = MOVE_SLEEP_TALK,
     },
 
     [ITEM_TM91] =
