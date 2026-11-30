@@ -31,7 +31,13 @@ compressed. Fantasma's art is public assets (user 2026-11-22).
 - MonoMyth (user asked for its Webbed Woods background with webs): its one battle background table (0x84EC24C,
   44 entries, `tools/art/battle_bg/lz_bgs.py`) holds only the Platinum-style gradient skies with a platform; none
   has webs, nor any painted forest. Sheet: `assets/battle_bg/monomyth/mm_sheet.png`.
-- Not yet looked at: Crown, Odyssey, Ghost Grey (FireRed tables at 0x824EE9C/0x824EE74), Pisces, Lazarus.
+- Crown, Odyssey, Ghost Grey (FireRed): the battle background table starts at 0x824EE34 in all three (20-byte
+  entries; a first read started one entry field off and drew garbage). Also searched by data (`/tmp`-style scan:
+  every LZ77 32x32/32x64 tilemap in the ROM, its nearest tileset and palette), which finds backgrounds outside any
+  table. Crown: only FireRed's 20 platform-and-gradient backgrounds. Odyssey: 20, many painted in the Emerald style
+  (forest meadow by the sea, beach, open sea, dark forest, snowy wood, caves, a waterfall pool, a jungle temple, a
+  desert, a volcano, a swamp, a Kraken); `assets/battle_bg/odyssey/odyssey_sheet.png`. Ghost Grey: greyscale and
+  joke backgrounds only. Pisces (0x84A5DBC): 23 platform backgrounds. Lazarus: no table found (probably smol).
 
 Walked (2026-11-29): Hollow Hill (Bend and Dover, Rip, Glaive, a wild Phantump), Mirroh Gate (Edric), the
 Necropolis grounds (Morwen); `assets/battle_bg/ingame_ch1_battle_bgs_v1.png`.
