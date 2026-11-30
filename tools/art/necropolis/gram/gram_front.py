@@ -59,7 +59,7 @@ def build():
     for x in range(35, 41): out[60, x] = K
     for x in range(24, 27): out[61, x] = K
     for x in range(36, 40): out[61, x] = K
-    return Image.fromarray(out)
+    return Image.fromarray(out).transpose(Image.FLIP_LEFT_RIGHT)     # facing the other way (user 2026-11-30)
 
 
 if __name__ == '__main__':
