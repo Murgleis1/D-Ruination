@@ -2,6 +2,7 @@
 #include "config/battle.h"
 #include "config/item.h"
 #include "constants/global.h"
+#include "constants/dr_blessings.h"
 #include "constants/portraits.h"
 #include "constants/apprentice.h"
 #include "constants/battle.h"

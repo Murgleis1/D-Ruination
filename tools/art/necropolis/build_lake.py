@@ -13,6 +13,7 @@ arch (21, 4) warps up to Kimaris's chamber (solid until the Trial opens it). The
 for the frozen bank. The four bonfires are built unlit; their lit metatiles (the ghost flame, animated by
 InitTilesetAnim_NecropolisLake) are listed in data/maps/NecropolisLake/bonfires.json for the Trial's setmetatile.
 With DR_LAKE_TEST=1 every bonfire is lit on entry (a test build; rebuild without it).
+After a rebuild run trial_lake.py again (the Trial's keepers, the open arch, the arch's sign; 2026-11-30).
 Usage: python3 tools/art/necropolis/build_lake.py   (then make)
 """
 import os, sys, json
@@ -108,7 +109,11 @@ def main():
                                                        for k in sorted(lit) for c in lit[k]) + '    }\n'
     pory += '}\n\nscript NecropolisLake_EventScript_Necromancer {\n    lock\n    faceplayer\n' \
             '    msgbox("(A necromancer of House Langerin.\\nNo battle yet: the Trial is not written.)")\n    release\n}\n'
-    open(os.path.join(d, 'scripts.pory'), 'w').write(pory)
+    sp = os.path.join(d, 'scripts.pory')                          # (the Trial's scripts are written by hand: never over them)
+    if TEST or not os.path.exists(sp) or 'No battle yet' in open(sp).read():
+        open(sp, 'w').write(pory)
+    else:
+        print('scripts.pory kept (the Trial); run tools/art/necropolis/trial_lake.py again for the keepers and the open arch')
     anim_code(first)
 
 def anim_code(first):

@@ -24,3 +24,36 @@ script Route13_EventScript_ToMtMirroh9 {
     setvar(VAR_TEMP_1, 1)
     warp(MAP_MT_MIRROH_EXTERIOR, 39, 78)
 }
+
+// ---- The Mt. Mirroh trail at the fork (2026-11-30): a Langerin guard holds it for Kimaris until the Wraith Badge ----
+// (the Templar at Mt. Mirroh's own entrance, who wants Ambrose visited first, comes with the Citadel's stage)
+raw `
+    .set LOCALID_R13_TRAIL_GUARD, 1
+`
+
+script DR_R13_TrailGuard {
+    lock
+    faceplayer
+    if (flag(FLAG_BADGE01_GET)) {
+        msgbox(format("Lord Kimaris sent word down that you've earned his Wraith Badge. The trail to Mt. Mirroh is yours, Rainhawk. The grey robes have been seen above the switchbacks, so keep your Pokémon close."))
+    } else {
+        msgbox(format("This trail climbs to Mt. Mirroh. Lord Kimaris has closed it to any Trainer who hasn't earned his Wraith Badge. The paved road east leads to Templar Citadel, and it's open to all."))
+    }
+    release
+    end
+}
+
+script DR_R13_TrailGate {
+    if (flag(FLAG_BADGE01_GET)) {
+        end
+    }
+    lockall
+    applymovement(LOCALID_R13_TRAIL_GUARD, moves(face_left))
+    waitmovement(0)
+    msgbox(format("This trail climbs to Mt. Mirroh. Lord Kimaris has closed it to any Trainer who hasn't earned his Wraith Badge. The paved road east leads to Templar Citadel, and it's open to all."))
+    closemessage
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down))
+    waitmovement(0)
+    releaseall
+    end
+}

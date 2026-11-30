@@ -1,9 +1,118 @@
+// The Necropolis Trial (Trial 1) on the Lake of Lament (2026-11-30). Lines: docs/necropolis_trial_draft.md, the user's
+// revision (2026-11-30). Each keeper guards a bonfire; beaten, the fire lights (FLAG_DR_NECRO_FIRE_*). With all four
+// lit the bronze demon's mouth at the head of the lake opens on Kimaris's chamber. Metatile ids: bonfires.json
+// (build_lake.py writes the fires, tools/art/necropolis/trial_lake.py the open arch, keepers and sign).
+
 mapscripts NecropolisLake_MapScripts {
+    MAP_SCRIPT_ON_LOAD {
+        call(DR_NL_LightTheFires)
+    }
 }
 
-script NecropolisLake_EventScript_Necromancer {
-    lock
-    faceplayer
-    msgbox("(A necromancer of House Langerin.\nNo battle yet: the Trial is not written.)")
+// setmetatile does not last when the map reloads: every lit fire, and the open arch, set again on each load
+script DR_NL_LightTheFires {
+    if (flag(FLAG_DR_NECRO_FIRE_NW)) {
+        setmetatile(3, 8, 699, TRUE)
+        setmetatile(3, 9, 700, TRUE)
+    }
+    if (flag(FLAG_DR_NECRO_FIRE_NE)) {
+        setmetatile(37, 8, 697, FALSE)
+        setmetatile(37, 9, 698, TRUE)
+    }
+    if (flag(FLAG_DR_NECRO_FIRE_SW)) {
+        setmetatile(3, 27, 703, FALSE)
+        setmetatile(3, 28, 704, TRUE)
+    }
+    if (flag(FLAG_DR_NECRO_FIRE_SE)) {
+        setmetatile(37, 27, 701, FALSE)
+        setmetatile(37, 28, 702, TRUE)
+    }
+    if (flag(FLAG_DR_NECRO_FIRE_NW) && flag(FLAG_DR_NECRO_FIRE_NE) && flag(FLAG_DR_NECRO_FIRE_SW) && flag(FLAG_DR_NECRO_FIRE_SE)) {
+        setmetatile(21, 4, 705, FALSE)
+    }
+    return
+}
+
+// a keeper beaten: the fire flares up (the fourth: the seal breaks)
+script DR_NL_FireFlares {
+    call(DR_NL_LightTheFires)
+    special(DrawWholeMapView)
+    playse(SE_M_EMBER)
+    waitse
+    if (flag(FLAG_DR_NECRO_FIRE_NW) && flag(FLAG_DR_NECRO_FIRE_NE) && flag(FLAG_DR_NECRO_FIRE_SW) && flag(FLAG_DR_NECRO_FIRE_SE)) {
+        msgbox(format("The fourth flame takes. Somewhere to the north, a seal breaks with a sound like cracking ice."), MSGBOX_DEFAULT)
+        playse(SE_ICE_BREAK)
+        waitse
+    } else {
+        msgbox(format("The bonfire flares up in a cold ghost flame."), MSGBOX_DEFAULT)
+    }
+    return
+}
+
+script DR_NL_Arch {
+    if (flag(FLAG_DR_NECRO_FIRE_NW) && flag(FLAG_DR_NECRO_FIRE_NE) && flag(FLAG_DR_NECRO_FIRE_SW) && flag(FLAG_DR_NECRO_FIRE_SE)) {
+        end
+    }
+    msgbox(format("A cold seal fills the bronze demon's mouth."), MSGBOX_SIGN)
+    end
+}
+
+// ---- Lugh, the SW bonfire ----
+script DR_NL_Lugh {
+    trainerbattle_single(TRAINER_DR_NECRO_LUGH, format("Welcome to the Lake of Lament, Rainhawk. I am Lugh, a servitor of the Langerin family and an apprentice to the arts of necromancy. We have just recently obtained the level of necessary skill and knowledge to harness Ghost-types in battle, so I hope you will give me a good fight!"), format("You beat me, so the bonfire is now alight! Lord Dale won't be pleased."), DR_NL_LughLit)
+    msgbox(format("Isn't it amazing how Ghosts have natural immunity to the physical power of Normal and Fighting types? And in the case of the Gastly line, they often have Ground immunity on top of that due to their ability to levitate."), MSGBOX_NPC)
+    end
+}
+
+script DR_NL_LughLit {
+    setflag(FLAG_DR_NECRO_FIRE_SW)
+    call(DR_NL_FireFlares)
+    msgbox(format("Isn't it amazing how Ghosts have natural immunity to the physical power of Normal and Fighting types? And in the case of the Gastly line, they often have Ground immunity on top of that due to their ability to levitate."), MSGBOX_DEFAULT)
     release
+    end
+}
+
+// ---- Felix, the SE bonfire ----
+script DR_NL_Felix {
+    trainerbattle_single(TRAINER_DR_NECRO_FELIX, format("Greetings challenger, I am Felix. My brother Lugh and I are servitors of the Langerin family, and like them we are Ghost-type specialists. Let's see if you have what it takes to challenge my masters!"), format("Congratulations, the bonfire is lit. You won't have such an easy time against Lord Gram, however."), DR_NL_FelixLit)
+    msgbox(format("A little advice for you. Lord Kimaris's Pokémon often cast Will-O-Wisp, and a burned Pokémon who is physically inclined strikes with only half its strength. Fire-types cannot be burned at all."), MSGBOX_NPC)
+    end
+}
+
+script DR_NL_FelixLit {
+    setflag(FLAG_DR_NECRO_FIRE_SE)
+    call(DR_NL_FireFlares)
+    msgbox(format("A little advice for you. Lord Kimaris's Pokémon often cast Will-O-Wisp, and a burned Pokémon who is physically inclined strikes with only half its strength. Fire-types cannot be burned at all."), MSGBOX_DEFAULT)
+    release
+    end
+}
+
+// ---- Dale Langerin, the NW bonfire ----
+script DR_NL_Dale {
+    trainerbattle_single(TRAINER_DR_NECRO_DALE, format("Greetings, foolish challenger. I am Dale Langerin, eldest of the House of Langerin. Eight winters ago, Champion Rhydia named our youngest brother Kimaris head of the house, and Gram and I were tasked to test the mettle of those who believe themselves worthy of the Wraith Badge's Trial. Are you worthy? We will see right now."), format("Well fought. The fire is yours. It has not had a reason to burn in many months, so consider yourself in rare company."), DR_NL_DaleLit)
+    msgbox(format("I'll throw you a bone...no pun intended. Kimaris's Shedinja can be harmed only by Fire, Flying, Rock, Ghost or Dark moves. The power of its Wonder Guard makes it immune to all other types."), MSGBOX_NPC)
+    end
+}
+
+script DR_NL_DaleLit {
+    setflag(FLAG_DR_NECRO_FIRE_NW)
+    call(DR_NL_FireFlares)
+    msgbox(format("I'll throw you a bone...no pun intended. Kimaris's Shedinja can be harmed only by Fire, Flying, Rock, Ghost or Dark moves. The power of its Wonder Guard makes it immune to all other types."), MSGBOX_DEFAULT)
+    release
+    end
+}
+
+// ---- Gram Langerin, the NE bonfire ----
+script DR_NL_Gram {
+    trainerbattle_single(TRAINER_DR_NECRO_GRAM, format("I am Gram Langerin, second son of House Langerin. A few men in grey robes came down to this lake twice since the first snow, and Dale and I drove them back. Their impunity and lack of respect for the dead has filled me with rage, and I'm craving a good fight. Let us see if you can deliver."), format("Impressive. The bonfire is now alight. When all four burn, only then will the door to our youngest brother's chamber open."), DR_NL_GramLit)
+    msgbox(format("Out of respect for you, I'll share this much. Kimaris leans on Curse, and that blasted Spiritomb of his can use it with priority due to its unique Prankster ability. Be wary of it."), MSGBOX_NPC)
+    end
+}
+
+script DR_NL_GramLit {
+    setflag(FLAG_DR_NECRO_FIRE_NE)
+    call(DR_NL_FireFlares)
+    msgbox(format("Out of respect for you, I'll share this much. Kimaris leans on Curse, and that blasted Spiritomb of his can use it with priority due to its unique Prankster ability. Be wary of it."), MSGBOX_DEFAULT)
+    release
+    end
 }

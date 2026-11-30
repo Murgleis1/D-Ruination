@@ -1,8 +1,77 @@
+// The Necropolis Trial's end: Kimaris Langerin and Crowley in his chamber (2026-11-30). Lines: docs/
+// necropolis_trial_draft.md, the user's revision (2026-11-30). Crowley (shiny Spiritomb) stands beside him throughout.
+// Won: the Wraith Badge (a stamp on the ID Card: the level cap rises), the Wraith blessing for the party
+// (src/dr_blessings.c), and TM18 Infernal Parade.
+
+raw `
+    .set LOCALID_KIMARIS, 1
+    .set LOCALID_CROWLEY, 2
+`
+
 mapscripts KimarisChamber_MapScripts {}
 
-script KimarisChamber_EventScript_Kimaris {
+script DR_KC_Kimaris {
     lock
     faceplayer
-    msgbox("(Kimaris Langerin waits atop the skull.\nThe Trial is not written yet.)")
+    if (flag(FLAG_BADGE01_GET)) {
+        speakername("Kimaris")
+        msgbox(format("The guard at the fork on Route 13 will let you up the trail to Mt. Mirroh now. Call on Archbishop Ambrose at Templar Citadel before you climb, for he expects you."))
+        release
+        end
+    }
+    if (!flag(FLAG_DR_KIMARIS_MET)) {
+        speakername("Kimaris")
+        msgbox(format("Aha...the masked Rainhawk that has everyone so fired up. Welcome to my humble abode, Challenger of the Nine Trials. Cadmus let me know you were coming, though you arrived sooner than I anticipated."))
+        closemessage
+        applymovement(LOCALID_KIMARIS, moves(face_right))
+        waitmovement(0)
+        speakername("Kimaris")
+        msgbox(format("As you can see, my manifold son Crowley is awake and happy as a Houndstone in a midnight crypt. Who's the bestest evil legion of damned souls in the worlddddd?! You areeee."))
+        closemessage
+        applymovement(LOCALID_CROWLEY, moves(face_left delay_4 face_up delay_4 face_right delay_4 face_down delay_4 face_left delay_4 face_up delay_4 face_right delay_4 face_down))
+        waitmovement(0)
+        playmoncry(SPECIES_SPIRITOMB, CRY_MODE_NORMAL)
+        applymovement(LOCALID_CROWLEY, moves(jump_in_place_down jump_in_place_down))
+        waitmovement(0)
+        waitmoncry
+        applymovement(LOCALID_KIMARIS, moves(face_down))
+        waitmovement(0)
+        speakername("Kimaris")
+        msgbox(format("Now then.... the spirits in this region tell me many things, but they cannot seem to get a true read on you. Intriguing as that may be.... I do not plan to lose here, not on my pride as a Trial Baron of the Empire and all that entails. Let us see if you can create a miracle today!"))
+        setflag(FLAG_DR_KIMARIS_MET)
+    } else {
+        speakername("Kimaris")
+        msgbox(format("Let us see if you can create a miracle today!"))
+    }
+    closemessage
+    trainerbattle_no_intro(TRAINER_DR_KIMARIS, format("You are more than I could have hoped for Rainhawk. We have much to discuss after that. And Crowley, my darling boy, you were magnificent. Papa is so very proud of you!"))
+    speakername("Kimaris")
+    msgbox(format("Here is the Wraith Badge stamp, Master Alban. It will raise your level cap and some other minor benefits. See more details on your card."))
+    closemessage
+    playfanfare(MUS_OBTAIN_BADGE)
+    message(format("Kimaris stamps your card. You have passed the Trial!"))
+    waitmessage
+    waitfanfare
+    setflag(FLAG_BADGE01_GET)
+    setvar(VAR_0x8004, DR_TRIAL_WRAITH)
+    special(DrGrantTrialBlessing)
+    closemessage
+    speakername("Kimaris")
+    msgbox(format("In addition, here is a special TM I cherish highly. It teaches your Pokémon one of my most prized and valuable skills, the move Infernal Parade. It pairs incredibly well with other skills that cause status ailments such as Will-O-Wisp, so use it wisely."))
+    closemessage
+    giveitem(ITEM_TM18)
+    speakername("Kimaris")
+    msgbox(format("The guard at the fork on Route 13 will let you up the trail to Mt. Mirroh now. Call on Archbishop Ambrose at Templar Citadel before you climb, for he expects you. The dead of this lake have been restless since autumn, and I believe the trouble lies up on that mountain with that group in the grey cloaks. You have my permission to ascend to Mt. Mirroh's peak and investigate what they are doing. Report your findings to me when you return and we'll speak with Cadmus and Ambrose afterwards."))
     release
+    end
+}
+
+script DR_KC_Crowley {
+    lock
+    playmoncry(SPECIES_SPIRITOMB, CRY_MODE_NORMAL)
+    applymovement(LOCALID_CROWLEY, moves(jump_in_place_down))
+    waitmovement(0)
+    waitmoncry
+    release
+    end
 }
