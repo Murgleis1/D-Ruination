@@ -33,3 +33,13 @@ Wide sheets of sliding ice (long diagonal streaks) walled by snowy pines; boulde
 stoppers, a few patches of snow on the ice where a slide also stops, the way on at the far side; in 33.6 dark
 pits in the ice too. Step onto the ice and you slide until a boulder, a tree or the snow stops you.
 Renders: `assets/ghostgrey_reference/heater_forest_33_6.png`, `heater_forest_33_14.png`, `heater_forest_36_5.png`.
+
+
+**Krampird** (user 2026-11-30: the source of **Deliklaws**, the Ghost/Ice emergent deviation of Delibird, its shiny
+look as Deliklaws's normal look): Ghost Grey species 318. Front, back, both palettes and the icon extracted by
+`tools/ghostgrey/krampird/extract.py` into `assets/ghostgrey_reference/krampird/` (board.png). Its Ghost Grey data
+(base stats table 0x53ED40, 28-byte entries; level-up learnsets 0x1F68818; move names 0x901800): HP 111, Atk 111,
+Def 75, SpA 45, SpD 75, Spe 96 (513); Ghost/Ice; catch rate 45; always male; Intimidate / Unburden; learnset Leer,
+Astonish 1, Ice Shard 8, Glare 12, Ice Fang 18, Maul 24, Night Slash 29, Winter Claw 40, Vampire Fang 44, Sucker
+Punch 55, Play Rough 62, Pain Split 70, Substitute 88, "YOU WILL DIE" 99 (Maul, Winter Claw, Vampire Fang and the last
+are Ghost Grey's own moves).
