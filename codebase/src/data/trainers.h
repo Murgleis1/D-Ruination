@@ -24701,7 +24701,7 @@ F_TRAINER_FEMALE |
             .moves = {
 #line 11724
                 MOVE_NIGHT_SHADE,
-                MOVE_CONFUSE_RAY,
+                MOVE_WILL_O_WISP,
                 MOVE_CURSE,
                 MOVE_PARTING_SHOT,
             },

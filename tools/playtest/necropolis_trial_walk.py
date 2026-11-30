@@ -202,6 +202,8 @@ check('Kimaris beaten, his six (his AI picks the order), Crowley last', tflag('T
       and foes[-1] == 'SPIRITOMB', foes)
 MOVEID = {int(m.group(2)): m.group(1) for m in re.finditer(r'#define (MOVE_\w+) (\d+)\n', open(C + '/include/constants/moves.h').read())}
 crow = [MOVEID.get(m) for m in FOE_MOVES.get('SPIRITOMB', ())]
+gas = [MOVEID.get(m) for m in FOE_MOVES.get('GASTLY', ())]
+check('Gastly in battle: %s' % gas, gas == ['MOVE_NIGHT_SHADE', 'MOVE_WILL_O_WISP', 'MOVE_CURSE', 'MOVE_PARTING_SHOT'])
 check('Crowley in battle: %s' % crow, crow == ['MOVE_INFERNAL_PARADE', 'MOVE_CURSE', 'MOVE_WILL_O_WISP', 'MOVE_STRENGTH_SAP'])
 n = pages('Kimaris: the stamp and the TM', maxp=60)
 check('the stamp, TM and his last lines (pages)', n >= 6, n)

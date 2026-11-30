@@ -35,7 +35,7 @@ IVs 10 for the twins, 15 for the brothers (Kimaris below). AI Basic Trainer; the
 ## Kimaris (team locked in bible 10, v0.9.8; levels proposed)
 | Pokémon | Level | Locked moves, ability, item |
 |---|---|---|
-| Gastly ♀ | 16 | Night Shade, Confuse Ray, Curse, Parting Shot; Levitate; Eviolite |
+| Gastly ♀ | 16 | Night Shade, Will-O-Wisp, Curse, Parting Shot (user 2026-11-30: Will-O-Wisp for Confuse Ray, the team's first burn-spreader); Levitate; Eviolite |
 | Honedge ♂ | 16 | Shadow Sneak, Metal Claw, Aerial Ace, Reflect; No Guard; Muscle Band |
 | Shedinja ♂ | 17 | Astonish, Infestation, Will-O-Wisp, Curse; Wonder Guard; King's Rock |
 | Dhelmise | 17 | Astonish, Smart Strike, Razor Leaf, Curse; Steelworker; Quick Claw |
