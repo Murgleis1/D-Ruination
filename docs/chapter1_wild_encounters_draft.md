@@ -175,7 +175,7 @@ Pelluca City and the Harbour: Magikarp 70% and Arrokuda 30%, levels 5-10. These 
 | Shrug off Will-O-Wisp | Flash Fire (Houndour, H. Growlithe, Litwick); Fire types can't be burned (Blaze Tauros, Fletchinder); Purifying Salt (Nacli); Guts turns burns to power (Taillow); Natural Cure (Phantump, Swablu); Magic Guard (Clefairy) |
 | Outlast Curse, stop the stall | Magic Guard (Clefairy); switching clears Curse; Taunt (Sneasel) |
 | Wall his Ghost moves | Normal types (Lechonk, Lillipup, Hoothoot, Stantler, Swablu, Miltank, H. Zorua); Dark types resist them |
-| Beat Crowley (Ghost/Dark, weak only to Fairy) | Disarming Voice from Lechonk (5), Swablu (4) and Clefairy; Tinkatink. Snubbull and Morelull are Fairy types but learn no Fairy attack before 18 |
+| Beat Crowley (Ghost/Dark, weak only to Fairy) | **Three Fairy-types before Kimaris (user 2026-11-30), physical and special:** Spritzee (Route 11, 10%: Fairy Wind, Draining Kiss at 12), Mawile (Hollow Hill, 10%: Metal Claw, Covet at 9, Bite at 12), Clefairy (Route 13, 10%: Disarming Voice, Draining Kiss at 15, Magic Guard); Tinkatink (Double Slap, Covet). Disarming Voice from Lechonk (5) and Swablu (4). Snubbull and Morelull are Fairy types but learn no Fairy attack before 18 |
 | Hit Gastly and Honedge (Ground) | Swinub; Wooper (fishing) |
 
 Every row has at least two answers in the common slots, plus more from the gifts, the egg and the rares; the rares make a team stronger without being needed. (Moves checked against the level-up learnsets: what a Pokémon knows by level 18.)
@@ -188,3 +188,13 @@ Every row has at least two answers in the common slots, plus more from the gifts
 4. ~~Cave encounters~~ **Settled (user):** 1F and the ascent both have wild Pokémon. The 1F floor tiles get marked as cave floor again.
 5. **The Litwick in the chapel: yes (user), with a clever way to obtain it** (to design).
 6. ~~Species swaps~~ **Settled (user 2026-11-27):** Ponyta out, Blaze Breed Tauros in; no other swaps.
+
+## Revision (user 2026-11-30): three Fairy-types before Kimaris
+The user: there should be more than one team that can beat Kimaris, and three Fairy options (besides Tinkatink), with
+both physical and special Fairy attacks by level 18 (Covet, Fairy and physical, now 60 power; Draining Kiss special).
+- **Route 11:** **Spritzee** 7-9 in Seedot's 10% slot (the fenced flower rows; the map has one table, so it is met in all
+  its grass); Seedot moves to Bounsweet's 5% slot; **Bounsweet is dropped** from Route 11.
+- **Hollow Hill:** **Mawile** 10-12 in Morelull's 10% slot; Morelull moves to Zubat's 4% slot; **Zubat is dropped**
+  from Hollow Hill (it is still in Mt. Mirroh's caves).
+- **Route 13:** **Clefairy** 14-16 from 4% to 10% (Snom's slot; Snom takes the 4%).
+- With them: Crowley's set became Infernal Parade, Curse, Will-O-Wisp, Snarl, with Leftovers his only healing.

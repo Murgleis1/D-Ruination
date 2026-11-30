@@ -14467,7 +14467,7 @@
               {
                 "min_level": 10,
                 "max_level": 12,
-                "species": "SPECIES_MORELULL"
+                "species": "SPECIES_MAWILE"
               },
               {
                 "min_level": 11,
@@ -14480,9 +14480,9 @@
                 "species": "SPECIES_DUSKULL"
               },
               {
-                "min_level": 11,
-                "max_level": 13,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 10,
+                "max_level": 12,
+                "species": "SPECIES_MORELULL"
               },
               {
                 "min_level": 11,
@@ -14911,7 +14911,7 @@
               {
                 "min_level": 7,
                 "max_level": 9,
-                "species": "SPECIES_SEEDOT"
+                "species": "SPECIES_SPRITZEE"
               },
               {
                 "min_level": 7,
@@ -14924,9 +14924,9 @@
                 "species": "SPECIES_SNUBBULL"
               },
               {
-                "min_level": 8,
-                "max_level": 10,
-                "species": "SPECIES_BOUNSWEET"
+                "min_level": 7,
+                "max_level": 9,
+                "species": "SPECIES_SEEDOT"
               },
               {
                 "min_level": 8,
@@ -15038,9 +15038,9 @@
                 "species": "SPECIES_CUBCHOO"
               },
               {
-                "min_level": 13,
-                "max_level": 15,
-                "species": "SPECIES_SNOM"
+                "min_level": 14,
+                "max_level": 16,
+                "species": "SPECIES_CLEFAIRY"
               },
               {
                 "min_level": 14,
@@ -15058,9 +15058,9 @@
                 "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 14,
-                "max_level": 16,
-                "species": "SPECIES_CLEFAIRY"
+                "min_level": 13,
+                "max_level": 15,
+                "species": "SPECIES_SNOM"
               },
               {
                 "min_level": 15,

@@ -24819,7 +24819,7 @@ F_TRAINER_FEMALE |
                 MOVE_INFERNAL_PARADE,
                 MOVE_CURSE,
                 MOVE_WILL_O_WISP,
-                MOVE_STRENGTH_SAP,
+                MOVE_SNARL,
             },
             },
         },
