@@ -24816,10 +24816,10 @@ F_TRAINER_FEMALE |
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 11770
+                MOVE_INFERNAL_PARADE,
                 MOVE_CURSE,
+                MOVE_WILL_O_WISP,
                 MOVE_STRENGTH_SAP,
-                MOVE_SHADOW_CLAW,
-                MOVE_PROTECT,
             },
             },
         },

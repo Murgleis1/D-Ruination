@@ -47,6 +47,7 @@ def pages(label, maxp=14):
         shots.append(('%s p%d' % (label, p + 1), f)); n += 1; g.run(2, 'A'); g.run(8)
     return n
 
+FOE_MOVES = {}
 MOVE_SHADOW_CLAW = int(re.search(r'#define MOVE_SHADOW_CLAW (\d+)', open(C + '/include/constants/moves.h').read()).group(1))
 SHEDINJA = {v: k for k, v in SPNAME.items()}['SHEDINJA']
 def fight(label, maxk=700):
@@ -61,6 +62,7 @@ def fight(label, maxk=700):
         base = G_BMONS + BMON_SIZE
         sp = struct.unpack('<H', ram(base, 2))[0]; name = SPNAME.get(sp)
         if name and name != 'NONE' and name not in foes: foes.append(name)
+        if name and name != 'NONE': FOE_MOVES[name] = struct.unpack('<4H', ram(base + 12, 8))
         if sp == SHEDINJA: poke(base + BMON_ABILITY, struct.pack('<H', 0))
         if struct.unpack('<H', ram(base + BMON_HP, 2))[0] > 1: poke(base + BMON_HP, struct.pack('<H', 1))
         poke(G_BMONS + BMON_HP, ram(G_BMONS + BMON_MAXHP, 2)); poke(G_BMONS + 4, struct.pack('<HHHH', 999, 999, 1, 999))
@@ -198,6 +200,9 @@ foes = fight('Kimaris', maxk=1600); before = party()       # (the party as the b
 team = ['GASTLY', 'HONEDGE', 'SHEDINJA', 'DHELMISE', 'DUSCLOPS', 'SPIRITOMB']
 check('Kimaris beaten, his six (his AI picks the order), Crowley last', tflag('TRAINER_DR_KIMARIS') and sorted(foes) == sorted(team)
       and foes[-1] == 'SPIRITOMB', foes)
+MOVEID = {int(m.group(2)): m.group(1) for m in re.finditer(r'#define (MOVE_\w+) (\d+)\n', open(C + '/include/constants/moves.h').read())}
+crow = [MOVEID.get(m) for m in FOE_MOVES.get('SPIRITOMB', ())]
+check('Crowley in battle: %s' % crow, crow == ['MOVE_INFERNAL_PARADE', 'MOVE_CURSE', 'MOVE_WILL_O_WISP', 'MOVE_STRENGTH_SAP'])
 n = pages('Kimaris: the stamp and the TM', maxp=60)
 check('the stamp, TM and his last lines (pages)', n >= 6, n)
 after = party()

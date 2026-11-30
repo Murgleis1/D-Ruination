@@ -935,7 +935,7 @@ Session 2 shipped a 27-commit merged PR that completed the starter-line rebalanc
 
     | Pokemon | Custom override | Notes |
     |---|---|---|
-    | Crowley (shiny Spiritomb) | Ability override: **Prankster** (canonical: Pressure/Infiltrator hidden); moves canonical (Curse, Strength Sap, Shadow Claw, Protect) | Prankster + Curse = priority Curse residual on player. The locked ace combat identity since v0.9.4 — Prankster override carried forward. |
+    | Crowley (shiny Spiritomb) | Ability override: **Prankster** (canonical: Pressure/Infiltrator hidden); moves (user 2026-11-30: Infernal Parade, Curse, Will-O-Wisp, Strength Sap; Infernal Parade by TM18) | Prankster + Curse = priority Curse residual on player. The locked ace combat identity since v0.9.4 — Prankster override carried forward. |
     | Dusclops | Ability: **Pressure** (canonical regular); moves canonical (Shadow Sneak, Will-O-Wisp, Curse, Recover) | Eviolite item. No move override. |
     | Shedinja | Ability: **Wonder Guard** (canonical only ability); moves canonical | King's Rock item. Curse-self-immolation on a 1-HP Ghost is the intentional design — when used, Shedinja faints but Curse-residual is applied to the player's active Pokemon. Engine verification: confirm Curse on Ghost-type with 1 HP correctly applies the residual-damage curse before fainting the user. |
     | Honedge | Ability: **No Guard** (canonical only ability); Move grants: Aerial Ace, Reflect (both canonical to Honedge learnset — verify in expansion); other moves canonical | Muscle Band item. |
