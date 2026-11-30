@@ -539,3 +539,15 @@ Note: one dialogue box shows Osrid's portrait while "Nomad Alban" speaks (Pelluc
   dark-grey mouth (32,13), soft 2-px scar. Overworld left unchanged (user: "overworld looks okay").
 - Guard: portraits_mm.py and portrait_rebuild.py now skip glaive_* when writing into graphics/portraits unless
   --force, so a regeneration run cannot overwrite the hand-finished v2 portraits.
+
+## Osrid back: the collar (2026-11-30), APPROVED and installed
+User: the back "doesn't visually look quite as good as other backsprites" (MonoMyth's lines and detail); keep the
+mask and head as they are, but "his head on the neck and body doesn't seem quite smooth enough". The shoulders were
+a flat shelf about 30 px wide with the head set on top and a thin strip of neck. `tools/art/osrid_back_collar.py`
+(from the approved Q10, kept as `tools/art/osrid_back_q10_before_collar.png`) draws the green scarf as a collar mound
+round the neck: it rises behind and beside the neck, slopes into both shoulders, and the bottom of the hair and the
+mask tuck into it; lit from the right (toward the foe), creases round the neck, a dark lower edge on the jacket;
+carried to all four frames by the head's offset. Head, hair and mask unchanged. Explorations not taken: a redrawn
+head (R1, a round ball), a profiled mask and repainted hair (R2/R3, the hair read as stripes; the user wants the
+current mask). User 2026-11-30: "looks better for sure". In the game (Kimaris's battle, a wild Snover):
+`osrid_back_collar_ingame.png`; candidate sheet: `osrid_back_collar_candidate.png`.
