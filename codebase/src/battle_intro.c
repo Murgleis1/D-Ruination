@@ -43,6 +43,8 @@ static const TaskFunc sBattleIntroSlideFuncs[] =
     [BATTLE_TERRAIN_DR_STUDY]   = BattleIntroSlide3,
     [BATTLE_TERRAIN_DR_BEACH]   = BattleIntroSlide2,
     [BATTLE_TERRAIN_DR_MEADOW]  = BattleIntroSlide1,
+    [BATTLE_TERRAIN_DR_STILL_ICE] = BattleIntroSlide1,
+    [BATTLE_TERRAIN_DR_PYRE_HALL] = BattleIntroSlide1,
 };
 
 void SetAnimBgAttribute(u8 bgId, u8 attributeId, u8 value)

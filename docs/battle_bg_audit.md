@@ -16,10 +16,10 @@ rules (by map type, then by the tile underfoot).
 | Mt. Mirroh exterior, Peak, Ancient Mirroh | Snow | user |
 | Route 13 | Snow | assumed (the snowy road up to the mountain): confirm |
 | Necropolis grounds | Graveyard (our bare trees, headstones and iron fence) | user |
-| Necropolis lake (Trial 1) | Ice cave | user ("a cave of some kind" for the catacombs and lake); to test once the Trial's fights exist |
+| Necropolis lake (Trial 1: Lugh, Felix, Dale, Gram) | `BATTLE_TERRAIN_DR_STILL_ICE`: Fantasma's Still Ice (bg 30), as it is | user 2026-11-30 ("perfect for all the Lake of Lament fights"; it had the ice cave) |
+| Kimaris's chamber (Trial 1) | `BATTLE_TERRAIN_DR_PYRE_HALL`: Fantasma's Pyre Hall (bg 45), as it is | user 2026-11-30 (it had the white marble hall) |
 
-Not yet set (open): the Templar Sanctum and Kimaris's
-chamber (white marble hall today), Pelluca Ice Path and Mt. Mirroh's insides (cave or ice cave by tile), the Necropolis catacombs (not built yet).
+Not yet set (open): the Templar Sanctum, Pelluca Ice Path and Mt. Mirroh's insides (cave or ice cave by tile), the Necropolis catacombs (not built yet).
 
 ## The forest (`tools/art/battle_bg/hollow_forest.py`)
 Fantasma's Forest uses palette banks 2 (violet distance) and 3 (teal foreground); bank 4 was empty. Bank 4 is bank 3
@@ -62,3 +62,8 @@ carry over to the next battle). Pelluca and its Harbour also have a tile rule in
 `BattleSetup_GetTerrainId` (sand, water, fishing or surfing: the beach; else the courtyard).
 
 Odyssey's art: imported by `tools/art/battle_bg/odyssey_bg.py K OUT`.
+
+## The Trial's backgrounds (2026-11-30)
+Candidates: `assets/battle_bg/cands_necropolis_lake_v1.png`, `cands_kimaris_chamber_v1.png`. Both chosen as they are,
+brought in by `tools/art/battle_bg/fantasma_plain.py K OUT` (after `fantasma_bg.py K`): 496 tiles each, banks 2-3.
+Walked: `necropolis_trial_walk.py` ALL OK; the five fights: `assets/battle_bg/ingame_trial_bgs_v1.png`.
