@@ -7,6 +7,9 @@ rules (by map type, then by the tile underfoot).
 | Place | Background | Chosen by |
 |---|---|---|
 | Umbra's lab (Eden's battle) | `BATTLE_TERRAIN_DR_STUDY`: Fantasma's panelled room (bg 8) warmed to the lab's brown wood, the rug taken up for a bare plank floor | user (A2, then "no carpet in there") |
+| Pelluca City and Harbour, in town | the stone courtyard (ours) | user |
+| Pelluca City and Harbour, on the sand, at the water's edge, fishing, surfing | `BATTLE_TERRAIN_DR_BEACH`: Odyssey's sunny beach (bg 2) | user; Fenwick is fought on the Harbour's sand, so he gets the beach |
+| The Wimpod at Pelluca's pond | the pond (ours), picked by its script | user ("needs a water background, not a grassy one") |
 | Hollow Hill, Hollow Hill Summit | `BATTLE_TERRAIN_DR_FOREST`: Fantasma's painted Forest (bg 69) with subtle red webbing on the trees | user |
 | Mirroh Gate, Lower and Upper Mirroh | Snow (our snowy pines and crag) | user ("Mirroh town outdoors") |
 | Mt. Mirroh exterior, Peak, Ancient Mirroh | Snow | user |
@@ -14,7 +17,7 @@ rules (by map type, then by the tile underfoot).
 | Necropolis grounds | Graveyard (our bare trees, headstones and iron fence) | user |
 | Necropolis lake (Trial 1) | Ice cave | user ("a cave of some kind" for the catacombs and lake); to test once the Trial's fights exist |
 
-Not yet set (open): Pelluca City and Harbour (stone courtyard today), the Templar Sanctum and Kimaris's
+Not yet set (open): the Templar Sanctum and Kimaris's
 chamber (white marble hall today), Pelluca Ice Path and Mt. Mirroh's insides (cave or ice cave by tile), Route 11
 (green summer path), the Necropolis catacombs (not built yet).
 
@@ -50,3 +53,12 @@ the room's light there (the rug's brightness blurred over 9 px, so its pattern d
 light still falls across the floor. The planks are their own palette (bank 4, empty in the source). The strip under
 the text box (rows 15-19) is one flat tile, which frees room for the floor's tiles: 470 tiles. Walked: Eden's battle
 in the lab (`assets/battle_bg/ingame_umbra_lab_v1.png`).
+
+## Per-fight backgrounds
+A script can choose the next battle's background: `setvar(VAR_0x8004, BATTLE_TERRAIN_x)` then
+`special(DrSetBattleTerrain)` just before the battle; it holds for that one battle (`sDrBattleTerrainOverride` in
+battle_setup.c). Used by the Wimpod at Pelluca's pond. Pelluca and its Harbour also have a tile rule in
+`BattleSetup_GetTerrainId` (sand, water, fishing or surfing: the beach; else the courtyard).
+
+`BATTLE_TERRAIN_DR_MEADOW` (Odyssey's meadow by the sea, bg 0) is installed and liked by the user but not placed yet.
+Odyssey's art: imported by `tools/art/battle_bg/odyssey_bg.py K OUT`.

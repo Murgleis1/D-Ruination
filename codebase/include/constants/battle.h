@@ -497,8 +497,10 @@ enum MoveEffects
 #define BATTLE_TERRAIN_TOWN             22
 #define BATTLE_TERRAIN_DR_FOREST        23  //Hollow Hill: Fantasma's painted forest, red webbing (tools/art/battle_bg/hollow_forest.py)
 #define BATTLE_TERRAIN_DR_STUDY         24  //Umbra's lab: Fantasma's panelled room, warmed, plank floor (tools/art/battle_bg/umbra_study.py)
+#define BATTLE_TERRAIN_DR_BEACH         25  //Pelluca's beach, dock and Harbour: Odyssey's sunny beach (tools/art/battle_bg/odyssey_bg.py 2)
+#define BATTLE_TERRAIN_DR_MEADOW        26  //Odyssey's meadow by the sea (odyssey_bg.py 0): liked by the user, not placed yet
 
-#define BATTLE_TERRAIN_COUNT            25
+#define BATTLE_TERRAIN_COUNT            27
 
 #define B_WAIT_TIME_LONG        (B_WAIT_TIME_MULTIPLIER * 3)
 #define B_WAIT_TIME_MED         (B_WAIT_TIME_MULTIPLIER * 3)

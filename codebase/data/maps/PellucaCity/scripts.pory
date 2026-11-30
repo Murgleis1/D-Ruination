@@ -1702,6 +1702,8 @@ script PellucaCity_EventScript_WimpodPond {
     call(DrShinyTease_Ask)
     setwildbattle(SPECIES_WIMPOD, 12)
     createmon(1, 0, SPECIES_WIMPOD, 12, abilityNum=2, move1=MOVE_AQUA_JET, move2=MOVE_BUG_BITE, move3=MOVE_TRAILBLAZE, move4=MOVE_NONE)
+    setvar(VAR_0x8004, BATTLE_TERRAIN_POND)    // its back to the pond: a water background (user 2026-11-29)
+    special(DrSetBattleTerrain)
     dowildbattle
     clearflag(FLAG_FORCE_SHINY)
     specialvar(VAR_RESULT, GetBattleOutcome)

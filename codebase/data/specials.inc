@@ -591,4 +591,4 @@ gSpecials::
 	def_special StartCredits
 	def_special StartFly
 	def_special GetDexCount
-	
+	def_special DrSetBattleTerrain

@@ -546,6 +546,15 @@ static const struct { u16 map; u8 terrain; } sDrMapBattleTerrain[] =
     { MAP_NECROPOLIS_LAKE,     BATTLE_TERRAIN_ICE },
 };
 
+// A script can pick the next battle's background itself (a set-piece fight): setvar(VAR_0x8004, BATTLE_TERRAIN_x)
+// then special(DrSetBattleTerrain) before the battle. It holds for that one battle only.
+static EWRAM_DATA u8 sDrBattleTerrainOverride = 0;
+
+void DrSetBattleTerrain(void)
+{
+    sDrBattleTerrainOverride = (gSpecialVar_0x8004 < BATTLE_TERRAIN_COUNT) ? gSpecialVar_0x8004 + 1 : 0;
+}
+
 u8 BattleSetup_GetTerrainId(void)
 {
     u16 tileBehavior;
@@ -553,6 +562,12 @@ u8 BattleSetup_GetTerrainId(void)
     u32 i;
     u16 here = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
 
+    if (sDrBattleTerrainOverride)
+    {
+        i = sDrBattleTerrainOverride - 1;
+        sDrBattleTerrainOverride = 0;
+        return i;
+    }
     for (i = 0; i < ARRAY_COUNT(sDrMapBattleTerrain); i++)
     {
         if (sDrMapBattleTerrain[i].map == here)
@@ -565,6 +580,16 @@ u8 BattleSetup_GetTerrainId(void)
         PlayerGetDestCoords(&x, &y);
 
     tileBehavior = MapGridGetMetatileBehaviorAt(x, y);
+
+    // Pelluca and its Harbour (user 2026-11-29): the stone courtyard for fights in town; Odyssey's beach on the sand,
+    // at the water's edge, fishing or surfing (the Wimpod at the pond picks the pond background from its script)
+    if (here == MAP_PELLUCA_CITY || here == MAP_PELLUCA_HARBOUR)
+    {
+        if ((I_FISHING_ENVIRONMENT >= GEN_4 && gIsFishingEncounter) || TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING)
+         || MetatileBehavior_IsSandOrDeepSand(tileBehavior) || MetatileBehavior_IsSurfableWaterOrUnderwater(tileBehavior))
+            return BATTLE_TERRAIN_DR_BEACH;
+        return BATTLE_TERRAIN_TOWN;
+    }
 
     switch (gMapHeader.mapType)
     {

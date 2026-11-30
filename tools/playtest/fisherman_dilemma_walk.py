@@ -83,15 +83,19 @@ for k in range(80):
             for _ in range(8):                                               # to the Spheres pocket
                 if ram(MAPSYM['gBagPosition'] + 5, 1)[0] == 3: break         # (BALLS_POCKET)
                 g.run(4, 'RIGHT'); g.run(30)
-            g.run(4, 'A'); g.run(30); g.run(4, 'A'); g.run(420)
+            g.run(4, 'A'); g.run(30); g.run(4, 'A')
+            g.run(560)                                                       # the throw and the shakes
             shot('Poke Sphere %d' % (k + 1))
-        if ram(MAPSYM['gBattleOutcome'], 1)[0] == 7:                       # caught
+        f = g.frame()[16:90, 130:230].astype(int)                            # caught: the ball sits where it was;
+        red = ((f[:, :, 0] > 170) & (f[:, :, 1] < 120) & (f[:, :, 2] < 120)).sum()   # broke free: its red is back
+        if k < 5 and red < 20:                                               # caught
             outcome = 7
             for _ in range(3): g.run(4, 'A'); g.run(150)                      # Gotcha, the Pokedex note, its page
             shot('caught')
-            for _ in range(20):                                              # B declines the nickname
-                if cb2() == CB2_OVERWORLD: break
-                g.run(4, 'B'); g.run(40)
+            for j in range(30):                                              # B declines the nickname; if the
+                if cb2() == CB2_OVERWORLD: break                             # naming screen opened anyway, START
+                if j % 6 == 5: g.run(4, 'START'); g.run(20); g.run(4, 'A'); g.run(40)   # (to OK) and A leave it
+                else: g.run(4, 'B'); g.run(40)
         else:
             g.run(400)                                                       # it broke free: its turn, then the menu
         continue

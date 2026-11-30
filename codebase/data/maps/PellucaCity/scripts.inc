@@ -2503,28 +2503,32 @@ PellucaCity_EventScript_WimpodPond::
 # 1704 "data/maps/PellucaCity/scripts.pory"
 	createmon 1, 0, SPECIES_WIMPOD, 12, abilityNum = 2, move1 = MOVE_AQUA_JET, move2 = MOVE_BUG_BITE, move3 = MOVE_TRAILBLAZE, move4 = MOVE_NONE
 # 1705 "data/maps/PellucaCity/scripts.pory"
-	dowildbattle
+	setvar VAR_0x8004, BATTLE_TERRAIN_POND
 # 1706 "data/maps/PellucaCity/scripts.pory"
-	clearflag FLAG_FORCE_SHINY
+	special DrSetBattleTerrain
 # 1707 "data/maps/PellucaCity/scripts.pory"
-	specialvar VAR_RESULT, GetBattleOutcome
+	dowildbattle
 # 1708 "data/maps/PellucaCity/scripts.pory"
+	clearflag FLAG_FORCE_SHINY
+# 1709 "data/maps/PellucaCity/scripts.pory"
+	specialvar VAR_RESULT, GetBattleOutcome
+# 1710 "data/maps/PellucaCity/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_WON
 	goto_if_eq PellucaCity_EventScript_WimpodPond_2
-# 1708 "data/maps/PellucaCity/scripts.pory"
+# 1710 "data/maps/PellucaCity/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_CAUGHT
 	goto_if_eq PellucaCity_EventScript_WimpodPond_2
 PellucaCity_EventScript_WimpodPond_1:
-# 1713 "data/maps/PellucaCity/scripts.pory"
+# 1715 "data/maps/PellucaCity/scripts.pory"
 	release
 	end
 
 PellucaCity_EventScript_WimpodPond_2:
-# 1709 "data/maps/PellucaCity/scripts.pory"
-	removeobject 16
-# 1710 "data/maps/PellucaCity/scripts.pory"
-	setflag FLAG_DR_HIDE_WIMPOD_POND
 # 1711 "data/maps/PellucaCity/scripts.pory"
+	removeobject 16
+# 1712 "data/maps/PellucaCity/scripts.pory"
+	setflag FLAG_DR_HIDE_WIMPOD_POND
+# 1713 "data/maps/PellucaCity/scripts.pory"
 	setflag FLAG_DR_WIMPOD_DONE
 	goto PellucaCity_EventScript_WimpodPond_1
 
