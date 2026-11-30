@@ -84,8 +84,12 @@ most, no setup-and-payoff shapes; people say what they saw, know and want.
    2026-11-30). **The twins, approved (user 2026-11-30):** Pisces's trainer 3 (a young man in a black suit and
    gloves) for both; **Lugh** dark brown hair and the black suit, **Felix** the same sprite flipped, very light brown
    hair and a purple suit; walkers from Pisces's own walker for that trainer (its walker 122), recoloured alike
-   (`tools/art/necropolis/twins/`, `assets/necropolis_reference/twins_v1.png`). **Gram: open**
-   (`assets/necropolis_reference/twins_gram_fronts_v3.png`).
+   (`tools/art/necropolis/twins/`, `assets/necropolis_reference/twins_v1.png`). **Gram: Pisces's trainer 35** (the white-haired man in a
+   long coat; user 2026-11-30), his coat made a violet wizard's robe to his feet; walker Pisces's 198 (the same spiky
+   white hair), robed alike (`tools/art/necropolis/gram/`). **All three brothers share Kimaris's silver hair** (user:
+   the blood relation): Dale's and Gram's hair recoloured to Kimaris's own (`tools/art/necropolis/dale/dale.py`);
+   Dale's walker is the base game's Steven walker, the one that goes with his picture. Mock:
+   `assets/necropolis_reference/brothers_v1.png`.
 4. ~~Crowley's item~~: **Leftovers** (user 2026-11-29).
 5. **Teams approved (user 2026-11-29).** No regular trainer may share a species with Kimaris's Trial team: Denth's Honedge
    became a Corvisquire (Lv 12), Alphonse's Gastly a Cubone (Lv 12) and his Shedinja a Mimikyu (Lv 20).
