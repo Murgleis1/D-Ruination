@@ -18,8 +18,10 @@ rules (by map type, then by the tile underfoot).
 | Necropolis grounds | Graveyard (our bare trees, headstones and iron fence) | user |
 | Necropolis lake (Trial 1: Lugh, Felix, Dale, Gram) | `BATTLE_TERRAIN_DR_STILL_ICE`: Fantasma's Still Ice (bg 30), as it is | user 2026-11-30 ("perfect for all the Lake of Lament fights"; it had the ice cave) |
 | Kimaris's chamber (Trial 1) | `BATTLE_TERRAIN_DR_PYRE_HALL`: Fantasma's Pyre Hall (bg 45), as it is | user 2026-11-30 (it had the white marble hall) |
+| Mt. Mirroh's insides (1F, B1F) | `BATTLE_TERRAIN_DR_ICY_CAVE`: Fantasma's Altering Cave (bg 75) recoloured glacial, navy shadows to cyan ice (`icy_cave.py` v4); the pylon kept | user 2026-11-30 ("the v4 glacial navy cyan ice for Mirroh's caves") |
+| Mirroh's chapel (the Litwick vigil); later every Templar chapel | `BATTLE_TERRAIN_DR_CHAPEL`: Fantasma's Tide Hall (bg 52) recoloured warm amber (`warm_hall.py` w2); its crest kept | user 2026-11-30 ("I like the amber one you have for the chapel") |
 
-Not yet set (open): the Templar Sanctum, Pelluca Ice Path and Mt. Mirroh's insides (cave or ice cave by tile), the Necropolis catacombs (not built yet).
+Not yet set (open): the Templar Sanctum, Pelluca Ice Path, the Necropolis catacombs (not built yet).
 
 ## The forest (`tools/art/battle_bg/hollow_forest.py`)
 Fantasma's Forest uses palette banks 2 (violet distance) and 3 (teal foreground); bank 4 was empty. Bank 4 is bank 3

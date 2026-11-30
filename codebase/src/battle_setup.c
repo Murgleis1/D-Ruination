@@ -545,6 +545,9 @@ static const struct { u16 map; u8 terrain; } sDrMapBattleTerrain[] =
     { MAP_NECROPOLIS_GROUNDS,  BATTLE_TERRAIN_BURIAL_GROUND },
     { MAP_NECROPOLIS_LAKE,     BATTLE_TERRAIN_DR_STILL_ICE },   // user 2026-11-30: Fantasma's Still Ice
     { MAP_KIMARIS_CHAMBER,     BATTLE_TERRAIN_DR_PYRE_HALL },   // user 2026-11-30: Fantasma's Pyre Hall
+    { MAP_MIRROH_INTERIOR_1F,  BATTLE_TERRAIN_DR_ICY_CAVE },    // user 2026-11-30: Altering Cave, glacial (v4)
+    { MAP_MIRROH_INTERIOR_B1F, BATTLE_TERRAIN_DR_ICY_CAVE },
+    { MAP_MIRROH_CHAPEL,       BATTLE_TERRAIN_DR_CHAPEL },      // user 2026-11-30: Tide Hall, amber (w2); the Litwick vigil
 };
 
 // A script can pick the next battle's background itself (a set-piece fight): setvar(VAR_0x8004, BATTLE_TERRAIN_x)

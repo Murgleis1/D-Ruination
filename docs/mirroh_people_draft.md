@@ -105,6 +105,29 @@ For scale: Glaive's ace is 16, Kimaris's cap 18. Dale and Gram (also cap 18) are
 2. ~~The male priest sprite~~: done (MonoMyth's blue-robed monk, pale, dark blue; `OBJ_EVENT_GFX_DR_TEMPLAR_CLERIC`).
 3. ~~The specialty shop's stock~~: approved as proposed (Charcoal, Fairy Feather, Spell Tag, Cleanse Tag, Smoke Ball, Ice Heal, Escape Rope).
 4. **The chapel Litwick (stage 3): the user chose (b), the midnight vigil (2026-11-29),** "set up as some kind of quest sequence with some spooky candle lights going out and all that". The two ideas were: (a) **the candle that never burns down**: one votive candle among the chapel's stands has burned for weeks without shrinking; the player finds it by checking the stands, and the "candle" is a Litwick feeding on the mourners' grief; (b) **the midnight vigil**: the priest lets the player keep vigil; the candles go out one by one until a single violet flame is left, which flees round the chapel and must be cornered.
+   **Built 2026-11-30, the user's lines (final):**
+   - Priest (hook, first time each visit): the approved chapel line above. (offer): "Every night the flames die, and no
+     current of air is strong enough within this chapel to do that. Would you keep vigil here tonight, Rainhawk?
+     Whatever comes for the candles may show itself to a strong Trainer." (yes): "Bless you. I'll leave for the night
+     and return for you at dawn." (no): "The candles will burn until they don't. Come back if you change your mind."
+   - Night falls: "A black night falls over Mirroh. The chapel grows still." The last flame: "Every flame is
+     extinguished but one... and it flickers an unnatural violet!" Each escape: "The purple flame darts away from
+     you!" Cornered: "The purple flame has nowhere left to go!"
+   - Morning, priest: "So that Litwick was our candle thief. The flames will stay lit throughout the night from now
+     on, Rainhawk. Bless you." (He says it again when spoken to afterwards: a placeholder until the user writes a
+     line for him after the vigil.)
+   **How it runs:** yes fades to night (the priest, the Templar sister and the mourner gone; the chapel's palettes
+   tinted night-blue, the candle flames spared so they burn bright); the view rises to the altar and the candles go
+   out one by one (both candelabra at the back, the west one by the steps, the altar's left pair, its right pair), the
+   last leaving a violet flame on the east candelabra by the steps. It darts three times when the player reaches it
+   (to the west aisle, the south-east pews, the north-east corner), and in the corner it is cornered: a wild Litwick,
+   Lv 15, one time, on the amber chapel background. Run from, it stays cornered for another try; beaten or caught,
+   dawn: the candles lit, the people back, the priest beside the player. Out by the door mid-vigil gives it up (day
+   again on return; the priest asks anew); a whiteout returns to the Tavern, so the same. State:
+   `VAR_DR_CHAPEL_VIGIL` (0 none, 1 night, 2-4 the flame's spots, 5 cornered, 6 dawn, 7 kept). Art and objects:
+   `tools/art/mirroh/chapel_vigil.py` (unlit candles 0x268-0x26E, night-lit twins 0x26F-0x271, the flame object
+   `OBJ_EVENT_GFX_DR_WISP_FLAME`, two frames that flicker). Tint: `src/dr_chapel_vigil.c`. Walked:
+   `tools/playtest/chapel_vigil_walk.py` (ALL OK; `assets/mirroh_reference/ingame_chapel_vigil.png`, `_night.gif`).
 5. Route 13's two trainers (the bible lists them as built but none are on the map) come with the next layer, after Mirroh.
 6. **Later layer, the Deliklaws quest (user 2026-11-29):** after the Wraith Badge, the woodsman in the snowy house asks
    for help with the creature on his roof and round the ice: **Deliklaws**, an undead **Ghost/Ice emergent deviation of

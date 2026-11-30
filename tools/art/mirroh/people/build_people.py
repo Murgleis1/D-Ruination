@@ -61,7 +61,7 @@ S = {
  18: ('MirrohTavern_EventScript_Barkeep', None, None, 0),
  19: ('DR_Tavern_Sage', None, None, 0),
  20: ('DR_Tavern_Caretaker', None, None, 0),
- 21: ('DR_MP_Priest', npc('DR_MP_Priest', "Peace be with you, Rainhawk. This chapel is a stronghold against the insidious malice that encroaches each night from Hollow Hill. Eerie happenings here are common. For instance, our candles have gone out on their own almost every night for weeks, and I don't know what to make of it."), None, 0),
+ 21: ('DR_MP_Priest', None, None, 0),        # the vigil's priest: MirrohChapel/scripts.pory, above this block (2026-11-30)
  22: ('DR_MP_TemplarSister', npc('DR_MP_TemplarSister', "Archbishop Ambrose sends two of us to Mirroh every winter to help Lord Kimaris with the dead. He holds Lord Kimaris in the highest regard of anyone in the empire. I'm grateful to be chosen."), None, 0),
  23: ('DR_MP_Mourner', npc('DR_MP_Mourner', "Every winter the Langerins read out the names of the dead. My father's epitaph will be at the end of the reading this year. I come here each day beforehand to sit with him a while."), None, 0),
  24: ('DR_MP_Steward', npc('DR_MP_Steward', "Lord Kimaris spends the winter months at the Necropolis and receives challengers in his private chamber across the frozen Lake of Lament beneath the Necropolis. His elder brothers, Dale and Gram, keep watch over the spectral firepits that bar the way.\\pTownsfolk call them the lesser Langerins, but both are fine Trainers and most aspiring champions never even make it across the ice."), None, 0),
@@ -126,6 +126,8 @@ def build():
         if scripts: s = s.rstrip('\n') + '\n\n' + BEGIN + '\n// Lines: docs/mirroh_people_draft.md, "Lines, final" (the user\'s revision, 2026-11-29).\n\n' + '\n'.join(scripts) + END + '\n'
         open(sp, 'w').write(s)
         print('%-22s %d people' % (m, len(people)))
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    import chapel_vigil; chapel_vigil.install()     # the chapel's night hide flags, the flame object, the unlit candles
 
 if __name__ == '__main__':
     build()

@@ -827,6 +827,24 @@ const struct BattleBackground sBattleTerrainTable[] =
         .entryTilemap = gBattleTerrainAnimTilemap_Building,
         .palette = gBattleTerrainPalette_DrPyreHall,
     },
+
+    [BATTLE_TERRAIN_DR_ICY_CAVE] =
+    {
+        .tileset = gBattleTerrainTiles_DrIcyCave,
+        .tilemap = gBattleTerrainTilemap_DrIcyCave,
+        .entryTileset = gBattleTerrainAnimTiles_Cave,
+        .entryTilemap = gBattleTerrainAnimTilemap_Cave,
+        .palette = gBattleTerrainPalette_DrIcyCave,
+    },
+
+    [BATTLE_TERRAIN_DR_CHAPEL] =
+    {
+        .tileset = gBattleTerrainTiles_DrChapel,
+        .tilemap = gBattleTerrainTilemap_DrChapel,
+        .entryTileset = gBattleTerrainAnimTiles_Building,
+        .entryTilemap = gBattleTerrainAnimTilemap_Building,
+        .palette = gBattleTerrainPalette_DrChapel,
+    },
 };
 
 void BattleInitBgsAndWindows(void)

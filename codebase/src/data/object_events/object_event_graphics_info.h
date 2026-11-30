@@ -6512,3 +6512,23 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrGram = {
     .images = sPicTable_DrGram,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+
+// the violet flame of the chapel's vigil (Litwick): 16x16, two frames that flicker (tools/art/mirroh/chapel_vigil.py)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrWispFlame = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DR_WISP_FLAME,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 128,
+    .width = 16,
+    .height = 16,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_S,
+    .inanimate = TRUE,
+    .compressed = FALSE,
+    .tracks = TRACKS_NONE,
+    .oam = &gObjectEventBaseOam_16x16,
+    .subspriteTables = sOamTables_16x16,
+    .anims = sAnimTable_DrFlicker,
+    .images = sPicTable_DrWispFlame,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};

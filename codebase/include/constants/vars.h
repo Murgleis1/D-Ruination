@@ -288,7 +288,7 @@
 
     //GAME CORNER VARS
 #define VAR_ROUTE117_STATE                               0x4070 // Unused Var
-#define VAR_ROUTE120_STATE                               0x4073 // Unused Var
+#define VAR_DR_CHAPEL_VIGIL                              0x4073 // Mirroh chapel's Litwick vigil (src/dr_chapel_vigil.c; was VAR_ROUTE120_STATE, unused)
 #define VAR_EVER_GRANDE_CITY_STATE                       0x405F // Unused Var
 #define VAR_FORTREE_CITY_STATE                           0x405B // Unused Var
 #define VAR_LILYCOVE_CITY_STATE                          0x405C // Unused Var

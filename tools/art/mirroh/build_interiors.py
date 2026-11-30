@@ -128,6 +128,7 @@ def main():
     for k in DOORS:
         r = build_room(k, ids[k]); print(k, DOORS[k][0], "ok")
     heal_location()
+    # (the chapel's vigil pieces, chapel_vigil.install(), go back on when build_people.py runs after this)
 
 if __name__ == '__main__':
     main()

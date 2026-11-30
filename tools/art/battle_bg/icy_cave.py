@@ -46,3 +46,7 @@ if __name__ == '__main__':
             x, y = 12 + (i % 2) * 492, 34 + (i // 2) * 350
             d.text((x, y + 2), lab, fill=(255, 230, 90)); S.paste(Image.fromarray(im).resize((480, 320), 0), (x, y + 18))
         S.save(sys.argv[2])
+    elif sys.argv[1] == 'write':
+        from fantasma_plain import write
+        k = sys.argv[2]
+        write(75, sys.argv[3], pal_override=recolour(p, **VARIANTS[k]), preview_name='mirroh_icy_%s_preview.png' % k)

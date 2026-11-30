@@ -59,6 +59,12 @@ const u32 gBattleTerrainTilemap_DrStillIce[] = INCBIN_U32("graphics/battle_terra
 const u32 gBattleTerrainTiles_DrPyreHall[] = INCBIN_U32("graphics/battle_terrain/dr_pyre_hall/tiles.4bpp.lz");
 const u32 gBattleTerrainPalette_DrPyreHall[] = INCBIN_U32("graphics/battle_terrain/dr_pyre_hall/tiles.gbapal.lz");
 const u32 gBattleTerrainTilemap_DrPyreHall[] = INCBIN_U32("graphics/battle_terrain/dr_pyre_hall/map.bin.lz");
+const u32 gBattleTerrainTiles_DrIcyCave[] = INCBIN_U32("graphics/battle_terrain/dr_icy_cave/tiles.4bpp.lz");
+const u32 gBattleTerrainPalette_DrIcyCave[] = INCBIN_U32("graphics/battle_terrain/dr_icy_cave/tiles.gbapal.lz");
+const u32 gBattleTerrainTilemap_DrIcyCave[] = INCBIN_U32("graphics/battle_terrain/dr_icy_cave/map.bin.lz");
+const u32 gBattleTerrainTiles_DrChapel[] = INCBIN_U32("graphics/battle_terrain/dr_chapel/tiles.4bpp.lz");
+const u32 gBattleTerrainPalette_DrChapel[] = INCBIN_U32("graphics/battle_terrain/dr_chapel/tiles.gbapal.lz");
+const u32 gBattleTerrainTilemap_DrChapel[] = INCBIN_U32("graphics/battle_terrain/dr_chapel/map.bin.lz");
 
 const u32 gBattleTerrainTiles_Graveyard[] = INCBIN_U32("graphics/battle_terrain/graveyard/tiles.4bpp.lz");
 const u32 gBattleTerrainPalette_Graveyard[] = INCBIN_U32("graphics/battle_terrain/graveyard/tiles.gbapal.lz");

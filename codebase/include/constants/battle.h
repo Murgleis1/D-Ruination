@@ -502,7 +502,10 @@ enum MoveEffects
 #define BATTLE_TERRAIN_DR_STILL_ICE     27  //The Lake of Lament: Fantasma's Still Ice (fantasma_plain.py 30), user 2026-11-30
 #define BATTLE_TERRAIN_DR_PYRE_HALL     28  //Kimaris's chamber: Fantasma's Pyre Hall (fantasma_plain.py 45), user 2026-11-30
 
-#define BATTLE_TERRAIN_COUNT            29
+#define BATTLE_TERRAIN_DR_ICY_CAVE      29  //Mt. Mirroh's caves: Fantasma's Altering Cave recoloured glacial (icy_cave.py v4), user 2026-11-30
+#define BATTLE_TERRAIN_DR_CHAPEL        30  //Templar chapels: Fantasma's Tide Hall recoloured amber (warm_hall.py w2), user 2026-11-30
+
+#define BATTLE_TERRAIN_COUNT            31
 
 #define B_WAIT_TIME_LONG        (B_WAIT_TIME_MULTIPLIER * 3)
 #define B_WAIT_TIME_MED         (B_WAIT_TIME_MULTIPLIER * 3)

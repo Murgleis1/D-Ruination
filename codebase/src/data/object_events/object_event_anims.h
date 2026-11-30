@@ -1098,6 +1098,20 @@ static const union AnimCmd *const sAnimTable_Inanimate[] = {
     [ANIM_STAY_STILL] = sAnim_StayStill,
 };
 
+// the chapel vigil's violet flame: its two frames, flickering
+static const union AnimCmd sAnim_DrFlicker[] =
+{
+    ANIMCMD_FRAME(0, 10),
+    ANIMCMD_FRAME(1, 7),
+    ANIMCMD_FRAME(0, 13),
+    ANIMCMD_FRAME(1, 9),
+    ANIMCMD_JUMP(0),
+};
+
+static const union AnimCmd *const sAnimTable_DrFlicker[] = {
+    [ANIM_STAY_STILL] = sAnim_DrFlicker,
+};
+
 static const union AnimCmd *const sAnimTable_QuintyPlump[] = {
     [ANIM_STD_FACE_SOUTH] = sAnim_QuintyPlumpFaceSouth,
     [ANIM_STD_FACE_NORTH] = sAnim_QuintyPlumpFaceNorth,

@@ -1,12 +1,217 @@
-mapscripts MirrohChapel_MapScripts {}
+// Mirroh chapel: the midnight vigil (the Litwick; quest stage 3). The user chose the vigil 2026-11-29 and wrote its lines
+// 2026-11-30 (docs/mirroh_people_draft.md, "The chapel's vigil"). States: src/dr_chapel_vigil.c (VAR_DR_CHAPEL_VIGIL).
+// Art: tools/art/mirroh/chapel_vigil.py (the unlit candles 0x268-0x26E, their night-lit twins 0x26F-0x271, the violet flame, objects 1-3 hide at night on
+// FLAG_TEMP_11, the flame is object 4 on FLAG_TEMP_12). The night's dark palettes: DrApplyMapNightTint (fieldmap.c).
+// Leaving by the door mid-vigil gives it up: back in, it is day again and the priest asks anew.
+
+mapscripts MirrohChapel_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION: DR_MC_OnTransition
+    MAP_SCRIPT_ON_LOAD: DR_MC_OnLoad
+    MAP_SCRIPT_ON_FRAME_TABLE [
+        VAR_DR_CHAPEL_VIGIL, 1: DR_MC_NightFalls
+        VAR_DR_CHAPEL_VIGIL, 6: DR_MC_Morning
+    ]
+}
+
+script DR_MC_OnTransition {
+    getplayerxy(VAR_0x8004, VAR_0x8005)
+    if (var(VAR_0x8005) == 19 && var(VAR_DR_CHAPEL_VIGIL) >= 1 && var(VAR_DR_CHAPEL_VIGIL) <= 5) {
+        setvar(VAR_DR_CHAPEL_VIGIL, 0)          // in by the door: the vigil was given up
+    }
+    if (var(VAR_DR_CHAPEL_VIGIL) >= 1 && var(VAR_DR_CHAPEL_VIGIL) <= 5) {
+        setflag(FLAG_TEMP_11)                   // the priest, the sister and the mourner are gone for the night
+    } else {
+        clearflag(FLAG_TEMP_11)
+    }
+    setflag(FLAG_TEMP_12)
+    switch (var(VAR_DR_CHAPEL_VIGIL)) {
+        case 2:
+            clearflag(FLAG_TEMP_12)
+            setobjectxyperm(4, 12, 5)
+        case 3:
+            clearflag(FLAG_TEMP_12)
+            setobjectxyperm(4, 1, 12)
+        case 4:
+            clearflag(FLAG_TEMP_12)
+            setobjectxyperm(4, 15, 17)
+        case 5:
+            clearflag(FLAG_TEMP_12)
+            setobjectxyperm(4, 16, 3)
+    }
+    end
+}
+
+// the candles stay out while the night lasts (setmetatile does not outlast a reload)
+script DR_MC_OnLoad {
+    if (var(VAR_DR_CHAPEL_VIGIL) == 1) {
+        call(DR_MC_NightLit)
+    } elif (var(VAR_DR_CHAPEL_VIGIL) >= 2 && var(VAR_DR_CHAPEL_VIGIL) <= 5) {
+        call(DR_MC_AllOut)
+    }
+    end
+}
+
+script DR_MC_AllOut {
+    setmetatile(4, 1, 0x268, TRUE)
+    setmetatile(12, 1, 0x268, TRUE)
+    setmetatile(4, 5, 0x269, FALSE)
+    setmetatile(6, 5, 0x26B, FALSE)
+    setmetatile(6, 6, 0x26D, TRUE)
+    setmetatile(10, 5, 0x26C, FALSE)
+    setmetatile(9, 6, 0x26E, TRUE)
+    setmetatile(12, 5, 0x26A, FALSE)
+    return
+}
+
+// the candles' night-lit twins: the same flames, drawn in the colours the night tint spares (so they burn bright)
+script DR_MC_NightLit {
+    setmetatile(4, 1, 0x26F, TRUE)
+    setmetatile(12, 1, 0x26F, TRUE)
+    setmetatile(4, 5, 0x270, FALSE)
+    setmetatile(12, 5, 0x271, FALSE)
+    return
+}
+
+script DR_MP_Priest {
+    lock
+    faceplayer
+    if (var(VAR_DR_CHAPEL_VIGIL) >= 6) {
+        msgbox(format("So that Litwick was our candle thief. The flames will stay lit throughout the night from now on, Rainhawk. Bless you."))
+        release
+        end
+    }
+    if (!flag(FLAG_TEMP_13)) {
+        msgbox(format("Peace be with you, Rainhawk. This chapel is a stronghold against the insidious malice that encroaches each night from Hollow Hill. Eerie happenings here are common. For instance, our candles have gone out on their own almost every night for weeks, and I don't know what to make of it."))
+        setflag(FLAG_TEMP_13)
+    }
+    msgbox(format("Every night the flames die, and no current of air is strong enough within this chapel to do that. Would you keep vigil here tonight, Rainhawk? Whatever comes for the candles may show itself to a strong Trainer."), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("The candles will burn until they don't. Come back if you change your mind."))
+        release
+        end
+    }
+    msgbox(format("Bless you. I'll leave for the night and return for you at dawn."))
+    closemessage
+    fadescreen(FADE_TO_BLACK)
+    setvar(VAR_DR_CHAPEL_VIGIL, 1)
+    warpsilent(MAP_MIRROH_CHAPEL, 8, 10)
+    waitstate
+    release
+    end
+}
+
+// night: the candles go out one by one, all but the east candelabra's middle candle, which burns violet
+script DR_MC_NightFalls {
+    lockall
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
+    waitmovement(0)
+    delay(40)
+    msgbox(format("A black night falls over Mirroh. The chapel grows still."))
+    closemessage
+    special(SpawnCameraObject)                  // the view up to the candles
+    applymovement(OBJ_EVENT_ID_CAMERA, moves(walk_slow_up * 5))
+    waitmovement(OBJ_EVENT_ID_CAMERA)
+    delay(30)
+    playse(SE_M_MIST)
+    setmetatile(4, 1, 0x268, TRUE)
+    special(DrawWholeMapView)
+    delay(45)
+    playse(SE_M_MIST)
+    setmetatile(12, 1, 0x268, TRUE)
+    special(DrawWholeMapView)
+    delay(45)
+    playse(SE_M_MIST)
+    setmetatile(4, 5, 0x269, FALSE)
+    special(DrawWholeMapView)
+    delay(35)
+    playse(SE_M_MIST)
+    setmetatile(6, 5, 0x26B, FALSE)
+    setmetatile(6, 6, 0x26D, TRUE)
+    special(DrawWholeMapView)
+    delay(30)
+    playse(SE_M_MIST)
+    setmetatile(10, 5, 0x26C, FALSE)
+    setmetatile(9, 6, 0x26E, TRUE)
+    special(DrawWholeMapView)
+    delay(60)
+    playse(SE_M_MIST)
+    setmetatile(12, 5, 0x26A, FALSE)
+    clearflag(FLAG_TEMP_12)
+    addobject(4)
+    special(DrawWholeMapView)
+    waitse
+    playse(SE_M_CONFUSE_RAY)
+    delay(50)
+    msgbox(format("Every flame is extinguished but one... and it flickers an unnatural violet!"))
+    closemessage
+    applymovement(OBJ_EVENT_ID_CAMERA, moves(walk_slow_down * 5))
+    waitmovement(OBJ_EVENT_ID_CAMERA)
+    special(RemoveCameraObject)
+    setvar(VAR_DR_CHAPEL_VIGIL, 2)
+    releaseall
+    end
+}
+
+// the flame: three times it darts off across the chapel, the fourth it is cornered in the north-east corner
+script DR_MC_Flame {
+    lock
+    if (var(VAR_DR_CHAPEL_VIGIL) == 5) {
+        msgbox(format("The purple flame has nowhere left to go!"))
+        closemessage
+        playmoncry(SPECIES_LITWICK, CRY_MODE_ENCOUNTER)
+        waitmoncry
+        setwildbattle(SPECIES_LITWICK, 15)
+        dowildbattle
+        specialvar(VAR_RESULT, GetBattleOutcome)
+        if (var(VAR_RESULT) == B_OUTCOME_WON || var(VAR_RESULT) == B_OUTCOME_CAUGHT) {
+            setflag(FLAG_TEMP_12)
+            removeobject(4)
+            setvar(VAR_DR_CHAPEL_VIGIL, 6)
+            fadescreen(FADE_TO_BLACK)
+            delay(60)
+            warpsilent(MAP_MIRROH_CHAPEL, 9, 9)
+            waitstate
+        }
+        release
+        end
+    }
+    msgbox(format("The purple flame darts away from you!"))
+    closemessage
+    playse(SE_M_FAINT_ATTACK)
+    switch (var(VAR_DR_CHAPEL_VIGIL)) {
+        case 2:
+            applymovement(4, moves(walk_faster_left * 3 walk_faster_down * 2 walk_faster_left * 4 walk_faster_down * 3 walk_faster_left * 4 walk_faster_down * 2))
+            waitmovement(4)
+            setobjectxyperm(4, 1, 12)
+        case 3:
+            applymovement(4, moves(walk_faster_down * 2 walk_faster_right * 5 walk_faster_down walk_faster_right * 5 walk_faster_down * 2 walk_faster_right * 4))
+            waitmovement(4)
+            setobjectxyperm(4, 15, 17)
+        case 4:
+            applymovement(4, moves(walk_faster_up * 5 walk_faster_right walk_faster_up * 9))
+            waitmovement(4)
+            setobjectxyperm(4, 16, 3)
+    }
+    addvar(VAR_DR_CHAPEL_VIGIL, 1)
+    release
+    end
+}
+
+// dawn: the candles lit again, the people back; the priest has come for the player
+script DR_MC_Morning {
+    lockall
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
+    waitmovement(0)
+    delay(30)
+    msgbox(format("So that Litwick was our candle thief. The flames will stay lit throughout the night from now on, Rainhawk. Bless you."))
+    closemessage
+    setvar(VAR_DR_CHAPEL_VIGIL, 7)
+    releaseall
+    end
+}
 
 // ---- Mirroh people, stage 2 (tools/art/mirroh/people/build_people.py) ----
 // Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
-
-script DR_MP_Priest {
-    msgbox(format("Peace be with you, Rainhawk. This chapel is a stronghold against the insidious malice that encroaches each night from Hollow Hill. Eerie happenings here are common. For instance, our candles have gone out on their own almost every night for weeks, and I don't know what to make of it."), MSGBOX_NPC)
-    end
-}
 
 script DR_MP_TemplarSister {
     msgbox(format("Archbishop Ambrose sends two of us to Mirroh every winter to help Lord Kimaris with the dead. He holds Lord Kimaris in the highest regard of anyone in the empire. I'm grateful to be chosen."), MSGBOX_NPC)

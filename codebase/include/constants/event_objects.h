@@ -354,7 +354,8 @@
 #define OBJ_EVENT_GFX_DR_FELIX                       332   // Felix, the Servitor twin: pale brown hair, purple suit (tools/art/necropolis/twins)
 #define OBJ_EVENT_GFX_DR_DALE                        333   // Dale Langerin, Necromancer: Kimaris's hair, black robe trimmed violet (tools/art/necropolis/dale)
 #define OBJ_EVENT_GFX_DR_GRAM                        334   // Gram Langerin, Necromancer: Kimaris's hair, violet wizard's robe (tools/art/necropolis/gram)
-#define NUM_OBJ_EVENT_GFX                          335
+#define OBJ_EVENT_GFX_DR_WISP_FLAME                  335   // the violet flame of the chapel's vigil (Litwick), two frames that flicker (tools/art/mirroh/chapel_vigil.py)
+#define NUM_OBJ_EVENT_GFX                          336
 
 
 // These are dynamic object gfx ids.
@@ -510,6 +511,7 @@
 #define OBJ_EVENT_PAL_TAG_DR_SCHOLAR            0x113A
 #define OBJ_EVENT_PAL_TAG_DR_ANSELM             0x113B
 #define OBJ_EVENT_PAL_TAG_DR_GRAM               0x1194
+#define OBJ_EVENT_PAL_TAG_DR_WISP_FLAME         0x1195
 #define OBJ_EVENT_PAL_TAG_DR_DALE               0x1193
 #define OBJ_EVENT_PAL_TAG_DR_FELIX              0x1192
 #define OBJ_EVENT_PAL_TAG_DR_LUGH               0x1191
