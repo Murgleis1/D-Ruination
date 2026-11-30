@@ -1,6 +1,6 @@
 # The Necropolis Trial (Trial 1): the four bonfire keepers and Kimaris (DRAFT v1, for the user's review)
 
-Status: DRAFT. Teams, levels and Crowley's item approved (user 2026-11-29); all four keepers' looks and Kimaris's cleaned-up picture approved (user 2026-11-30); the lines are at v3, for the user's review.
+Status: DRAFT. Teams, levels and Crowley's item approved (user 2026-11-29); all four keepers' looks and Kimaris's cleaned-up picture approved (user 2026-11-30); the lines are the user's own revision (2026-11-30), a few points open's review.
 
 ## Decided (user 2026-11-29)
 - **The bonfires can be lit in any order** (the lake puzzle reaches all four from the landing in any order).
@@ -44,42 +44,51 @@ IVs 10 for the twins, 15 for the brothers (Kimaris below). AI Basic Trainer; the
 
 IVs 20, AI with an ace (Crowley last). Reward: the Wraith Badge (the Trial's TM waits on the TM set approval).
 
-## Proposed lines (v3, 2026-11-30)
-Rules kept: a medieval manner, a hint or a piece of the world in every line, no em dashes, three or four sentences at
-most; people say what they saw, know and want, in plain sentences.
-**Banned shapes (user 2026-11-30, on v2: "at table by day and keep its dead by night ... is bad AI writing"):** paired
-opposites (by day / by night); a turn on "yet", "though" or "but" that balances one half against the other; cause and
-result packed in one line ("do X and Y happens", "..., so ..."); poetic stand-ins for plain facts ("bites with
-shadow", "gnaws"); sayings and maxims ("a servitor who cannot hold his fire has no business..."); quotable closers.
+## Lines: the user's revision (user 2026-11-30), the text to build from
+v3 was replaced by the user's own lines below, kept here as written; the open points under them are to settle before
+the build. (v1-v3 are in git history.)
 
 ### Lugh (SW)
-- **Before:** You've crossed the ice to my fire, Rainhawk. I am Lugh, and my brother Felix and I are in service to House Langerin. Lord Dale has been teaching us the old rites, and this winter he gave me a bonfire of my own to keep.
-- **Defeated:** The fire is yours. I must tell Lord Dale I lost it.
-- **After:** Ghost and Dark moves strike Ghost-types hard. Every Pokémon on this lake is a Ghost-type, Lord Kimaris's among them. Felix and I learned as much in our first winter here.
+- **Before:** Welcome to the Lake of Lament, Rainhawk. I am Lugh, a servitor of the Langerin family and an apprentice to the arts of necromancy. We have just recently obtained the level of necessary skill and knowledge to harness Ghost-types in battle, so I hope you will give me a good fight!
+- **Defeated:** You beat me, so the bonfire is not alight! Lord Dale won't be pleased.
+- **After:** Isn't it amazing how Ghosts have natural immunity to the physical power of Normal and Fighting types? And in the case of the Gastly line, they often have Ground immunity on top of that due to their ability to levitate.
 
 ### Felix (SE)
-- **Before:** Lugh and I came to the Necropolis two winters ago. Lord Gram gave us these violet coats on our first day, and I mean to go on wearing mine. Come, Rainhawk, let us begin.
-- **Defeated:** Go on and light it. Lord Gram will have words for me tonight.
-- **After:** Lord Kimaris's Pokémon cast Will-O-Wisp, and a burned Pokémon strikes with half its strength. Fire-types cannot be burned at all. My Drifloon came to me at the solstice reading two winters past and has followed me about ever since.
+- **Before:** Greetings challenger, I am Felix. My brother Lugh and I are servitors of the Langerin family, and like them we are Ghost-type specialists. Let's see if you have what it takes to challenge my masters!
+- **Defeated:** Congratulations, the bonfire is lit. You won't have such an easy time against Lord Gram, however.
+- **After:** A little advice for you. Lord Kimaris's Pokémon often cast Will-O-Wisp, and a burned Pokémon who is physically inclined strikes with only half its strength. Fire-types cannot be burned at all.
 
 ### Dale (NW)
-- **Before:** I am Dale Langerin, eldest son of the old lord. Eight winters ago the Princess Regent named our youngest brother Kimaris head of the house, and Gram and I have kept his bonfires ever since. Our father taught us this rite, and I'll not give up the fire easily.
-- **Defeated:** Well fought. Go on and light it. Our father lies buried beneath this ice, and I would have him see it burn.
-- **After:** Kimaris's Shedinja can be harmed only by Fire, Flying, Rock, Ghost or Dark moves. Every other blow does it no harm at all. Have one of those moves ready before you face him.
+- **Before:** Greetings, foolish challenger. I am Dale Langerin, eldest of the House of Langerin. Eight winters ago, Champion Rhydia named our youngest brother Kimaris scion of the house, and Gram and I were tasked to test the mettle of those who believe themselves worthy of the Wrath Badge's Trial. Are you worthy? We will see right now.
+- **Defeated:** Well fought. The fire is yours. It has not had a reason to burn in many months, so consider yourself in rare company.
+- **After:** I'll throw you a bone...no pun intended. Kimaris's Shedinja can be harmed only by Fire, Flying, Rock, Ghost or Dark moves. The power of its Wonder Guard makes it immune to all other types.
 
 ### Gram (NE)
-- **Before:** Gram Langerin, second son. Men in grey robes came down to this lake twice since the first snow, and Dale and I drove them back up the stairs. You came in by the front gate like an honest challenger. Let us begin.
-- **Defeated:** Go and light it. Kimaris's chamber lies behind the north door.
-- **After:** Kimaris leans on Curse. A cursed Pokémon loses a quarter of its health each turn until it is called back. His Spiritomb, Crowley, casts his Curse before your Pokémon can act, and Kimaris always sends him out last.
+- **Before:** I am Gram Langerin, second son of House Langerin. A few men in grey robes came down to this lake twice since the first snow, and Dale and I drove them back. Their impunity and lack of respect for the dead has filled me with rage, and I'm craving a good fight. Let us see if you can deliver.
+- **Defeated:** Impressive. The bonfire will now alight. When all four burn, only then will the door to our youngest brother's chamber open.
+- **After:** Out of respect for you, I'll share this much. Kimaris leans on Curse, and that blasted Spiritomb of his can use it with priority due to its unique Prankster ability. Be wary of it.
 
 ### The fires and the door (system text)
 - A keeper beaten: **The bonfire flares up in a cold ghost flame.**
 - The fourth: **The fourth flame takes. Somewhere to the north, a seal breaks with a sound like cracking ice.**
 
-### Kimaris (his chamber), v3; his main-story lines remain yours to shape
-- **Before:** Welcome, Rainhawk. I shan't ask about the mask. This is Crowley, the bestest, most wonderful legion of ferocious spooksters ever summoned into this world, and he's been ever so eager to meet you! Show us the bond you share with your Pokémon.
-- **Defeated:** Splendid! Crowley, my darling boy, you were magnificent. Papa is so very proud of you.
-- **After (badge):** Here is the Wraith Badge, Rainhawk. The guards at the north-west gate will let you up the pass to Mt. Mirroh now. The dead of this lake have been restless since autumn, and I believe the trouble lies up on that mountain. Tell me what you find there.
+### Kimaris (his chamber)
+- **Before:** Aha...the masked Rainhawk that has everyone so fired up. Welcome to my humble abode, Challenger of the Nine Trials. Cadmus let me know you were coming, though you arrived sooner than I anticipated.
+- *(Kimaris turns toward Crowley, who is standing beside him.)*
+- As you can see, my manifold son Crowley is awake and happy as a Hounstone in a midnight crypt. Who's the bestest evil legion of damned souls in the worlddddd?! You areeee.
+- *(Crowley spins around, hops up and down, and plays its cry.)* *(Kimaris turns back to you.)*
+- Now then.... the spirits in this region tell me many things, but they cannot seem to get a true read on you. Intriguing as that may be.... I do not plan to lose here, not on my pride as a Trial Baron of the Empire and all tha tentails. Let us see if you can create a miracle today!
+- **Defeated:** You are more than I could have hoped for Rainhawk. We have much to discuss after that. And Crowley, my darling boy, you were magnificent. Papa is so very proud of you!
+- **After (badge):** Here is the Wraith Badge stamp, Master Alban. It will raise your level cap and some other minor benefits. See more details on your card.
+- *(Kimaris stamps your card. You have passed the Trial!)*
+- In addition, here is a special TM I cherish highly. It teaches your Pokemon one of my most prized and valuable skills, the move Infernal Parade. It pairs incredibly well with other skills that cause status ailments such as Will O' The Wisp, so use it wisely.
+- *(You have received TM ???)*
+- The guards at the north-west gate will let you up the pass to Mt. Mirroh now. The dead of this lake have been restless since autumn, and I believe the trouble lies up on that mountain with that group in the grey cloaks. You have my permission to ascend to Mt. Mirroh's peak and investigate what they are doing. Report your findings to me when you return and we'll speak with Cadmus and Ambrose afterwards.
+
+### Open points on the revision (2026-11-30, asked)
+Typos/spellings, Dale's "Champion Rhydia" and "scion", Kimaris naming Cadmus, the stamp's benefits on the card, the
+TM (Infernal Parade vs TM18 Hex), Ambrose's place after the Peak (8d puts him in Pelluca; Route 13's Templar wants him
+met first), grey robes vs cloaks, Crowley's object in the chamber. Answers recorded here when given.
 
 ## Open for the user
 1. Who keeps which fire (above), the teams and the levels.
