@@ -81,8 +81,11 @@ most, no setup-and-payoff shapes; people say what they saw, know and want.
 1. Who keeps which fire (above), the teams and the levels.
 2. The lines (above), Kimaris's especially.
 3. The four keepers' looks. **Dale: Odyssey's trainer 37** (the silver-haired man in the dark suit with violet; user
-   2026-11-30). **The twins: one look, Lugh's hair dark brown, Felix's very pale brown** (user). Gram's look and the
-   twins' are being chosen (`assets/necropolis_reference/twins_gram_fronts_v3.png`).
+   2026-11-30). **The twins, approved (user 2026-11-30):** Pisces's trainer 3 (a young man in a black suit and
+   gloves) for both; **Lugh** dark brown hair and the black suit, **Felix** the same sprite flipped, very light brown
+   hair and a purple suit; walkers from Pisces's own walker for that trainer (its walker 122), recoloured alike
+   (`tools/art/necropolis/twins/`, `assets/necropolis_reference/twins_v1.png`). **Gram: open**
+   (`assets/necropolis_reference/twins_gram_fronts_v3.png`).
 4. ~~Crowley's item~~: **Leftovers** (user 2026-11-29).
 5. **Teams approved (user 2026-11-29).** No regular trainer may share a species with Kimaris's Trial team: Denth's Honedge
    became a Corvisquire (Lv 12), Alphonse's Gastly a Cubone (Lv 12) and his Shedinja a Mimikyu (Lv 20).
