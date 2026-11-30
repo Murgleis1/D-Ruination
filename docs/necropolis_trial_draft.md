@@ -89,8 +89,8 @@ most, no setup-and-payoff shapes; people say what they saw, know and want.
    white hair), robed alike (`tools/art/necropolis/gram/`). **All three brothers share Kimaris's silver hair** (user:
    the blood relation): Dale's and Gram's hair recoloured to Kimaris's own (`tools/art/necropolis/dale/dale.py`);
    Dale's walker is the base game's Steven walker, the one that goes with his picture. **v2 (user 2026-11-30):**
-   Gram's picture flipped to face the other way; Dale's own hair spikes lengthened a little (user: not new locks) and his suit made a long black robe trimmed
-   in violet (`dale_wizard.py`; his walker: a violet hem). Mock: `assets/necropolis_reference/brothers_v3.png`.
+   Gram's picture flipped to face the other way; Dale's hair cut short and clean, no spikes (user, v4), and his suit made a long black robe trimmed in violet
+   (`dale_wizard.py`; his walker: the same short hair, a violet hem). Mock: `assets/necropolis_reference/brothers_v4.png`.
 4. ~~Crowley's item~~: **Leftovers** (user 2026-11-29).
 5. **Teams approved (user 2026-11-29).** No regular trainer may share a species with Kimaris's Trial team: Denth's Honedge
    became a Corvisquire (Lv 12), Alphonse's Gastly a Cubone (Lv 12) and his Shedinja a Mimikyu (Lv 20).

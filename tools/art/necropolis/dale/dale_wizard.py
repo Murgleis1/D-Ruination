@@ -1,5 +1,5 @@
 """Dale Langerin, v2 (user 2026-11-30: "a different hairstyle and clothes that look more wizardy"): Odyssey's trainer 37
-with Kimaris's silver hair, his own spikes lengthened a little, and his suit become a long black robe
+with Kimaris's silver hair cut short and clean (no spikes), and his suit become a long black robe
 over both legs, its front edges and hem trimmed in House Langerin's violet. Mock for review.
 Usage: python3 dale_wizard.py OUT.png"""
 import sys
@@ -20,24 +20,22 @@ def build():
         for x in range(64):
             c = tuple(int(v) for v in a[y, x])
             if c in HAIR: out[y, x] = HAIR[c]
-    # his own hair spikes lengthened a little (user 2026-11-30): each spike carried on 2-3 pixels in the way it already
-    # points, in its own colours, ending in the hair's dark edge; drawn only over the background
+    # v4 (user 2026-11-30): no spikes; his hair cut shorter and cleaner. Hair is kept only inside a rounded cap over
+    # his head (an ellipse), the rest becomes background, and the cap's edge is the hair's dark grey
     EDGE = (80, 80, 88)
-    def spike(path):
-        side = 1 if path[0][0] < 32 else -1         # the spike's inner neighbour lies toward his face
-        for i, (x, y) in enumerate(path):
-            tip = i == len(path) - 1
-            for xx, col in ((x, EDGE if tip else (H_SH if i else H_MID)), (x + side, None if tip else (H_MID if i else H_LI))):
-                if col is None or tuple(int(v) for v in out[y, xx]) != BG: continue
-                out[y, xx] = col
-    spike([(24, 9), (23, 10), (22, 11)])            # his right side, the upper spike
-    spike([(25, 10), (24, 11), (24, 12)])
-    spike([(25, 12), (25, 13), (24, 14)])
-    spike([(26, 14), (26, 15), (25, 16)])           # the lowest, past his jaw
-    spike([(44, 10), (45, 11), (46, 12)])           # his left side
-    spike([(45, 12), (46, 13), (47, 14)])
-    spike([(42, 14), (43, 15), (43, 16)])
-    spike([(41, 15), (41, 16), (42, 17)])
+    hair_cols = set(HAIR.values()) | {EDGE}
+    def in_cap(x, y): return ((x - 34.5) / 8.6) ** 2 + ((y - 8.6) / 7.2) ** 2 <= 1.0 and y >= 2
+    for y in range(0, 18):
+        for x in range(14, 52):
+            c = tuple(int(v) for v in out[y, x])
+            if c in hair_cols and not in_cap(x, y) and not (y >= 10 and 28 <= x <= 41):
+                out[y, x] = BG
+    for y in range(0, 18):
+        for x in range(14, 52):
+            c = tuple(int(v) for v in out[y, x])
+            if c in set(HAIR.values()) and any(tuple(int(v) for v in out[y + dy, x + dx]) == BG
+                                                 for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
+                out[y, x] = EDGE
     # the robe: from the waist (row 38) to the feet, over both legs, flaring
     for y in range(38, 63):
         for x in range(64):
