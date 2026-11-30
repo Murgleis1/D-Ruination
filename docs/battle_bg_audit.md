@@ -10,6 +10,7 @@ rules (by map type, then by the tile underfoot).
 | Pelluca City and Harbour, in town | the stone courtyard (ours) | user |
 | Pelluca City and Harbour, on the sand, at the water's edge, fishing, surfing | `BATTLE_TERRAIN_DR_BEACH`: Odyssey's sunny beach (bg 2) | user; Fenwick is fought on the Harbour's sand, so he gets the beach |
 | The Wimpod at Pelluca's pond | the pond (ours), picked by its script | user ("needs a water background, not a grassy one") |
+| Route 11 | `BATTLE_TERRAIN_DR_MEADOW`: Odyssey's meadow by the sea (bg 0); fishing or surfing: Odyssey's beach on the sea, the pond on the river; Fisher Tam (on the beach) the beach, from his script | user |
 | Hollow Hill, Hollow Hill Summit | `BATTLE_TERRAIN_DR_FOREST`: Fantasma's painted Forest (bg 69) with subtle red webbing on the trees | user |
 | Mirroh Gate, Lower and Upper Mirroh | Snow (our snowy pines and crag) | user ("Mirroh town outdoors") |
 | Mt. Mirroh exterior, Peak, Ancient Mirroh | Snow | user |
@@ -18,8 +19,7 @@ rules (by map type, then by the tile underfoot).
 | Necropolis lake (Trial 1) | Ice cave | user ("a cave of some kind" for the catacombs and lake); to test once the Trial's fights exist |
 
 Not yet set (open): the Templar Sanctum and Kimaris's
-chamber (white marble hall today), Pelluca Ice Path and Mt. Mirroh's insides (cave or ice cave by tile), Route 11
-(green summer path), the Necropolis catacombs (not built yet).
+chamber (white marble hall today), Pelluca Ice Path and Mt. Mirroh's insides (cave or ice cave by tile), the Necropolis catacombs (not built yet).
 
 ## The forest (`tools/art/battle_bg/hollow_forest.py`)
 Fantasma's Forest uses palette banks 2 (violet distance) and 3 (teal foreground); bank 4 was empty. Bank 4 is bank 3
@@ -57,8 +57,8 @@ in the lab (`assets/battle_bg/ingame_umbra_lab_v1.png`).
 ## Per-fight backgrounds
 A script can choose the next battle's background: `setvar(VAR_0x8004, BATTLE_TERRAIN_x)` then
 `special(DrSetBattleTerrain)` just before the battle; it holds for that one battle (`sDrBattleTerrainOverride` in
-battle_setup.c). Used by the Wimpod at Pelluca's pond. Pelluca and its Harbour also have a tile rule in
+battle_setup.c). Used by the Wimpod at Pelluca's pond and Fisher Tam on Route 11 (his only when the fight will happen, so it can't
+carry over to the next battle). Pelluca and its Harbour also have a tile rule in
 `BattleSetup_GetTerrainId` (sand, water, fishing or surfing: the beach; else the courtyard).
 
-`BATTLE_TERRAIN_DR_MEADOW` (Odyssey's meadow by the sea, bg 0) is installed and liked by the user but not placed yet.
 Odyssey's art: imported by `tools/art/battle_bg/odyssey_bg.py K OUT`.

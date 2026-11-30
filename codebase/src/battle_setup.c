@@ -591,6 +591,16 @@ u8 BattleSetup_GetTerrainId(void)
         return BATTLE_TERRAIN_TOWN;
     }
 
+    // Route 11 (user 2026-11-29): Odyssey's meadow; fishing or surfing, Odyssey's beach on the sea and the pond on the
+    // river (Fisher Tam, on the beach, picks the beach from his script)
+    if (here == MAP_ROUTE11)
+    {
+        if ((I_FISHING_ENVIRONMENT >= GEN_4 && gIsFishingEncounter) || TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING)
+         || MetatileBehavior_IsSurfableWaterOrUnderwater(tileBehavior))
+            return MetatileBehavior_IsDeepOrOceanWater(tileBehavior) ? BATTLE_TERRAIN_DR_BEACH : BATTLE_TERRAIN_POND;
+        return BATTLE_TERRAIN_DR_MEADOW;
+    }
+
     switch (gMapHeader.mapType)
     {
     case MAP_TYPE_TOWN:

@@ -118,6 +118,10 @@ script DR_R11_Farmer {
 }
 
 script DR_R11_FisherTam {
+    if (!defeated(TRAINER_DR_R11_FISHER_TAM)) {      // he stands on the beach: Odyssey's beach (user 2026-11-29)
+        setvar(VAR_0x8004, BATTLE_TERRAIN_DR_BEACH)   // (only when the fight will happen, so it can't carry over)
+        special(DrSetBattleTerrain)
+    }
     trainerbattle_single(TRAINER_DR_R11_FISHER_TAM, format("The tide's out and the fish won't bite, so you'll have to do."), format("Bested by a man in a mask. My wife will never believe it."))
     msgbox(format("Fishing's poor along this coast of late. Something big moves past the cove at night, and every fish with sense has fled it."), MSGBOX_AUTOCLOSE)
     end

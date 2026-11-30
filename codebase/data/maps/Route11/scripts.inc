@@ -191,10 +191,21 @@ DR_R11_Farmer::
 
 DR_R11_FisherTam::
 # 121 "data/maps/Route11/scripts.pory"
+	checktrainerflag TRAINER_DR_R11_FISHER_TAM
+	goto_if 0, DR_R11_FisherTam_2
+DR_R11_FisherTam_1:
+# 125 "data/maps/Route11/scripts.pory"
 	trainerbattle_single TRAINER_DR_R11_FISHER_TAM, DR_R11_FisherTam_Text_0, DR_R11_FisherTam_Text_1
-# 122 "data/maps/Route11/scripts.pory"
+# 126 "data/maps/Route11/scripts.pory"
 	msgbox DR_R11_FisherTam_Text_2, MSGBOX_AUTOCLOSE
 	end
+
+DR_R11_FisherTam_2:
+# 122 "data/maps/Route11/scripts.pory"
+	setvar VAR_0x8004, BATTLE_TERRAIN_DR_BEACH
+# 123 "data/maps/Route11/scripts.pory"
+	special DrSetBattleTerrain
+	goto DR_R11_FisherTam_1
 
 
 # 37 "data/maps/Route11/scripts.pory"
@@ -413,17 +424,17 @@ DR_R11_Farmer_Text_0:
 	.string "rogue called Rougehand.$"
 
 DR_R11_FisherTam_Text_0:
-# 121 "data/maps/Route11/scripts.pory"
+# 125 "data/maps/Route11/scripts.pory"
 	.string "The tide's out and the fish won't bite,\n"
 	.string "so you'll have to do.$"
 
 DR_R11_FisherTam_Text_1:
-# 121 "data/maps/Route11/scripts.pory"
+# 125 "data/maps/Route11/scripts.pory"
 	.string "Bested by a man in a mask. My wife will\n"
 	.string "never believe it.$"
 
 DR_R11_FisherTam_Text_2:
-# 122 "data/maps/Route11/scripts.pory"
+# 126 "data/maps/Route11/scripts.pory"
 	.string "Fishing's poor along this coast of late.\n"
 	.string "Something big moves past the cove at\l"
 	.string "night, and every fish with sense has\l"
