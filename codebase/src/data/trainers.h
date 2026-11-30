@@ -24063,7 +24063,7 @@ F_TRAINER_FEMALE |
         {
             {
 #line 11470
-            .species = SPECIES_HONEDGE,
+            .species = SPECIES_PAWNIARD,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11472
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
