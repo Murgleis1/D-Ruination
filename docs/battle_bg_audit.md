@@ -13,7 +13,12 @@ rules (by map type, then by the tile underfoot).
 | Route 11 | `BATTLE_TERRAIN_DR_MEADOW`: Odyssey's meadow by the sea (bg 0); fishing or surfing: Odyssey's beach on the sea, the pond on the river; Fisher Tam (on the beach) the beach, from his script | user |
 | Hollow Hill, Hollow Hill Summit | `BATTLE_TERRAIN_DR_FOREST`: Fantasma's painted Forest (bg 69) with subtle red webbing on the trees | user |
 | Mirroh Gate, Lower and Upper Mirroh | Snow (our snowy pines and crag) | user ("Mirroh town outdoors") |
-| Mt. Mirroh exterior, Peak, Ancient Mirroh | Snow | user |
+| Ancient Mirroh | Snow | user |
+| Route 13, Mirroh Gate, Lower and Upper Mirroh | `BATTLE_TERRAIN_DR_TUNDRA`: the user's Tundra (snowy pines), `image_bg.py` | user 2026-11-30 (was Snow) |
+| Mt. Mirroh exterior, Mirroh Peak | `BATTLE_TERRAIN_DR_MOUNTAIN`: the user's Mountain (snowfield and slope) | user 2026-11-30 (was Snow) |
+| Pelluca's beach (sand, the water's edge, fishing, surfing in Pelluca City and the Harbour) | `BATTLE_TERRAIN_DR_TROPICAL`: the user's TropicalLow | user 2026-11-30 ("looks better for the Pelluca beach"; Route 11's sea keeps Odyssey's beach) |
+| The Templar Cathedral's main hall (the Ambrose fight, chapters later) | `BATTLE_TERRAIN_DR_CRYSTAL_HALL`: the user's Eltanin | user 2026-11-30 |
+| Every Tavern: Mirroh's, the Citadel's, Pelluca's Seaside Tavern (PellucaCityPokemonCenter) | `BATTLE_TERRAIN_DR_TAVERN`: the user's Tavern | user 2026-11-30 |
 | Route 13 | Snow | assumed (the snowy road up to the mountain): confirm |
 | Necropolis grounds | Graveyard (our bare trees, headstones and iron fence) | user |
 | Necropolis lake (Trial 1: Lugh, Felix, Dale, Gram) | `BATTLE_TERRAIN_DR_STILL_ICE`: Fantasma's Still Ice (bg 30), as it is | user 2026-11-30 ("perfect for all the Lake of Lament fights"; it had the ice cave) |
@@ -22,6 +27,11 @@ rules (by map type, then by the tile underfoot).
 | Mirroh's chapel (the Litwick vigil); later every Templar chapel | `BATTLE_TERRAIN_DR_CHAPEL`: Fantasma's Tide Hall (bg 52) recoloured warm amber (`warm_hall.py` w2); its crest kept | user 2026-11-30 ("I like the amber one you have for the chapel") |
 
 Not yet set (open): the Templar Sanctum, Pelluca Ice Path, the Necropolis catacombs (not built yet).
+
+Kept for later (user 2026-11-30): the user's **Spooky** for the fight in the abandoned classroom of Pelluca Valley's
+university building (not built yet; convert with `image_bg.py write` and add a terrain then). The rest of the user's
+set (`assets/battle_bg/user_2026-11-30`, board `cands_user_set_v1.png`) is unassigned. Walked: `battle_bg_set_walk.py`
+(every new background in battle, ALL OK; `ingame_bg_set_2026-11-30.png`) and `pelluca_bg_walk.py` (the beach).
 
 ## The forest (`tools/art/battle_bg/hollow_forest.py`)
 Fantasma's Forest uses palette banks 2 (violet distance) and 3 (teal foreground); bank 4 was empty. Bank 4 is bank 3

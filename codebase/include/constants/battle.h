@@ -504,8 +504,13 @@ enum MoveEffects
 
 #define BATTLE_TERRAIN_DR_ICY_CAVE      29  //Mt. Mirroh's caves: Fantasma's Altering Cave recoloured glacial (icy_cave.py v4), user 2026-11-30
 #define BATTLE_TERRAIN_DR_CHAPEL        30  //Templar chapels: Fantasma's Tide Hall recoloured amber (warm_hall.py w2), user 2026-11-30
+#define BATTLE_TERRAIN_DR_TUNDRA        31  //Route 13 and Mirroh's streets: the user's Tundra (image_bg.py), user 2026-11-30
+#define BATTLE_TERRAIN_DR_MOUNTAIN      32  //Mt. Mirroh's slopes and the Peak: the user's Mountain, user 2026-11-30
+#define BATTLE_TERRAIN_DR_TROPICAL      33  //Pelluca's beach: the user's TropicalLow, user 2026-11-30
+#define BATTLE_TERRAIN_DR_CRYSTAL_HALL  34  //the Templar Cathedral's main hall (Ambrose): the user's Eltanin, user 2026-11-30
+#define BATTLE_TERRAIN_DR_TAVERN        35  //every Tavern: the user's Tavern, user 2026-11-30
 
-#define BATTLE_TERRAIN_COUNT            31
+#define BATTLE_TERRAIN_COUNT            36
 
 #define B_WAIT_TIME_LONG        (B_WAIT_TIME_MULTIPLIER * 3)
 #define B_WAIT_TIME_MED         (B_WAIT_TIME_MULTIPLIER * 3)

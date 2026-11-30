@@ -535,12 +535,12 @@ static const struct { u16 map; u8 terrain; } sDrMapBattleTerrain[] =
     { MAP_PELLUCA_UMBRA_LAB,   BATTLE_TERRAIN_DR_STUDY },
     { MAP_HOLLOW_HILL,         BATTLE_TERRAIN_DR_FOREST },
     { MAP_HOLLOW_HILL_SUMMIT,  BATTLE_TERRAIN_DR_FOREST },
-    { MAP_MIRROH_GATE,         BATTLE_TERRAIN_SNOW },
-    { MAP_MIRROH_LOWER,        BATTLE_TERRAIN_SNOW },
-    { MAP_MIRROH_UPPER,        BATTLE_TERRAIN_SNOW },
-    { MAP_ROUTE13,             BATTLE_TERRAIN_SNOW },
-    { MAP_MT_MIRROH_EXTERIOR,  BATTLE_TERRAIN_SNOW },
-    { MAP_MIRROH_PEAK,         BATTLE_TERRAIN_SNOW },
+    { MAP_MIRROH_GATE,        BATTLE_TERRAIN_DR_TUNDRA },   // user 2026-11-30: Tundra
+    { MAP_MIRROH_LOWER,       BATTLE_TERRAIN_DR_TUNDRA },   // user 2026-11-30: Tundra
+    { MAP_MIRROH_UPPER,       BATTLE_TERRAIN_DR_TUNDRA },   // user 2026-11-30: Tundra
+    { MAP_ROUTE13,            BATTLE_TERRAIN_DR_TUNDRA },   // user 2026-11-30: Tundra
+    { MAP_MT_MIRROH_EXTERIOR, BATTLE_TERRAIN_DR_MOUNTAIN },   // user 2026-11-30: Mountain
+    { MAP_MIRROH_PEAK,        BATTLE_TERRAIN_DR_MOUNTAIN },   // user 2026-11-30: Mountain
     { MAP_ANCIENT_MIRROH,      BATTLE_TERRAIN_SNOW },
     { MAP_NECROPOLIS_GROUNDS,  BATTLE_TERRAIN_BURIAL_GROUND },
     { MAP_NECROPOLIS_LAKE,     BATTLE_TERRAIN_DR_STILL_ICE },   // user 2026-11-30: Fantasma's Still Ice
@@ -548,6 +548,10 @@ static const struct { u16 map; u8 terrain; } sDrMapBattleTerrain[] =
     { MAP_MIRROH_INTERIOR_1F,  BATTLE_TERRAIN_DR_ICY_CAVE },    // user 2026-11-30: Altering Cave, glacial (v4)
     { MAP_MIRROH_INTERIOR_B1F, BATTLE_TERRAIN_DR_ICY_CAVE },
     { MAP_MIRROH_CHAPEL,       BATTLE_TERRAIN_DR_CHAPEL },      // user 2026-11-30: Tide Hall, amber (w2); the Litwick vigil
+    { MAP_TEMPLAR_CATHEDRAL,   BATTLE_TERRAIN_DR_CRYSTAL_HALL },  // user 2026-11-30: Eltanin, the Citadel's main hall (Ambrose)
+    { MAP_MIRROH_TAVERN,       BATTLE_TERRAIN_DR_TAVERN },      // user 2026-11-30: Tavern, every Tavern
+    { MAP_TEMPLAR_CITADEL_TAVERN, BATTLE_TERRAIN_DR_TAVERN },
+    { MAP_PELLUCA_CITY_POKEMON_CENTER, BATTLE_TERRAIN_DR_TAVERN },   // (Pelluca's Seaside Tavern)
 };
 
 // A script can pick the next battle's background itself (a set-piece fight): setvar(VAR_0x8004, BATTLE_TERRAIN_x)
@@ -585,13 +589,13 @@ u8 BattleSetup_GetTerrainId(void)
 
     tileBehavior = MapGridGetMetatileBehaviorAt(x, y);
 
-    // Pelluca and its Harbour (user 2026-11-29): the stone courtyard for fights in town; Odyssey's beach on the sand,
+    // Pelluca and its Harbour (user 2026-11-29): the stone courtyard for fights in town; the beach (TropicalLow) on the sand,
     // at the water's edge, fishing or surfing (the Wimpod at the pond picks the pond background from its script)
     if (here == MAP_PELLUCA_CITY || here == MAP_PELLUCA_HARBOUR)
     {
         if ((I_FISHING_ENVIRONMENT >= GEN_4 && gIsFishingEncounter) || TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING)
          || MetatileBehavior_IsSandOrDeepSand(tileBehavior) || MetatileBehavior_IsSurfableWaterOrUnderwater(tileBehavior))
-            return BATTLE_TERRAIN_DR_BEACH;
+            return BATTLE_TERRAIN_DR_TROPICAL;      // user 2026-11-30: TropicalLow (Odyssey's beach kept for Route 11)
         return BATTLE_TERRAIN_TOWN;
     }
 

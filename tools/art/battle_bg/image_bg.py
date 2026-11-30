@@ -130,7 +130,7 @@ def write(path, out, crop_y=None, preview=None):
     for k, (b, t) in enumerate(tiles): sheet[(k // 16) * 8:(k // 16) * 8 + 8, (k % 16) * 8:(k % 16) * 8 + 8] = t
     pal = np.zeros((48, 3), np.uint8)
     for b in range(3): pal[b * 16 + 1:b * 16 + 16] = pals[b]; pal[b * 16] = pals[b][0]
-    im = Image.fromarray(sheet, 'P'); im.putpalette([int(v) for v in pal.reshape(-1)] + [0] * (768 - 144)); im.save(out + '/tiles.png')
+    im = Image.fromarray(sheet, 'P'); im.putpalette([int(v) for v in pal.reshape(-1)]); im.save(out + '/tiles.png')
     blank = (len(tiles)) | (2 << 12)
     m = np.full(2048, blank, np.uint16)
     for k, (t, fl, b) in enumerate(ent):

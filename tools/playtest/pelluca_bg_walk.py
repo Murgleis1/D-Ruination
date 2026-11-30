@@ -1,5 +1,5 @@
 """Pelluca's battle backgrounds walked (2026-11-29): fishing from Pelluca City's shore and in the Harbour (both should
-show Odyssey's beach). The town fights (Fenwick: the courtyard; the Wimpod at the pond: Odyssey's meadow) are walked by
+show the beach: the user's TropicalLow since 2026-11-30, Odyssey's before). The town fights (Fenwick: the courtyard; the Wimpod at the pond: Odyssey's meadow) are walked by
 burglar_egg_walk.py and fisherman_dilemma_walk.py. Needs the r11_entry state.
 Writes assets/battle_bg/ingame_pelluca_fishing.png."""
 import os, sys

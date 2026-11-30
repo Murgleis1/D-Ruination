@@ -845,6 +845,51 @@ const struct BattleBackground sBattleTerrainTable[] =
         .entryTilemap = gBattleTerrainAnimTilemap_Building,
         .palette = gBattleTerrainPalette_DrChapel,
     },
+
+    [BATTLE_TERRAIN_DR_TUNDRA] =
+    {
+        .tileset = gBattleTerrainTiles_DrTundra,
+        .tilemap = gBattleTerrainTilemap_DrTundra,
+        .entryTileset = gBattleTerrainAnimTiles_Cave,
+        .entryTilemap = gBattleTerrainAnimTilemap_Cave,
+        .palette = gBattleTerrainPalette_DrTundra,
+    },
+
+    [BATTLE_TERRAIN_DR_MOUNTAIN] =
+    {
+        .tileset = gBattleTerrainTiles_DrMountain,
+        .tilemap = gBattleTerrainTilemap_DrMountain,
+        .entryTileset = gBattleTerrainAnimTiles_Cave,
+        .entryTilemap = gBattleTerrainAnimTilemap_Cave,
+        .palette = gBattleTerrainPalette_DrMountain,
+    },
+
+    [BATTLE_TERRAIN_DR_TROPICAL] =
+    {
+        .tileset = gBattleTerrainTiles_DrTropical,
+        .tilemap = gBattleTerrainTilemap_DrTropical,
+        .entryTileset = gBattleTerrainAnimTiles_Sand,
+        .entryTilemap = gBattleTerrainAnimTilemap_Sand,
+        .palette = gBattleTerrainPalette_DrTropical,
+    },
+
+    [BATTLE_TERRAIN_DR_CRYSTAL_HALL] =
+    {
+        .tileset = gBattleTerrainTiles_DrCrystalHall,
+        .tilemap = gBattleTerrainTilemap_DrCrystalHall,
+        .entryTileset = gBattleTerrainAnimTiles_Building,
+        .entryTilemap = gBattleTerrainAnimTilemap_Building,
+        .palette = gBattleTerrainPalette_DrCrystalHall,
+    },
+
+    [BATTLE_TERRAIN_DR_TAVERN] =
+    {
+        .tileset = gBattleTerrainTiles_DrTavern,
+        .tilemap = gBattleTerrainTilemap_DrTavern,
+        .entryTileset = gBattleTerrainAnimTiles_Building,
+        .entryTilemap = gBattleTerrainAnimTilemap_Building,
+        .palette = gBattleTerrainPalette_DrTavern,
+    },
 };
 
 void BattleInitBgsAndWindows(void)
