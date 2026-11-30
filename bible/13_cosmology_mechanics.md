@@ -371,6 +371,8 @@ Both moves are globally retyped from Normal to Fairy in Ruination's moves_info.h
 
 **Notable:** Covet's item-steal effect (`MOVE_EFFECT_STEAL_ITEM`) is preserved. The retype is type-only.
 
+**Early Fairy options before Kimaris (user 2026-11-30):** the early Fairy-types should have both physical and special Fairy attacks by level 18: Draining Kiss for the special ones, Covet for the physical ones. Tinkatink already has Double Slap (6) and Covet (13); **Mawile learns Covet at 9** (added to its level-up learnset, `gen_9.h`), beside Fairy Wind (4) and Bite (12).
+
 **Engineering:** Standard `moves_info.h` edits — `.type = TYPE_FAIRY` swapped in for both moves' entries. No additional engine code needed.
 
 ### Cormorian engineered-weapons twin-pair `[LOCKED v0.9.8]`
