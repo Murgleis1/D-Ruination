@@ -238,8 +238,9 @@ DR_NL_FireFlares_Text_1:
 
 DR_NL_Arch_Text_0:
 # 56 "data/maps/NecropolisLake/scripts.pory"
-	.string "A cold seal fills the bronze demon's\n"
-	.string "mouth.$"
+	.string "The bronze altar is sealed by a strange\n"
+	.string "barrier. Four bonfires at key leylines\l"
+	.string "around the lake must be lit to lift it.$"
 
 DR_NL_Lugh_Text_0:
 # 62 "data/maps/NecropolisLake/scripts.pory"

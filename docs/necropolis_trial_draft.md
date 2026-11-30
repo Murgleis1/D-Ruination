@@ -132,13 +132,13 @@ the build. (v1-v3 are in git history.)
   lights its fire (FLAG_DR_NECRO_FIRE_*; set again on every load), then the system line ("blazes to life in an eerie eldritch blue"), then the keeper's after-line
   once (so the hint is not missed; talking again repeats it). The fourth: "The final bonfire is lit..." and the bronze
   demon's mouth at the head of the lake opens (a walkable door metatile in place of the sealed one). Sealed, its sign
-  reads **"A cold seal fills the bronze demon's mouth."** (a draft line: yours to change).
+  reads **"The bronze altar is sealed by a strange barrier. Four bonfires at key leylines around the lake must be lit to lift it."** (user 2026-11-30).
 - **The chamber** (`data/maps/KimarisChamber/scripts.pory`): Crowley beside Kimaris; the welcome with his turn, Crowley's
   spin, two hops and cry (`assets/necropolis_reference/ingame_kimaris_welcome.gif`); a rematch after a loss gets only
   "Let us see if you can create a miracle today!"; won: the stamp (FLAG_BADGE01_GET), the Wraith blessing, TM18, his last
   lines; spoken to again, the trail and Ambrose. Crowley spoken to: his cry and a hop.
 - **Level caps:** the nine Trials' (user 2026-11-30: 18, 26, 34, 40, 47, 54, 62, 73, 84; then 90 until the Champion, then none; src/caps.c had the base game's 13, 18, ...).
-- **Route 13:** a Langerin guard at the fork holds the Mt. Mirroh trail until the Wraith Badge (draft lines: yours to change):
+- **Route 13:** a Langerin guard at the fork holds the Mt. Mirroh trail until the Wraith Badge (lines approved by the user 2026-11-30, "for now"):
   without it, "This trail climbs to Mt. Mirroh. Lord Kimaris has closed it to any Trainer who hasn't earned his Wraith
   Badge. The paved road east leads to Templar Citadel, and it's open to all."; with it, "Lord Kimaris sent word down that
   you've earned his Wraith Badge. The trail to Mt. Mirroh is yours, Rainhawk. The grey robes have been seen above the

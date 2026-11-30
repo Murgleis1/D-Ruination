@@ -53,7 +53,7 @@ script DR_NL_Arch {
     if (flag(FLAG_DR_NECRO_FIRE_NW) && flag(FLAG_DR_NECRO_FIRE_NE) && flag(FLAG_DR_NECRO_FIRE_SW) && flag(FLAG_DR_NECRO_FIRE_SE)) {
         end
     }
-    msgbox(format("A cold seal fills the bronze demon's mouth."), MSGBOX_SIGN)
+    msgbox(format("The bronze altar is sealed by a strange barrier. Four bonfires at key leylines around the lake must be lit to lift it."), MSGBOX_SIGN)
     end
 }
 
