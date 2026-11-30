@@ -23985,7 +23985,7 @@ F_TRAINER_FEMALE |
         {
             {
 #line 11440
-            .species = SPECIES_GASTLY,
+            .species = SPECIES_CUBONE,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11442
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),

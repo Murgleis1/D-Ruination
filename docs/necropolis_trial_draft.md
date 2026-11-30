@@ -1,6 +1,6 @@
 # The Necropolis Trial (Trial 1): the four bonfire keepers and Kimaris (DRAFT v1, for the user's review)
 
-Status: DRAFT. Decided by the user (2026-11-29); the rest is proposed and open until reviewed.
+Status: DRAFT. Teams, levels and Crowley's item approved (user 2026-11-29); the lines are still to be refined.
 
 ## Decided (user 2026-11-29)
 - **The bonfires can be lit in any order** (the lake puzzle reaches all four from the landing in any order).
@@ -40,7 +40,7 @@ IVs 10 for the twins, 15 for the brothers (Kimaris below). AI Basic Trainer; the
 | Shedinja ♂ | 17 | Astonish, Infestation, Will-O-Wisp, Curse; Wonder Guard; King's Rock |
 | Dhelmise | 17 | Astonish, Smart Strike, Razor Leaf, Curse; Steelworker; Quick Claw |
 | Dusclops ♀ | 17 | Shadow Sneak, Will-O-Wisp, Curse, Recover; Pressure; Eviolite |
-| Crowley (shiny Spiritomb) ♂ | 18 | Curse, Strength Sap, Shadow Claw, Protect; Prankster; (item open) |
+| Crowley (shiny Spiritomb) ♂ | 18 | Curse, Strength Sap, Shadow Claw, Protect; Prankster; Leftovers (user 2026-11-29) |
 
 IVs 20, AI with an ace (Crowley last). Reward: the Wraith Badge (the Trial's TM waits on the TM set approval).
 
@@ -82,4 +82,7 @@ most, no setup-and-payoff shapes; people say what they saw, know and want.
 2. The lines (above), Kimaris's especially.
 3. The four keepers' looks: a candidate board of sprites comes next (Servitor twins: one look in two colours, or two
    looks?; Necromancer brothers: one look or two?).
-4. Crowley's item (open in the bible).
+4. ~~Crowley's item~~: **Leftovers** (user 2026-11-29).
+5. **Teams approved (user 2026-11-29).** No regular trainer may share a species with Kimaris's Trial team: Denth's Honedge
+   became a Corvisquire (Lv 12), Alphonse's Gastly a Cubone (Lv 12) and his Shedinja a Mimikyu (Lv 20).
+6. The lines are to be refined in a separate discussion (user: some don't gel with the lore yet).
