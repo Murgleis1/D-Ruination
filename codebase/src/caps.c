@@ -7,19 +7,20 @@
 
 u32 GetCurrentLevelCap(void)
 {
-    // Dreamstone Ruination: the nine Trials' caps (bible 19, the Trial table; user 2026-11-30: a stamp raises the cap).
-    // Until a Trial is won its cap holds; after the ninth, none yet (the Viziers' and Champion's caps are OPEN).
+    // Dreamstone Ruination: the nine Trials' caps (user 2026-11-30; bible 03, the Trial level cap structure). A Trial's
+    // cap holds until its stamp is won; after the ninth, 90 for the Vizier Gauntlet and the Champion, then none (100).
     static const u32 sLevelCapFlagMap[][2] =
     {
         {FLAG_BADGE01_GET, 18},     // Wraith (Kimaris)
-        {FLAG_BADGE02_GET, 25},     // Smelt (Reid)
-        {FLAG_BADGE03_GET, 31},     // Haywire (Manus)
-        {FLAG_BADGE04_GET, 36},     // Nonpareil (Simone)
-        {FLAG_BADGE05_GET, 41},     // Firmament (Falco)
-        {FLAG_BADGE06_GET, 45},     // Verdant (Indrid)
-        {FLAG_BADGE07_GET, 50},     // Gloaming (Bridget)
-        {FLAG_BADGE08_GET, 65},     // Glamour (Brie)
-        {FLAG_BADGE09_GET, 80},     // Upheaval (Nemo)
+        {FLAG_BADGE02_GET, 26},     // Smelt (Reid)
+        {FLAG_BADGE03_GET, 34},     // Haywire (Manus)
+        {FLAG_BADGE04_GET, 40},     // Nonpareil (Simone)
+        {FLAG_BADGE05_GET, 47},     // Firmament (Falco)
+        {FLAG_BADGE06_GET, 54},     // Verdant (Indrid)
+        {FLAG_BADGE07_GET, 62},     // Gloaming (Bridget)
+        {FLAG_BADGE08_GET, 73},     // Glamour (Brie)
+        {FLAG_BADGE09_GET, 84},     // Upheaval (Nemo)
+        {FLAG_IS_CHAMPION, 90},     // the Vizier Gauntlet and the Champion
     };
 
     u32 i;

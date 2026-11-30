@@ -136,7 +136,7 @@ the build. (v1-v3 are in git history.)
   spin, two hops and cry (`assets/necropolis_reference/ingame_kimaris_welcome.gif`); a rematch after a loss gets only
   "Let us see if you can create a miracle today!"; won: the stamp (FLAG_BADGE01_GET), the Wraith blessing, TM18, his last
   lines; spoken to again, the trail and Ambrose. Crowley spoken to: his cry and a hop.
-- **Level caps:** the nine Trials' (18, 25, 31, 36, 41, 45, 50, 65, 80; src/caps.c had the base game's 13, 18, ...).
+- **Level caps:** the nine Trials' (user 2026-11-30: 18, 26, 34, 40, 47, 54, 62, 73, 84; then 90 until the Champion, then none; src/caps.c had the base game's 13, 18, ...).
 - **Route 13:** a Langerin guard at the fork holds the Mt. Mirroh trail until the Wraith Badge (draft lines: yours to change):
   without it, "This trail climbs to Mt. Mirroh. Lord Kimaris has closed it to any Trainer who hasn't earned his Wraith
   Badge. The paved road east leads to Templar Citadel, and it's open to all."; with it, "Lord Kimaris sent word down that

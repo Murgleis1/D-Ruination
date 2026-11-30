@@ -40,9 +40,9 @@ Brie's Fairy mastery proved exceptional enough that the empire granted her the 8
 **Trial 8 ace: Domdaniel `[LOCKED v0.9.7]`** — the shiny Scream Tail (Fairy/Psychic, Huge Power) that has been House Moray's generational ace across centuries. **The player faces House Moray's Mythical-tier generational Pokemon as a Trial encounter** — not held in reserve for "existential crisis only" deployment (as the Marshadow protocol is for House Langerin), but as Brie's *primary* Trial deployment. *The cosmic-tier rejection of Silas is publicly visible in this single fact:* every Cormorian who knows the Moray family sees, in Brie's Trial fights, *who Domdaniel actually chose.*
 
 **Trial 8 framing:**
-- Trial level cap: 65 (per the locked Trial cap structure — penultimate Trial)
+- Trial level cap: 73 (per the locked Trial cap structure — penultimate Trial)
 - Domdaniel's combat kit at Brie's deployment: Champion-tier moveset and item, but **deployed with the constraint of Brie's age and inexperience** — Domdaniel's full capability is what we saw when Kimaris Langerin's Marshadow lost to Rhydia at full Champion-tier; *Brie's deployment is one tier below Rhydia's level of mastery*, which still makes Domdaniel one of the strongest Pokemon the player has faced
-- **Trial 8 team `[LOCKED v0.9.9]`** (cap 65; penultimate Trial, a deliberate difficulty spike):
+- **Trial 8 team `[LOCKED v0.9.9]`** (cap 73; penultimate Trial, a deliberate difficulty spike):
 
 | Slot | Pokémon | Ability | Item | Moves |
 |---|---|---|---|---|
@@ -211,7 +211,7 @@ The world finds his absence of fear *unsettling*. People who cannot intimidate h
 
 **The 9th Trial battle — two-phase boss:**
 
-**Phase 1: Manticore + standard Ground-type team `[LOCKED v0.9.9]`.** The player faces Nemo's official Trial Baron lineup — a disciplined sand-engine army at the locked Trial 9 cap of 80.
+**Phase 1: Manticore + standard Ground-type team `[LOCKED v0.9.9]`.** The player faces Nemo's official Trial Baron lineup — a disciplined sand-engine army at the locked Trial 9 cap of 84.
 
 | Slot | Pokémon | Ability | Item | Moves |
 |---|---|---|---|---|
@@ -324,7 +324,7 @@ The Cormorian common-knowledge view that "House Ashland probably helped assassin
 
 **The Trial battle (Trial 2) — full team locked v0.9.8:**
 
-- **Level cap:** 25 (per the locked Trial cap structure)
+- **Level cap:** 26 (per the locked Trial cap structure)
 - **Format:** standard 6v6 single-trainer battle
 - **Design intent:** *break the obvious counter.* Water-pickers find their Water-type one-shot by Heatran's Freeze-Dry through Passho. The supporting team reinforces this trap with multiple layers of weather, hazards, intimidation, and burn pressure. **The fight forces team-building beyond starter monotony.** Per the existing v0.9.4 lock: Frigibax pickers worst off (Ice resists Ice; Dragon resists Steel); Teddiursa pickers have Fighting-coverage path through Ursaring; Tinkatink pickers have bulk but no super-effective punch.
 - **Engine cost is minimal** — only one custom species ability override (Heatran Earth Eater); every other team member uses canonical abilities. Per-trainer move grants where needed.
@@ -577,7 +577,7 @@ Simone is a master of Normal-type Pokémon and articulates the type's value in a
 **The Trial battle (Trial 4):**
 
 - **Format: forced double battle.** Trial 4 is the player's first major doubles-format combat encounter outside Goma's Royal Palace assassination subplot. Simone tells the player explicitly during the pre-battle dialogue: *"The three male Pokémon on my team were raised by my husband, darling. You're really fighting both of us. Are you ready?"* The framing matters — the player is being tested on doubles tactics by a *husband-wife trainer partnership*, even though only one of them is physically present.
-- **Level cap:** 36 (per the locked Trial cap structure, v0.9.8).
+- **Level cap:** 40 (per the locked Trial cap structure, v0.9.8).
 - **Trial-tier roster (all 6 deliberate "exceptions to the norm"):**
 
   | Slot | Pokémon | Gender | Ability | Moveset | Item | Notes |
@@ -719,7 +719,7 @@ Falco's team is built around a single coherent strategic premise: **most members
 **The Trial battle (Trial 5):**
 
 - **Format:** standard 6v6 single-trainer battle.
-- **Trial level cap:** **41** (per Section 13 — Trial level cap structure, locked v0.9.8). Falco's team levels at the cap.
+- **Trial level cap:** **47** (per Section 13 — Trial level cap structure, locked v0.9.8). Falco's team levels at the cap.
 - **Team:**
 
   | Slot | Pokémon | Gender | Ability | Moveset | Item | Notes |
@@ -856,8 +856,8 @@ After her defeat and the revelation, **Bridget becomes a recurring side characte
 
 **The Trial 7 battle (Trial 7) `[LOCKED v0.9.8]`:**
 
-- **Format:** standard 6v6 single-trainer battle. **A very hard fight** — Trial 7 cap is 50, and Bridget's team architecture (speed control + relentless pivoting + multiple sweepers) makes the practical difficulty significantly steeper than the raw level suggests.
-- **Trial level cap:** **50** (per Section 13 — Trial cap structure).
+- **Format:** standard 6v6 single-trainer battle. **A very hard fight** — Trial 7 cap is 62, and Bridget's team architecture (speed control + relentless pivoting + multiple sweepers) makes the practical difficulty significantly steeper than the raw level suggests.
+- **Trial level cap:** **62** (per Section 13 — Trial cap structure).
 - **Team:**
 
   | Slot | Pokémon | Gender | Ability | Moveset | Item | Notes |
@@ -923,7 +923,7 @@ Per Section 11 — Ace-Bonding Overworld Interactions, Bridget interacts with Gr
 1. **Deceptive open:** The player is told earlier in the story that the Albans occupy a beautiful, well-maintained forested part of Cormoria. **The arrival subverts this completely.** The forest routes surrounding the estate are *sinister and "off"* — everything looks decayed. Withered trees. Corpses of Pokémon.
 2. **The manor:** At the mansion, the player sees **corpses shambling around, controlled by vine-like tendrils.** The player investigates the manor, reads journal entries (environmental storytelling that conveys the family's fall and the two-phase compromise), and **fights the dead members of the Alban family** — creepy, vine-puppeted corpse-battles.
 3. **The Greenhouse:** The player makes their way to the Greenhouse and finds the last "living" member of the family — **Indrid**, the scion, about the player's age. He is alive and talks to the player, but he is *crazed*, and **vines slither around him.**
-4. **The Trial 6 fight:** a 6v6 single battle against Indrid's Grass team (cap 45), led by Nero (shiny Scovillain). **A hard fight** — the player arrives fresh off the Stage-3 starter evolution and this is where that power is first tested against a Baron.
+4. **The Trial 6 fight:** a 6v6 single battle against Indrid's Grass team (cap 54), led by Nero (shiny Scovillain). **A hard fight** — the player arrives fresh off the Stage-3 starter evolution and this is where that power is first tested against a Baron.
 5. **The Verdant Badge + the lucid moment + the devouring `[LOCKED v0.9.8 — Show-Don't-Tell directness exception]`:** After his defeat, **Indrid tosses the player the Verdant Trial Badge**, then **seems to come to his senses for a moment** — trying to interact with the player and with Nero *normally*, as the prodigy he was before the corruption. **But before he can even get close, Wo-Chien bursts out of the foliage beneath him and devours him in front of the player.** This is the player's **first sight of a Treasure of Ruin in the flesh** — a horrible awakening. *The partnership Indrid was reaching for in his final lucid moment is the exact thing Wo-Chien denies him.*
 6. **Baradus arrives + the cooperative Glaive double-battle `[LOCKED v0.9.8]`:** Baradus and some Sword cultists swoop in. **Glaive arrives and fights alongside the player** in a double battle against two Sword cultists (Glaive on the player's side — his G5 roster: Sandaconda, Scrafty, Turtonator, Dracovish, Shelgon; this is a *cooperative* Glaive battle, distinct from the five versus-Glaive fights). **Even though the player and Glaive defeat the two cultists, Baradus succeeds in re-containing Wo-Chien** in a special Pokéball-like device and **flees.** Baradus never lost possession of Wo-Chien — he was *retrieving his own asset* now that it had "done the job" (destroyed a troublesome family, corrupted a prodigal heir who might have threatened him) and was ready to move to the next location in his plans. **Osrid's Trial 6 timing simply happened to coincide with Baradus's retrieval timetable.**
 7. **The Nero adoption `[LOCKED v0.9.8 — Crabominable-style partnership weld]`:** Nero (shiny Scovillain) is still alive but injured and crying over Indrid's death. **The player has the option to approach Nero, save it, and add it to their team.** This is a mechanical-narrative weld parallel to the Crabominable adoption (Section 9) — *the player extends to the dead boy's orphaned, doubly-traumatized partner the very connection Indrid was reaching for when he was devoured.* Nero arrives *as Indrid raised it*: shiny, Grassy Surge ability, full kit — a fully-realized partner carrying the memory of its dead trainer.
@@ -947,7 +947,7 @@ The Osrid / Indrid near-rhyme is intentional. **Both are prodigies of the newest
 | 5 | Breloom | ♂ | Poison Heal | Drain Punch / Seed Bomb / Facade / Protect | **Toxic Orb** | Textbook Poison Heal Breloom. Toxic Orb → Poison Heal sustain + Facade 2× when statused + Drain Punch + Protect stall. |
 | 6 | **Mega Venusaur** | ♀ | **Chlorophyll** (custom carryover to Mega forme; canonical Mega Venusaur ability is Thick Fat) | Giga Drain / Sludge Bomb / Growth / Sunny Day | **Venusaurite (Mega Stone)** | Sunny Day + Chlorophyll doubles Speed; Growth-boosted Giga Drain / Sludge Bomb sweep. Third field-condition setter on the team (Sun, alongside Rain and Grassy Terrain — deliberate multi-plan design). |
 
-**Team identity:** A Grass-type team with deep status/attrition tools (Spore, Leech Seed, burn, Toxic-Facade, Strength Sap) and *three competing field-condition setters* (Grassy Terrain via Nero/Arboliva; Rain via Ludicolo; Sun via Mega Venusaur) offering multiple game plans. Hard fight at cap 45 with a Mega — appropriate, as the player arrives fresh off the Stage-3 starter evolution.
+**Team identity:** A Grass-type team with deep status/attrition tools (Spore, Leech Seed, burn, Toxic-Facade, Strength Sap) and *three competing field-condition setters* (Grassy Terrain via Nero/Arboliva; Rain via Ludicolo; Sun via Mega Venusaur) offering multiple game plans. Hard fight at cap 54 with a Mega — appropriate, as the player arrives fresh off the Stage-3 starter evolution.
 
 **Open items for Indrid / House Alban:**
 
@@ -983,7 +983,7 @@ The Osrid / Indrid near-rhyme is intentional. **Both are prodigies of the newest
 - **The hard choice he forces `[LOCKED v0.9.9]`:** Toxtricity (Electric/Poison) is super-effective to *only* Ground (4×) and Psychic (2×). Air Balloon nullifies the first Ground move outright — immunity means no hit, so the balloon does not even pop and the turn is wasted — leaving a Ground attacker's STAB dead weight until something else pops the balloon, with Modal free to set up or strike in between. The clean answer is a *fast Psychic* that outspeeds and bursts him before terrain-boosted Rising Voltage ends it; mistime the engagement and you die. **Engineering caveat:** Air Balloon makes Modal *ungrounded*, so while it holds he loses Electric Terrain's flat +30% on his own Electric moves — Rising Voltage's *doubling* (which keys off the target's grounding, not Modal's) is unaffected.
 - **Hard counter by design:** a Steel/Ground type (Excadrill-class) is immune to *all* of Modal's damage (Ground immunity vs Electric; Steel immunity vs Poison and Toxic) — Modal cannot touch it. But the *team* can (see Eelektross's Flamethrower). No single switch-in solves the six.
 
-**Trial 3 team `[LOCKED v0.9.9]`** — cap 31; *singles*; the **matchup-judgment test** (contrast Trial 4, which first forces doubles). Pivots were deliberately trimmed to a single speed-control tool (Kilowattrel's Tailwind) so the fight reads as matchup judgment rather than momentum.
+**Trial 3 team `[LOCKED v0.9.9]`** — cap 34; *singles*; the **matchup-judgment test** (contrast Trial 4, which first forces doubles). Pivots were deliberately trimmed to a single speed-control tool (Kilowattrel's Tailwind) so the fight reads as matchup judgment rather than momentum.
 
 | Slot | Pokémon | Ability | Item | Moves |
 |---|---|---|---|---|
@@ -996,7 +996,7 @@ The Osrid / Indrid near-rhyme is intentional. **Both are prodigies of the newest
 
 - **Mechanical thesis `[LOCKED v0.9.9]`:** every member is part-Electric, baiting a reflexive Ground pick — but Vikavolt and Eelektross (Levitate) and Kilowattrel (Flying) are Ground-immune, and Hisuian Electrode answers the Ground switch-in with Energy Ball (Grass SE on Ground), while the *ace* and Togedemaru are themselves 4× Ground-weak. So the naive Ground answer wrecks two members and bricks on four. A Steel type walls the team's poison engine but is punished by Eelektross's Flamethrower. The player wins or loses on reading matchups *across the whole six* — exactly the Trial-3 mandate. The poison/Venoshock core (Modal, Vikavolt, Eelektross self-Toxic; Poison Barb on Vikavolt) is Manus's signature register; Buzzy Buzz/Thunder Wave add a paralysis-control second axis.
 - **Player victory grants the Haywire Badge `[LOCKED v0.9.9]`** — the Trial 3 badge, fitting the Electric trial and House Surge.
-- **Tuning `[OPEN]` (playtest, not lore):** the encounter's knife-edge lives in Modal's bulk and in which Psychics the player can field by cap 31 — calibrate there. Modal occupies the last slot; his turn-1 terrain set is standard ace tempo, with the five ahead of him chipping the player first.
+- **Tuning `[OPEN]` (playtest, not lore):** the encounter's knife-edge lives in Modal's bulk and in which Psychics the player can field by cap 34 — calibrate there. Modal occupies the last slot; his turn-1 terrain set is standard ace tempo, with the five ahead of him chipping the player first.
 
 **Pre / post-Trial dialogue `[LOCKED v0.9.9]`.**
 

@@ -201,7 +201,7 @@ check('Kimaris beaten, his six (his AI picks the order), Crowley last', tflag('T
 n = pages('Kimaris: the stamp and the TM', maxp=60)
 check('the stamp, TM and his last lines (pages)', n >= 6, n)
 after = party()
-check('the Wraith Badge (FLAG_BADGE01_GET): the level cap 18 -> 25', flagset('FLAG_BADGE01_GET'))
+check('the Wraith Badge (FLAG_BADGE01_GET): the level cap 18 -> 26', flagset('FLAG_BADGE01_GET'))
 for b, a in zip(before, after):
     want = 0 if a['egg'] else 1
     check('blessing: %-12s Lv%-3d bit %d, Speed %d -> %d' % (a['species'], a['level'], a['blessings'] & 1, b['speed'], a['speed']),

@@ -629,7 +629,7 @@ Session 2 shipped a 27-commit merged PR that completed the starter-line rebalanc
 
 54. **Simone Sylphon (Trial 4 Baroness) — full trainer entry and custom Pokémon kits** — `[MEDIUM]`
 
-    Trial 4 is a forced doubles fight against Simone Sylphon at level cap 36 (per the locked Trial cap structure, v0.9.8). All 6 team members need trainer-Pokémon entries; the ace and one teammate need custom engine work.
+    Trial 4 is a forced doubles fight against Simone Sylphon at level cap 40 (per the locked Trial cap structure, v0.9.8). All 6 team members need trainer-Pokémon entries; the ace and one teammate need custom engine work.
 
     **Splendor (Simone's ace) custom kit:**
     - Species: SPECIES_OBSTAGOON with shiny flag set
@@ -747,7 +747,7 @@ Session 2 shipped a 27-commit merged PR that completed the starter-line rebalanc
     - **Placement:** Trial 6 chapter, between the G5 Glaive-Umbra-Osrid scene (task #64) and the Trial 6 Baron fight. **Trigger:** the player reaches the Blue Moon Hermit's location and accepts the partnership-readiness ritual.
     - **Custom sprite for Boran:** overworld NPC sprite + trainer-battle sprite (Windshear-rank ceremonial mask iconography per Section 7 — Cormorian military rank hierarchy); stylized to read as *dream-sequence-aesthetic* (washed colors, soft edges, surreal framing).
     - **Custom dream-sequence visual treatment:** battle background and transition effects styled to signal *this is not the present, this is Osrid's interior*. Sepia/desaturated palette, fog effects, no normal Cormoria geography in the background.
-    - **Boran's team:** `[OPEN]` (intentionally *unremarkable, military-effective, without bond-shaped optimization* — what hyper-competent training looks like *without* partnership). Difficulty calibrated to Trial 6 cap (45) at peer-level.
+    - **Boran's team:** `[OPEN]` (intentionally *unremarkable, military-effective, without bond-shaped optimization* — what hyper-competent training looks like *without* partnership). Difficulty calibrated to Trial 6 cap (54) at peer-level.
     - **Osrid's team in the dream:** the player's *current* team — preserves agency, makes the dream feel *now* rather than *then*.
     - **Pre-/post-battle dialogue:** Boran addresses his student (using "Nomad"); references the starter-specific signature move being unlocked (Mountain Gale / Blood Moon / Gigaton Hammer); dialog resonates with Osrid's internal arc.
     - **Win-condition consequence:** beating dream-Boran *unlocks the starter Stage-2 → Stage-3 evolution* (the Hermit teaches the signature move, the starter evolves to its 600 BST form at current level). This is the project's tightest mechanical-narrative weld — the combat victory IS the psychological renunciation (Section 11 — Principle: Mechanical-Narrative Welds, locked v0.9.8).

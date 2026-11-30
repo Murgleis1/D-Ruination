@@ -37,7 +37,7 @@ No rod and no Surf are given in Chapter 1 today. Pelluca's fishing table is Drea
    
    **No Dragon types:** in this era dragons are wild and hostile, and Glaive is the first to tame them.
 3. **No spider anywhere in Chapter 1.** Finn has never seen whatever spins the red webs, and that should stay true. *(Open: if the spinner is meant to be found later, it stays out of every table until then.)*
-4. **Levels follow the trainers.** Route 11's trainers are 9-10, Hollow Hill's 11-14, Rip 13-15, and Kimaris's cap is 18. After Trial 1 the cap rises to 25 for Trial 2.
+4. **Levels follow the trainers.** Route 11's trainers are 9-10, Hollow Hill's 11-14, Rip 13-15, and Kimaris's cap is 18. After Trial 1 the cap rises to 26 for Trial 2.
 
 ## Route 11: farmland and forest edge (levels 6-10, rate 20)
 
@@ -94,7 +94,7 @@ The dead won't stay down here (Alphonse, §16.6 item 6), so the woods are thick 
 | 10 | **1** | **Hisuian Growlithe** | 15-16 | **Kimaris chase:** Fire/Rock, both types hit Shedinja, and Flash Fire. The Citadel's hounds run wild up here |
 | 11 | **1** | **Absol** | 15-16 | **Lore chase:** it shows itself where disaster is coming. Here that is the Sword Cult on Mt. Mirroh, and Baradus at the summit. Dark, BST 465 |
 
-## After Trial 1 (cap 25)
+## After Trial 1 (cap 26)
 
 ### Mt. Mirroh exterior: the river valley climb (levels 18-22, rate 20)
 
