@@ -197,4 +197,4 @@ both physical and special Fairy attacks by level 18 (Covet, Fairy and physical, 
 - **Hollow Hill:** **Mawile** 10-12 in Morelull's 10% slot; Morelull moves to Zubat's 4% slot; **Zubat is dropped**
   from Hollow Hill (it is still in Mt. Mirroh's caves).
 - **Route 13:** **Clefairy** 14-16 from 4% to 10% (Snom's slot; Snom takes the 4%).
-- With them: Crowley's set became Infernal Parade, Curse, Will-O-Wisp, Snarl, with Leftovers his only healing.
+- With them: Crowley's set became Infernal Parade, Snarl, Curse, Protect, with Leftovers his only healing.

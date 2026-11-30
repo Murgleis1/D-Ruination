@@ -24804,8 +24804,10 @@ F_TRAINER_FEMALE |
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11765
             .heldItem = ITEM_LEFTOVERS,
+#line 11770
+            .ev = TRAINER_PARTY_EVS(252, 0, 0, 0, 252, 4),
 #line 11769
-            .iv = TRAINER_PARTY_IVS(20, 20, 20, 20, 20, 20),
+            .iv = TRAINER_PARTY_IVS(31, 20, 20, 20, 31, 20),
 #line 11767
             .ability = ABILITY_PRANKSTER,
 #line 11766
@@ -24815,11 +24817,11 @@ F_TRAINER_FEMALE |
             .isShiny = TRUE,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 11770
+#line 11771
                 MOVE_INFERNAL_PARADE,
-                MOVE_CURSE,
-                MOVE_WILL_O_WISP,
                 MOVE_SNARL,
+                MOVE_CURSE,
+                MOVE_PROTECT,
             },
             },
         },

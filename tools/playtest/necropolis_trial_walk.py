@@ -47,7 +47,7 @@ def pages(label, maxp=14):
         shots.append(('%s p%d' % (label, p + 1), f)); n += 1; g.run(2, 'A'); g.run(8)
     return n
 
-FOE_MOVES = {}
+FOE_MOVES = {}; FOE_STATS = {}
 MOVE_SHADOW_CLAW = int(re.search(r'#define MOVE_SHADOW_CLAW (\d+)', open(C + '/include/constants/moves.h').read()).group(1))
 SHEDINJA = {v: k for k, v in SPNAME.items()}['SHEDINJA']
 def fight(label, maxk=700):
@@ -63,6 +63,7 @@ def fight(label, maxk=700):
         sp = struct.unpack('<H', ram(base, 2))[0]; name = SPNAME.get(sp)
         if name and name != 'NONE' and name not in foes: foes.append(name)
         if name and name != 'NONE': FOE_MOVES[name] = struct.unpack('<4H', ram(base + 12, 8))
+        if name == 'SPIRITOMB': FOE_STATS[name] = (struct.unpack('<H', ram(base + BMON_MAXHP, 2))[0], struct.unpack('<H', ram(base + 8, 2))[0])
         if sp == SHEDINJA: poke(base + BMON_ABILITY, struct.pack('<H', 0))
         if struct.unpack('<H', ram(base + BMON_HP, 2))[0] > 1: poke(base + BMON_HP, struct.pack('<H', 1))
         poke(G_BMONS + BMON_HP, ram(G_BMONS + BMON_MAXHP, 2)); poke(G_BMONS + 4, struct.pack('<HHHH', 999, 999, 1, 999))
@@ -204,7 +205,8 @@ MOVEID = {int(m.group(2)): m.group(1) for m in re.finditer(r'#define (MOVE_\w+) 
 crow = [MOVEID.get(m) for m in FOE_MOVES.get('SPIRITOMB', ())]
 gas = [MOVEID.get(m) for m in FOE_MOVES.get('GASTLY', ())]
 check('Gastly in battle: %s' % gas, gas == ['MOVE_NIGHT_SHADE', 'MOVE_WILL_O_WISP', 'MOVE_CURSE', 'MOVE_PARTING_SHOT'])
-check('Crowley in battle: %s' % crow, crow == ['MOVE_INFERNAL_PARADE', 'MOVE_CURSE', 'MOVE_WILL_O_WISP', 'MOVE_SNARL'])
+check('Crowley max HP and Sp. Atk %s (31 IVs, 252 EVs each, Hardy: 62 and 55)' % (FOE_STATS.get('SPIRITOMB'),), FOE_STATS.get('SPIRITOMB') == (62, 55))
+check('Crowley in battle: %s' % crow, crow == ['MOVE_INFERNAL_PARADE', 'MOVE_SNARL', 'MOVE_CURSE', 'MOVE_PROTECT'])
 n = pages('Kimaris: the stamp and the TM', maxp=60)
 check('the stamp, TM and his last lines (pages)', n >= 6, n)
 after = party()
