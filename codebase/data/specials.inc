@@ -592,3 +592,4 @@ gSpecials::
 	def_special StartFly
 	def_special GetDexCount
 	def_special DrSetBattleTerrain
+	def_special DrGrantTrialBlessing

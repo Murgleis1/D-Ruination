@@ -1,4 +1,5 @@
 #include "global.h"
+#include "dr_blessings.h"
 #include "malloc.h"
 #include "apprentice.h"
 #include "battle.h"
@@ -1875,7 +1876,7 @@ static u16 CalculateBoxMonChecksum(struct BoxPokemon *boxMon)
 
 #define CALC_STAT(base, iv, ev, statIndex, field)               \
 {                                                               \
-    u8 baseStat = gSpeciesInfo[species].base;                   \
+    u32 baseStat = DrBlessedBaseStat(gSpeciesInfo[species].base, statIndex, blessings); \
     s32 n = (((2 * baseStat + iv + ev / 4) * level) / 100) + 5; \
     n = ModifyStatByNature(nature, n, statIndex);               \
     if (B_FRIENDSHIP_BOOST == TRUE)                             \
@@ -1905,6 +1906,7 @@ void CalculateMonStats(struct Pokemon *mon)
     s32 newMaxHP;
 
     u8 nature = GetMonData(mon, MON_DATA_HIDDEN_NATURE, NULL);
+    u32 blessings = GetMonData(mon, MON_DATA_DR_BLESSINGS, NULL);
 
     SetMonData(mon, MON_DATA_LEVEL, &level);
 
@@ -2936,6 +2938,9 @@ u32 GetBoxMonData3(struct BoxPokemon *boxMon, s32 field, u8 *data)
                 retVal = substruct0->teraType;
             }
             break;
+        case MON_DATA_DR_BLESSINGS:
+            retVal = substruct0->drBlessingsLo | (substruct0->drBlessingsHi << 6);
+            break;
         case MON_DATA_EVOLUTION_TRACKER:
             evoTracker.asField.a = substruct1->evolutionTracker1;
             evoTracker.asField.b = substruct1->evolutionTracker2;
@@ -3358,6 +3363,14 @@ void SetBoxMonData(struct BoxPokemon *boxMon, s32 field, const void *dataArg)
         case MON_DATA_TERA_TYPE:
             SET8(substruct0->teraType);
             break;
+        case MON_DATA_DR_BLESSINGS:
+        {
+            u32 blessings;
+            SET32(blessings);
+            substruct0->drBlessingsLo = blessings & 0x3F;
+            substruct0->drBlessingsHi = (blessings >> 6) & 0x7;
+            break;
+        }
         case MON_DATA_EVOLUTION_TRACKER:
         {
             union EvolutionTracker evoTracker;
