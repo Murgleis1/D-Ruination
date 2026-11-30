@@ -1,5 +1,5 @@
 """Dale Langerin, v2 (user 2026-11-30: "a different hairstyle and clothes that look more wizardy"): Odyssey's trainer 37
-with Kimaris's silver hair grown long, falling past his shoulders behind him, and his suit become a long black robe
+with Kimaris's silver hair, his own spikes lengthened a little, and his suit become a long black robe
 over both legs, its front edges and hem trimmed in House Langerin's violet. Mock for review.
 Usage: python3 dale_wizard.py OUT.png"""
 import sys
@@ -20,22 +20,24 @@ def build():
         for x in range(64):
             c = tuple(int(v) for v in a[y, x])
             if c in HAIR: out[y, x] = HAIR[c]
-    # long hair falling behind his shoulders: each lock a tapering mass hugging the head and neck, ragged at the
-    # tips, dark at its outer edge, drawn only over the background (so it sits behind him)
-    def lock(rows, side):
-        for y, (l, r) in rows.items():
-            for x in range(l, r + 1):
-                if tuple(int(v) for v in out[y, x]) != BG: continue
-                outer = (x == l) if side < 0 else (x == r)
-                out[y, x] = K if outer else (H_SH if abs(x - (l if side < 0 else r)) == 1 else
-                                             H_LI if (x * 3 + y) % 7 == 0 else H_MID)
-            # the black underside at the tip of each strand
-        return
-    left = {y: (24 - (y - 12) // 4, 29) for y in range(12, 24)}
-    left.update({24: (21, 26), 25: (21, 24), 26: (22, 23)})
-    right = {y: (40, 45 + (y - 11) // 5) for y in range(11, 23)}
-    right.update({23: (41, 47), 24: (43, 47), 25: (45, 46)})
-    lock(left, -1); lock(right, 1)
+    # his own hair spikes lengthened a little (user 2026-11-30): each spike carried on 2-3 pixels in the way it already
+    # points, in its own colours, ending in the hair's dark edge; drawn only over the background
+    EDGE = (80, 80, 88)
+    def spike(path):
+        side = 1 if path[0][0] < 32 else -1         # the spike's inner neighbour lies toward his face
+        for i, (x, y) in enumerate(path):
+            tip = i == len(path) - 1
+            for xx, col in ((x, EDGE if tip else (H_SH if i else H_MID)), (x + side, None if tip else (H_MID if i else H_LI))):
+                if col is None or tuple(int(v) for v in out[y, xx]) != BG: continue
+                out[y, xx] = col
+    spike([(24, 9), (23, 10), (22, 11)])            # his right side, the upper spike
+    spike([(25, 10), (24, 11), (24, 12)])
+    spike([(25, 12), (25, 13), (24, 14)])
+    spike([(26, 14), (26, 15), (25, 16)])           # the lowest, past his jaw
+    spike([(44, 10), (45, 11), (46, 12)])           # his left side
+    spike([(45, 12), (46, 13), (47, 14)])
+    spike([(42, 14), (43, 15), (43, 16)])
+    spike([(41, 15), (41, 16), (42, 17)])
     # the robe: from the waist (row 38) to the feet, over both legs, flaring
     for y in range(38, 63):
         for x in range(64):

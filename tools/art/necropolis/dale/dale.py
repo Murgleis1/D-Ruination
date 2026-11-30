@@ -29,27 +29,9 @@ def walker():
     for old, new in SPARE.items():
         m = (a == old); m[HAIR_ROWS:, :] = False; b[m] = new
         pal[3 * new:3 * new + 3] = list(OW_HAIR[old])
-    # v2 (user 2026-11-30, "more wizardy"): long hair down his back and beside his neck, and the coat's hem violet
-    H_MID, H_SH = 6, 7
+    # v2 (user 2026-11-30, "more wizardy"): his hair as it is (only its colours change), and the coat's hem violet
     for f in range(9):
         o = b[:, f * 16:(f + 1) * 16]; src = a[:, f * 16:(f + 1) * 16]
-        facing = (0, 1, 2, 0, 0, 1, 1, 2, 2)[f]; dy = 0 if f < 3 else 1
-        if facing == 1:                                   # back: the hair falls over his upper back
-            for y in range(20 + dy, 24 + dy):
-                xs = [x for x in range(16) if src[y, x] in (13, 15)]
-                if not xs: continue
-                for x in range(min(xs) + 1, max(xs)):
-                    o[y, x] = H_SH if x in (min(xs) + 1, max(xs) - 1) or y == 23 + dy else H_MID
-        elif facing == 0:                                 # front: locks beside the neck, over the shoulders
-            for y in range(19 + dy, 23 + dy):
-                for x in (2, 3, 12, 13):
-                    if src[y, x] == 0 or src[y, x] in (2, 3, 4):
-                        o[y, x] = 15 if x in (2, 13) or y == 22 + dy else H_MID
-        else:                                             # side: down the back of his head and neck
-            for y in range(19 + dy, 24 + dy):
-                for x in (10, 11, 12):
-                    if src[y, x] == 0 or src[y, x] in (13,):
-                        o[y, x] = 15 if x == 12 or y == 23 + dy else H_MID
         # the hem: the robe's last row violet
         y = 29 if f < 3 else 29
         xs = [x for x in range(16) if src[y, x]]
