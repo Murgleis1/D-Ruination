@@ -23996,7 +23996,7 @@ F_TRAINER_FEMALE |
             },
             {
 #line 11444
-            .species = SPECIES_SHEDINJA,
+            .species = SPECIES_MIMIKYU,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11446
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),

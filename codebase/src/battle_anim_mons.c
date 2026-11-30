@@ -1324,7 +1324,8 @@ u32 GetBattlePalettesMask(bool8 battleBackground, bool8 attacker, bool8 target, 
     if (battleBackground)
     {
         if (!IsContest())
-            selectedPalettes = 0xe; // Palettes 1, 2, and 3
+            selectedPalettes = 0x1e; // Palettes 1 to 4 (Dreamstone: the battle background loads into 2-4, and our
+                                     // painted ones use 4 too; vanilla's 0xe left it out of every fade and flash)
         else
             selectedPalettes = 1 << GetBattleBgPaletteNum();
     }

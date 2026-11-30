@@ -611,7 +611,7 @@ void AnimTask_BlendColorCycleExclude(u8 taskId)
     }
 
     if (gBattleAnimArgs[0] == 1)
-        selectedPalettes |= 0xE;
+        selectedPalettes |= 0x1E;   // the battle background, palettes 1-4 (see GetBattlePalettesMask)
 
     gTasks[taskId].tPalSelectorHi = selectedPalettes >> 16;
     gTasks[taskId].tPalSelectorLo = selectedPalettes & 0xFF;
