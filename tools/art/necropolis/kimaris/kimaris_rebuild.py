@@ -5,12 +5,15 @@ Option 1, his own picture cleaned up: a dark outline round him, his darker tones
 (where two of his colours meet with a strong step in brightness, the darker side becomes that colour's darkest).
 Option 2, rebuilt on a crisp base: MonoMyth's trainer 37 (a young man with a scarf, one arm flung out, as Kimaris
 stands), recoloured into Kimaris: his silver hair, the red scarf, a white tunic, beige trousers, red-brown boots.
-Usage: python3 kimaris_rebuild.py OUT1.png OUT2.png"""
+Usage: python3 kimaris_rebuild.py OUT1.png OUT2.png      (the two candidates, for review)
+       python3 kimaris_rebuild.py install                (option 1 into the game, chosen 2026-11-30; option 2
+                                                          kept in reserve as kimaris_option2_reserve.png)"""
 import sys
 import numpy as np
 from PIL import Image
 
-KIM = 'codebase/graphics/trainers/front_pics/kimaris.png'
+KIM = 'tools/art/necropolis/kimaris/kimaris_front_orig.png'        # his picture before option 1, kept as the source
+INSTALLED = 'codebase/graphics/trainers/front_pics/kimaris.png'
 MM37 = 'tools/art/necropolis/kimaris/mm37_front_src.png'
 BG = (110, 110, 132)
 OUTLINE = (40, 22, 20)
@@ -78,5 +81,17 @@ FOLD = {(248, 248, 248): (236, 231, 213), (236, 206, 164): (230, 202, 160), (208
         (101, 16, 10): (80, 14, 10), (184, 112, 96): (152, 104, 104), (96, 72, 72): (88, 40, 48)}
 
 
+def install():
+    """Option 1 snapped back onto his own 16-colour palette, slot 14 (unused) becoming the outline."""
+    src = Image.open(KIM); P = np.array(src.getpalette()[:48]).reshape(16, 3); P[14] = OUTLINE
+    o = np.array(option1().convert('RGB')).astype(int); idx = np.zeros(o.shape[:2], np.uint8)
+    for y in range(o.shape[0]):
+        for x in range(o.shape[1]):
+            if tuple(o[y, x]) != BG: idx[y, x] = 1 + ((P[1:] - o[y, x]) ** 2).sum(1).argmin()
+    im = Image.fromarray(idx, 'P'); im.putpalette(P.flatten().tolist() + [0] * (768 - 48)); im.save(INSTALLED)
+    option2().save('tools/art/necropolis/kimaris/kimaris_option2_reserve.png')
+
+
 if __name__ == '__main__':
-    option1().save(sys.argv[1]); option2().save(sys.argv[2])
+    if sys.argv[1] == 'install': install()
+    else: option1().save(sys.argv[1]); option2().save(sys.argv[2])

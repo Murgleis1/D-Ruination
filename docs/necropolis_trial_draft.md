@@ -91,6 +91,11 @@ most, no setup-and-payoff shapes; people say what they saw, know and want.
    Dale's walker is the base game's Steven walker, the one that goes with his picture. **v2 (user 2026-11-30):**
    Gram's picture flipped to face the other way; Dale's hair cut short and clean, no spikes (user, v4), and his suit made a long black robe trimmed in violet
    (`dale_wizard.py`; his walker: the same short hair, a violet hem). Mock: `assets/necropolis_reference/brothers_v4.png`.
+   **Kimaris's own picture (user 2026-11-30): option 1, installed.** His picture read faint beside his brothers'
+   linework; it now has a dark outline (his palette's unused slot 14, (40,22,20)) and deeper inner lines, kept on his
+   own 16 colours (user: it keeps more charm). **Option 2 in reserve:** a rebuild on MonoMyth's trainer 37 in his
+   colours (`tools/art/necropolis/kimaris/kimaris_option2_reserve.png`). Both from `kimaris_rebuild.py`; his
+   original picture is kept as `kimaris_front_orig.png`; comparison: `assets/necropolis_reference/kimaris_options_v1.png`.
 4. ~~Crowley's item~~: **Leftovers** (user 2026-11-29).
 5. **Teams approved (user 2026-11-29).** No regular trainer may share a species with Kimaris's Trial team: Denth's Honedge
    became a Corvisquire (Lv 12), Alphonse's Gastly a Cubone (Lv 12) and his Shedinja a Mimikyu (Lv 20).
