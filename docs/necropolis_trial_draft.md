@@ -69,8 +69,8 @@ the build. (v1-v3 are in git history.)
 - **After:** Out of respect for you, I'll share this much. Kimaris leans on Curse, and that blasted Spiritomb of his can use it with priority due to its unique Prankster ability. Be wary of it.
 
 ### The fires and the door (system text)
-- A keeper beaten: **The bonfire flares up in a cold ghost flame.**
-- The fourth: **The fourth flame takes. Somewhere to the north, a seal breaks with a sound like cracking ice.**
+- A keeper beaten: **The bonfire blazes to life in an eerie eldritch blue.** (user 2026-11-30; was "flares up in a cold ghost flame")
+- The fourth: **The final bonfire is lit. The sound of a great maw opening echoes through the ice around you from the north.** (user 2026-11-30)
 
 ### Kimaris (his chamber)
 - **Before:** Aha...the masked Rainhawk that has everyone so fired up. Welcome to my humble abode, Challenger of the Nine Trials. Cadmus let me know you were coming, though you arrived sooner than I anticipated.
@@ -128,8 +128,8 @@ the build. (v1-v3 are in git history.)
 - **Trainers:** `TRAINER_DR_NECRO_LUGH/FELIX/DALE/GRAM`, `TRAINER_DR_KIMARIS` with the approved teams; Kimaris's moves,
   items and abilities locked, Crowley a shiny Prankster Spiritomb, sent out last (Smart AI with an ace).
 - **The lake** (`data/maps/NecropolisLake/scripts.pory`, `tools/art/necropolis/trial_lake.py`): each keeper beaten
-  lights its fire (FLAG_DR_NECRO_FIRE_*; set again on every load), then the system line, then the keeper's after-line
-  once (so the hint is not missed; talking again repeats it). The fourth: "The fourth flame takes..." and the bronze
+  lights its fire (FLAG_DR_NECRO_FIRE_*; set again on every load), then the system line ("blazes to life in an eerie eldritch blue"), then the keeper's after-line
+  once (so the hint is not missed; talking again repeats it). The fourth: "The final bonfire is lit..." and the bronze
   demon's mouth at the head of the lake opens (a walkable door metatile in place of the sealed one). Sealed, its sign
   reads **"A cold seal fills the bronze demon's mouth."** (a draft line: yours to change).
 - **The chamber** (`data/maps/KimarisChamber/scripts.pory`): Crowley beside Kimaris; the welcome with his turn, Crowley's

@@ -227,14 +227,14 @@ DR_NL_GramLit::
 
 DR_NL_FireFlares_Text_0:
 # 43 "data/maps/NecropolisLake/scripts.pory"
-	.string "The fourth flame takes. Somewhere to\n"
-	.string "the north, a seal breaks with a sound\l"
-	.string "like cracking ice.$"
+	.string "The final bonfire is lit. The sound of a\n"
+	.string "great maw opening echoes through the\l"
+	.string "ice around you from the north.$"
 
 DR_NL_FireFlares_Text_1:
 # 47 "data/maps/NecropolisLake/scripts.pory"
-	.string "The bonfire flares up in a cold ghost\n"
-	.string "flame.$"
+	.string "The bonfire blazes to life in an eerie\n"
+	.string "eldritch blue.$"
 
 DR_NL_Arch_Text_0:
 # 56 "data/maps/NecropolisLake/scripts.pory"

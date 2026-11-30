@@ -40,11 +40,11 @@ script DR_NL_FireFlares {
     playse(SE_M_EMBER)
     waitse
     if (flag(FLAG_DR_NECRO_FIRE_NW) && flag(FLAG_DR_NECRO_FIRE_NE) && flag(FLAG_DR_NECRO_FIRE_SW) && flag(FLAG_DR_NECRO_FIRE_SE)) {
-        msgbox(format("The fourth flame takes. Somewhere to the north, a seal breaks with a sound like cracking ice."), MSGBOX_DEFAULT)
+        msgbox(format("The final bonfire is lit. The sound of a great maw opening echoes through the ice around you from the north."), MSGBOX_DEFAULT)
         playse(SE_ICE_BREAK)
         waitse
     } else {
-        msgbox(format("The bonfire flares up in a cold ghost flame."), MSGBOX_DEFAULT)
+        msgbox(format("The bonfire blazes to life in an eerie eldritch blue."), MSGBOX_DEFAULT)
     }
     return
 }
