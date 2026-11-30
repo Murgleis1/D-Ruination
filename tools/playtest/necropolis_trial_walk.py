@@ -205,7 +205,7 @@ MOVEID = {int(m.group(2)): m.group(1) for m in re.finditer(r'#define (MOVE_\w+) 
 crow = [MOVEID.get(m) for m in FOE_MOVES.get('SPIRITOMB', ())]
 gas = [MOVEID.get(m) for m in FOE_MOVES.get('GASTLY', ())]
 check('Gastly in battle: %s' % gas, gas == ['MOVE_NIGHT_SHADE', 'MOVE_WILL_O_WISP', 'MOVE_CURSE', 'MOVE_PARTING_SHOT'])
-check('Crowley max HP and Sp. Atk %s (31 IVs, 252 EVs each, Hardy: 62 and 55)' % (FOE_STATS.get('SPIRITOMB'),), FOE_STATS.get('SPIRITOMB') == (62, 55))
+check('Crowley max HP and Sp. Atk %s (31 IVs, 252 EVs each, Modest: 62 and 60)' % (FOE_STATS.get('SPIRITOMB'),), FOE_STATS.get('SPIRITOMB') == (62, 60))
 check('Crowley in battle: %s' % crow, crow == ['MOVE_INFERNAL_PARADE', 'MOVE_SNARL', 'MOVE_CURSE', 'MOVE_PROTECT'])
 n = pages('Kimaris: the stamp and the TM', maxp=60)
 check('the stamp, TM and his last lines (pages)', n >= 6, n)

@@ -40,7 +40,7 @@ IVs 10 for the twins, 15 for the brothers (Kimaris below). AI Basic Trainer; the
 | Shedinja ♂ | 17 | Astonish, Infestation, Will-O-Wisp, Curse; Wonder Guard; King's Rock |
 | Dhelmise | 17 | Astonish, Smart Strike, Razor Leaf, Curse; Steelworker; Quick Claw |
 | Dusclops ♀ | 17 | Shadow Sneak, Will-O-Wisp, Curse, Recover; Pressure; Eviolite |
-| Crowley (shiny Spiritomb) ♂ | 18 | Infernal Parade, Snarl, Curse, Protect; HP and Sp. Atk maxed (31 IVs, 252 EVs each; user 2026-11-30) (user 2026-11-30: the team burns and softens the player's Pokemon; Crowley finishes them with Curse and Infernal Parade and waits them out with Protect, Leftovers his only heal; no Strength Sap; Infernal Parade doubles on the burn; best answered by a Normal-type with neutral or super-effective coverage, or a Fairy-type); Prankster; Leftovers (user 2026-11-29) |
+| Crowley (shiny Spiritomb) ♂ | 18 | Infernal Parade, Snarl, Curse, Protect; HP and Sp. Atk maxed (31 IVs, 252 EVs each), Modest (user 2026-11-30) (user 2026-11-30: the team burns and softens the player's Pokemon; Crowley finishes them with Curse and Infernal Parade and waits them out with Protect, Leftovers his only heal; no Strength Sap; Infernal Parade doubles on the burn; best answered by a Normal-type with neutral or super-effective coverage, or a Fairy-type); Prankster; Leftovers (user 2026-11-29) |
 
 IVs 20, AI with an ace (Crowley last). Reward: the Wraith Badge (the Trial's TM waits on the TM set approval).
 

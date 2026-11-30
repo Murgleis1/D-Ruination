@@ -24812,12 +24812,13 @@ F_TRAINER_FEMALE |
             .ability = ABILITY_PRANKSTER,
 #line 11766
             .lvl = 18,
-            .nature = NATURE_HARDY,
+#line 11771
+            .nature = NATURE_MODEST,
 #line 11768
             .isShiny = TRUE,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 11771
+#line 11772
                 MOVE_INFERNAL_PARADE,
                 MOVE_SNARL,
                 MOVE_CURSE,
