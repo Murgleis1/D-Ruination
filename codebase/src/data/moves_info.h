@@ -8967,7 +8967,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
             "Cutely begs to obtain an\n"
             "item held by the foe."),
         .effect = EFFECT_HIT,
-        .power = 40,//B_UPDATED_MOVE_DATA >= GEN_5 ? 60 : 40,
+        .power = 60,    // user 2026-11-30: back to 60 (it had been cut to 40), the early physical Fairy answer
         .type = TYPE_FAIRY,
         .accuracy = 100,
         .pp = B_UPDATED_MOVE_DATA >= GEN_6 ? 25 : 40,

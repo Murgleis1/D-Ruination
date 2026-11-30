@@ -369,9 +369,9 @@ Both moves are globally retyped from Normal to Fairy in Ruination's moves_info.h
 
 **Ripple scope:** ~12 unique species learn Double Slap canonically (Wigglytuff, Lickitung line, Audino, Whismur line, etc.); ~35 unique species learn Covet (Skitty/Delcatty, Bidoof/Bibarel, etc.). All of them now wield these moves as Fairy. The ripple is *accepted as a Ruination design choice* — Fairy types like Wigglytuff gain STAB, Normal types like Lickitung lose Normal STAB on these specific moves.
 
-**Notable:** Covet's item-steal effect (`MOVE_EFFECT_STEAL_ITEM`) is preserved. The retype is type-only.
+**Notable:** Covet's item-steal effect (`MOVE_EFFECT_STEAL_ITEM`) is preserved. The retype is type-only. **Covet's power is 60** (user 2026-11-30; the code had it at 40).
 
-**Early Fairy options before Kimaris (user 2026-11-30):** the early Fairy-types should have both physical and special Fairy attacks by level 18: Draining Kiss for the special ones, Covet for the physical ones. Tinkatink already has Double Slap (6) and Covet (13); **Mawile learns Covet at 9** (added to its level-up learnset, `gen_9.h`), beside Fairy Wind (4) and Bite (12).
+**Early Fairy options before Kimaris (user 2026-11-30):** the early Fairy-types should have both physical and special Fairy attacks by level 18: Draining Kiss for the special ones, Covet for the physical ones. Tinkatink already has Double Slap (6) and Covet (13); **Mawile learns Covet at 9** (added to its level-up learnset, `gen_9.h`), and **Metal Claw at 4 in place of Fairy Wind** (user 2026-11-30), beside Bite (12): a fully physical early kit.
 
 **Engineering:** Standard `moves_info.h` edits — `.type = TYPE_FAIRY` swapped in for both moves' entries. No additional engine code needed.
 

@@ -8009,7 +8009,7 @@ static const struct LevelUpMove sSableyeLevelUpLearnset[] = {
 static const struct LevelUpMove sMawileLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_ASTONISH),
     LEVEL_UP_MOVE( 1, MOVE_GROWL),
-    LEVEL_UP_MOVE( 4, MOVE_FAIRY_WIND),
+    LEVEL_UP_MOVE( 4, MOVE_METAL_CLAW),  // Dreamstone Ruination (user 2026-11-30): Steel STAB, in place of Fairy Wind
     LEVEL_UP_MOVE( 8, MOVE_BATON_PASS),
     LEVEL_UP_MOVE( 9, MOVE_COVET),      // Dreamstone Ruination (user 2026-11-30): a physical Fairy attack before Kimaris
     LEVEL_UP_MOVE(12, MOVE_BITE),
