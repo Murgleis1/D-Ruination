@@ -159,7 +159,9 @@ def fish(mapname, near):
 # ---- the walk ----
 RESUME = os.environ.get('RESUME')
 for _ in range(6): g.tap('A'); g.run(30)
-setflag(const('FLAG_DR_STATUE_AWAKENED'))
+for f in ('FLAG_DR_STATUE_AWAKENED', 'FLAG_DR_CHURCH_BLASTED', 'FLAG_DR_R11_THEFT_SEEN', 'FLAG_DR_RUFFLET_RESCUED', 'FLAG_DR_HIDE_R11_LOULAN'):
+    setflag(const(f))      # (the story so far, as mirroh_people_walk sets it: Route 11's hook scene is not in the way)
+setflag(const('FLAG_BADGE01_GET'))     # (the Wraith Badge: Route 13's fork guard lets the walk up to Mt. Mirroh; 2026-11-30)
 for t in range(1, const('TRAINERS_COUNT')): setflag(const('TRAINER_FLAGS_START') + t)
 g.run(5)
 give_old_rod(); g.run(5)
