@@ -497,7 +497,7 @@ enum MoveEffects
 #define BATTLE_TERRAIN_TOWN             22
 #define BATTLE_TERRAIN_DR_FOREST        23  //Hollow Hill: Fantasma's painted forest, red webbing (tools/art/battle_bg/hollow_forest.py)
 #define BATTLE_TERRAIN_DR_STUDY         24  //Umbra's lab: Fantasma's panelled room, warmed, plank floor (tools/art/battle_bg/umbra_study.py)
-#define BATTLE_TERRAIN_DR_BEACH         25  //Pelluca's beach, dock and Harbour: Odyssey's sunny beach (tools/art/battle_bg/odyssey_bg.py 2)
+#define BATTLE_TERRAIN_DR_BEACH         25  //unused since 2026-11-30 (TropicalLow took Pelluca's and Route 11's beaches); its entry shows TropicalLow
 #define BATTLE_TERRAIN_DR_MEADOW        26  //Odyssey's meadow by the sea (odyssey_bg.py 0): Route 11
 #define BATTLE_TERRAIN_DR_STILL_ICE     27  //The Lake of Lament: Fantasma's Still Ice (fantasma_plain.py 30), user 2026-11-30
 #define BATTLE_TERRAIN_DR_PYRE_HALL     28  //Kimaris's chamber: Fantasma's Pyre Hall (fantasma_plain.py 45), user 2026-11-30

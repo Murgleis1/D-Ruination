@@ -202,7 +202,7 @@ DR_R11_FisherTam_1:
 
 DR_R11_FisherTam_2:
 # 122 "data/maps/Route11/scripts.pory"
-	setvar VAR_0x8004, BATTLE_TERRAIN_DR_BEACH
+	setvar VAR_0x8004, BATTLE_TERRAIN_DR_TROPICAL
 # 123 "data/maps/Route11/scripts.pory"
 	special DrSetBattleTerrain
 	goto DR_R11_FisherTam_1

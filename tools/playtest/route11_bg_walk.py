@@ -1,6 +1,6 @@
 """Route 11's battle backgrounds walked (2026-11-29): a wild battle in the grass (Odyssey's meadow), fishing in the
-river (the pond) and in the sea off the east beach (Odyssey's beach), and Fisher Tam spotting the player on the beach
-(Odyssey's beach, picked by his script). Needs the r11_entry state. Writes assets/battle_bg/ingame_route11_v1.png,
+river (the pond) and in the sea off the east beach (the beach: the user's TropicalLow since 2026-11-30), and Fisher
+Tam spotting the player on the beach (the beach, picked by his script). Needs the r11_entry state. Writes assets/battle_bg/ingame_route11_v1.png,
 each frame labelled with what it shows."""
 import os, sys, struct
 os.environ.setdefault('N', '1'); os.environ.setdefault('NFISH', '1')

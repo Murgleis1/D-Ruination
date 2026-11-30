@@ -794,11 +794,11 @@ const struct BattleBackground sBattleTerrainTable[] =
 
     [BATTLE_TERRAIN_DR_BEACH] =
     {
-        .tileset = gBattleTerrainTiles_DrBeach,
-        .tilemap = gBattleTerrainTilemap_DrBeach,
+        .tileset = gBattleTerrainTiles_DrTropical,
+        .tilemap = gBattleTerrainTilemap_DrTropical,
         .entryTileset = gBattleTerrainAnimTiles_Sand,
         .entryTilemap = gBattleTerrainAnimTilemap_Sand,
-        .palette = gBattleTerrainPalette_DrBeach,
+        .palette = gBattleTerrainPalette_DrTropical,
     },
 
     [BATTLE_TERRAIN_DR_MEADOW] =

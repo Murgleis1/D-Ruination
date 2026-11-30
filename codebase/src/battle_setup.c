@@ -599,13 +599,15 @@ u8 BattleSetup_GetTerrainId(void)
         return BATTLE_TERRAIN_TOWN;
     }
 
-    // Route 11 (user 2026-11-29): Odyssey's meadow; fishing or surfing, Odyssey's beach on the sea and the pond on the
-    // river (Fisher Tam, on the beach, picks the beach from his script)
+    // Route 11 (user 2026-11-29): Odyssey's meadow; fishing or surfing, the beach on the sea and the pond on the river;
+    // on the sand the beach too. The beach is the user's TropicalLow since 2026-11-30 (Fisher Tam picks it in his script)
     if (here == MAP_ROUTE11)
     {
         if ((I_FISHING_ENVIRONMENT >= GEN_4 && gIsFishingEncounter) || TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING)
          || MetatileBehavior_IsSurfableWaterOrUnderwater(tileBehavior))
-            return MetatileBehavior_IsDeepOrOceanWater(tileBehavior) ? BATTLE_TERRAIN_DR_BEACH : BATTLE_TERRAIN_POND;
+            return MetatileBehavior_IsDeepOrOceanWater(tileBehavior) ? BATTLE_TERRAIN_DR_TROPICAL : BATTLE_TERRAIN_POND;
+        if (MetatileBehavior_IsSandOrDeepSand(tileBehavior))
+            return BATTLE_TERRAIN_DR_TROPICAL;      // user 2026-11-30: TropicalLow on Route 11's beach too
         return BATTLE_TERRAIN_DR_MEADOW;
     }
 
