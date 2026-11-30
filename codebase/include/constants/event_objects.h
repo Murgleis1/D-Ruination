@@ -350,7 +350,11 @@
 #define OBJ_EVENT_GFX_DR_SCHOLAR                      329   // Scholar Edric, brown gown and beret (tools/art/mirroh/scholar/scholar_ow.py)
 #define OBJ_EVENT_GFX_DR_ANSELM                       330   // Brother Anselm, the Templar priest with a russet lower robe (tools/art/necropolis/anselm)
 
-#define NUM_OBJ_EVENT_GFX                          331
+#define OBJ_EVENT_GFX_DR_LUGH                        331   // Lugh, the Servitor twin: dark brown hair, black suit (tools/art/necropolis/twins)
+#define OBJ_EVENT_GFX_DR_FELIX                       332   // Felix, the Servitor twin: pale brown hair, purple suit (tools/art/necropolis/twins)
+#define OBJ_EVENT_GFX_DR_DALE                        333   // Dale Langerin, Necromancer: Kimaris's hair, black robe trimmed violet (tools/art/necropolis/dale)
+#define OBJ_EVENT_GFX_DR_GRAM                        334   // Gram Langerin, Necromancer: Kimaris's hair, violet wizard's robe (tools/art/necropolis/gram)
+#define NUM_OBJ_EVENT_GFX                          335
 
 
 // These are dynamic object gfx ids.
@@ -505,6 +509,10 @@
 #define OBJ_EVENT_PAL_TAG_DR_MIRROH_GUARD       0x1139
 #define OBJ_EVENT_PAL_TAG_DR_SCHOLAR            0x113A
 #define OBJ_EVENT_PAL_TAG_DR_ANSELM             0x113B
+#define OBJ_EVENT_PAL_TAG_DR_GRAM               0x1194
+#define OBJ_EVENT_PAL_TAG_DR_DALE               0x1193
+#define OBJ_EVENT_PAL_TAG_DR_FELIX              0x1192
+#define OBJ_EVENT_PAL_TAG_DR_LUGH               0x1191
 #define OBJ_EVENT_PAL_TAG_DR_SHIPS              0x1131
 #define OBJ_EVENT_PAL_TAG_DR_BOATS              0x1132
 #define OBJ_EVENT_PAL_TAG_TEMPLAR_MALE          0x1133

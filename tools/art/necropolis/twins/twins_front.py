@@ -15,6 +15,13 @@ SUIT = {'Lugh': GREYS,
         'Felix': [(40, 24, 56), (62, 40, 88), (86, 60, 118), (110, 84, 146), (138, 112, 170)]}
 
 
+# A battle picture has 16 colours with the background (found at install, 2026-11-30): the rarest shades fold into
+# their neighbours (Lugh 2 of 5 pixels each; Felix 5, a few pixels each, the gloves' greys into two).
+FOLD = {'Lugh': {(112, 112, 112): (80, 80, 80), (116, 80, 54): (88, 58, 38)},
+        'Felix': {(138, 112, 170): (110, 84, 146), (204, 176, 134): (178, 146, 106), (118, 90, 62): (148, 116, 82),
+                  (40, 40, 48): (24, 32, 32), (80, 80, 80): (56, 64, 64), (112, 112, 112): (56, 64, 64)}}
+
+
 def is_hair(x, y):
     return y <= 14 and 22 <= x <= 42
 
@@ -34,6 +41,7 @@ def build(name):
             if is_glove(x, y): continue
             elif is_hair(x, y): out[y, x] = HAIR[name][k]
             else: out[y, x] = SUIT[name][k]
+    for c0, c1 in FOLD[name].items(): out[(out == c0).all(2)] = c1     # down to 15 colours and the background
     im = Image.fromarray(out)
     return im.transpose(Image.FLIP_LEFT_RIGHT) if name == 'Felix' else im
 

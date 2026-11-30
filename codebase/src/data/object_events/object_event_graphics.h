@@ -586,6 +586,14 @@ const u32 gObjectEventPic_FishingSloop[] = INCBIN_U32("graphics/object_events/pi
 const u32 gObjectEventPic_WoodenRowboat[] = INCBIN_U32("graphics/object_events/pics/misc/dr_wooden_rowboat.4bpp");
 const u16 gObjectEventPal_DrShips[] = INCBIN_U16("graphics/object_events/pics/misc/dr_ships.gbapal");
 const u16 gObjectEventPal_DrBoats[] = INCBIN_U16("graphics/object_events/pics/misc/dr_boats.gbapal");
+const u32 gObjectEventPic_DrLugh[] = INCBIN_U32("graphics/object_events/pics/people/dr_lugh.4bpp");
+const u16 gObjectEventPal_DrLugh[] = INCBIN_U16("graphics/object_events/pics/people/dr_lugh.gbapal");
+const u32 gObjectEventPic_DrFelix[] = INCBIN_U32("graphics/object_events/pics/people/dr_felix.4bpp");
+const u16 gObjectEventPal_DrFelix[] = INCBIN_U16("graphics/object_events/pics/people/dr_felix.gbapal");
+const u32 gObjectEventPic_DrDale[] = INCBIN_U32("graphics/object_events/pics/people/dr_dale.4bpp");
+const u16 gObjectEventPal_DrDale[] = INCBIN_U16("graphics/object_events/pics/people/dr_dale.gbapal");
+const u32 gObjectEventPic_DrGram[] = INCBIN_U32("graphics/object_events/pics/people/dr_gram.4bpp");
+const u16 gObjectEventPal_DrGram[] = INCBIN_U16("graphics/object_events/pics/people/dr_gram.gbapal");
 
 //SHUBUBU
 const u32 gObjectEventPic_ShububuNormalRunning[] = INCBIN_U32("graphics/object_events/pics/custom/shububu/walking.4bpp", "graphics/object_events/pics/custom/shububu/running.4bpp");

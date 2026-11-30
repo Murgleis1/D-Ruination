@@ -461,6 +461,14 @@ const u32 gTrainerFrontPic_DrMarauder[] = INCBIN_U32("graphics/trainers/front_pi
 const u32 gTrainerPalette_DrMarauder[] = INCBIN_U32("graphics/trainers/front_pics/dr_marauder.gbapal.lz");
 const u32 gTrainerFrontPic_DrLogan[] = INCBIN_U32("graphics/trainers/front_pics/dr_logan.4bpp.lz");
 const u32 gTrainerPalette_DrLogan[] = INCBIN_U32("graphics/trainers/front_pics/dr_logan.gbapal.lz");
+const u32 gTrainerFrontPic_DrLugh[] = INCBIN_U32("graphics/trainers/front_pics/dr_lugh.4bpp.lz");
+const u32 gTrainerPalette_DrLugh[] = INCBIN_U32("graphics/trainers/front_pics/dr_lugh.gbapal.lz");
+const u32 gTrainerFrontPic_DrFelix[] = INCBIN_U32("graphics/trainers/front_pics/dr_felix.4bpp.lz");
+const u32 gTrainerPalette_DrFelix[] = INCBIN_U32("graphics/trainers/front_pics/dr_felix.gbapal.lz");
+const u32 gTrainerFrontPic_DrDale[] = INCBIN_U32("graphics/trainers/front_pics/dr_dale.4bpp.lz");
+const u32 gTrainerPalette_DrDale[] = INCBIN_U32("graphics/trainers/front_pics/dr_dale.gbapal.lz");
+const u32 gTrainerFrontPic_DrGram[] = INCBIN_U32("graphics/trainers/front_pics/dr_gram.4bpp.lz");
+const u32 gTrainerPalette_DrGram[] = INCBIN_U32("graphics/trainers/front_pics/dr_gram.gbapal.lz");
 // DR_CAST end [gTrainerPalette_TemplarMaleINCBIN_U32]
 
 const u32 gTrainerFrontPic_QwilsquadBoss[] = INCBIN_U32("graphics/trainers/my_trainers/qwilsquad_boss.4bpp.lz");
@@ -682,6 +690,10 @@ const struct TrainerSprite gTrainerSprites[] =
     TRAINER_SPRITE(TRAINER_PIC_DR_BANDIT, gTrainerFrontPic_DrBandit, gTrainerPalette_DrBandit),
     TRAINER_SPRITE(TRAINER_PIC_DR_MARAUDER, gTrainerFrontPic_DrMarauder, gTrainerPalette_DrMarauder),
     TRAINER_SPRITE(TRAINER_PIC_DR_LOGAN, gTrainerFrontPic_DrLogan, gTrainerPalette_DrLogan),
+    TRAINER_SPRITE(TRAINER_PIC_DR_LUGH, gTrainerFrontPic_DrLugh, gTrainerPalette_DrLugh),
+    TRAINER_SPRITE(TRAINER_PIC_DR_FELIX, gTrainerFrontPic_DrFelix, gTrainerPalette_DrFelix),
+    TRAINER_SPRITE(TRAINER_PIC_DR_DALE, gTrainerFrontPic_DrDale, gTrainerPalette_DrDale),
+    TRAINER_SPRITE(TRAINER_PIC_DR_GRAM, gTrainerFrontPic_DrGram, gTrainerPalette_DrGram),
 // DR_CAST end [TRAINER_SPRITETRAINER_PIC_TEMPLAR_MALE]
 };
 

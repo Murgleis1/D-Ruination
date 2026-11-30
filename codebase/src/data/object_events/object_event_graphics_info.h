@@ -6433,3 +6433,82 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ProfTenebris = {
     .images = sPicTable_ProfTenebris,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+// Lugh, the Servitor twin: dark brown hair, black suit (tools/art/necropolis/twins)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrLugh = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DR_LUGH,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .compressed = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_DrLugh,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
+// Felix, the Servitor twin: pale brown hair, purple suit (tools/art/necropolis/twins)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrFelix = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DR_FELIX,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .compressed = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_DrFelix,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
+// Dale Langerin, Necromancer: Kimaris's hair, black robe trimmed violet (tools/art/necropolis/dale)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrDale = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DR_DALE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .compressed = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_DrDale,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
+// Gram Langerin, Necromancer: Kimaris's hair, violet wizard's robe (tools/art/necropolis/gram)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrGram = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DR_GRAM,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .compressed = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_DrGram,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};

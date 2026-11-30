@@ -183,7 +183,11 @@
 #define TRAINER_PIC_DR_BURGLAR              155   // Burglar Fenwick (Odyssey's ragged hooded thief, recoloured)
 #define TRAINER_PIC_DR_SCHOLAR             156   // Scholar Edric (Fantasma field scholar, medieval brown with a beret; tools/art/mirroh/scholar)
 #define TRAINER_PIC_DR_ANSELM              157   // Brother Anselm: the Templar priest with a russet lower robe (tools/art/necropolis/anselm)
-#define TRAINER_PIC_COUNT                 158
+#define TRAINER_PIC_DR_LUGH               158   // Lugh, the Servitor twin: dark brown hair, black suit (tools/art/necropolis/twins)
+#define TRAINER_PIC_DR_FELIX              159   // Felix, the Servitor twin: pale brown hair, purple suit (tools/art/necropolis/twins)
+#define TRAINER_PIC_DR_DALE               160   // Dale Langerin, Necromancer: Kimaris's hair, black robe trimmed violet (tools/art/necropolis/dale)
+#define TRAINER_PIC_DR_GRAM               161   // Gram Langerin, Necromancer: Kimaris's hair, violet wizard's robe (tools/art/necropolis/gram)
+#define TRAINER_PIC_COUNT                 162
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
