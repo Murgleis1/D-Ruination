@@ -1,4 +1,4 @@
-# The Necropolis Trial (Trial 1): the four bonfire keepers and Kimaris (DRAFT v1, for the user's review)
+# The Necropolis Trial (Trial 1): the four bonfire keepers and Kimaris (BUILT 2026-11-30; see "Built" at the end)
 
 Status: DRAFT. Teams, levels and Crowley's item approved (user 2026-11-29); all four keepers' looks and Kimaris's cleaned-up picture approved (user 2026-11-30); the lines are the user's own revision (2026-11-30), a few points open's review.
 
@@ -119,3 +119,28 @@ the build. (v1-v3 are in git history.)
 5. **Teams approved (user 2026-11-29).** No regular trainer may share a species with Kimaris's Trial team: Denth's Honedge
    became a Corvisquire (Lv 12), Alphonse's Gastly a Cubone (Lv 12) and his Shedinja a Mimikyu (Lv 20).
 6. The lines are to be refined in a separate discussion (user: some don't gel with the lore yet).
+
+## Built (2026-11-30), walked: `tools/playtest/necropolis_trial_walk.py`, ALL OK
+- **Sprites:** TRAINER_PIC / OBJ_EVENT_GFX `DR_LUGH`, `DR_FELIX`, `DR_DALE`, `DR_GRAM` (`tools/art/register_trainer_sprite.py`;
+  the twins' fronts fold their rarest shades to fit 16 colours). Kimaris's front: option 1.
+- **Classes:** Servitor (the twins), Necromancer (the brothers); Kimaris's reads **Warlock** and his battle plays the Gym
+  Leader theme (a default: say if the Trial should have its own).
+- **Trainers:** `TRAINER_DR_NECRO_LUGH/FELIX/DALE/GRAM`, `TRAINER_DR_KIMARIS` with the approved teams; Kimaris's moves,
+  items and abilities locked, Crowley a shiny Prankster Spiritomb, sent out last (Smart AI with an ace).
+- **The lake** (`data/maps/NecropolisLake/scripts.pory`, `tools/art/necropolis/trial_lake.py`): each keeper beaten
+  lights its fire (FLAG_DR_NECRO_FIRE_*; set again on every load), then the system line, then the keeper's after-line
+  once (so the hint is not missed; talking again repeats it). The fourth: "The fourth flame takes..." and the bronze
+  demon's mouth at the head of the lake opens (a walkable door metatile in place of the sealed one). Sealed, its sign
+  reads **"A cold seal fills the bronze demon's mouth."** (a draft line: yours to change).
+- **The chamber** (`data/maps/KimarisChamber/scripts.pory`): Crowley beside Kimaris; the welcome with his turn, Crowley's
+  spin, two hops and cry (`assets/necropolis_reference/ingame_kimaris_welcome.gif`); a rematch after a loss gets only
+  "Let us see if you can create a miracle today!"; won: the stamp (FLAG_BADGE01_GET), the Wraith blessing, TM18, his last
+  lines; spoken to again, the trail and Ambrose. Crowley spoken to: his cry and a hop.
+- **Level caps:** the nine Trials' (18, 25, 31, 36, 41, 45, 50, 65, 80; src/caps.c had the base game's 13, 18, ...).
+- **Route 13:** a Langerin guard at the fork holds the Mt. Mirroh trail until the Wraith Badge (draft lines: yours to change):
+  without it, "This trail climbs to Mt. Mirroh. Lord Kimaris has closed it to any Trainer who hasn't earned his Wraith
+  Badge. The paved road east leads to Templar Citadel, and it's open to all."; with it, "Lord Kimaris sent word down that
+  you've earned his Wraith Badge. The trail to Mt. Mirroh is yours, Rainhawk. The grey robes have been seen above the
+  switchbacks, so keep your Pokémon close."
+- **Not yet:** the Templar at Mt. Mirroh's entrance who wants Ambrose seen first (with the Citadel's stage); the lake's
+  and the chamber's battle backgrounds (they show the defaults: a cave, a plain hall); the ID Card's back (mock v2 sent).
