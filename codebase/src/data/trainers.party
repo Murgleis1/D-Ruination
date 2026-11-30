@@ -11629,3 +11629,145 @@ Spritzee
 Level: 17
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 
+
+/* Dreamstone Ruination: the Necropolis Trial (Trial 1, cap 18; docs/necropolis_trial_draft.md, teams approved by the
+user 2026-11-29). The keepers' moves are their own by level; Kimaris's team is locked (bible 10). */
+=== TRAINER_DR_NECRO_LUGH ===
+Name: Lugh
+Class: Servitor
+Pic: DR Lugh
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PUMPKABOO_SMALL
+Level: 15
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Yamask
+Level: 16
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_NECRO_FELIX ===
+Name: Felix
+Class: Servitor
+Pic: DR Felix
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PUMPKABOO_LARGE
+Level: 15
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Drifloon
+Level: 16
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_NECRO_DALE ===
+Name: Dale
+Class: Necromancer
+Pic: DR Dale
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Sableye
+Level: 16
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+
+Sinistea
+Level: 16
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+
+Golett
+Level: 17
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+
+=== TRAINER_DR_NECRO_GRAM ===
+Name: Gram
+Class: Necromancer
+Pic: DR Gram
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Bramblin
+Level: 16
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+
+Sandygast
+Level: 16
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+
+Gimmighoul
+Level: 17
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+
+=== TRAINER_DR_KIMARIS ===
+Name: Kimaris
+Class: Kimaris
+Pic: Kimaris
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer / Ace Pokemon
+
+Gastly (F) @ Eviolite
+Level: 16
+Ability: Levitate
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Night Shade
+- Confuse Ray
+- Curse
+- Parting Shot
+
+Honedge (M) @ Muscle Band
+Level: 16
+Ability: No Guard
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Shadow Sneak
+- Metal Claw
+- Aerial Ace
+- Reflect
+
+Shedinja @ ITEM_KINGS_ROCK
+Level: 17
+Ability: Wonder Guard
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Astonish
+- Infestation
+- Will-O-Wisp
+- Curse
+
+Dhelmise @ Quick Claw
+Level: 17
+Ability: Steelworker
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Astonish
+- Smart Strike
+- Razor Leaf
+- Curse
+
+Dusclops (F) @ Eviolite
+Level: 17
+Ability: Pressure
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Shadow Sneak
+- Will-O-Wisp
+- Curse
+- Recover
+
+Crowley (Spiritomb) @ Leftovers
+Level: 18
+Ability: Prankster
+Shiny: Yes
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Curse
+- Strength Sap
+- Shadow Claw
+- Protect

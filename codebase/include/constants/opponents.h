@@ -341,12 +341,18 @@
 #define TRAINER_DR_MIRROH_SCHOLAR_EDRIC     242 // outside Mirroh's south gate (stage 2, 2026-11-29); picture: the Adventurer's, a stand-in
 #define TRAINER_DR_NECRO_WITCH_MORWEN       243 // the Necropolis grounds, the west way
 #define TRAINER_DR_NECRO_TEMPLAR_ANSELM     244 // the Necropolis grounds, the east way; picture: the elder's, a stand-in
+// --- Dreamstone Ruination: the Necropolis Trial (Trial 1; docs/necropolis_trial_draft.md) ---
+#define TRAINER_DR_NECRO_LUGH               245 // Servitor, the SW bonfire
+#define TRAINER_DR_NECRO_FELIX              246 // Servitor, the SE bonfire
+#define TRAINER_DR_NECRO_DALE               247 // Necromancer, the NW bonfire
+#define TRAINER_DR_NECRO_GRAM               248 // Necromancer, the NE bonfire
+#define TRAINER_DR_KIMARIS                  249 // Warlock, the Trial Baron (team locked, bible 10)
 
 // NOTE: each Trainer uses a flag to mark it defeated; MAX_TRAINERS_COUNT sets how many flags are reserved (raised to 1024, 2026-11-27)
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT                      245
+#define TRAINERS_COUNT                      250
 #define MAX_TRAINERS_COUNT                  1024 // Dreamstone Ruination (user 2026-11-27): raised from 864; old saves need not load
 #define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)
 

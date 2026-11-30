@@ -388,7 +388,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_EDEN] = { _("Rogue"), 10 },
     [TRAINER_CLASS_GLAIVE] = { _("Dragonmaster"), 25 },
     [TRAINER_CLASS_HARBINGER] = { _("Harbinger"), 25 },
-    [TRAINER_CLASS_KIMARIS] = { _("Wraith Lord"), 25 },
+    [TRAINER_CLASS_KIMARIS] = { _("Warlock"), 25 },   // user 2026-11-29 (was "Wraith Lord")
     [TRAINER_CLASS_AMBROSE] = { _("Archbishop"), 30 },
     [TRAINER_CLASS_TEMPLAR] = { _("Templar"), 20 },
     [TRAINER_CLASS_BRIGAND] = { _("Brigand"), 15 },
@@ -409,6 +409,8 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_ROYAL_OFFICER] = { _("Royal Officer"), 16 },
 // DR_CAST end [TRAINER_CLASS_BRIGAND]
     [TRAINER_CLASS_ROBBER] = { _("Robber"), 8 },
+    [TRAINER_CLASS_SERVITOR] = { _("Servitor"), 10 },
+    [TRAINER_CLASS_NECROMANCER] = { _("Necromancer"), 15 },
 };
 
 static void (* const sTurnActionsFuncsTable[])(void) =

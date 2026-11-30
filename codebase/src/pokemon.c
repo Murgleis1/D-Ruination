@@ -5957,6 +5957,8 @@ u16 GetBattleBGM(void)
             return MUS_VS_FRONTIER_BRAIN;
         case TRAINER_CLASS_ACE_ROOKIE:
             return MUS_VS_RIVAL; //MUS_RG_VS_TRAINER
+        case TRAINER_CLASS_KIMARIS:     // Dreamstone Ruination: a Trial Baron, as a Gym Leader
+            return MUS_VS_GYM_LEADER;
         case TRAINER_CLASS_GLAIVE:      // Dreamstone Ruination: Glaive is the rival (bible 7, his five-fight ladder)
             return MUS_VS_RIVAL;
         case TRAINER_CLASS_KOHLA_FINAL:

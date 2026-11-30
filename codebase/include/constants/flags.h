@@ -1802,6 +1802,11 @@
 #define FLAG_DR_HIDE_HQ_LOULAN                      (DR_FLAGS_START + 0x23)   // Loulan in the Citadel courtyard (on-transition)
 #define FLAG_DR_LOULAN_REWARD_GIVEN                 (DR_FLAGS_START + 0x24)   // Metronome or Quick Claw
 #define FLAG_DR_HIDE_HH_GLAIVE                      (DR_FLAGS_START + 0x25)   // Glaive and Blackthorn at Hollow Hill's north exit (Beat 6b)
+#define FLAG_DR_NECRO_FIRE_NW                       (DR_FLAGS_START + 0x26)   // the Necropolis Trial: Dale's bonfire lit
+#define FLAG_DR_NECRO_FIRE_NE                       (DR_FLAGS_START + 0x27)   // Gram's
+#define FLAG_DR_NECRO_FIRE_SW                       (DR_FLAGS_START + 0x28)   // Lugh's
+#define FLAG_DR_NECRO_FIRE_SE                       (DR_FLAGS_START + 0x29)   // Felix's
+#define FLAG_DR_KIMARIS_MET                         (DR_FLAGS_START + 0x2A)   // his full welcome given (a rematch gets its last line)
 #define DR_FLAGS_END                                (DR_FLAGS_START + 0x1FF)
 
 #define FLAGS_COUNT (DR_FLAGS_END + 1)
