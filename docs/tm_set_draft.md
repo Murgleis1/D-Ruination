@@ -28,7 +28,7 @@ rest are mid and late game. Where each TM is found or sold is decided area by ar
 | 15 | Hyper Beam | Normal | Spec | 150 | 90 | classic (Gen 3 TM15) |
 | 16 | Mud Shot | Ground | Spec | 55 | 95 | early Ground; lowers Speed |
 | 17 | Protect | Normal | Stat | 0 | 0 | core utility |
-| 18 | Hex | Ghost | Spec | - | 100 | Ghost: doubles on a statused foe (Hollow Hill, the Necropolis) |
+| 18 | Infernal Parade | Ghost | Spec | 60 | 100 | Ghost: doubles on a statused foe, 30% burn; **Kimaris's Trial prize** (user 2026-11-30: replaces Hex); most Ghost-types and a few Fire-types |
 | 19 | Aerial Ace | Flying | Phys | 60 | 0 | never misses; Flying coverage |
 | 20 | False Swipe | Normal | Phys | 40 | 100 | leaves 1 HP: for catching |
 | 21 | Knock Off | Dark | Phys | - | 100 | removes the held item; rarely a TM |

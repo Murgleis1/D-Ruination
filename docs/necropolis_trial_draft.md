@@ -50,7 +50,7 @@ the build. (v1-v3 are in git history.)
 
 ### Lugh (SW)
 - **Before:** Welcome to the Lake of Lament, Rainhawk. I am Lugh, a servitor of the Langerin family and an apprentice to the arts of necromancy. We have just recently obtained the level of necessary skill and knowledge to harness Ghost-types in battle, so I hope you will give me a good fight!
-- **Defeated:** You beat me, so the bonfire is not alight! Lord Dale won't be pleased.
+- **Defeated:** You beat me, so the bonfire is now alight! Lord Dale won't be pleased.
 - **After:** Isn't it amazing how Ghosts have natural immunity to the physical power of Normal and Fighting types? And in the case of the Gastly line, they often have Ground immunity on top of that due to their ability to levitate.
 
 ### Felix (SE)
@@ -59,13 +59,13 @@ the build. (v1-v3 are in git history.)
 - **After:** A little advice for you. Lord Kimaris's Pokémon often cast Will-O-Wisp, and a burned Pokémon who is physically inclined strikes with only half its strength. Fire-types cannot be burned at all.
 
 ### Dale (NW)
-- **Before:** Greetings, foolish challenger. I am Dale Langerin, eldest of the House of Langerin. Eight winters ago, Champion Rhydia named our youngest brother Kimaris scion of the house, and Gram and I were tasked to test the mettle of those who believe themselves worthy of the Wrath Badge's Trial. Are you worthy? We will see right now.
+- **Before:** Greetings, foolish challenger. I am Dale Langerin, eldest of the House of Langerin. Eight winters ago, Champion Rhydia named our youngest brother Kimaris head of the house, and Gram and I were tasked to test the mettle of those who believe themselves worthy of the Wraith Badge's Trial. Are you worthy? We will see right now.
 - **Defeated:** Well fought. The fire is yours. It has not had a reason to burn in many months, so consider yourself in rare company.
 - **After:** I'll throw you a bone...no pun intended. Kimaris's Shedinja can be harmed only by Fire, Flying, Rock, Ghost or Dark moves. The power of its Wonder Guard makes it immune to all other types.
 
 ### Gram (NE)
 - **Before:** I am Gram Langerin, second son of House Langerin. A few men in grey robes came down to this lake twice since the first snow, and Dale and I drove them back. Their impunity and lack of respect for the dead has filled me with rage, and I'm craving a good fight. Let us see if you can deliver.
-- **Defeated:** Impressive. The bonfire will now alight. When all four burn, only then will the door to our youngest brother's chamber open.
+- **Defeated:** Impressive. The bonfire is now alight. When all four burn, only then will the door to our youngest brother's chamber open.
 - **After:** Out of respect for you, I'll share this much. Kimaris leans on Curse, and that blasted Spiritomb of his can use it with priority due to its unique Prankster ability. Be wary of it.
 
 ### The fires and the door (system text)
@@ -75,20 +75,26 @@ the build. (v1-v3 are in git history.)
 ### Kimaris (his chamber)
 - **Before:** Aha...the masked Rainhawk that has everyone so fired up. Welcome to my humble abode, Challenger of the Nine Trials. Cadmus let me know you were coming, though you arrived sooner than I anticipated.
 - *(Kimaris turns toward Crowley, who is standing beside him.)*
-- As you can see, my manifold son Crowley is awake and happy as a Hounstone in a midnight crypt. Who's the bestest evil legion of damned souls in the worlddddd?! You areeee.
+- As you can see, my manifold son Crowley is awake and happy as a Houndstone in a midnight crypt. Who's the bestest evil legion of damned souls in the worlddddd?! You areeee.
 - *(Crowley spins around, hops up and down, and plays its cry.)* *(Kimaris turns back to you.)*
-- Now then.... the spirits in this region tell me many things, but they cannot seem to get a true read on you. Intriguing as that may be.... I do not plan to lose here, not on my pride as a Trial Baron of the Empire and all tha tentails. Let us see if you can create a miracle today!
+- Now then.... the spirits in this region tell me many things, but they cannot seem to get a true read on you. Intriguing as that may be.... I do not plan to lose here, not on my pride as a Trial Baron of the Empire and all that entails. Let us see if you can create a miracle today!
 - **Defeated:** You are more than I could have hoped for Rainhawk. We have much to discuss after that. And Crowley, my darling boy, you were magnificent. Papa is so very proud of you!
 - **After (badge):** Here is the Wraith Badge stamp, Master Alban. It will raise your level cap and some other minor benefits. See more details on your card.
 - *(Kimaris stamps your card. You have passed the Trial!)*
-- In addition, here is a special TM I cherish highly. It teaches your Pokemon one of my most prized and valuable skills, the move Infernal Parade. It pairs incredibly well with other skills that cause status ailments such as Will O' The Wisp, so use it wisely.
-- *(You have received TM ???)*
+- In addition, here is a special TM I cherish highly. It teaches your Pokémon one of my most prized and valuable skills, the move Infernal Parade. It pairs incredibly well with other skills that cause status ailments such as Will-O-Wisp, so use it wisely.
+- *(You have received TM18 Infernal Parade.)*
 - The guards at the north-west gate will let you up the pass to Mt. Mirroh now. The dead of this lake have been restless since autumn, and I believe the trouble lies up on that mountain with that group in the grey cloaks. You have my permission to ascend to Mt. Mirroh's peak and investigate what they are doing. Report your findings to me when you return and we'll speak with Cadmus and Ambrose afterwards.
 
-### Open points on the revision (2026-11-30, asked)
-Typos/spellings, Dale's "Champion Rhydia" and "scion", Kimaris naming Cadmus, the stamp's benefits on the card, the
-TM (Infernal Parade vs TM18 Hex), Ambrose's place after the Peak (8d puts him in Pelluca; Route 13's Templar wants him
-met first), grey robes vs cloaks, Crowley's object in the chamber. Answers recorded here when given.
+### Settled on the revision (user 2026-11-30)
+- Spellings fixed above (Wraith, Houndstone, that entails, Will-O-Wisp, Pokémon; Lugh's and Gram's "the bonfire is now alight").
+- **Gram's "impunity" is meant:** the grey robes were beaten but escaped before the Templars or the Langerins could take and punish them.
+- **Dale's "Champion Rhydia"** is her title now, said of a past act; kept. "Scion" became **head of the house**.
+- **Kimaris naming Cadmus is meant:** Cadmus told Kimaris ahead of time because without Kimaris's cooperation Osrid could hardly investigate and find the first Dreamstone shard.
+- **Grey cloaks / grey robes** are interchangeable (few got a good look at them).
+- **Crowley stands in the overworld beside Kimaris for the whole sequence.**
+- **The Wraith blessing:** some Trial stamps carry a passive blessing besides the level cap (not every Trial does; minor boosts at major milestones). **Wraith: +3% to the base Speed of every Pokémon in the party when the Trial is won**, permanent, only those Pokémon. The card shows blessings only if it can be flipped to a back listing each stamp's blessing.
+- **The prize TM:** TM18 becomes **Infernal Parade** (replacing Hex in the TM draft), Kimaris's prize; learnable by most Ghost-types and a few Fire-types.
+- **The sequence (user):** the Sparkling Opal comes from Pelluca's ice church; **Kimaris's permission (the Wraith Badge) is needed to go past Mirroh up the route to Mt. Mirroh**; at Mt. Mirroh's entrance **a Templar turns back a player who has not visited Ambrose** (expected at Templar Citadel first). **Kimaris mentions Ambrose** in his last line for clarity (wording to approve).
 
 ## Open for the user
 1. Who keeps which fire (above), the teams and the levels.
