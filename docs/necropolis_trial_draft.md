@@ -110,11 +110,12 @@ the build. (v1-v3 are in git history.)
    Dale's walker is the base game's Steven walker, the one that goes with his picture. **v2 (user 2026-11-30):**
    Gram's picture flipped to face the other way; Dale's hair cut short and clean, no spikes (user, v4), and his suit made a long black robe trimmed in violet
    (`dale_wizard.py`; his walker: the same short hair, a violet hem). Mock: `assets/necropolis_reference/brothers_v4.png`.
-   **Kimaris's own picture (user 2026-11-30): option 1, installed.** His picture read faint beside his brothers'
-   linework; it now has a dark outline (his palette's unused slot 14, (40,22,20)) and deeper inner lines, kept on his
-   own 16 colours (user: it keeps more charm). **Option 2 in reserve:** a rebuild on MonoMyth's trainer 37 in his
-   colours (`tools/art/necropolis/kimaris/kimaris_option2_reserve.png`). Both from `kimaris_rebuild.py`; his
-   original picture is kept as `kimaris_front_orig.png`; comparison: `assets/necropolis_reference/kimaris_options_v1.png`.
+   **Kimaris's own picture (user 2026-11-30): option 2 with a jack-o'-lantern, installed** (the user changed his mind
+   from option 1, the cleaned-up original: "instead of him stepping on a box ... a jack o' lantern pumpkin"). MonoMyth's
+   trainer 37 in Kimaris's colours, his raised boot on a carved pumpkin lit from within; three face shades folded to fit
+   16 colours (`kimaris_rebuild.py install-pumpkin`). Option 1 can still be rebuilt (`kimaris_rebuild.py install`, from
+   `kimaris_front_orig.png`); comparison: `assets/necropolis_reference/kimaris_options_v1.png`; in the game:
+   `assets/necropolis_reference/ingame_kimaris_pumpkin.png`.
 4. ~~Crowley's item~~: **Leftovers** (user 2026-11-29).
 5. **Teams approved (user 2026-11-29).** No regular trainer may share a species with Kimaris's Trial team: Denth's Honedge
    became a Corvisquire (Lv 12), Alphonse's Gastly a Cubone (Lv 12) and his Shedinja a Mimikyu (Lv 20).
@@ -122,7 +123,7 @@ the build. (v1-v3 are in git history.)
 
 ## Built (2026-11-30), walked: `tools/playtest/necropolis_trial_walk.py`, ALL OK
 - **Sprites:** TRAINER_PIC / OBJ_EVENT_GFX `DR_LUGH`, `DR_FELIX`, `DR_DALE`, `DR_GRAM` (`tools/art/register_trainer_sprite.py`;
-  the twins' fronts fold their rarest shades to fit 16 colours). Kimaris's front: option 1.
+  the twins' fronts fold their rarest shades to fit 16 colours). Kimaris's front: option 2 with a jack-o'-lantern.
 - **Classes:** Servitor (the twins), Necromancer (the brothers); Kimaris's reads **Warlock** and his battle plays the Gym
   Leader theme (a default: say if the Trial should have its own).
 - **Trainers:** `TRAINER_DR_NECRO_LUGH/FELIX/DALE/GRAM`, `TRAINER_DR_KIMARIS` with the approved teams; Kimaris's moves,

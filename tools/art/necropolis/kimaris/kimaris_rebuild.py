@@ -6,8 +6,9 @@ Option 1, his own picture cleaned up: a dark outline round him, his darker tones
 Option 2, rebuilt on a crisp base: MonoMyth's trainer 37 (a young man with a scarf, one arm flung out, as Kimaris
 stands), recoloured into Kimaris: his silver hair, the red scarf, a white tunic, beige trousers, red-brown boots.
 Usage: python3 kimaris_rebuild.py OUT1.png OUT2.png      (the two candidates, for review)
-       python3 kimaris_rebuild.py install                (option 1 into the game, chosen 2026-11-30; option 2
-                                                          kept in reserve as kimaris_option2_reserve.png)"""
+       python3 kimaris_rebuild.py install                (option 1 into the game, chosen 2026-11-30 at first)
+       python3 kimaris_rebuild.py install-pumpkin        (option 2 with a jack-o'-lantern under his boot: the user's
+                                                          choice later on 2026-11-30; this is what the game has)"""
 import sys
 import numpy as np
 from PIL import Image
@@ -92,6 +93,71 @@ def install():
     option2().save('tools/art/necropolis/kimaris/kimaris_option2_reserve.png')
 
 
-if __name__ == '__main__':
+if __name__ == '__main__' and sys.argv[1:] != ['install-pumpkin']:
     if sys.argv[1] == 'install': install()
     else: option1().save(sys.argv[1]); option2().save(sys.argv[2])
+
+
+# ---- Option 2 with a jack-o'-lantern (user 2026-11-30: option 2 after all, "instead of him stepping on a box ... a
+# jack o' lantern pumpkin"). The box under his raised boot (rows 53-62) is drawn over by a carved pumpkin, lit from
+# within; to keep 16 colours, three face shades fold into their neighbours (the hair's warm dark into its grey, the
+# deepest face red into the scarf's darkest, a pink face shade into the skin's mid) and the pumpkin takes their slots.
+ORANGE_HI, ORANGE, GLOW = (248, 160, 56), (224, 112, 24), (248, 224, 96)
+PUMPKIN_FOLD = {(129, 111, 107): (150, 144, 136), (88, 40, 48): (80, 14, 10), (152, 104, 104): (208, 160, 144)}
+
+
+def pumpkin(out, cx=48.0, cy=57.0, rx=10.2, ry=6.2):
+    K, DARK, DEEP = (8, 8, 8), (150, 60, 48), (118, 36, 28)
+    for y in range(52, 64):
+        for x in range(36, 61):
+            if y >= 53 or (x < 43 or x > 51):          # (row 52 is the boot's sole, but for the pumpkin's shoulders)
+                if 38 <= x <= 58 and 53 <= y <= 62: out[y, x] = BG
+    inside = lambda x, y: ((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2 <= 1.0
+    for y in range(52, 64):
+        for x in range(36, 61):
+            if not inside(x, y) or (y <= 52 and 43 <= x <= 51): continue
+            u = (x - cx) / rx; v = (y - cy) / ry
+            c = ORANGE
+            if u < -0.35 and v < 0.2: c = ORANGE_HI                           # lit from the upper left
+            if u > 0.45 or v > 0.6: c = DARK                                   # shade, lower right
+            if abs(abs(u) - 0.5) < 0.09: c = DARK if c != ORANGE_HI else ORANGE  # the ribs
+            if v > 0.85 or (u > 0.8 and v > 0.2): c = DEEP
+            out[y, x] = c
+    for y in range(51, 64):                                                    # the outline
+        for x in range(36, 61):
+            if inside(x, y) or (y <= 52 and 43 <= x <= 51 and y >= 51): continue
+            if any(inside(x + dx, y + dy) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))): out[y, x] = K
+    # the carving, drawn as a picture centred on the pumpkin: g glow, d the deep rim at a cut's edge
+    CARVE = ["  ddd       ddd  ",
+             " dgggd     dgggd ",
+             "  ggg   d   ggg  ",
+             "   g   dgd   g   ",
+             "  g  g  g  g  g  ",
+             "  ggggggggggggg  ",
+             "    gg  gg  gg   "]
+    x0, y0 = int(round(cx)) - 8, 53
+    face = {(x0 + i, y0 + j): ch for j, row in enumerate(CARVE) for i, ch in enumerate(row) if ch in 'gd'}
+    for (x, y), k in face.items(): out[y, x] = GLOW if k == 'g' else (80, 14, 10)
+    return out
+
+
+def option2_pumpkin():
+    out = np.array(option2().convert('RGB'))
+    for c0, c1 in PUMPKIN_FOLD.items(): out[(out == c0).all(2)] = c1
+    out = pumpkin(out)
+    im = Image.fromarray(out); assert len(im.getcolors(4096)) <= 16, len(im.getcolors(4096))
+    return im
+
+
+def install_pumpkin():
+    """Option 2 with the jack-o'-lantern into the game (user 2026-11-30, replacing option 1): index 0 the background."""
+    a = np.array(option2_pumpkin().convert('RGB'))
+    cols = [BG] + sorted({tuple(int(v) for v in c) for c in a.reshape(-1, 3)} - {BG})
+    lut = {c: i for i, c in enumerate(cols)}
+    idx = np.array([[lut[tuple(int(v) for v in c)] for c in row] for row in a], np.uint8)
+    im = Image.fromarray(idx, 'P'); pal = [(255, 0, 255)] + cols[1:]
+    im.putpalette([v for c in pal for v in c] + [0] * (768 - 3 * len(pal))); im.save(INSTALLED)
+
+
+if __name__ == '__main__' and sys.argv[1:] == ['install-pumpkin']:
+    install_pumpkin()
