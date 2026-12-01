@@ -1807,6 +1807,7 @@
 #define FLAG_DR_NECRO_FIRE_SW                       (DR_FLAGS_START + 0x28)   // Lugh's
 #define FLAG_DR_NECRO_FIRE_SE                       (DR_FLAGS_START + 0x29)   // Felix's
 #define FLAG_DR_KIMARIS_MET                         (DR_FLAGS_START + 0x2A)   // his full welcome given (a rematch gets its last line)
+#define FLAG_DR_REGISTRY_RUFFLET_SEEN               (DR_FLAGS_START + 0x2B)   // the registry keeper's awe at Loulan's Emergent chick, said once
 #define DR_FLAGS_END                                (DR_FLAGS_START + 0x1FF)
 
 #define FLAGS_COUNT (DR_FLAGS_END + 1)

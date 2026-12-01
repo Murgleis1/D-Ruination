@@ -1,1 +1,15 @@
 mapscripts TemplarCathedralDormitory_MapScripts {}
+
+// DR_CITADEL_PEOPLE begin (tools/art/templar_hq/people/build_people.py; do not edit here)
+
+// 16. Novice, by a bed
+script DR_Dorm_Novice {
+    lock
+    faceplayer
+    speakername("Templar")
+    msgbox(format("I took my vows only last month. Sister Loulan says the first winter is the hardest. My feet haven't been warm since I arrived."))
+    speakername(NULL)
+    release
+    end
+}
+// DR_CITADEL_PEOPLE end

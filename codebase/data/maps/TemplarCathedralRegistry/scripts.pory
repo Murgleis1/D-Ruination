@@ -30,4 +30,39 @@ script DR_Registry_HisuianBraviary {
     release
     end
 }
+
+// 17. Registry keeper, at the ledger desk
+script DR_Registry_Keeper {
+    lock
+    faceplayer
+    speakername("Templar")
+    if (!flag(FLAG_DR_REGISTRY_RUFFLET_SEEN)) {
+        checkspecies(SPECIES_RUFFLET_EMERGENT)
+        if (var(VAR_RESULT) == FALSE) {
+            checkspecies(SPECIES_BRAVIARY_EMERGENT)
+        }
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_REGISTRY_RUFFLET_SEEN)
+            msgbox(format("Arceus preserve us, Loulan's Emergent chick! Look at the spread of those wings already, and it barely out of the shell. I've raised Braviaries thirty years, the Hisuian line too, and never one with bones like that. Fully grown, I'd wager it outflies every bird in my ledger."))
+            speakername(NULL)
+            release
+            end
+        }
+    }
+    msgbox(format("Every Braviary of the order hatches in this room and goes into my ledger. Mind your fingers near the nests. The chicks think everything is a worm."))
+    speakername(NULL)
+    release
+    end
+}
+
+// 17b. Old breeder, by the Hisuian pair
+script DR_Registry_Breeder {
+    lock
+    faceplayer
+    speakername("Templar")
+    msgbox(format("The Hisuian line nests in that far corner. Fiercer birds, and harder to raise. Vizier Moray chose an odd-coloured chick from one of their clutches years ago, back when he still came up here himself. I hatched that egg with my own hands."))
+    speakername(NULL)
+    release
+    end
+}
 // DR_CITADEL_PEOPLE end

@@ -1,1 +1,15 @@
 mapscripts TemplarCathedralStudy_MapScripts {}
+
+// DR_CITADEL_PEOPLE begin (tools/art/templar_hq/people/build_people.py; do not edit here)
+
+// 13. Novice clerk, at the Archbishop's desk
+script DR_Study_Clerk {
+    lock
+    faceplayer
+    speakername("Templar")
+    msgbox(format("His Grace has gone up to pray and asked that no one disturb him. I can take a message. The pile on his desk is already taller than I am."))
+    speakername(NULL)
+    release
+    end
+}
+// DR_CITADEL_PEOPLE end

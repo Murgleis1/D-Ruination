@@ -5,3 +5,36 @@ script TemplarCathedral_EventScript_SanctumGrille {
     msgbox(format("A gilded grille bars a narrow stair leading up.\pIt is locked."), MSGBOX_SIGN)
     end
 }
+
+// DR_CITADEL_PEOPLE begin (tools/art/templar_hq/people/build_people.py; do not edit here)
+
+// 10. Priest, by the altar lectern
+script DR_Nave_Priest {
+    lock
+    faceplayer
+    speakername("Templar")
+    msgbox(format("Peace be with you, child. These walls were raised in Arceus's own colours. Sit as long as you like. The Archbishop leads vespers when his duties allow."))
+    speakername(NULL)
+    release
+    end
+}
+
+// 11. Pilgrim in the pews (man)
+script DR_Nave_Pilgrim {
+    lock
+    msgbox(format("Shh. I'm counting the panes in the rose window. I've lost my place twice now."))
+    release
+    end
+}
+
+// 12. Cleric, by the west cloister doors
+script DR_Nave_Cleric {
+    lock
+    faceplayer
+    speakername("Templar")
+    msgbox(format("The offices lie off the cloister walks either side. The registry is noisy, I warn you. The Braviaries shriek something terrible at feeding time."))
+    speakername(NULL)
+    release
+    end
+}
+// DR_CITADEL_PEOPLE end

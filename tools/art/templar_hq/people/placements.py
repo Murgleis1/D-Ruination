@@ -1,4 +1,4 @@
-"""Templar Citadel, stage 2: where each person stands (v1, 2026-12-01, for the user's approval). Numbers follow
+"""Templar Citadel, stage 2: where each person stands (v1, 2026-12-01; user: every Templar a warrior or a priest, no recolours; Loulan and Ambrose alone have their own). Numbers follow
 docs/citadel_people_draft.md. (n, who, gfx without OBJ_EVENT_GFX_, x, y, facing). Built already: Brenna and Aldous
 (the yard), the registry's Hisuian pair (build_people.py)."""
 P = {
@@ -25,22 +25,22 @@ P = {
         (12, 'Cleric, by the west cloister doors', 'DR_TEMPLAR_CLERIC', 3, 22, 'D'),
     ],
     'TemplarCathedralStudy': [
-        (13, 'Novice clerk, at the Archbishop\'s desk', 'DR_STUDENT_A', 8, 4, 'L'),
+        (13, 'Novice clerk, at the Archbishop\'s desk', 'DR_TEMPLAR_PRIEST', 8, 4, 'L'),
     ],
     'TemplarCathedralBishopsHall': [
         (14, 'Bishop, the elder, at the long table', 'DR_TEMPLAR_PRIEST', 11, 6, 'R'),
         (15, 'Bishop, the smiling one, across from him', 'DR_TEMPLAR_CLERIC', 16, 7, 'L'),
     ],
     'TemplarCathedralDormitory': [
-        (16, 'Novice, by a bed', 'DR_STUDENT_B', 3, 8, 'L'),
+        (16, 'Novice, by a bed', 'TEMPLAR_MALE', 3, 8, 'L'),
     ],
     'TemplarCathedralRegistry': [
         (17, 'Registry keeper, at the ledger desk', 'TEMPLAR', 3, 10, 'L'),
-        ('17b', 'Old breeder, by the Hisuian pair', 'DR_OLD_MAN', 16, 8, 'R'),
+        ('17b', 'Old breeder, by the Hisuian pair', 'DR_TEMPLAR_PRIEST', 16, 8, 'R'),
     ],
     'TemplarCathedralKitchen': [
         (18, 'Cook, at the stove', 'DR_COOK', 1, 4, 'U'),
-        (19, 'Scullion novice, at the counter', 'DR_STUDENT_C', 8, 4, 'D'),
+        (19, 'Scullion novice, at the counter', 'TEMPLAR', 8, 4, 'D'),
     ],
     'TemplarCathedralStorehouse': [
         (20, 'Quartermaster, behind his desk', 'TEMPLAR_MALE', 11, 7, 'D'),

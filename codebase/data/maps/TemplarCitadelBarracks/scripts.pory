@@ -1,3 +1,27 @@
 // TemplarCitadelBarracks (citadel_rooms/build_houses.py). Its people are stage 2.
 
 mapscripts TemplarCitadelBarracks_MapScripts {}
+
+// DR_CITADEL_PEOPLE begin (tools/art/templar_hq/people/build_people.py; do not edit here)
+
+// 6. Off-duty Templar, at an armour stand
+script DR_Barracks_OffDuty {
+    lock
+    faceplayer
+    speakername("Templar")
+    msgbox(format("Third watch tonight on the Route 15 line. Nobody tells us what happened down there. Our orders are to turn back everyone, merchants included."))
+    speakername(NULL)
+    release
+    end
+}
+
+// 7. Sleeping Templar, in a bunk
+script DR_Barracks_Sleeper {
+    lock
+    speakername("Templar")
+    msgbox(format("Mmph... five more minutes, Sister... the bell hasn't rung yet..."))
+    speakername(NULL)
+    release
+    end
+}
+// DR_CITADEL_PEOPLE end

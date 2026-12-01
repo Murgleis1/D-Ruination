@@ -192,6 +192,82 @@ DR_Citadel_Aldous_2:
 	goto DR_Citadel_Aldous_1
 
 
+DR_Citadel_ArchGuardW::
+# 114 "data/maps/TemplarCitadel/scripts.pory"
+	lock
+# 115 "data/maps/TemplarCitadel/scripts.pory"
+	faceplayer
+# 116 "data/maps/TemplarCitadel/scripts.pory"
+	speakername TemplarCitadel_EventScript_Route15Guard_Text_0
+# 117 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_ArchGuardW_Text_0
+# 118 "data/maps/TemplarCitadel/scripts.pory"
+	speakername NULL
+# 119 "data/maps/TemplarCitadel/scripts.pory"
+	release
+	end
+
+
+DR_Citadel_ArchGuardE::
+# 125 "data/maps/TemplarCitadel/scripts.pory"
+	lock
+# 126 "data/maps/TemplarCitadel/scripts.pory"
+	faceplayer
+# 127 "data/maps/TemplarCitadel/scripts.pory"
+	speakername TemplarCitadel_EventScript_Route15Guard_Text_0
+# 128 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_ArchGuardE_Text_0
+# 129 "data/maps/TemplarCitadel/scripts.pory"
+	speakername NULL
+# 130 "data/maps/TemplarCitadel/scripts.pory"
+	release
+	end
+
+
+DR_Citadel_Handler::
+# 136 "data/maps/TemplarCitadel/scripts.pory"
+	lock
+# 137 "data/maps/TemplarCitadel/scripts.pory"
+	faceplayer
+# 138 "data/maps/TemplarCitadel/scripts.pory"
+	speakername TemplarCitadel_EventScript_Route15Guard_Text_0
+# 139 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_Handler_Text_0
+# 140 "data/maps/TemplarCitadel/scripts.pory"
+	speakername NULL
+# 141 "data/maps/TemplarCitadel/scripts.pory"
+	release
+	end
+
+
+DR_Citadel_PadBraviary::
+# 147 "data/maps/TemplarCitadel/scripts.pory"
+	lock
+# 148 "data/maps/TemplarCitadel/scripts.pory"
+	faceplayer
+# 149 "data/maps/TemplarCitadel/scripts.pory"
+	playmoncry SPECIES_BRAVIARY, CRY_MODE_NORMAL
+# 150 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_PadBraviary_Text_0
+# 151 "data/maps/TemplarCitadel/scripts.pory"
+	waitmoncry
+# 152 "data/maps/TemplarCitadel/scripts.pory"
+	release
+	end
+
+
+DR_Citadel_Pilgrim::
+# 158 "data/maps/TemplarCitadel/scripts.pory"
+	lock
+# 159 "data/maps/TemplarCitadel/scripts.pory"
+	faceplayer
+# 160 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_Pilgrim_Text_0
+# 161 "data/maps/TemplarCitadel/scripts.pory"
+	release
+	end
+
+
 TemplarCitadel_EventScript_Route15Guard_Text_0:
 # 24 "data/maps/TemplarCitadel/scripts.pory"
 	.string "Templar$"
@@ -273,3 +349,38 @@ DR_Citadel_Aldous_Text_1:
 	.string "Sister Brenna will have me running the\n"
 	.string "wall at dawn for that. Twice round, in\l"
 	.string "the snow. Arceus give me strength.$"
+
+DR_Citadel_ArchGuardW_Text_0:
+# 117 "data/maps/TemplarCitadel/scripts.pory"
+	.string "Welcome to the Citadel of the Arceus\n"
+	.string "Templar. The church stands at the top\l"
+	.string "of the stair, and the Tavern keeps a\l"
+	.string "warm hearth for travellers. Mind the\l"
+	.string "Braviaries on the east pad. They land\l"
+	.string "wherever they please.$"
+
+DR_Citadel_ArchGuardE_Text_0:
+# 128 "data/maps/TemplarCitadel/scripts.pory"
+	.string "Hold there, knave, and let me look at\n"
+	.string "you. Hm. No black robe, no dagger up the\l"
+	.string "sleeve. Pass, then, and Arceus keep you.$"
+
+DR_Citadel_Handler_Text_0:
+# 139 "data/maps/TemplarCitadel/scripts.pory"
+	.string "Easy, girl. This one flew letters to the\n"
+	.string "chapterhouse in Silversun and back in\l"
+	.string "three days. The Archbishop keeps a\l"
+	.string "dozen of them for messages the roads\l"
+	.string "are too slow to carry.$"
+
+DR_Citadel_PadBraviary_Text_0:
+# 150 "data/maps/TemplarCitadel/scripts.pory"
+	.string "Braviary: Kraaah!$"
+
+DR_Citadel_Pilgrim_Text_0:
+# 160 "data/maps/TemplarCitadel/scripts.pory"
+	.string "I walked up from Mirroh to pray at the\n"
+	.string "four statues. My knees will tell me\l"
+	.string "about it for a week. They say the\l"
+	.string "Archbishop himself blesses this water\l"
+	.string "each spring.$"

@@ -1,3 +1,17 @@
 // TemplarCitadelWatchHouse (citadel_rooms/build_houses.py). Its people are stage 2.
 
 mapscripts TemplarCitadelWatchHouse_MapScripts {}
+
+// DR_CITADEL_PEOPLE begin (tools/art/templar_hq/people/build_people.py; do not edit here)
+
+// 9. Watch captain, behind the map table
+script DR_WatchHouse_Captain {
+    lock
+    faceplayer
+    speakername("Templar")
+    msgbox(format("The watch writes down every soul who comes through the arch. Your name is in the book now too, traveller. Word is there are Marauders camped below the pass, the thieving curs. The road gets a second patrol after dark."))
+    speakername(NULL)
+    release
+    end
+}
+// DR_CITADEL_PEOPLE end

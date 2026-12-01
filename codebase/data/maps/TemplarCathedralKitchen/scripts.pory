@@ -1,1 +1,24 @@
 mapscripts TemplarCathedralKitchen_MapScripts {}
+
+// DR_CITADEL_PEOPLE begin (tools/art/templar_hq/people/build_people.py; do not edit here)
+
+// 18. Cook, at the stove
+script DR_Kitchen_Cook {
+    lock
+    faceplayer
+    msgbox(format("Out of my kitchen, you scrub, unless you've come to peel turnips. Forty Templars to feed by vespers, and the bread's still rising."))
+    release
+    end
+}
+
+// 19. Scullion novice, at the counter
+script DR_Kitchen_Scullion {
+    lock
+    faceplayer
+    speakername("Templar")
+    msgbox(format("Cook called me a ninnyhammer and gave me the onions again. Third day running. My eyes haven't stopped watering since matins."))
+    speakername(NULL)
+    release
+    end
+}
+// DR_CITADEL_PEOPLE end

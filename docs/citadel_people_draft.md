@@ -1,4 +1,4 @@
-# Templar Citadel, stage 2: people, dialogue and trainers (DRAFT v2, 2026-11-30: the user's notes on v1 taken in)
+# Templar Citadel, stage 2: people, dialogue and trainers (v2 lines; BUILT 2026-12-01, all but the cook's spot)
 
 The layered order (bible 16.10): the Citadel's maps are built and walked (the courtyard, the four houses, the cathedral
 and its offices). This is the people layer. Story pieces stay for stage 4 and are only noted here: Loulan meeting the
@@ -129,6 +129,15 @@ Ambrose sets up a Braviary for the player); Loulan's standing in the order.
 
 ### The Sanctum
 Sealed (the shadow-self challenge, later). No one inside.
+
+## Built (2026-12-01)
+All 20 placed as `tools/art/templar_hq/people/placements.py` (the user's layout; every Templar a warrior or a priest, no
+recolours: the study clerk and the old breeder use the priest, the dormitory novice and the scullion the Templar
+warriors), written by `build_people.py`, and every one spoken to in the emulator (`tools/playtest/citadel_people_walk.py`,
+ALL OK), the registry keeper's awe once with the Emergent chick in the party (FLAG_DR_REGISTRY_RUFFLET_SEEN) and her
+worm line otherwise. The handler has a Braviary mid-pad (4b) with its cry.
+**Open:** the kitchen's stove corner (x 1-5, rows 4-6) can't be reached by the player (the counter's top arm at
+(6,4) and the dining tables close it in), so the cook at (1,4) can't be spoken to yet; the user's call.
 
 ## Sprites
 All from what's already in: `TEMPLAR` and `TEMPLAR_MALE` (overworld and trainer fronts), `DR_TEMPLAR_PRIEST`,

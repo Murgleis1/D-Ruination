@@ -108,4 +108,57 @@ script DR_Citadel_Aldous {
     release
     end
 }
+
+// 1. Arch guard, west (Templar)
+script DR_Citadel_ArchGuardW {
+    lock
+    faceplayer
+    speakername("Templar")
+    msgbox(format("Welcome to the Citadel of the Arceus Templar. The church stands at the top of the stair, and the Tavern keeps a warm hearth for travellers. Mind the Braviaries on the east pad. They land wherever they please."))
+    speakername(NULL)
+    release
+    end
+}
+
+// 2. Arch guard, east (Templar)
+script DR_Citadel_ArchGuardE {
+    lock
+    faceplayer
+    speakername("Templar")
+    msgbox(format("Hold there, knave, and let me look at you. Hm. No black robe, no dagger up the sleeve. Pass, then, and Arceus keep you."))
+    speakername(NULL)
+    release
+    end
+}
+
+// 4. Braviary handler, on the landing pad
+script DR_Citadel_Handler {
+    lock
+    faceplayer
+    speakername("Templar")
+    msgbox(format("Easy, girl. This one flew letters to the chapterhouse in Silversun and back in three days. The Archbishop keeps a dozen of them for messages the roads are too slow to carry."))
+    speakername(NULL)
+    release
+    end
+}
+
+// 4b. his Braviary, mid-pad
+script DR_Citadel_PadBraviary {
+    lock
+    faceplayer
+    playmoncry(SPECIES_BRAVIARY, CRY_MODE_NORMAL)
+    msgbox(format("Braviary: Kraaah!"))
+    waitmoncry
+    release
+    end
+}
+
+// 5. Pilgrim at the fountain (old woman)
+script DR_Citadel_Pilgrim {
+    lock
+    faceplayer
+    msgbox(format("I walked up from Mirroh to pray at the four statues. My knees will tell me about it for a week. They say the Archbishop himself blesses this water each spring."))
+    release
+    end
+}
 // DR_CITADEL_PEOPLE end
