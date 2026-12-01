@@ -137,7 +137,7 @@ For scale: Glaive's ace is 16, Kimaris's cap 18. Dale and Gram (also cap 18) are
    91/91/61/45/61/80 (429); holding the **Blood Stocking** it is its Blood form, 121/121/81/45/81/106 (555), and heals
    25% of the damage its contact moves deal. Intimidate / Cursed Body / Tough Claws (hidden); catch rate 25; always
    male. Level-up: Ghost, Ice and Flying moves that grow with it, Drain Punch 52, Last Respects 60, Play Rough 64.
-   Normal look Krampird's shiny colours; shiny its greyscale made black. Follower: Delibird's own sprite with the
+   Normal look Krampird's shiny colours; shiny deep violet and white (user 2026-11-30; was black). Follower: Delibird's own sprite with the
    green hat, white feathers where the beak was, a hand-drawn mouth, the icon's claws, arms on the back view.
    **The night:** after the Wraith Badge the father asks (yes: "Wait here awhile and it should appear.", the user's
    line); night in the house (thump, scrapes); out the door, Lower Mirroh at night, a Delibird by the west wall.
