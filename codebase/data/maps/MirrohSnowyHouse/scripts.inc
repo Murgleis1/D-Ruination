@@ -342,27 +342,26 @@ DR_MSH_FatherAfter_Text_2:
 
 DR_MP_WoodWife_Text_0:
 # 109 "data/maps/MirrohSnowyHouse/scripts.pory"
-	.string "The bread rose this morning and the\n"
-	.string "house was quiet, Rainhawk. I'd almost\l"
-	.string "forgotten how that feels. Come and sit\l"
-	.string "by our fire whenever you pass through\l"
-	.string "Mirroh.$"
+	.string "Peace of mind.... I'd almost forgotten\n"
+	.string "what that feels like. Thank you for\l"
+	.string "saving us, Rainhawk. You will always be\l"
+	.string "welcome in our home whenever you pass\l"
+	.string "through Mirroh.$"
 
 DR_MP_WoodWife_Text_1:
 # 111 "data/maps/MirrohSnowyHouse/scripts.pory"
-	.string "I've barred the shutters and hung a\n"
-	.string "sprig of holly over the hearth, for what\l"
-	.string "little good it does. Arceus watch over\l"
-	.string "you out there.$"
+	.string "I've barred the shutters, though what\n"
+	.string "good that will do remains to be seen.\l"
+	.string "Arceus watch over you out there.$"
 
 DR_MP_WoodWife_Text_2:
 # 113 "data/maps/MirrohSnowyHouse/scripts.pory"
 	.string "Forgive the state of the house,\n"
 	.string "Rainhawk. None of us have slept\l"
 	.string "properly since our boy first saw that\l"
-	.string "wretched thing on the ice. My husband\l"
-	.string "sits by the door every night with his\l"
-	.string "axe across his knees.$"
+	.string "wretched thing outside on the ice. My\l"
+	.string "husband sits by the door every night\l"
+	.string "with his axe across his knees.$"
 
 DR_MP_WoodChild_Text_0:
 # 123 "data/maps/MirrohSnowyHouse/scripts.pory"

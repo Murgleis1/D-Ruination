@@ -2,7 +2,7 @@
 
 From the built scripts (`data/maps/MirrohSnowyHouse/scripts.pory`, `MirrohLower/scripts.pory`, `src/battle_message.c`,
 the species and item data). **D1-D16 are the user's own revision** (2026-12-01; only plain typos fixed: "Raiinhawk",
-"We out from" to "We moved out from", "Wraith badge"). **W1-W3, the wife, are Claude's drafts** for the user's review.
+"We out from" to "We moved out from", "Wraith badge"). **W1-W3, the wife, the user's revision of Claude's drafts** (2026-12-01).
 Walked: `tools/playtest/deliklaws_walk.py` MODE=ko / catch / lose, ALL OK (D15 is reached only by returning to the
 house after a whiteout; the lose walk stops at the whiteout).
 
@@ -24,9 +24,9 @@ for the farmer in their house too with her own dialogue"; `DR_COMMONER_WOMAN_A`)
   with white eyes staring at me from the snow. It had bloody claws and a mouth full of teeth. / Last time it was closer
   than before and drooling... I'm so afraid."
 
-## Before: the wife (draft)
+## Before: the wife
 - **W1** "Forgive the state of the house, Rainhawk. None of us have slept properly since our boy first saw that
-  wretched thing on the ice. My husband sits by the door every night with his axe across his knees."
+  wretched thing outside on the ice. My husband sits by the door every night with his axe across his knees."
 
 ## With the badge: the request (Yes / No)
 - **D4** "Blessings, Rainhawk. You carry the Wraith Badge, I see. Lord Kimaris does not give that lightly, and you have
@@ -42,8 +42,8 @@ for the farmer in their house too with her own dialogue"; `DR_COMMONER_WOMAN_A`)
 - **D8** "Something heavy lands on the roof."
 - **D9** "Claws scrape across the shingles toward the door, then stop."
 - **D10** The woodsman: "It's out there now, Rainhawk. I'll keep my child away from the windows."
-- **W2** The wife, that night (draft): "I've barred the shutters and hung a sprig of holly over the hearth, for what
-  little good it does. Arceus watch over you out there."
+- **W2** The wife, that night: "I've barred the shutters, though what good that will do remains to be seen. Arceus
+  watch over you out there."
 
 ## The battle
 - **D11 / D12** "THERE. IS. NO. ESCAPE." (the battle's opening; any attempt to run)
@@ -61,8 +61,8 @@ for the farmer in their house too with her own dialogue"; `DR_COMMONER_WOMAN_A`)
 ## After
 - **D16** The child: "Papa is letting me look outside again at night. The falling snow is so beautiful when the sun is
   setting."
-- **W3** The wife (draft): "The bread rose this morning and the house was quiet, Rainhawk. I'd almost forgotten how
-  that feels. Come and sit by our fire whenever you pass through Mirroh."
+- **W3** The wife: "Peace of mind.... I'd almost forgotten what that feels like. Thank you for saving us, Rainhawk.
+  You will always be welcome in our home whenever you pass through Mirroh."
 
 ## Data text (unchanged)
 - **D17** Pokédex (both forms), "Krampus": "A Delibird that died in Hollow Hill and rose again, warped by the curse on

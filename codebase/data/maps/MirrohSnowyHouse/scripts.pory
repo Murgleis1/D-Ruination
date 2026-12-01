@@ -2,7 +2,7 @@
 // After the Wraith Badge the woodsman asks; yes ("Wait here awhile and it should appear.", the user's line) brings the
 // night: thumps on the roof, then the player goes out to Lower Mirroh, where a Delibird waits by the west wall
 // (MirrohLower/scripts.pory). One encounter only. States: src/dr_deliklaws.c (VAR_DR_DELIKLAWS). The other lines
-// here: the user's revision (2026-12-01), the wife's lines Claude's drafts.
+// here: the user's revision (2026-12-01), the wife's lines the user's too.
 
 mapscripts MirrohSnowyHouse_MapScripts {
     MAP_SCRIPT_ON_FRAME_TABLE [
@@ -106,11 +106,11 @@ script DR_MP_WoodWife {
     lock
     faceplayer
     if (var(VAR_DR_DELIKLAWS) >= 6) {
-        msgbox(format("The bread rose this morning and the house was quiet, Rainhawk. I'd almost forgotten how that feels. Come and sit by our fire whenever you pass through Mirroh."))
+        msgbox(format("Peace of mind.... I'd almost forgotten what that feels like. Thank you for saving us, Rainhawk. You will always be welcome in our home whenever you pass through Mirroh."))
     } elif (var(VAR_DR_DELIKLAWS) >= 1) {
-        msgbox(format("I've barred the shutters and hung a sprig of holly over the hearth, for what little good it does. Arceus watch over you out there."))
+        msgbox(format("I've barred the shutters, though what good that will do remains to be seen. Arceus watch over you out there."))
     } else {
-        msgbox(format("Forgive the state of the house, Rainhawk. None of us have slept properly since our boy first saw that wretched thing on the ice. My husband sits by the door every night with his axe across his knees."))
+        msgbox(format("Forgive the state of the house, Rainhawk. None of us have slept properly since our boy first saw that wretched thing outside on the ice. My husband sits by the door every night with his axe across his knees."))
     }
     release
     end
