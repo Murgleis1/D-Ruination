@@ -1,4 +1,4 @@
-# Mt. Mirroh: the trainers and the climb to the summit (DRAFT v2, 2026-12-01, for the user's review)
+# Mt. Mirroh: the trainers and the climb to the summit (v3, 2026-12-01: the user's dialogue; the Kimaris extension a draft)
 
 Built on the user's progression (bible 20, "Beat 8 as the user laid it out"). **The Sword Cult fights mainly with Ice
 Pokémon**, varied: the only Sneasel line on the whole climb is the Cardinal's ace. Levels rise with the climb; the cap
@@ -13,103 +13,107 @@ torturers if wanted); the Cardinal in your masked villain, recoloured (same mock
 **Lines:** drafts for you to refine. The dialogue rules; insults varied. Nameplates: only in the multi-speaker scenes
 (the Cardinal, Eden, Baradus, Kimaris, the Beads cultist); the acolytes' trainer lines have none.
 
-## 1. The cave mouth (`MtMirrohExterior`, before (13,10))
-**Acolyte, the lookout.** Snorunt Lv 21, Alolan Vulpix Lv 21. Stands in front of the cave mouth, facing down; the
-player can't get past him.
-- Before: "Halt, whelp. That cave belongs to the Sword now. Turn around and go back down the mountain."
-- Defeat: "Curse you!"
-- After (then he turns, runs into the cave and is gone): "This can't be happening. The others need to hear of this.
-  Stay where you are!"
+## The lines (the user's revision, 2026-12-01)
+Fixed with the user's agreement: "mineral", "team", "You", "pointless", "I'm no friend", "Sword of Ruin", "Hmm",
+"breath" for "oxygen". **Kept on purpose:** "provocate" (Baradus bullies with needless words; bible 12), "Shit".
+"/" marks a page break where a line is long.
 
-## 2. 1F: four trainers, a mix
-**Acolyte, in the hall past the rest stop.** Spheal Lv 22, Bergmite Lv 23.
-- Before: "So you're the one the lookout was shrieking about. Draw, woodcock."
-- Defeat: "No... no, no!"
-- After: "Shout all you like. Nobody hears a thing this deep in the ice."
+### 1. The lookout (the cave mouth; Snorunt 21, Alolan Vulpix 21)
+- **L1** "Halt, masked one. Mt. Mirroh belongs to the Sword now. If you've come up here knowing that, then you must be
+  ready to die!"
+- **L2** (defeat) "Curse you!"
+- **L3** (then he flees into the cave) "Shit, you're strong. This can't be happening. The others need to hear of this.
+  Don't come any closer!"
 
-**Acolyte, on the upper level by the great crystal.** Cubchoo Lv 22, Snover Lv 23.
-- Before: "The Harbinger wants this cave picked clean, and you're in my way, churl."
-- Defeat: "Blast it all."
-- After: "We've turned over every rock from here to the bridges. Whatever it is, it's well hidden." *(the Shard lies
-  under the rubble on this floor)*
+### 2. 1F
+- **A1** (acolyte, Spheal 22, Bergmite 23) "So you're the little bastard our lookout was shrieking about. If I put you
+  down right here, they'll make me a Cardinal!" / defeat "No... no, no! I don't want to die!" / after "Go ahead and
+  climb. All that awaits you is a slow, merciless death. Such is the way of the Sword of Ruin."
+- **A2** (acolyte, Cubchoo 22, Snover 23) "The Cardinal wants this cave picked clean... and you're in my way, churl!" /
+  defeat "Losing here like this... I might as well be dead." / after "We've turned over every rock from here to the
+  bridges. Whatever it is, it's well hidden. Not that it matters now..."
+- **S** (Scholar, Nosepass 22, Cryogonal 23) "Mind where you tread! Some of these crystals were growing before the
+  empire was founded. They're priceless!" / defeat "Oh, you made me drop my notes!" / after "Those hooded invaders keep
+  smashing the formations, hunting for something that sounds like a mineral. Barbaric beyond belief."
+- **V** (Adventurer, Rolycoly 22, Alolan Geodude 23) "I came up to see the ice falls and found the whole mountain
+  crawling with insane cultists. I'm in a foul mood, friend." / defeat "Fair enough. At least you aren't one of them." /
+  after "I'm heading down at first light. Whatever those devils are after, I want no part of it."
 
-**Scholar, in the crystal maze** (ordinary). Nosepass Lv 22, Cryogonal Lv 23.
-- Before: "Mind where you tread! Some of these crystals were growing before the empire was founded. A battle, then, if
-  you insist."
-- Defeat: "Oh, my notes!"
-- After: "Those hooded brutes keep smashing the formations, hunting for something. Not one of them could tell you what
-  a crystal is."
+### 3. The torture (double: Lonnie, Swinub 23, Vanillite 24; his partner, Snom 23, Alolan Sandshrew 24)
+- **T1** Acolyte 1 (Lonnie): "Talk, heretic. Where is Goma sending her best men?"
+- **T2** Beads cultist: "...Silversun... the palace... the Queen-Regent..."
+- **T3** Acolyte 2: "Hurry it up, Lonnie, we've company. It's that masked freak the lookout was raving on about."
+- **T4** Lonnie: "You picked a poor time to come calling, whelp. Two blades are better than one. Let's see you fight us
+  both at once!"
+- **T5** defeat: "Fall back!" / "The Cardinal needs to know... this one isn't normal!" (they run up to the Peak)
+- **B1** Beads cultist: "By the Fire, I thought I was going to die there. They took the girl I came up with... the new
+  recruit, Eden. / The Cardinal dragged her up to the summit by her hair as an offering, he said. I don't know what
+  for... he can't do anything without the shard, so why..."
+- **B2** again: "Go... I'll find my own way down. I'm no friend of yours, but I hate the Sword. Do what you must."
 
-**Adventurer, by the frozen river** (ordinary). Rolycoly Lv 22, Alolan Geodude Lv 23.
-- Before: "I came up to see the ice falls and found the whole mountain crawling with hooded thugs. I'm in a foul mood,
-  friend."
-- Defeat: "Fair enough."
-- After: "I'm heading down at first light. Whatever those robed folk are after, I want no part of it."
+### 4. The Peak climb
+- **P1** (Sealeo 25, Piloswine 25, Cetoddle 25) "Stubborn, aren't you? The Cardinal said you'd come. I said you'd never
+  make it this far." / defeat "How...?" / after "He has the girl at the peak. You'll be too late. We'll find the Shard
+  soon enough too!"
+- **P2** (Vanillish 25, Alolan Sandslash 25, Glalie 26) "The offering is nearly ready, cur. You'll not set foot on the
+  summit while I stand." / defeat "Forgive me, Cardinal..." / after "Go on, then. Your number is up."
 
-## 3. 8a: the torture (1F, the top band by the exit up to the Peak)
-Two acolytes stand over a Beads cultist kneeling on the ice. As the player comes near:
-- Acolyte 1: "Talk, bead-counter. Where is Goma sending her knives?"
-- Beads cultist: "...Silversun... the palace... the Queen-Regent..." *(the plot seed from bible 8a, overheard; yours to
-  keep or cut)*
-- Acolyte 2 (seeing the player): "We've company. The Rainhawk the lookout went on about."
-- Acolyte 1: "You picked a poor time to come calling, knave. Two blades are better than one."
+### 5. The summit: Cardinal Urbanus (Froslass 26, Cloyster 26, Abomasnow 27, Weavile 28)
+- **C1** "I had my suspicions when your appearance was reported to me, but I'm still surprised. Why is a decorated
+  warrior of your caliber out here all alone, interfering in our business? / Were you hired by someone? I have many
+  questions, but they'll have to wait."
+- **C2** "The ancient powers that reside in these ruins only resonate with a certain kind of mineral. One made up of the
+  compressed energies of countless Pokémon over millions of years. / I will stab the shard directly into this young
+  woman's skull upon the altar, and the doors of the past and future will open to us...."
+- **Eden** "Nomad... Alban, please help me. He's going to kill everyone on this mountain, he was ordered to-"
+- **C3** (he turns to Eden, on the ground not far from him) "Speak no more. You will die by the Sword and for the Sword,
+  neophyte of the Beads. You are mere provender for the one true Treasure. Accept your fate."
+- **C4** (he turns back to the player) "But first... I think I will make an example of you. After all... 'He' is
+  watching. I must demonstrate my prowess, or it will all be for naught. Now fall to ruin!"
+- **C4, defeat** "This... cannot be. What... what are you really? No, WHO are you?"
+- **C5** questioned: "F... fine, I'll let her go. Let's negotiate, Rainhawk, I can-"
 
-**The double battle.** Acolyte 1: Swinub Lv 23, Vanillite Lv 24. Acolyte 2: Snom Lv 23, Alolan Sandshrew Lv 24.
-Defeat lines: "Fall back!" / "The Cardinal will hear of this!" They run north up to the Peak.
+### 6. Baradus (sinister music; Baradus still hidden)
+- **R1** "Enough. A pity, Cardinal Urbanus. I have no need for a Sword who cannot best a feeble burn victim in
+  combat." *(user 2026-12-01: "feeble" twists the knife)*
+- **R2** Urbanus: "...My Lord... Harbinger Baradus! Forgive me! Th-Th-The Rainhawk, he was stronger than we thought, I
+  just needed a stronger team..."
+- **R3** "It truly is a pity. Crabominable, obliterate."
+- *(Baradus appears in a flash with his shiny Crabominable in the overworld; it lunges with a roar; blood, flesh, a
+  dying man's screams; a mangled pile where the Cardinal stood)*
+- **R4** (Baradus turns toward Osrid and Eden) "Hmm... Nomad Alban, the little toy soldier of Cadmus Umbra. I am
+  reminded of someone else when I look at you... how curious. The name will come to me eventually, after my men
+  harvest your corpse."
+- **Osrid** "You presume much. Is that why your feeble cult can't find what it's looking for, oh great Harbinger? I
+  crushed them all on my way up here."
+- **Baradus** "A pointless attempt to provocate. Let me say this much: you were never a factor in the success nor
+  failure of my operation, nor are you valuable enough alive to use at any point in the future for my agenda. / In
+  fact, the sum total of your bastard existence is so devoid of value that I could sell your organs and auction your
+  Pokémon off, and the end result would still not be worth more than the breath I have wasted in this exchange with
+  you today."
+- **Osrid** "Prattle all you want. I'm not afraid of you or your delusional plans, and I will stop you here."
+- **Baradus** "Good day and goodbye. I have already forgotten who you are. Crabominable, erase them now. Make their
+  bodies unrecognizable."
+- **The battle:** shiny male Crabominable Lv 50 (the locked set); the player loses; no money lost.
+- **R5** after: "A valiant, futile effort. Now accept oblivion."
 
-**The Beads cultist** (hurt, on his knees):
-"You're not one of them. Thank Chi-Yu. They took the girl I came up with, Eden. The Cardinal dragged her up to the
-summit as an offering, he said. I don't know what for."
-Spoken to again: "Go. I'll find my own way down."
-
-Then the Dreamstone fragment under the rubble (already there), and the exit up to the Peak.
-
-## 4. The Peak climb: two strong cultists (`MirrohPeak`)
-**Acolyte, at the foot of the switchbacks.** Sealeo Lv 25, Piloswine Lv 25, Cetoddle Lv 25.
-- Before: "Stubborn, aren't you? The Cardinal said you'd come. I said you'd never make it this far."
-- Defeat: "How...?"
-- After: "He has the girl at the ruins. You'll be too late."
-
-**Acolyte, at the last stair below the summit.** Vanillish Lv 25, Alolan Sandslash Lv 25, Glalie Lv 26.
-- Before: "The offering is nearly done, cur. You'll not set foot on the summit while I stand."
-- Defeat: "Forgive me, Cardinal..."
-- After: "Go on, then. See what he does to you."
-
-## 5. The summit: the Cardinal
-The Cardinal stands by the stone formation; Eden on the snow beside him, battered.
-- Cardinal: "The Rainhawk. My acolytes would not stop talking about you. You've climbed a long way to watch a thief
-  bleed."
-- Eden: "...Rainhawk? Get out of here, you fool..."
-- Cardinal: "Stand aside, or kneel beside her. It is all the same to the Sword."
-
-**The Cardinal.** Froslass Lv 26, Cloyster Lv 26, Abomasnow Lv 27, Weavile Lv 28 (his ace: Dark and Ice, the
-Chien-Pao echo).
-- Defeat: "This... cannot be."
-- After, questioned: "You'll get nothing from me, Rainhawk. Nothing!"
-
-## 6. Baradus (your lines in bold)
-- (a cold voice) Baradus: "Enough."
-- (a cold flash: Baradus beside the Cardinal) Cardinal: "Harbinger! Forgive me, the Rainhawk, I..."
-- (the shiny Crabominable is released into the overworld) Baradus: **"Crabominable, obliterate."**
-- (it pulverizes the Cardinal) Baradus turns, approaches the player, a pause: **"The Rainhawk. Unexpected, but I have
-  no use for you. You've already wasted more time than your miserable little life is worth. Crabominable, erase them
-  now. Make their bodies unrecognizable."**
-
-**The battle:** shiny male Crabominable, Lv 50, Iron Fist, Punching Glove, Ice Hammer / Close Combat / Earthquake /
-Ice Shard (bible's locked set). The player loses; no money lost; back to the scene.
-
-## 7. Kimaris and the void
-- Baradus: "You fought harder than I expected, Rainhawk. It changes nothing. All living things must face the
-  inevitable, sooner or later."
-- (the Crabominable raises its fist; a flash: Kimaris in front of the player, Marshadow at his side) Kimaris: "Not this
-  one, Baradus."
-- Baradus (unhinged): "Langerin! You crawl out of your crypts at the worst possible moment! I'll grind those bones of
-  yours to dust!"
-- (he lashes out; Marshadow punches the Crabominable into Baradus; both careen backwards)
-- (the Dreamstone Shard resonates with the stone formation) narration: "The Dreamstone Shard blazes with light! The
-  stones of the summit answer it!"
-- (a void swallows the summit) ... the player wakes in Ancient Mirroh by the south altar, Kimaris beside them.
+### 7. Kimaris, Marshadow and the void (user 2026-12-01: extended; **lines marked NEW are Claude's drafts**)
+- *(the Crabominable raises its fist over Osrid and Eden; a flash of shadow: Kimaris stands in front of them)*
+- **K1** Kimaris: "Hello, Harbinger Baradus. That look on your face tells me you weren't expecting this outcome."
+- **R6** Baradus (unhinged): "First these vermin, now you, wicked pawn of Giratina? You cannot stop me from my
+  objective, I will not be denied-"
+- *(the Crabominable lunges at Kimaris; Kimaris's shadow tears loose and Marshadow materializes beside him)*
+- **NEW K2** Kimaris: "Marshadow. Mach Punch."
+- *(Marshadow blurs across the snow; one blow; the Crabominable crashes down and doesn't rise)*
+- **NEW R7** Baradus (quiet, then the mood breaks): "...One blow. / You dare lay a hand on what is mine, Langerin?! I will
+  tear your house down crypt by crypt and scatter every bone in it to the wind!"
+- **NEW K3** Kimaris: "You're welcome to try. Every Langerin who ever lived is waiting down there to meet you."
+- **N1** narration: "The Dreamstone Shard blazes with light! The stones of the summit answer it!"
+- **R8** Baradus (looking at Osrid): "That light... it can't be. You had it all along...?!"
+- *(the peak shakes heavily; a portal opens and fills the whole screen)*
+- **K4** Kimaris: "Rainhawk! Grab the girl and take my hand, NOW!"
+- *(the flash envelops everyone; Osrid, Eden and Kimaris wake in Ancient Mirroh by the south altar)*
 
 ## Open
-- Names for the Cardinal and the Beads cultist, if they get any.
+- The Cardinal is **Urbanus**; the Beads cultist stays unnamed; one torturer is **Lonnie** (the user's lines).
 - Exact spots: a mock on each map after the roster is set.

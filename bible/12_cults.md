@@ -325,6 +325,9 @@ Per Section 11 — Ace-Bonding Overworld Interactions, Goma qualifies for the pr
 
 **The primary antagonist of the project. Theological, irredeemable, deeply personal.**
 
+**How he rules: a brilliant, petty serial liar `[LOCKED user 2026-12-01]`.** Baradus **often lies to his own acolytes and Cardinals to pit them against each other**, to see who will follow the most insane orders however crazy and "out there" they are. He **controls information tightly and never exposes his true designs**, even to the devoted. He is "loyal" only to himself and to **Chien-Pao's hatred, which has spread through his soul like a cancer.** Brilliant, but **petty, impetuous, a serial liar** who says whatever it takes to make people do what he wants or fear him, and **when that fails, uses force.** The worst of all worlds: **a manipulator and serial liar who is also a brutish, tyrannical megalomaniac with big mood swings, murdering friends and foes alike with impunity** when it suits his designs. (Mt. Mirroh: Cardinal Urbanus drags Eden up as an "offering" for a plan that needs the Shard the cult doesn't have; Baradus has him pulverized for losing.)
+**His speech: superfluous language as a weapon `[LOCKED user 2026-12-01]`.** He uses needlessly elevated words ("a pointless attempt to provocate") **to intellectually bully and mock**: ego, and also a deliberate rhetorical technique, his modus operandi to **anger and demoralize foes so they turn emotional and less critical.** Keep his odd word choices; don't "correct" them.
+
 **Origin: the Yo'aki tribe of Tellius.**
 - Born into the **Yo'aki tribe** in the region of **Tellius** (cross-fandom reference to the *Pokemon Empire* fan project — see Section 12)
 - A warrior culture, distinct from Cormoria's in important ways (specifics `[OPEN]`)
