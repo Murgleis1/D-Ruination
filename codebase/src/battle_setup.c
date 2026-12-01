@@ -421,6 +421,9 @@ void BattleSetup_StartLegendaryBattle(void)
     case SPECIES_MEW:
         CreateBattleStartTask(B_TRANSITION_GRID_SQUARES, MUS_VS_MEW);
         break;
+    case SPECIES_DELIBIRD_EMERGENT:     // Dreamstone Ruination: Deliklaws's lunge; blood splatters and
+        CreateBattleStartTask(B_TRANSITION_DR_BLOOD, MUS_DR_DELIKLAWS);  // Ghost Grey's 341 (user 2026-11-30)
+        break;
     }
 
     IncrementGameStat(GAME_STAT_TOTAL_BATTLES);

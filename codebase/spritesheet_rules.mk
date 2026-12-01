@@ -4353,6 +4353,10 @@ $(POKEMONGFXDIR)/rufflet/emergent/overworld.4bpp: %.4bpp: %.png
 $(POKEMONGFXDIR)/braviary/emergent/overworld.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 4 -mheight 4
 
+# 32x32 frames: 4x4-tile metatiles (Deliklaws's follower, tools/art/deliklaws/build_sprites.py)
+$(POKEMONGFXDIR)/delibird/emergent/overworld.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+
 $(POKEMONGFXDIR)/qwilfish/hisui/overworld.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 12 -mheight 12
 

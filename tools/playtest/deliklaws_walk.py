@@ -89,6 +89,8 @@ if MODE == 'ko':
     w = wave.open(A + 'battle_music.wav', 'wb'); w.setnchannels(2); w.setsampwidth(2)
     w.setframerate(int(g.em.get_audio_rate())); w.writeframes(a.tobytes()); w.close()
 shot('the battle')
+song = struct.unpack('<I', ram(MAPSYM['gMPlayInfo_BGM'], 4))[0]
+check('the battle music: MUS_DR_DELIKLAWS (Ghost Grey 341)', song == MAPSYM.get('mus_dr_deliklaws'), (hex(song), hex(MAPSYM.get('mus_dr_deliklaws', 0))))
 base = G_BMONS + BMON_SIZE
 foe = SPNAME.get(struct.unpack('<H', ram(base, 2))[0]); lv = ram(base + BMON_LEVEL, 1)[0]
 check('Deliklaws, Lv 25', (foe, lv) == ('DELIBIRD_EMERGENT', 25), (foe, lv))
@@ -114,15 +116,21 @@ else:   # catch: a Master Ball put in the Balls pocket's first slot
     SB1_BALLS = 1656
     key = struct.unpack('<I', ram(sb(2) + SB2_ENCKEY, 4))[0] & 0xFFFF
     poke(sb(1) + SB1_BALLS, struct.pack('<HH', const('ITEM_MASTER_BALL'), 1 ^ key))
-    g.run(4, 'A'); g.run(200)
+    print('balls slot', struct.unpack('<HH', ram(sb(1) + SB1_BALLS, 4)), 'key', key)
+    for _ in range(40):                                              # through the opening lines to the menu
+        g.run(40)
+        if boxopen(g.frame()) and ram(MAPSYM['gBattleCommunication'] if 'gBattleCommunication' in MAPSYM else 0, 0) == b'': pass
+    for _ in range(4): g.run(4, 'B'); g.run(40)
     for k in range(40):
         if cb2() == CB2_OVERWORLD: break
         if k == 0:
-            g.run(4, 'RIGHT'); g.run(14); g.run(4, 'A'); g.run(120)
+            g.run(4, 'RIGHT'); g.run(14); g.run(4, 'A'); g.run(160); shot('the bag')
             for _ in range(8):
-                if ram(MAPSYM['gBagPosition'] + 5, 1)[0] == 3: break
-                g.run(4, 'RIGHT'); g.run(30)
-            g.run(4, 'A'); g.run(30); g.run(4, 'A'); g.run(700); shot('the Master Ball')
+                pk = ram(MAPSYM['gBagPosition'] + 5, 1)[0]; print('pocket', pk)
+                if pk == 3: break
+                g.run(4, 'RIGHT'); g.run(40)
+            shot('the Balls pocket')
+            g.run(4, 'A'); g.run(40); shot('the ball chosen'); g.run(4, 'A'); g.run(700); shot('the Master Ball')
         if k % 6 == 5: g.run(4, 'START'); g.run(20); g.run(4, 'A'); g.run(40)
         else: g.run(4, 'B'); g.run(60)
 for _ in range(100):

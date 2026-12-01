@@ -123,6 +123,7 @@ static void Task_Blackhole(u8);
 static void Task_BlackholePulsate(u8);
 static void Task_RectangularSpiral(u8);
 static void Task_FrontierLogoWiggle(u8);
+static void Task_DrBlood(u8);
 static void Task_FrontierLogoWave(u8);
 static void Task_FrontierSquares(u8);
 static void Task_FrontierSquaresScroll(u8);
@@ -380,6 +381,7 @@ static const TaskFunc sTasks_Main[B_TRANSITION_COUNT] =
     [B_TRANSITION_FRONTIER_CIRCLES_CROSS_IN_SEQ] = Task_FrontierCirclesCrossInSeq,
     [B_TRANSITION_FRONTIER_CIRCLES_ASYMMETRIC_SPIRAL_IN_SEQ] = Task_FrontierCirclesAsymmetricSpiralInSeq,
     [B_TRANSITION_FRONTIER_CIRCLES_SYMMETRIC_SPIRAL_IN_SEQ] = Task_FrontierCirclesSymmetricSpiralInSeq,
+    [B_TRANSITION_DR_BLOOD] = Task_DrBlood,
 };
 
 static const TransitionStateFunc sTaskHandlers[] =
@@ -4698,3 +4700,126 @@ static bool8 FrontierSquaresScroll_End(struct Task *task)
 #undef tScrollYDir
 #undef tScrollUpdateFlag
 #undef tSquareNum
+
+//---------------------------------------------------------------------------------------------------
+// B_TRANSITION_DR_BLOOD (Dreamstone Ruination; user 2026-11-30: "blood splatters or something more
+// horrific"). Deliklaws's lunge: four stages of blood splatters slap onto the screen a few frames
+// apart, each with a wet hit, the blood runs down, and the screen fades to black.
+// Art: tools/art/deliklaws/blood_transition.py (the tiles on BG0 in palette 15; the stage of each tile).
+//---------------------------------------------------------------------------------------------------
+
+static const u16 sDrBlood_Palette[] = INCBIN_U16("graphics/battle_transitions/dr_blood.gbapal");
+static const u32 sDrBlood_Tileset[] = INCBIN_U32("graphics/battle_transitions/dr_blood.4bpp.lz");
+static const u16 sDrBlood_Tilemap[] = INCBIN_U16("graphics/battle_transitions/dr_blood.bin");
+static const u8 sDrBlood_Stage[] = INCBIN_U8("graphics/battle_transitions/dr_blood_stage.bin");
+static const u8 sDrBlood_Delays[] = {0, 2, 7, 6, 5};      // frames before each stage lands
+static EWRAM_DATA s16 sDrBloodVOffset = 0;
+
+#define tStage data[1]
+#define tTimer data[2]
+
+static void VBlankCB_DrBlood(void)
+{
+    VBlankCB_BattleTransition();
+    REG_WININ = WININ_WIN0_ALL;
+    REG_WINOUT = WINOUT_WIN01_ALL;
+    REG_BLDCNT = 0;
+    REG_BG0HOFS = 0;
+    REG_BG0VOFS = sDrBloodVOffset;
+}
+
+static bool8 DrBlood_Init(struct Task *task)
+{
+    u16 *tilemap, *tileset;
+
+    InitTransitionData();
+    ScanlineEffect_Clear();
+    GetBg0TilesDst(&tilemap, &tileset);
+    CpuFill16(0, tilemap, BG_SCREEN_SIZE);
+    LZ77UnCompVram(sDrBlood_Tileset, tileset);
+    LoadPalette(sDrBlood_Palette, BG_PLTT_ID(15), PLTT_SIZE_4BPP);
+    sDrBloodVOffset = 0;
+    SetVBlankCallback(VBlankCB_DrBlood);
+    task->tStage = 0;
+    task->tTimer = sDrBlood_Delays[1];
+    task->tState++;
+    return FALSE;
+}
+
+static bool8 DrBlood_Splatter(struct Task *task)
+{
+    u16 *tilemap, *tileset;
+    u32 i;
+
+    if (--task->tTimer > 0)
+        return FALSE;
+    task->tStage++;
+    GetBg0TilesDst(&tilemap, &tileset);
+    for (i = 0; i < 32 * 20; i++)
+    {
+        if (sDrBlood_Stage[i] == task->tStage)
+            tilemap[i] = sDrBlood_Tilemap[i];
+    }
+    PlaySE(task->tStage == 1 ? SE_M_BITE : SE_M_DOUBLE_SLAP);
+    if (task->tStage == 4)
+    {
+        task->tTimer = 26;
+        task->tState++;
+    }
+    else
+    {
+        task->tTimer = sDrBlood_Delays[task->tStage + 1];
+    }
+    return FALSE;
+}
+
+static bool8 DrBlood_Run(struct Task *task)
+{
+    // the blood runs: the splatters slide down a pixel every other frame, while the screen darkens
+    if (task->tTimer == 26)
+        BeginNormalPaletteFade(PALETTES_ALL & ~(1 << 15), 3, 0, 16, RGB_BLACK);
+    if (task->tTimer & 1)
+        sDrBloodVOffset--;
+    if (--task->tTimer == 0)
+        task->tState++;
+    return FALSE;
+}
+
+static bool8 DrBlood_FadeOut(struct Task *task)
+{
+    if (!gPaletteFade.active)
+    {
+        BeginNormalPaletteFade(PALETTES_ALL, 2, 0, 16, RGB_BLACK);
+        task->tState++;
+    }
+    return FALSE;
+}
+
+static bool8 DrBlood_End(struct Task *task)
+{
+    if (!gPaletteFade.active)
+    {
+        DmaStop(0);
+        FadeScreenBlack();
+        sDrBloodVOffset = 0;
+        DestroyTask(FindTaskIdByFunc(task->func));
+    }
+    return FALSE;
+}
+
+static const TransitionStateFunc sDrBlood_Funcs[] =
+{
+    DrBlood_Init,
+    DrBlood_Splatter,
+    DrBlood_Run,
+    DrBlood_FadeOut,
+    DrBlood_End,
+};
+
+static void Task_DrBlood(u8 taskId)
+{
+    while (sDrBlood_Funcs[gTasks[taskId].tState](&gTasks[taskId]));
+}
+
+#undef tStage
+#undef tTimer
