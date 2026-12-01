@@ -12,9 +12,7 @@ script TemplarCathedral_EventScript_SanctumGrille {
 script DR_Nave_Priest {
     lock
     faceplayer
-    speakername("Templar")
     msgbox(format("Peace be with you, child. These walls were raised in Arceus's own colours. Sit as long as you like. The Archbishop leads vespers when his duties allow."))
-    speakername(NULL)
     release
     end
 }
@@ -31,9 +29,7 @@ script DR_Nave_Pilgrim {
 script DR_Nave_Cleric {
     lock
     faceplayer
-    speakername("Templar")
     msgbox(format("The offices lie off the cloister walks either side. The registry is noisy, I warn you. The Braviaries shriek something terrible at feeding time."))
-    speakername(NULL)
     release
     end
 }

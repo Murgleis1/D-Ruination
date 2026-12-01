@@ -8,9 +8,7 @@ mapscripts TemplarCitadelBarracks_MapScripts {}
 script DR_Barracks_OffDuty {
     lock
     faceplayer
-    speakername("Templar")
     msgbox(format("Third watch tonight on the Route 15 line. Nobody tells us what happened down there. Our orders are to turn back everyone, merchants included."))
-    speakername(NULL)
     release
     end
 }
@@ -18,9 +16,7 @@ script DR_Barracks_OffDuty {
 // 7. Sleeping Templar, in a bunk
 script DR_Barracks_Sleeper {
     lock
-    speakername("Templar")
     msgbox(format("Mmph... five more minutes, Sister... the bell hasn't rung yet..."))
-    speakername(NULL)
     release
     end
 }

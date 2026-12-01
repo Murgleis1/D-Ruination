@@ -6,9 +6,7 @@ mapscripts TemplarCathedralBishopsHall_MapScripts {}
 script DR_Bishops_Elder {
     lock
     faceplayer
-    speakername("Templar")
     msgbox(format("The Archbishop carries the whole order on his shoulders these days. We counsel him as best we can. Arceus grant him clear sight."))
-    speakername(NULL)
     release
     end
 }
@@ -17,9 +15,7 @@ script DR_Bishops_Elder {
 script DR_Bishops_Smiling {
     lock
     faceplayer
-    speakername("Templar")
     msgbox(format("Come up from Mirroh, have you? You'll be wanting the mountain next, I expect. Vizier Silas Moray sends the order a gift every season. Such a generous friend to us."))
-    speakername(NULL)
     release
     end
 }

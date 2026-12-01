@@ -21,7 +21,6 @@ script TemplarCitadel_EventScript_ToRoute13_20 {
 
 // The line of Templar guards across the cleft east to Route 15 (user 2026-11-22). Route 15's chapter opens it.
 script TemplarCitadel_EventScript_Route15Guard {
-    speakername("Templar")
     msgbox(format("There's been an incident on Route 15. We're observing the situation.\pUntil something changes, nobody is allowed in or out that way."), MSGBOX_NPC)
     end
 }
@@ -76,9 +75,7 @@ script DR_Citadel_Eiscue {
 
 // DR_CITADEL_PEOPLE begin (tools/art/templar_hq/people/build_people.py; do not edit here)
 script DR_Citadel_Spar {
-    speakername("Brenna")
     msgbox(format("A new face in the yard! This great lubber and I have been trading blows since matins. Stand there and we'll take you on together."))
-    speakername(NULL)
     closemessage
     trainerbattle_two_trainers(TRAINER_DR_CITADEL_TEMPLAR_BRENNA, format("Well fought, stranger."), TRAINER_DR_CITADEL_TEMPLAR_ALDOUS, format("My shield arm has gone numb."))
 }
@@ -89,9 +86,7 @@ script DR_Citadel_Brenna {
     if (!defeated(TRAINER_DR_CITADEL_TEMPLAR_BRENNA)) {
         call(DR_Citadel_Spar)
     }
-    speakername("Brenna")
     msgbox(format("Every Templar trains for the field, the priests too. Loulan bested the pair of us last winter with only that Eiscue of hers. Go and tell her we said so."))
-    speakername(NULL)
     release
     end
 }
@@ -102,9 +97,7 @@ script DR_Citadel_Aldous {
     if (!defeated(TRAINER_DR_CITADEL_TEMPLAR_BRENNA)) {
         call(DR_Citadel_Spar)
     }
-    speakername("Aldous")
     msgbox(format("Sister Brenna will have me running the wall at dawn for that. Twice round, in the snow. Arceus give me strength."))
-    speakername(NULL)
     release
     end
 }
@@ -113,9 +106,7 @@ script DR_Citadel_Aldous {
 script DR_Citadel_ArchGuardW {
     lock
     faceplayer
-    speakername("Templar")
     msgbox(format("Welcome to the Citadel of the Arceus Templar. The church stands at the top of the stair, and the Tavern keeps a warm hearth for travellers. Mind the Braviaries on the east pad. They land wherever they please."))
-    speakername(NULL)
     release
     end
 }
@@ -124,9 +115,7 @@ script DR_Citadel_ArchGuardW {
 script DR_Citadel_ArchGuardE {
     lock
     faceplayer
-    speakername("Templar")
     msgbox(format("Hold there, knave, and let me look at you. Hm. No black robe, no dagger up the sleeve. Pass, then, and Arceus keep you."))
-    speakername(NULL)
     release
     end
 }
@@ -135,9 +124,7 @@ script DR_Citadel_ArchGuardE {
 script DR_Citadel_Handler {
     lock
     faceplayer
-    speakername("Templar")
     msgbox(format("Easy, girl. This one flew letters to the chapterhouse in Silversun and back in three days. The Archbishop keeps a dozen of them for messages the roads are too slow to carry."))
-    speakername(NULL)
     release
     end
 }

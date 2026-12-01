@@ -6,9 +6,7 @@ mapscripts TemplarCathedralStudy_MapScripts {}
 script DR_Study_Clerk {
     lock
     faceplayer
-    speakername("Templar")
     msgbox(format("His Grace has gone up to pray and asked that no one disturb him. I can take a message. The pile on his desk is already taller than I am."))
-    speakername(NULL)
     release
     end
 }

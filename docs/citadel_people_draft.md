@@ -14,8 +14,7 @@ closed by the guard line; Ambrose is not yet in the cathedral.
 
 **Dialogue rules:** a medieval manner; clever medieval insults, mixed up, from rough or teasing speakers (user 2026-11-30); a hint or a piece of the world in every line; no "if X, then Y" shapes, no
 setup-and-payoff, no paired opposites, no balance turns, no cause and result in one line, no maxims or quotable
-closers; no em dashes; three or four sentences at most. Templars carry the "Templar" nameplate (as Loulan and the Route
-15 guards do); ordinary visitors have none.
+closers; no em dashes; three or four sentences at most. No nameplates (user 2026-12-01: only named characters of some importance get one).
 
 **What the lines seed:** the Route 15 incident; the Marauders below the pass; the Sword Cult on the mountain; Silas Moray's
 reach into the order (bible 07: some bishops are secretly cult-aligned); the Braviary post (the chapter's ending, where

@@ -20,12 +20,8 @@ DR_Kitchen_Scullion::
 # 17 "data/maps/TemplarCathedralKitchen/scripts.pory"
 	faceplayer
 # 18 "data/maps/TemplarCathedralKitchen/scripts.pory"
-	speakername DR_Kitchen_Scullion_Text_0
+	msgbox DR_Kitchen_Scullion_Text_0
 # 19 "data/maps/TemplarCathedralKitchen/scripts.pory"
-	msgbox DR_Kitchen_Scullion_Text_1
-# 20 "data/maps/TemplarCathedralKitchen/scripts.pory"
-	speakername NULL
-# 21 "data/maps/TemplarCathedralKitchen/scripts.pory"
 	release
 	end
 
@@ -39,10 +35,6 @@ DR_Kitchen_Cook_Text_0:
 
 DR_Kitchen_Scullion_Text_0:
 # 18 "data/maps/TemplarCathedralKitchen/scripts.pory"
-	.string "Templar$"
-
-DR_Kitchen_Scullion_Text_1:
-# 19 "data/maps/TemplarCathedralKitchen/scripts.pory"
 	.string "Cook called me a ninnyhammer and gave\n"
 	.string "me the onions again. Third day running.\l"
 	.string "My eyes haven't stopped watering since\l"

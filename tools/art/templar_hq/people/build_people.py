@@ -19,9 +19,7 @@ PEOPLE = {
         [obj('OBJ_EVENT_GFX_TEMPLAR', 4, 19, 'MOVEMENT_TYPE_FACE_RIGHT', 'DR_Citadel_Brenna'),
          obj('OBJ_EVENT_GFX_TEMPLAR_MALE', 6, 19, 'MOVEMENT_TYPE_FACE_LEFT', 'DR_Citadel_Aldous')],
         '''script DR_Citadel_Spar {
-    speakername("Brenna")
     msgbox(format("A new face in the yard! This great lubber and I have been trading blows since matins. Stand there and we'll take you on together."))
-    speakername(NULL)
     closemessage
     trainerbattle_two_trainers(TRAINER_DR_CITADEL_TEMPLAR_BRENNA, format("Well fought, stranger."), TRAINER_DR_CITADEL_TEMPLAR_ALDOUS, format("My shield arm has gone numb."))
 }
@@ -32,9 +30,7 @@ script DR_Citadel_Brenna {
     if (!defeated(TRAINER_DR_CITADEL_TEMPLAR_BRENNA)) {
         call(DR_Citadel_Spar)
     }
-    speakername("Brenna")
     msgbox(format("Every Templar trains for the field, the priests too. Loulan bested the pair of us last winter with only that Eiscue of hers. Go and tell her we said so."))
-    speakername(NULL)
     release
     end
 }
@@ -45,9 +41,7 @@ script DR_Citadel_Aldous {
     if (!defeated(TRAINER_DR_CITADEL_TEMPLAR_BRENNA)) {
         call(DR_Citadel_Spar)
     }
-    speakername("Aldous")
     msgbox(format("Sister Brenna will have me running the wall at dawn for that. Twice round, in the snow. Arceus give me strength."))
-    speakername(NULL)
     release
     end
 }
@@ -69,39 +63,38 @@ script DR_Citadel_Aldous {
 
 # ---------------------------------------------------------------------------------------------------------------------
 # the remaining 20 (user 2026-12-01: the layout, placements.py; every Templar a warrior or a priest). Lines are the
-# reviewed roster (docs/citadel_people_draft.md v2). Templars carry the "Templar" nameplate (the Citadel's and
-# Pelluca's established use); the pilgrims and the cook have none. n -> (script, nameplate, faces the player, text)
+# reviewed roster (docs/citadel_people_draft.md v2). No nameplates (user 2026-12-01: only named characters of some
+# importance get one). n -> (script, nameplate, faces the player, text)
 import importlib.util as _ilu
 _spec = _ilu.spec_from_file_location('citadel_placements', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'placements.py'))
 _pl = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_pl)
 FACING = {'D': 'MOVEMENT_TYPE_FACE_DOWN', 'U': 'MOVEMENT_TYPE_FACE_UP', 'L': 'MOVEMENT_TYPE_FACE_LEFT', 'R': 'MOVEMENT_TYPE_FACE_RIGHT'}
 LINES = {
-    1: ('DR_Citadel_ArchGuardW', 'Templar', True, "Welcome to the Citadel of the Arceus Templar. The church stands at the top of the stair, and the Tavern keeps a warm hearth for travellers. Mind the Braviaries on the east pad. They land wherever they please."),
-    2: ('DR_Citadel_ArchGuardE', 'Templar', True, "Hold there, knave, and let me look at you. Hm. No black robe, no dagger up the sleeve. Pass, then, and Arceus keep you."),
-    4: ('DR_Citadel_Handler', 'Templar', True, "Easy, girl. This one flew letters to the chapterhouse in Silversun and back in three days. The Archbishop keeps a dozen of them for messages the roads are too slow to carry."),
+    1: ('DR_Citadel_ArchGuardW', None, True, "Welcome to the Citadel of the Arceus Templar. The church stands at the top of the stair, and the Tavern keeps a warm hearth for travellers. Mind the Braviaries on the east pad. They land wherever they please."),
+    2: ('DR_Citadel_ArchGuardE', None, True, "Hold there, knave, and let me look at you. Hm. No black robe, no dagger up the sleeve. Pass, then, and Arceus keep you."),
+    4: ('DR_Citadel_Handler', None, True, "Easy, girl. This one flew letters to the chapterhouse in Silversun and back in three days. The Archbishop keeps a dozen of them for messages the roads are too slow to carry."),
     5: ('DR_Citadel_Pilgrim', None, True, "I walked up from Mirroh to pray at the four statues. My knees will tell me about it for a week. They say the Archbishop himself blesses this water each spring."),
-    6: ('DR_Barracks_OffDuty', 'Templar', True, "Third watch tonight on the Route 15 line. Nobody tells us what happened down there. Our orders are to turn back everyone, merchants included."),
-    7: ('DR_Barracks_Sleeper', 'Templar', False, "Mmph... five more minutes, Sister... the bell hasn't rung yet..."),
-    8: ('DR_Armoury_Armourer', 'Templar', True, "Arms come to this room from every corner of the empire. That halberd was forged in the capital, in Silversun itself, and those axes came all the way from Mt. Ceram. Keep your fingers off them, you varlet. That rack still wants oiling."),
-    9: ('DR_WatchHouse_Captain', 'Templar', True, "The watch writes down every soul who comes through the arch. Your name is in the book now too, traveller. Word is there are Marauders camped below the pass, the thieving curs. The road gets a second patrol after dark."),
-    10: ('DR_Nave_Priest', 'Templar', True, "Peace be with you, child. These walls were raised in Arceus's own colours. Sit as long as you like. The Archbishop leads vespers when his duties allow."),
+    6: ('DR_Barracks_OffDuty', None, True, "Third watch tonight on the Route 15 line. Nobody tells us what happened down there. Our orders are to turn back everyone, merchants included."),
+    7: ('DR_Barracks_Sleeper', None, False, "Mmph... five more minutes, Sister... the bell hasn't rung yet..."),
+    8: ('DR_Armoury_Armourer', None, True, "Arms come to this room from every corner of the empire. That halberd was forged in the capital, in Silversun itself, and those axes came all the way from Mt. Ceram. Keep your fingers off them, you varlet. That rack still wants oiling."),
+    9: ('DR_WatchHouse_Captain', None, True, "The watch writes down every soul who comes through the arch. Your name is in the book now too, traveller. Word is there are Marauders camped below the pass, the thieving curs. The road gets a second patrol after dark."),
+    10: ('DR_Nave_Priest', None, True, "Peace be with you, child. These walls were raised in Arceus's own colours. Sit as long as you like. The Archbishop leads vespers when his duties allow."),
     11: ('DR_Nave_Pilgrim', None, False, "Shh. I'm counting the panes in the rose window. I've lost my place twice now."),
-    12: ('DR_Nave_Cleric', 'Templar', True, "The offices lie off the cloister walks either side. The registry is noisy, I warn you. The Braviaries shriek something terrible at feeding time."),
-    13: ('DR_Study_Clerk', 'Templar', True, "His Grace has gone up to pray and asked that no one disturb him. I can take a message. The pile on his desk is already taller than I am."),
-    14: ('DR_Bishops_Elder', 'Templar', True, "The Archbishop carries the whole order on his shoulders these days. We counsel him as best we can. Arceus grant him clear sight."),
-    15: ('DR_Bishops_Smiling', 'Templar', True, "Come up from Mirroh, have you? You'll be wanting the mountain next, I expect. Vizier Silas Moray sends the order a gift every season. Such a generous friend to us."),
-    16: ('DR_Dorm_Novice', 'Templar', True, "I took my vows only last month. Sister Loulan says the first winter is the hardest. My feet haven't been warm since I arrived."),
-    '17b': ('DR_Registry_Breeder', 'Templar', True, "The Hisuian line nests in that far corner. Fiercer birds, and harder to raise. Vizier Moray chose an odd-coloured chick from one of their clutches years ago, back when he still came up here himself. I hatched that egg with my own hands."),
+    12: ('DR_Nave_Cleric', None, True, "The offices lie off the cloister walks either side. The registry is noisy, I warn you. The Braviaries shriek something terrible at feeding time."),
+    13: ('DR_Study_Clerk', None, True, "His Grace has gone up to pray and asked that no one disturb him. I can take a message. The pile on his desk is already taller than I am."),
+    14: ('DR_Bishops_Elder', None, True, "The Archbishop carries the whole order on his shoulders these days. We counsel him as best we can. Arceus grant him clear sight."),
+    15: ('DR_Bishops_Smiling', None, True, "Come up from Mirroh, have you? You'll be wanting the mountain next, I expect. Vizier Silas Moray sends the order a gift every season. Such a generous friend to us."),
+    16: ('DR_Dorm_Novice', None, True, "I took my vows only last month. Sister Loulan says the first winter is the hardest. My feet haven't been warm since I arrived."),
+    '17b': ('DR_Registry_Breeder', None, True, "The Hisuian line nests in that far corner. Fiercer birds, and harder to raise. Vizier Moray chose an odd-coloured chick from one of their clutches years ago, back when he still came up here himself. I hatched that egg with my own hands."),
     18: ('DR_Kitchen_Cook', None, True, "Out of my kitchen, you scrub, unless you've come to peel turnips. Forty Templars to feed by vespers, and the bread's still rising."),
-    19: ('DR_Kitchen_Scullion', 'Templar', True, "Cook called me a ninnyhammer and gave me the onions again. Third day running. My eyes haven't stopped watering since matins."),
-    20: ('DR_Storehouse_Quartermaster', 'Templar', True, "Grain, salt fish, lamp oil, candles. I count every sack each morning. Some jackanapes has been at the honey jars again. The winter stores must last until the passes thaw."),
+    19: ('DR_Kitchen_Scullion', None, True, "Cook called me a ninnyhammer and gave me the onions again. Third day running. My eyes haven't stopped watering since matins."),
+    20: ('DR_Storehouse_Quartermaster', None, True, "Grain, salt fish, lamp oil, candles. I count every sack each morning. Some jackanapes has been at the honey jars again. The winter stores must last until the passes thaw."),
 }
 SPECIAL = {
     # the registry keeper: her awe at Loulan's Emergent chick the first time it (or its Braviary) is in the party
     17: ('DR_Registry_Keeper', """script DR_Registry_Keeper {
     lock
     faceplayer
-    speakername("Templar")
     if (!flag(FLAG_DR_REGISTRY_RUFFLET_SEEN)) {
         checkspecies(SPECIES_RUFFLET_EMERGENT)
         if (var(VAR_RESULT) == FALSE) {
@@ -110,13 +103,11 @@ SPECIAL = {
         if (var(VAR_RESULT) == TRUE) {
             setflag(FLAG_DR_REGISTRY_RUFFLET_SEEN)
             msgbox(format("Arceus preserve us, Loulan's Emergent chick! Look at the spread of those wings already, and it barely out of the shell. I've raised Braviaries thirty years, the Hisuian line too, and never one with bones like that. Fully grown, I'd wager it outflies every bird in my ledger."))
-            speakername(NULL)
             release
             end
         }
     }
     msgbox(format("Every Braviary of the order hatches in this room and goes into my ledger. Mind your fingers near the nests. The chicks think everything is a worm."))
-    speakername(NULL)
     release
     end
 }

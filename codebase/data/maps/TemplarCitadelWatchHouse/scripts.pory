@@ -8,9 +8,7 @@ mapscripts TemplarCitadelWatchHouse_MapScripts {}
 script DR_WatchHouse_Captain {
     lock
     faceplayer
-    speakername("Templar")
     msgbox(format("The watch writes down every soul who comes through the arch. Your name is in the book now too, traveller. Word is there are Marauders camped below the pass, the thieving curs. The road gets a second patrol after dark."))
-    speakername(NULL)
     release
     end
 }

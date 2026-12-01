@@ -15,9 +15,7 @@ script DR_Kitchen_Cook {
 script DR_Kitchen_Scullion {
     lock
     faceplayer
-    speakername("Templar")
     msgbox(format("Cook called me a ninnyhammer and gave me the onions again. Third day running. My eyes haven't stopped watering since matins."))
-    speakername(NULL)
     release
     end
 }

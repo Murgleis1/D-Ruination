@@ -56,59 +56,49 @@ DR_Registry_Keeper::
 # 37 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	faceplayer
 # 38 "data/maps/TemplarCathedralRegistry/scripts.pory"
-	speakername DR_Registry_Keeper_Text_0
-# 39 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	goto_if_unset FLAG_DR_REGISTRY_RUFFLET_SEEN, DR_Registry_Keeper_2
 DR_Registry_Keeper_1:
-# 52 "data/maps/TemplarCathedralRegistry/scripts.pory"
-	msgbox DR_Registry_Keeper_Text_2
-# 53 "data/maps/TemplarCathedralRegistry/scripts.pory"
-	speakername NULL
-# 54 "data/maps/TemplarCathedralRegistry/scripts.pory"
+# 50 "data/maps/TemplarCathedralRegistry/scripts.pory"
+	msgbox DR_Registry_Keeper_Text_1
+# 51 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	release
 	end
 
 DR_Registry_Keeper_2:
-# 40 "data/maps/TemplarCathedralRegistry/scripts.pory"
+# 39 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	checkspecies SPECIES_RUFFLET_EMERGENT
-# 41 "data/maps/TemplarCathedralRegistry/scripts.pory"
+# 40 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq DR_Registry_Keeper_5
 DR_Registry_Keeper_4:
-# 44 "data/maps/TemplarCathedralRegistry/scripts.pory"
+# 43 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq DR_Registry_Keeper_7
 	goto DR_Registry_Keeper_1
 
 DR_Registry_Keeper_5:
-# 42 "data/maps/TemplarCathedralRegistry/scripts.pory"
+# 41 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	checkspecies SPECIES_BRAVIARY_EMERGENT
 	goto DR_Registry_Keeper_4
 
 DR_Registry_Keeper_7:
-# 45 "data/maps/TemplarCathedralRegistry/scripts.pory"
+# 44 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	setflag FLAG_DR_REGISTRY_RUFFLET_SEEN
+# 45 "data/maps/TemplarCathedralRegistry/scripts.pory"
+	msgbox DR_Registry_Keeper_Text_0
 # 46 "data/maps/TemplarCathedralRegistry/scripts.pory"
-	msgbox DR_Registry_Keeper_Text_1
-# 47 "data/maps/TemplarCathedralRegistry/scripts.pory"
-	speakername NULL
-# 48 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	release
 	end
 
 
 DR_Registry_Breeder::
-# 60 "data/maps/TemplarCathedralRegistry/scripts.pory"
+# 57 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	lock
-# 61 "data/maps/TemplarCathedralRegistry/scripts.pory"
+# 58 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	faceplayer
-# 62 "data/maps/TemplarCathedralRegistry/scripts.pory"
-	speakername DR_Registry_Keeper_Text_0
-# 63 "data/maps/TemplarCathedralRegistry/scripts.pory"
+# 59 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	msgbox DR_Registry_Breeder_Text_0
-# 64 "data/maps/TemplarCathedralRegistry/scripts.pory"
-	speakername NULL
-# 65 "data/maps/TemplarCathedralRegistry/scripts.pory"
+# 60 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	release
 	end
 
@@ -126,11 +116,7 @@ DR_Registry_HisuianBraviary_Text_0:
 	.string "Braviary: Kreeeh!$"
 
 DR_Registry_Keeper_Text_0:
-# 38 "data/maps/TemplarCathedralRegistry/scripts.pory"
-	.string "Templar$"
-
-DR_Registry_Keeper_Text_1:
-# 46 "data/maps/TemplarCathedralRegistry/scripts.pory"
+# 45 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	.string "Arceus preserve us, Loulan's Emergent\n"
 	.string "chick! Look at the spread of those\l"
 	.string "wings already, and it barely out of the\l"
@@ -140,15 +126,15 @@ DR_Registry_Keeper_Text_1:
 	.string "I'd wager it outflies every bird in my\l"
 	.string "ledger.$"
 
-DR_Registry_Keeper_Text_2:
-# 52 "data/maps/TemplarCathedralRegistry/scripts.pory"
+DR_Registry_Keeper_Text_1:
+# 50 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	.string "Every Braviary of the order hatches in\n"
 	.string "this room and goes into my ledger. Mind\l"
 	.string "your fingers near the nests. The chicks\l"
 	.string "think everything is a worm.$"
 
 DR_Registry_Breeder_Text_0:
-# 63 "data/maps/TemplarCathedralRegistry/scripts.pory"
+# 59 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	.string "The Hisuian line nests in that far\n"
 	.string "corner. Fiercer birds, and harder to\l"
 	.string "raise. Vizier Moray chose an\l"

@@ -6,9 +6,7 @@ mapscripts TemplarCathedralDormitory_MapScripts {}
 script DR_Dorm_Novice {
     lock
     faceplayer
-    speakername("Templar")
     msgbox(format("I took my vows only last month. Sister Loulan says the first winter is the hardest. My feet haven't been warm since I arrived."))
-    speakername(NULL)
     release
     end
 }

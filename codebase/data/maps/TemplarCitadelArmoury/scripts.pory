@@ -8,9 +8,7 @@ mapscripts TemplarCitadelArmoury_MapScripts {}
 script DR_Armoury_Armourer {
     lock
     faceplayer
-    speakername("Templar")
     msgbox(format("Arms come to this room from every corner of the empire. That halberd was forged in the capital, in Silversun itself, and those axes came all the way from Mt. Ceram. Keep your fingers off them, you varlet. That rack still wants oiling."))
-    speakername(NULL)
     release
     end
 }

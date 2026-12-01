@@ -6,9 +6,7 @@ mapscripts TemplarCathedralStorehouse_MapScripts {}
 script DR_Storehouse_Quartermaster {
     lock
     faceplayer
-    speakername("Templar")
     msgbox(format("Grain, salt fish, lamp oil, candles. I count every sack each morning. Some jackanapes has been at the honey jars again. The winter stores must last until the passes thaw."))
-    speakername(NULL)
     release
     end
 }
