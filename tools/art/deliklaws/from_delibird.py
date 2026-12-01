@@ -62,6 +62,31 @@ def feathers(f, last_row):
             if v in (9, 10, 11): f[y, x] = 7 if v == 9 else 4
 
 
+def arms(f, rows=(22, 23, 24)):
+    """the arms on the back view: Delibird's wings stop short of the claws there, so the gap between body and claw
+    is filled with red (its mid red, the dark red at the edges), outlined above and below"""
+    filled = []
+    for y in rows:
+        nz = [x for x in range(32) if f[y, x]]
+        for side in (range(4, 16), range(27, 16, -1)):
+            xs = list(side)
+            seen_claw = False
+            for x in xs:
+                if f[y, x]: seen_claw = True
+                elif seen_claw:                      # a clear pixel past the claw: fill until the body
+                    run = []
+                    for x2 in xs[xs.index(x):]:
+                        if f[y, x2]: break
+                        run.append(x2)
+                    else:
+                        run = []
+                    for x2 in run: f[y, x2] = 8; filled.append((y, x2))
+                    break
+    for y, x in filled:
+        for dy in (-1, 1):
+            if 0 <= y + dy < 32 and f[y + dy, x] == 0: f[y + dy, x] = 3
+
+
 def build():
     a = np.array(Image.open(os.path.join(C, 'graphics/pokemon/delibird/overworld.png')))
     F = [a[:, k * 32:k * 32 + 32].copy() for k in range(6)]
@@ -78,6 +103,7 @@ def build():
         f = F[k]
         green_crest(f, 18); cap(f, 16, 8); put(f, 14, 14, 'GGG')
         claw(f, 21, 3); claw(f, 21, 23, mirror=True)
+        arms(f)
     for k in (4, 5):                     # facing left
         f = F[k]
         green_crest(f, 17)
