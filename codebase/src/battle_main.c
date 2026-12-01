@@ -4145,9 +4145,24 @@ void BattleTurnPassed(void)
         BattleScriptExecute(i == 1 ? BattleScript_TrainerASlideMsgEnd2 : BattleScript_TrainerBSlideMsgEnd2);
 }
 
+// Dreamstone Ruination: the wild Deliklaws of the snowy house's night (user 2026-11-30: "you can't run from the
+// battle"; its intro and the refusal to run both read "THERE. IS. NO. ESCAPE.")
+bool32 IsDeliklawsBattle(void)
+{
+    u32 species = GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
+    return !(gBattleTypeFlags & BATTLE_TYPE_TRAINER)
+        && (species == SPECIES_DELIBIRD_EMERGENT || species == SPECIES_DELIBIRD_EMERGENT_BLOOD);
+}
+
 u8 IsRunningFromBattleImpossible(u32 battler)
 {
     u32 holdEffect, i;
+
+    if (IsDeliklawsBattle())
+    {
+        gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_DR_NO_ESCAPE;
+        return BATTLE_RUN_FORBIDDEN;
+    }
 
     if (FlagGet(B_FLAG_NO_RUNNING))
     {

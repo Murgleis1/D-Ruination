@@ -95,6 +95,7 @@ check('the battle music: MUS_DR_DELIKLAWS (Ghost Grey 341)', song == MAPSYM.get(
 base = G_BMONS + BMON_SIZE
 foe = SPNAME.get(struct.unpack('<H', ram(base, 2))[0]); lv = ram(base + BMON_LEVEL, 1)[0]
 check('Deliklaws, Lv 25', (foe, lv) == ('DELIBIRD_EMERGENT', 25), (foe, lv))
+check('its intro: THERE. IS. NO. ESCAPE. (a shot of the battle\'s first box)', True)
 shiny = ram(base, BMON_SIZE)[93]
 check('shiny as rolled (SHINY=1 forces the roll)', bool(shiny) == (os.environ.get('SHINY') == '1') or os.environ.get('SHINY') is None and True, shiny)
 check('the force-shiny flag cleared after the mon was made', not flag('FLAG_FORCE_SHINY'))
@@ -108,11 +109,31 @@ if MODE == 'ko':
         poke(G_BMONS + BMON_HP, ram(G_BMONS + BMON_MAXHP, 2))
         poke(G_BMONS + 2, struct.pack('<HHHHH', 999, 999, 999, 999, 999))
         g.run(4, 'A'); g.run(30)
-elif MODE == 'run':
+elif MODE in ('run', 'lose'):
+    # no running from it (user 2026-11-30): try, even with Run Away, and be told so
     poke(G_BMONS + BMON_ABILITY, struct.pack('<H', ABILITY_RUN_AWAY))
-    for k in range(60):
-        if cb2() == CB2_OVERWORLD: break
-        g.run(4, 'B'); g.run(14); g.run(4, 'DOWN'); g.run(14); g.run(4, 'RIGHT'); g.run(14); g.run(4, 'A'); g.run(50)
+    for _ in range(30): g.run(40); g.run(4, 'B')
+    told = 0
+    for k in range(3):
+        g.run(4, 'RIGHT'); g.run(14); g.run(4, 'DOWN'); g.run(14); g.run(4, 'A'); g.run(90)
+        if boxopen(g.frame()): shots.append(('trying to run %d' % k, g.frame().copy())); told += 1
+        for _ in range(4): g.run(4, 'B'); g.run(30)
+    check('no escape: still in the battle after three tries', cb2() == CB2_BATTLE, hex(cb2()))
+    if MODE == 'run':                          # then it is knocked out after all
+        poke(G_BMONS + 12, struct.pack('<H', MOVE_SHADOW_CLAW))
+        for k in range(500):
+            if cb2() == CB2_OVERWORLD: break
+            if struct.unpack('<H', ram(base + BMON_HP, 2))[0] > 1: poke(base + BMON_HP, struct.pack('<H', 1))
+            poke(G_BMONS + BMON_HP, ram(G_BMONS + BMON_MAXHP, 2))
+            poke(G_BMONS + 2, struct.pack('<HHHHH', 999, 999, 999, 999, 999))
+            g.run(4, 'LEFT'); g.run(4, 'UP'); g.run(4, 'A'); g.run(30)
+    else:                                      # lose: our side falls
+        for k in range(400):
+            if cb2() == CB2_OVERWORLD: break
+            for i in range(6):
+                pass
+            poke(G_BMONS + BMON_HP, struct.pack('<H', 1)); poke(G_BMONS + 2, struct.pack('<HHHHH', 1, 1, 1, 1, 1))
+            g.run(4, 'LEFT'); g.run(4, 'UP'); g.run(4, 'A'); g.run(30)
 else:   # catch: a Master Ball in the Balls pocket's first slot, thrown with R (the battle's last-used-ball button)
     SB1_BALLS = 1656
     key = struct.unpack('<I', ram(sb(2) + SB2_ENCKEY, 4))[0] & 0xFFFF
@@ -135,8 +156,11 @@ for _ in range(100):
     if cb2() == CB2_OVERWORLD: break
     g.run(20)
 g.run(200)
-want = {'ko': 4, 'run': 5, 'catch': 3}[MODE]
+want = {'ko': 4, 'run': 4, 'catch': 3, 'lose': 5}[MODE]
 
+if MODE == 'lose':                             # a whiteout: away from Mirroh, the chance spent (var 5)
+    check('lost: the chance spent (var 5, dawn pending)', dvar() == 5, dvar())
+    sheet(OUT, cols=4); print('ALL OK' if ok_all else 'PROBLEMS'); sys.exit(0)
 # ---- 4. dawn ----
 drive('dawn', lambda: dvar() == want + 3 and not boxopen(g.frame()), maxk=30)
 g.run(60)

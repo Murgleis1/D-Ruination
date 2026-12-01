@@ -143,10 +143,12 @@ For scale: Glaive's ace is 16, Kimaris's cap 18. Dale and Gram (also cap 18) are
    line); night in the house (thump, scrapes); out the door, Lower Mirroh at night, a Delibird by the west wall.
    Within two steps it lunges: the music dies, it turns, its cry plays backwards, and it **sheds its illusion** in
    front of you (flickering into Deliklaws under red and black flashes); a **blood-splatter** transition; one Lv 25
-   battle to **MUS_DR_DELIKLAWS** (Ghost Grey's song 341, our pedal piano for its piano). **Shiny odds 1 in 8.**
-   **One chance:** caught, knocked out or escaped, it never comes back; dawn, and the father's line for how it went.
+   battle to **MUS_DR_DELIKLAWS** (Ghost Grey's song 341, our pedal piano for its piano), opening on **"THERE. IS. NO.
+   ESCAPE."** (user 2026-11-30), which is also all the Run command gets: no running, not even with Run Away or a
+   Ghost-type. **Shiny odds 1 in 8.**
+   **One chance:** caught, knocked out, or the player whited out, it never comes back; dawn, and the father's line for how it went.
    The father's request, refusal, night and dawn lines and the child's after line are **Claude's drafts** for the
-   user's revision. Walked: `tools/playtest/deliklaws_walk.py` (MODE=ko / run / catch, SHINY=1; ALL OK).
+   user's revision. Walked: `tools/playtest/deliklaws_walk.py` (MODE=ko / run (refused, then knocked out) / catch / lose, SHINY=1; ALL OK).
 7. **The gate guards (user 2026-11-29):** Mirroh's own city guard, from the user's guard sprite (halved to the cast's
    size, lavender hair), in **House Langerin's black and violet** (option B). `OBJ_EVENT_GFX_DR_MIRROH_GUARD`; the four
    gatehouse guards use it.
