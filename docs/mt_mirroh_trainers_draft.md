@@ -97,22 +97,30 @@ Fixed with the user's agreement: "mineral", "team", "You", "pointless", "I'm no 
 - **The battle:** shiny male Crabominable Lv 50 (the locked set); the player loses; no money lost.
 - **R5** after: "A valiant, futile effort. Now accept oblivion."
 
-### 7. Kimaris, Marshadow and the void (user 2026-12-01: extended; **lines marked NEW are Claude's drafts**)
-- *(the Crabominable raises its fist over Osrid and Eden; a flash of shadow: Kimaris stands in front of them)*
-- **K1** Kimaris: "Hello, Harbinger Baradus. That look on your face tells me you weren't expecting this outcome."
-- **R6** Baradus (unhinged): "First these vermin, now you, wicked pawn of Giratina? You cannot stop me from my
-  objective, I will not be denied-"
-- *(the Crabominable lunges at Kimaris; Kimaris's shadow tears loose and Marshadow materializes beside him)*
-- **NEW K2** Kimaris: "Marshadow. Mach Punch."
-- *(Marshadow blurs across the snow; one blow; the Crabominable crashes down and doesn't rise)*
-- **NEW R7** Baradus (quiet, then the mood breaks): "...One blow. / You dare lay a hand on what is mine, Langerin?! I will
-  tear your house down crypt by crypt and scatter every bone in it to the wind!"
-- **NEW K3** Kimaris: "You're welcome to try. Every Langerin who ever lived is waiting down there to meet you."
+### 7. Kimaris, Marshadow and the void (the user's revision, 2026-12-01)
+**Staging (user):** the actions happen on screen, with **no narration boxes**; only the Shard's line (N1) is narration.
+- *(on screen: after the loss Baradus orders the kill; as the Crabominable raises its fists over Osrid and Eden, a
+  flash of shadow and Kimaris stands in front of them)*
+- **K1** Kimaris: "Salutations, Harbinger Baradus. That look on your face tells me you weren't expecting any more
+  uninvited guests."
+- **R6** Baradus: "....first these vermin, now you, wicked pawn of Giratina? Worthless boy. You CANNOT stop me from my
+  objective, I WILL NOT be denied-"
+- *(on screen: the Crabominable lunges at Kimaris; his shadow tears loose and Marshadow forms beside him)*
+- **K2** Kimaris: "It's over. Marshadow. Mach Punch."
+- *(on screen: Marshadow blurs across the snow; one blow; the Crabominable crashes down and doesn't get up)*
+- **R7** Baradus: "...One blow... how humiliating... I should have brought more of my team today, I should have..." /
+  (he snaps) "You think this means ANYTHING? You and the rest of your wretched corpse-meddling kin have made a fatal
+  mistake by provoking me. / I will desecrate your catacombs, grave by grave, and bury your worthless clan within the
+  spaces that are left!"
+- **K3** Kimaris: "Hah! You're welcome to try, fool. Every Langerin who ever lived is waiting down there to meet you. /
+  You think you know the power of true sorcery? You're in for a rude awakening."
+- **R8** Baradus: "SHUT UP SHUT UP SHUT UP!! YOU ARE NOTHING COMPARED TO ME!! I WILL MOUNT YOUR HEAD ON THIS PEAK FOR
+  ALL TO SEE!!! I WILL BREAK YOU ALL-"
 - **N1** narration: "The Dreamstone Shard blazes with light! The stones of the summit answer it!"
-- **R8** Baradus (looking at Osrid): "That light... it can't be. You had it all along...?!"
-- *(the peak shakes heavily; a portal opens and fills the whole screen)*
+- **R9** Baradus: "That light... it can't be. YOU had it all along, Rainhawk... GIVE IT TO M-?!"
+- *(on screen: the peak shakes; a portal fills the screen; Baradus vanishes)*
 - **K4** Kimaris: "Rainhawk! Grab the girl and take my hand, NOW!"
-- *(the flash envelops everyone; Osrid, Eden and Kimaris wake in Ancient Mirroh by the south altar)*
+- *(on screen: everyone is swallowed by the light; Osrid, Eden and Kimaris wake by the south altar in Ancient Mirroh)*
 
 ## Open
 - The Cardinal is **Urbanus**; the Beads cultist stays unnamed; one torturer is **Lonnie** (the user's lines).
