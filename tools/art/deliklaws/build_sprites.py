@@ -82,6 +82,26 @@ def black_palette(grey, shiny):
     return out
 
 
+VIOLET_DARK, VIOLET_LIGHT = (24, 0, 48), (136, 64, 200)
+
+
+def violet(c, lo=29, hi=107):
+    """a colour's place on Deliklaws's normal shading, as a deep rich violet (user 2026-11-30: the shiny violet and white,
+    no longer black): its brightness (lo..hi, the normal palette's darkest and lightest body colours) picks the shade"""
+    L = (c[0] * 299 + c[1] * 587 + c[2] * 114) / 1000
+    t = min(1.0, max(0.0, (L - lo) / (hi - lo)))
+    return tuple(int(round((a + (b - a) * t) / 8) * 8) for a, b in zip(VIOLET_DARK, VIOLET_LIGHT))
+
+
+def violet_palette(normal):
+    """the shiny (user 2026-11-30): Krampird's colours with the cap, body and blood made violet, shades kept in order;
+    the white mane, eyes, claws, teeth and the outline kept"""
+    out = [tuple(c) for c in normal]
+    for i in (1, 2, 3, 5, 9, 10, 11, 12, 13, 14):
+        out[i] = violet(normal[i])
+    return out
+
+
 def save_indexed(a, pal, path):
     im = Image.fromarray(a.astype(np.uint8), 'P'); flat = []
     for c in pal: flat += list(c)
@@ -132,7 +152,7 @@ def main():
     fr = Image.open(SRC + '/front.png'); bk = Image.open(SRC + '/back.png')
     shiny_gg = [tuple(c) for c in np.array(fr.getpalette()[:48]).reshape(16, 3)]
     grey_gg = [tuple(c) for c in np.array(Image.open(SRC + '/front_grey.png').getpalette()[:48]).reshape(16, 3)]
-    normal, shiny = shiny_gg, black_palette(grey_gg, shiny_gg)
+    normal, shiny = shiny_gg, violet_palette(shiny_gg)
     fa, ba = np.array(fr), np.array(bk)
     save_indexed(np.vstack([fa, fa]), normal, OUT + '/anim_front.png')
     save_indexed(ba, normal, OUT + '/back.png')
@@ -161,7 +181,7 @@ def main():
         o = np.array(pal, np.uint8)[a]; o[a == 0] = clear
         return Image.fromarray(o).resize((a.shape[1] * s, a.shape[0] * s), 0)
     S = Image.new('RGB', (1240, 560), (32, 32, 38)); d = ImageDraw.Draw(S)
-    d.text((10, 6), 'Deliklaws: the full set. Top normal, bottom shiny (black).', fill=(255, 255, 255))
+    d.text((10, 6), 'Deliklaws: the full set. Top normal, bottom shiny (violet).', fill=(255, 255, 255))
     for row, (lab, pal_b, pal_o) in enumerate((('normal', normal, owpal_n), ('shiny', shiny, owpal_s))):
         y = 30 + row * 265
         S.paste(rgb(fa, pal_b, 3), (10, y)); S.paste(rgb(ba, pal_b, 3), (210, y))

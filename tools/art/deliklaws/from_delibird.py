@@ -20,11 +20,14 @@ def read_jasc(p):
 
 PALETTE = read_jasc(os.path.join(C, 'graphics/pokemon/delibird/overworld_normal.pal'))[:12] + \
     [(24, 56, 16), (48, 96, 32), (56, 128, 48), (0, 0, 0)]
-# the black shiny: the white stays white; the hat, the reds and the yellows go black (Ghost Grey's grey made black)
+# the shiny (user 2026-11-30): deep rich violet and white; the hat, the reds and the yellows go violet, shades kept in
+# order (build_sprites.violet), the white, greys and outline kept
 SHINY = list(PALETTE)
-for i, c in {5: (16, 16, 24), 6: (40, 40, 48), 8: (24, 24, 32), 9: (16, 16, 24), 10: (48, 48, 56), 11: (32, 32, 40),
-             DG: (8, 8, 16), GR: (24, 24, 32), LG: (40, 40, 48)}.items():
-    SHINY[i] = c
+def _violet(c, lo=20, hi=200):
+    L = (c[0] * 299 + c[1] * 587 + c[2] * 114) / 1000; t = min(1.0, max(0.0, (L - lo) / (hi - lo)))
+    return tuple(int(round((a + (b - a) * t) / 8) * 8) for a, b in zip((24, 0, 48), (136, 64, 200)))
+for i in (5, 6, 8, 9, 10, 11, DG, GR, LG):
+    SHINY[i] = _violet(PALETTE[i])
 
 # letters for the pieces drawn on: K black, w white, l shade, d dark grey, R mid red, B red, G/h/H the greens
 L = {'K': 3, 'w': 4, 'l': 2, 'd': 1, 'R': 8, 'B': 6, 'p': 8, 'G': DG, 'h': GR, 'H': LG}
