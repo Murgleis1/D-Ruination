@@ -347,12 +347,15 @@
 #define TRAINER_DR_NECRO_DALE               247 // Necromancer, the NW bonfire
 #define TRAINER_DR_NECRO_GRAM               248 // Necromancer, the NE bonfire
 #define TRAINER_DR_KIMARIS                  249 // Warlock, the Trial Baron (team locked, bible 10)
+// --- Dreamstone Ruination: Route 13 (2026-11-30) ---
+#define TRAINER_DR_R13_ADVENTURER_GARETH    250 // the lower switchback
+#define TRAINER_DR_R13_BANDIT_MAUD          251 // the upper switchback's landing; a stray from the Marauders
 
 // NOTE: each Trainer uses a flag to mark it defeated; MAX_TRAINERS_COUNT sets how many flags are reserved (raised to 1024, 2026-11-27)
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT                      250
+#define TRAINERS_COUNT                      252
 #define MAX_TRAINERS_COUNT                  1024 // Dreamstone Ruination (user 2026-11-27): raised from 864; old saves need not load
 #define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)
 

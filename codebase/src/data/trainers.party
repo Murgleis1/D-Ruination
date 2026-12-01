@@ -11773,3 +11773,33 @@ Nature: Modest
 - Snarl
 - Curse
 - Protect
+
+=== TRAINER_DR_R13_ADVENTURER_GARETH ===
+Name: Gareth
+Class: Adventurer
+Pic: DR Adventurer
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Meowth-Galar
+Level: 18
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Geodude
+Level: 17
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_R13_BANDIT_MAUD ===
+Name: Maud
+Class: Bandit
+Pic: DR Bandit
+Gender: Female
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Staravia
+Level: 20
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe

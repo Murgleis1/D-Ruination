@@ -92,6 +92,22 @@ DR_R13_TrailGate_2:
 	end
 
 
+DR_R13_Gareth::
+# 65 "data/maps/Route13/scripts.pory"
+	trainerbattle_single TRAINER_DR_R13_ADVENTURER_GARETH, DR_R13_Gareth_Text_0, DR_R13_Gareth_Text_1
+# 66 "data/maps/Route13/scripts.pory"
+	msgbox DR_R13_Gareth_Text_2, MSGBOX_AUTOCLOSE
+	end
+
+
+DR_R13_Maud::
+# 71 "data/maps/Route13/scripts.pory"
+	trainerbattle_single TRAINER_DR_R13_BANDIT_MAUD, DR_R13_Maud_Text_0, DR_R13_Maud_Text_1
+# 72 "data/maps/Route13/scripts.pory"
+	msgbox DR_R13_Maud_Text_2, MSGBOX_AUTOCLOSE
+	end
+
+
 # 51 "data/maps/Route13/scripts.pory"
 DR_R13_TrailGate_Movement_0:
 # 51 "data/maps/Route13/scripts.pory"
@@ -120,3 +136,44 @@ DR_R13_TrailGuard_Text_1:
 	.string "hasn't earned his Wraith Badge. The\l"
 	.string "paved road east leads to Templar\l"
 	.string "Citadel, and it's open to all.$"
+
+DR_R13_Gareth_Text_0:
+# 65 "data/maps/Route13/scripts.pory"
+	.string "Well met, traveller! I came up this road\n"
+	.string "to see the Templars' great church with\l"
+	.string "my own eyes. My Meowth found a rusted\l"
+	.string "coin back at the fork and has not let go\l"
+	.string "of it since. Let us test our mettle while\l"
+	.string "we catch our breath.$"
+
+DR_R13_Gareth_Text_1:
+# 65 "data/maps/Route13/scripts.pory"
+	.string "Well struck! Geodude will be sulking all\n"
+	.string "the way to the Citadel.$"
+
+DR_R13_Gareth_Text_2:
+# 66 "data/maps/Route13/scripts.pory"
+	.string "The road forks a little higher up. The\n"
+	.string "Templars' church lies to the east, and\l"
+	.string "the mountain trail climbs north past a\l"
+	.string "guard. I mean to see the church first\l"
+	.string "and rest my feet.$"
+
+DR_R13_Maud_Text_0:
+# 71 "data/maps/Route13/scripts.pory"
+	.string "You there, stop! I lost the rest of the\n"
+	.string "gang somewhere below the pass, and I\l"
+	.string "have not eaten since yesterday. Hand\l"
+	.string "over your purse and nobody gets\l"
+	.string "pecked.$"
+
+DR_R13_Maud_Text_1:
+# 71 "data/maps/Route13/scripts.pory"
+	.string "Curse it all! Staravia, come back here.$"
+
+DR_R13_Maud_Text_2:
+# 72 "data/maps/Route13/scripts.pory"
+	.string "Rip will have my hide for wandering off.\n"
+	.string "Say nothing of me to the Marauders\l"
+	.string "down the road. I'll find my own way back\l"
+	.string "to them.$"

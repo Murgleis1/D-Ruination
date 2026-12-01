@@ -57,3 +57,18 @@ script DR_R13_TrailGate {
     releaseall
     end
 }
+
+// ---- Stage 2 (2026-11-30): two trainers on the switchback ascent below the fork (user's teams and levels) ----
+// Gareth on the lower switchback (16,85); Maud, a Bandit strayed from the Marauders, on the upper landing (22,40).
+
+script DR_R13_Gareth {
+    trainerbattle_single(TRAINER_DR_R13_ADVENTURER_GARETH, format("Well met, traveller! I came up this road to see the Templars' great church with my own eyes. My Meowth found a rusted coin back at the fork and has not let go of it since. Let us test our mettle while we catch our breath."), format("Well struck! Geodude will be sulking all the way to the Citadel."))
+    msgbox(format("The road forks a little higher up. The Templars' church lies to the east, and the mountain trail climbs north past a guard. I mean to see the church first and rest my feet."), MSGBOX_AUTOCLOSE)
+    end
+}
+
+script DR_R13_Maud {
+    trainerbattle_single(TRAINER_DR_R13_BANDIT_MAUD, format("You there, stop! I lost the rest of the gang somewhere below the pass, and I have not eaten since yesterday. Hand over your purse and nobody gets pecked."), format("Curse it all! Staravia, come back here."))
+    msgbox(format("Rip will have my hide for wandering off. Say nothing of me to the Marauders down the road. I'll find my own way back to them."), MSGBOX_AUTOCLOSE)
+    end
+}

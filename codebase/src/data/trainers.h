@@ -24827,3 +24827,80 @@ F_TRAINER_FEMALE |
             },
         },
     },
+#line 11777
+    [DIFFICULTY_NORMAL][TRAINER_DR_R13_ADVENTURER_GARETH] =
+    {
+#line 11778
+        .trainerName = _("Gareth"),
+#line 11779
+        .trainerClass = TRAINER_CLASS_ADVENTURER,
+#line 11780
+        .trainerPic = TRAINER_PIC_DR_ADVENTURER,
+        .encounterMusic_gender =
+#line 11782
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 11783
+        .doubleBattle = FALSE,
+#line 11784
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11786
+            .species = SPECIES_MEOWTH_GALAR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11788
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11787
+            .lvl = 18,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11790
+            .species = SPECIES_GEODUDE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11792
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11791
+            .lvl = 17,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 11794
+    [DIFFICULTY_NORMAL][TRAINER_DR_R13_BANDIT_MAUD] =
+    {
+#line 11795
+        .trainerName = _("Maud"),
+#line 11796
+        .trainerClass = TRAINER_CLASS_BANDIT,
+#line 11797
+        .trainerPic = TRAINER_PIC_DR_BANDIT,
+        .encounterMusic_gender =
+#line 11798
+F_TRAINER_FEMALE | 
+#line 11799
+            TRAINER_ENCOUNTER_MUSIC_AQUA,
+#line 11800
+        .doubleBattle = FALSE,
+#line 11801
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 1,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11803
+            .species = SPECIES_STARAVIA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11805
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11804
+            .lvl = 20,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
