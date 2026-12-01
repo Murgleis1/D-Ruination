@@ -510,7 +510,9 @@ enum MoveEffects
 #define BATTLE_TERRAIN_DR_CRYSTAL_HALL  34  //the Templar Cathedral's main hall (Ambrose): the user's Eltanin, user 2026-11-30
 #define BATTLE_TERRAIN_DR_TAVERN        35  //every Tavern: the user's Tavern, user 2026-11-30
 
-#define BATTLE_TERRAIN_COUNT            36
+#define BATTLE_TERRAIN_DR_TUNDRA_NIGHT  36  //the Deliklaws fight: the Tundra at dead of night (night_variant.py n3), user 2026-11-30
+
+#define BATTLE_TERRAIN_COUNT            37
 
 #define B_WAIT_TIME_LONG        (B_WAIT_TIME_MULTIPLIER * 3)
 #define B_WAIT_TIME_MED         (B_WAIT_TIME_MULTIPLIER * 3)

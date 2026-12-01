@@ -18,6 +18,7 @@ rules (by map type, then by the tile underfoot).
 | Mt. Mirroh exterior, Mirroh Peak | `BATTLE_TERRAIN_DR_MOUNTAIN`: the user's Mountain (snowfield and slope) | user 2026-11-30 (was Snow) |
 | Pelluca's beach (sand, the water's edge, fishing, surfing in Pelluca City and the Harbour); Route 11's sand, sea fishing and surfing, Fisher Tam | `BATTLE_TERRAIN_DR_TROPICAL`: the user's TropicalLow | user 2026-11-30 ("looks better for the Pelluca beach"); Route 11's beach, sea and Fisher Tam too ("it should have tropicallow for route 11 beach fight"); Odyssey's beach art dropped from the ROM |
 | The Templar Cathedral's main hall (the Ambrose fight, chapters later) | `BATTLE_TERRAIN_DR_CRYSTAL_HALL`: the user's Eltanin | user 2026-11-30 |
+| The Deliklaws fight only (Lower Mirroh's night) | `BATTLE_TERRAIN_DR_TUNDRA_NIGHT`: the Tundra at dead of night (`night_variant.py` n3; set by its script) | user 2026-11-30 |
 | Every Tavern: Mirroh's, the Citadel's, Pelluca's Seaside Tavern (PellucaCityPokemonCenter) | `BATTLE_TERRAIN_DR_TAVERN`: the user's Tavern | user 2026-11-30 |
 | Route 13 | Snow | assumed (the snowy road up to the mountain): confirm |
 | Necropolis grounds | Graveyard (our bare trees, headstones and iron fence) | user |

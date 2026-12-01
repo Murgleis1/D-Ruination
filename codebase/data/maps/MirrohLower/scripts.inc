@@ -198,33 +198,37 @@ DR_ML_Lunge_7:
 # 116 "data/maps/MirrohLower/scripts.pory"
 	setwildbattle SPECIES_DELIBIRD_EMERGENT, 25
 # 117 "data/maps/MirrohLower/scripts.pory"
-	clearflag FLAG_FORCE_SHINY
+	setvar VAR_0x8004, BATTLE_TERRAIN_DR_TUNDRA_NIGHT
 # 118 "data/maps/MirrohLower/scripts.pory"
-	special BattleSetup_StartLegendaryBattle
+	special DrSetBattleTerrain
 # 119 "data/maps/MirrohLower/scripts.pory"
-	waitstate
+	clearflag FLAG_FORCE_SHINY
 # 120 "data/maps/MirrohLower/scripts.pory"
-	specialvar VAR_RESULT, GetBattleOutcome
+	special BattleSetup_StartLegendaryBattle
 # 121 "data/maps/MirrohLower/scripts.pory"
+	waitstate
+# 122 "data/maps/MirrohLower/scripts.pory"
+	specialvar VAR_RESULT, GetBattleOutcome
+# 123 "data/maps/MirrohLower/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_CAUGHT
 	goto_if_eq DR_ML_Lunge_11
-# 123 "data/maps/MirrohLower/scripts.pory"
+# 125 "data/maps/MirrohLower/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_WON
 	goto_if_eq DR_ML_Lunge_12
 DR_ML_Lunge_10:
-# 126 "data/maps/MirrohLower/scripts.pory"
-	setflag FLAG_TEMP_14
-# 127 "data/maps/MirrohLower/scripts.pory"
-	removeobject 7
 # 128 "data/maps/MirrohLower/scripts.pory"
-	fadescreen FADE_TO_BLACK
+	setflag FLAG_TEMP_14
 # 129 "data/maps/MirrohLower/scripts.pory"
-	delay 60
+	removeobject 7
 # 130 "data/maps/MirrohLower/scripts.pory"
-	warpsilent MAP_MIRROH_SNOWY_HOUSE, 7, 4
+	fadescreen FADE_TO_BLACK
 # 131 "data/maps/MirrohLower/scripts.pory"
-	waitstate
+	delay 60
 # 132 "data/maps/MirrohLower/scripts.pory"
+	warpsilent MAP_MIRROH_SNOWY_HOUSE, 7, 4
+# 133 "data/maps/MirrohLower/scripts.pory"
+	waitstate
+# 134 "data/maps/MirrohLower/scripts.pory"
 	releaseall
 	end
 
@@ -244,42 +248,42 @@ DR_ML_Lunge_8:
 	goto DR_ML_Lunge_7
 
 DR_ML_Lunge_11:
-# 122 "data/maps/MirrohLower/scripts.pory"
+# 124 "data/maps/MirrohLower/scripts.pory"
 	setvar VAR_DR_DELIKLAWS, 3
 	goto DR_ML_Lunge_10
 
 DR_ML_Lunge_12:
-# 124 "data/maps/MirrohLower/scripts.pory"
+# 126 "data/maps/MirrohLower/scripts.pory"
 	setvar VAR_DR_DELIKLAWS, 4
 	goto DR_ML_Lunge_10
 
 
 DR_MP_IceWidow::
-# 140 "data/maps/MirrohLower/scripts.pory"
+# 142 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_IceWidow_Text_0, MSGBOX_NPC
 	end
 
 
 DR_MP_Skater::
-# 145 "data/maps/MirrohLower/scripts.pory"
+# 147 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_Skater_Text_0, MSGBOX_NPC
 	end
 
 
 DR_MP_Gardener::
-# 150 "data/maps/MirrohLower/scripts.pory"
+# 152 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_Gardener_Text_0, MSGBOX_NPC
 	end
 
 
 DR_MP_Woodsman::
-# 155 "data/maps/MirrohLower/scripts.pory"
+# 157 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_Woodsman_Text_0, MSGBOX_NPC
 	end
 
 
 DR_MP_Townsman::
-# 160 "data/maps/MirrohLower/scripts.pory"
+# 162 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_Townsman_Text_0, MSGBOX_NPC
 	end
 
@@ -309,7 +313,7 @@ DR_ML_Lunge_Movement_3:
 	step_end
 
 DR_MP_IceWidow_Text_0:
-# 140 "data/maps/MirrohLower/scripts.pory"
+# 142 "data/maps/MirrohLower/scripts.pory"
 	.string "I come down to the ice every morning.\n"
 	.string "Some days I see my boy's face in it... he\l"
 	.string "perished in Kanto and his body was laid\l"
@@ -318,14 +322,14 @@ DR_MP_IceWidow_Text_0:
 	.string "dead runs thin in Mirroh. I believe it.$"
 
 DR_MP_Skater_Text_0:
-# 145 "data/maps/MirrohLower/scripts.pory"
+# 147 "data/maps/MirrohLower/scripts.pory"
 	.string "Watch me spin! Mama won't let me skate\n"
 	.string "on the ice by the graves. She's 'fraid\l"
 	.string "something might reach out and grab me,\l"
 	.string "she said. She worries too much!$"
 
 DR_MP_Gardener_Text_0:
-# 150 "data/maps/MirrohLower/scripts.pory"
+# 152 "data/maps/MirrohLower/scripts.pory"
 	.string "Frost took every cabbage in the row\n"
 	.string "overnight. My grandfather kept a\l"
 	.string "garden here for fifty winters and never\l"
@@ -335,7 +339,7 @@ DR_MP_Gardener_Text_0:
 	.string "lead the Concordance, hah!$"
 
 DR_MP_Woodsman_Text_0:
-# 155 "data/maps/MirrohLower/scripts.pory"
+# 157 "data/maps/MirrohLower/scripts.pory"
 	.string "Nobody cuts timber on the north slope\n"
 	.string "anymore. Strangers in grey robes have\l"
 	.string "pitched camp among the pines and slink\l"
@@ -343,7 +347,7 @@ DR_MP_Woodsman_Text_0:
 	.string "My wife calls them godless heretics.$"
 
 DR_MP_Townsman_Text_0:
-# 160 "data/maps/MirrohLower/scripts.pory"
+# 162 "data/maps/MirrohLower/scripts.pory"
 	.string "You'll see violet and black hung from\n"
 	.string "every window this month. The Langerins\l"
 	.string "mourn their dead all winter, and the\l"

@@ -48,6 +48,7 @@ static const TaskFunc sBattleIntroSlideFuncs[] =
     [BATTLE_TERRAIN_DR_ICY_CAVE]  = BattleIntroSlide1,
     [BATTLE_TERRAIN_DR_CHAPEL]    = BattleIntroSlide3,
     [BATTLE_TERRAIN_DR_TUNDRA] = BattleIntroSlide1,
+    [BATTLE_TERRAIN_DR_TUNDRA_NIGHT] = BattleIntroSlide1,
     [BATTLE_TERRAIN_DR_MOUNTAIN] = BattleIntroSlide1,
     [BATTLE_TERRAIN_DR_TROPICAL] = BattleIntroSlide2,
     [BATTLE_TERRAIN_DR_CRYSTAL_HALL] = BattleIntroSlide3,

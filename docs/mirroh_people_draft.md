@@ -143,7 +143,7 @@ For scale: Glaive's ace is 16, Kimaris's cap 18. Dale and Gram (also cap 18) are
    line); night in the house (thump, scrapes); out the door, Lower Mirroh at night, a Delibird by the west wall.
    Within two steps it lunges: the music dies, it turns, its cry plays backwards, and it **sheds its illusion** in
    front of you (flickering into Deliklaws under red and black flashes); a **blood-splatter** transition; one Lv 25
-   battle to **MUS_DR_DELIKLAWS** (Ghost Grey's song 341, our pedal piano for its piano), opening on **"THERE. IS. NO.
+   battle to **MUS_DR_DELIKLAWS** (Ghost Grey's song 341, our pedal piano for its piano), on its own background (`BATTLE_TERRAIN_DR_TUNDRA_NIGHT`: the Tundra at dead of night, `tools/art/battle_bg/night_variant.py` n3), opening on **"THERE. IS. NO.
    ESCAPE."** (user 2026-11-30), which is also all the Run command gets: no running, not even with Run Away or a
    Ghost-type. **Shiny odds 1 in 8.**
    **One chance:** caught, knocked out, or the player whited out, it never comes back; dawn, and the father's line for how it went.

@@ -855,6 +855,15 @@ const struct BattleBackground sBattleTerrainTable[] =
         .palette = gBattleTerrainPalette_DrTundra,
     },
 
+    [BATTLE_TERRAIN_DR_TUNDRA_NIGHT] =
+    {
+        .tileset = gBattleTerrainTiles_DrTundraNight,
+        .tilemap = gBattleTerrainTilemap_DrTundraNight,
+        .entryTileset = gBattleTerrainAnimTiles_Cave,
+        .entryTilemap = gBattleTerrainAnimTilemap_Cave,
+        .palette = gBattleTerrainPalette_DrTundraNight,
+    },
+
     [BATTLE_TERRAIN_DR_MOUNTAIN] =
     {
         .tileset = gBattleTerrainTiles_DrMountain,

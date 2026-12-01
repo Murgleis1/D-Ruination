@@ -114,6 +114,8 @@ script DR_ML_Lunge {
         setflag(FLAG_FORCE_SHINY)
     }
     setwildbattle(SPECIES_DELIBIRD_EMERGENT, 25)
+    setvar(VAR_0x8004, BATTLE_TERRAIN_DR_TUNDRA_NIGHT)   // its own background: the Tundra at dead of night (user 2026-11-30)
+    special(DrSetBattleTerrain)
     clearflag(FLAG_FORCE_SHINY)         // (the mon is made by setwildbattle; the flag must not outlive it)
     special(BattleSetup_StartLegendaryBattle)
     waitstate
