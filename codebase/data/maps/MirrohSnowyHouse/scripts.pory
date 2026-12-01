@@ -26,7 +26,7 @@ script DR_MP_WoodFather {
         release
         end
     }
-    msgbox(format("Blessings, Rainhawk. You carry the Wraith Badge, I see. Lord Kimaris does not give that lightly, and you have my deepest respects.\pThat... “thing” that has crawled up from out of the woods of Hollow Hill... it still comes to my home after dark and walks the roof above my children's beds.\pWill you stay the night and face it? The Templars have seen no hide or hair of it... but I have a feeling it will not run from you."), MSGBOX_YESNO)
+    msgbox(format("Blessings, Rainhawk. You carry the Wraith Badge, I see. Lord Kimaris does not give that lightly, and you have my deepest respects.\pThat... “thing” that has crawled up from out of the woods of Hollow Hill... it still comes to my home after dark and walks the roof above my child's bed.\pWill you stay the night and face it? The Templars have seen no hide or hair of it... but I have a feeling it will not run from you."), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         msgbox(format("Very well. I'll bar the door again tonight. Come back before dark if you change your mind."))
         release

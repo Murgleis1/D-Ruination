@@ -276,7 +276,7 @@ DR_MP_WoodFather_Text_1:
 	.string "That... “thing” that has crawled up from\n"
 	.string "out of the woods of Hollow Hill... it still\l"
 	.string "comes to my home after dark and walks\l"
-	.string "the roof above my children's beds.\p"
+	.string "the roof above my child's bed.\p"
 	.string "Will you stay the night and face it? The\n"
 	.string "Templars have seen no hide or hair of\l"
 	.string "it... but I have a feeling it will not run\l"

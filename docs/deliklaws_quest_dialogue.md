@@ -31,7 +31,7 @@ for the farmer in their house too with her own dialogue"; `DR_COMMONER_WOMAN_A`)
 ## With the badge: the request (Yes / No)
 - **D4** "Blessings, Rainhawk. You carry the Wraith Badge, I see. Lord Kimaris does not give that lightly, and you have
   my deepest respects. / That... “thing” that has crawled up from out of the woods of Hollow Hill... it still comes to
-  my home after dark and walks the roof above my children's beds. / Will you stay the night and face it? The Templars
+  my home after dark and walks the roof above my child's bed. (user 2026-12-01: one child) / Will you stay the night and face it? The Templars
   have seen no hide or hair of it... but I have a feeling it will not run from you."
 - **D5** No: "Very well. I'll bar the door again tonight. Come back before dark if you change your mind."
 - **D6** Yes: "Many thanks, Rainhawk. Wait here awhile and it should appear outside. Break bread with us in the
