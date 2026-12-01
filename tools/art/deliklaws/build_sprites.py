@@ -53,6 +53,18 @@ def step(rows):
     return ['.' * 32] + rows[0:feet - 1] + rows[feet:]
 
 
+def gg_icon():
+    """Krampird's two-frame menu icon, as Ghost Grey stores it (0x9EB1258, 4bpp, 32x64); its index roles in Ghost
+    Grey's colour icon palette 0: 15 outline, 3 white, 2 light grey, 1 the pupils, 6 red, 10 pink, 13 the cap and
+    feet, 14 dark grey (the cap's shade above row 14, the mane's below)"""
+    R = open(os.environ.get('GHOST_GREY_ROM', '/home/claude/ghostgrey/Ghost_Grey_EX.gba'), 'rb').read()
+    a = np.frombuffer(R[0x1EB1258:0x1EB1258 + 0x400], np.uint8).reshape(-1, 32)
+    t = np.zeros((32, 8, 8), np.uint8); t[:, :, 0::2] = (a & 15).reshape(-1, 8, 4); t[:, :, 1::2] = (a >> 4).reshape(-1, 8, 4)
+    img = np.zeros((64, 32), np.uint8)
+    for i in range(32): y, x = divmod(i, 4); img[y * 8:y * 8 + 8, x * 8:x * 8 + 8] = t[i]
+    return img
+
+
 def jasc(cols):
     return 'JASC-PAL\r\n0100\r\n%d\r\n' % len(cols) + ''.join('%d %d %d\r\n' % tuple(c) for c in cols)
 
@@ -135,11 +147,17 @@ def main():
     owpal_s = [v[2] for v in sorted(OW.values())] + [(0, 0, 0)] * (16 - len(OW))
     save_indexed(ow, owpal_n, OUT + '/overworld.png')
     open(OUT + '/overworld_normal.pal', 'w').write(jasc(owpal_n)); open(OUT + '/overworld_shiny.pal', 'w').write(jasc(owpal_s))
-    # the icon: the down frame, and the same a pixel higher
+    # the icon: Ghost Grey's own (user 2026-11-30), its greys given Deliklaws's colours in Emerald's icon palette 1
     ip = read_jasc(C + '/graphics/pokemon/icon_palettes/pal1.pal')
-    i0 = np.array([[ICON[c] for c in r] for r in down0], np.uint8)
-    i1 = np.vstack([i0[1:], np.zeros((1, 32), np.uint8)])
-    save_indexed(np.vstack([i0, i1]), ip, OUT + '/icon.png')
+    gg = gg_icon()
+    icon = np.zeros_like(gg)
+    for y in range(64):
+        for x in range(32):
+            v = int(gg[y, x]); hat = (y % 32) <= 14
+            icon[y, x] = {0: 0, 15: 15, 3: 3, 2: 2, 1: 15, 6: 13, 10: 7, 13: 5,
+                          14: 4 if hat else 14}.get(v, v)
+    i0, i1 = icon[:32], icon[32:]
+    save_indexed(icon, ip, OUT + '/icon.png')
     shutil.copy(C + '/graphics/pokemon/delibird/footprint.png', OUT + '/footprint.png')
     st, stpal = stocking()
     # the board

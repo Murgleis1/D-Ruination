@@ -44,11 +44,14 @@ def build():
         f = F[k]
         cap(f, 16, 7)
         put(f, 13, 13, 'KhHHK')
-        put(f, 15, 9, 'wK'); put(f, 15, 20, 'Kw')       # round white eyes, pin pupils
-        put(f, 20, 11, 'KKKKKKKKK')                     # the grin: its top, the teeth, the blood
-        put(f, 21, 11, 'KwKwKwKwK')
-        put(f, 22, 11, 'KBBBBBBBK')
-        put(f, 23, 12, 'KwKwKwK')
+        for y in range(14, 19): put(f, y, 9, 'wwwwwwwwwwwww')      # the face: the crest's tail cleared to white
+        put(f, 12, 14, 'KhHHK'); put(f, 13, 12, 'KGhHhGK')          # the cap's brim, above the eyes
+        put(f, 14, 10, ' KK '); put(f, 15, 10, 'KwwK'); put(f, 16, 10, 'KwKK'); put(f, 17, 10, ' KK ')  # the eyes,
+        put(f, 14, 17, ' KK '); put(f, 15, 17, 'KwwK'); put(f, 16, 17, 'KKwK'); put(f, 17, 17, ' KK ')  # white, ringed
+        put(f, 19, 10, 'KBBBBBBBBBK')                  # the grin, as Ghost Grey's icon has it: a red band,
+        put(f, 20, 10, 'KwwlwwlwwwK')                  # the teeth, the red again
+        put(f, 21, 11, 'KBBBBBBBK')
+        put(f, 22, 12, 'KKKKKKK')
         put(f, 23, 5, 'KwlK'); put(f, 24, 4, 'KwlwK'); put(f, 25, 4, 'BKBK')       # the claws, dipped red
         put(f, 23, 23, 'KlwK'); put(f, 24, 23, 'KwlwK'); put(f, 25, 24, 'KBKB')
     for k in (2, 3):                                   # facing up
@@ -62,7 +65,8 @@ def build():
         put(f, 6, 11, 'KKK'); put(f, 7, 10, 'KwwwK'); put(f, 8, 10, 'KwlwK')
         put(f, 9, 11, 'KhK'); put(f, 10, 11, 'KhHK'); put(f, 11, 11, 'KhHK')   # the cap, widening to the crest
         put(f, 12, 11, 'KGhHK'); put(f, 13, 11, 'KGhHK')
-        put(f, 19, 8, 'KKKK')                          # the grin where the beak was
-        put(f, 20, 7, 'KwKwK'); put(f, 21, 7, 'KBBBK'); put(f, 22, 7, 'KwKwK'); put(f, 23, 8, 'KKK')
+        for y in range(14, 19): put(f, y, 12, 'wwww')
+        put(f, 14, 12, ' KK '); put(f, 15, 12, 'KwwK'); put(f, 16, 12, 'KKwK'); put(f, 17, 12, ' KK ')  # the eye
+        put(f, 19, 7, 'KBBBBK'); put(f, 20, 7, 'KwwlwK'); put(f, 21, 7, 'KBBBBK'); put(f, 22, 8, 'KKKK')  # the grin
         put(f, 24, 6, 'KwlwK'); put(f, 25, 6, 'BKBK')   # a claw reaching forward
-    return [[''.join(r) for r in f] for f in F]
+    return [[''.join(r).replace('Y', 'r') for r in f] for f in F]    # any beak left under the grin: body
