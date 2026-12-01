@@ -1276,6 +1276,15 @@ static const u16 sStunfiskFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_STUNFISK
 
+#if P_FAMILY_DELIBIRD
+static const u16 sDelibirdFormSpeciesIdTable[] = {
+    SPECIES_DELIBIRD,
+    SPECIES_DELIBIRD_EMERGENT,
+    SPECIES_DELIBIRD_EMERGENT_BLOOD,
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_DELIBIRD
+
 #if P_FAMILY_RUFFLET
 static const u16 sRuffletFormSpeciesIdTable[] = {
     SPECIES_RUFFLET,

@@ -8950,6 +8950,21 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u32 gShinyOverworldPalette_Delibird[] = INCBIN_U32("graphics/pokemon/delibird/overworld_shiny.gbapal.lz");
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
+
+    // Deliklaws, the emergent form (Dreamstone Ruination; art: tools/art/deliklaws/build_sprites.py)
+    const u32 gMonFrontPic_DelibirdEmergent[] = INCBIN_U32("graphics/pokemon/delibird/emergent/anim_front.4bpp.lz");
+    const u32 gMonPalette_DelibirdEmergent[] = INCBIN_U32("graphics/pokemon/delibird/emergent/normal.gbapal.lz");
+    const u32 gMonBackPic_DelibirdEmergent[] = INCBIN_U32("graphics/pokemon/delibird/emergent/back.4bpp.lz");
+    const u32 gMonShinyPalette_DelibirdEmergent[] = INCBIN_U32("graphics/pokemon/delibird/emergent/shiny.gbapal.lz");
+    const u8 gMonIcon_DelibirdEmergent[] = INCBIN_U8("graphics/pokemon/delibird/emergent/icon.4bpp");
+    const u8 gMonFootprint_DelibirdEmergent[] = INCBIN_U8("graphics/pokemon/delibird/emergent/footprint.1bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_DelibirdEmergent[] = INCBIN_COMP("graphics/pokemon/delibird/emergent/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u32 gOverworldPalette_DelibirdEmergent[] = INCBIN_U32("graphics/pokemon/delibird/emergent/overworld_normal.gbapal.lz");
+    const u32 gShinyOverworldPalette_DelibirdEmergent[] = INCBIN_U32("graphics/pokemon/delibird/emergent/overworld_shiny.gbapal.lz");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_DELIBIRD
 
 #if P_FAMILY_MANTINE

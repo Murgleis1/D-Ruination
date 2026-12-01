@@ -8190,6 +8190,27 @@ u32 ItemBattleEffects(enum ItemCaseId caseID, u32 battler, bool32 moveTurn)
                 effect = ITEM_HP_CHANGE;
             }
             break;
+        case HOLD_EFFECT_BLOOD_STOCKING:    // Deliklaws's own: a quarter of the damage its contact moves deal
+            if (gBattleScripting.savedDmg > 0
+                && gBattleMons[gBattlerAttacker].species == SPECIES_DELIBIRD_EMERGENT_BLOOD
+                && IsMoveMakingContact(gCurrentMove, gBattlerAttacker)
+                && !(gBattleStruct->moveResultFlags[gBattlerTarget] & MOVE_RESULT_NO_EFFECT)
+                && gBattlerAttacker != gBattlerTarget
+                && !IsBattlerAtMaxHp(gBattlerAttacker)
+                && IsBattlerAlive(gBattlerAttacker)
+                && (B_HEAL_BLOCKING < GEN_5 || !(gStatuses3[battler] & STATUS3_HEAL_BLOCK)))
+            {
+                gLastUsedItem = atkItem;
+                gPotentialItemEffectBattler = gBattlerAttacker;
+                gBattleScripting.battler = gBattlerAttacker;
+                gBattleStruct->moveDamage[gBattlerAttacker] = (gBattleScripting.savedDmg / 4) * -1;
+                if (gBattleStruct->moveDamage[gBattlerAttacker] == 0)
+                    gBattleStruct->moveDamage[gBattlerAttacker] = -1;
+                BattleScriptPushCursor();
+                gBattlescriptCurrInstr = BattleScript_ItemHealHP_Ret;
+                effect = ITEM_HP_CHANGE;
+            }
+            break;
         case HOLD_EFFECT_LIFE_ORB:
             if (IsBattlerAlive(gBattlerAttacker)
                 && (IsBattlerTurnDamaged(gBattlerTarget) || gBattleStruct->moveDamage[gBattlerTarget]) // Needs the second check in case of Substitute

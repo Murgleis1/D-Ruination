@@ -2379,6 +2379,7 @@ static const u8 sText_HoldEffectDragonPower[] = _("Dragon Power");
 static const u8 sText_HoldEffectNormalPower[] = _("Normal Power");
 static const u8 sText_HoldEffectUpgrade[] = _("Upgrade");
 static const u8 sText_HoldEffectShellBell[] = _("Shell Bell");
+static const u8 sText_HoldEffectBloodStocking[] = _("Blood Stocking");
 static const u8 sText_HoldEffectLuckyPunch[] = _("Lucky Punch");
 static const u8 sText_HoldEffectMetalPowder[] = _("Metal Powder");
 static const u8 sText_HoldEffectThickClub[] = _("Thick Club");
@@ -2616,6 +2617,7 @@ static const u8 *const sHoldEffectNames[] =
     [HOLD_EFFECT_BOOSTER_ENERGY] = sText_HoldEffectBoosterEnergy,
     [HOLD_EFFECT_OGERPON_MASK] = sText_HoldEffectOgerponMask,
     [HOLD_EFFECT_BERSERK_GENE] = sText_HoldEffectBerserkGene,
+    [HOLD_EFFECT_BLOOD_STOCKING] = sText_HoldEffectBloodStocking,
 };
 static const u8 *GetHoldEffectName(u16 holdEffect)
 {

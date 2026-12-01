@@ -1644,8 +1644,12 @@
 // Emergent variants (bible §16.6 item 12): one-of-a-kind forms that emerged in Cormoria.
 #define SPECIES_RUFFLET_EMERGENT                        1526
 #define SPECIES_BRAVIARY_EMERGENT                       1527
+// Deliklaws (user 2026-11-29/30): a Delibird raised from death by Hollow Hill's curse; Krampird from Ghost Grey.
+// Its Blood form is the same Pokemon holding the Blood Stocking (+33% HP, Atk, Def, SpD, Spe; 25% lifesteal on contact).
+#define SPECIES_DELIBIRD_EMERGENT                       1528
+#define SPECIES_DELIBIRD_EMERGENT_BLOOD                 1529
 
-#define SPECIES_EGG                                     (SPECIES_BRAVIARY_EMERGENT + 1)
+#define SPECIES_EGG                                     (SPECIES_DELIBIRD_EMERGENT_BLOOD + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

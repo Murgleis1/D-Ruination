@@ -14660,6 +14660,21 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_SparklingOpal,
         .iconPalette = gItemIconPalette_SparklingOpal,
     },
+
+    [ITEM_BLOOD_STOCKING] =      // Dreamstone Ruination: Deliklaws's own (user 2026-11-30); found later in the game
+    {
+        .name = _("Blood Stocking"),
+        .price = 0,
+        .holdEffect = HOLD_EFFECT_BLOOD_STOCKING,
+        .description = COMPOUND_STRING(
+            "A stocking stiff with\n"
+            "old blood. Deliklaws\n"
+            "grows fierce with it."),
+        .pocket = POCKET_ITEMS,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 10,
+        .iconPic = gItemIcon_BloodStocking,
+        .iconPalette = gItemIconPalette_BloodStocking,
+    },
 };
-
-

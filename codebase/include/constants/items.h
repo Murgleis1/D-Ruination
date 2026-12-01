@@ -1028,7 +1028,9 @@
 #define ITEM_APEX_FRUIT 856   // Dreamstone Ruination: Tavern Sage, changes a Pokemon's ability
 #define ITEM_SPARKLING_OPAL 857   // Dreamstone Ruination: from the ice path's Arceus statue (key item)
 
-#define ITEMS_COUNT 858
+#define ITEM_BLOOD_STOCKING 858   // Dreamstone Ruination: Deliklaws's own hold item (its Blood form; 25% lifesteal on contact)
+
+#define ITEMS_COUNT 859
 #define ITEM_FIELD_ARROW ITEMS_COUNT
 
 

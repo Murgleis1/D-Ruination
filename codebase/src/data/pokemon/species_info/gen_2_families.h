@@ -6800,6 +6800,146 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sDelibirdLevelUpLearnset,
         .teachableLearnset = sDelibirdTeachableLearnset,
         .eggMoveLearnset = sDelibirdEggMoveLearnset,
+        .formSpeciesIdTable = sDelibirdFormSpeciesIdTable,
+    },
+
+    // Deliklaws (user 2026-11-29/30): Krampird of Ghost Grey (JoeyZeed). Stats: 429, and 555 holding the Blood
+    // Stocking (its Blood form: HP, Atk, Def, SpD and Spe x1.33); one of a kind, a single encounter.
+
+    [SPECIES_DELIBIRD_EMERGENT] =
+    {
+        .baseHP        = 91,
+        .baseAttack    = 91,
+        .baseDefense   = 61,
+        .baseSpeed     = 80,
+        .baseSpAttack  = 45,
+        .baseSpDefense = 61,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_ICE),
+        .catchRate = 25,
+        .expYield = 172,
+        .evYield_Attack = 2,
+        .genderRatio = MON_MALE,
+        .eggCycles = 25,
+        .friendship = 0,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_INTIMIDATE, ABILITY_CURSED_BODY, ABILITY_TOUGH_CLAWS },  // user 2026-11-30
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Deliklaws"),
+        .cryId = CRY_DELIBIRD,
+        .natDexNum = NATIONAL_DEX_DELIBIRD,
+        .categoryName = _("Krampus"),
+        .height = 12,
+        .weight = 240,
+        .description = COMPOUND_STRING(
+            "A Delibird that died in Hollow Hill\n"
+            "and rose again, warped by the curse\n"
+            "on those woods. It leaves no tracks,\n"
+            "even in fresh snow."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_DelibirdEmergent,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 3,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_SHAKE_GLOW_RED_SLOW,
+        .backPic = gMonBackPic_DelibirdEmergent,
+        .backPicSize = MON_COORDS_SIZE(56, 64),
+        .backPicYOffset = 2,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_RED,
+        .palette = gMonPalette_DelibirdEmergent,
+        .shinyPalette = gMonShinyPalette_DelibirdEmergent,
+        .iconSprite = gMonIcon_DelibirdEmergent,
+        .iconPalIndex = 1,
+        SHADOW(0, 10, SHADOW_SIZE_L)
+        FOOTPRINT(DelibirdEmergent)
+        OVERWORLD(
+            sPicTable_DelibirdEmergent,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_DelibirdEmergent,
+            gShinyOverworldPalette_DelibirdEmergent
+        )
+        .levelUpLearnset = sDelibirdEmergentLevelUpLearnset,
+        .teachableLearnset = sDelibirdEmergentTeachableLearnset,
+        .formSpeciesIdTable = sDelibirdFormSpeciesIdTable,
+        .formChangeTable = sDelibirdEmergentFormChangeTable,
+    },
+
+    [SPECIES_DELIBIRD_EMERGENT_BLOOD] =
+    {
+        .baseHP        = 121,
+        .baseAttack    = 121,
+        .baseDefense   = 81,
+        .baseSpeed     = 106,
+        .baseSpAttack  = 45,
+        .baseSpDefense = 81,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_ICE),
+        .catchRate = 25,
+        .expYield = 172,
+        .evYield_Attack = 2,
+        .genderRatio = MON_MALE,
+        .eggCycles = 25,
+        .friendship = 0,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_INTIMIDATE, ABILITY_CURSED_BODY, ABILITY_TOUGH_CLAWS },  // user 2026-11-30
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Deliklaws"),
+        .cryId = CRY_DELIBIRD,
+        .natDexNum = NATIONAL_DEX_DELIBIRD,
+        .categoryName = _("Krampus"),
+        .height = 12,
+        .weight = 240,
+        .description = COMPOUND_STRING(
+            "A Delibird that died in Hollow Hill\n"
+            "and rose again, warped by the curse\n"
+            "on those woods. It leaves no tracks,\n"
+            "even in fresh snow."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_DelibirdEmergent,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 3,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 10),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_SHAKE_GLOW_RED_SLOW,
+        .backPic = gMonBackPic_DelibirdEmergent,
+        .backPicSize = MON_COORDS_SIZE(56, 64),
+        .backPicYOffset = 2,
+        .backAnimId = BACK_ANIM_SHAKE_GLOW_RED,
+        .palette = gMonPalette_DelibirdEmergent,
+        .shinyPalette = gMonShinyPalette_DelibirdEmergent,
+        .iconSprite = gMonIcon_DelibirdEmergent,
+        .iconPalIndex = 1,
+        SHADOW(0, 10, SHADOW_SIZE_L)
+        FOOTPRINT(DelibirdEmergent)
+        OVERWORLD(
+            sPicTable_DelibirdEmergent,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_DelibirdEmergent,
+            gShinyOverworldPalette_DelibirdEmergent
+        )
+        .levelUpLearnset = sDelibirdEmergentLevelUpLearnset,
+        .teachableLearnset = sDelibirdEmergentTeachableLearnset,
+        .formSpeciesIdTable = sDelibirdFormSpeciesIdTable,
+        .formChangeTable = sDelibirdEmergentFormChangeTable,
     },
 #endif //P_FAMILY_DELIBIRD
 

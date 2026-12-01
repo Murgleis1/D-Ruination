@@ -628,6 +628,15 @@ static const struct FormChange sPalkiaFormChangeTable[] = {
 };
 #endif //P_FAMILY_PALKIA
 
+#if P_FAMILY_DELIBIRD
+// Deliklaws: holding the Blood Stocking makes it its Blood form; without it, back (user 2026-11-30)
+static const struct FormChange sDelibirdEmergentFormChangeTable[] = {
+    {FORM_CHANGE_ITEM_HOLD, SPECIES_DELIBIRD_EMERGENT, ITEM_NONE},
+    {FORM_CHANGE_ITEM_HOLD, SPECIES_DELIBIRD_EMERGENT_BLOOD, ITEM_BLOOD_STOCKING},
+    {FORM_CHANGE_TERMINATOR},
+};
+#endif //P_FAMILY_DELIBIRD
+
 #if P_FAMILY_GIRATINA
 static const struct FormChange sGiratinaFormChangeTable[] = {
     {FORM_CHANGE_ITEM_HOLD, SPECIES_GIRATINA_ALTERED, ITEM_NONE},

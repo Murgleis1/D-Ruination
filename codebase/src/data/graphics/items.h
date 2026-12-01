@@ -1907,6 +1907,8 @@ const u32 gItemIconPalette_OldKey[] = INCBIN_U32("graphics/items/icon_palettes/o
 // Dreamstone Ruination
 const u32 gItemIcon_SparklingOpal[] = INCBIN_U32("graphics/items/icons/sparkling_opal.4bpp.lz");
 const u32 gItemIconPalette_SparklingOpal[] = INCBIN_U32("graphics/items/icon_palettes/sparkling_opal.gbapal.lz");
+const u32 gItemIcon_BloodStocking[] = INCBIN_U32("graphics/items/icons/blood_stocking.4bpp.lz");
+const u32 gItemIconPalette_BloodStocking[] = INCBIN_U32("graphics/items/icon_palettes/blood_stocking.gbapal.lz");
 
 const u32 gItemIcon_Scanner[] = INCBIN_U32("graphics/items/icons/scanner.4bpp.lz");
 const u32 gItemIconPalette_Scanner[] = INCBIN_U32("graphics/items/icon_palettes/scanner.gbapal.lz");

@@ -2004,6 +2004,9 @@ static const struct SpriteFrameImage sPicTable_OctilleryF[] = {
 static const struct SpriteFrameImage sPicTable_Delibird[] = {
     overworld_ascending_frames(gObjectEventPic_Delibird, 4, 4),
 };
+static const struct SpriteFrameImage sPicTable_DelibirdEmergent[] = {
+    overworld_ascending_frames(gObjectEventPic_DelibirdEmergent, 4, 4),
+};
 #endif //P_FAMILY_DELIBIRD
 
 #if P_FAMILY_MANTINE

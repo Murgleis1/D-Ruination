@@ -8,6 +8,15 @@ import glob, json, re, sys
 
 PF = 'tools/learnset_helpers/porymoves_files/'
 FIRE_PARADE = ['Cyndaquil', 'Quilava', 'Typhlosion', 'Vulpix', 'Ninetales', 'Houndour', 'Houndoom']
+# Our own species' TM and tutor moves, whole (they are in no game's data)
+OWN = {
+    # Deliklaws (user 2026-11-30: Ghost, Ice and Flying, Drain Punch and Play Rough; no Dark coverage)
+    'DELIBIRD_EMERGENT': ['MOVE_ICE_FANG', 'MOVE_THIEF', 'MOVE_ICE_BEAM', 'MOVE_BLIZZARD', 'MOVE_HYPER_BEAM', 'MOVE_PROTECT',
+                          'MOVE_AERIAL_ACE', 'MOVE_WILL_O_WISP', 'MOVE_SHADOW_BALL', 'MOVE_SHADOW_CLAW', 'MOVE_ICICLE_CRASH',
+                          'MOVE_ICY_WIND', 'MOVE_TRIPLE_AXEL', 'MOVE_DRAIN_PUNCH', 'MOVE_ACROBATICS', 'MOVE_DUAL_WINGBEAT',
+                          'MOVE_POLTERGEIST', 'MOVE_PHANTOM_FORCE', 'MOVE_PLAY_ROUGH', 'MOVE_SWORDS_DANCE', 'MOVE_SUBSTITUTE',
+                          'MOVE_REST', 'MOVE_SLEEP_TALK', 'MOVE_FLY', 'MOVE_TAUNT', 'MOVE_BULK_UP', 'MOVE_BITTER_BLADE'],
+}
 BLADES = ['SLASH', 'NIGHT_SLASH', 'LEAF_BLADE', 'SACRED_SWORD', 'SHADOW_CLAW', 'DRAGON_CLAW',
           'METAL_CLAW', 'CRUSH_CLAW', 'HONE_CLAWS']
 
@@ -48,6 +57,9 @@ def main():
         for l in sorted(set(mons)):
             e = custom.setdefault(key(l), {'LevelMoves': [], 'PreEvoMoves': [], 'TMMoves': [], 'EggMoves': [], 'TutorMoves': []})
             e['TutorMoves'].append(mv)
+    for mon, mvs in OWN.items():
+        e = custom.setdefault(mon, {'LevelMoves': [], 'PreEvoMoves': [], 'TMMoves': [], 'EggMoves': [], 'TutorMoves': []})
+        e['TutorMoves'] = sorted(set(e['TutorMoves']) | set(mvs))
     json.dump(custom, open(PF + 'custom.json', 'w'), indent=2)
     md = []
     for mv, mons in lists.items():

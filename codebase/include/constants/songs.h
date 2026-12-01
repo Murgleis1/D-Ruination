@@ -572,6 +572,7 @@
 #define MUS_DR_MM_ROUTE15           633 // Dreamstone Ruination: MonoMyth's Route 15 theme (tools/monomyth/port_song.py), Route 11 (user)
 #define MUS_DR_CROWN_PELLUCA_PIANO  634 // Dreamstone Ruination: Pokemon Crown's route theme (its song 292) with our pedal piano for its guitar, harp, clarinet and flute: Pelluca Valley's theme (user)
 #define MUS_DR_LEGEND_UNFOLDS       635 // Dreamstone Ruination: MonoMyth's "A Legend Unfolds" (the museum legend), the whole cold open (user)
+#define MUS_DR_DELIKLAWS            636 // Dreamstone Ruination: Ghost Grey's battle theme (its song 341, a legendary slot), our soft pedal piano for its piano (eerier; user 2026-11-30): the Deliklaws fight
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 
