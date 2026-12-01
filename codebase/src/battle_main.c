@@ -411,6 +411,8 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_ROBBER] = { _("Robber"), 8 },
     [TRAINER_CLASS_SERVITOR] = { _("Servitor"), 10 },
     [TRAINER_CLASS_NECROMANCER] = { _("Necromancer"), 15 },
+    [TRAINER_CLASS_ACOLYTE] = { _("Acolyte"), 16 },
+    [TRAINER_CLASS_CARDINAL] = { _("Cardinal"), 30 },
 };
 
 static void (* const sTurnActionsFuncsTable[])(void) =

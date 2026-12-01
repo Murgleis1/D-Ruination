@@ -5221,6 +5221,12 @@ $(OBJEVENTGFXDIR)/people/dr_dale.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/dr_gram.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/dr_acolyte.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+$(OBJEVENTGFXDIR)/people/dr_cardinal.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+
 # --- Dreamstone Ruination: portrait dialogue busts (96x96, drawn as a BG0 window) ---
 # 80x80 MonoMyth-style busts (2026-11-16). -mwidth 10 -mheight 10 = a 10x10 tile block
 # in reading order. History: -mwidth 12 -mheight 12 = a 12x12 tile block in reading order, which is the

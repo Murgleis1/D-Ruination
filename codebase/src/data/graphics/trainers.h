@@ -469,6 +469,10 @@ const u32 gTrainerFrontPic_DrDale[] = INCBIN_U32("graphics/trainers/front_pics/d
 const u32 gTrainerPalette_DrDale[] = INCBIN_U32("graphics/trainers/front_pics/dr_dale.gbapal.lz");
 const u32 gTrainerFrontPic_DrGram[] = INCBIN_U32("graphics/trainers/front_pics/dr_gram.4bpp.lz");
 const u32 gTrainerPalette_DrGram[] = INCBIN_U32("graphics/trainers/front_pics/dr_gram.gbapal.lz");
+const u32 gTrainerFrontPic_DrAcolyte[] = INCBIN_U32("graphics/trainers/front_pics/dr_acolyte.4bpp.lz");
+const u32 gTrainerPalette_DrAcolyte[] = INCBIN_U32("graphics/trainers/front_pics/dr_acolyte.gbapal.lz");
+const u32 gTrainerFrontPic_DrCardinal[] = INCBIN_U32("graphics/trainers/front_pics/dr_cardinal.4bpp.lz");
+const u32 gTrainerPalette_DrCardinal[] = INCBIN_U32("graphics/trainers/front_pics/dr_cardinal.gbapal.lz");
 // DR_CAST end [gTrainerPalette_TemplarMaleINCBIN_U32]
 
 const u32 gTrainerFrontPic_QwilsquadBoss[] = INCBIN_U32("graphics/trainers/my_trainers/qwilsquad_boss.4bpp.lz");
@@ -694,6 +698,8 @@ const struct TrainerSprite gTrainerSprites[] =
     TRAINER_SPRITE(TRAINER_PIC_DR_FELIX, gTrainerFrontPic_DrFelix, gTrainerPalette_DrFelix),
     TRAINER_SPRITE(TRAINER_PIC_DR_DALE, gTrainerFrontPic_DrDale, gTrainerPalette_DrDale),
     TRAINER_SPRITE(TRAINER_PIC_DR_GRAM, gTrainerFrontPic_DrGram, gTrainerPalette_DrGram),
+    TRAINER_SPRITE(TRAINER_PIC_DR_ACOLYTE, gTrainerFrontPic_DrAcolyte, gTrainerPalette_DrAcolyte),
+    TRAINER_SPRITE(TRAINER_PIC_DR_CARDINAL, gTrainerFrontPic_DrCardinal, gTrainerPalette_DrCardinal),
 // DR_CAST end [TRAINER_SPRITETRAINER_PIC_TEMPLAR_MALE]
 };
 

@@ -2,8 +2,8 @@
 TRAINER_PIC_DR_<KEY> and OBJ_EVENT_GFX_DR_<KEY>, with every table entry they need. Idempotent: a name already
 registered only has its PNGs refreshed.
   python3 tools/art/register_trainer_sprite.py KEY Camel "comment" FRONT.png WALKER.png      (from the repo root)
-FRONT: 64x64; its corner colour is the background (index 0, transparent). WALKER: 144x32 (nine 16x32 frames), indexed,
-index 0 transparent. Both must have at most 16 colours."""
+FRONT: 64x64; its corner colour is the background (index 0, transparent). WALKER: 144x32 (nine 16x32 frames) or
+288x32 (nine 32x32 frames, a cloaked figure; 2026-12-01), indexed, index 0 transparent. Both at most 16 colours."""
 import re, sys
 import numpy as np
 from PIL import Image
@@ -38,7 +38,8 @@ def insert_after(p, anchor_re, text):
 def main(key, camel, note, front, walker):
     lo = key.lower(); K = 'DR_' + key; Cm = 'Dr' + camel
     f = indexed(front, True); assert f.size == (64, 64); f.save(C + 'graphics/trainers/front_pics/dr_%s.png' % lo)
-    w = indexed(walker, False); assert w.size == (144, 32) and w.mode == 'P'
+    w = indexed(walker, False); assert w.size in ((144, 32), (288, 32)) and w.mode == 'P'
+    wide = w.size[0] == 288; mw, fw, sz = (4, 32, 512) if wide else (2, 16, 256)
     w.save(C + 'graphics/object_events/pics/people/dr_%s.png' % lo, transparency=0)
     if ('OBJ_EVENT_GFX_%s ' % K) in rd('include/constants/event_objects.h'):
         print(key, 'already registered: pictures refreshed'); return
@@ -57,7 +58,7 @@ def main(key, camel, note, front, walker):
     wr('include/constants/trainers.h', s)
     # build rule and data
     insert_after('spritesheet_rules.mk', r'^\t\$\(GFX\) \$< \$@ -mwidth 2 -mheight 4$',
-                 '\n$(OBJEVENTGFXDIR)/people/dr_%s.4bpp: %%.4bpp: %%.png\n\t$(GFX) $< $@ -mwidth 2 -mheight 4\n' % lo)
+                 '\n$(OBJEVENTGFXDIR)/people/dr_%s.4bpp: %%.4bpp: %%.png\n\t$(GFX) $< $@ -mwidth %d -mheight 4\n' % (lo, mw))
     insert_after('src/data/graphics/trainers.h', r'^const u32 gTrainerPalette_Dr\w+\[\] = INCBIN',
                  'const u32 gTrainerFrontPic_%s[] = INCBIN_U32("graphics/trainers/front_pics/dr_%s.4bpp.lz");\n'
                  'const u32 gTrainerPalette_%s[] = INCBIN_U32("graphics/trainers/front_pics/dr_%s.gbapal.lz");\n' % (Cm, lo, Cm, lo))
@@ -67,14 +68,15 @@ def main(key, camel, note, front, walker):
                  'const u32 gObjectEventPic_%s[] = INCBIN_U32("graphics/object_events/pics/people/dr_%s.4bpp");\n'
                  'const u16 gObjectEventPal_%s[] = INCBIN_U16("graphics/object_events/pics/people/dr_%s.gbapal");\n' % (Cm, lo, Cm, lo))
     insert_after('src/data/object_events/object_event_pic_tables.h', r'^static const struct SpriteFrameImage sPicTable_Dr\w+\[\]',
-                 'static const struct SpriteFrameImage sPicTable_%s[] = { overworld_ascending_frames(gObjectEventPic_%s, 2, 4), };\n' % (Cm, Cm))
+                 'static const struct SpriteFrameImage sPicTable_%s[] = { overworld_ascending_frames(gObjectEventPic_%s, %d, 4), };\n' % (Cm, Cm, mw))
     s = rd('src/data/object_events/object_event_graphics_info.h')
-    s += ('\n// %s\nconst struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_%s = {\n    .tileTag = TAG_NONE,\n'
-          '    .paletteTag = OBJ_EVENT_PAL_TAG_%s,\n    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,\n    .size = 256,\n'
-          '    .width = 16,\n    .height = 32,\n    .paletteSlot = PALSLOT_NPC_1,\n    .shadowSize = SHADOW_SIZE_M,\n'
-          '    .inanimate = FALSE,\n    .compressed = FALSE,\n    .tracks = TRACKS_FOOT,\n    .oam = &gObjectEventBaseOam_16x32,\n'
-          '    .subspriteTables = sOamTables_16x32,\n    .anims = sAnimTable_Standard,\n    .images = sPicTable_%s,\n'
-          '    .affineAnims = gDummySpriteAffineAnimTable,\n};\n') % (note, Cm, K, Cm)
+    tmpl = ('\n// %s\nconst struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_%s = {\n    .tileTag = TAG_NONE,\n'
+            '    .paletteTag = OBJ_EVENT_PAL_TAG_%s,\n    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,\n    .size = SZ,\n'
+            '    .width = FW,\n    .height = 32,\n    .paletteSlot = PALSLOT_NPC_1,\n    .shadowSize = SHADOW_SIZE_M,\n'
+            '    .inanimate = FALSE,\n    .compressed = FALSE,\n    .tracks = TRACKS_FOOT,\n    .oam = &gObjectEventBaseOam_FWx32,\n'
+            '    .subspriteTables = sOamTables_FWx32,\n    .anims = sAnimTable_Standard,\n    .images = sPicTable_%s,\n'
+            '    .affineAnims = gDummySpriteAffineAnimTable,\n};\n').replace('SZ', str(sz)).replace('FW', str(fw))
+    s += tmpl % (note, Cm, K, Cm)
     wr('src/data/object_events/object_event_graphics_info.h', s)
     insert_after('src/data/object_events/object_event_graphics_info_pointers.h', r'^extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Dr\w+;',
                  'extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_%s;\n' % Cm)

@@ -187,7 +187,9 @@
 #define TRAINER_PIC_DR_FELIX              159   // Felix, the Servitor twin: pale brown hair, purple suit (tools/art/necropolis/twins)
 #define TRAINER_PIC_DR_DALE               160   // Dale Langerin, Necromancer: Kimaris's hair, black robe trimmed violet (tools/art/necropolis/dale)
 #define TRAINER_PIC_DR_GRAM               161   // Gram Langerin, Necromancer: Kimaris's hair, violet wizard's robe (tools/art/necropolis/gram)
-#define TRAINER_PIC_COUNT                 162
+#define TRAINER_PIC_DR_ACOLYTE            162   // Sword Cult acolyte (user 2026-12-01)
+#define TRAINER_PIC_DR_CARDINAL           163   // Sword Cult Cardinal (user 2026-12-01)
+#define TRAINER_PIC_COUNT                 164
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
@@ -498,8 +500,10 @@
 #define TRAINER_CLASS_ROBBER          0x7B   // Burglar Fenwick (user 2026-11-27)
 #define TRAINER_CLASS_SERVITOR        0x7C   // the Necropolis Trial: the twins Lugh and Felix (user 2026-11-29)
 #define TRAINER_CLASS_NECROMANCER     0x7D   // the Necropolis Trial: Dale and Gram Langerin (user 2026-11-29)
+#define TRAINER_CLASS_ACOLYTE         0x7E   // the Sword Cult's rank and file, Mt. Mirroh (user 2026-12-01)
+#define TRAINER_CLASS_CARDINAL        0x7F   // a masked Cardinal of the Sword Cult: Urbanus, Mt. Mirroh's summit (user 2026-12-01)
 
-#define TRAINER_CLASS_COUNT          0x7E
+#define TRAINER_CLASS_COUNT          0x80
 
 #define TRAINER_ENCOUNTER_MUSIC_MALE         0 // standard male encounter music
 #define TRAINER_ENCOUNTER_MUSIC_FEMALE       1 // standard female encounter music
