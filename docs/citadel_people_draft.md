@@ -1,4 +1,4 @@
-# Templar Citadel, stage 2: people, dialogue and trainers (DRAFT v1, 2026-11-30, for the user's review)
+# Templar Citadel, stage 2: people, dialogue and trainers (DRAFT v2, 2026-11-30: the user's notes on v1 taken in)
 
 The layered order (bible 16.10): the Citadel's maps are built and walked (the courtyard, the four houses, the cathedral
 and its offices). This is the people layer. Story pieces stay for stage 4 and are only noted here: Loulan meeting the
@@ -12,7 +12,7 @@ closed by the guard line; Ambrose is not yet in the cathedral.
 **Already in (kept as they are):** Loulan and her shiny Eiscue in the courtyard (the Rufflet reward); the three Route
 15 guards; the Tavern's four (healer, barkeep, sage, caretaker); the registry's Braviaries and Rufflets.
 
-**Dialogue rules:** a medieval manner; a hint or a piece of the world in every line; no "if X, then Y" shapes, no
+**Dialogue rules:** a medieval manner; clever medieval insults, mixed up, from rough or teasing speakers (user 2026-11-30); a hint or a piece of the world in every line; no "if X, then Y" shapes, no
 setup-and-payoff, no paired opposites, no balance turns, no cause and result in one line, no maxims or quotable
 closers; no em dashes; three or four sentences at most. Templars carry the "Templar" nameplate (as Loulan and the Route
 15 guards do); ordinary visitors have none.
@@ -28,11 +28,12 @@ Ambrose sets up a Braviary for the player); Loulan's standing in the order.
    "Welcome to the Citadel of the Arceus Templar. The church stands at the top of the stair, and the Tavern keeps a
    warm hearth for travellers. Mind the Braviaries on the east pad. They land wherever they please."
 2. **Arch guard, east** *(Templar, male)*
-   "Hold a moment and let me look at you. Hm. No black robe, no dagger up the sleeve. Pass, then, and Arceus keep you."
+   "Hold there, knave, and let me look at you. Hm. No black robe, no dagger up the sleeve. Pass, then, and Arceus keep
+   you."
 3. **Sister Brenna and Brother Aldous** *(trainers, Templar class, the female and male Templar fronts; sparring in the
    west yard, facing each other; a double battle, both at once, like Bend and Dover at Hollow Hill)*
-   - Brenna, before: "A new face in the yard! Aldous and I have been trading blows since matins. Stand there and we'll
-     take you on together."
+   - Brenna, before: "A new face in the yard! This great lubber and I have been trading blows since matins. Stand there
+     and we'll take you on together."
    - Defeat lines: Brenna "Well fought, stranger." / Aldous "My shield arm has gone numb."
    - Brenna, after: "Every Templar trains for the field, the priests too. Loulan bested the pair of us last winter with
      only that Eiscue of hers. Go and tell her we said so."
@@ -55,17 +56,18 @@ Ambrose sets up a Braviary for the player); Loulan's standing in the order.
 
 ### The armoury
 8. **The armourer** *(Templar, male)*
-   "Every blade in this room was forged in Mirroh and blessed in the nave. The Langerins send their own steel up for
-   blessing as well. Touch nothing, please. That rack still wants oiling."
+   "Arms come to this room from every corner of the empire. That halberd was forged in the capital, in Silversun
+   itself, and those axes came all the way from Mt. Ceram. Keep your fingers off them, you varlet. That rack still wants
+   oiling."
 
 ### The watch house
 9. **The watch captain** *(Templar, at the desk)*
    "The watch writes down every soul who comes through the arch. Your name is in the book now too, traveller. Word is
-   there are Marauders camped below the pass. The road gets a second patrol after dark."
+   there are Marauders camped below the pass, the thieving curs. The road gets a second patrol after dark."
 
 ### The cathedral: the nave
 10. **The priest at the altar** *(Templar priest)*
-    "Peace be with you, child. This nave was raised in Arceus's own colours. Sit as long as you like. The Archbishop
+    "Peace be with you, child. These walls were raised in Arceus's own colours. Sit as long as you like. The Archbishop
     leads vespers when his duties allow."
 11. **A pilgrim in the pews** *(man, no nameplate)*
     "Shh. I'm counting the panes in the rose window. I've lost my place twice now."
@@ -93,22 +95,28 @@ Ambrose sets up a Braviary for the player); Loulan's standing in the order.
 
 ### The Braviary registry
 17. **The registry keeper** *(Templar, female; at the ledger)*
-    - Before the Rufflet: "Every Braviary of the order is hatched and logged in this room. Mind your fingers near the
-      chicks. They think everything is a worm."
-    - With the Rufflet (Loulan's reward taken): "That's Loulan's chick at your side. Emergent stock. We have nothing
-      like it anywhere in the ledger."
+    - First talk, with the Emergent Rufflet (or its Braviary) in the party: "Arceus preserve us, Loulan's Emergent
+      chick! Look at the spread of those wings already, and it barely out of the shell. I've raised Braviaries thirty
+      years, the Hisuian line too, and never one with bones like that. Fully grown, I'd wager it outflies every bird in
+      my ledger."
+    - Every talk after (and the first, without it): "Every Braviary of the order hatches in this room and goes into my
+      ledger, the Hisuian line included. Vizier Moray took an odd-coloured Hisuian chick from us years ago, back when he
+      still came up here himself. Mind your fingers near the nests. The chicks think everything is a worm."
+    - *(The foreshadowing: Silas Moray's ace Thauma, a shiny Hisuian Braviary, was bred and hatched here; the player
+      meets him chapters later.)*
 
 ### The kitchen
 18. **The cook** *(the cook sprite)*
-    "Out of my kitchen unless you've come to peel turnips. Forty Templars to feed by vespers, and the bread's still
-    rising."
+    "Out of my kitchen, you scrub, unless you've come to peel turnips. Forty Templars to feed by vespers, and the bread's
+    still rising."
 19. **A scullion novice** *(chopping)*
-    "Cook gave me the onions again. Third day running. My eyes haven't stopped watering since matins."
+    "Cook called me a ninnyhammer and gave me the onions again. Third day running. My eyes haven't stopped watering
+    since matins."
 
 ### The storehouse
 20. **The quartermaster** *(Templar, male)*
-    "Grain, salt fish, lamp oil, candles. I count every sack each morning. The winter stores must last until the passes
-    thaw."
+    "Grain, salt fish, lamp oil, candles. I count every sack each morning. Some jackanapes has been at the honey jars
+    again. The winter stores must last until the passes thaw."
 
 ### The Sanctum
 Sealed (the shadow-self challenge, later). No one inside.
