@@ -1,0 +1,122 @@
+# Templar Citadel, stage 2: people, dialogue and trainers (DRAFT v1, 2026-11-30, for the user's review)
+
+The layered order (bible 16.10): the Citadel's maps are built and walked (the courtyard, the four houses, the cathedral
+and its offices). This is the people layer. Story pieces stay for stage 4 and are only noted here: Loulan meeting the
+player inside and leading them to the heart of the cathedral, Ambrose in the cathedral after Trial 1, the Templar at
+Mt. Mirroh's entrance who turns back a player who hasn't visited Ambrose, the chapter's ending in the nave.
+
+**When the player first arrives:** after Hollow Hill and Mirroh, usually before Trial 1 (the Citadel road is open to
+all; the Mt. Mirroh trail needs the Wraith Badge). Rip's band is loose below the pass (Maud on Route 13); Route 15 is
+closed by the guard line; Ambrose is not yet in the cathedral.
+
+**Already in (kept as they are):** Loulan and her shiny Eiscue in the courtyard (the Rufflet reward); the three Route
+15 guards; the Tavern's four (healer, barkeep, sage, caretaker); the registry's Braviaries and Rufflets.
+
+**Dialogue rules:** a medieval manner; a hint or a piece of the world in every line; no "if X, then Y" shapes, no
+setup-and-payoff, no paired opposites, no balance turns, no cause and result in one line, no maxims or quotable
+closers; no em dashes; three or four sentences at most. Templars carry the "Templar" nameplate (as Loulan and the Route
+15 guards do); ordinary visitors have none.
+
+**What the lines seed:** the Route 15 incident; the Marauders below the pass; the Sword Cult on the mountain; Silas Moray's
+reach into the order (bible 07: some bishops are secretly cult-aligned); the Braviary post (the chapter's ending, where
+Ambrose sets up a Braviary for the player); Loulan's standing in the order.
+
+## Roster (21 new people; two of them trainers, fought as one double battle)
+
+### The courtyard (`TemplarCitadel`)
+1. **Arch guard, west** *(Templar, female; at the open arch)*
+   "Welcome to the Citadel of the Arceus Templar. The church stands at the top of the stair, and the Tavern keeps a
+   warm hearth for travellers. Mind the Braviaries on the east pad. They land wherever they please."
+2. **Arch guard, east** *(Templar, male)*
+   "Hold a moment and let me look at you. Hm. No black robe, no dagger up the sleeve. Pass, then, and Arceus keep you."
+3. **Sister Brenna and Brother Aldous** *(trainers, Templar class, the female and male Templar fronts; sparring in the
+   west yard, facing each other; a double battle, both at once, like Bend and Dover at Hollow Hill)*
+   - Brenna, before: "A new face in the yard! Aldous and I have been trading blows since matins. Stand there and we'll
+     take you on together."
+   - Defeat lines: Brenna "Well fought, stranger." / Aldous "My shield arm has gone numb."
+   - Brenna, after: "Every Templar trains for the field, the priests too. Loulan bested the pair of us last winter with
+     only that Eiscue of hers. Go and tell her we said so."
+   - Aldous, after: "Sister Brenna will have me running the wall at dawn for that. Twice round, in the snow. Arceus give
+     me strength."
+   - **Teams: yours to pick** (Route 13's are 17-20; the Wraith Badge cap is 18).
+4. **The Braviary handler** *(Templar, male; on the landing pad beside a Braviary)*
+   "Easy, girl. This one flew letters to the chapterhouse in Silversun and back in three days. The Archbishop keeps a
+   dozen of them for messages the roads are too slow to carry."
+5. **A pilgrim** *(old woman, no nameplate; at the fountain)*
+   "I walked up from Mirroh to pray at the four statues. My knees will tell me about it for a week. They say the
+   Archbishop himself blesses this water each spring."
+
+### The barracks
+6. **An off-duty Templar** *(polishing a breastplate)*
+   "Third watch tonight on the Route 15 line. Nobody tells us what happened down there. Our orders are to turn back
+   everyone, merchants included."
+7. **A sleeping Templar** *(in a bunk)*
+   "Mmph... five more minutes, Sister... the bell hasn't rung yet..."
+
+### The armoury
+8. **The armourer** *(Templar, male)*
+   "Every blade in this room was forged in Mirroh and blessed in the nave. The Langerins send their own steel up for
+   blessing as well. Touch nothing, please. That rack still wants oiling."
+
+### The watch house
+9. **The watch captain** *(Templar, at the desk)*
+   "The watch writes down every soul who comes through the arch. Your name is in the book now too, traveller. Word is
+   there are Marauders camped below the pass. The road gets a second patrol after dark."
+
+### The cathedral: the nave
+10. **The priest at the altar** *(Templar priest)*
+    "Peace be with you, child. This nave was raised in Arceus's own colours. Sit as long as you like. The Archbishop
+    leads vespers when his duties allow."
+11. **A pilgrim in the pews** *(man, no nameplate)*
+    "Shh. I'm counting the panes in the rose window. I've lost my place twice now."
+12. **A cleric by the cloister door** *(Templar cleric)*
+    "The offices lie off the cloister walks either side. The registry is noisy, I warn you. The Braviaries shriek
+    something terrible at feeding time."
+
+### Ambrose's study (before Trial 1; Ambrose himself is stage 4)
+13. **A novice clerk** *(Templar, young)*
+    "His Grace has gone up to pray and asked that no one disturb him. I can take a message. The pile on his desk is
+    already taller than I am."
+
+### The bishops' hall
+14. **Bishop, the elder** *(Templar priest)*
+    "The Archbishop carries the whole order on his shoulders these days. We counsel him as best we can. Arceus grant
+    him clear sight."
+15. **Bishop, the smiling one** *(Templar cleric; a seed: one of the cult-aligned bishops, bible 07)*
+    "Come up from Mirroh, have you? You'll be wanting the mountain next, I expect. Vizier Silas Moray sends the order a
+    gift every season. Such a generous friend to us."
+
+### The dormitory
+16. **A novice** *(Templar, young, by a bed)*
+    "I took my vows only last month. Sister Loulan says the first winter is the hardest. My feet haven't been warm since
+    I arrived."
+
+### The Braviary registry
+17. **The registry keeper** *(Templar, female; at the ledger)*
+    - Before the Rufflet: "Every Braviary of the order is hatched and logged in this room. Mind your fingers near the
+      chicks. They think everything is a worm."
+    - With the Rufflet (Loulan's reward taken): "That's Loulan's chick at your side. Emergent stock. We have nothing
+      like it anywhere in the ledger."
+
+### The kitchen
+18. **The cook** *(the cook sprite)*
+    "Out of my kitchen unless you've come to peel turnips. Forty Templars to feed by vespers, and the bread's still
+    rising."
+19. **A scullion novice** *(chopping)*
+    "Cook gave me the onions again. Third day running. My eyes haven't stopped watering since matins."
+
+### The storehouse
+20. **The quartermaster** *(Templar, male)*
+    "Grain, salt fish, lamp oil, candles. I count every sack each morning. The winter stores must last until the passes
+    thaw."
+
+### The Sanctum
+Sealed (the shadow-self challenge, later). No one inside.
+
+## Sprites
+All from what's already in: `TEMPLAR` and `TEMPLAR_MALE` (overworld and trainer fronts), `DR_TEMPLAR_PRIEST`,
+`DR_TEMPLAR_CLERIC`, `DR_COOK`; the old woman and the man from the Mirroh cast. No new art unless you want the novices
+or the bishops told apart.
+
+## Next, after approval
+Placements as a mock on each map, then build, walk every line in the emulator, commit.
