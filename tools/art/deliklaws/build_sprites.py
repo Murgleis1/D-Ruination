@@ -82,7 +82,7 @@ def black_palette(grey, shiny):
     return out
 
 
-VIOLET_DARK, VIOLET_LIGHT = (24, 0, 48), (136, 64, 200)
+VIOLET_DARK, VIOLET_LIGHT = (16, 16, 20), (104, 104, 112)   # ghastly dark grey (user 2026-11-30: was violet, before that black)
 
 
 def violet(c, lo=29, hi=107):
@@ -181,7 +181,7 @@ def main():
         o = np.array(pal, np.uint8)[a]; o[a == 0] = clear
         return Image.fromarray(o).resize((a.shape[1] * s, a.shape[0] * s), 0)
     S = Image.new('RGB', (1240, 560), (32, 32, 38)); d = ImageDraw.Draw(S)
-    d.text((10, 6), 'Deliklaws: the full set. Top normal, bottom shiny (violet).', fill=(255, 255, 255))
+    d.text((10, 6), 'Deliklaws: the full set. Top normal, bottom shiny (ghastly dark grey).', fill=(255, 255, 255))
     for row, (lab, pal_b, pal_o) in enumerate((('normal', normal, owpal_n), ('shiny', shiny, owpal_s))):
         y = 30 + row * 265
         S.paste(rgb(fa, pal_b, 3), (10, y)); S.paste(rgb(ba, pal_b, 3), (210, y))

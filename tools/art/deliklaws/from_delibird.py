@@ -25,7 +25,7 @@ PALETTE = read_jasc(os.path.join(C, 'graphics/pokemon/delibird/overworld_normal.
 SHINY = list(PALETTE)
 def _violet(c, lo=20, hi=200):
     L = (c[0] * 299 + c[1] * 587 + c[2] * 114) / 1000; t = min(1.0, max(0.0, (L - lo) / (hi - lo)))
-    return tuple(int(round((a + (b - a) * t) / 8) * 8) for a, b in zip((24, 0, 48), (136, 64, 200)))
+    return tuple(int(round((a + (b - a) * t) / 8) * 8) for a, b in zip((16, 16, 20), (104, 104, 112)))   # ghastly dark grey (user 2026-11-30)
 for i in (5, 6, 8, 9, 10, 11, DG, GR, LG):
     SHINY[i] = _violet(PALETTE[i])
 
