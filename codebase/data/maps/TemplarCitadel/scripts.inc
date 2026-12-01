@@ -251,7 +251,7 @@ TemplarCitadel_EventScript_Route15Guard_Text_0:
 
 DR_Citadel_Loulan_Text_0:
 # 41 "data/maps/TemplarCitadel/scripts.pory"
-	.string "Templar$"
+	.string "Loulan$"
 
 DR_Citadel_Loulan_Text_1:
 # 43 "data/maps/TemplarCitadel/scripts.pory"

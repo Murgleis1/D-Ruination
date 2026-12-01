@@ -47,7 +47,7 @@ script DR_R11_Theft {
     waitmovement(0)
     playbgm(MUS_ENCOUNTER_AQUA, FALSE)
     delay(20)
-    speakername("Templar")
+    speakername("???")             // Loulan, not yet introduced (user 2026-12-01)
     msgbox(format("Give it back! That chick is in the Archbishop's own keeping!"))
     speakername("Goon")
     msgbox(format("Then the Archbishop ought to keep it better. Rip will pay well for a bird like this."))
@@ -82,8 +82,8 @@ script DR_R11_Theft {
 script DR_R11_Loulan {
     lock
     faceplayer
-    speakername("Templar")
-    msgbox(format("Rainhawk, thank Arceus. Those were Marauders, and they've taken a Rufflet chick unlike any other living, one I was raising for Archbishop Ambrose.\pI took a blow to the arm and can't give chase. Please, bring it back to me. I'll be waiting for you at Templar HQ, north of Mirroh."))
+    speakername("Loulan")          // she gives her name here (user 2026-12-01)
+    msgbox(format("Rainhawk, thank Arceus. I am Loulan, a knight of the Arceus Templar. Those were Marauders, and they've taken a Rufflet chick unlike any other living, one I was raising for Archbishop Ambrose.\pI took a blow to the arm and can't give chase. Please, bring it back to me. I'll be waiting for you at Templar HQ, north of Mirroh."))
     speakername(NULL)
     closemessage
     getplayerxy(VAR_0x8004, VAR_0x8005)

@@ -34,10 +34,16 @@ def sheet(path, cols=4):
 import struct as _st
 from walklib import Grid
 EWB=0x021000
+import re as _re
+_MAPF = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'codebase', 'pokeemerald.map')
+def _sym(name):
+    """a symbol's address from the build's map file (the object table moves when EWRAM data grows; 2026-12-01)"""
+    m = _re.search(r'^\s+(0x[0-9a-f]+)\s+%s\s*$' % name, open(_MAPF).read(), _re.M); return int(m.group(1), 16)
+G_OBJ_EVENTS = _sym('gObjectEvents')
 def objs():
     st=bytes(g.state()); out={}
     for i in range(16):
-        b=EWB+(0x02001888-0x02000000)+i*0x24
+        b=EWB+(G_OBJ_EVENTS-0x02000000)+i*0x24
         if not st[b]&1: continue
         lid=st[b+8]; x,y=_st.unpack_from('<hh',st,b+0x10); out[lid]=(x-7,y-7,bool(st[b+2]&1))
     return out

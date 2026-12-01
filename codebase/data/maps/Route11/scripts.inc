@@ -130,9 +130,9 @@ DR_R11_Loulan::
 # 84 "data/maps/Route11/scripts.pory"
 	faceplayer
 # 85 "data/maps/Route11/scripts.pory"
-	speakername DR_R11_Theft_Text_0
+	speakername DR_R11_Loulan_Text_0
 # 86 "data/maps/Route11/scripts.pory"
-	msgbox DR_R11_Loulan_Text_0
+	msgbox DR_R11_Loulan_Text_1
 # 87 "data/maps/Route11/scripts.pory"
 	speakername NULL
 # 88 "data/maps/Route11/scripts.pory"
@@ -380,7 +380,7 @@ DR_R11_Loulan_Movement_3:
 
 DR_R11_Theft_Text_0:
 # 50 "data/maps/Route11/scripts.pory"
-	.string "Templar$"
+	.string "???$"
 
 DR_R11_Theft_Text_1:
 # 51 "data/maps/Route11/scripts.pory"
@@ -407,11 +407,17 @@ DR_R11_Theft_Text_5:
 	.string "were gone.$"
 
 DR_R11_Loulan_Text_0:
+# 85 "data/maps/Route11/scripts.pory"
+	.string "Loulan$"
+
+DR_R11_Loulan_Text_1:
 # 86 "data/maps/Route11/scripts.pory"
-	.string "Rainhawk, thank Arceus. Those were\n"
-	.string "Marauders, and they've taken a Rufflet\l"
-	.string "chick unlike any other living, one I was\l"
-	.string "raising for Archbishop Ambrose.\p"
+	.string "Rainhawk, thank Arceus. I am Loulan, a\n"
+	.string "knight of the Arceus Templar. Those\l"
+	.string "were Marauders, and they've taken a\l"
+	.string "Rufflet chick unlike any other living,\l"
+	.string "one I was raising for Archbishop\l"
+	.string "Ambrose.\p"
 	.string "I took a blow to the arm and can't give\n"
 	.string "chase. Please, bring it back to me. I'll\l"
 	.string "be waiting for you at Templar HQ, north\l"

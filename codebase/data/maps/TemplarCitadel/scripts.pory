@@ -38,12 +38,12 @@ script DR_Citadel_LoulanFlags {
 script DR_Citadel_Loulan {
     lock
     faceplayer
-    speakername("Templar")
+    speakername("Loulan")
     if (flag(FLAG_DR_LOULAN_REWARD_GIVEN)) {
         msgbox(format("It does my heart good to see that chick thriving at your side. The Archbishop says such a bird chooses one master in its life, and never a second. Keep a hand on your purse besides; Rip and his sort turn up wherever coin travels."))
     } elif (flag(FLAG_DR_RUFFLET_RESCUED)) {
         msgbox(format("You brought it back! And look at it, perched on your arm as if it were born there."))
-        speakername("Templar")
+        speakername("Loulan")
         message(format("The Archbishop and I are agreed: it has chosen you, and it would only pine in our cages. Keep it, and take one of these for your trouble."))
         waitmessage
         dynmultichoice(17, 6, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "Metronome", "Quick Claw")
