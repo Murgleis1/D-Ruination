@@ -139,12 +139,8 @@ def main():
     open(OUT + '/normal.pal', 'w').write(jasc(normal)); open(OUT + '/shiny.pal', 'w').write(jasc(shiny))
     # the follower
     down0 = grid(F.DOWN0)                     # the icon's drawing
-    seq = [grid(f) for f in from_delibird.build()]   # the follower: Delibird's own frames, made Deliklaws (user 2026-11-30)
-    ow = np.zeros((32, 192), np.uint8)
-    for k, rows in enumerate(seq):
-        ow[:, k * 32:k * 32 + 32] = [[OW[c][0] for c in r] for r in rows]
-    owpal_n = [v[1] for v in sorted(OW.values())] + [(0, 0, 0)] * (16 - len(OW))
-    owpal_s = [v[2] for v in sorted(OW.values())] + [(0, 0, 0)] * (16 - len(OW))
+    ow = np.hstack(from_delibird.build())     # the follower: Delibird's own frames, made Deliklaws (user 2026-11-30)
+    owpal_n, owpal_s = from_delibird.PALETTE, from_delibird.SHINY
     save_indexed(ow, owpal_n, OUT + '/overworld.png')
     open(OUT + '/overworld_normal.pal', 'w').write(jasc(owpal_n)); open(OUT + '/overworld_shiny.pal', 'w').write(jasc(owpal_s))
     # the icon: Ghost Grey's own (user 2026-11-30), its greys given Deliklaws's colours in Emerald's icon palette 1

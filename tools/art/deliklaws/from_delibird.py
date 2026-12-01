@@ -1,81 +1,90 @@
-"""Deliklaws's follower, made from Delibird's own follower sprite (user 2026-11-30: "copy the Delibird sprite and just
-modify it based on the menu icon"): Delibird's six frames keep their shape and poses; its colours are mapped (the
-crest a green cap, the head a white mane, the belly and the sack a dark red body, the feet green), then Deliklaws's own
-features are drawn on: the tall cap with its white bobble, the toothed grin where the beak was, round white eyes,
-white claws dipped red. -> frames (lists of 32 strings, the letters of frames.py)."""
+"""Deliklaws's follower: Delibird's own follower sprite, pixel for pixel and in its own colours (its eyes are right as
+they are: user 2026-11-30), with three things changed (the user: "it needs the green hat and the teeth and the
+claws"):
+  * the green hat: Delibird's red crest made green, and above it a tall cap with a white bobble;
+  * the teeth: the beak replaced by the menu icon's grin, a red band over its teeth;
+  * the claws: the icon's white talons with red tips, on the ends of the wings.
+Works in Delibird's palette indices (overworld_normal.pal: 1 dark grey, 2 shade, 3 black, 4 white, 5 dark red, 6 red,
+7 light shade, 8 mid red, 9-11 yellows), with three greens added at 12-14.
+-> build(): six 32x32 index arrays; PALETTE / SHINY: the 16 colours, normal and black."""
 import os
 import numpy as np
 from PIL import Image
 C = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'codebase')
-HEAD_END = {0: 22, 1: 22, 2: 21, 3: 21, 4: 22, 5: 22}       # the last row of the head, frame by frame
+DG, GR, LG = 12, 13, 14
 
 
-def mapped():
-    a = np.array(Image.open(os.path.join(C, 'graphics/pokemon/delibird/overworld.png')))
-    out = []
-    for k in range(6):
-        f = a[:, k * 32:k * 32 + 32]; rows = []
-        for y in range(32):
-            r = ''
-            for x in range(32):
-                v = int(f[y, x]); head = y <= HEAD_END[k]
-                r += {0: '.', 1: 'K', 3: 'K', 2: 'l' if head else 'R', 4: 'w' if head else 'p', 7: 'l' if head else 'r',
-                      5: 'G' if head else 'R', 8: 'h' if head else 'R', 6: 'H' if head else 'r'}.get(
-                      v, 'Y' if y <= 24 else ('G' if v == 9 else 'h'))
-            rows.append(list(r))
-        out.append(rows)
-    return out
+def read_jasc(p):
+    L = open(p).read().split('\n'); return [tuple(int(v) for v in l.split()) for l in L[3:19] if l.strip()]
 
 
-# Taken from the menu icon (Ghost Grey's Krampird icon, user 2026-11-30: "take its teeth, eyes and claws style from the
-# icon"), its pixels read as our letters (its outline K, white w, light grey l, dark grey d, red B, pink p):
-ICON_GRIN = ['KBBBBBBBK', 'KBlwwwlBK', 'KBBBBBBBK']  # the red band, the teeth set in red, the red again (rows 19-21)
-ICON_CLAW = ['  KKp ', ' Kwwpd', 'KwBwK ', 'KBKl  ', ' KKB  ']   # its left claw (rows 20-24): white talons, red tips
+PALETTE = read_jasc(os.path.join(C, 'graphics/pokemon/delibird/overworld_normal.pal'))[:12] + \
+    [(24, 56, 16), (48, 96, 32), (56, 128, 48), (0, 0, 0)]
+# the black shiny: the white stays white; the hat, the reds and the yellows go black (Ghost Grey's grey made black)
+SHINY = list(PALETTE)
+for i, c in {5: (16, 16, 24), 6: (40, 40, 48), 8: (24, 24, 32), 9: (16, 16, 24), 10: (48, 48, 56), 11: (32, 32, 40),
+             DG: (8, 8, 16), GR: (24, 24, 32), LG: (40, 40, 48)}.items():
+    SHINY[i] = c
+
+# letters for the pieces drawn on: K black, w white, l shade, d dark grey, R mid red, B red, G/h/H the greens
+L = {'K': 3, 'w': 4, 'l': 2, 'd': 1, 'R': 8, 'B': 6, 'p': 8, 'G': DG, 'h': GR, 'H': LG}
+ICON_CLAW = ['  KKp ', ' Kwwpd', 'KwBwK ', 'KBKl  ', ' KKB  ']   # the icon's left claw (its rows 20-24)
 
 
-def claw(fr, y, x, mirror=False):
-    for i, row in enumerate(ICON_CLAW):
-        put(fr, y + i, x, row[::-1] if mirror else row)
-
-
-def put(fr, y, x, s):
+def put(f, y, x, s):
     for i, c in enumerate(s):
-        if c != ' ': fr[y][x + i] = c
+        if c != ' ': f[y, x + i] = L[c]
 
 
-def cap(fr, x0, y0):
-    """the tall cap with its bobble: bobble at (x0..x0+4, y0..y0+2), the spire down to the crest"""
-    put(fr, y0, x0 + 1, 'KKK'); put(fr, y0 + 1, x0, 'KwwwK'); put(fr, y0 + 2, x0, 'KwlwK')
-    put(fr, y0 + 3, x0, ' KhK'); put(fr, y0 + 4, x0 - 1, ' KhHK'); put(fr, y0 + 5, x0 - 2, ' KhHHK')
+def claw(f, y, x, mirror=False):
+    for i, row in enumerate(ICON_CLAW):
+        put(f, y + i, x, row[::-1] if mirror else row)
+
+
+def cap(f, x0, y0):
+    """the tall cap, from its bobble (x0..x0+4, y0..y0+2) down toward the crest"""
+    put(f, y0, x0 + 1, 'KKK'); put(f, y0 + 1, x0, 'KwwwK'); put(f, y0 + 2, x0, 'KwlwK')
+    put(f, y0 + 3, x0, ' KhK'); put(f, y0 + 4, x0 - 1, ' KhHK'); put(f, y0 + 5, x0 - 2, ' KhHHK')
+
+
+def green_crest(f, last_row):
+    """Delibird's red crest (its reds on the head) made green"""
+    for y in range(last_row + 1):
+        for x in range(32):
+            f[y, x] = {5: DG, 8: GR, 6: LG}.get(int(f[y, x]), f[y, x])
+
+
+def feathers(f, last_row):
+    """the beak gone: its yellows become white feathers, the darkest of them the feathers' shade"""
+    for y in range(last_row + 1):
+        for x in range(32):
+            v = int(f[y, x])
+            if v in (9, 10, 11): f[y, x] = 7 if v == 9 else 4
 
 
 def build():
-    F = mapped()
-    for k in (0, 1):                                   # facing down
+    a = np.array(Image.open(os.path.join(C, 'graphics/pokemon/delibird/overworld.png')))
+    F = [a[:, k * 32:k * 32 + 32].copy() for k in range(6)]
+    for k in (0, 1):                     # facing down
         f = F[k]
-        cap(f, 16, 7)
-        put(f, 13, 13, 'KhHHK')
-        for y in range(14, 23): put(f, y, 9, 'wwwwwwwwwwwww')      # the face cleared to white (below: its beard)
-        put(f, 12, 14, 'KhHHK'); put(f, 13, 12, 'KGhHhGK')          # the cap's brim, above the eyes
-        # the icon's face, as it has it: the eyes side by side (dark, white, white; dark, white, white), ringed in
-        # black, and right under them the grin: a red band, the teeth set in red, the red again
-        for x in (10, 17):                                           # each eye: white, ringed, its pupil low and
-            put(f, 15, x, ' KK '); put(f, 16, x, 'KwwK'); put(f, 17, x, 'KKwK'); put(f, 18, x, ' KK ')   # to the left
-        for i, row in enumerate(ICON_GRIN): put(f, 19 + i, 11, row)
-        put(f, 22, 12, 'KKKKKKK')
-        claw(f, 22, 3); claw(f, 22, 23, mirror=True)                 # the icon's claws, at the ends of the wings
-    for k in (2, 3):                                   # facing up
+        green_crest(f, 17); cap(f, 16, 7); put(f, 13, 14, 'GGG')
+        feathers(f, 23)
+        # the mouth, by hand, below the beak's place: its top line, the teeth, the red within
+        put(f, 21, 11, 'KKKKKKKKK')
+        put(f, 22, 11, 'KwKwKwKwK')
+        put(f, 23, 12, 'KBBBBBK')
+        claw(f, 22, 4); claw(f, 22, 22, mirror=True)
+    for k in (2, 3):                     # facing up
         f = F[k]
-        cap(f, 16, 8)
-        put(f, 14, 13, 'KhHHK')
-        claw(f, 22, 3); claw(f, 22, 23, mirror=True)
-    for k in (4, 5):                                   # facing left
+        green_crest(f, 18); cap(f, 16, 8); put(f, 14, 14, 'GGG')
+        claw(f, 21, 3); claw(f, 21, 23, mirror=True)
+    for k in (4, 5):                     # facing left
         f = F[k]
+        green_crest(f, 17)
         put(f, 6, 11, 'KKK'); put(f, 7, 10, 'KwwwK'); put(f, 8, 10, 'KwlwK')
-        put(f, 9, 11, 'KhK'); put(f, 10, 11, 'KhHK'); put(f, 11, 11, 'KhHK')   # the cap, widening to the crest
-        put(f, 12, 11, 'KGhHK'); put(f, 13, 11, 'KGhHK')
-        for y in range(14, 23): put(f, y, 7, 'wwwwwwwww')
-        put(f, 14, 11, ' KK '); put(f, 15, 11, 'KwwK'); put(f, 16, 11, 'KKwK'); put(f, 17, 11, ' KK ')  # the eye
-        put(f, 18, 6, 'KBBBBK'); put(f, 19, 6, 'KBwwlK'); put(f, 20, 6, 'KBBBBK'); put(f, 21, 7, 'KKKK')  # its grin
-        claw(f, 23, 3)                                               # a claw reaching forward
-    return [[''.join(r).replace('Y', 'r') for r in f] for f in F]    # any beak left under the grin: body
+        put(f, 9, 11, 'KhK'); put(f, 10, 11, 'KhHK'); put(f, 11, 11, 'KhHK')
+        feathers(f, 23)
+        # the mouth, by hand, where the beak was
+        put(f, 20, 8, 'KKKKK'); put(f, 21, 8, 'KwKwK'); put(f, 22, 9, 'KBBK')
+        claw(f, 23, 5)
+    return F
