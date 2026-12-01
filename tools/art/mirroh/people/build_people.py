@@ -90,6 +90,7 @@ mart DR_MP_ShopStock {
  27: ('DR_MP_Widow', npc('DR_MP_Widow', "I leave a loaf at the gate every night for my Harald. He's lain in the Necropolis grounds these three years. The loaf is always gone by morning."), None, 0),
  28: ('DR_MP_WoodFather', None, None, 0),        # the Deliklaws quest's: MirrohSnowyHouse/scripts.pory, above this block
  29: ('DR_MP_WoodChild', None, None, 0),        # the Deliklaws quest's: MirrohSnowyHouse/scripts.pory, above this block
+ 35: ('DR_MP_WoodWife', None, None, 0),         # the Deliklaws quest's: MirrohSnowyHouse/scripts.pory, above this block
  30: ('DR_MP_OldSoldier', npc('DR_MP_OldSoldier', "I served under Gideon Valic during the Sinnoh campaign when the Vizier of War was at his most tenacious. Sevii was after my time, but I heard what happened at the northern beaches.\\pBy all accounts Boran Surge drove you lads hard there. A vile man, so they say... you are lucky to be alive."), None, 0),
  31: ('DR_MP_Keeper', npc('DR_MP_Keeper', "Beyond this door lies the Lake of Lament. Four bonfires stand cold on the ice below, and Lord Kimaris's chamber opens to the Trainer who lights them all."), None, 0),
  32: ('DR_MP_Pilgrim', npc('DR_MP_Pilgrim', "I walked here all the way from the capital to lay flowers for my grandmother. Every great family in the empire has someone buried in the Necropolis. The Langerins tend them all."), None, 0),

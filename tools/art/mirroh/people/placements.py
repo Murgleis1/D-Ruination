@@ -52,6 +52,7 @@ P = {
     'MirrohSnowyHouse': [
         (28, 'Woodsman, the father', 'DR_WOODSMAN', 7, 3, 'D'),
         (29, 'His child', 'DR_KID_E', 3, 6, 'R'),
+        (35, 'His wife, seated at the table (user 2026-12-01)', 'DR_COMMONER_WOMAN_A', 3, 2, 'L'),
     ],
     'MirrohTownhouse': [
         (30, 'Old soldier', 'DR_OLD_MAN', 10, 4, 'D'),

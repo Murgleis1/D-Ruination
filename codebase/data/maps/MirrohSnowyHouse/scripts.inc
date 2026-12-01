@@ -181,23 +181,52 @@ DR_MSH_FatherAfter_3:
 	goto DR_MSH_FatherAfter_1
 
 
-DR_MP_WoodChild::
-# 105 "data/maps/MirrohSnowyHouse/scripts.pory"
-	lock
+DR_MP_WoodWife::
 # 106 "data/maps/MirrohSnowyHouse/scripts.pory"
-	faceplayer
+	lock
 # 107 "data/maps/MirrohSnowyHouse/scripts.pory"
+	faceplayer
+# 108 "data/maps/MirrohSnowyHouse/scripts.pory"
+	compare VAR_DR_DELIKLAWS, 6
+	goto_if_ge DR_MP_WoodWife_2
+# 110 "data/maps/MirrohSnowyHouse/scripts.pory"
+	compare VAR_DR_DELIKLAWS, 1
+	goto_if_ge DR_MP_WoodWife_3
+# 113 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MP_WoodWife_Text_2
+DR_MP_WoodWife_1:
+# 115 "data/maps/MirrohSnowyHouse/scripts.pory"
+	release
+	end
+
+DR_MP_WoodWife_2:
+# 109 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MP_WoodWife_Text_0
+	goto DR_MP_WoodWife_1
+
+DR_MP_WoodWife_3:
+# 111 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MP_WoodWife_Text_1
+	goto DR_MP_WoodWife_1
+
+
+DR_MP_WoodChild::
+# 120 "data/maps/MirrohSnowyHouse/scripts.pory"
+	lock
+# 121 "data/maps/MirrohSnowyHouse/scripts.pory"
+	faceplayer
+# 122 "data/maps/MirrohSnowyHouse/scripts.pory"
 	compare VAR_DR_DELIKLAWS, 6
 	goto_if_ge DR_MP_WoodChild_2
-# 110 "data/maps/MirrohSnowyHouse/scripts.pory"
+# 125 "data/maps/MirrohSnowyHouse/scripts.pory"
 	msgbox DR_MP_WoodChild_Text_1
 DR_MP_WoodChild_1:
-# 112 "data/maps/MirrohSnowyHouse/scripts.pory"
+# 127 "data/maps/MirrohSnowyHouse/scripts.pory"
 	release
 	end
 
 DR_MP_WoodChild_2:
-# 108 "data/maps/MirrohSnowyHouse/scripts.pory"
+# 123 "data/maps/MirrohSnowyHouse/scripts.pory"
 	msgbox DR_MP_WoodChild_Text_0
 	goto DR_MP_WoodChild_1
 
@@ -216,24 +245,42 @@ DR_MSH_Night_Movement_1:
 
 DR_MP_WoodFather_Text_0:
 # 25 "data/maps/MirrohSnowyHouse/scripts.pory"
-	.string "We moved up from Pelluca for the timber\n"
-	.string "trade three years back. This winter\l"
-	.string "something has taken to walking on our\l"
-	.string "roof at night and around the ice\l"
-	.string "outside. I've gone up with a lantern\l"
-	.string "twice and found no tracks in the snow.\p"
-	.string "I must protect my family from whatever\n"
-	.string "it is. If you can show me that you have\l"
-	.string "obtained a Wraith Badge, perhaps I will\l"
-	.string "trust you and request your assistance.$"
+	.string "Fair tidings to you, Rainhawk. We moved\n"
+	.string "out from Silversun for the timber trade\l"
+	.string "three years back. It was fairly\l"
+	.string "peaceful for a long time. But in just\l"
+	.string "the past week... “something” murderous\l"
+	.string "has been watching us from outside.\p"
+	.string "Twice I've gone outside moments after\n"
+	.string "my son claimed he saw it, and yet there\l"
+	.string "were no tracks. My son has seen it, and\l"
+	.string "his description of it is giving me\l"
+	.string "nightmares. Evil is most certainly\l"
+	.string "afoot, yet the Templars have uncovered\l"
+	.string "no trace of it.\p"
+	.string "My wife and I feel powerless. If\n"
+	.string "something doesn't change soon...\p"
+	.string "No matter what kind of devil or\n"
+	.string "apparition it may be, I must protect my\l"
+	.string "family. If you can show me that you\l"
+	.string "have obtained a Wraith Badge, perhaps I\l"
+	.string "will trust you and request your help\l"
+	.string "with this.$"
 
 DR_MP_WoodFather_Text_1:
 # 29 "data/maps/MirrohSnowyHouse/scripts.pory"
-	.string "You carry the Wraith Badge. Lord Kimaris\n"
-	.string "does not give it lightly. The thing\l"
-	.string "comes after dark and walks the roof\l"
-	.string "above my children's beds. Will you stay\l"
-	.string "the night and face it?$"
+	.string "Blessings, Rainhawk. You carry the\n"
+	.string "Wraith Badge, I see. Lord Kimaris does\l"
+	.string "not give that lightly, and you have my\l"
+	.string "deepest respects.\p"
+	.string "That... “thing” that has crawled up from\n"
+	.string "out of the woods of Hollow Hill... it still\l"
+	.string "comes to my home after dark and walks\l"
+	.string "the roof above my children's beds.\p"
+	.string "Will you stay the night and face it? The\n"
+	.string "Templars have seen no hide or hair of\l"
+	.string "it... but I have a feeling it will not run\l"
+	.string "from you.$"
 
 DR_MP_WoodFather_Text_2:
 # 31 "data/maps/MirrohSnowyHouse/scripts.pory"
@@ -243,11 +290,15 @@ DR_MP_WoodFather_Text_2:
 
 DR_MP_WoodFather_Text_3:
 # 35 "data/maps/MirrohSnowyHouse/scripts.pory"
-	.string "Wait here awhile and it should appear.$"
+	.string "Many thanks, Rainhawk. Wait here awhile\n"
+	.string "and it should appear outside. Break\l"
+	.string "bread with us in the meantime.$"
 
 DR_MSH_Night_Text_0:
 # 51 "data/maps/MirrohSnowyHouse/scripts.pory"
-	.string "Night falls over Mirroh.$"
+	.string "Night falls over Mirroh. You eat with\n"
+	.string "the family and wait for the specter to\l"
+	.string "appear.$"
 
 DR_MSH_Night_Text_1:
 # 61 "data/maps/MirrohSnowyHouse/scripts.pory"
@@ -261,40 +312,71 @@ DR_MSH_Night_Text_2:
 DR_MSH_Night_Text_3:
 # 74 "data/maps/MirrohSnowyHouse/scripts.pory"
 	.string "It's out there now, Rainhawk. I'll keep\n"
-	.string "the children away from the windows.$"
+	.string "my child away from the windows.$"
 
 DR_MSH_FatherAfter_Text_0:
 # 95 "data/maps/MirrohSnowyHouse/scripts.pory"
-	.string "You caught the thing? I heard nothing\n"
-	.string "after you went out, and I didn't dare\l"
-	.string "open the door until first light. My\l"
-	.string "children will sleep tonight. Thank you,\l"
-	.string "Rainhawk.$"
+	.string "You caught the horrible thing? Better\n"
+	.string "that it fights for you than the\l"
+	.string "alternative. I heard nothing after you\l"
+	.string "went out, and I didn't dare open the\l"
+	.string "door until first light.\p"
+	.string "We will sleep tonight and every night\n"
+	.string "after in peace. Thank you, Rainhawk.$"
 
 DR_MSH_FatherAfter_Text_1:
 # 97 "data/maps/MirrohSnowyHouse/scripts.pory"
-	.string "Nothing walked on the roof after you\n"
-	.string "went out, and nothing has come back\l"
-	.string "since. My children will sleep tonight.\l"
-	.string "Thank you, Rainhawk.$"
+	.string "Is it done? You exorcized it? Thank\n"
+	.string "Arceus. My family will sleep tonight in\l"
+	.string "peace. Thank you, Rainhawk.$"
 
 DR_MSH_FatherAfter_Text_2:
 # 99 "data/maps/MirrohSnowyHouse/scripts.pory"
-	.string "I watched it run off into the pines just\n"
-	.string "before dawn. Our roof has been quiet\l"
-	.string "ever since. Thank you for standing out\l"
-	.string "there in the cold, Rainhawk.$"
+	.string "I watched your fight. You must have\n"
+	.string "injured it severely... it ran off into the\l"
+	.string "pines. Even though you were not able to\l"
+	.string "defeat it, I thank you for standing up\l"
+	.string "for us, Rainhawk.\p"
+	.string "I have a feeling it will not be coming\n"
+	.string "back.$"
+
+DR_MP_WoodWife_Text_0:
+# 109 "data/maps/MirrohSnowyHouse/scripts.pory"
+	.string "The bread rose this morning and the\n"
+	.string "house was quiet, Rainhawk. I'd almost\l"
+	.string "forgotten how that feels. Come and sit\l"
+	.string "by our fire whenever you pass through\l"
+	.string "Mirroh.$"
+
+DR_MP_WoodWife_Text_1:
+# 111 "data/maps/MirrohSnowyHouse/scripts.pory"
+	.string "I've barred the shutters and hung a\n"
+	.string "sprig of holly over the hearth, for what\l"
+	.string "little good it does. Arceus watch over\l"
+	.string "you out there.$"
+
+DR_MP_WoodWife_Text_2:
+# 113 "data/maps/MirrohSnowyHouse/scripts.pory"
+	.string "Forgive the state of the house,\n"
+	.string "Rainhawk. None of us have slept\l"
+	.string "properly since our boy first saw that\l"
+	.string "wretched thing on the ice. My husband\l"
+	.string "sits by the door every night with his\l"
+	.string "axe across his knees.$"
 
 DR_MP_WoodChild_Text_0:
-# 108 "data/maps/MirrohSnowyHouse/scripts.pory"
-	.string "Papa let me look out at the ice this\n"
-	.string "morning. There was nothing out there\l"
-	.string "but snow.$"
+# 123 "data/maps/MirrohSnowyHouse/scripts.pory"
+	.string "Papa is letting me look outside again at\n"
+	.string "night. The falling snow is so beautiful\l"
+	.string "when the sun is setting.$"
 
 DR_MP_WoodChild_Text_1:
-# 110 "data/maps/MirrohSnowyHouse/scripts.pory"
+# 125 "data/maps/MirrohSnowyHouse/scripts.pory"
 	.string "Papa says I mustn't look out at the ice\n"
-	.string "after dark. I did once, and there was a\l"
-	.string "bird with white eyes staring at me from\l"
-	.string "the snow. It had bloody claws and a\l"
-	.string "mouth full of teeth.$"
+	.string "after dark anymore. I've done it twice,\l"
+	.string "and each time there was a bird with\l"
+	.string "white eyes staring at me from the snow.\l"
+	.string "It had bloody claws and a mouth full of\l"
+	.string "teeth.\p"
+	.string "Last time it was closer than before and\n"
+	.string "drooling... I'm so afraid.$"

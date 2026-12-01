@@ -2,7 +2,7 @@
 // After the Wraith Badge the woodsman asks; yes ("Wait here awhile and it should appear.", the user's line) brings the
 // night: thumps on the roof, then the player goes out to Lower Mirroh, where a Delibird waits by the west wall
 // (MirrohLower/scripts.pory). One encounter only. States: src/dr_deliklaws.c (VAR_DR_DELIKLAWS). The other lines
-// here are Claude's drafts for the user's revision.
+// here: the user's revision (2026-12-01), the wife's lines Claude's drafts.
 
 mapscripts MirrohSnowyHouse_MapScripts {
     MAP_SCRIPT_ON_FRAME_TABLE [
@@ -22,17 +22,17 @@ script DR_MP_WoodFather {
         end
     }
     if (!flag(FLAG_BADGE01_GET)) {
-        msgbox(format("We moved up from Pelluca for the timber trade three years back. This winter something has taken to walking on our roof at night and around the ice outside. I've gone up with a lantern twice and found no tracks in the snow.\pI must protect my family from whatever it is. If you can show me that you have obtained a Wraith Badge, perhaps I will trust you and request your assistance."))
+        msgbox(format("Fair tidings to you, Rainhawk. We moved out from Silversun for the timber trade three years back. It was fairly peaceful for a long time. But in just the past week... “something” murderous has been watching us from outside.\pTwice I've gone outside moments after my son claimed he saw it, and yet there were no tracks. My son has seen it, and his description of it is giving me nightmares. Evil is most certainly afoot, yet the Templars have uncovered no trace of it.\pMy wife and I feel powerless. If something doesn't change soon...\pNo matter what kind of devil or apparition it may be, I must protect my family. If you can show me that you have obtained a Wraith Badge, perhaps I will trust you and request your help with this."))
         release
         end
     }
-    msgbox(format("You carry the Wraith Badge. Lord Kimaris does not give it lightly. The thing comes after dark and walks the roof above my children's beds. Will you stay the night and face it?"), MSGBOX_YESNO)
+    msgbox(format("Blessings, Rainhawk. You carry the Wraith Badge, I see. Lord Kimaris does not give that lightly, and you have my deepest respects.\pThat... “thing” that has crawled up from out of the woods of Hollow Hill... it still comes to my home after dark and walks the roof above my children's beds.\pWill you stay the night and face it? The Templars have seen no hide or hair of it... but I have a feeling it will not run from you."), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         msgbox(format("Very well. I'll bar the door again tonight. Come back before dark if you change your mind."))
         release
         end
     }
-    msgbox(format("Wait here awhile and it should appear."))
+    msgbox(format("Many thanks, Rainhawk. Wait here awhile and it should appear outside. Break bread with us in the meantime."))
     closemessage
     fadescreen(FADE_TO_BLACK)
     setvar(VAR_DR_DELIKLAWS, 1)
@@ -48,7 +48,7 @@ script DR_MSH_Night {
     applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
     waitmovement(0)
     delay(60)
-    msgbox(format("Night falls over Mirroh."))
+    msgbox(format("Night falls over Mirroh. You eat with the family and wait for the specter to appear."))
     closemessage
     delay(50)
     playse(SE_M_STRENGTH)
@@ -71,7 +71,7 @@ script DR_MSH_Night {
     closemessage
     applymovement(1, moves(face_down))
     waitmovement(1)
-    msgbox(format("It's out there now, Rainhawk. I'll keep the children away from the windows."))
+    msgbox(format("It's out there now, Rainhawk. I'll keep my child away from the windows."))
     closemessage
     setvar(VAR_DR_DELIKLAWS, 2)
     releaseall
@@ -92,28 +92,38 @@ script DR_MSH_Dawn {
 
 script DR_MSH_FatherAfter {
     if (var(VAR_DR_DELIKLAWS) == 3 || var(VAR_DR_DELIKLAWS) == 6) {
-        msgbox(format("You caught the thing? I heard nothing after you went out, and I didn't dare open the door until first light. My children will sleep tonight. Thank you, Rainhawk."))
+        msgbox(format("You caught the horrible thing? Better that it fights for you than the alternative. I heard nothing after you went out, and I didn't dare open the door until first light.\pWe will sleep tonight and every night after in peace. Thank you, Rainhawk."))
     } elif (var(VAR_DR_DELIKLAWS) == 4 || var(VAR_DR_DELIKLAWS) == 7) {
-        msgbox(format("Nothing walked on the roof after you went out, and nothing has come back since. My children will sleep tonight. Thank you, Rainhawk."))
+        msgbox(format("Is it done? You exorcized it? Thank Arceus. My family will sleep tonight in peace. Thank you, Rainhawk."))
     } else {
-        msgbox(format("I watched it run off into the pines just before dawn. Our roof has been quiet ever since. Thank you for standing out there in the cold, Rainhawk."))
+        msgbox(format("I watched your fight. You must have injured it severely... it ran off into the pines. Even though you were not able to defeat it, I thank you for standing up for us, Rainhawk.\pI have a feeling it will not be coming back."))
     }
     return
+}
+
+// the woodsman's wife (user 2026-12-01: "add a wife ... with her own dialogue"), seated at the table
+script DR_MP_WoodWife {
+    lock
+    faceplayer
+    if (var(VAR_DR_DELIKLAWS) >= 6) {
+        msgbox(format("The bread rose this morning and the house was quiet, Rainhawk. I'd almost forgotten how that feels. Come and sit by our fire whenever you pass through Mirroh."))
+    } elif (var(VAR_DR_DELIKLAWS) >= 1) {
+        msgbox(format("I've barred the shutters and hung a sprig of holly over the hearth, for what little good it does. Arceus watch over you out there."))
+    } else {
+        msgbox(format("Forgive the state of the house, Rainhawk. None of us have slept properly since our boy first saw that wretched thing on the ice. My husband sits by the door every night with his axe across his knees."))
+    }
+    release
+    end
 }
 
 script DR_MP_WoodChild {
     lock
     faceplayer
     if (var(VAR_DR_DELIKLAWS) >= 6) {
-        msgbox(format("Papa let me look out at the ice this morning. There was nothing out there but snow."))
+        msgbox(format("Papa is letting me look outside again at night. The falling snow is so beautiful when the sun is setting."))
     } else {
-        msgbox(format("Papa says I mustn't look out at the ice after dark. I did once, and there was a bird with white eyes staring at me from the snow. It had bloody claws and a mouth full of teeth."))
+        msgbox(format("Papa says I mustn't look out at the ice after dark anymore. I've done it twice, and each time there was a bird with white eyes staring at me from the snow. It had bloody claws and a mouth full of teeth.\pLast time it was closer than before and drooling... I'm so afraid."))
     }
     release
     end
 }
-
-// ---- Mirroh people, stage 2 (tools/art/mirroh/people/build_people.py) ----
-// Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
-
-// ---- end of Mirroh people ----
