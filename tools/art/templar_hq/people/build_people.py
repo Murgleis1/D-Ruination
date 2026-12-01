@@ -13,6 +13,45 @@ def obj(gfx, x, y, mv, script, flag='0'):
 
 # map -> (objects, poryscript block)
 PEOPLE = {
+    # the sparring yard (west pocket): Sister Brenna and Brother Aldous face each other mid-bout; either one, spoken to,
+    # starts the double battle (user 2026-11-30: a Rufflet each, hers a girl, his a boy; her Karrablast, his Shelmet)
+    'TemplarCitadel': (
+        [obj('OBJ_EVENT_GFX_TEMPLAR', 4, 19, 'MOVEMENT_TYPE_FACE_RIGHT', 'DR_Citadel_Brenna'),
+         obj('OBJ_EVENT_GFX_TEMPLAR_MALE', 6, 19, 'MOVEMENT_TYPE_FACE_LEFT', 'DR_Citadel_Aldous')],
+        '''script DR_Citadel_Spar {
+    speakername("Brenna")
+    msgbox(format("A new face in the yard! This great lubber and I have been trading blows since matins. Stand there and we'll take you on together."))
+    speakername(NULL)
+    closemessage
+    trainerbattle_two_trainers(TRAINER_DR_CITADEL_TEMPLAR_BRENNA, format("Well fought, stranger."), TRAINER_DR_CITADEL_TEMPLAR_ALDOUS, format("My shield arm has gone numb."))
+}
+
+script DR_Citadel_Brenna {
+    lock
+    faceplayer
+    if (!defeated(TRAINER_DR_CITADEL_TEMPLAR_BRENNA)) {
+        call(DR_Citadel_Spar)
+    }
+    speakername("Brenna")
+    msgbox(format("Every Templar trains for the field, the priests too. Loulan bested the pair of us last winter with only that Eiscue of hers. Go and tell her we said so."))
+    speakername(NULL)
+    release
+    end
+}
+
+script DR_Citadel_Aldous {
+    lock
+    faceplayer
+    if (!defeated(TRAINER_DR_CITADEL_TEMPLAR_BRENNA)) {
+        call(DR_Citadel_Spar)
+    }
+    speakername("Aldous")
+    msgbox(format("Sister Brenna will have me running the wall at dawn for that. Twice round, in the snow. Arceus give me strength."))
+    speakername(NULL)
+    release
+    end
+}
+'''),
     'TemplarCathedralRegistry': (
         [obj('OBJ_EVENT_GFX_SPECIES(BRAVIARY_HISUI)', 18, 7, 'MOVEMENT_TYPE_FACE_LEFT', 'DR_Registry_HisuianBraviary'),
          obj('OBJ_EVENT_GFX_SPECIES(BRAVIARY_HISUI)', 18, 8, 'MOVEMENT_TYPE_FACE_LEFT', 'DR_Registry_HisuianBraviary')],

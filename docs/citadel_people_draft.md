@@ -39,7 +39,10 @@ Ambrose sets up a Braviary for the player); Loulan's standing in the order.
      only that Eiscue of hers. Go and tell her we said so."
    - Aldous, after: "Sister Brenna will have me running the wall at dawn for that. Twice round, in the snow. Arceus give
      me strength."
-   - **Teams: yours to pick** (Route 13's are 17-20; the Wraith Badge cap is 18).
+   - **BUILT and walked (user 2026-11-30):** Brenna (4,19) and Aldous (6,19) face each other mid-bout; speaking to
+     either starts the double. **Brenna: Rufflet (female) Lv 15, Karrablast Lv 16. Aldous: Rufflet (male) Lv 15,
+     Shelmet Lv 14.** Rufflet and Braviary are now 25% female game-wide (user) so hers can be a girl; the Hisuian and
+     Emergent forms stay male-only. Trainer ids 252-253.
 4. **The Braviary handler** *(Templar, male; on the landing pad beside a Braviary)*
    "Easy, girl. This one flew letters to the chapterhouse in Silversun and back in three days. The Archbishop keeps a
    dozen of them for messages the roads are too slow to carry."

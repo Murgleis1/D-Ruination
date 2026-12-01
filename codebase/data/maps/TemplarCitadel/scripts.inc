@@ -128,6 +128,70 @@ DR_Citadel_Eiscue::
 	end
 
 
+DR_Citadel_Spar::
+# 79 "data/maps/TemplarCitadel/scripts.pory"
+	speakername DR_Citadel_Spar_Text_0
+# 80 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_Spar_Text_1
+# 81 "data/maps/TemplarCitadel/scripts.pory"
+	speakername NULL
+# 82 "data/maps/TemplarCitadel/scripts.pory"
+	closemessage
+# 83 "data/maps/TemplarCitadel/scripts.pory"
+	trainerbattle_two_trainers TRAINER_DR_CITADEL_TEMPLAR_BRENNA, DR_Citadel_Spar_Text_2, TRAINER_DR_CITADEL_TEMPLAR_ALDOUS, DR_Citadel_Spar_Text_3
+	return
+
+
+DR_Citadel_Brenna::
+# 87 "data/maps/TemplarCitadel/scripts.pory"
+	lock
+# 88 "data/maps/TemplarCitadel/scripts.pory"
+	faceplayer
+# 89 "data/maps/TemplarCitadel/scripts.pory"
+	checktrainerflag TRAINER_DR_CITADEL_TEMPLAR_BRENNA
+	goto_if 0, DR_Citadel_Brenna_2
+DR_Citadel_Brenna_1:
+# 92 "data/maps/TemplarCitadel/scripts.pory"
+	speakername DR_Citadel_Spar_Text_0
+# 93 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_Brenna_Text_0
+# 94 "data/maps/TemplarCitadel/scripts.pory"
+	speakername NULL
+# 95 "data/maps/TemplarCitadel/scripts.pory"
+	release
+	end
+
+DR_Citadel_Brenna_2:
+# 90 "data/maps/TemplarCitadel/scripts.pory"
+	call DR_Citadel_Spar
+	goto DR_Citadel_Brenna_1
+
+
+DR_Citadel_Aldous::
+# 100 "data/maps/TemplarCitadel/scripts.pory"
+	lock
+# 101 "data/maps/TemplarCitadel/scripts.pory"
+	faceplayer
+# 102 "data/maps/TemplarCitadel/scripts.pory"
+	checktrainerflag TRAINER_DR_CITADEL_TEMPLAR_BRENNA
+	goto_if 0, DR_Citadel_Aldous_2
+DR_Citadel_Aldous_1:
+# 105 "data/maps/TemplarCitadel/scripts.pory"
+	speakername DR_Citadel_Aldous_Text_0
+# 106 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_Aldous_Text_1
+# 107 "data/maps/TemplarCitadel/scripts.pory"
+	speakername NULL
+# 108 "data/maps/TemplarCitadel/scripts.pory"
+	release
+	end
+
+DR_Citadel_Aldous_2:
+# 103 "data/maps/TemplarCitadel/scripts.pory"
+	call DR_Citadel_Spar
+	goto DR_Citadel_Aldous_1
+
+
 TemplarCitadel_EventScript_Route15Guard_Text_0:
 # 24 "data/maps/TemplarCitadel/scripts.pory"
 	.string "Templar$"
@@ -173,3 +237,39 @@ DR_Citadel_Loulan_Text_5:
 # 61 "data/maps/TemplarCitadel/scripts.pory"
 	.string "Any sign of the Rufflet? Those\n"
 	.string "Marauders can't have gone far.$"
+
+DR_Citadel_Spar_Text_0:
+# 79 "data/maps/TemplarCitadel/scripts.pory"
+	.string "Brenna$"
+
+DR_Citadel_Spar_Text_1:
+# 80 "data/maps/TemplarCitadel/scripts.pory"
+	.string "A new face in the yard! This great\n"
+	.string "lubber and I have been trading blows\l"
+	.string "since matins. Stand there and we'll take\l"
+	.string "you on together.$"
+
+DR_Citadel_Spar_Text_2:
+# 83 "data/maps/TemplarCitadel/scripts.pory"
+	.string "Well fought, stranger.$"
+
+DR_Citadel_Spar_Text_3:
+# 83 "data/maps/TemplarCitadel/scripts.pory"
+	.string "My shield arm has gone numb.$"
+
+DR_Citadel_Brenna_Text_0:
+# 93 "data/maps/TemplarCitadel/scripts.pory"
+	.string "Every Templar trains for the field, the\n"
+	.string "priests too. Loulan bested the pair of\l"
+	.string "us last winter with only that Eiscue of\l"
+	.string "hers. Go and tell her we said so.$"
+
+DR_Citadel_Aldous_Text_0:
+# 105 "data/maps/TemplarCitadel/scripts.pory"
+	.string "Aldous$"
+
+DR_Citadel_Aldous_Text_1:
+# 106 "data/maps/TemplarCitadel/scripts.pory"
+	.string "Sister Brenna will have me running the\n"
+	.string "wall at dawn for that. Twice round, in\l"
+	.string "the snow. Arceus give me strength.$"

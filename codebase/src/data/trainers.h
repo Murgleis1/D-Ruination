@@ -24904,3 +24904,93 @@ F_TRAINER_FEMALE |
             },
         },
     },
+#line 11807
+    [DIFFICULTY_NORMAL][TRAINER_DR_CITADEL_TEMPLAR_BRENNA] =
+    {
+#line 11808
+        .trainerName = _("Brenna"),
+#line 11809
+        .trainerClass = TRAINER_CLASS_TEMPLAR,
+#line 11810
+        .trainerPic = TRAINER_PIC_TEMPLAR,
+        .encounterMusic_gender =
+#line 11811
+F_TRAINER_FEMALE | 
+#line 11812
+            TRAINER_ENCOUNTER_MUSIC_FEMALE,
+#line 11813
+        .doubleBattle = FALSE,
+#line 11814
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11816
+            .species = SPECIES_RUFFLET,
+#line 11816
+            .gender = TRAINER_MON_FEMALE,
+#line 11818
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11817
+            .lvl = 15,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11820
+            .species = SPECIES_KARRABLAST,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11822
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11821
+            .lvl = 16,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 11824
+    [DIFFICULTY_NORMAL][TRAINER_DR_CITADEL_TEMPLAR_ALDOUS] =
+    {
+#line 11825
+        .trainerName = _("Aldous"),
+#line 11826
+        .trainerClass = TRAINER_CLASS_TEMPLAR,
+#line 11827
+        .trainerPic = TRAINER_PIC_TEMPLAR_MALE,
+        .encounterMusic_gender =
+#line 11829
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 11830
+        .doubleBattle = FALSE,
+#line 11831
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11833
+            .species = SPECIES_RUFFLET,
+#line 11833
+            .gender = TRAINER_MON_MALE,
+#line 11835
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11834
+            .lvl = 15,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11837
+            .species = SPECIES_SHELMET,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11839
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11838
+            .lvl = 14,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },

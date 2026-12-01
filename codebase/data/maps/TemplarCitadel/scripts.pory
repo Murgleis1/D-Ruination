@@ -73,3 +73,39 @@ script DR_Citadel_Eiscue {
     release
     end
 }
+
+// DR_CITADEL_PEOPLE begin (tools/art/templar_hq/people/build_people.py; do not edit here)
+script DR_Citadel_Spar {
+    speakername("Brenna")
+    msgbox(format("A new face in the yard! This great lubber and I have been trading blows since matins. Stand there and we'll take you on together."))
+    speakername(NULL)
+    closemessage
+    trainerbattle_two_trainers(TRAINER_DR_CITADEL_TEMPLAR_BRENNA, format("Well fought, stranger."), TRAINER_DR_CITADEL_TEMPLAR_ALDOUS, format("My shield arm has gone numb."))
+}
+
+script DR_Citadel_Brenna {
+    lock
+    faceplayer
+    if (!defeated(TRAINER_DR_CITADEL_TEMPLAR_BRENNA)) {
+        call(DR_Citadel_Spar)
+    }
+    speakername("Brenna")
+    msgbox(format("Every Templar trains for the field, the priests too. Loulan bested the pair of us last winter with only that Eiscue of hers. Go and tell her we said so."))
+    speakername(NULL)
+    release
+    end
+}
+
+script DR_Citadel_Aldous {
+    lock
+    faceplayer
+    if (!defeated(TRAINER_DR_CITADEL_TEMPLAR_BRENNA)) {
+        call(DR_Citadel_Spar)
+    }
+    speakername("Aldous")
+    msgbox(format("Sister Brenna will have me running the wall at dawn for that. Twice round, in the snow. Arceus give me strength."))
+    speakername(NULL)
+    release
+    end
+}
+// DR_CITADEL_PEOPLE end

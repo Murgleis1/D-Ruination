@@ -11803,3 +11803,37 @@ AI: Basic Trainer
 Staravia
 Level: 20
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_CITADEL_TEMPLAR_BRENNA ===
+Name: Brenna
+Class: Templar
+Pic: Templar
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Rufflet (F)
+Level: 15
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Karrablast
+Level: 16
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_CITADEL_TEMPLAR_ALDOUS ===
+Name: Aldous
+Class: Templar
+Pic: Templar Male
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Rufflet (M)
+Level: 15
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Shelmet
+Level: 14
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
