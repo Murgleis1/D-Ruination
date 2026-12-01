@@ -1,4 +1,4 @@
-# Templar Citadel, stage 2: people, dialogue and trainers (v2 lines; BUILT 2026-12-01, all but the cook's spot)
+# Templar Citadel, stage 2: people, dialogue and trainers (v2 lines; BUILT and walked 2026-12-01)
 
 The layered order (bible 16.10): the Citadel's maps are built and walked (the courtyard, the four houses, the cathedral
 and its offices). This is the people layer. Story pieces stay for stage 4 and are only noted here: Loulan meeting the
@@ -136,8 +136,9 @@ recolours: the study clerk and the old breeder use the priest, the dormitory nov
 warriors), written by `build_people.py`, and every one spoken to in the emulator (`tools/playtest/citadel_people_walk.py`,
 ALL OK), the registry keeper's awe once with the Emergent chick in the party (FLAG_DR_REGISTRY_RUFFLET_SEEN) and her
 worm line otherwise. The handler has a Braviary mid-pad (4b) with its cry.
-**Open:** the kitchen's stove corner (x 1-5, rows 4-6) can't be reached by the player (the counter's top arm at
-(6,4) and the dining tables close it in), so the cook at (1,4) can't be spoken to yet; the user's call.
+**The kitchen's stove corner opened (user 2026-12-01):** it was closed in by the counter's top end at (6,4); that cell
+is now floor (`build_people.py` FIXES), so the top row leads into the corner and the cook at the stove can be spoken to;
+the scullion moved to the counter's right end, (11,5), out of that path.
 
 ## Sprites
 All from what's already in: `TEMPLAR` and `TEMPLAR_MALE` (overworld and trainer fronts), `DR_TEMPLAR_PRIEST`,

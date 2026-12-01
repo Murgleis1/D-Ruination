@@ -70,7 +70,9 @@ go_wild('TemplarCitadel', (4, 20)); g.run(3, 'UP'); g.run(12); talk('Brenna afte
 # ---- the 20 (user 2026-12-01): every person spoken to where they stand ----
 def visit(m, at, d, label):
     ok = go_wild(m, at)
-    if not ok: g.run(60); ok = go_wild(m, at)
+    for _ in range(6):               # a wandering chick in a one-tile gap moves on; wait and try again
+        if ok: break
+        g.run(90); ok = go_wild(m, at)
     ok = ok and where(g)[0] == at; g.run(3, d); g.run(14); n0 = len(shots); talk(label)
     check('%s: %s' % (m.replace('Templar', ''), label), ok and len(shots) > n0, (where(g), len(shots) - n0))
 def enter(m, at, d, dest):
@@ -115,7 +117,7 @@ leave('TemplarCathedralDormitory', (6, 13), 'TemplarCathedralBishopsHall')
 leave('TemplarCathedralBishopsHall', (8, 10), 'TemplarCathedral')
 enter('TemplarCathedral', (1, 22), 'UP', 'TemplarCathedralKitchen')
 visit('TemplarCathedralKitchen', (2, 4), 'LEFT', '18 cook')
-visit('TemplarCathedralKitchen', (9, 4), 'LEFT', '19 scullion')
+visit('TemplarCathedralKitchen', (12, 5), 'LEFT', '19 scullion')
 leave('TemplarCathedralKitchen', (8, 10), 'TemplarCathedral')
 enter('TemplarCathedral', (19, 22), 'UP', 'TemplarCathedralStorehouse')
 visit('TemplarCathedralStorehouse', (10, 7), 'RIGHT', '20 quartermaster')

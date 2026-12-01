@@ -32,7 +32,8 @@ if __name__ == '__main__':
         tmp = '/tmp/_mock_%s.png' % m; grid(m, tmp, scale)
         d, W, H, v = layout(m); im = Image.open(tmp).convert('RGBA'); dr = ImageDraw.Draw(im)
         warps = {(w['x'], w['y']) for w in d.get('warp_events', [])}
-        taken = {(o['x'], o['y']) for o in d.get('object_events', [])}
+        mine = {(r[3], r[4]) for r in P[m]}      # once built, our own people stand in the map: not a clash
+        taken = {(o['x'], o['y']) for o in d.get('object_events', [])} - mine
         for n, who, gfx, x, y, f in P[m]:
             if (v[y * W + x] >> 10) & 3 and (m, x, y) not in ON_PURPOSE: allp.append('%s %s at (%d,%d): solid' % (m, n, x, y))
             if (x, y) in warps: allp.append('%s %s at (%d,%d): a warp' % (m, n, x, y))

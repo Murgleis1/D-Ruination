@@ -151,7 +151,21 @@ for _m, _rows in _pl.P.items():
         pory += '\n// %s. %s\n' % (n, who) + body
     PEOPLE[_m] = (objs, pory)
 
+# map fixes the people need (user 2026-12-01): the kitchen's stove corner (x 1-5, rows 4-6) was closed in by the
+# counter's top end at (6,4); that cell becomes the floor beside it, (7,4), so a path runs along the top into the corner
+FIXES = {'TemplarCathedralKitchen': [((6, 4), (7, 4))]}
+
+def fix_maps():
+    for name, cells in FIXES.items():
+        m = json.load(open('%s/data/maps/%s/map.json' % (C, name)))
+        lay = [l for l in json.load(open('%s/data/layouts/layouts.json' % C))['layouts'] if l['id'] == m['layout']][0]
+        path = '%s/%s' % (C, lay['blockdata_filepath']); b = bytearray(open(path, 'rb').read()); W = lay['width']
+        for (x, y), (sx, sy) in cells:
+            b[(y * W + x) * 2:(y * W + x) * 2 + 2] = b[(sy * W + sx) * 2:(sy * W + sx) * 2 + 2]
+        open(path, 'wb').write(bytes(b)); print(name, 'fixed', cells)
+
 def install():
+    fix_maps()
     for name, (objs, pory) in PEOPLE.items():
         p = '%s/data/maps/%s/map.json' % (C, name); m = json.load(open(p))
         scripts = {o['script'] for o in objs}

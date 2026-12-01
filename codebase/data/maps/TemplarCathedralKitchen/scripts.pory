@@ -11,7 +11,7 @@ script DR_Kitchen_Cook {
     end
 }
 
-// 19. Scullion novice, at the counter
+// 19. Scullion novice, at the counter's right end
 script DR_Kitchen_Scullion {
     lock
     faceplayer

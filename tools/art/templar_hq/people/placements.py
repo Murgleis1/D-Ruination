@@ -40,7 +40,7 @@ P = {
     ],
     'TemplarCathedralKitchen': [
         (18, 'Cook, at the stove', 'DR_COOK', 1, 4, 'U'),
-        (19, 'Scullion novice, at the counter', 'TEMPLAR', 8, 4, 'D'),
+        (19, 'Scullion novice, at the counter\'s right end', 'TEMPLAR', 11, 5, 'L'),
     ],
     'TemplarCathedralStorehouse': [
         (20, 'Quartermaster, behind his desk', 'TEMPLAR_MALE', 11, 7, 'D'),
