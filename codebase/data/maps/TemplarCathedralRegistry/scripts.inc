@@ -34,6 +34,22 @@ TemplarCathedralRegistry_EventScript_Rufflet::
 	end
 
 
+DR_Registry_HisuianBraviary::
+# 25 "data/maps/TemplarCathedralRegistry/scripts.pory"
+	lock
+# 26 "data/maps/TemplarCathedralRegistry/scripts.pory"
+	faceplayer
+# 27 "data/maps/TemplarCathedralRegistry/scripts.pory"
+	playmoncry SPECIES_BRAVIARY_HISUI, CRY_MODE_NORMAL
+# 28 "data/maps/TemplarCathedralRegistry/scripts.pory"
+	msgbox DR_Registry_HisuianBraviary_Text_0
+# 29 "data/maps/TemplarCathedralRegistry/scripts.pory"
+	waitmoncry
+# 30 "data/maps/TemplarCathedralRegistry/scripts.pory"
+	release
+	end
+
+
 TemplarCathedralRegistry_EventScript_Braviary_Text_0:
 # 7 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	.string "Braviary: Kreeaw!$"
@@ -41,3 +57,7 @@ TemplarCathedralRegistry_EventScript_Braviary_Text_0:
 TemplarCathedralRegistry_EventScript_Rufflet_Text_0:
 # 17 "data/maps/TemplarCathedralRegistry/scripts.pory"
 	.string "Rufflet: Ruff!$"
+
+DR_Registry_HisuianBraviary_Text_0:
+# 28 "data/maps/TemplarCathedralRegistry/scripts.pory"
+	.string "Braviary: Kreeeh!$"

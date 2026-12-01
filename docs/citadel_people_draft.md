@@ -101,7 +101,10 @@ Ambrose sets up a Braviary for the player); Loulan's standing in the order.
       my ledger."
     - Every talk after (and the first, without it): "Every Braviary of the order hatches in this room and goes into my
       ledger. Mind your fingers near the nests. The chicks think everything is a worm."
-17b. **The old breeder** *(Templar, elderly; by the far nests; user 2026-11-30: Moray gets his own NPC)*
+17b. **The old breeder** *(Templar, elderly; by the far nests; user 2026-11-30: Moray gets his own NPC)*. **The pair of
+    Hisuian Braviaries he keeps is BUILT (user 2026-11-30):** (18,7) and (18,8) in the far corner, facing into the room,
+    beside the order's four Braviaries (`tools/art/templar_hq/people/build_people.py`; walked,
+    `tools/playtest/citadel_people_walk.py`, `assets/templar_hq_reference/ingame_citadel_people.png`).
     "The Hisuian line nests in that far corner. Fiercer birds, and harder to raise. Vizier Moray chose an odd-coloured
     chick from one of their clutches years ago, back when he still came up here himself. I hatched that egg with my own
     hands."

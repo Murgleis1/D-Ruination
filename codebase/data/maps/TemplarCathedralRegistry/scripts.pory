@@ -19,3 +19,15 @@ script TemplarCathedralRegistry_EventScript_Rufflet {
     release
     end
 }
+
+// DR_CITADEL_PEOPLE begin (tools/art/templar_hq/people/build_people.py; do not edit here)
+script DR_Registry_HisuianBraviary {
+    lock
+    faceplayer
+    playmoncry(SPECIES_BRAVIARY_HISUI, CRY_MODE_NORMAL)
+    msgbox(format("Braviary: Kreeeh!"))
+    waitmoncry
+    release
+    end
+}
+// DR_CITADEL_PEOPLE end
