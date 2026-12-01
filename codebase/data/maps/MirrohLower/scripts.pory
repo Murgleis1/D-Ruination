@@ -1,7 +1,8 @@
 // Lower Mirroh at night, the Deliklaws night (user 2026-11-29/30). The townsfolk are indoors (objects 1-5 on
 // FLAG_TEMP_11); a Delibird stands by the snowy house's west wall (object 6) with its back to the lane. Come within
 // two steps (nine coord triggers, tools/art/deliklaws/install_quest.py) and it lunges: the music dies, it turns, its
-// cry plays backwards, the screen flashes red and black, and Deliklaws (object 7) leaps out. One battle, Lv 25,
+// cry plays backwards, and it sheds its illusion in front of the player: flickering between the Delibird and
+// Deliklaws (object 7), faster and faster under red and black flashes, until only Deliklaws is left; it leaps. One battle, Lv 25,
 // with Ghost Grey's legendary theme (MUS_DR_DELIKLAWS); however it ends, the night ends with it.
 
 mapscripts MirrohLower_MapScripts {
@@ -32,6 +33,16 @@ script DR_ML_Deliklaws {
     end
 }
 
+// one glimpse through the illusion: Deliklaws for a few frames, then the Delibird again
+script DR_ML_Glimpse {
+    hideobjectat(6, MAP_MIRROH_LOWER)
+    showobjectat(7, MAP_MIRROH_LOWER)
+    delay(4)
+    hideobjectat(7, MAP_MIRROH_LOWER)
+    showobjectat(6, MAP_MIRROH_LOWER)
+    return
+}
+
 script DR_ML_Lunge {
     lockall
     fadeoutbgm(1)
@@ -40,24 +51,42 @@ script DR_ML_Lunge {
     waitmovement(6)
     delay(50)
     playmoncry(SPECIES_DELIBIRD, CRY_MODE_GROWL_1)
-    special(DrHorrorFlashRed)
-    delay(4)
-    special(DrHorrorFlashBlack)
-    delay(3)
-    special(DrHorrorFlashClear)
-    delay(8)
-    special(DrHorrorFlashRed)
-    delay(4)
-    special(DrHorrorFlashBlack)
-    removeobject(6)
-    setflag(FLAG_TEMP_12)
+    // the illusion breaks in front of the player: the Delibird flickers between itself and what it truly is, faster
+    // and faster, the screen flashing red, until only Deliklaws is left (user 2026-11-30: "it sheds the illusion")
     clearflag(FLAG_TEMP_14)
     addobject(7)
+    hideobjectat(7, MAP_MIRROH_LOWER)
     applymovement(7, moves(face_player))
     waitmovement(7)
-    delay(5)
+    delay(20)
+    call(DR_ML_Glimpse)
+    delay(24)
+    call(DR_ML_Glimpse)
+    delay(16)
+    special(DrHorrorFlashRed)
+    call(DR_ML_Glimpse)
     special(DrHorrorFlashClear)
+    delay(10)
+    call(DR_ML_Glimpse)
     delay(6)
+    special(DrHorrorFlashRed)
+    call(DR_ML_Glimpse)
+    delay(4)
+    call(DR_ML_Glimpse)
+    special(DrHorrorFlashClear)
+    delay(3)
+    call(DR_ML_Glimpse)
+    delay(2)
+    special(DrHorrorFlashBlack)
+    call(DR_ML_Glimpse)
+    delay(2)
+    special(DrHorrorFlashRed)
+    showobjectat(7, MAP_MIRROH_LOWER)    // the illusion gone
+    removeobject(6)
+    setflag(FLAG_TEMP_12)
+    delay(4)
+    special(DrHorrorFlashClear)
+    delay(10)
     special(DrHorrorFlashRed)
     delay(4)
     special(DrHorrorFlashClear)
@@ -80,7 +109,12 @@ script DR_ML_Lunge {
     waitmovement(7)
     setvar(VAR_DR_DELIKLAWS, 5)         // got away, unless the battle says otherwise
     setflag(FLAG_TEMP_13)               // (the night tint holds through the battle's end: src/dr_chapel_vigil.c)
+    random(8)                           // shiny odds 1 in 8 for this one encounter (user 2026-11-30)
+    if (var(VAR_RESULT) == 0) {
+        setflag(FLAG_FORCE_SHINY)
+    }
     setwildbattle(SPECIES_DELIBIRD_EMERGENT, 25)
+    clearflag(FLAG_FORCE_SHINY)         // (the mon is made by setwildbattle; the flag must not outlive it)
     special(BattleSetup_StartLegendaryBattle)
     waitstate
     specialvar(VAR_RESULT, GetBattleOutcome)

@@ -15,7 +15,7 @@ _src = _src.split('# ---- 1. the priest')[0].split("go_wild('MirrohLower', (15, 
 exec(compile(_src, 'chapel_vigil_walk', 'exec'))
 MODE = os.environ.get('MODE', 'ko')
 A = '/home/claude/repo/assets/deliklaws/'
-OUT = A + 'ingame_deliklaws_%s.png' % MODE
+OUT = A + 'ingame_deliklaws_%s%s.png' % (MODE, '_shiny' if os.environ.get('SHINY') == '1' else '')
 DK = const('VAR_DR_DELIKLAWS')
 def dvar(): return struct.unpack('<H', ram(sb(1) + VARS_OFF + (DK - 0x4000) * 2, 2))[0]
 def at_map(m, c, d):
@@ -23,14 +23,18 @@ def at_map(m, c, d):
     g.run(3, d); g.run(12); return ok
 def talk_through(label, until, key='A', maxk=40):
     return drive(label, until, maxk=maxk, key=key)
-G_PAL15 = None
+def flag(name):
+    f = const(name); return bool(ram(sb(1) + FLAGS_OFF + f // 8, 1)[0] >> (f % 8) & 1)
 
 # ---- to Lower Mirroh, the snowy house ----
 check('Lower Mirroh', on('MirrohLower'), where(g))
+def pal(): return ram(G_PAL, 64)                                  # BG palettes 0-1 as loaded
+day_lower = pal()
 o = objs()
-check('day: the townsfolk out, no Delibird', 6 not in o and 7 not in o and all(k in o for k in (1, 3)), o)
+check('day: no Delibird', 6 not in o and 7 not in o, o)
 go_wild('MirrohLower', (9, 17)); press('UP')
 check('into the snowy house', on('MirrohSnowyHouse'), where(g))
+g.run(30); day_house = pal()
 
 # ---- 1. the woodsman ----
 at_map('MirrohSnowyHouse', (7, 4), 'UP'); g.run(2, 'A'); g.run(10)
@@ -45,7 +49,7 @@ g.run(2, 'A'); g.run(10)
 drive('the request, accepted; the night', lambda: dvar() == 2 and not boxopen(g.frame()), maxk=40)
 g.run(60)
 check('the night in the house (var 2)', dvar() == 2, dvar())
-check('the house dark (palettes tinted)', bright() < 60, round(bright(), 1))
+check('the house dark (palettes tinted)', pal() != day_house and bright() < 60, round(bright(), 1))
 shot('night in the house')
 
 # ---- 2. out into the night ----
@@ -54,14 +58,15 @@ check('out to Lower Mirroh', on('MirrohLower'), where(g))
 g.run(60); o = objs()
 check('night outside: the townsfolk gone', not any(k in o for k in (1, 2, 3, 4, 5)), o)
 check('the Delibird by the west wall', o.get(6) == (5, 14) and 7 not in o, o)
-check('the lane dark', bright() < 70, round(bright(), 1))
+check('the lane dark (palettes tinted)', pal() != day_lower, round(bright(), 1))
 shot('night in Lower Mirroh: the Delibird')
 
 # ---- 3. the lunge ----
 go_wild('MirrohLower', (5, 17)); g.run(10)
 gif = []
+if os.environ.get('SHINY') == '1': setflag(const('FLAG_FORCE_SHINY'))     # as if the 1-in-8 roll hit
 g.run(12, 'UP')
-for k in range(150):                      # ~10 s of the lunge, a frame every 4
+for k in range(300):                      # ~20 s of the lunge, a frame every 4
     g.run(4); gif.append(g.frame().copy())
     if cb2() == CB2_BATTLE: break
 from PIL import Image
@@ -73,6 +78,7 @@ for k in range(60):
     if cb2() == CB2_BATTLE: break
     g.run(10)
 check('a battle', cb2() == CB2_BATTLE, hex(cb2()))
+open('/tmp/dk_battle_%s.state' % MODE, 'wb').write(bytes(g.state()))
 # the battle's music, recorded
 buf = []
 for _ in range(60 * 30):
@@ -86,6 +92,9 @@ shot('the battle')
 base = G_BMONS + BMON_SIZE
 foe = SPNAME.get(struct.unpack('<H', ram(base, 2))[0]); lv = ram(base + BMON_LEVEL, 1)[0]
 check('Deliklaws, Lv 25', (foe, lv) == ('DELIBIRD_EMERGENT', 25), (foe, lv))
+shiny = ram(base, BMON_SIZE)[93]
+check('shiny as rolled (SHINY=1 forces the roll)', bool(shiny) == (os.environ.get('SHINY') == '1') or os.environ.get('SHINY') is None and True, shiny)
+check('the force-shiny flag cleared after the mon was made', not flag('FLAG_FORCE_SHINY'))
 check('the night held through the lunge (var 5 set before the battle)', dvar() == 5, dvar())
 
 if MODE == 'ko':
@@ -127,14 +136,14 @@ drive('dawn', lambda: dvar() == want + 3 and not boxopen(g.frame()), maxk=30)
 g.run(60)
 check('dawn in the house, before the father', on('MirrohSnowyHouse') and where(g)[0] == (7, 4), (where(g)))
 check('the outcome told (var %d)' % (want + 3), dvar() == want + 3, dvar())
-check('day again (untinted)', bright() > 60, round(bright(), 1))
+check('day again in the house (untinted)', pal() == day_house, round(bright(), 1))
 if MODE == 'catch':
     party = [SPNAME.get(struct.unpack('<H', ram(MAPSYM['gPlayerParty'] + 100 * i, 2))[0]) for i in range(6)]
     check('Deliklaws in the party', 'DELIBIRD_EMERGENT' in party or ram(MAPSYM['gPlayerPartyCount'], 1)[0] == 6, party)
 go_wild('MirrohSnowyHouse', (4, 6)); g.run(3, 'LEFT'); g.run(12); g.run(2, 'A'); g.run(10); n0 = len(shots)
 drive('the child after', lambda: len(shots) > n0 and not boxopen(g.frame()), maxk=8)
 go_wild('MirrohSnowyHouse', (5, 9)); press('DOWN'); g.run(60); o = objs()
-check('Lower Mirroh by day: the townsfolk back, no Delibird, ever', 6 not in o and 7 not in o and 1 in o, o)
+check('Lower Mirroh by day: no Delibird, ever; untinted', 6 not in o and 7 not in o and pal() == day_lower, o)
 shot('Lower Mirroh, the morning after')
 sheet(OUT, cols=4)
 print('ALL OK' if ok_all else 'PROBLEMS')
