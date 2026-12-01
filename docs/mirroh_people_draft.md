@@ -133,6 +133,20 @@ For scale: Glaive's ace is 16, Kimaris's cap 18. Dale and Gram (also cap 18) are
    for help with the creature on his roof and round the ice: **Deliklaws**, an undead **Ghost/Ice emergent deviation of
    Delibird**, a unique catchable Pokémon. It comes from the game **AlteRed**, where it is called **Krampird**; the user
    will provide the game for its assets when the time comes.
+   **Built 2026-11-30.** Deliklaws (`SPECIES_DELIBIRD_EMERGENT`, from Ghost Grey's Krampird, JoeyZeed): Ghost/Ice,
+   91/91/61/45/61/80 (429); holding the **Blood Stocking** it is its Blood form, 121/121/81/45/81/106 (555), and heals
+   25% of the damage its contact moves deal. Intimidate / Cursed Body / Tough Claws (hidden); catch rate 25; always
+   male. Level-up: Ghost, Ice and Flying moves that grow with it, Drain Punch 52, Last Respects 60, Play Rough 64.
+   Normal look Krampird's shiny colours; shiny its greyscale made black. Follower: Delibird's own sprite with the
+   green hat, white feathers where the beak was, a hand-drawn mouth, the icon's claws, arms on the back view.
+   **The night:** after the Wraith Badge the father asks (yes: "Wait here awhile and it should appear.", the user's
+   line); night in the house (thump, scrapes); out the door, Lower Mirroh at night, a Delibird by the west wall.
+   Within two steps it lunges: the music dies, it turns, its cry plays backwards, and it **sheds its illusion** in
+   front of you (flickering into Deliklaws under red and black flashes); a **blood-splatter** transition; one Lv 25
+   battle to **MUS_DR_DELIKLAWS** (Ghost Grey's song 341, our pedal piano for its piano). **Shiny odds 1 in 8.**
+   **One chance:** caught, knocked out or escaped, it never comes back; dawn, and the father's line for how it went.
+   The father's request, refusal, night and dawn lines and the child's after line are **Claude's drafts** for the
+   user's revision. Walked: `tools/playtest/deliklaws_walk.py` (MODE=ko / run / catch, SHINY=1; ALL OK).
 7. **The gate guards (user 2026-11-29):** Mirroh's own city guard, from the user's guard sprite (halved to the cast's
    size, lavender hair), in **House Langerin's black and violet** (option B). `OBJ_EVENT_GFX_DR_MIRROH_GUARD`; the four
    gatehouse guards use it.

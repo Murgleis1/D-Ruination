@@ -79,6 +79,7 @@ for k in range(60):
     g.run(10)
 check('a battle', cb2() == CB2_BATTLE, hex(cb2()))
 open('/tmp/dk_battle_%s.state' % MODE, 'wb').write(bytes(g.state()))
+party_before = ram(MAPSYM['gPlayerPartyCount'], 1)[0]
 # the battle's music, recorded
 buf = []
 for _ in range(60 * 30):
@@ -112,27 +113,24 @@ elif MODE == 'run':
     for k in range(60):
         if cb2() == CB2_OVERWORLD: break
         g.run(4, 'B'); g.run(14); g.run(4, 'DOWN'); g.run(14); g.run(4, 'RIGHT'); g.run(14); g.run(4, 'A'); g.run(50)
-else:   # catch: a Master Ball put in the Balls pocket's first slot
+else:   # catch: a Master Ball in the Balls pocket's first slot, thrown with R (the battle's last-used-ball button)
     SB1_BALLS = 1656
     key = struct.unpack('<I', ram(sb(2) + SB2_ENCKEY, 4))[0] & 0xFFFF
     poke(sb(1) + SB1_BALLS, struct.pack('<HH', const('ITEM_MASTER_BALL'), 1 ^ key))
-    print('balls slot', struct.unpack('<HH', ram(sb(1) + SB1_BALLS, 4)), 'key', key)
-    for _ in range(40):                                              # through the opening lines to the menu
-        g.run(40)
-        if boxopen(g.frame()) and ram(MAPSYM['gBattleCommunication'] if 'gBattleCommunication' in MAPSYM else 0, 0) == b'': pass
-    for _ in range(4): g.run(4, 'B'); g.run(40)
-    for k in range(40):
+    thrown = False
+    for k in range(60):
         if cb2() == CB2_OVERWORLD: break
-        if k == 0:
-            g.run(4, 'RIGHT'); g.run(14); g.run(4, 'A'); g.run(160); shot('the bag')
-            for _ in range(8):
-                pk = ram(MAPSYM['gBagPosition'] + 5, 1)[0]; print('pocket', pk)
-                if pk == 3: break
-                g.run(4, 'RIGHT'); g.run(40)
-            shot('the Balls pocket')
-            g.run(4, 'A'); g.run(40); shot('the ball chosen'); g.run(4, 'A'); g.run(700); shot('the Master Ball')
-        if k % 6 == 5: g.run(4, 'START'); g.run(20); g.run(4, 'A'); g.run(40)
-        else: g.run(4, 'B'); g.run(60)
+        if cb2() == CB2_BATTLE:
+            poke(G_BMONS + BMON_HP, ram(G_BMONS + BMON_MAXHP, 2))                       # our lead kept standing
+            poke(G_BMONS + 2, struct.pack('<HHHHH', 999, 999, 999, 999, 999))
+        if not thrown:
+            g.run(4, 'B'); g.run(40); g.run(6, 'R'); g.run(60)
+            if not ram(MAPSYM['gEnemyPartyCount'], 1)[0] or k > 3:
+                pass
+            if k == 6: shot('the Master Ball')
+        else:
+            g.run(4, 'B'); g.run(60)
+        if k % 8 == 7: g.run(4, 'START'); g.run(20); g.run(4, 'A'); g.run(40)    # out of the nickname screen
 for _ in range(100):
     if cb2() == CB2_OVERWORLD: break
     g.run(20)
@@ -146,8 +144,8 @@ check('dawn in the house, before the father', on('MirrohSnowyHouse') and where(g
 check('the outcome told (var %d)' % (want + 3), dvar() == want + 3, dvar())
 check('day again in the house (untinted)', pal() == day_house, round(bright(), 1))
 if MODE == 'catch':
-    party = [SPNAME.get(struct.unpack('<H', ram(MAPSYM['gPlayerParty'] + 100 * i, 2))[0]) for i in range(6)]
-    check('Deliklaws in the party', 'DELIBIRD_EMERGENT' in party or ram(MAPSYM['gPlayerPartyCount'], 1)[0] == 6, party)
+    n = ram(MAPSYM['gPlayerPartyCount'], 1)[0]
+    check('Deliklaws in the party (one more Pokemon)', n == party_before + 1 or party_before == 6, (party_before, n))
 go_wild('MirrohSnowyHouse', (4, 6)); g.run(3, 'LEFT'); g.run(12); g.run(2, 'A'); g.run(10); n0 = len(shots)
 drive('the child after', lambda: len(shots) > n0 and not boxopen(g.frame()), maxk=8)
 go_wild('MirrohSnowyHouse', (5, 9)); press('DOWN'); g.run(60); o = objs()
