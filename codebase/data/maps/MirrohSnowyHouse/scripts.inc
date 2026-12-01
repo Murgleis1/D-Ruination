@@ -1,21 +1,221 @@
 MirrohSnowyHouse_MapScripts::
+# 8 "data/maps/MirrohSnowyHouse/scripts.pory"
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, MirrohSnowyHouse_MapScripts_MAP_SCRIPT_ON_FRAME_TABLE
 	.byte 0
+
+MirrohSnowyHouse_MapScripts_MAP_SCRIPT_ON_FRAME_TABLE:
+# 9 "data/maps/MirrohSnowyHouse/scripts.pory"
+	map_script_2 VAR_DR_DELIKLAWS, 1, DR_MSH_Night
+# 10 "data/maps/MirrohSnowyHouse/scripts.pory"
+	map_script_2 VAR_DR_DELIKLAWS, 3, DR_MSH_Dawn
+# 11 "data/maps/MirrohSnowyHouse/scripts.pory"
+	map_script_2 VAR_DR_DELIKLAWS, 4, DR_MSH_Dawn
+# 12 "data/maps/MirrohSnowyHouse/scripts.pory"
+	map_script_2 VAR_DR_DELIKLAWS, 5, DR_MSH_Dawn
+	.2byte 0
 
 
 DR_MP_WoodFather::
-# 7 "data/maps/MirrohSnowyHouse/scripts.pory"
-	msgbox DR_MP_WoodFather_Text_0, MSGBOX_NPC
+# 17 "data/maps/MirrohSnowyHouse/scripts.pory"
+	lock
+# 18 "data/maps/MirrohSnowyHouse/scripts.pory"
+	faceplayer
+# 19 "data/maps/MirrohSnowyHouse/scripts.pory"
+	compare VAR_DR_DELIKLAWS, 6
+	goto_if_ge DR_MP_WoodFather_2
+# 24 "data/maps/MirrohSnowyHouse/scripts.pory"
+	goto_if_unset FLAG_BADGE01_GET, DR_MP_WoodFather_5
+# 29 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MP_WoodFather_Text_1, MSGBOX_YESNO
+# 30 "data/maps/MirrohSnowyHouse/scripts.pory"
+	compare VAR_RESULT, NO
+	goto_if_eq DR_MP_WoodFather_8
+# 35 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MP_WoodFather_Text_3
+# 36 "data/maps/MirrohSnowyHouse/scripts.pory"
+	closemessage
+# 37 "data/maps/MirrohSnowyHouse/scripts.pory"
+	fadescreen FADE_TO_BLACK
+# 38 "data/maps/MirrohSnowyHouse/scripts.pory"
+	setvar VAR_DR_DELIKLAWS, 1
+# 39 "data/maps/MirrohSnowyHouse/scripts.pory"
+	warpsilent MAP_MIRROH_SNOWY_HOUSE, 7, 4
+# 40 "data/maps/MirrohSnowyHouse/scripts.pory"
+	waitstate
+# 41 "data/maps/MirrohSnowyHouse/scripts.pory"
+	release
 	end
+
+DR_MP_WoodFather_2:
+# 20 "data/maps/MirrohSnowyHouse/scripts.pory"
+	call DR_MSH_FatherAfter
+# 21 "data/maps/MirrohSnowyHouse/scripts.pory"
+	release
+	end
+
+DR_MP_WoodFather_5:
+# 25 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MP_WoodFather_Text_0
+# 26 "data/maps/MirrohSnowyHouse/scripts.pory"
+	release
+	end
+
+DR_MP_WoodFather_8:
+# 31 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MP_WoodFather_Text_2
+# 32 "data/maps/MirrohSnowyHouse/scripts.pory"
+	release
+	end
+
+
+DR_MSH_Night::
+# 47 "data/maps/MirrohSnowyHouse/scripts.pory"
+	lockall
+# 48 "data/maps/MirrohSnowyHouse/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, DR_MSH_Night_Movement_0
+# 49 "data/maps/MirrohSnowyHouse/scripts.pory"
+	waitmovement 0
+# 50 "data/maps/MirrohSnowyHouse/scripts.pory"
+	delay 60
+# 51 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MSH_Night_Text_0
+# 52 "data/maps/MirrohSnowyHouse/scripts.pory"
+	closemessage
+# 53 "data/maps/MirrohSnowyHouse/scripts.pory"
+	delay 50
+# 54 "data/maps/MirrohSnowyHouse/scripts.pory"
+	playse SE_M_STRENGTH
+# 55 "data/maps/MirrohSnowyHouse/scripts.pory"
+	setvar VAR_0x8004, 1
+# 56 "data/maps/MirrohSnowyHouse/scripts.pory"
+	setvar VAR_0x8005, 2
+# 57 "data/maps/MirrohSnowyHouse/scripts.pory"
+	setvar VAR_0x8006, 6
+# 58 "data/maps/MirrohSnowyHouse/scripts.pory"
+	setvar VAR_0x8007, 2
+# 59 "data/maps/MirrohSnowyHouse/scripts.pory"
+	special ShakeCamera
+# 60 "data/maps/MirrohSnowyHouse/scripts.pory"
+	waitstate
+# 61 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MSH_Night_Text_1
+# 62 "data/maps/MirrohSnowyHouse/scripts.pory"
+	closemessage
+# 63 "data/maps/MirrohSnowyHouse/scripts.pory"
+	delay 30
+# 64 "data/maps/MirrohSnowyHouse/scripts.pory"
+	playse SE_M_SCRATCH
+# 65 "data/maps/MirrohSnowyHouse/scripts.pory"
+	waitse
+# 66 "data/maps/MirrohSnowyHouse/scripts.pory"
+	delay 20
+# 67 "data/maps/MirrohSnowyHouse/scripts.pory"
+	playse SE_M_SCRATCH
+# 68 "data/maps/MirrohSnowyHouse/scripts.pory"
+	waitse
+# 69 "data/maps/MirrohSnowyHouse/scripts.pory"
+	delay 40
+# 70 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MSH_Night_Text_2
+# 71 "data/maps/MirrohSnowyHouse/scripts.pory"
+	closemessage
+# 72 "data/maps/MirrohSnowyHouse/scripts.pory"
+	applymovement 1, DR_MSH_Night_Movement_1
+# 73 "data/maps/MirrohSnowyHouse/scripts.pory"
+	waitmovement 1
+# 74 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MSH_Night_Text_3
+# 75 "data/maps/MirrohSnowyHouse/scripts.pory"
+	closemessage
+# 76 "data/maps/MirrohSnowyHouse/scripts.pory"
+	setvar VAR_DR_DELIKLAWS, 2
+# 77 "data/maps/MirrohSnowyHouse/scripts.pory"
+	releaseall
+	end
+
+
+DR_MSH_Dawn::
+# 83 "data/maps/MirrohSnowyHouse/scripts.pory"
+	lockall
+# 84 "data/maps/MirrohSnowyHouse/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, DR_MSH_Night_Movement_0
+# 85 "data/maps/MirrohSnowyHouse/scripts.pory"
+	waitmovement 0
+# 86 "data/maps/MirrohSnowyHouse/scripts.pory"
+	delay 30
+# 87 "data/maps/MirrohSnowyHouse/scripts.pory"
+	call DR_MSH_FatherAfter
+# 88 "data/maps/MirrohSnowyHouse/scripts.pory"
+	addvar VAR_DR_DELIKLAWS, 3
+# 89 "data/maps/MirrohSnowyHouse/scripts.pory"
+	releaseall
+	end
+
+
+DR_MSH_FatherAfter::
+# 94 "data/maps/MirrohSnowyHouse/scripts.pory"
+	compare VAR_DR_DELIKLAWS, 3
+	goto_if_eq DR_MSH_FatherAfter_2
+# 94 "data/maps/MirrohSnowyHouse/scripts.pory"
+	compare VAR_DR_DELIKLAWS, 6
+	goto_if_eq DR_MSH_FatherAfter_2
+# 96 "data/maps/MirrohSnowyHouse/scripts.pory"
+	compare VAR_DR_DELIKLAWS, 4
+	goto_if_eq DR_MSH_FatherAfter_3
+# 96 "data/maps/MirrohSnowyHouse/scripts.pory"
+	compare VAR_DR_DELIKLAWS, 7
+	goto_if_eq DR_MSH_FatherAfter_3
+# 99 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MSH_FatherAfter_Text_2
+DR_MSH_FatherAfter_1:
+	return
+
+DR_MSH_FatherAfter_2:
+# 95 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MSH_FatherAfter_Text_0
+	goto DR_MSH_FatherAfter_1
+
+DR_MSH_FatherAfter_3:
+# 97 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MSH_FatherAfter_Text_1
+	goto DR_MSH_FatherAfter_1
 
 
 DR_MP_WoodChild::
-# 12 "data/maps/MirrohSnowyHouse/scripts.pory"
-	msgbox DR_MP_WoodChild_Text_0, MSGBOX_NPC
+# 105 "data/maps/MirrohSnowyHouse/scripts.pory"
+	lock
+# 106 "data/maps/MirrohSnowyHouse/scripts.pory"
+	faceplayer
+# 107 "data/maps/MirrohSnowyHouse/scripts.pory"
+	compare VAR_DR_DELIKLAWS, 6
+	goto_if_ge DR_MP_WoodChild_2
+# 110 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MP_WoodChild_Text_1
+DR_MP_WoodChild_1:
+# 112 "data/maps/MirrohSnowyHouse/scripts.pory"
+	release
 	end
 
+DR_MP_WoodChild_2:
+# 108 "data/maps/MirrohSnowyHouse/scripts.pory"
+	msgbox DR_MP_WoodChild_Text_0
+	goto DR_MP_WoodChild_1
+
+
+# 48 "data/maps/MirrohSnowyHouse/scripts.pory"
+DR_MSH_Night_Movement_0:
+# 48 "data/maps/MirrohSnowyHouse/scripts.pory"
+	face_up
+	step_end
+
+# 72 "data/maps/MirrohSnowyHouse/scripts.pory"
+DR_MSH_Night_Movement_1:
+# 72 "data/maps/MirrohSnowyHouse/scripts.pory"
+	face_down
+	step_end
 
 DR_MP_WoodFather_Text_0:
-# 7 "data/maps/MirrohSnowyHouse/scripts.pory"
+# 25 "data/maps/MirrohSnowyHouse/scripts.pory"
 	.string "We moved up from Pelluca for the timber\n"
 	.string "trade three years back. This winter\l"
 	.string "something has taken to walking on our\l"
@@ -27,8 +227,72 @@ DR_MP_WoodFather_Text_0:
 	.string "obtained a Wraith Badge, perhaps I will\l"
 	.string "trust you and request your assistance.$"
 
+DR_MP_WoodFather_Text_1:
+# 29 "data/maps/MirrohSnowyHouse/scripts.pory"
+	.string "You carry the Wraith Badge. Lord Kimaris\n"
+	.string "does not give it lightly. The thing\l"
+	.string "comes after dark and walks the roof\l"
+	.string "above my children's beds. Will you stay\l"
+	.string "the night and face it?$"
+
+DR_MP_WoodFather_Text_2:
+# 31 "data/maps/MirrohSnowyHouse/scripts.pory"
+	.string "Very well. I'll bar the door again\n"
+	.string "tonight. Come back before dark if you\l"
+	.string "change your mind.$"
+
+DR_MP_WoodFather_Text_3:
+# 35 "data/maps/MirrohSnowyHouse/scripts.pory"
+	.string "Wait here awhile and it should appear.$"
+
+DR_MSH_Night_Text_0:
+# 51 "data/maps/MirrohSnowyHouse/scripts.pory"
+	.string "Night falls over Mirroh.$"
+
+DR_MSH_Night_Text_1:
+# 61 "data/maps/MirrohSnowyHouse/scripts.pory"
+	.string "Something heavy lands on the roof.$"
+
+DR_MSH_Night_Text_2:
+# 70 "data/maps/MirrohSnowyHouse/scripts.pory"
+	.string "Claws scrape across the shingles\n"
+	.string "toward the door, then stop.$"
+
+DR_MSH_Night_Text_3:
+# 74 "data/maps/MirrohSnowyHouse/scripts.pory"
+	.string "It's out there now, Rainhawk. I'll keep\n"
+	.string "the children away from the windows.$"
+
+DR_MSH_FatherAfter_Text_0:
+# 95 "data/maps/MirrohSnowyHouse/scripts.pory"
+	.string "You caught the thing? I heard nothing\n"
+	.string "after you went out, and I didn't dare\l"
+	.string "open the door until first light. My\l"
+	.string "children will sleep tonight. Thank you,\l"
+	.string "Rainhawk.$"
+
+DR_MSH_FatherAfter_Text_1:
+# 97 "data/maps/MirrohSnowyHouse/scripts.pory"
+	.string "Nothing walked on the roof after you\n"
+	.string "went out, and nothing has come back\l"
+	.string "since. My children will sleep tonight.\l"
+	.string "Thank you, Rainhawk.$"
+
+DR_MSH_FatherAfter_Text_2:
+# 99 "data/maps/MirrohSnowyHouse/scripts.pory"
+	.string "I watched it run off into the pines just\n"
+	.string "before dawn. Our roof has been quiet\l"
+	.string "ever since. Thank you for standing out\l"
+	.string "there in the cold, Rainhawk.$"
+
 DR_MP_WoodChild_Text_0:
-# 12 "data/maps/MirrohSnowyHouse/scripts.pory"
+# 108 "data/maps/MirrohSnowyHouse/scripts.pory"
+	.string "Papa let me look out at the ice this\n"
+	.string "morning. There was nothing out there\l"
+	.string "but snow.$"
+
+DR_MP_WoodChild_Text_1:
+# 110 "data/maps/MirrohSnowyHouse/scripts.pory"
 	.string "Papa says I mustn't look out at the ice\n"
 	.string "after dark. I did once, and there was a\l"
 	.string "bird with white eyes staring at me from\l"

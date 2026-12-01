@@ -5905,6 +5905,8 @@ u16 GetBattleBGM(void)
         case SPECIES_REGIELEKI:
         case SPECIES_REGIDRAGO:
             return MUS_VS_REGI;
+        case SPECIES_DELIBIRD_EMERGENT:     // Dreamstone Ruination: Ghost Grey's legendary theme, eerier (user 2026-11-30)
+            return MUS_DR_DELIKLAWS;
         default:
             return MUS_RG_VS_LEGEND;
         }

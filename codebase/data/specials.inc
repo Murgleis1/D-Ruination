@@ -593,3 +593,6 @@ gSpecials::
 	def_special GetDexCount
 	def_special DrSetBattleTerrain
 	def_special DrGrantTrialBlessing
+	def_special DrHorrorFlashRed
+	def_special DrHorrorFlashBlack
+	def_special DrHorrorFlashClear

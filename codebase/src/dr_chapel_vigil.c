@@ -13,23 +13,41 @@
 #include "constants/rgb.h"
 #include "constants/maps.h"
 #include "constants/vars.h"
+#include "constants/flags.h"
 
 #define NIGHT(c, mul, div, add) (min(31, ((c) * (mul)) / (div) + (add)))
+
+#define IS_MAP(m) (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(m) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(m))
+
+// Which maps are at night now: the chapel during its vigil; the snowy house and Lower Mirroh during the Deliklaws
+// night (src/dr_deliklaws.c: VAR_DR_DELIKLAWS 1 in the house, 2 outside; 3-5 just after its battle, while
+// FLAG_TEMP_13 says the player has not left Lower Mirroh since).
+static bool32 IsNight(bool32 *chapel)
+{
+    u16 v = VarGet(VAR_DR_CHAPEL_VIGIL), d = VarGet(VAR_DR_DELIKLAWS);
+
+    *chapel = IS_MAP(MIRROH_CHAPEL);
+    if (*chapel)
+        return v >= 1 && v <= 5;
+    if (IS_MAP(MIRROH_SNOWY_HOUSE))
+        return d == 1 || d == 2;
+    if (IS_MAP(MIRROH_LOWER))
+        return d == 2 || (d >= 3 && d <= 5 && FlagGet(FLAG_TEMP_13));
+    return FALSE;
+}
 
 void DrApplyMapNightTint(void)
 {
     u32 i;
-    u16 v = VarGet(VAR_DR_CHAPEL_VIGIL);
+    bool32 chapel;
 
-    if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MIRROH_CHAPEL)
-     || gSaveBlock1Ptr->location.mapNum != MAP_NUM(MIRROH_CHAPEL)
-     || v < 1 || v > 5)
+    if (!IsNight(&chapel))
         return;
     for (i = 0; i < NUM_PALS_TOTAL * 16; i++)
     {
         u16 c = gPlttBufferUnfaded[i];
-        // the flames' own colours are spared, so a lit candle burns bright in the dark (chapel_vigil.py's SPARED)
-        if (i == BG_PLTT_ID(0) + 8 || i == BG_PLTT_ID(0) + 13 || i == BG_PLTT_ID(4) + 7 || i == BG_PLTT_ID(4) + 12)
+        // the chapel's flame colours are spared, so a lit candle burns bright in the dark (chapel_vigil.py's SPARED)
+        if (chapel && (i == BG_PLTT_ID(0) + 8 || i == BG_PLTT_ID(0) + 13 || i == BG_PLTT_ID(4) + 7 || i == BG_PLTT_ID(4) + 12))
             continue;
         u32 r = c & 0x1F, g = (c >> 5) & 0x1F, b = (c >> 10) & 0x1F;
         c = RGB(NIGHT(r, 3, 10, 0), NIGHT(g, 3, 10, 1), NIGHT(b, 5, 10, 3));

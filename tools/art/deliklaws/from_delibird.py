@@ -27,6 +27,17 @@ def mapped():
     return out
 
 
+# Taken from the menu icon (Ghost Grey's Krampird icon, user 2026-11-30: "take its teeth, eyes and claws style from the
+# icon"), its pixels read as our letters (its outline K, white w, light grey l, dark grey d, red B, pink p):
+ICON_GRIN = ['KBBBBBBBK', 'KBlwwwlBK', 'KBBBBBBBK']  # the red band, the teeth set in red, the red again (rows 19-21)
+ICON_CLAW = ['  KKp ', ' Kwwpd', 'KwBwK ', 'KBKl  ', ' KKB  ']   # its left claw (rows 20-24): white talons, red tips
+
+
+def claw(fr, y, x, mirror=False):
+    for i, row in enumerate(ICON_CLAW):
+        put(fr, y + i, x, row[::-1] if mirror else row)
+
+
 def put(fr, y, x, s):
     for i, c in enumerate(s):
         if c != ' ': fr[y][x + i] = c
@@ -44,29 +55,27 @@ def build():
         f = F[k]
         cap(f, 16, 7)
         put(f, 13, 13, 'KhHHK')
-        for y in range(14, 19): put(f, y, 9, 'wwwwwwwwwwwww')      # the face: the crest's tail cleared to white
+        for y in range(14, 23): put(f, y, 9, 'wwwwwwwwwwwww')      # the face cleared to white (below: its beard)
         put(f, 12, 14, 'KhHHK'); put(f, 13, 12, 'KGhHhGK')          # the cap's brim, above the eyes
-        put(f, 14, 10, ' KK '); put(f, 15, 10, 'KwwK'); put(f, 16, 10, 'KwKK'); put(f, 17, 10, ' KK ')  # the eyes,
-        put(f, 14, 17, ' KK '); put(f, 15, 17, 'KwwK'); put(f, 16, 17, 'KKwK'); put(f, 17, 17, ' KK ')  # white, ringed
-        put(f, 19, 10, 'KBBBBBBBBBK')                  # the grin, as Ghost Grey's icon has it: a red band,
-        put(f, 20, 10, 'KwwlwwlwwwK')                  # the teeth, the red again
-        put(f, 21, 11, 'KBBBBBBBK')
+        # the icon's face, as it has it: the eyes side by side (dark, white, white; dark, white, white), ringed in
+        # black, and right under them the grin: a red band, the teeth set in red, the red again
+        for x in (10, 17):                                           # each eye: white, ringed, its pupil low and
+            put(f, 15, x, ' KK '); put(f, 16, x, 'KwwK'); put(f, 17, x, 'KKwK'); put(f, 18, x, ' KK ')   # to the left
+        for i, row in enumerate(ICON_GRIN): put(f, 19 + i, 11, row)
         put(f, 22, 12, 'KKKKKKK')
-        put(f, 23, 5, 'KwlK'); put(f, 24, 4, 'KwlwK'); put(f, 25, 4, 'BKBK')       # the claws, dipped red
-        put(f, 23, 23, 'KlwK'); put(f, 24, 23, 'KwlwK'); put(f, 25, 24, 'KBKB')
+        claw(f, 22, 3); claw(f, 22, 23, mirror=True)                 # the icon's claws, at the ends of the wings
     for k in (2, 3):                                   # facing up
         f = F[k]
         cap(f, 16, 8)
         put(f, 14, 13, 'KhHHK')
-        put(f, 23, 5, 'KwlK'); put(f, 24, 4, 'KwlwK'); put(f, 25, 4, 'BKBK')
-        put(f, 23, 23, 'KlwK'); put(f, 24, 23, 'KwlwK'); put(f, 25, 24, 'KBKB')
+        claw(f, 22, 3); claw(f, 22, 23, mirror=True)
     for k in (4, 5):                                   # facing left
         f = F[k]
         put(f, 6, 11, 'KKK'); put(f, 7, 10, 'KwwwK'); put(f, 8, 10, 'KwlwK')
         put(f, 9, 11, 'KhK'); put(f, 10, 11, 'KhHK'); put(f, 11, 11, 'KhHK')   # the cap, widening to the crest
         put(f, 12, 11, 'KGhHK'); put(f, 13, 11, 'KGhHK')
-        for y in range(14, 19): put(f, y, 12, 'wwww')
-        put(f, 14, 12, ' KK '); put(f, 15, 12, 'KwwK'); put(f, 16, 12, 'KKwK'); put(f, 17, 12, ' KK ')  # the eye
-        put(f, 19, 7, 'KBBBBK'); put(f, 20, 7, 'KwwlwK'); put(f, 21, 7, 'KBBBBK'); put(f, 22, 8, 'KKKK')  # the grin
-        put(f, 24, 6, 'KwlwK'); put(f, 25, 6, 'BKBK')   # a claw reaching forward
+        for y in range(14, 23): put(f, y, 7, 'wwwwwwwww')
+        put(f, 14, 11, ' KK '); put(f, 15, 11, 'KwwK'); put(f, 16, 11, 'KKwK'); put(f, 17, 11, ' KK ')  # the eye
+        put(f, 18, 6, 'KBBBBK'); put(f, 19, 6, 'KBwwlK'); put(f, 20, 6, 'KBBBBK'); put(f, 21, 7, 'KKKK')  # its grin
+        claw(f, 23, 3)                                               # a claw reaching forward
     return [[''.join(r).replace('Y', 'r') for r in f] for f in F]    # any beak left under the grin: body

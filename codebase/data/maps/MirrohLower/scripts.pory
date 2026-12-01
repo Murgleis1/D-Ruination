@@ -1,4 +1,103 @@
-mapscripts MirrohLower_MapScripts {}
+// Lower Mirroh at night, the Deliklaws night (user 2026-11-29/30). The townsfolk are indoors (objects 1-5 on
+// FLAG_TEMP_11); a Delibird stands by the snowy house's west wall (object 6) with its back to the lane. Come within
+// two steps (nine coord triggers, tools/art/deliklaws/install_quest.py) and it lunges: the music dies, it turns, its
+// cry plays backwards, the screen flashes red and black, and Deliklaws (object 7) leaps out. One battle, Lv 25,
+// with Ghost Grey's legendary theme (MUS_DR_DELIKLAWS); however it ends, the night ends with it.
+
+mapscripts MirrohLower_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION: DR_ML_OnTransition
+}
+
+script DR_ML_OnTransition {
+    getplayerxy(VAR_0x8004, VAR_0x8005)
+    if (var(VAR_DR_DELIKLAWS) == 2 && (var(VAR_0x8004) != 9 || var(VAR_0x8005) != 16)) {
+        setvar(VAR_DR_DELIKLAWS, 0)     // back into Lower Mirroh by any way but the house's door: the night given up
+    }
+    setflag(FLAG_TEMP_14)
+    if (var(VAR_DR_DELIKLAWS) == 2) {
+        setflag(FLAG_TEMP_11)
+        clearflag(FLAG_TEMP_12)
+    } else {
+        clearflag(FLAG_TEMP_11)
+        setflag(FLAG_TEMP_12)
+    }
+    end
+}
+
+script DR_ML_Delibird {
+    end
+}
+
+script DR_ML_Deliklaws {
+    end
+}
+
+script DR_ML_Lunge {
+    lockall
+    fadeoutbgm(1)
+    delay(70)
+    applymovement(6, moves(face_player))
+    waitmovement(6)
+    delay(50)
+    playmoncry(SPECIES_DELIBIRD, CRY_MODE_GROWL_1)
+    special(DrHorrorFlashRed)
+    delay(4)
+    special(DrHorrorFlashBlack)
+    delay(3)
+    special(DrHorrorFlashClear)
+    delay(8)
+    special(DrHorrorFlashRed)
+    delay(4)
+    special(DrHorrorFlashBlack)
+    removeobject(6)
+    setflag(FLAG_TEMP_12)
+    clearflag(FLAG_TEMP_14)
+    addobject(7)
+    applymovement(7, moves(face_player))
+    waitmovement(7)
+    delay(5)
+    special(DrHorrorFlashClear)
+    delay(6)
+    special(DrHorrorFlashRed)
+    delay(4)
+    special(DrHorrorFlashClear)
+    waitmoncry
+    playse(SE_M_BITE)
+    getplayerxy(VAR_0x8004, VAR_0x8005)
+    if (var(VAR_0x8005) > 14) {
+        applymovement(7, moves(jump_in_place_down))
+    } elif (var(VAR_0x8005) < 14) {
+        applymovement(7, moves(jump_in_place_up))
+    } else {
+        applymovement(7, moves(jump_in_place_left))
+    }
+    setvar(VAR_0x8004, 4)
+    setvar(VAR_0x8005, 4)
+    setvar(VAR_0x8006, 10)
+    setvar(VAR_0x8007, 2)
+    special(ShakeCamera)
+    waitstate
+    waitmovement(7)
+    setvar(VAR_DR_DELIKLAWS, 5)         // got away, unless the battle says otherwise
+    setflag(FLAG_TEMP_13)               // (the night tint holds through the battle's end: src/dr_chapel_vigil.c)
+    setwildbattle(SPECIES_DELIBIRD_EMERGENT, 25)
+    special(BattleSetup_StartLegendaryBattle)
+    waitstate
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) == B_OUTCOME_CAUGHT) {
+        setvar(VAR_DR_DELIKLAWS, 3)
+    } elif (var(VAR_RESULT) == B_OUTCOME_WON) {
+        setvar(VAR_DR_DELIKLAWS, 4)
+    }
+    setflag(FLAG_TEMP_14)
+    removeobject(7)
+    fadescreen(FADE_TO_BLACK)
+    delay(60)
+    warpsilent(MAP_MIRROH_SNOWY_HOUSE, 7, 4)
+    waitstate
+    releaseall
+    end
+}
 
 // ---- Mirroh people, stage 2 (tools/art/mirroh/people/build_people.py) ----
 // Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
