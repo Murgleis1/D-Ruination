@@ -602,6 +602,10 @@ const u32 gObjectEventPic_DrCardinal[] = INCBIN_U32("graphics/object_events/pics
 const u16 gObjectEventPal_DrCardinal[] = INCBIN_U16("graphics/object_events/pics/people/dr_cardinal.gbapal");
 const u32 gObjectEventPic_DrAcolyteM[] = INCBIN_U32("graphics/object_events/pics/people/dr_acolyte_m.4bpp");
 const u16 gObjectEventPal_DrAcolyteM[] = INCBIN_U16("graphics/object_events/pics/people/dr_acolyte_m.gbapal");
+const u32 gObjectEventPic_DrBeadsM[] = INCBIN_U32("graphics/object_events/pics/people/dr_beads_m.4bpp");
+const u16 gObjectEventPal_DrBeadsM[] = INCBIN_U16("graphics/object_events/pics/people/dr_beads_m.gbapal");
+const u32 gObjectEventPic_DrBeadsF[] = INCBIN_U32("graphics/object_events/pics/people/dr_beads_f.4bpp");
+const u16 gObjectEventPal_DrBeadsF[] = INCBIN_U16("graphics/object_events/pics/people/dr_beads_f.gbapal");
 
 //SHUBUBU
 const u32 gObjectEventPic_ShububuNormalRunning[] = INCBIN_U32("graphics/object_events/pics/custom/shububu/walking.4bpp", "graphics/object_events/pics/custom/shububu/running.4bpp");

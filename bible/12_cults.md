@@ -204,6 +204,8 @@ Per Section 7 — Nemo Korolev: **Nemo's interception of Ting-Lu is the single a
 
 **Cult ideology and aesthetic:** Ornamentation, wealth-display, fire-and-jewel imagery, envy theology. The Chi-Yu Treasure embodies *envy stoked by multiple conflicts*; the cult's spiritual framework celebrates envy and material accumulation as paths to the Chi-Yu incarnation.
 
+**Colours `[user 2026-12-01]`: dark gold base with dark blue trim** (a crimson-and-gold pass was tried first; the user preferred this, "much better"). **Cultist sprites installed and approved (user 2026-12-01)**: male and female, redesigned from Emerald's Magma grunts (`tools/npc/beads_cult/`): a rounded hood without horns, a dark-blue bead clasp at the brow, a ring of dark-blue beads in place of the "M", umber trousers and leather boots; the male has plain sleeves (no arm rings) and a robe panel down the front; the female has trousers in place of bare legs and dark brown hair. Battle pics `TRAINER_PIC_DR_BEADS_M` / `_F`, walkers `OBJ_EVENT_GFX_DR_BEADS_M` / `_F`. The trainer class for them is not yet chosen (the Sword Cult's "Acolyte" class exists).
+
 Has NOT yet successfully incarnated Chi-Yu at story start.
 
 ### Harbinger Goma — Beads Cult leader, the cunning rival `[LOCKED]`
