@@ -71,10 +71,10 @@ def paint(out, f, er):
         set_(cx - 3, er + 1, MASK_LO); set_(cx + 2, er + 1, MASK_LO)           # the oval's lower corners
         for x in range(cx - 2, cx + 2): set_(x, er + 2, RIM)                    # the rim under the chin
         set_(cx - 1, er - 1, RED); set_(cx, er - 1, RED); set_(cx - 1, er, RED_DK); set_(cx, er, RED_DK)   # the eye
-        for y in range(er + 3, bottom - 1):                                     # the open front: piping over a gap
-            d = 0 if y < er + 6 else 1
-            set_(cx - 1 - d, y, PIPE); set_(cx + d, y, PIPE)
-            for x in range(cx - d, cx + d): set_(x, y, GAP)
+        for y in range(er + 6, bottom - 1):                                     # the open front: piping over a gap
+            set_(cx - 2, y, PIPE); set_(cx + 1, y, PIPE)                         # (user 2026-12-01: the chest above
+            for x in range(cx - 1, cx + 1): set_(x, y, GAP)                      # stays dark like the robe; the two
+                                                                                # pipes side by side read as a bar)
     elif f in WEST:
         lx = int(np.nonzero(op[er - 1])[0].min()) if op[er - 1].any() else cx - 4
         for y in range(er - 1, er + 2):
