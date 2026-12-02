@@ -11837,3 +11837,208 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Shelmet
 Level: 14
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_MIRROH_LOOKOUT_HESKETH ===
+Name: Hesketh
+Class: Acolyte
+Pic: DR Acolyte M
+Gender: Male
+Music: Magma
+Double Battle: No
+AI: Basic Trainer
+
+Snorunt
+Level: 21
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Vulpix-Alola
+Level: 21
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_MIRROH_ACOLYTE_GUNILDA ===
+Name: Gunilda
+Class: Acolyte
+Pic: DR Acolyte
+Gender: Female
+Music: Magma
+Double Battle: No
+AI: Basic Trainer
+
+Spheal
+Level: 22
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Bergmite
+Level: 23
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_MIRROH_ACOLYTE_CORVIN ===
+Name: Corvin
+Class: Acolyte
+Pic: DR Acolyte M
+Gender: Male
+Music: Magma
+Double Battle: No
+AI: Basic Trainer
+
+Cubchoo
+Level: 22
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Snover
+Level: 23
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_MIRROH_SCHOLAR_WYSTAN ===
+Name: Wystan
+Class: Scholar
+Pic: DR Scholar
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Nosepass
+Level: 22
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Cryogonal
+Level: 23
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_MIRROH_ADVENTURER_OSBERT ===
+Name: Osbert
+Class: Adventurer
+Pic: DR Adventurer
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Rolycoly
+Level: 22
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Geodude-Alola
+Level: 23
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_MIRROH_TORTURER_LONNIE ===
+Name: Lonnie
+Class: Acolyte
+Pic: DR Acolyte M
+Gender: Male
+Music: Magma
+Double Battle: No
+AI: Basic Trainer
+
+Swinub
+Level: 23
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Vanillite
+Level: 24
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_MIRROH_TORTURER_ISOLDE ===
+Name: Isolde
+Class: Acolyte
+Pic: DR Acolyte
+Gender: Female
+Music: Magma
+Double Battle: No
+AI: Basic Trainer
+
+Snom
+Level: 23
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Sandshrew-Alola
+Level: 24
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_MIRROH_ACOLYTE_GARRICK ===
+Name: Garrick
+Class: Acolyte
+Pic: DR Acolyte M
+Gender: Male
+Music: Magma
+Double Battle: No
+AI: Basic Trainer
+
+Sealeo
+Level: 25
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+
+Piloswine
+Level: 25
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+
+Cetoddle
+Level: 25
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+
+=== TRAINER_DR_MIRROH_ACOLYTE_ROWENA ===
+Name: Rowena
+Class: Acolyte
+Pic: DR Acolyte
+Gender: Female
+Music: Magma
+Double Battle: No
+AI: Basic Trainer
+
+Vanillish
+Level: 25
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+
+Sandslash-Alola
+Level: 25
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+
+Glalie
+Level: 26
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+
+=== TRAINER_DR_MIRROH_CARDINAL_URBANUS ===
+Name: Urbanus
+Class: Cardinal
+Pic: DR Cardinal
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Froslass
+Level: 26
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+
+Cloyster
+Level: 26
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+
+Abomasnow
+Level: 27
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+
+Weavile
+Level: 28
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+
+=== TRAINER_DR_MIRROH_BARADUS ===
+Name: Baradus
+Class: Harbinger
+Pic: Baradus
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Crabominable (M) @ Punching Glove
+Level: 50
+Ability: Iron Fist
+Shiny: Yes
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ice Hammer
+- Close Combat
+- Earthquake
+- Ice Shard

@@ -354,11 +354,24 @@
 #define TRAINER_DR_CITADEL_TEMPLAR_BRENNA   252 // the sparring yard; a double with Aldous
 #define TRAINER_DR_CITADEL_TEMPLAR_ALDOUS   253 // the sparring yard; a double with Brenna
 
+// --- Dreamstone Ruination: Mt. Mirroh (Beat 8; docs/mt_mirroh_trainers_draft.md v3, 2026-12-01) ---
+#define TRAINER_DR_MIRROH_LOOKOUT_HESKETH   254 // acolyte at the cave mouth; flees inside when beaten
+#define TRAINER_DR_MIRROH_ACOLYTE_GUNILDA   255 // 1F, past the rest stop (A1)
+#define TRAINER_DR_MIRROH_ACOLYTE_CORVIN    256 // 1F, the upper level by the great crystal (A2)
+#define TRAINER_DR_MIRROH_SCHOLAR_WYSTAN    257 // 1F, the crystal maze (S)
+#define TRAINER_DR_MIRROH_ADVENTURER_OSBERT 258 // 1F, by the frozen river (V)
+#define TRAINER_DR_MIRROH_TORTURER_LONNIE   259 // 1F, 8a: the torture double with Isolde
+#define TRAINER_DR_MIRROH_TORTURER_ISOLDE   260 // 1F, 8a: Lonnie's partner
+#define TRAINER_DR_MIRROH_ACOLYTE_GARRICK   261 // the Peak, the switchbacks (P1)
+#define TRAINER_DR_MIRROH_ACOLYTE_ROWENA    262 // the Peak, the foot of the summit stair (P2)
+#define TRAINER_DR_MIRROH_CARDINAL_URBANUS  263 // the summit: Chapter 1's strongest fight
+#define TRAINER_DR_MIRROH_BARADUS           264 // the summit: his shiny Crabominable; a story battle the player loses
+
 // NOTE: each Trainer uses a flag to mark it defeated; MAX_TRAINERS_COUNT sets how many flags are reserved (raised to 1024, 2026-11-27)
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT                      254
+#define TRAINERS_COUNT                      265
 #define MAX_TRAINERS_COUNT                  1024 // Dreamstone Ruination (user 2026-11-27): raised from 864; old saves need not load
 #define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)
 

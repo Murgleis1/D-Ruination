@@ -13,7 +13,7 @@ P = {
         ('V', 'Adventurer, by the frozen river', 'DR_ADVENTURER', 16, 25, 'D', 2),
         ('A2', 'Acolyte, on the upper level by the great crystal', 'DR_ACOLYTE_M', 29, 14, 'D', 1),
         ('T1', 'Lonnie, torturer (8a)', 'DR_ACOLYTE_M', 45, 3, 'R', 0),
-        ('B', 'The Beads cultist, on his knees (8a; sprite needed)', None, 46, 3, 'D', 0),
+        ('B', 'The Beads cultist, on his knees (8a)', 'DR_BEADS_M_KNEEL', 46, 3, 'D', 0),
         ('T2', 'Torturer 2 (8a)', 'DR_ACOLYTE', 47, 3, 'L', 0),
     ],
     'MirrohPeak': [
