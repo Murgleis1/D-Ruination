@@ -33,23 +33,19 @@ the treasure can buy one egg before the Trial. Buying two before Kimaris is out 
     it to be useful against Kimaris's 16–18.
 - **The menu:** a scrolling list of **17 types. There is no Dragon egg:** in this era dragons are wild and hostile, and
   Glaive is the first to tame them (the Chapter 1 wild rule).
-- **Kept out of every pool** (the Principle 2 list from the Chapter 1 wild tables):
-  - the starters' lines;
-  - the Burglar Egg's three;
-  - Wimpod;
-  - Rufflet and Braviary;
-  - Eiscue;
-  - Pancham;
-  - Spiritomb;
-  - Bagon and Turtonator;
-  - every Dragon type, and any line that becomes one (Swablu, Skrelp, Axew and the rest);
-  - every spider (Joltik, Spinarak, Dewpider, Tarountula).
-- **Also kept out, Claude's call:**
-  - **Crabrawler**, because of Baradus's Crabominable adoption.
-  - **Ralts**, because of the royal family's Ralts mythology.
-  - **Fossils**, which are Roma's rare revivals.
-  - **Pseudo-legendary lines** (Larvitar, Beldum and the rest), kept for later chases.
+- **Kept out of every pool** (user 2026-12-02: "just the actual dragons and legendaries"):
+  - **Dragons:** every Dragon type, and any line that becomes one (Swablu, Skrelp, Axew and the rest).
   - **Legendaries, Mythicals, Paradoxes and Ultra Beasts.**
+  - **Ditto.**
+  - **Pokémon that exist only in modern times:** Porygon and its line; Rotom (household appliances); Varoom (an engine).
+  - **The Principle 2 list from the Chapter 1 wild tables:** the starters' lines, the Burglar Egg's three, Wimpod,
+    Rufflet and Braviary, Eiscue, Pancham, Spiritomb.
+  - **Every spider** (Joltik, Spinarak, Dewpider, Tarountula): no spider anywhere in Chapter 1.
+- **In, on the user's word (2026-12-02):** Ralts (Psychic and Fairy), Larvitar (Rock and Ground), Beldum (Steel and
+  Psychic). With the narrower rule, Crabrawler (Fighting) and the fossils are in too:
+  - Omanyte, Kabuto and Tirtouga (Water);
+  - Lileep (Grass), Anorith (Bug), Amaura (Ice), Archen (Flying), Cranidos (Rock), Shieldon (Steel);
+  - Aerodactyl (a rare in Rock and Flying).
 - **Pools:** checked against the ROM. Every first-stage species evolves and is the first of its line. Every rare species
   has no evolution, either into it or out of it. A species can sit in two types (Lapras is Water and Ice).
 
@@ -57,21 +53,21 @@ the treasure can buy one egg before the Trial. Buying two before Kimaris is out 
 |---|---|---|
 | Normal | Lillipup, Buneary, Minccino, Lechonk, Tandemaus, Skwovet | Kangaskhan, Bouffalant, Tauros, Komala |
 | Fire | Growlithe, Houndour, Litleo, Sizzlipede, Charcadet, Salandit | Heatmor, Torkoal, Oricorio (Baile) |
-| Water | Psyduck, Poliwag, Buizel, Shellos, Wiglett, Finizen | Lapras, Relicanth, Bruxish |
-| Grass | Oddish, Bellsprout, Seedot, Petilil, Fomantis, Bounsweet | Tropius, Maractus, Dhelmise |
-| Electric | Shinx, Mareep, Blitzle, Pawmi, Tadbulb, Wattrel | Rotom, Togedemaru, Pincurchin |
-| Ice | Snorunt, Spheal, Swinub, Cubchoo, Snom, Bergmite | Lapras, Cryogonal |
-| Fighting | Machop, Makuhita, Meditite, Timburr, Mienfoo, Riolu | Hawlucha, Heracross, Sawk, Throh |
-| Poison | Ekans, Grimer, Croagunk, Mareanie, Shroodle, Varoom | Seviper |
-| Ground | Phanpy, Hippopotas, Drilbur, Mudbray, Silicobra, Toedscool | Stunfisk, Galarian Stunfisk |
-| Flying | Starly, Pidove, Rookidee, Hoothoot, Taillow, Wingull | Skarmory, Flamigo, Bombirdier |
-| Psychic | Abra, Natu, Spoink, Espurr, Gothita, Flittle | Oranguru, Indeedee, Solrock, Lunatone |
-| Bug | Nincada, Venipede, Nymble, Grubbin, Cutiefly, Scyther | Pinsir, Heracross, Durant |
-| Rock | Geodude, Roggenrola, Rockruff, Nacli, Dwebble, Nosepass | Relicanth, Stonjourner, Carbink |
+| Water | Psyduck, Poliwag, Buizel, Shellos, Wiglett, Finizen, Omanyte, Kabuto, Tirtouga | Lapras, Relicanth, Bruxish |
+| Grass | Oddish, Bellsprout, Seedot, Petilil, Fomantis, Bounsweet, Lileep | Tropius, Maractus, Dhelmise |
+| Electric | Shinx, Mareep, Blitzle, Pawmi, Tadbulb, Wattrel | Togedemaru, Pincurchin, Dedenne |
+| Ice | Snorunt, Spheal, Swinub, Cubchoo, Snom, Bergmite, Amaura | Lapras, Cryogonal |
+| Fighting | Machop, Makuhita, Meditite, Timburr, Mienfoo, Riolu, Crabrawler | Hawlucha, Heracross, Sawk, Throh |
+| Poison | Ekans, Grimer, Croagunk, Mareanie, Shroodle, Zubat | Seviper |
+| Ground | Phanpy, Hippopotas, Drilbur, Mudbray, Silicobra, Toedscool, Larvitar | Stunfisk, Galarian Stunfisk |
+| Flying | Starly, Pidove, Rookidee, Hoothoot, Taillow, Wingull, Archen | Skarmory, Flamigo, Bombirdier, Aerodactyl |
+| Psychic | Abra, Natu, Spoink, Espurr, Gothita, Flittle, Ralts, Beldum | Oranguru, Indeedee, Solrock, Lunatone |
+| Bug | Nincada, Venipede, Nymble, Grubbin, Cutiefly, Scyther, Anorith | Pinsir, Heracross, Durant |
+| Rock | Geodude, Roggenrola, Rockruff, Nacli, Dwebble, Nosepass, Larvitar, Cranidos | Relicanth, Stonjourner, Carbink, Aerodactyl |
 | Ghost | Duskull, Shuppet, Drifloon, Phantump, Greavard, Pumpkaboo | Mimikyu, Sableye, Dhelmise |
 | Dark | Poochyena, Purrloin, Sandile, Pawniard, Nickit, Maschiff | Absol, Sableye, Bombirdier |
-| Steel | Magnemite, Aron, Bronzor, Klink, Ferroseed, Cufant | Mawile, Klefki, Orthworm |
-| Fairy | Snubbull, Morelull, Spritzee, Swirlix, Milcery, Fidough | Comfey, Mimikyu, Carbink |
+| Steel | Magnemite, Aron, Bronzor, Klink, Ferroseed, Cufant, Beldum, Shieldon | Mawile, Klefki, Orthworm |
+| Fairy | Snubbull, Morelull, Spritzee, Swirlix, Milcery, Fidough, Ralts | Comfey, Mimikyu, Carbink |
 
 ## Draft lines (medieval, for the user's revision)
 
@@ -85,7 +81,8 @@ the treasure can buy one egg before the Trial. Buying two before Kimaris is out 
 
 ## Open
 
-1. Approve the hatch speed, the 17-type menu, the exclusions and the pools.
+1. Approve the hatch speed, the 17-type menu and the pools. Are any of these too modern: Magnemite, Klink, Grimer, or
+   Mimikyu (whose disguise copies a modern Pikachu craze)?
 2. Approve or rewrite the lines.
 3. **Does his batch change by chapter?** For example, rarer and stronger single-stage Pokémon in later chapters, to fit
    "his current batch". Or is it one fixed stock?

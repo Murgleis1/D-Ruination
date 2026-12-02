@@ -28,6 +28,13 @@ These are the design DNA of Dreamstone Mysteries that we are carrying into Dream
 
 ### Principle 2 — Permanent Consequential Choice and Scarcity `[LOCKED]`
 
+**Progression (user 2026-12-02):** choices come with both pros and cons, and Ruination can't be played like a typical
+Pokémon game where any old team wins. To build the foundation of a strong team that complements the starter, the player
+uses the strong quest Pokémon available early (the Burglar Egg, the Rufflet, Crabominable and the like) and perhaps
+takes a risk on one of the Egg salesman's eggs. Several kinds of team can beat the first two Trials, so the player's
+viable choices aren't narrowed much, but it takes thought. The player therefore has to be able to see their options:
+which wild Pokémon live on each route (a DexNav-like tool or a town atlas; see bible/18).
+
 **What it is:** Throughout Dreamstone Mysteries, the player is forced to pick "one" thing at the expense of another, *with no way back*. No loopholes, no alternate paths to acquire the unpicked option.
 
 **Verified examples from DM source:**
