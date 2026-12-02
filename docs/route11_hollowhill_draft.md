@@ -105,7 +105,7 @@ Engine note: the Patch swaps a normal ability for the hidden one, and from the h
 - The Rufflet cries, hops to the player (a "!" and a heart emote), and joins: "{PLAYER} received the Rufflet!" then the nickname prompt.
 
 **Templar HQ, the quest's end** (user): only if the player rescued the Rufflet.
-- **Loulan:** You brought it back! And look at it, perched on your arm as if it were born there. ¶ The Archbishop and I are agreed: it has chosen you, and it would only pine in our cages. Keep it, and take one of these for your trouble. *(choice: Metronome or Quick Claw)*
+- **Loulan:** You brought it back! And look at it, perched on your arm as if it were born there. ¶ I'm certain of it now: it has chosen you, and it would only pine in our cages. Keep it, and take one of these for your trouble. *(choice: Metronome or Quick Claw)*
 - If the player has not rescued it: **Loulan:** Any sign of the Rufflet? Those Marauders can't have gone far.
 (Ambrose himself is not at Templar HQ until the first Trial is won; see the bible, Beat 6b and the Opal.)
 

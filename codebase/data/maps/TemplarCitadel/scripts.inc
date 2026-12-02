@@ -256,11 +256,12 @@ DR_Citadel_Loulan_Text_0:
 DR_Citadel_Loulan_Text_1:
 # 43 "data/maps/TemplarCitadel/scripts.pory"
 	.string "It does my heart good to see that chick\n"
-	.string "thriving at your side. The Archbishop\l"
-	.string "says such a bird chooses one master in\l"
-	.string "its life, and never a second. Keep a\l"
-	.string "hand on your purse besides; Rip and his\l"
-	.string "sort turn up wherever coin travels.$"
+	.string "thriving at your side. The old\l"
+	.string "rookery-keepers say such a bird\l"
+	.string "chooses one master in its life, and\l"
+	.string "never a second. Keep a hand on your\l"
+	.string "purse besides; Rip and his sort turn up\l"
+	.string "wherever coin travels.$"
 
 DR_Citadel_Loulan_Text_2:
 # 45 "data/maps/TemplarCitadel/scripts.pory"
@@ -270,10 +271,10 @@ DR_Citadel_Loulan_Text_2:
 
 DR_Citadel_Loulan_Text_3:
 # 47 "data/maps/TemplarCitadel/scripts.pory"
-	.string "The Archbishop and I are agreed: it has\n"
-	.string "chosen you, and it would only pine in our\l"
-	.string "cages. Keep it, and take one of these\l"
-	.string "for your trouble.$"
+	.string "I'm certain of it now: it has chosen you,\n"
+	.string "and it would only pine in our cages. Keep\l"
+	.string "it, and take one of these for your\l"
+	.string "trouble.$"
 
 DR_Citadel_Loulan_Text_4:
 # 49 "data/maps/TemplarCitadel/scripts.pory"
