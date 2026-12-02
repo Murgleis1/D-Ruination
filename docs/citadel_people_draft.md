@@ -27,7 +27,7 @@ Ambrose sets up a Braviary for the player); Loulan's standing in the order.
    "Welcome to the Citadel of the Arceus Templar. The church stands at the top of the stair, and the Tavern keeps a
    warm hearth for travellers. Mind the Braviaries on the east pad. They land wherever they please."
 2. **Arch guard, east** *(Templar, male)*
-   "Hold there, knave, and let me look at you. Hm. No black robe, no dagger up the sleeve. Pass, then, and Arceus keep
+   "Hold there, knave, and let me look at you. Hm. No grey robe, no dagger up the sleeve. Pass, then, and Arceus keep
    you."
 3. **Sister Brenna and Brother Aldous** *(trainers, Templar class, the female and male Templar fronts; sparring in the
    west yard, facing each other; a double battle, both at once, like Bend and Dover at Hollow Hill)*

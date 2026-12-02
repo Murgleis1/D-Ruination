@@ -115,7 +115,7 @@ script DR_Citadel_ArchGuardW {
 script DR_Citadel_ArchGuardE {
     lock
     faceplayer
-    msgbox(format("Hold there, knave, and let me look at you. Hm. No black robe, no dagger up the sleeve. Pass, then, and Arceus keep you."))
+    msgbox(format("Hold there, knave, and let me look at you. Hm. No grey robe, no dagger up the sleeve. Pass, then, and Arceus keep you."))
     release
     end
 }

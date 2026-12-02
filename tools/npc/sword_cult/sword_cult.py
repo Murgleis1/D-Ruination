@@ -19,7 +19,9 @@ OUT = os.path.join(HERE, 'out')
 REPO = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 
 # Black cloth ramp, light to dark (cool, so black reads as cloth, not a hole).
-BLACK = [(70, 74, 94), (46, 48, 64), (30, 32, 44), (19, 20, 29), (10, 10, 16)]
+# The cult's cloth, light to dark: a cool dark grey (user 2026-12-01: everyone in Chapter 1 calls them "grey robes"; was
+# black, (70,74,94) .. (10,10,16)). The name BLACK is kept so every recolour here and in male_*.py follows it.
+BLACK = [(108, 112, 126), (84, 88, 100), (64, 67, 78), (47, 49, 58), (31, 32, 40)]
 # Icy sky-blue trim, light to dark.
 ICE = [(216, 244, 255), (160, 216, 248), (104, 168, 224), (64, 112, 176)]
 # Charcoal for the cardinal's trousers, so they part from the cloak.

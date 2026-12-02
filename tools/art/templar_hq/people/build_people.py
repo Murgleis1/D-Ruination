@@ -71,7 +71,7 @@ _pl = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_pl)
 FACING = {'D': 'MOVEMENT_TYPE_FACE_DOWN', 'U': 'MOVEMENT_TYPE_FACE_UP', 'L': 'MOVEMENT_TYPE_FACE_LEFT', 'R': 'MOVEMENT_TYPE_FACE_RIGHT'}
 LINES = {
     1: ('DR_Citadel_ArchGuardW', None, True, "Welcome to the Citadel of the Arceus Templar. The church stands at the top of the stair, and the Tavern keeps a warm hearth for travellers. Mind the Braviaries on the east pad. They land wherever they please."),
-    2: ('DR_Citadel_ArchGuardE', None, True, "Hold there, knave, and let me look at you. Hm. No black robe, no dagger up the sleeve. Pass, then, and Arceus keep you."),
+    2: ('DR_Citadel_ArchGuardE', None, True, "Hold there, knave, and let me look at you. Hm. No grey robe, no dagger up the sleeve. Pass, then, and Arceus keep you."),
     4: ('DR_Citadel_Handler', None, True, "Easy, girl. This one flew letters to the chapterhouse in Silversun and back in three days. The Archbishop keeps a dozen of them for messages the roads are too slow to carry."),
     5: ('DR_Citadel_Pilgrim', None, True, "I walked up from Mirroh to pray at the four statues. My knees will tell me about it for a week. They say the Archbishop himself blesses this water each spring."),
     6: ('DR_Barracks_OffDuty', None, True, "Third watch tonight on the Route 15 line. Nobody tells us what happened down there. Our orders are to turn back everyone, merchants included."),
