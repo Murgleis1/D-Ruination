@@ -19,8 +19,8 @@ P = {
     'MirrohPeak': [
         ('P1', 'Strong acolyte, on the switchbacks', 'DR_ACOLYTE_M', 21, 46, 'D', 1),
         ('P2', 'Strong acolyte, at the foot of the summit stair', 'DR_ACOLYTE', 23, 19, 'R', 1),
-        ('C', 'Cardinal Urbanus, at the ruin door', 'DR_CARDINAL', 24, 12, 'D', 0),
-        ('E', 'Eden, battered, beside him', 'EDEN', 26, 12, 'L', 0),
+        ('C', 'Cardinal Urbanus, at the ruin door, facing it (user 2026-12-02)', 'DR_CARDINAL', 25, 12, 'U', 0),
+        ('E', 'Eden, battered, on his right, in the snow', 'EDEN', 27, 12, 'L', 0),
     ],
 }
 # the paths the mock checks stay open: (map, from, to)

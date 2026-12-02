@@ -11,9 +11,9 @@ pages('Rowena after'); g.run(40)
 check('Garrick and Rowena beaten', tflag('TRAINER_DR_MIRROH_ACOLYTE_GARRICK') and tflag('TRAINER_DR_MIRROH_ACOLYTE_ROWENA'))
 
 ok = go_wild('MirrohPeak', (24, 16)); check('on the summit stair (24,16)', ok, where(g))
-o = objs(); check('Urbanus (24,12) and Eden (26,12) on the summit', {(24, 12), (26, 12)} <= set(o.values()), o)
+o = objs(); check('Urbanus (25,12) and Eden (27,12) on the summit', {(25, 12), (27, 12)} <= set(o.values()), o)
 check('Baradus, his Crabominable, Kimaris, Marshadow, the remains not yet there',
-      not ({(22, 12), (23, 12), (25, 13), (25, 14)} & set(o.values())), o)
+      not ({(24, 13), (26, 13), (26, 15), (24, 15)} & set(o.values())), o)
 shot('the summit from the stair')
 
 PARTY = MAPSYM['gPlayerParty']
@@ -46,7 +46,7 @@ def battle(label, win, expect=None):
 
 
 g.walk('UP', 1); g.run(5)
-battles = 0; boxes = 0; saw_remains = False; saw_kimaris = False
+battles = 0; boxes = 0; saw_remains = False; saw_kimaris = False; punch = 0
 for step in range(900):
     if on('AncientCormoriaSlip'): break
     if cb2() == CB2_BATTLE:
@@ -62,17 +62,20 @@ for step in range(900):
     f = g.frame().copy()
     if boxopen(f):
         boxes += 1; shots.append(('summit box %d' % boxes, f))
-        if battles == 1 and (23, 12) in o.values() and not saw_remains:
-            saw_remains = (24, 12) in o.values()
-        if (25, 13) in o.values() and battles == 2: saw_kimaris = True
+        if battles == 1 and not saw_remains:
+            saw_remains = (25, 12) in o.values() and (26, 13) in o.values() and (24, 13) in o.values()
+        if (26, 15) in o.values() and (24, 15) in o.values() and battles == 2: saw_kimaris = True
         g.run(2, 'A'); g.run(10)
     else:
-        if step % 8 == 0: shots.append(('summit %d' % step, f))
-        g.run(15)
-    if len(shots) > 260: del shots[100:140]
+        if saw_kimaris and punch < 40:           # the Mach Punch, frame by frame
+            punch += 1; shots.append(('punch %d' % punch, f)); g.run(5)
+        else:
+            if step % 8 == 0: shots.append(('summit %d' % step, f))
+            g.run(15)
+    if len(shots) > 300: del shots[100:150]
 check('two battles on the summit', battles == 2, battles)
-check('the remains where Urbanus stood, Baradus and the Crabominable beside', saw_remains)
-check('Kimaris between the Crabominable and Osrid', saw_kimaris)
+check('the remains where Urbanus stood (25,12); Baradus (26,13) and the Crabominable (24,13) in the centre', saw_remains)
+check('Kimaris (26,15) and Marshadow (24,15) up the south stairs', saw_kimaris)
 g.run(120)
 check('into the slip', on('AncientCormoriaSlip'), where(g))
 check('FLAG_DR_MM_SUMMIT_DONE', flag('FLAG_DR_MM_SUMMIT_DONE'))

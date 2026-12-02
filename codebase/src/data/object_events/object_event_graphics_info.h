@@ -6672,3 +6672,23 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrUrbanusRemains =
     .images = sPicTable_DrUrbanusRemains,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+
+// A hit spark: Mach Punch on Mt. Mirroh's summit (user 2026-12-02)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrImpact = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DR_IMPACT,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 512,
+    .width = 32,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .compressed = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_32x32,
+    .subspriteTables = sOamTables_32x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_DrImpact,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};

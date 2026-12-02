@@ -362,7 +362,8 @@
 #define OBJ_EVENT_GFX_DR_BEADS_F                     340   // Beads Cult cultist, female (user 2026-12-01)
 #define OBJ_EVENT_GFX_DR_BEADS_M_KNEEL               341   // Beads Cult cultist, male, kneeling (user 2026-12-01)
 #define OBJ_EVENT_GFX_DR_URBANUS_REMAINS             342   // Cardinal Urbanus's remains on Mt. Mirroh's summit (user 2026-12-02)
-#define NUM_OBJ_EVENT_GFX                          343
+#define OBJ_EVENT_GFX_DR_IMPACT                      343   // A hit spark: Mach Punch on Mt. Mirroh's summit (user 2026-12-02)
+#define NUM_OBJ_EVENT_GFX                          344
 
 
 // These are dynamic object gfx ids.
@@ -517,6 +518,7 @@
 #define OBJ_EVENT_PAL_TAG_DR_MIRROH_GUARD       0x1139
 #define OBJ_EVENT_PAL_TAG_DR_SCHOLAR            0x113A
 #define OBJ_EVENT_PAL_TAG_DR_ANSELM             0x113B
+#define OBJ_EVENT_PAL_TAG_DR_IMPACT             0x119D
 #define OBJ_EVENT_PAL_TAG_DR_URBANUS_REMAINS    0x119C
 #define OBJ_EVENT_PAL_TAG_DR_BEADS_M_KNEEL      0x119B
 #define OBJ_EVENT_PAL_TAG_DR_BEADS_F            0x119A

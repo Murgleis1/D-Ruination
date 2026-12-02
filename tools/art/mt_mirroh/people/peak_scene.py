@@ -2,28 +2,35 @@
 on the climb and the summit scene; and the slip, where Osrid, Eden and Kimaris wake by the south altar.
 Imported by build_people.py (which writes it into the maps).
 
-Summit staging (the user's; no narration boxes but N1): the player tops the stair (24-25,15) and walks up to (24,14);
-Urbanus at (24,12) with Eden at (26,12). After the Cardinal's battle Baradus speaks unseen (his theme), appears in a
-cold flash at (22,12) with his shiny Crabominable at (23,12); Urbanus screams, a red flash and a shake, and his
-remains lie where he stood. Osrid goes to Eden (26,13). The story battle against the Crabominable (lost, no money
-lost: FLAG_DR_STORY_BATTLE). The Crabominable advances to (24,13); a flash of shadow and Kimaris stands at (25,13)
-(his theme takes over); Marshadow forms from his shadow at (25,14), dashes to (24,14) and strikes once; the
-Crabominable is thrown back to (22,13), its fainting cry. The Shard blazes (N1); the peak shakes, the light fills the
-screen, Baradus is gone; K4; the slip.
+Summit staging (the user's, 2026-12-02, after the first build read left to right; storyboard v2 "mostly
+correct" with the user's sequence): Urbanus stands at (25,12) before the stone structure's door, facing it, Eden hurt
+in the snow on his right at (27,12). Osrid comes up the stairs; Urbanus turns and talks; Osrid walks up to meet him
+at (25,13); the battle. Baradus's voice; Osrid moves off to the right (27,13), below Eden, both looking west. Baradus
+and his shiny Crabominable come up the south stairs; it kills Urbanus (his remains at (25,12)); then the two hold the
+centre, Baradus (25,13), the Crabominable (24,13). The story battle, lost. The Crabominable goes round to (26,13) over
+Osrid and Eden; Kimaris and Marshadow come up the stairs to (25,15) and (24,15) (his theme); it falls back to
+(24,13), and the two face them. Mach Punch: Marshadow lunges to (24,14), a hit spark between them; the Crabominable
+is thrown into the door at (24,12), a second spark on the stone, a shake; it faints and goes back into Baradus's
+ball. The rest as written: N1, the light, K4, the slip.
 """
 from build_people import obj, trig, F
 
 PEAK_OBJS = [
     obj('GARRICK', 'DR_ACOLYTE_M', 21, 46, 'D', 'DR_MM_Garrick', sight=1),
-    # one tile up from the mock's (23,19): from (23,18) his sight covers the stair's foot, so he cannot be skirted
+    # one tile up from the mock's (23,19): from (23,18) her sight covers the stair's foot, so she cannot be skirted
     obj('ROWENA', 'DR_ACOLYTE', 23, 18, 'R', 'DR_MM_Rowena', sight=2),
-    obj('URBANUS', 'DR_CARDINAL', 24, 12, 'D', 'DR_MM_SummitPerson', 'FLAG_DR_MM_SUMMIT_DONE'),
-    obj('EDEN', 'EDEN', 26, 12, 'L', 'DR_MM_SummitPerson', 'FLAG_DR_MM_SUMMIT_DONE'),
-    obj('BARADUS', 'BARADUS', 22, 12, 'R', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),
-    obj('CRAB', 'SPECIES_SHINY(CRABOMINABLE)', 23, 12, 'R', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),
-    obj('KIMARIS', 'KIMARIS', 25, 13, 'L', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),
-    obj('MARSHADOW', 'SPECIES(MARSHADOW)', 25, 14, 'L', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),
-    obj('REMAINS', 'DR_URBANUS_REMAINS', 24, 12, 'D', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),
+    obj('URBANUS', 'DR_CARDINAL', 25, 12, 'U', 'DR_MM_SummitPerson', 'FLAG_DR_MM_SUMMIT_DONE'),
+    obj('EDEN', 'EDEN', 27, 12, 'L', 'DR_MM_SummitPerson', 'FLAG_DR_MM_SUMMIT_DONE'),
+    # the late ones wait below the stairs, off screen, and walk up
+    obj('BARADUS', 'BARADUS', 24, 19, 'U', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),
+    obj('CRAB', 'SPECIES_SHINY(CRABOMINABLE)', 25, 19, 'U', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),
+    obj('KIMARIS', 'KIMARIS', 25, 19, 'U', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),
+    obj('MARSHADOW', 'SPECIES(MARSHADOW)', 24, 19, 'U', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),
+    obj('REMAINS', 'DR_URBANUS_REMAINS', 25, 12, 'D', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),
+    # the hit sparks (32x32, drawn from the tile's foot): between Marshadow and the Crabominable, then on the door
+    # drawn over everyone when they appear (setobjectsubpriority 0), so the spark is seen on top of the blow
+    obj('SPARK_HIT', 'DR_IMPACT', 24, 14, 'D', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),
+    obj('SPARK_WALL', 'DR_IMPACT', 24, 12, 'D', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),
 ]
 PEAK_TRIGS = [trig(24, 15, 'DR_MM_Summit'), trig(25, 15, 'DR_MM_Summit')]
 
@@ -65,12 +72,14 @@ def shake(n=20, d=4):
             '    setvar(VAR_0x8007, %d)\n    special(ShakeCamera)\n    waitstate\n' % (n, d))
 
 
+SP_HIT, SP_WALL, REMAINS = 'LOCALID_MM_SPARK_HIT', 'LOCALID_MM_SPARK_WALL', 'LOCALID_MM_REMAINS'
+
 SUMMIT_A = ''.join([
-    '    if (flag(FLAG_DR_MM_SUMMIT_DONE)) {\n        end\n    }\n    lockall\n',
-    '    getplayerxy(VAR_0x8004, VAR_0x8005)\n    if (var(VAR_0x8004) == 25) {\n',
-    '        applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_left))\n        waitmovement(0)\n    }\n',
-    move(P, 'walk_up face_up'),
+    '    if (flag(FLAG_DR_MM_SUMMIT_DONE)) {\n        end\n    }\n    lockall\n    hidefollower\n',
+    # Osrid tops the stair; Urbanus, facing the door, turns round
     '    delay(20)\n',
+    move(U, 'face_down'),
+    '    delay(10)\n',
     says('Cardinal', "I had my suspicions when your appearance was reported to me, but I'm still surprised. Why is a "
          "decorated warrior of your caliber out here all alone, interfering in our business? / Were you hired by "
          "someone? I have many questions, but they'll have to wait."),
@@ -84,6 +93,10 @@ SUMMIT_A = ''.join([
     says('Cardinal', "Speak no more. You will die by the Sword and for the Sword, neophyte of the Beads. You are mere "
          "provender for the one true Treasure. Accept your fate."),
     move(U, 'face_down'),
+    # Osrid walks up to meet him in the middle of the peak
+    '    getplayerxy(VAR_0x8004, VAR_0x8005)\n    if (var(VAR_0x8004) == 24) {\n'
+    '        applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_right))\n        waitmovement(0)\n    }\n',
+    move(P, 'walk_up walk_up face_up'),
     says('Cardinal', "But first... I think I will make an example of you. After all... 'He' is watching. I must "
          "demonstrate my prowess, or it will all be for naught. Now fall to ruin!"),
     '    trainerbattle_no_intro(TRAINER_DR_MIRROH_CARDINAL_URBANUS, %s)\n'
@@ -93,29 +106,32 @@ SUMMIT_A = ''.join([
     '    playbgm(MUS_DR_BARADUS, FALSE)\n',
     says('???', "Enough. A pity, Cardinal Urbanus. I have no need for a Sword who cannot best a feeble burn victim in "
          "combat."),
-    '    applymovement(%s, moves(emote_exclamation_mark face_left))\n' % U,
-    '    applymovement(%s, moves(emote_exclamation_mark face_left))\n    waitmovement(0)\n' % P,
+    # Osrid moves off to the right, below Eden; both look west
+    move(P, 'walk_right walk_right face_left'),
+    # Baradus and his Crabominable come up the south stairs
+    '    addobject(%s)\n    addobject(%s)\n' % (C, B),
+    '    applymovement(%s, moves(walk_up * 6))\n' % C,
+    '    applymovement(%s, moves(delay_16 walk_up * 5))\n    waitmovement(%s)\n    waitmovement(%s)\n' % (B, C, B),
+    '    applymovement(%s, moves(emote_exclamation_mark))\n    waitmovement(0)\n' % U,
     says('Urbanus', "...My Lord... Harbinger Baradus! Forgive me! Th-Th-The Rainhawk, he was stronger than we "
          "thought, I just needed a stronger team..."),
-    says('Baradus', "It truly is a pity. Crabominable, obliterate."),
-    # a cold flash: Baradus and his Crabominable
-    '    playse(SE_M_ICY_WIND)\n', flash_white(0), '    addobject(%s)\n    addobject(%s)\n' % (B, C),
-    '    delay(8)\n', unflash_white(1),
+    says('Baradus', "It truly is a pity. Crabominable, obliterate.", 'BARADUS', 'NEGATIVE'),
     '    playmoncry(SPECIES_CRABOMINABLE, CRY_MODE_ENCOUNTER)\n    waitmoncry\n',
-    move(C, 'walk_in_place_fast_right'),
+    move(C, 'walk_in_place_fast_up'),
     says('Urbanus', "Nnngh... AAAAAAAAGH!"),
     '    playse(SE_M_CRABHAMMER)\n    special(DrHorrorFlashRed)\n', shake(12, 3),
-    '    removeobject(%s)\n    addobject(LOCALID_MM_REMAINS)\n' % U,
+    '    removeobject(%s)\n    addobject(%s)\n' % (U, REMAINS),
     '    playse(SE_M_BITE)\n    delay(6)\n    special(DrHorrorFlashClear)\n    delay(4)\n',
     '    special(DrHorrorFlashRed)\n    playse(SE_M_SCRATCH)\n    delay(6)\n    special(DrHorrorFlashClear)\n',
-    move(C, 'walk_in_place_slow_right'),
-    '    delay(40)\n',
+    move(C, 'walk_in_place_slow_up'),
+    '    delay(30)\n',
+    # the two take the centre: the Crabominable steps aside to (24,13), Baradus comes up to (26,13), nearer Osrid
+    # (user: a little closer to Osrid, so the Crabominable's claw doesn't hide him)
+    move(C, 'walk_left face_right'),
+    move(B, 'walk_right walk_right walk_up face_right'),
 ])
 
 SUMMIT_B = ''.join([
-    # Osrid goes to Eden; Baradus turns to them
-    move(P, 'walk_right walk_right walk_up face_left'),
-    move(B, 'face_right'),
     says('Baradus', "Hmm... Nomad Alban, the little toy soldier of Cadmus Umbra. I am reminded of someone else when I "
          "look at you... how curious. The name will come to me eventually, after my men harvest your corpse.",
          'BARADUS', 'POSITIVE'),
@@ -136,31 +152,40 @@ SUMMIT_B = ''.join([
     '    clearflag(FLAG_DR_STORY_BATTLE)\n',
     '    delay(30)\n',
     says('Baradus', "A valiant, futile effort. Now accept oblivion.", 'BARADUS', 'POSITIVE'),
-    # 7. it raises its fists over Osrid and Eden; a flash of shadow, and Kimaris stands in front of them
-    move(C, 'walk_down walk_right face_right'),
-    move(C, 'walk_in_place_slow_right'),
-    '    special(DrHorrorFlashBlack)\n    playse(SE_M_FAINT_ATTACK)\n    addobject(%s)\n    delay(6)\n'
-    '    special(DrHorrorFlashClear)\n' % K,
+    # 7. the Crabominable goes round Baradus and raises its fists over Osrid and Eden
+    move(C, 'walk_down walk_right walk_right walk_right face_up'),
+    move(C, 'walk_in_place_slow_up'),
+    # Kimaris and Marshadow come up the south stairs (his theme)
     '    playbgm(MUS_DR_KIMARIS, FALSE)\n',
+    '    addobject(%s)\n    addobject(%s)\n' % (K, M),
+    '    applymovement(%s, moves(walk_up * 4))\n' % M,
+    '    applymovement(%s, moves(walk_up * 4 walk_right face_up))\n    waitmovement(%s)\n    waitmovement(%s)\n'
+    % (K, M, K),
+    move(B, 'emote_exclamation_mark face_down'),
     says('Kimaris', "Salutations, Harbinger Baradus. That look on your face tells me you weren't expecting any more "
          "uninvited guests.", 'KIMARIS', 'POSITIVE'),
+    # the Crabominable falls back to the centre and faces them
+    move(C, 'walk_left walk_left walk_left walk_up face_down'),
     says('Baradus', "....first these vermin, now you, wicked pawn of Giratina? Worthless boy. You CANNOT stop me from "
          "my objective, I WILL NOT be denied-", 'BARADUS', 'ANGER'),
-    # the Crabominable lunges at Kimaris; his shadow tears loose and Marshadow forms beside him
     '    playmoncry(SPECIES_CRABOMINABLE, CRY_MODE_ENCOUNTER)\n',
-    move(C, 'walk_in_place_fast_right'),
-    '    special(DrHorrorFlashBlack)\n    playse(SE_M_NIGHTMARE)\n    addobject(%s)\n    delay(4)\n'
-    '    special(DrHorrorFlashClear)\n    playmoncry(SPECIES_MARSHADOW, CRY_MODE_NORMAL)\n    waitmoncry\n' % M,
+    move(C, 'walk_in_place_fast_down'),
     says('Kimaris', "It's over. Marshadow. Mach Punch.", 'KIMARIS', 'NEUTRAL'),
-    # Marshadow blurs across the snow; one blow; the Crabominable crashes down and doesn't get up
-    move(M, 'walk_faster_left face_up'),
-    '    playse(SE_M_COMET_PUNCH)\n',
-    move(M, 'walk_in_place_faster_up'),
-    '    playse(SE_M_VITAL_THROW)\n',
-    move(C, 'lock_facing_direction walk_faster_left walk_faster_left unlock_facing_direction'),
-    shake(6, 2),
-    '    playmoncry(SPECIES_CRABOMINABLE, CRY_MODE_FAINT)\n    waitmoncry\n',
-    '    delay(30)\n',
+    # Mach Punch: Marshadow lunges; a spark between them; the Crabominable is thrown into the door; a spark on the
+    # stone, a shake; it faints and goes back into Baradus's ball (user 2026-12-02)
+    '    playmoncry(SPECIES_MARSHADOW, CRY_MODE_NORMAL)\n',
+    move(M, 'walk_faster_up'),
+    '    playse(SE_M_COMET_PUNCH)\n    addobject(%s)\n    setobjectsubpriority(%s, MAP_MIRROH_PEAK, 0)\n'
+    '    special(DrHorrorFlashBlack)\n    delay(3)\n    special(DrHorrorFlashClear)\n' % (SP_HIT, SP_HIT),
+    move(C, 'lock_facing_direction walk_faster_up unlock_facing_direction'),
+    '    removeobject(%s)\n    playse(SE_M_STRENGTH)\n    addobject(%s)\n    setobjectsubpriority(%s, MAP_MIRROH_PEAK, 0)\n'
+    % (SP_HIT, SP_WALL, SP_WALL),
+    shake(8, 2),
+    '    removeobject(%s)\n' % SP_WALL,
+    '    playmoncry(SPECIES_CRABOMINABLE, CRY_MODE_FAINT)\n    waitmoncry\n    delay(20)\n',
+    move(B, 'face_left'),
+    '    playse(SE_BALL_OPEN)\n    special(DrHorrorFlashRed)\n    delay(4)\n    removeobject(%s)\n'
+    '    special(DrHorrorFlashClear)\n    delay(30)\n' % C,
     move(B, 'face_down'),
 ])
 
@@ -184,13 +209,14 @@ SUMMIT_C = ''.join([
          'ANGER'),
     # the peak shakes; a portal fills the screen; Baradus is gone
     '    playse(SE_M_TELEPORT)\n', shake(30, 3), flash_white(4),
-    '    removeobject(%s)\n    removeobject(%s)\n' % (B, C),
+    '    removeobject(%s)\n' % B,
     says('Kimaris', "Rainhawk! Grab the girl and take my hand, NOW!", 'KIMARIS', 'NEGATIVE'),
     # everyone is swallowed by the light; they wake by the south altar in the slip
     '    playse(SE_M_PSYBEAM)\n    delay(60)\n',
     '    setflag(FLAG_DR_MM_SUMMIT_DONE)\n    special(HealPlayerParty)\n',
     '    warpwhitefade(MAP_ANCIENT_CORMORIA_SLIP, 24, 50)\n    waitstate\n    releaseall\n    end\n',
 ])
+
 
 
 def trainer(name, const, intro, lose, after):

@@ -764,25 +764,29 @@ MirrohPeak_Grunt_D::
     .set LOCALID_MM_MARSHADOW, 8
 # 504 "data/maps/MirrohPeak/scripts.pory"
     .set LOCALID_MM_REMAINS, 9
+# 505 "data/maps/MirrohPeak/scripts.pory"
+    .set LOCALID_MM_SPARK_HIT, 10
+# 506 "data/maps/MirrohPeak/scripts.pory"
+    .set LOCALID_MM_SPARK_WALL, 11
 
 DR_MM_Garrick::
-# 508 "data/maps/MirrohPeak/scripts.pory"
+# 510 "data/maps/MirrohPeak/scripts.pory"
 	trainerbattle_single TRAINER_DR_MIRROH_ACOLYTE_GARRICK, DR_MM_Garrick_Text_0, DR_MM_Garrick_Text_1
-# 509 "data/maps/MirrohPeak/scripts.pory"
+# 511 "data/maps/MirrohPeak/scripts.pory"
 	msgbox DR_MM_Garrick_Text_2, MSGBOX_AUTOCLOSE
 	end
 
 
 DR_MM_Rowena::
-# 514 "data/maps/MirrohPeak/scripts.pory"
+# 516 "data/maps/MirrohPeak/scripts.pory"
 	trainerbattle_single TRAINER_DR_MIRROH_ACOLYTE_ROWENA, DR_MM_Rowena_Text_0, DR_MM_Rowena_Text_1
-# 515 "data/maps/MirrohPeak/scripts.pory"
+# 517 "data/maps/MirrohPeak/scripts.pory"
 	msgbox DR_MM_Rowena_Text_2, MSGBOX_AUTOCLOSE
 	end
 
 
 DR_MM_Peak_OnTransition::
-# 520 "data/maps/MirrohPeak/scripts.pory"
+# 522 "data/maps/MirrohPeak/scripts.pory"
 	setflag FLAG_DR_MM_HIDE_SUMMIT_LATE
 	end
 
@@ -792,509 +796,549 @@ DR_MM_SummitPerson::
 
 
 DR_MM_Summit::
-# 531 "data/maps/MirrohPeak/scripts.pory"
+# 533 "data/maps/MirrohPeak/scripts.pory"
 	goto_if_set FLAG_DR_MM_SUMMIT_DONE, DR_MM_Summit_2
-# 534 "data/maps/MirrohPeak/scripts.pory"
-	lockall
-# 535 "data/maps/MirrohPeak/scripts.pory"
-	getplayerxy VAR_0x8004, VAR_0x8005
 # 536 "data/maps/MirrohPeak/scripts.pory"
-	compare VAR_0x8004, 25
+	lockall
+# 537 "data/maps/MirrohPeak/scripts.pory"
+	hidefollower
+# 538 "data/maps/MirrohPeak/scripts.pory"
+	delay 20
+# 539 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_URBANUS, MirrohPeak_EventScript_Viniel_Movement_7
+# 540 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 541 "data/maps/MirrohPeak/scripts.pory"
+	delay 10
+# 542 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_0
+# 543 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_1
+# 544 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 545 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 546 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_0
+# 547 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_2
+# 548 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 549 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 550 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL
+# 551 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_3
+# 552 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_4
+# 553 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 554 "data/maps/MirrohPeak/scripts.pory"
+	hideportrait
+# 555 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 556 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_URBANUS, MirrohPeak_EventScript_Viniel_Movement_9
+# 557 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 558 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_0
+# 559 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_5
+# 560 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 561 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 562 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_URBANUS, MirrohPeak_EventScript_Viniel_Movement_7
+# 563 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 564 "data/maps/MirrohPeak/scripts.pory"
+	getplayerxy VAR_0x8004, VAR_0x8005
+# 565 "data/maps/MirrohPeak/scripts.pory"
+	compare VAR_0x8004, 24
 	goto_if_eq DR_MM_Summit_5
 DR_MM_Summit_4:
-# 540 "data/maps/MirrohPeak/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, DR_MM_Summit_Movement_1
-# 541 "data/maps/MirrohPeak/scripts.pory"
-	waitmovement 0
-# 542 "data/maps/MirrohPeak/scripts.pory"
-	delay 20
-# 543 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_0
-# 544 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_1
-# 545 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 546 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 547 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_0
-# 548 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_2
-# 549 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 550 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 551 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL
-# 552 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_3
-# 553 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_4
-# 554 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 555 "data/maps/MirrohPeak/scripts.pory"
-	hideportrait
-# 556 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 557 "data/maps/MirrohPeak/scripts.pory"
-	applymovement LOCALID_MM_URBANUS, MirrohPeak_EventScript_Viniel_Movement_9
-# 558 "data/maps/MirrohPeak/scripts.pory"
-	waitmovement 0
-# 559 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_0
-# 560 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_5
-# 561 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 562 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 563 "data/maps/MirrohPeak/scripts.pory"
-	applymovement LOCALID_MM_URBANUS, MirrohPeak_EventScript_Viniel_Movement_7
-# 564 "data/maps/MirrohPeak/scripts.pory"
-	waitmovement 0
-# 565 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_0
-# 566 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_6
-# 567 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 568 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
 # 569 "data/maps/MirrohPeak/scripts.pory"
-	trainerbattle_no_intro TRAINER_DR_MIRROH_CARDINAL_URBANUS, DR_MM_Summit_Text_7
+	applymovement OBJ_EVENT_ID_PLAYER, DR_MM_Summit_Movement_1
 # 570 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_0
+	waitmovement 0
 # 571 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_8
+	speakername DR_MM_Summit_Text_0
 # 572 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
+	msgbox DR_MM_Summit_Text_6
 # 573 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
+	closemessage
 # 574 "data/maps/MirrohPeak/scripts.pory"
-	playbgm MUS_DR_BARADUS, FALSE
+	speakername NULL
 # 575 "data/maps/MirrohPeak/scripts.pory"
-	speakername MirrohPeak_EventScript_Viniel_Text_0
+	trainerbattle_no_intro TRAINER_DR_MIRROH_CARDINAL_URBANUS, DR_MM_Summit_Text_7
 # 576 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_9
+	speakername DR_MM_Summit_Text_0
 # 577 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
+	msgbox DR_MM_Summit_Text_8
 # 578 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
+	closemessage
 # 579 "data/maps/MirrohPeak/scripts.pory"
-	applymovement LOCALID_MM_URBANUS, DR_MM_Summit_Movement_2
+	speakername NULL
 # 580 "data/maps/MirrohPeak/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, DR_MM_Summit_Movement_2
+	playbgm MUS_DR_BARADUS, FALSE
 # 581 "data/maps/MirrohPeak/scripts.pory"
-	waitmovement 0
+	speakername MirrohPeak_EventScript_Viniel_Text_0
 # 582 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_10
+	msgbox DR_MM_Summit_Text_9
 # 583 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_11
+	closemessage
 # 584 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
+	speakername NULL
 # 585 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
+	applymovement OBJ_EVENT_ID_PLAYER, DR_MM_Summit_Movement_2
 # 586 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_12
-# 587 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_13
-# 588 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 589 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 590 "data/maps/MirrohPeak/scripts.pory"
-	playse SE_M_ICY_WIND
-# 591 "data/maps/MirrohPeak/scripts.pory"
-	fadescreenspeed FADE_TO_WHITE, 0
-# 592 "data/maps/MirrohPeak/scripts.pory"
-	addobject LOCALID_MM_BARADUS
-# 593 "data/maps/MirrohPeak/scripts.pory"
-	addobject LOCALID_MM_CRAB
-# 594 "data/maps/MirrohPeak/scripts.pory"
-	delay 8
-# 595 "data/maps/MirrohPeak/scripts.pory"
-	fadescreenspeed FADE_FROM_WHITE, 1
-# 596 "data/maps/MirrohPeak/scripts.pory"
-	playmoncry SPECIES_CRABOMINABLE, CRY_MODE_ENCOUNTER
-# 597 "data/maps/MirrohPeak/scripts.pory"
-	waitmoncry
-# 598 "data/maps/MirrohPeak/scripts.pory"
-	applymovement LOCALID_MM_CRAB, DR_MM_Summit_Movement_3
-# 599 "data/maps/MirrohPeak/scripts.pory"
 	waitmovement 0
-# 600 "data/maps/MirrohPeak/scripts.pory"
+# 587 "data/maps/MirrohPeak/scripts.pory"
+	addobject LOCALID_MM_CRAB
+# 588 "data/maps/MirrohPeak/scripts.pory"
+	addobject LOCALID_MM_BARADUS
+# 589 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_CRAB, DR_MM_Summit_Movement_3
+# 590 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_BARADUS, DR_MM_Summit_Movement_4
+# 591 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement LOCALID_MM_CRAB
+# 592 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement LOCALID_MM_BARADUS
+# 593 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_URBANUS, MirrohPeak_EventScript_Viniel_Movement_2
+# 594 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 595 "data/maps/MirrohPeak/scripts.pory"
 	speakername DR_MM_Summit_Text_10
+# 596 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_11
+# 597 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 598 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 599 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_NEGATIVE
+# 600 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_12
 # 601 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_14
+	msgbox DR_MM_Summit_Text_13
 # 602 "data/maps/MirrohPeak/scripts.pory"
 	closemessage
 # 603 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
+	hideportrait
 # 604 "data/maps/MirrohPeak/scripts.pory"
-	playse SE_M_CRABHAMMER
+	speakername NULL
 # 605 "data/maps/MirrohPeak/scripts.pory"
-	special DrHorrorFlashRed
-# 606 "data/maps/MirrohPeak/scripts.pory"
-	setvar VAR_0x8004, 2
-# 607 "data/maps/MirrohPeak/scripts.pory"
-	setvar VAR_0x8005, 2
-# 608 "data/maps/MirrohPeak/scripts.pory"
-	setvar VAR_0x8006, 12
-# 609 "data/maps/MirrohPeak/scripts.pory"
-	setvar VAR_0x8007, 3
-# 610 "data/maps/MirrohPeak/scripts.pory"
-	special ShakeCamera
-# 611 "data/maps/MirrohPeak/scripts.pory"
-	waitstate
-# 612 "data/maps/MirrohPeak/scripts.pory"
-	removeobject LOCALID_MM_URBANUS
-# 613 "data/maps/MirrohPeak/scripts.pory"
-	addobject LOCALID_MM_REMAINS
-# 614 "data/maps/MirrohPeak/scripts.pory"
-	playse SE_M_BITE
-# 615 "data/maps/MirrohPeak/scripts.pory"
-	delay 6
-# 616 "data/maps/MirrohPeak/scripts.pory"
-	special DrHorrorFlashClear
-# 617 "data/maps/MirrohPeak/scripts.pory"
-	delay 4
-# 618 "data/maps/MirrohPeak/scripts.pory"
-	special DrHorrorFlashRed
-# 619 "data/maps/MirrohPeak/scripts.pory"
-	playse SE_M_SCRATCH
-# 620 "data/maps/MirrohPeak/scripts.pory"
-	delay 6
-# 621 "data/maps/MirrohPeak/scripts.pory"
-	special DrHorrorFlashClear
-# 622 "data/maps/MirrohPeak/scripts.pory"
-	applymovement LOCALID_MM_CRAB, DR_MM_Summit_Movement_4
-# 623 "data/maps/MirrohPeak/scripts.pory"
-	waitmovement 0
-# 624 "data/maps/MirrohPeak/scripts.pory"
-	delay 40
-# 625 "data/maps/MirrohPeak/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, DR_MM_Summit_Movement_5
-# 626 "data/maps/MirrohPeak/scripts.pory"
-	waitmovement 0
-# 627 "data/maps/MirrohPeak/scripts.pory"
-	applymovement LOCALID_MM_BARADUS, MirrohPeak_EventScript_Viniel_Movement_9
-# 628 "data/maps/MirrohPeak/scripts.pory"
-	waitmovement 0
-# 629 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_POSITIVE
-# 630 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_12
-# 631 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_15
-# 632 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 633 "data/maps/MirrohPeak/scripts.pory"
-	hideportrait
-# 634 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 635 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 636 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_16
-# 637 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_17
-# 638 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 639 "data/maps/MirrohPeak/scripts.pory"
-	hideportrait
-# 640 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 641 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_POSITIVE
-# 642 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_12
-# 643 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_18
-# 644 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 645 "data/maps/MirrohPeak/scripts.pory"
-	hideportrait
-# 646 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 647 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 648 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_16
-# 649 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_19
-# 650 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 651 "data/maps/MirrohPeak/scripts.pory"
-	hideportrait
-# 652 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 653 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_NEGATIVE
-# 654 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_12
-# 655 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_20
-# 656 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 657 "data/maps/MirrohPeak/scripts.pory"
-	hideportrait
-# 658 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 659 "data/maps/MirrohPeak/scripts.pory"
-	setflag FLAG_DR_STORY_BATTLE
-# 660 "data/maps/MirrohPeak/scripts.pory"
-	trainerbattle_no_intro TRAINER_DR_MIRROH_BARADUS, DR_MM_Summit_Text_21
-# 661 "data/maps/MirrohPeak/scripts.pory"
-	clearflag FLAG_DR_STORY_BATTLE
-# 662 "data/maps/MirrohPeak/scripts.pory"
-	delay 30
-# 663 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_POSITIVE
-# 664 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_12
-# 665 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_22
-# 666 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 667 "data/maps/MirrohPeak/scripts.pory"
-	hideportrait
-# 668 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 669 "data/maps/MirrohPeak/scripts.pory"
-	applymovement LOCALID_MM_CRAB, DR_MM_Summit_Movement_6
-# 670 "data/maps/MirrohPeak/scripts.pory"
-	waitmovement 0
-# 671 "data/maps/MirrohPeak/scripts.pory"
-	applymovement LOCALID_MM_CRAB, DR_MM_Summit_Movement_4
-# 672 "data/maps/MirrohPeak/scripts.pory"
-	waitmovement 0
-# 673 "data/maps/MirrohPeak/scripts.pory"
-	special DrHorrorFlashBlack
-# 674 "data/maps/MirrohPeak/scripts.pory"
-	playse SE_M_FAINT_ATTACK
-# 675 "data/maps/MirrohPeak/scripts.pory"
-	addobject LOCALID_MM_KIMARIS
-# 676 "data/maps/MirrohPeak/scripts.pory"
-	delay 6
-# 677 "data/maps/MirrohPeak/scripts.pory"
-	special DrHorrorFlashClear
-# 678 "data/maps/MirrohPeak/scripts.pory"
-	playbgm MUS_DR_KIMARIS, FALSE
-# 679 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_KIMARIS, PORTRAIT_EXPR_POSITIVE
-# 680 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_23
-# 681 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_24
-# 682 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 683 "data/maps/MirrohPeak/scripts.pory"
-	hideportrait
-# 684 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 685 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_ANGER
-# 686 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_12
-# 687 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_25
-# 688 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 689 "data/maps/MirrohPeak/scripts.pory"
-	hideportrait
-# 690 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 691 "data/maps/MirrohPeak/scripts.pory"
 	playmoncry SPECIES_CRABOMINABLE, CRY_MODE_ENCOUNTER
-# 692 "data/maps/MirrohPeak/scripts.pory"
-	applymovement LOCALID_MM_CRAB, DR_MM_Summit_Movement_3
-# 693 "data/maps/MirrohPeak/scripts.pory"
-	waitmovement 0
-# 694 "data/maps/MirrohPeak/scripts.pory"
-	special DrHorrorFlashBlack
-# 695 "data/maps/MirrohPeak/scripts.pory"
-	playse SE_M_NIGHTMARE
-# 696 "data/maps/MirrohPeak/scripts.pory"
-	addobject LOCALID_MM_MARSHADOW
-# 697 "data/maps/MirrohPeak/scripts.pory"
-	delay 4
-# 698 "data/maps/MirrohPeak/scripts.pory"
-	special DrHorrorFlashClear
-# 699 "data/maps/MirrohPeak/scripts.pory"
-	playmoncry SPECIES_MARSHADOW, CRY_MODE_NORMAL
-# 700 "data/maps/MirrohPeak/scripts.pory"
+# 606 "data/maps/MirrohPeak/scripts.pory"
 	waitmoncry
-# 701 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEUTRAL
-# 702 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_23
-# 703 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_26
-# 704 "data/maps/MirrohPeak/scripts.pory"
+# 607 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_CRAB, DR_MM_Summit_Movement_5
+# 608 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 609 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_10
+# 610 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_14
+# 611 "data/maps/MirrohPeak/scripts.pory"
 	closemessage
-# 705 "data/maps/MirrohPeak/scripts.pory"
-	hideportrait
-# 706 "data/maps/MirrohPeak/scripts.pory"
+# 612 "data/maps/MirrohPeak/scripts.pory"
 	speakername NULL
-# 707 "data/maps/MirrohPeak/scripts.pory"
-	applymovement LOCALID_MM_MARSHADOW, DR_MM_Summit_Movement_7
-# 708 "data/maps/MirrohPeak/scripts.pory"
-	waitmovement 0
-# 709 "data/maps/MirrohPeak/scripts.pory"
-	playse SE_M_COMET_PUNCH
-# 710 "data/maps/MirrohPeak/scripts.pory"
-	applymovement LOCALID_MM_MARSHADOW, DR_MM_Summit_Movement_8
-# 711 "data/maps/MirrohPeak/scripts.pory"
-	waitmovement 0
-# 712 "data/maps/MirrohPeak/scripts.pory"
-	playse SE_M_VITAL_THROW
-# 713 "data/maps/MirrohPeak/scripts.pory"
-	applymovement LOCALID_MM_CRAB, DR_MM_Summit_Movement_9
-# 714 "data/maps/MirrohPeak/scripts.pory"
-	waitmovement 0
-# 715 "data/maps/MirrohPeak/scripts.pory"
+# 613 "data/maps/MirrohPeak/scripts.pory"
+	playse SE_M_CRABHAMMER
+# 614 "data/maps/MirrohPeak/scripts.pory"
+	special DrHorrorFlashRed
+# 615 "data/maps/MirrohPeak/scripts.pory"
 	setvar VAR_0x8004, 2
-# 716 "data/maps/MirrohPeak/scripts.pory"
+# 616 "data/maps/MirrohPeak/scripts.pory"
 	setvar VAR_0x8005, 2
-# 717 "data/maps/MirrohPeak/scripts.pory"
-	setvar VAR_0x8006, 6
-# 718 "data/maps/MirrohPeak/scripts.pory"
-	setvar VAR_0x8007, 2
-# 719 "data/maps/MirrohPeak/scripts.pory"
-	special ShakeCamera
-# 720 "data/maps/MirrohPeak/scripts.pory"
-	waitstate
-# 721 "data/maps/MirrohPeak/scripts.pory"
-	playmoncry SPECIES_CRABOMINABLE, CRY_MODE_FAINT
-# 722 "data/maps/MirrohPeak/scripts.pory"
-	waitmoncry
-# 723 "data/maps/MirrohPeak/scripts.pory"
-	delay 30
-# 724 "data/maps/MirrohPeak/scripts.pory"
-	applymovement LOCALID_MM_BARADUS, MirrohPeak_EventScript_Viniel_Movement_7
-# 725 "data/maps/MirrohPeak/scripts.pory"
-	waitmovement 0
-# 726 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_NEGATIVE
-# 727 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_12
-# 728 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_27
-# 729 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 730 "data/maps/MirrohPeak/scripts.pory"
-	hideportrait
-# 731 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 732 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_ANGER
-# 733 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_12
-# 734 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_28
-# 735 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 736 "data/maps/MirrohPeak/scripts.pory"
-	hideportrait
-# 737 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 738 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_KIMARIS, PORTRAIT_EXPR_POSITIVE
-# 739 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_23
-# 740 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_29
-# 741 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 742 "data/maps/MirrohPeak/scripts.pory"
-	hideportrait
-# 743 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 744 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_ANGER
-# 745 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_12
-# 746 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_30
-# 747 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 748 "data/maps/MirrohPeak/scripts.pory"
-	hideportrait
-# 749 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 750 "data/maps/MirrohPeak/scripts.pory"
-	playse SE_M_DETECT
-# 751 "data/maps/MirrohPeak/scripts.pory"
-	fadescreenspeed FADE_TO_WHITE, 2
-# 752 "data/maps/MirrohPeak/scripts.pory"
-	delay 4
-# 753 "data/maps/MirrohPeak/scripts.pory"
-	fadescreenspeed FADE_FROM_WHITE, 2
-# 754 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_31
-# 755 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 756 "data/maps/MirrohPeak/scripts.pory"
-	applymovement LOCALID_MM_BARADUS, DR_MM_Summit_Movement_10
-# 757 "data/maps/MirrohPeak/scripts.pory"
-	waitmovement 0
-# 758 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_ANGER
-# 759 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_12
-# 760 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_32
-# 761 "data/maps/MirrohPeak/scripts.pory"
-	closemessage
-# 762 "data/maps/MirrohPeak/scripts.pory"
-	hideportrait
-# 763 "data/maps/MirrohPeak/scripts.pory"
-	speakername NULL
-# 764 "data/maps/MirrohPeak/scripts.pory"
-	playse SE_M_TELEPORT
-# 765 "data/maps/MirrohPeak/scripts.pory"
-	setvar VAR_0x8004, 2
-# 766 "data/maps/MirrohPeak/scripts.pory"
-	setvar VAR_0x8005, 2
-# 767 "data/maps/MirrohPeak/scripts.pory"
-	setvar VAR_0x8006, 30
-# 768 "data/maps/MirrohPeak/scripts.pory"
+# 617 "data/maps/MirrohPeak/scripts.pory"
+	setvar VAR_0x8006, 12
+# 618 "data/maps/MirrohPeak/scripts.pory"
 	setvar VAR_0x8007, 3
-# 769 "data/maps/MirrohPeak/scripts.pory"
+# 619 "data/maps/MirrohPeak/scripts.pory"
 	special ShakeCamera
-# 770 "data/maps/MirrohPeak/scripts.pory"
+# 620 "data/maps/MirrohPeak/scripts.pory"
 	waitstate
-# 771 "data/maps/MirrohPeak/scripts.pory"
-	fadescreenspeed FADE_TO_WHITE, 4
-# 772 "data/maps/MirrohPeak/scripts.pory"
-	removeobject LOCALID_MM_BARADUS
-# 773 "data/maps/MirrohPeak/scripts.pory"
-	removeobject LOCALID_MM_CRAB
-# 774 "data/maps/MirrohPeak/scripts.pory"
-	showportrait PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEGATIVE
-# 775 "data/maps/MirrohPeak/scripts.pory"
-	speakername DR_MM_Summit_Text_23
-# 776 "data/maps/MirrohPeak/scripts.pory"
-	msgbox DR_MM_Summit_Text_33
-# 777 "data/maps/MirrohPeak/scripts.pory"
+# 621 "data/maps/MirrohPeak/scripts.pory"
+	removeobject LOCALID_MM_URBANUS
+# 622 "data/maps/MirrohPeak/scripts.pory"
+	addobject LOCALID_MM_REMAINS
+# 623 "data/maps/MirrohPeak/scripts.pory"
+	playse SE_M_BITE
+# 624 "data/maps/MirrohPeak/scripts.pory"
+	delay 6
+# 625 "data/maps/MirrohPeak/scripts.pory"
+	special DrHorrorFlashClear
+# 626 "data/maps/MirrohPeak/scripts.pory"
+	delay 4
+# 627 "data/maps/MirrohPeak/scripts.pory"
+	special DrHorrorFlashRed
+# 628 "data/maps/MirrohPeak/scripts.pory"
+	playse SE_M_SCRATCH
+# 629 "data/maps/MirrohPeak/scripts.pory"
+	delay 6
+# 630 "data/maps/MirrohPeak/scripts.pory"
+	special DrHorrorFlashClear
+# 631 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_CRAB, DR_MM_Summit_Movement_6
+# 632 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 633 "data/maps/MirrohPeak/scripts.pory"
+	delay 30
+# 634 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_CRAB, DR_MM_Summit_Movement_7
+# 635 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 636 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_BARADUS, DR_MM_Summit_Movement_8
+# 637 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 638 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_POSITIVE
+# 639 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_12
+# 640 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_15
+# 641 "data/maps/MirrohPeak/scripts.pory"
 	closemessage
-# 778 "data/maps/MirrohPeak/scripts.pory"
+# 642 "data/maps/MirrohPeak/scripts.pory"
 	hideportrait
-# 779 "data/maps/MirrohPeak/scripts.pory"
+# 643 "data/maps/MirrohPeak/scripts.pory"
 	speakername NULL
-# 780 "data/maps/MirrohPeak/scripts.pory"
-	playse SE_M_PSYBEAM
-# 781 "data/maps/MirrohPeak/scripts.pory"
-	delay 60
-# 782 "data/maps/MirrohPeak/scripts.pory"
-	setflag FLAG_DR_MM_SUMMIT_DONE
-# 783 "data/maps/MirrohPeak/scripts.pory"
-	special HealPlayerParty
-# 784 "data/maps/MirrohPeak/scripts.pory"
-	warpwhitefade MAP_ANCIENT_CORMORIA_SLIP, 24, 50
-# 785 "data/maps/MirrohPeak/scripts.pory"
+# 644 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 645 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_16
+# 646 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_17
+# 647 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 648 "data/maps/MirrohPeak/scripts.pory"
+	hideportrait
+# 649 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 650 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_POSITIVE
+# 651 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_12
+# 652 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_18
+# 653 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 654 "data/maps/MirrohPeak/scripts.pory"
+	hideportrait
+# 655 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 656 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 657 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_16
+# 658 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_19
+# 659 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 660 "data/maps/MirrohPeak/scripts.pory"
+	hideportrait
+# 661 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 662 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_NEGATIVE
+# 663 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_12
+# 664 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_20
+# 665 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 666 "data/maps/MirrohPeak/scripts.pory"
+	hideportrait
+# 667 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 668 "data/maps/MirrohPeak/scripts.pory"
+	setflag FLAG_DR_STORY_BATTLE
+# 669 "data/maps/MirrohPeak/scripts.pory"
+	trainerbattle_no_intro TRAINER_DR_MIRROH_BARADUS, DR_MM_Summit_Text_21
+# 670 "data/maps/MirrohPeak/scripts.pory"
+	clearflag FLAG_DR_STORY_BATTLE
+# 671 "data/maps/MirrohPeak/scripts.pory"
+	delay 30
+# 672 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_POSITIVE
+# 673 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_12
+# 674 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_22
+# 675 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 676 "data/maps/MirrohPeak/scripts.pory"
+	hideportrait
+# 677 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 678 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_CRAB, DR_MM_Summit_Movement_9
+# 679 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 680 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_CRAB, DR_MM_Summit_Movement_6
+# 681 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 682 "data/maps/MirrohPeak/scripts.pory"
+	playbgm MUS_DR_KIMARIS, FALSE
+# 683 "data/maps/MirrohPeak/scripts.pory"
+	addobject LOCALID_MM_KIMARIS
+# 684 "data/maps/MirrohPeak/scripts.pory"
+	addobject LOCALID_MM_MARSHADOW
+# 685 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_MARSHADOW, DR_MM_Summit_Movement_10
+# 686 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_KIMARIS, DR_MM_Summit_Movement_11
+# 687 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement LOCALID_MM_MARSHADOW
+# 688 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement LOCALID_MM_KIMARIS
+# 689 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_BARADUS, MirrohPeak_EventScript_Viniel_Movement_4
+# 690 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 691 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_KIMARIS, PORTRAIT_EXPR_POSITIVE
+# 692 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_23
+# 693 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_24
+# 694 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 695 "data/maps/MirrohPeak/scripts.pory"
+	hideportrait
+# 696 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 697 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_CRAB, DR_MM_Summit_Movement_12
+# 698 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 699 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_ANGER
+# 700 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_12
+# 701 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_25
+# 702 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 703 "data/maps/MirrohPeak/scripts.pory"
+	hideportrait
+# 704 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 705 "data/maps/MirrohPeak/scripts.pory"
+	playmoncry SPECIES_CRABOMINABLE, CRY_MODE_ENCOUNTER
+# 706 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_CRAB, DR_MM_Summit_Movement_13
+# 707 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 708 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEUTRAL
+# 709 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_23
+# 710 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_26
+# 711 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 712 "data/maps/MirrohPeak/scripts.pory"
+	hideportrait
+# 713 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 714 "data/maps/MirrohPeak/scripts.pory"
+	playmoncry SPECIES_MARSHADOW, CRY_MODE_NORMAL
+# 715 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_MARSHADOW, DR_MM_Summit_Movement_14
+# 716 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 717 "data/maps/MirrohPeak/scripts.pory"
+	playse SE_M_COMET_PUNCH
+# 718 "data/maps/MirrohPeak/scripts.pory"
+	addobject LOCALID_MM_SPARK_HIT
+# 719 "data/maps/MirrohPeak/scripts.pory"
+	setobjectsubpriority LOCALID_MM_SPARK_HIT, MAP_MIRROH_PEAK, 0
+# 720 "data/maps/MirrohPeak/scripts.pory"
+	special DrHorrorFlashBlack
+# 721 "data/maps/MirrohPeak/scripts.pory"
+	delay 3
+# 722 "data/maps/MirrohPeak/scripts.pory"
+	special DrHorrorFlashClear
+# 723 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_CRAB, DR_MM_Summit_Movement_15
+# 724 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 725 "data/maps/MirrohPeak/scripts.pory"
+	removeobject LOCALID_MM_SPARK_HIT
+# 726 "data/maps/MirrohPeak/scripts.pory"
+	playse SE_M_STRENGTH
+# 727 "data/maps/MirrohPeak/scripts.pory"
+	addobject LOCALID_MM_SPARK_WALL
+# 728 "data/maps/MirrohPeak/scripts.pory"
+	setobjectsubpriority LOCALID_MM_SPARK_WALL, MAP_MIRROH_PEAK, 0
+# 729 "data/maps/MirrohPeak/scripts.pory"
+	setvar VAR_0x8004, 2
+# 730 "data/maps/MirrohPeak/scripts.pory"
+	setvar VAR_0x8005, 2
+# 731 "data/maps/MirrohPeak/scripts.pory"
+	setvar VAR_0x8006, 8
+# 732 "data/maps/MirrohPeak/scripts.pory"
+	setvar VAR_0x8007, 2
+# 733 "data/maps/MirrohPeak/scripts.pory"
+	special ShakeCamera
+# 734 "data/maps/MirrohPeak/scripts.pory"
 	waitstate
+# 735 "data/maps/MirrohPeak/scripts.pory"
+	removeobject LOCALID_MM_SPARK_WALL
+# 736 "data/maps/MirrohPeak/scripts.pory"
+	playmoncry SPECIES_CRABOMINABLE, CRY_MODE_FAINT
+# 737 "data/maps/MirrohPeak/scripts.pory"
+	waitmoncry
+# 738 "data/maps/MirrohPeak/scripts.pory"
+	delay 20
+# 739 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_BARADUS, MirrohPeak_EventScript_Viniel_Movement_10
+# 740 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 741 "data/maps/MirrohPeak/scripts.pory"
+	playse SE_BALL_OPEN
+# 742 "data/maps/MirrohPeak/scripts.pory"
+	special DrHorrorFlashRed
+# 743 "data/maps/MirrohPeak/scripts.pory"
+	delay 4
+# 744 "data/maps/MirrohPeak/scripts.pory"
+	removeobject LOCALID_MM_CRAB
+# 745 "data/maps/MirrohPeak/scripts.pory"
+	special DrHorrorFlashClear
+# 746 "data/maps/MirrohPeak/scripts.pory"
+	delay 30
+# 747 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_BARADUS, MirrohPeak_EventScript_Viniel_Movement_7
+# 748 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 749 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_NEGATIVE
+# 750 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_12
+# 751 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_27
+# 752 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 753 "data/maps/MirrohPeak/scripts.pory"
+	hideportrait
+# 754 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 755 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_ANGER
+# 756 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_12
+# 757 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_28
+# 758 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 759 "data/maps/MirrohPeak/scripts.pory"
+	hideportrait
+# 760 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 761 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_KIMARIS, PORTRAIT_EXPR_POSITIVE
+# 762 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_23
+# 763 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_29
+# 764 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 765 "data/maps/MirrohPeak/scripts.pory"
+	hideportrait
+# 766 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 767 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_ANGER
+# 768 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_12
+# 769 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_30
+# 770 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 771 "data/maps/MirrohPeak/scripts.pory"
+	hideportrait
+# 772 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 773 "data/maps/MirrohPeak/scripts.pory"
+	playse SE_M_DETECT
+# 774 "data/maps/MirrohPeak/scripts.pory"
+	fadescreenspeed FADE_TO_WHITE, 2
+# 775 "data/maps/MirrohPeak/scripts.pory"
+	delay 4
+# 776 "data/maps/MirrohPeak/scripts.pory"
+	fadescreenspeed FADE_FROM_WHITE, 2
+# 777 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_31
+# 778 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 779 "data/maps/MirrohPeak/scripts.pory"
+	applymovement LOCALID_MM_BARADUS, DR_MM_Summit_Movement_16
+# 780 "data/maps/MirrohPeak/scripts.pory"
+	waitmovement 0
+# 781 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_BARADUS, PORTRAIT_EXPR_ANGER
+# 782 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_12
+# 783 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_32
+# 784 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 785 "data/maps/MirrohPeak/scripts.pory"
+	hideportrait
 # 786 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 787 "data/maps/MirrohPeak/scripts.pory"
+	playse SE_M_TELEPORT
+# 788 "data/maps/MirrohPeak/scripts.pory"
+	setvar VAR_0x8004, 2
+# 789 "data/maps/MirrohPeak/scripts.pory"
+	setvar VAR_0x8005, 2
+# 790 "data/maps/MirrohPeak/scripts.pory"
+	setvar VAR_0x8006, 30
+# 791 "data/maps/MirrohPeak/scripts.pory"
+	setvar VAR_0x8007, 3
+# 792 "data/maps/MirrohPeak/scripts.pory"
+	special ShakeCamera
+# 793 "data/maps/MirrohPeak/scripts.pory"
+	waitstate
+# 794 "data/maps/MirrohPeak/scripts.pory"
+	fadescreenspeed FADE_TO_WHITE, 4
+# 795 "data/maps/MirrohPeak/scripts.pory"
+	removeobject LOCALID_MM_BARADUS
+# 796 "data/maps/MirrohPeak/scripts.pory"
+	showportrait PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEGATIVE
+# 797 "data/maps/MirrohPeak/scripts.pory"
+	speakername DR_MM_Summit_Text_23
+# 798 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_MM_Summit_Text_33
+# 799 "data/maps/MirrohPeak/scripts.pory"
+	closemessage
+# 800 "data/maps/MirrohPeak/scripts.pory"
+	hideportrait
+# 801 "data/maps/MirrohPeak/scripts.pory"
+	speakername NULL
+# 802 "data/maps/MirrohPeak/scripts.pory"
+	playse SE_M_PSYBEAM
+# 803 "data/maps/MirrohPeak/scripts.pory"
+	delay 60
+# 804 "data/maps/MirrohPeak/scripts.pory"
+	setflag FLAG_DR_MM_SUMMIT_DONE
+# 805 "data/maps/MirrohPeak/scripts.pory"
+	special HealPlayerParty
+# 806 "data/maps/MirrohPeak/scripts.pory"
+	warpwhitefade MAP_ANCIENT_CORMORIA_SLIP, 24, 50
+# 807 "data/maps/MirrohPeak/scripts.pory"
+	waitstate
+# 808 "data/maps/MirrohPeak/scripts.pory"
 	releaseall
 	end
 
@@ -1302,9 +1346,9 @@ DR_MM_Summit_2:
 	end
 
 DR_MM_Summit_5:
-# 537 "data/maps/MirrohPeak/scripts.pory"
+# 566 "data/maps/MirrohPeak/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, DR_MM_Summit_Movement_0
-# 538 "data/maps/MirrohPeak/scripts.pory"
+# 567 "data/maps/MirrohPeak/scripts.pory"
 	waitmovement 0
 	goto DR_MM_Summit_4
 
@@ -1529,93 +1573,179 @@ MirrohPeak_EventScript_Somber_Skip_Movement_4:
 	face_up
 	step_end
 
-# 537 "data/maps/MirrohPeak/scripts.pory"
+# 566 "data/maps/MirrohPeak/scripts.pory"
 DR_MM_Summit_Movement_0:
-# 537 "data/maps/MirrohPeak/scripts.pory"
-	walk_left
+# 566 "data/maps/MirrohPeak/scripts.pory"
+	walk_right
 	step_end
 
-# 540 "data/maps/MirrohPeak/scripts.pory"
+# 569 "data/maps/MirrohPeak/scripts.pory"
 DR_MM_Summit_Movement_1:
-# 540 "data/maps/MirrohPeak/scripts.pory"
+# 569 "data/maps/MirrohPeak/scripts.pory"
 	walk_up
-# 540 "data/maps/MirrohPeak/scripts.pory"
+# 569 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 569 "data/maps/MirrohPeak/scripts.pory"
 	face_up
 	step_end
 
-# 579 "data/maps/MirrohPeak/scripts.pory"
+# 585 "data/maps/MirrohPeak/scripts.pory"
 DR_MM_Summit_Movement_2:
-# 579 "data/maps/MirrohPeak/scripts.pory"
-	emote_exclamation_mark
-# 579 "data/maps/MirrohPeak/scripts.pory"
+# 585 "data/maps/MirrohPeak/scripts.pory"
+	walk_right
+# 585 "data/maps/MirrohPeak/scripts.pory"
+	walk_right
+# 585 "data/maps/MirrohPeak/scripts.pory"
 	face_left
 	step_end
 
-# 598 "data/maps/MirrohPeak/scripts.pory"
+# 589 "data/maps/MirrohPeak/scripts.pory"
 DR_MM_Summit_Movement_3:
-# 598 "data/maps/MirrohPeak/scripts.pory"
-	walk_in_place_fast_right
-	step_end
-
-# 622 "data/maps/MirrohPeak/scripts.pory"
-DR_MM_Summit_Movement_4:
-# 622 "data/maps/MirrohPeak/scripts.pory"
-	walk_in_place_slow_right
-	step_end
-
-# 625 "data/maps/MirrohPeak/scripts.pory"
-DR_MM_Summit_Movement_5:
-# 625 "data/maps/MirrohPeak/scripts.pory"
-	walk_right
-# 625 "data/maps/MirrohPeak/scripts.pory"
-	walk_right
-# 625 "data/maps/MirrohPeak/scripts.pory"
+# 589 "data/maps/MirrohPeak/scripts.pory"
 	walk_up
-# 625 "data/maps/MirrohPeak/scripts.pory"
-	face_left
+# 589 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 589 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 589 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 589 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 589 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
 	step_end
 
-# 669 "data/maps/MirrohPeak/scripts.pory"
+# 590 "data/maps/MirrohPeak/scripts.pory"
+DR_MM_Summit_Movement_4:
+# 590 "data/maps/MirrohPeak/scripts.pory"
+	delay_16
+# 590 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 590 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 590 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 590 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 590 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+	step_end
+
+# 607 "data/maps/MirrohPeak/scripts.pory"
+DR_MM_Summit_Movement_5:
+# 607 "data/maps/MirrohPeak/scripts.pory"
+	walk_in_place_fast_up
+	step_end
+
+# 631 "data/maps/MirrohPeak/scripts.pory"
 DR_MM_Summit_Movement_6:
-# 669 "data/maps/MirrohPeak/scripts.pory"
-	walk_down
-# 669 "data/maps/MirrohPeak/scripts.pory"
-	walk_right
-# 669 "data/maps/MirrohPeak/scripts.pory"
+# 631 "data/maps/MirrohPeak/scripts.pory"
+	walk_in_place_slow_up
+	step_end
+
+# 634 "data/maps/MirrohPeak/scripts.pory"
+DR_MM_Summit_Movement_7:
+# 634 "data/maps/MirrohPeak/scripts.pory"
+	walk_left
+# 634 "data/maps/MirrohPeak/scripts.pory"
 	face_right
 	step_end
 
-# 707 "data/maps/MirrohPeak/scripts.pory"
-DR_MM_Summit_Movement_7:
-# 707 "data/maps/MirrohPeak/scripts.pory"
-	walk_faster_left
-# 707 "data/maps/MirrohPeak/scripts.pory"
+# 636 "data/maps/MirrohPeak/scripts.pory"
+DR_MM_Summit_Movement_8:
+# 636 "data/maps/MirrohPeak/scripts.pory"
+	walk_right
+# 636 "data/maps/MirrohPeak/scripts.pory"
+	walk_right
+# 636 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 636 "data/maps/MirrohPeak/scripts.pory"
+	face_right
+	step_end
+
+# 678 "data/maps/MirrohPeak/scripts.pory"
+DR_MM_Summit_Movement_9:
+# 678 "data/maps/MirrohPeak/scripts.pory"
+	walk_down
+# 678 "data/maps/MirrohPeak/scripts.pory"
+	walk_right
+# 678 "data/maps/MirrohPeak/scripts.pory"
+	walk_right
+# 678 "data/maps/MirrohPeak/scripts.pory"
+	walk_right
+# 678 "data/maps/MirrohPeak/scripts.pory"
 	face_up
 	step_end
 
-# 710 "data/maps/MirrohPeak/scripts.pory"
-DR_MM_Summit_Movement_8:
-# 710 "data/maps/MirrohPeak/scripts.pory"
-	walk_in_place_faster_up
+# 685 "data/maps/MirrohPeak/scripts.pory"
+DR_MM_Summit_Movement_10:
+# 685 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 685 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 685 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 685 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
 	step_end
 
-# 713 "data/maps/MirrohPeak/scripts.pory"
-DR_MM_Summit_Movement_9:
-# 713 "data/maps/MirrohPeak/scripts.pory"
+# 686 "data/maps/MirrohPeak/scripts.pory"
+DR_MM_Summit_Movement_11:
+# 686 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 686 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 686 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 686 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 686 "data/maps/MirrohPeak/scripts.pory"
+	walk_right
+# 686 "data/maps/MirrohPeak/scripts.pory"
+	face_up
+	step_end
+
+# 697 "data/maps/MirrohPeak/scripts.pory"
+DR_MM_Summit_Movement_12:
+# 697 "data/maps/MirrohPeak/scripts.pory"
+	walk_left
+# 697 "data/maps/MirrohPeak/scripts.pory"
+	walk_left
+# 697 "data/maps/MirrohPeak/scripts.pory"
+	walk_left
+# 697 "data/maps/MirrohPeak/scripts.pory"
+	walk_up
+# 697 "data/maps/MirrohPeak/scripts.pory"
+	face_down
+	step_end
+
+# 706 "data/maps/MirrohPeak/scripts.pory"
+DR_MM_Summit_Movement_13:
+# 706 "data/maps/MirrohPeak/scripts.pory"
+	walk_in_place_fast_down
+	step_end
+
+# 715 "data/maps/MirrohPeak/scripts.pory"
+DR_MM_Summit_Movement_14:
+# 715 "data/maps/MirrohPeak/scripts.pory"
+	walk_faster_up
+	step_end
+
+# 723 "data/maps/MirrohPeak/scripts.pory"
+DR_MM_Summit_Movement_15:
+# 723 "data/maps/MirrohPeak/scripts.pory"
 	lock_facing_direction
-# 713 "data/maps/MirrohPeak/scripts.pory"
-	walk_faster_left
-# 713 "data/maps/MirrohPeak/scripts.pory"
-	walk_faster_left
-# 713 "data/maps/MirrohPeak/scripts.pory"
+# 723 "data/maps/MirrohPeak/scripts.pory"
+	walk_faster_up
+# 723 "data/maps/MirrohPeak/scripts.pory"
 	unlock_facing_direction
 	step_end
 
-# 756 "data/maps/MirrohPeak/scripts.pory"
-DR_MM_Summit_Movement_10:
-# 756 "data/maps/MirrohPeak/scripts.pory"
+# 779 "data/maps/MirrohPeak/scripts.pory"
+DR_MM_Summit_Movement_16:
+# 779 "data/maps/MirrohPeak/scripts.pory"
 	emote_exclamation_mark
-# 756 "data/maps/MirrohPeak/scripts.pory"
+# 779 "data/maps/MirrohPeak/scripts.pory"
 	face_right
 	step_end
 
@@ -1909,41 +2039,41 @@ MirrohPeak_Grunt_D_Text_1:
 	.string "Go ahead!$"
 
 DR_MM_Garrick_Text_0:
-# 508 "data/maps/MirrohPeak/scripts.pory"
+# 510 "data/maps/MirrohPeak/scripts.pory"
 	.string "Stubborn, aren't you? The Cardinal said\n"
 	.string "you'd come. I said you'd never make it\l"
 	.string "this far.$"
 
 DR_MM_Garrick_Text_1:
-# 508 "data/maps/MirrohPeak/scripts.pory"
+# 510 "data/maps/MirrohPeak/scripts.pory"
 	.string "How...?$"
 
 DR_MM_Garrick_Text_2:
-# 509 "data/maps/MirrohPeak/scripts.pory"
+# 511 "data/maps/MirrohPeak/scripts.pory"
 	.string "He has the girl at the peak. You'll be\n"
 	.string "too late. We'll find the Shard soon\l"
 	.string "enough too!$"
 
 DR_MM_Rowena_Text_0:
-# 514 "data/maps/MirrohPeak/scripts.pory"
+# 516 "data/maps/MirrohPeak/scripts.pory"
 	.string "The offering is nearly ready, cur. You'll\n"
 	.string "not set foot on the summit while I\l"
 	.string "stand.$"
 
 DR_MM_Rowena_Text_1:
-# 514 "data/maps/MirrohPeak/scripts.pory"
+# 516 "data/maps/MirrohPeak/scripts.pory"
 	.string "Forgive me, Cardinal...$"
 
 DR_MM_Rowena_Text_2:
-# 515 "data/maps/MirrohPeak/scripts.pory"
+# 517 "data/maps/MirrohPeak/scripts.pory"
 	.string "Go on, then. Your number is up.$"
 
 DR_MM_Summit_Text_0:
-# 543 "data/maps/MirrohPeak/scripts.pory"
+# 542 "data/maps/MirrohPeak/scripts.pory"
 	.string "Cardinal$"
 
 DR_MM_Summit_Text_1:
-# 544 "data/maps/MirrohPeak/scripts.pory"
+# 543 "data/maps/MirrohPeak/scripts.pory"
 	.string "I had my suspicions when your\n"
 	.string "appearance was reported to me, but I'm\l"
 	.string "still surprised. Why is a decorated\l"
@@ -1953,7 +2083,7 @@ DR_MM_Summit_Text_1:
 	.string "questions, but they'll have to wait.$"
 
 DR_MM_Summit_Text_2:
-# 548 "data/maps/MirrohPeak/scripts.pory"
+# 547 "data/maps/MirrohPeak/scripts.pory"
 	.string "The ancient powers that reside in these\n"
 	.string "ruins only resonate with a certain kind\l"
 	.string "of mineral. One made up of the\l"
@@ -1965,24 +2095,24 @@ DR_MM_Summit_Text_2:
 	.string "open to us....$"
 
 DR_MM_Summit_Text_3:
-# 552 "data/maps/MirrohPeak/scripts.pory"
+# 551 "data/maps/MirrohPeak/scripts.pory"
 	.string "Eden$"
 
 DR_MM_Summit_Text_4:
-# 553 "data/maps/MirrohPeak/scripts.pory"
+# 552 "data/maps/MirrohPeak/scripts.pory"
 	.string "Nomad... Alban, please help me. He's going\n"
 	.string "to kill everyone on this mountain, he\l"
 	.string "was ordered to-$"
 
 DR_MM_Summit_Text_5:
-# 560 "data/maps/MirrohPeak/scripts.pory"
+# 559 "data/maps/MirrohPeak/scripts.pory"
 	.string "Speak no more. You will die by the Sword\n"
 	.string "and for the Sword, neophyte of the\l"
 	.string "Beads. You are mere provender for the\l"
 	.string "one true Treasure. Accept your fate.$"
 
 DR_MM_Summit_Text_6:
-# 566 "data/maps/MirrohPeak/scripts.pory"
+# 572 "data/maps/MirrohPeak/scripts.pory"
 	.string "But first... I think I will make an\n"
 	.string "example of you. After all... 'He' is\l"
 	.string "watching. I must demonstrate my\l"
@@ -1990,47 +2120,47 @@ DR_MM_Summit_Text_6:
 	.string "fall to ruin!$"
 
 DR_MM_Summit_Text_7:
-# 569 "data/maps/MirrohPeak/scripts.pory"
+# 575 "data/maps/MirrohPeak/scripts.pory"
 	.string "This... cannot be. What... what are you\n"
 	.string "really? No, WHO are you?$"
 
 DR_MM_Summit_Text_8:
-# 571 "data/maps/MirrohPeak/scripts.pory"
+# 577 "data/maps/MirrohPeak/scripts.pory"
 	.string "F... fine, I'll let her go. Let's negotiate,\n"
 	.string "Rainhawk, I can-$"
 
 DR_MM_Summit_Text_9:
-# 576 "data/maps/MirrohPeak/scripts.pory"
+# 582 "data/maps/MirrohPeak/scripts.pory"
 	.string "Enough. A pity, Cardinal Urbanus. I have\n"
 	.string "no need for a Sword who cannot best a\l"
 	.string "feeble burn victim in combat.$"
 
 DR_MM_Summit_Text_10:
-# 582 "data/maps/MirrohPeak/scripts.pory"
+# 595 "data/maps/MirrohPeak/scripts.pory"
 	.string "Urbanus$"
 
 DR_MM_Summit_Text_11:
-# 583 "data/maps/MirrohPeak/scripts.pory"
+# 596 "data/maps/MirrohPeak/scripts.pory"
 	.string "...My Lord... Harbinger Baradus! Forgive\n"
 	.string "me! Th-Th-The Rainhawk, he was\l"
 	.string "stronger than we thought, I just\l"
 	.string "needed a stronger team...$"
 
 DR_MM_Summit_Text_12:
-# 586 "data/maps/MirrohPeak/scripts.pory"
+# 600 "data/maps/MirrohPeak/scripts.pory"
 	.string "Baradus$"
 
 DR_MM_Summit_Text_13:
-# 587 "data/maps/MirrohPeak/scripts.pory"
+# 601 "data/maps/MirrohPeak/scripts.pory"
 	.string "It truly is a pity. Crabominable,\n"
 	.string "obliterate.$"
 
 DR_MM_Summit_Text_14:
-# 601 "data/maps/MirrohPeak/scripts.pory"
+# 610 "data/maps/MirrohPeak/scripts.pory"
 	.string "Nnngh... AAAAAAAAGH!$"
 
 DR_MM_Summit_Text_15:
-# 631 "data/maps/MirrohPeak/scripts.pory"
+# 640 "data/maps/MirrohPeak/scripts.pory"
 	.string "Hmm... Nomad Alban, the little toy\n"
 	.string "soldier of Cadmus Umbra. I am reminded\l"
 	.string "of someone else when I look at you...\l"
@@ -2039,18 +2169,18 @@ DR_MM_Summit_Text_15:
 	.string "corpse.$"
 
 DR_MM_Summit_Text_16:
-# 636 "data/maps/MirrohPeak/scripts.pory"
+# 645 "data/maps/MirrohPeak/scripts.pory"
 	.string "Nomad$"
 
 DR_MM_Summit_Text_17:
-# 637 "data/maps/MirrohPeak/scripts.pory"
+# 646 "data/maps/MirrohPeak/scripts.pory"
 	.string "You presume much. Is that why your\n"
 	.string "feeble cult can't find what it's looking\l"
 	.string "for, oh great Harbinger? I crushed them\l"
 	.string "all on my way up here.$"
 
 DR_MM_Summit_Text_18:
-# 643 "data/maps/MirrohPeak/scripts.pory"
+# 652 "data/maps/MirrohPeak/scripts.pory"
 	.string "A pointless attempt to provocate. Let\n"
 	.string "me say this much: you were never a\l"
 	.string "factor in the success nor failure of my\l"
@@ -2066,56 +2196,56 @@ DR_MM_Summit_Text_18:
 	.string "today.$"
 
 DR_MM_Summit_Text_19:
-# 649 "data/maps/MirrohPeak/scripts.pory"
+# 658 "data/maps/MirrohPeak/scripts.pory"
 	.string "Prattle all you want. I'm not afraid of\n"
 	.string "you or your delusional plans, and I will\l"
 	.string "stop you here.$"
 
 DR_MM_Summit_Text_20:
-# 655 "data/maps/MirrohPeak/scripts.pory"
+# 664 "data/maps/MirrohPeak/scripts.pory"
 	.string "Good day and goodbye. I have already\n"
 	.string "forgotten who you are. Crabominable,\l"
 	.string "erase them now. Make their bodies\l"
 	.string "unrecognizable.$"
 
 DR_MM_Summit_Text_21:
-# 660 "data/maps/MirrohPeak/scripts.pory"
+# 669 "data/maps/MirrohPeak/scripts.pory"
 	.string "...$"
 
 DR_MM_Summit_Text_22:
-# 665 "data/maps/MirrohPeak/scripts.pory"
+# 674 "data/maps/MirrohPeak/scripts.pory"
 	.string "A valiant, futile effort. Now accept\n"
 	.string "oblivion.$"
 
 DR_MM_Summit_Text_23:
-# 680 "data/maps/MirrohPeak/scripts.pory"
+# 692 "data/maps/MirrohPeak/scripts.pory"
 	.string "Kimaris$"
 
 DR_MM_Summit_Text_24:
-# 681 "data/maps/MirrohPeak/scripts.pory"
+# 693 "data/maps/MirrohPeak/scripts.pory"
 	.string "Salutations, Harbinger Baradus. That\n"
 	.string "look on your face tells me you weren't\l"
 	.string "expecting any more uninvited guests.$"
 
 DR_MM_Summit_Text_25:
-# 687 "data/maps/MirrohPeak/scripts.pory"
+# 701 "data/maps/MirrohPeak/scripts.pory"
 	.string "....first these vermin, now you, wicked\n"
 	.string "pawn of Giratina? Worthless boy. You\l"
 	.string "CANNOT stop me from my objective, I\l"
 	.string "WILL NOT be denied-$"
 
 DR_MM_Summit_Text_26:
-# 703 "data/maps/MirrohPeak/scripts.pory"
+# 710 "data/maps/MirrohPeak/scripts.pory"
 	.string "It's over. Marshadow. Mach Punch.$"
 
 DR_MM_Summit_Text_27:
-# 728 "data/maps/MirrohPeak/scripts.pory"
+# 751 "data/maps/MirrohPeak/scripts.pory"
 	.string "...One blow... how humiliating... I should\n"
 	.string "have brought more of my team today, I\l"
 	.string "should have...$"
 
 DR_MM_Summit_Text_28:
-# 734 "data/maps/MirrohPeak/scripts.pory"
+# 757 "data/maps/MirrohPeak/scripts.pory"
 	.string "You think this means ANYTHING? You and\n"
 	.string "the rest of your wretched\l"
 	.string "corpse-meddling kin have made a fatal\l"
@@ -2125,7 +2255,7 @@ DR_MM_Summit_Text_28:
 	.string "within the spaces that are left!$"
 
 DR_MM_Summit_Text_29:
-# 740 "data/maps/MirrohPeak/scripts.pory"
+# 763 "data/maps/MirrohPeak/scripts.pory"
 	.string "Hah! You're welcome to try, fool. Every\n"
 	.string "Langerin who ever lived is waiting down\l"
 	.string "there to meet you.\p"
@@ -2133,23 +2263,23 @@ DR_MM_Summit_Text_29:
 	.string "sorcery? You're in for a rude awakening.$"
 
 DR_MM_Summit_Text_30:
-# 746 "data/maps/MirrohPeak/scripts.pory"
+# 769 "data/maps/MirrohPeak/scripts.pory"
 	.string "SHUT UP SHUT UP SHUT UP!! YOU ARE\n"
 	.string "NOTHING COMPARED TO ME!! I WILL MOUNT\l"
 	.string "YOUR HEAD ON THIS PEAK FOR ALL TO\l"
 	.string "SEE!!! I WILL BREAK YOU ALL-$"
 
 DR_MM_Summit_Text_31:
-# 754 "data/maps/MirrohPeak/scripts.pory"
+# 777 "data/maps/MirrohPeak/scripts.pory"
 	.string "The Dreamstone Shard blazes with light!\n"
 	.string "The stones of the summit answer it!$"
 
 DR_MM_Summit_Text_32:
-# 760 "data/maps/MirrohPeak/scripts.pory"
+# 783 "data/maps/MirrohPeak/scripts.pory"
 	.string "That light... it can't be. YOU had it all\n"
 	.string "along, Rainhawk... GIVE IT TO M-?!$"
 
 DR_MM_Summit_Text_33:
-# 776 "data/maps/MirrohPeak/scripts.pory"
+# 798 "data/maps/MirrohPeak/scripts.pory"
 	.string "Rainhawk! Grab the girl and take my\n"
 	.string "hand, NOW!$"

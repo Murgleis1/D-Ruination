@@ -129,6 +129,16 @@ Fixed with the user's agreement: "mineral", "team", "You", "pointless", "I'm no 
 - **K4** Kimaris: "Rainhawk! Grab the girl and take my hand, NOW!"
 - *(on screen: everyone is swallowed by the light; Osrid, Eden and Kimaris wake by the south altar in Ancient Mirroh)*
 
+## The summit's staging, as built (user 2026-12-02)
+Urbanus at (25,12) before the stone structure's door, facing it; Eden hurt in the snow on his right (27,12). Osrid
+comes up the stairs; Urbanus turns; Osrid walks up to meet him at (25,13); the battle. Baradus's voice; Osrid moves
+off to the right (27,13), below Eden, both looking west; Baradus and his shiny Crabominable come up the south stairs;
+it kills Urbanus from below; the two hold the centre, the Crabominable (24,13), Baradus (26,13) (a tile nearer Osrid,
+user, so its claw doesn't hide him). The story battle. The Crabominable goes round over Osrid and Eden; Kimaris and
+Marshadow come up the south stairs to (26,15) and (24,15); it falls back to (24,13) and the two face them. Mach Punch:
+Marshadow lunges to (24,14), a hit spark between them; the Crabominable is thrown into the door (24,12), a second
+spark on the stone, a shake; it faints and goes back into Baradus's ball (a red flash, the ball's sound).
+
 ## Open
 - The Cardinal is **Urbanus**; the Beads cultist stays unnamed; one torturer is **Lonnie** (the user's lines).
 - Exact spots: a mock on each map after the roster is set.

@@ -269,7 +269,7 @@ def install():
             o = dict(o)
             o.pop('key')
             e = elev(o['x'], o['y'])
-            o['elevation'] = e if 0 < e < 15 else 3
+            o['elevation'] = o.pop('force_elev', None) or (e if 0 < e < 15 else 3)
             new.append(o)
         m['object_events'] = keep + new
         sets = '\n'.join('    .set LOCALID_MM_%s, %d' % (o['key'], len(keep) + i + 1) for i, o in enumerate(objs))
