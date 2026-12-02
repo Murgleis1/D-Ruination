@@ -588,11 +588,11 @@ Simone is a master of Normal-type Pokémon and articulates the type's value in a
   | Slot | Pokémon | Gender | Ability | Moveset | Item | Notes |
   |---|---|---|---|---|---|---|
   | **Ace** | **shiny Obstagoon, "Splendor"** | ♀ | **Fur Coat** (custom override; canonical is Reckless/Guts/Defiant) | Body Press / Sucker Punch / Bulk Up / Burning Bulwark | **Leftovers** | Defense-oriented setup tank; Burning Bulwark is engine-custom on Obstagoon (canonical Armarouge-only); Body Press scales off boosted Defense |
-  | 2 | Hisuian Zoroark | ♂ | Illusion | Infernal Parade / Hyper Voice / Nasty Plot / Parting Shot | `[OPEN]` | Raised by Robard. Normal/Ghost; Illusion-bluff in doubles is brutal. |
-  | 3 | Bewear | ♀ | Fluffy | Close Combat / Double-Edge / Darkest Lariat / Swords Dance | `[OPEN]` | Normal/Fighting physical wallbreaker. Fluffy halves contact damage but doubles Fire damage — flagged risk vs. Fire-type opponents. |
-  | 4 | Grafaiai | ♂ | Prankster | Gunk Shot / Knock Off / Toxic / Parting Shot | `[OPEN]` | Raised by Robard. Poison/Normal hazard/momentum piece; Prankster Parting Shot is tempo-defining in doubles. |
-  | 5 | Pyroar | ♀ | Unnerve | Heat Wave / Mud-Slap / Taunt / Will-O-Wisp | `[OPEN]` | Fire/Normal disruptor. Note: this is the female Pyroar (maneless variant) — same stats as male, deliberate visual character choice. |
-  | 6 | shiny Farigiraf | ♂ | Armor Tail | Psyshock / Dazzling Gleam / Nasty Plot / Agility | `[OPEN]` | Raised by Robard. Normal/Psychic setup sweeper; Armor Tail blocks priority moves against user *and* allies — protects the rest of the team from revenge-killing in doubles. |
+  | 2 | Hisuian Zoroark | ♂ | Illusion | Infernal Parade / Hyper Voice / Nasty Plot / Parting Shot | **Life Orb** (2026-12-02, docs/trial_teams_relevel.md) | Raised by Robard. Normal/Ghost; Illusion-bluff in doubles is brutal. |
+  | 3 | Bewear | ♀ | Fluffy | Close Combat / Double-Edge / Darkest Lariat / Swords Dance | **Occa Berry** (2026-12-02, docs/trial_teams_relevel.md) | Normal/Fighting physical wallbreaker. Fluffy halves contact damage but doubles Fire damage — flagged risk vs. Fire-type opponents. |
+  | 4 | Grafaiai | ♂ | Prankster | Gunk Shot / Knock Off / Toxic / Parting Shot | **Mental Herb** (2026-12-02, docs/trial_teams_relevel.md) | Raised by Robard. Poison/Normal hazard/momentum piece; Prankster Parting Shot is tempo-defining in doubles. |
+  | 5 | Pyroar | ♀ | Unnerve | Heat Wave / Mud-Slap / Taunt / Will-O-Wisp | **Charcoal** (2026-12-02, docs/trial_teams_relevel.md) | Fire/Normal disruptor. Note: this is the female Pyroar (maneless variant) — same stats as male, deliberate visual character choice. |
+  | 6 | shiny Farigiraf | ♂ | Armor Tail | Psyshock / Dazzling Gleam / Nasty Plot / Agility | **Sitrus Berry** (2026-12-02, docs/trial_teams_relevel.md) | Raised by Robard. Normal/Psychic setup sweeper; Armor Tail blocks priority moves against user *and* allies — protects the rest of the team from revenge-killing in doubles. |
 
 - **Strategy and team identity:** This is a *real doubles team*, not a Normal-type theme arrangement. The intended battle pattern is Splendor + Farigiraf in front: Splendor tanks while Farigiraf sets up Nasty Plot or Agility under Armor Tail's priority-immunity blanket. Grafaiai pivots momentum via Prankster Parting Shot. Bewear functions as the physical hammer; Pyroar as the spread/status disruptor; Zoroark as the bluff/finisher. **Cross-team synergy is the point** — every member supports the others in turn, mirroring the husband-wife partnership the team's composition embodies.
 - **Splendor's combat profile:** Defense-leaning Obstagoon with custom Fur Coat ability and Burning Bulwark (canonical to Armarouge only). The expected sequence is Bulk Up → Body Press scaling off boosted Defense → Burning Bulwark to punish contact and recover positioning, with Sucker Punch held in reserve for frail special threats. Leftovers compounds Splendor's attrition profile.
@@ -635,7 +635,7 @@ The interactions are accompanied by an emoticon-over-head visual flourish and a 
 **Open items for Simone:**
 
 - `[OPEN]` Specific Trial 4 level cap number
-- `[OPEN]` Items for the 5 non-Splendor Trial team members
+- ~~`[OPEN]` Items for the 5 non-Splendor Trial team members~~: chosen 2026-12-02 (docs/trial_teams_relevel.md; the user left them to Claude)
 - `[OPEN]` Robard's appearance in the story — does he appear in person, or remain offscreen as a referenced absent partner? If onscreen, in what scenes (palace functions? Act IV exposure scene? a confrontation with Simone post-exposure?)
 - `[OPEN]` Robard's combat capability — is he a trainer at all, or strictly a businessman? The fact that he raised three of Simone's Trial team Pokémon strongly implies he *is* a trainer; whether the player ever battles him is undecided
 - `[OPEN]` Specific Sylphon & Stone exposure scene scripting in Act IV (the moment Simone learns the full scale)
@@ -724,15 +724,15 @@ Falco's team is built around a single coherent strategic premise: **most members
 **The Trial battle (Trial 5):**
 
 - **Format:** standard 6v6 single-trainer battle.
-- **Trial level cap:** **47** (per Section 13 — Trial level cap structure, locked v0.9.8). Falco's team levels at the cap.
+- **Trial level cap:** **47** (per Section 13 — Trial level cap structure, locked v0.9.8). Falco's team levels at the cap. **All six at 47 (user 2026-12-02):** an old-school traditionalist to the extreme, he always challenges someone at his absolute best strength for his Trial.
 - **Team:**
 
   | Slot | Pokémon | Gender | Ability | Moveset | Item | Notes |
   |---|---|---|---|---|---|---|
-  | **Ace 1** | **shiny Galarian Zapdos, "Sturm"** | Genderless | **Defiant** | High Jump Kick / Dual Wingbeat / Coil / Bolt Beak | `[OPEN]` (recommend Life Orb or Choice Band; not Mega-Stone since Aerodactyl uses the team's Mega slot) | Falco's strongest ace. Saved as a hatchling when larger bird Pokémon were attacking it; lifelong bond. Custom move grants: Coil and Bolt Beak (neither canonical to Galarian Zapdos). |
-  | **Ace 2** | **shiny Toucannon, "Drang"** | ♂ | **Skill Link** (custom override; canonical is Sheer Force/Keen Eye/Hustle) | Bombard / Bullet Seed / Rock Blast / Lock-On | `[OPEN]` | Falco's public-facing ace. Bombard is a custom Flying-type variant of Population Bomb (see engineering tasks). Falco's family gift to him as a young man; his original main ace before Sturm. |
-  | 3 | Crobat | ♂ | Infiltrator | Sky Attack / Gunk Shot / U-Turn / Lock-On | `[OPEN]` | Custom move grants: Sky Attack and Lock-On (neither canonical to Crobat). The Lock-On → Sky Attack two-turn setup is brutal. |
-  | 4 | Kilowattrel | ♀ | (canonical, e.g. Volt Absorb / Wind Power) `[OPEN]` | Thunderclap / Air Slash / Roost / Tailwind | `[OPEN]` | The team's tempo-setter. Tailwind first turn enables priority for the rest of the team's setups. Thunderclap is a priority Electric attack that only fires if target hasn't moved. |
+  | **Ace 1** | **shiny Galarian Zapdos, "Sturm"** | Genderless | **Defiant** | High Jump Kick / Dual Wingbeat / Coil / Bolt Beak | **Life Orb** (2026-12-02, docs/trial_teams_relevel.md) | Falco's strongest ace. Saved as a hatchling when larger bird Pokémon were attacking it; lifelong bond. Custom move grants: Coil and Bolt Beak (neither canonical to Galarian Zapdos). |
+  | **Ace 2** | **shiny Toucannon, "Drang"** | ♂ | **Skill Link** (custom override; canonical is Sheer Force/Keen Eye/Hustle) | Bombard / Bullet Seed / Rock Blast / Lock-On | **Sharp Beak** (2026-12-02, docs/trial_teams_relevel.md) | Falco's public-facing ace. Bombard is a custom Flying-type variant of Population Bomb (see engineering tasks). Falco's family gift to him as a young man; his original main ace before Sturm. |
+  | 3 | Crobat | ♂ | Infiltrator | Sky Attack / Gunk Shot / U-Turn / Lock-On | **Power Herb** (2026-12-02, docs/trial_teams_relevel.md) | Custom move grants: Sky Attack and Lock-On (neither canonical to Crobat). The Lock-On → Sky Attack two-turn setup is brutal. |
+  | 4 | Kilowattrel | ♀ | **Competitive** (user 2026-12-02) | Thunderclap / Air Slash / Roost / Tailwind | **Focus Sash** (2026-12-02, docs/trial_teams_relevel.md) | The team's tempo-setter. Tailwind first turn enables priority for the rest of the team's setups. Thunderclap is a priority Electric attack that only fires if target hasn't moved. |
   | 5 | Cramorant | ♂ | **Gulp Missile (extended)** | Triple Dive / Hurricane / Defog / Lock-On | **Sitrus Berry** | **Engine modification:** Cramorant's Gulp Missile now triggers on Triple Dive (in addition to canonical Surf/Dive), fires once per move use (not once per hit). Custom move grants: Triple Dive (canonical to Palafin only), Lock-On. |
   | 6 | **Mega Aerodactyl** | ♂ | **Tough Claws** (post-Mega) | Stone Edge / Dual Wingbeat / Earthquake / Hone Claws | **Aerodactylite (Mega Stone)** | The team's Mega slot. Hone Claws boosts Atk + accuracy → boosted Earthquake/Stone Edge as cleanup. State-sanctioned Mega per Falco's senior-Trial-Baron and Resistance-Triad standing. |
 
@@ -945,10 +945,10 @@ The Osrid / Indrid near-rhyme is intentional. **Both are prodigies of the newest
 
 | Slot | Pokémon | Gender | Ability | Moveset | Item | Notes |
 |---|---|---|---|---|---|---|
-| **Ace** | **shiny Scovillain, "Nero"** | ♂ `[LOCKED v0.9.9]` | **Grassy Surge** (as-raised; custom — Scovillain species hidden ability set to **Intimidate** so post-adoption Ability Patch can swap Grassy Surge → Intimidate) | Sappy Seed / Sacred Fire / Forest's Cure / Spiky Shield | `[OPEN]` | Self-sustaining attrition monster: Grassy Surge heals + Sappy Seed guarantees Leech Seed drain + Sacred Fire (Ho-Oh signature, custom grant) burns + Forest's Cure (Trevenant-line signature self-heal, custom grant) tops off + Spiky Shield stalls/punishes contact. Adoptable by the player after Indrid's death. |
-| 2 | Sinistcha | ♂ | Hospitality | Matcha Gotcha / Hex / Growth / Spore | `[OPEN]` | Status-stacking sweeper. Spore (100% sleep) + Hex (2× vs statused) + Matcha Gotcha (heal + burn) + Growth. Note: Hospitality is a doubles-ability (heals ally on switch-in) — largely inert in the 6v6 single fight; flavor/thematic. |
-| 3 | Arboliva | ♀ | Seed Sower | Leaf Storm / Hyper Beam / Earth Power / Strength Sap | `[OPEN]` | Seed Sower sets Grassy Terrain when hit — reinforces the Grassy-Terrain theme even after Nero faints. Strength Sap recovery. |
-| 4 | Ludicolo | ♂ | Swift Swim | Origin Pulse / Giga Drain / Ice Beam / Rain Dance | `[OPEN]` | The "alternate game plan" — Rain Dance + Swift Swim rain-sweep (Origin Pulse is Kyogre signature, custom grant). Note: Rain Dance overwrites Grassy Terrain — a deliberate dual-wincon tension within the team. |
+| **Ace** | **shiny Scovillain, "Nero"** | ♂ `[LOCKED v0.9.9]` | **Grassy Surge** (as-raised; custom — Scovillain species hidden ability set to **Intimidate** so post-adoption Ability Patch can swap Grassy Surge → Intimidate) | Sappy Seed / Sacred Fire / Forest's Cure / Spiky Shield | **Leftovers** (2026-12-02, docs/trial_teams_relevel.md) | Self-sustaining attrition monster: Grassy Surge heals + Sappy Seed guarantees Leech Seed drain + Sacred Fire (Ho-Oh signature, custom grant) burns + Forest's Cure (Trevenant-line signature self-heal, custom grant) tops off + Spiky Shield stalls/punishes contact. Adoptable by the player after Indrid's death. |
+| 2 | Sinistcha (Masterpiece form, user 2026-12-02) | ♂ | Hospitality | Matcha Gotcha / Hex / Growth / Spore | **Sitrus Berry** (2026-12-02, docs/trial_teams_relevel.md) | Status-stacking sweeper. Spore (100% sleep) + Hex (2× vs statused) + Matcha Gotcha (heal + burn) + Growth. Note: Hospitality is a doubles-ability (heals ally on switch-in) — largely inert in the 6v6 single fight; flavor/thematic. |
+| 3 | Arboliva | ♀ | Seed Sower | Leaf Storm / Hyper Beam / Earth Power / Strength Sap | **White Herb** (2026-12-02, docs/trial_teams_relevel.md) | Seed Sower sets Grassy Terrain when hit — reinforces the Grassy-Terrain theme even after Nero faints. Strength Sap recovery. |
+| 4 | Ludicolo | ♂ | Swift Swim | Origin Pulse / Giga Drain / Ice Beam / Rain Dance | **Damp Rock** (2026-12-02, docs/trial_teams_relevel.md) | The "alternate game plan" — Rain Dance + Swift Swim rain-sweep (Origin Pulse is Kyogre signature, custom grant). Note: Rain Dance overwrites Grassy Terrain — a deliberate dual-wincon tension within the team. |
 | 5 | Breloom | ♂ | Poison Heal | Drain Punch / Seed Bomb / Facade / Protect | **Toxic Orb** | Textbook Poison Heal Breloom. Toxic Orb → Poison Heal sustain + Facade 2× when statused + Drain Punch + Protect stall. |
 | 6 | **Mega Venusaur** | ♀ | **Chlorophyll** (custom carryover to Mega forme; canonical Mega Venusaur ability is Thick Fat) | Giga Drain / Sludge Bomb / Growth / Sunny Day | **Venusaurite (Mega Stone)** | Sunny Day + Chlorophyll doubles Speed; Growth-boosted Giga Drain / Sludge Bomb sweep. Third field-condition setter on the team (Sun, alongside Rain and Grassy Terrain — deliberate multi-plan design). |
 
@@ -957,7 +957,7 @@ The Osrid / Indrid near-rhyme is intentional. **Both are prodigies of the newest
 **Open items for Indrid / House Alban:**
 
 - `[OPEN]` Nero's gender (recommend male)
-- `[OPEN]` Items for the 5 non-Nero team members and for Nero
+- ~~`[OPEN]` Items for the 5 non-Nero team members and for Nero~~: chosen 2026-12-02 for Nero, Sinistcha, Arboliva and Ludicolo (docs/trial_teams_relevel.md; Breloom and Mega Venusaur were already set)
 - `[OPEN]` The specific nature of the "darkness in Indrid's heart" that Wo-Chien exploited
 - `[OPEN]` Leah Alban's exact relationship to Indrid (sibling / aunt / cousin)
 - `[OPEN]` Whether any Alban family member survives besides Indrid (the framing suggests Indrid is the last "living" member — confirm no survivors, or whether Leah-in-House-Nightfall is technically a surviving Alban by blood who was simply elsewhere)
