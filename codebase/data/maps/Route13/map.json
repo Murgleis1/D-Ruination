@@ -126,5 +126,14 @@
       "script": "DR_R13_TrailGate"
     }
   ],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 4,
+      "y": 103,
+      "elevation": 0,
+      "item": "ITEM_NUGGET",
+      "flag": "FLAG_DR_ITEM_R13_NUGGET"
+    }
+  ]
 }
