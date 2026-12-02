@@ -574,7 +574,7 @@
 #define MUS_DR_LEGEND_UNFOLDS       635 // Dreamstone Ruination: MonoMyth's "A Legend Unfolds" (the museum legend), the whole cold open (user)
 #define MUS_DR_DELIKLAWS            636 // Dreamstone Ruination: Ghost Grey's battle theme (its song 341, a legendary slot), our soft pedal piano for its piano (eerier; user 2026-11-30): the Deliklaws fight
 #define MUS_DR_GG_INTRO             637 // Dreamstone Ruination: Ghost Grey's new-game intro music (its song 292, under the speech after New Game; tools/monomyth/port_song.py): Baradus's arrival on Mt. Mirroh's summit (user 2026-12-02)
-#define MUS_DR_GG_INTRO_PIANO       638 // Dreamstone Ruination: the same, its lead, harp, strings and synth played on our soft pedal piano, the drums kept (user 2026-12-02: "primarily piano"; a try)
+#define MUS_DR_GG_INTRO_PIANO       638 // Dreamstone Ruination: the same on our soft pedal piano (its lead, harp and synth), the held drone sung by the soft female voice three octaves up as an eerie underpinning, the drums kept (user 2026-12-02: "primarily piano", "female vox eerie synth underpinning")
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 
