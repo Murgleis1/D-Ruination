@@ -46,7 +46,7 @@ def battle(label, win, expect=None):
 
 
 g.walk('UP', 1); g.run(5)
-battles = 0; boxes = 0; saw_remains = False; saw_kimaris = False; punch = 0
+battles = 0; boxes = 0; saw_remains = False; saw_kimaris = False; punch = 0; saved_punch = False
 for step in range(900):
     if on('AncientCormoriaSlip'): break
     if cb2() == CB2_BATTLE:
@@ -65,6 +65,8 @@ for step in range(900):
         if battles == 1 and not saw_remains:
             saw_remains = (25, 12) in o.values() and (26, 13) in o.values() and (24, 13) in o.values()
         if (26, 15) in o.values() and (24, 15) in o.values() and battles == 2: saw_kimaris = True
+        if saw_kimaris and not saved_punch and (24, 13) in o.values():   # a state before the Mach Punch, for the GIF
+            saved_punch = True; open('/tmp/pre_punch.state', 'wb').write(bytes(g.state()))
         g.run(2, 'A'); g.run(10)
     else:
         if saw_kimaris and punch < 40:           # the Mach Punch, frame by frame
