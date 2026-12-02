@@ -104,7 +104,7 @@ Fixed with the user's agreement: "mineral", "team", "You", "pointless", "I'm no 
 - **The battle:** shiny male Crabominable Lv 50 (the locked set); the player loses; no money lost.
 - **R5** after: "A valiant, futile effort. Now accept oblivion."
 
-### 7. Kimaris, Marshadow and the void (the user's revision, 2026-12-01)
+### 7. Kimaris, Marshadow and the void (the user's revision, 2026-12-01; his arrival theme `MUS_DR_KIMARIS` takes over from Baradus's at K1, user 2026-12-02)
 **Staging (user):** the actions happen on screen, with **no narration boxes**; only the Shard's line (N1) is narration.
 - *(on screen: after the loss Baradus orders the kill; as the Crabominable raises its fists over Osrid and Eden, a
   flash of shadow and Kimaris stands in front of them)*
