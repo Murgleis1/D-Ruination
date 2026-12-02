@@ -7,7 +7,7 @@
   5. Cornered: the first battle is fought on Mt. Mirroh's location (the location poked for the battle's start only, so
      the battle shows the icy cave background) and run from: the flame still cornered, the candles still out, the
      night still dark. The second, on the chapel's own amber background, won: dawn, the people back, the priest's line,
-     the candles lit, the var 7; the priest's line again after.
+     the candles lit, the var 7; the priest's after-vigil line.
 Battles: the foe's HP held at 1 and our lead's first move made Shadow Claw. Needs the r11_entry state (r11/walk1.py).
 Writes assets/mirroh_reference/ingame_chapel_vigil.png."""
 import os, sys, struct, re
@@ -202,7 +202,7 @@ check('dawn: before the priest', where(g)[0] == (9, 9), where(g)[0])
 shot('dawn: the candles lit')
 n0 = len(shots); g.run(2, 'A'); g.run(10)
 drive('the priest after', lambda: len(shots) > n0 and not boxopen(g.frame()), maxk=10)
-check('the priest after: his line again', len(shots) > n0, len(shots) - n0)
+check('the priest after: his after-vigil line', len(shots) > n0, len(shots) - n0)
 
 sheet(OUT, cols=4)
 print('ALL OK' if ok_all else 'PROBLEMS')

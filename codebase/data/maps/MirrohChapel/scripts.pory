@@ -76,7 +76,8 @@ script DR_MP_Priest {
     lock
     faceplayer
     if (var(VAR_DR_CHAPEL_VIGIL) >= 6) {
-        msgbox(format("So that Litwick was our candle thief. The flames will stay lit throughout the night from now on, Rainhawk. Bless you."))
+        // after the vigil (user 2026-12-02: option C)
+        msgbox(format("The candles burn true now, Rainhawk. Last night a pilgrim came down off the north slope with frost in his beard and would not say what he saw. He prayed at the altar until dawn and was gone before the bells."))
         release
         end
     }

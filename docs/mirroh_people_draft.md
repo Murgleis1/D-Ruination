@@ -114,8 +114,9 @@ For scale: Glaive's ace is 16, Kimaris's cap 18. Dale and Gram (also cap 18) are
      extinguished but one... and it flickers an unnatural violet!" Each escape: "The purple flame darts away from
      you!" Cornered: "The purple flame has nowhere left to go!"
    - Morning, priest: "So that Litwick was our candle thief. The flames will stay lit throughout the night from now
-     on, Rainhawk. Bless you." (He says it again when spoken to afterwards: a placeholder until the user writes a
-     line for him after the vigil.)
+     on, Rainhawk. Bless you." After the vigil (user 2026-12-02, option C): "The candles burn true now, Rainhawk. Last
+     night a pilgrim came down off the north slope with frost in his beard and would not say what he saw. He prayed at
+     the altar until dawn and was gone before the bells." (Seeds the Sword Cult on the mountain.)
    **How it runs:** yes fades to night (the priest, the Templar sister and the mourner gone; the chapel's palettes
    tinted night-blue, the candle flames spared so they burn bright); the view rises to the altar and the candles go
    out one by one (both candelabra at the back, the west one by the steps, the altar's left pair, its right pair), the
