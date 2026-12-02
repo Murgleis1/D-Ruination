@@ -1,10 +1,11 @@
 """What the Crabominable leaves of Cardinal Urbanus on Mt. Mirroh's summit (user 2026-12-02: a mangled-remains object
-and a red flash), DRAFT v2 for the user.
+and a red flash), v3, approved in its v2 form by the user ("that looks good") and then brought down to his size.
 
 v1 (a tidy heap of robe with the mask on top) was too neat: "more messy like a broken corpse" (user), with Ghost
 Grey's corpses as the inspiration: its environment tiles on Route 14 (metatiles 0x343-0x345, 0x34C-0x34D; credit
 JoeyZeed), seen from above, a dark sprawled body with its limbs flung out, the face catching a little light.
-v2 does the same at twice the width: Urbanus face down and broken, his hood torn back, one arm wrenched up behind
+v2 did the same at twice the width; v3 (user: "way bigger than his overworld sprite") brings it down to his own size,
+a body about as long as he stands tall: Urbanus face down and broken, his hood torn back, one arm wrenched up behind
 him, the other crushed under him, a leg bent the wrong way at the knee, his robe ripped open at the ribs, his mask
 knocked away and cracked across its red eye, in a pool of blood with spatter flung across the snow.
 His walker's own colours (dr_cardinal.png). One 32x32 frame (the body in its lower part), repeated as Emerald's nine
@@ -24,28 +25,22 @@ COL = {
     'M': (232, 228, 214), 'm': (196, 192, 214), 'X': (224, 40, 48),     # the mask and its eye
     'p': (216, 244, 255), 'g': (38, 38, 46), 's': (150, 140, 150),      # a cuff, a glove, his grey skin
 }
-ART = [  # 32 wide; the bottom 21 rows of the frame
-    "................r.....R.........",
-    "..oooo.....r...ooo..............",
-    ".oMMmXo.......occbo.....r.......",
-    ".omMXXmo.....obcbo..............",
-    "..oMmooo....obcbo...........r...",
-    "...oo..r...obbco........ooo.....",
-    "......ooooobbbo.......oobcco....",
-    ".r...osssobcbbbooooo.obcbbbo....",
-    "....osaasobbccccccbbobccobbo.r..",
-    "..r.osaasbbcfFfFccbbbbcoo.obo...",
-    "....oasabbccfrRrfcccbbbo...obo..",
-    "...r.oaabbbcrrrrrcccbbbbooooobo.",
-    "..r.rroobbbbrrdrrbbcccbbbbbbbbo.",
-    ".rRrrrrogbbobrrrbbbbbbccccbbbo..",
-    "rrRRrrrogpbbbbbobbbbooooooooo.r.",
-    ".rrrRrrrogooooooorrrrrrrr.......",
-    "..rrrrdrroggo.rrrrRRrrrrrr..r...",
-    "...rrddddrooorrrrrrrrddrrr......",
-    ".....rrddddddddddddddrrr....R...",
-    ".......rrrrddddddddrrr..........",
-    "...........rrrrrrrr.............",
+ART = [  # 24 wide, centred in the 32-wide frame; the bottom 15 rows (v3: his own size, user 2026-12-02)
+    "...........R..........r.",
+    ".oooo.......oo..........",
+    "oMXmo......ocbo....r....",
+    ".ooo..r...obco..........",
+    "........oooobo....oooo..",
+    "..r...ossobbbooooobcbbo.",
+    "......osaobcfFcbbbcoobo.",
+    "...r..osabbcrRrcbbbo.obo",
+    ".r..rroobbbrrdrbbcbbbbo.",
+    "rRrrrrogpbbbbobbbbooooo.",
+    ".rRrrrroggooorrrrrrr..r.",
+    "..rrdddroo.rrrRRrrr.....",
+    "...rrddddddddddrrr......",
+    ".....rrrddddddrr........",
+    "........rrrrrr..........",
 ]
 
 
@@ -57,9 +52,9 @@ def frame():
     im.putpalette([c for rgb in pal + [(0, 0, 0)] * (16 - len(pal)) for c in rgb])
     px = im.load()
     for y, row in enumerate(ART):
-        assert len(row) == 32, (y, len(row))
+        assert len(row) == 24, (y, len(row))
         for x, ch in enumerate(row):
-            px[x, 32 - len(ART) + y] = 0 if ch == '.' else 1 + keys.index(ch)
+            px[4 + x, 32 - len(ART) + y] = 0 if ch == '.' else 1 + keys.index(ch)
     return im
 
 
