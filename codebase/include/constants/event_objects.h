@@ -357,7 +357,8 @@
 #define OBJ_EVENT_GFX_DR_WISP_FLAME                  335   // the violet flame of the chapel's vigil (Litwick), two frames that flicker (tools/art/mirroh/chapel_vigil.py)
 #define OBJ_EVENT_GFX_DR_ACOLYTE                     336   // Sword Cult acolyte (user 2026-12-01)
 #define OBJ_EVENT_GFX_DR_CARDINAL                    337   // Sword Cult Cardinal (user 2026-12-01)
-#define NUM_OBJ_EVENT_GFX                          338
+#define OBJ_EVENT_GFX_DR_ACOLYTE_M                   338   // Sword Cult acolyte, male (user 2026-12-01)
+#define NUM_OBJ_EVENT_GFX                          339
 
 
 // These are dynamic object gfx ids.
@@ -512,6 +513,7 @@
 #define OBJ_EVENT_PAL_TAG_DR_MIRROH_GUARD       0x1139
 #define OBJ_EVENT_PAL_TAG_DR_SCHOLAR            0x113A
 #define OBJ_EVENT_PAL_TAG_DR_ANSELM             0x113B
+#define OBJ_EVENT_PAL_TAG_DR_ACOLYTE_M          0x1198
 #define OBJ_EVENT_PAL_TAG_DR_CARDINAL           0x1197
 #define OBJ_EVENT_PAL_TAG_DR_ACOLYTE            0x1196
 #define OBJ_EVENT_PAL_TAG_DR_GRAM               0x1194

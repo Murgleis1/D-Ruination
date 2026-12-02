@@ -328,7 +328,7 @@ DR_Citadel_ArchGuardW_Text_0:
 DR_Citadel_ArchGuardE_Text_0:
 # 118 "data/maps/TemplarCitadel/scripts.pory"
 	.string "Hold there, knave, and let me look at\n"
-	.string "you. Hm. No black robe, no dagger up the\l"
+	.string "you. Hm. No grey robe, no dagger up the\l"
 	.string "sleeve. Pass, then, and Arceus keep you.$"
 
 DR_Citadel_Handler_Text_0:

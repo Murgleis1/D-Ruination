@@ -1,6 +1,6 @@
 """Install the Sword Cult's acolyte and Cardinal as mocked (user 2026-12-01: "Install as mocked"; the Nov 25 mock,
 assets/npc_survey/sword_cult_v1.png). The GBA allows 15 colours and transparency per sprite: the acolyte front (17),
-the Cardinal front (25) and the Cardinal walker (17) are brought down by merging the closest pair of colours, the
+the Cardinal front (25) and the Cardinal walker are brought down by merging the closest pair of colours, the
 rarer into the commoner, until 15 remain; the largest shift is reported. Writes out/install/*.png and the board
 assets/npc_survey/sword_cult_install_check.png (mock | installed), then registers both with
 tools/art/register_trainer_sprite.py (ACOLYTE: 16x32 walker; CARDINAL: 32x32 walker)."""
@@ -59,9 +59,10 @@ def board(pairs):
 
 if __name__ == '__main__':
     os.makedirs(I, exist_ok=True)
-    af, an, aw = front('acolyte'); cf, cn, cw = front('cardinal')
-    aw_p, awn, aww = walker('acolyte'); cw_p, cwn, cww = walker('cardinal')
-    for lab, n, w in (('acolyte front', an, aw), ('cardinal front', cn, cw), ('acolyte walker', awn, aww), ('cardinal walker', cwn, cww)):
+    af, an, aw = front('acolyte'); cf, cn, cw = front('cardinal'); mf, mn, mw = front('acolyte_m')
+    aw_p, awn, aww = walker('acolyte'); cw_p, cwn, cww = walker('cardinal'); mw_p, mwn, mww = walker('acolyte_m')
+    for lab, n, w in (('acolyte front', an, aw), ('cardinal front', cn, cw), ('male front', mn, mw), ('acolyte walker', awn, aww),
+                      ('cardinal walker', cwn, cww), ('male walker', mwn, mww)):
         print('%-16s %2d colours, largest shift %.1f' % (lab, n, w))
     board([(os.path.join(O, 'acolyte_front_64.png'), af), (os.path.join(O, 'cardinal_front_64.png'), cf),
            (os.path.join(O, 'acolyte_ow.png'), aw_p), (os.path.join(O, 'cardinal_ow.png'), cw_p)])
@@ -69,3 +70,4 @@ if __name__ == '__main__':
         reg = os.path.join(R, 'tools/art/register_trainer_sprite.py')
         subprocess.run([sys.executable, reg, 'ACOLYTE', 'Acolyte', 'Sword Cult acolyte (user 2026-12-01)', af, aw_p], cwd=R, check=True)
         subprocess.run([sys.executable, reg, 'CARDINAL', 'Cardinal', 'Sword Cult Cardinal (user 2026-12-01)', cf, cw_p], cwd=R, check=True)
+        subprocess.run([sys.executable, reg, 'ACOLYTE_M', 'AcolyteM', 'Sword Cult acolyte, male (user 2026-12-01)', mf, mw_p], cwd=R, check=True)

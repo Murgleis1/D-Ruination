@@ -189,7 +189,8 @@
 #define TRAINER_PIC_DR_GRAM               161   // Gram Langerin, Necromancer: Kimaris's hair, violet wizard's robe (tools/art/necropolis/gram)
 #define TRAINER_PIC_DR_ACOLYTE            162   // Sword Cult acolyte (user 2026-12-01)
 #define TRAINER_PIC_DR_CARDINAL           163   // Sword Cult Cardinal (user 2026-12-01)
-#define TRAINER_PIC_COUNT                 164
+#define TRAINER_PIC_DR_ACOLYTE_M          164   // Sword Cult acolyte, male (user 2026-12-01)
+#define TRAINER_PIC_COUNT                 165
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0

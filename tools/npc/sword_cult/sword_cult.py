@@ -353,7 +353,7 @@ if __name__ == '__main__':
     card9 = ow9(co2, 32, 32)
     walker = acolyte_walker()
     kneel = acolyte_kneeler()
-    for n, a in (('cardinal_ow', card9), ('acolyte_ow', walker)):
+    for n, a in (('cardinal_ow', cardinal_walker()), ('acolyte_ow', walker)):   # the Cardinal: MonoMyth 131 (v2)
         Image.fromarray(a).save(os.path.join(OUT, n + '.png'))
     for n, a in zip(('S', 'W', 'E'), kneel):
         Image.fromarray(a).save(os.path.join(OUT, 'acolyte_kneel_%s.png' % n))
@@ -367,3 +367,23 @@ if __name__ == '__main__':
     board([(mm217, 'MonoMyth 217'), (walker, 'acolyte walker')], '/tmp/cult/walker_v1.png', 4)
     board([(card9, 'cardinal, Emerald 9 frames')], '/tmp/cult/card9_v1.png', 3)
     board([(k, l) for k, l in zip(kneel, ('kneel S', 'kneel W', 'kneel E'))], '/tmp/cult/kneel_v1.png', 5)
+
+
+def cardinal_walker():
+    """v2 (user 2026-12-01: the Cardinal's "giant head and tiny body looks unnatural as an overworld sprite"):
+    MonoMyth 131, a grey hooded figure with a pale mask and one red eye, in normal proportions with all 9 frames
+    (16x32, as every person here): the robe onto the cult's dark grey, light-blue piping where the hood meets the
+    mask, the mask kept pale, the eye red as on the front."""
+    a = np.array(Image.open(os.path.join(MM, '131.png')).convert('RGBA')); src = a.copy()
+    robe = {(136, 136, 144): BLACK[1], (64, 64, 80): BLACK[3]}
+    mask = {(208, 208, 208), (248, 248, 248)}
+    h, w = a.shape[:2]; c = lambda x, y: tuple(int(v) for v in src[y, x, :3])
+    for y, x in zip(*np.nonzero(src[..., 3])):
+        k = c(x, y)
+        if k in robe: a[y, x, :3] = robe[k]
+        elif k == (160, 64, 112): a[y, x, :3] = (216, 32, 40)
+    for y, x in zip(*np.nonzero(src[..., 3])):
+        if c(x, y) in robe and any(0 <= x + dx < w and 0 <= y + dy < h and src[y + dy, x + dx, 3] and c(x + dx, y + dy) in mask
+                                   and (x + dx) // 16 == x // 16 for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
+            a[y, x, :3] = ICE[1]
+    return a
