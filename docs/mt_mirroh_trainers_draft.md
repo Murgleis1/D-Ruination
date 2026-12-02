@@ -80,7 +80,7 @@ Fixed with the user's agreement: "mineral", "team", "You", "pointless", "I'm no 
 - **C4, defeat** "This... cannot be. What... what are you really? No, WHO are you?"
 - **C5** questioned: "F... fine, I'll let her go. Let's negotiate, Rainhawk, I can-"
 
-### 6. Baradus (sinister music; Baradus still hidden)
+### 6. Baradus (his theme, `MUS_DR_BARADUS`, from R1 until Kimaris intervenes (user 2026-12-02); Baradus still hidden)
 - **R1** "Enough. A pity, Cardinal Urbanus. I have no need for a Sword who cannot best a feeble burn victim in
   combat." *(user 2026-12-01: "feeble" twists the knife)*
 - **R2** Urbanus: "...My Lord... Harbinger Baradus! Forgive me! Th-Th-The Rainhawk, he was stronger than we thought, I
