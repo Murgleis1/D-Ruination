@@ -642,6 +642,7 @@ gSongTable::
 	song mus_dr_legend_unfolds, 0, 0
 	song mus_dr_deliklaws, 0, 0
 	song mus_dr_gg_intro, 0, 0
+	song mus_dr_gg_intro_piano, 0, 0
 
 	.align 2
 dummy_song_header:
