@@ -360,7 +360,8 @@
 #define OBJ_EVENT_GFX_DR_ACOLYTE_M                   338   // Sword Cult acolyte, male (user 2026-12-01)
 #define OBJ_EVENT_GFX_DR_BEADS_M                     339   // Beads Cult cultist, male (user 2026-12-01)
 #define OBJ_EVENT_GFX_DR_BEADS_F                     340   // Beads Cult cultist, female (user 2026-12-01)
-#define NUM_OBJ_EVENT_GFX                          341
+#define OBJ_EVENT_GFX_DR_BEADS_M_KNEEL               341   // Beads Cult cultist, male, kneeling (user 2026-12-01)
+#define NUM_OBJ_EVENT_GFX                          342
 
 
 // These are dynamic object gfx ids.
@@ -515,6 +516,7 @@
 #define OBJ_EVENT_PAL_TAG_DR_MIRROH_GUARD       0x1139
 #define OBJ_EVENT_PAL_TAG_DR_SCHOLAR            0x113A
 #define OBJ_EVENT_PAL_TAG_DR_ANSELM             0x113B
+#define OBJ_EVENT_PAL_TAG_DR_BEADS_M_KNEEL      0x119B
 #define OBJ_EVENT_PAL_TAG_DR_BEADS_F            0x119A
 #define OBJ_EVENT_PAL_TAG_DR_BEADS_M            0x1199
 #define OBJ_EVENT_PAL_TAG_DR_ACOLYTE_M          0x1198

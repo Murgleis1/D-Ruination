@@ -190,6 +190,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrCardinal;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrAcolyteM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrBeadsM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrBeadsF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrBeadsMKneel;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Roxanne;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Brawly;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Wattson;
@@ -439,6 +440,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DR_ACOLYTE_M] = &gObjectEventGraphicsInfo_DrAcolyteM,
     [OBJ_EVENT_GFX_DR_BEADS_M] = &gObjectEventGraphicsInfo_DrBeadsM,
     [OBJ_EVENT_GFX_DR_BEADS_F] = &gObjectEventGraphicsInfo_DrBeadsF,
+    [OBJ_EVENT_GFX_DR_BEADS_M_KNEEL] = &gObjectEventGraphicsInfo_DrBeadsMKneel,
     [OBJ_EVENT_GFX_PALE_VELUZA] = &gObjectEventGraphicsInfo_PaleVeluza,
     [OBJ_EVENT_GFX_MERCHANTMAN] = &gObjectEventGraphicsInfo_Merchantman,
     [OBJ_EVENT_GFX_FISHING_SLOOP] = &gObjectEventGraphicsInfo_FishingSloop,

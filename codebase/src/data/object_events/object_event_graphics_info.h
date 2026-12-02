@@ -6632,3 +6632,23 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrBeadsF = {
     .images = sPicTable_DrBeadsF,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+
+// Beads Cult cultist, male, kneeling (user 2026-12-01)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrBeadsMKneel = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DR_BEADS_M_KNEEL,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .compressed = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_DrBeadsMKneel,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};

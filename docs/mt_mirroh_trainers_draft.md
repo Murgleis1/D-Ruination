@@ -7,7 +7,8 @@ after the Wraith Badge is 26, and the Cardinal, Chapter 1's strongest fight, goe
 
 **Sprites:** acolytes in your Nov 25 mock (`assets/npc_survey/acolyte_for_install_v1.png`: your trainer030 in the cult's
 black and ice for the battle front, MonoMyth 217 recoloured walking, the kneeling one for the Beads cultist's
-torturers if wanted); the Cardinal in your masked villain, recoloured (same mock); trainer class **Acolyte** and
+torturers if wanted; *superseded 2026-12-01: the female acolyte walks as MonoMyth 89/90/84, face forward, and
+the Beads captive kneels in our own Beads cultist, see §3*); the Cardinal in your masked villain, recoloured (same mock); trainer class **Acolyte** and
 **Cardinal**. Ordinary trainers use sprites we have (Scholar, Adventurer).
 
 **Lines:** drafts for you to refine. The dialogue rules; insults varied. Nameplates: only in the multi-speaker scenes
@@ -49,6 +50,9 @@ Fixed with the user's agreement: "mineral", "team", "You", "pointless", "I'm no 
 - **T4** Lonnie: "You picked a poor time to come calling, whelp. Two blades are better than one. Let's see you fight us
   both at once!"
 - **T5** defeat: "Fall back!" / "The Cardinal needs to know... this one isn't normal!" (they run up to the Peak)
+- **The captive (user 2026-12-01):** kneels between his torturers through T1-T5 (`OBJ_EVENT_GFX_DR_BEADS_M_KNEEL`,
+  kneel option B: the male Beads walker on his knees); **once the torturers run, he gets up** (the kneeling object
+  swapped for the standing male cultist, `OBJ_EVENT_GFX_DR_BEADS_M`) and speaks B1.
 - **B1** Beads cultist: "By the Fire, I thought I was going to die there. They took the girl I came up with... the new
   recruit, Eden. / The Cardinal dragged her up to the summit by her hair as an offering, he said. I don't know what
   for... he can't do anything without the shard, so why..."

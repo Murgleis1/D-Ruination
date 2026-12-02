@@ -2,6 +2,7 @@
 TRAINER_PIC_DR_<KEY> and OBJ_EVENT_GFX_DR_<KEY>, with every table entry they need. Idempotent: a name already
 registered only has its PNGs refreshed.
   python3 tools/art/register_trainer_sprite.py KEY Camel "comment" FRONT.png WALKER.png      (from the repo root)
+  (FRONT as - registers the walker alone, with no trainer pic)
 FRONT: 64x64; its corner colour is the background (index 0, transparent). WALKER: 144x32 (nine 16x32 frames) or
 288x32 (nine 32x32 frames, a cloaked figure; 2026-12-01), indexed, index 0 transparent. Both at most 16 colours."""
 import re, sys
@@ -37,7 +38,9 @@ def insert_after(p, anchor_re, text):
 
 def main(key, camel, note, front, walker):
     lo = key.lower(); K = 'DR_' + key; Cm = 'Dr' + camel
-    f = indexed(front, True); assert f.size == (64, 64); f.save(C + 'graphics/trainers/front_pics/dr_%s.png' % lo)
+    pic = front != '-'                  # FRONT '-' registers the walker only (no trainer pic), e.g. a kneeling pose
+    if pic:
+        f = indexed(front, True); assert f.size == (64, 64); f.save(C + 'graphics/trainers/front_pics/dr_%s.png' % lo)
     w = indexed(walker, False); assert w.size in ((144, 32), (288, 32)) and w.mode == 'P'
     wide = w.size[0] == 288; mw, fw, sz = (4, 32, 512) if wide else (2, 16, 256)
     w.save(C + 'graphics/object_events/pics/people/dr_%s.png' % lo, transparency=0)
@@ -52,18 +55,21 @@ def main(key, camel, note, front, walker):
     s = s.replace('#define OBJ_EVENT_PAL_TAG_DR_ANSELM             0x113B\n',
                   '#define OBJ_EVENT_PAL_TAG_DR_ANSELM             0x113B\n#define OBJ_EVENT_PAL_TAG_%-21s 0x%04X\n' % (K, tag), 1)
     wr('include/constants/event_objects.h', s)
-    s = rd('include/constants/trainers.h')
-    pc = int(re.search(r'#define TRAINER_PIC_COUNT\s+(\d+)', s).group(1))
-    s = re.sub(r'#define TRAINER_PIC_COUNT\s+\d+', '#define TRAINER_PIC_%-21s %d   // %s\n#define TRAINER_PIC_COUNT                 %d' % (K, pc, note, pc + 1), s, count=1)
-    wr('include/constants/trainers.h', s)
+    pc = None
+    if pic:
+        s = rd('include/constants/trainers.h')
+        pc = int(re.search(r'#define TRAINER_PIC_COUNT\s+(\d+)', s).group(1))
+        s = re.sub(r'#define TRAINER_PIC_COUNT\s+\d+', '#define TRAINER_PIC_%-21s %d   // %s\n#define TRAINER_PIC_COUNT                 %d' % (K, pc, note, pc + 1), s, count=1)
+        wr('include/constants/trainers.h', s)
     # build rule and data
     insert_after('spritesheet_rules.mk', r'^\t\$\(GFX\) \$< \$@ -mwidth 2 -mheight 4$',
                  '\n$(OBJEVENTGFXDIR)/people/dr_%s.4bpp: %%.4bpp: %%.png\n\t$(GFX) $< $@ -mwidth %d -mheight 4\n' % (lo, mw))
-    insert_after('src/data/graphics/trainers.h', r'^const u32 gTrainerPalette_Dr\w+\[\] = INCBIN',
-                 'const u32 gTrainerFrontPic_%s[] = INCBIN_U32("graphics/trainers/front_pics/dr_%s.4bpp.lz");\n'
-                 'const u32 gTrainerPalette_%s[] = INCBIN_U32("graphics/trainers/front_pics/dr_%s.gbapal.lz");\n' % (Cm, lo, Cm, lo))
-    insert_after('src/data/graphics/trainers.h', r'^    TRAINER_SPRITE\(TRAINER_PIC_DR_\w+,',
-                 '    TRAINER_SPRITE(TRAINER_PIC_%s, gTrainerFrontPic_%s, gTrainerPalette_%s),\n' % (K, Cm, Cm))
+    if pic:
+        insert_after('src/data/graphics/trainers.h', r'^const u32 gTrainerPalette_Dr\w+\[\] = INCBIN',
+                     'const u32 gTrainerFrontPic_%s[] = INCBIN_U32("graphics/trainers/front_pics/dr_%s.4bpp.lz");\n'
+                     'const u32 gTrainerPalette_%s[] = INCBIN_U32("graphics/trainers/front_pics/dr_%s.gbapal.lz");\n' % (Cm, lo, Cm, lo))
+        insert_after('src/data/graphics/trainers.h', r'^    TRAINER_SPRITE\(TRAINER_PIC_DR_\w+,',
+                     '    TRAINER_SPRITE(TRAINER_PIC_%s, gTrainerFrontPic_%s, gTrainerPalette_%s),\n' % (K, Cm, Cm))
     insert_after('src/data/object_events/object_event_graphics.h', r'^const u16 gObjectEventPal_Dr\w+\[\] = INCBIN',
                  'const u32 gObjectEventPic_%s[] = INCBIN_U32("graphics/object_events/pics/people/dr_%s.4bpp");\n'
                  'const u16 gObjectEventPal_%s[] = INCBIN_U16("graphics/object_events/pics/people/dr_%s.gbapal");\n' % (Cm, lo, Cm, lo))
@@ -84,7 +90,8 @@ def main(key, camel, note, front, walker):
                  '    [OBJ_EVENT_GFX_%s] = &gObjectEventGraphicsInfo_%s,\n' % (K, Cm))
     insert_after('src/event_object_movement.c', r'^    \{gObjectEventPal_DrAnselm, OBJ_EVENT_PAL_TAG_DR_ANSELM\},',
                  '    {gObjectEventPal_%s, OBJ_EVENT_PAL_TAG_%s},\n' % (Cm, K))
-    print(key, 'registered: OBJ_EVENT_GFX_%s = %d, TRAINER_PIC_%s = %d, palette tag 0x%04X' % (K, n, K, pc, tag))
+    print(key, 'registered: OBJ_EVENT_GFX_%s = %d, %s, palette tag 0x%04X'
+          % (K, n, 'TRAINER_PIC_%s = %d' % (K, pc) if pic else 'no trainer pic', tag))
 
 
 if __name__ == '__main__':
