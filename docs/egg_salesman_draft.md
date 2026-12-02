@@ -41,8 +41,11 @@ the treasure can buy one egg before the Trial. Buying two before Kimaris is out 
   - **The Principle 2 list from the Chapter 1 wild tables:** the starters' lines, the Burglar Egg's three, Wimpod,
     Rufflet and Braviary, Eiscue, Pancham, Spiritomb.
   - **Every spider** (Joltik, Spinarak, Dewpider, Tarountula): no spider anywhere in Chapter 1.
+  - **Crabrawler** (user 2026-12-02; Baradus's Crabominable).
+  - **Galar's fossil chimeras: Dracovish, Arctovish, Arctozolt, Dracozolt** (user 2026-12-02). They are chimeric
+    abominations, not Pokémon born from eggs.
 - **In, on the user's word (2026-12-02):** Ralts (Psychic and Fairy), Larvitar (Rock and Ground), Beldum (Steel and
-  Psychic). With the narrower rule, Crabrawler (Fighting) and the fossils are in too:
+  Psychic). The ancient fossils are in too, since they were born from eggs like any Pokémon:
   - Omanyte, Kabuto and Tirtouga (Water);
   - Lileep (Grass), Anorith (Bug), Amaura (Ice), Archen (Flying), Cranidos (Rock), Shieldon (Steel);
   - Aerodactyl (a rare in Rock and Flying).
@@ -57,7 +60,7 @@ the treasure can buy one egg before the Trial. Buying two before Kimaris is out 
 | Grass | Oddish, Bellsprout, Seedot, Petilil, Fomantis, Bounsweet, Lileep | Tropius, Maractus, Dhelmise |
 | Electric | Shinx, Mareep, Blitzle, Pawmi, Tadbulb, Wattrel | Togedemaru, Pincurchin, Dedenne |
 | Ice | Snorunt, Spheal, Swinub, Cubchoo, Snom, Bergmite, Amaura | Lapras, Cryogonal |
-| Fighting | Machop, Makuhita, Meditite, Timburr, Mienfoo, Riolu, Crabrawler | Hawlucha, Heracross, Sawk, Throh |
+| Fighting | Machop, Makuhita, Meditite, Timburr, Mienfoo, Riolu | Hawlucha, Heracross, Sawk, Throh |
 | Poison | Ekans, Grimer, Croagunk, Mareanie, Shroodle, Zubat | Seviper |
 | Ground | Phanpy, Hippopotas, Drilbur, Mudbray, Silicobra, Toedscool, Larvitar | Stunfisk, Galarian Stunfisk |
 | Flying | Starly, Pidove, Rookidee, Hoothoot, Taillow, Wingull, Archen | Skarmory, Flamigo, Bombirdier, Aerodactyl |
@@ -81,8 +84,8 @@ the treasure can buy one egg before the Trial. Buying two before Kimaris is out 
 
 ## Open
 
-1. Approve the hatch speed, the 17-type menu and the pools. Are any of these too modern: Magnemite, Klink, Grimer, or
-   Mimikyu (whose disguise copies a modern Pikachu craze)?
+1. Approve the hatch speed, the 17-type menu and the pools. (Magnemite, Klink, Grimer and Mimikyu stay: user
+   2026-12-02.)
 2. Approve or rewrite the lines.
 3. **Does his batch change by chapter?** For example, rarer and stronger single-stage Pokémon in later chapters, to fit
    "his current batch". Or is it one fixed stock?
