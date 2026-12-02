@@ -87,6 +87,8 @@ def male(g):
                 out[y][x] = {5: 0xC, 6: 0xC, 7: 0xD, 0xC: 0xD, 0xD: 0xE}.get(v, v)
             elif v == 0xF and y > top + 6 and is_interior(g, x, y):
                 out[y][x] = 7          # black shirt -> dark crimson robe
+            elif v == 7 and 0 < x < 15 and g[y][x - 1] in SKIN and g[y][x + 1] in SKIN:
+                out[y][x] = 0xF        # his eyes: Magma's near-black, kept black (not the hood's dark gold)
             else:
                 out[y][x] = {0xC: 0xD, 0xD: 0xE}.get(v, v)
     accents(out)
