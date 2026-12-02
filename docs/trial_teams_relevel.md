@@ -2,7 +2,7 @@
 
 **Status (2026-12-02):** levels proposed, with the user's answers folded in:
 - Falco's whole team at 47, as bible/10 says.
-- Ting-Lu at 84.
+- Ting-Lu at 84, fought in a second battle straight after phase 1, the party unhealed.
 - Perfect IVs and optimum EV builds after Trial 2; Reid's IVs like Kimaris's.
 - Sinistcha in its Masterpiece form.
 - Falco's Kilowattrel has Competitive.
@@ -168,8 +168,9 @@ overrides.
 | 5 | Krookodile | **83** | Moxie | Choice Scarf | Jolly; 252 Atk / 252 Spe / 4 HP | Earthquake (Lv 36); Knock Off (TM); Stone Edge (TM); Close Combat (TM) |  |
 | Ace | Manticore (shiny Gliscor) | **84** | Adaptability* | Leftovers | Adamant; 252 HP / 252 Atk / 4 Def | Beak Blast (grant); Earthquake (TM); Rest (TM); Sleep Talk (TM) |  |
 
-**Phase 2: Ting-Lu, level 84** (user 2026-12-02; at the cap, like Manticore). **Build PROPOSED 2026-12-02 (Claude's
-draft, for approval):**
+**Phase 2: Ting-Lu, level 84** (user 2026-12-02; at the cap, like Manticore). **Phase 2 is a second battle straight after phase 1, and the player's party carries over unhealed** (user
+2026-12-02): it is the ninth Trial for a reason, a step above the eight before it in difficulty. **Build: Claude's draft,
+kept as it stands for the unhealed carry-over (user 2026-12-02).**
 
 | Pokémon | Level | Ability | Item | Nature; EVs (IVs 31) | Moves (all natural by 84) |
 |---|---|---|---|---|---|
@@ -228,8 +229,4 @@ The party's order is its send-out order. Kimaris's ace goes out last. Two teams 
 
 ## Still open
 
-1. **Approve Ting-Lu's build** above.
-2. **How phase 2 runs.** Is it a second battle with Ting-Lu alone, straight after phase 1? Does the player's party carry
-   over unhealed, or is it healed between the two? This decides how hard Ting-Lu should be. Unhealed, the build above is
-   already a hard finish. Healed, against a full fresh team, it may want more (for example Spikes in place of Payback, or
-   a stat boost on entry like a totem's).
+Nothing. Every Trial 2–9 team is fully specified; each is built when its chapter comes.
