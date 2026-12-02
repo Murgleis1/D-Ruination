@@ -171,6 +171,15 @@
       "var": "VAR_TEMP_1",
       "var_value": "0",
       "script": "DR_MM_TortureTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 54,
+      "y": 2,
+      "elevation": 5,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "DR_MM_ExitGate"
     }
   ],
   "bg_events": [
@@ -180,7 +189,7 @@
       "y": 2,
       "elevation": 5,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "MirrohInterior_1F_EventScript_Rubble"
+      "script": "DR_MM_Rubble"
     }
   ]
 }

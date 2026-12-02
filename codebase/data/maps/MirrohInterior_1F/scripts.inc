@@ -507,6 +507,76 @@ DR_MM_Captive::
 	end
 
 
+DR_MM_Rubble::
+# 392 "data/maps/MirrohInterior_1F/scripts.pory"
+	lockall
+# 393 "data/maps/MirrohInterior_1F/scripts.pory"
+	goto_if_set FLAG_DR_MM_SHARD_FOUND, DR_MM_Rubble_2
+# 398 "data/maps/MirrohInterior_1F/scripts.pory"
+	msgbox DR_MM_Rubble_Text_1
+# 399 "data/maps/MirrohInterior_1F/scripts.pory"
+	closemessage
+# 400 "data/maps/MirrohInterior_1F/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 401 "data/maps/MirrohInterior_1F/scripts.pory"
+	speakername DR_MM_Rubble_Text_2
+# 402 "data/maps/MirrohInterior_1F/scripts.pory"
+	msgbox DR_MM_Rubble_Text_3
+# 403 "data/maps/MirrohInterior_1F/scripts.pory"
+	closemessage
+# 404 "data/maps/MirrohInterior_1F/scripts.pory"
+	hideportrait
+# 405 "data/maps/MirrohInterior_1F/scripts.pory"
+	speakername NULL
+# 406 "data/maps/MirrohInterior_1F/scripts.pory"
+	giveitem ITEM_DREAMSTONE_SHARD
+# 407 "data/maps/MirrohInterior_1F/scripts.pory"
+	setflag FLAG_DR_MM_SHARD_FOUND
+# 408 "data/maps/MirrohInterior_1F/scripts.pory"
+	releaseall
+	end
+
+DR_MM_Rubble_2:
+# 394 "data/maps/MirrohInterior_1F/scripts.pory"
+	msgbox DR_MM_Rubble_Text_0, MSGBOX_AUTOCLOSE
+# 395 "data/maps/MirrohInterior_1F/scripts.pory"
+	releaseall
+	end
+
+
+DR_MM_ExitGate::
+# 414 "data/maps/MirrohInterior_1F/scripts.pory"
+	goto_if_set FLAG_DR_MM_SHARD_FOUND, DR_MM_ExitGate_2
+# 417 "data/maps/MirrohInterior_1F/scripts.pory"
+	lockall
+# 418 "data/maps/MirrohInterior_1F/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, DR_MM_ExitGate_Movement_0
+# 419 "data/maps/MirrohInterior_1F/scripts.pory"
+	waitmovement 0
+# 420 "data/maps/MirrohInterior_1F/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 421 "data/maps/MirrohInterior_1F/scripts.pory"
+	speakername DR_MM_Rubble_Text_2
+# 422 "data/maps/MirrohInterior_1F/scripts.pory"
+	msgbox DR_MM_ExitGate_Text_0
+# 423 "data/maps/MirrohInterior_1F/scripts.pory"
+	closemessage
+# 424 "data/maps/MirrohInterior_1F/scripts.pory"
+	hideportrait
+# 425 "data/maps/MirrohInterior_1F/scripts.pory"
+	speakername NULL
+# 426 "data/maps/MirrohInterior_1F/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, MirrohInterior_1F_SomberGrunts_Trigger_Movement_8
+# 427 "data/maps/MirrohInterior_1F/scripts.pory"
+	waitmovement 0
+# 428 "data/maps/MirrohInterior_1F/scripts.pory"
+	releaseall
+	end
+
+DR_MM_ExitGate_2:
+	end
+
+
 # 57 "data/maps/MirrohInterior_1F/scripts.pory"
 MirrohInterior_1F_Trainer_D_Movement_0:
 # 57 "data/maps/MirrohInterior_1F/scripts.pory"
@@ -681,6 +751,12 @@ DR_MM_TortureTrigger_Movement_4:
 	walk_fast_up
 # 349 "data/maps/MirrohInterior_1F/scripts.pory"
 	walk_fast_up
+	step_end
+
+# 418 "data/maps/MirrohInterior_1F/scripts.pory"
+DR_MM_ExitGate_Movement_0:
+# 418 "data/maps/MirrohInterior_1F/scripts.pory"
+	face_up
 	step_end
 
 MirrohInterior_1F_Trainer_A_Text_0:
@@ -974,3 +1050,30 @@ DR_MM_TortureTrigger_Text_10:
 	.string "Go... I'll find my own way down. I'm no\n"
 	.string "friend of yours, but I hate the Sword.\l"
 	.string "Do what you must.$"
+
+DR_MM_Rubble_Text_0:
+# 394 "data/maps/MirrohInterior_1F/scripts.pory"
+	.string "A small pile of rubble.$"
+
+DR_MM_Rubble_Text_1:
+# 398 "data/maps/MirrohInterior_1F/scripts.pory"
+	.string "A small pile of rubble.\p"
+	.string "Something glints faintly between the\n"
+	.string "stones.$"
+
+DR_MM_Rubble_Text_2:
+# 401 "data/maps/MirrohInterior_1F/scripts.pory"
+	.string "Nomad$"
+
+DR_MM_Rubble_Text_3:
+# 402 "data/maps/MirrohInterior_1F/scripts.pory"
+	.string "This pink light...I feel a strange\n"
+	.string "warmth. Could it be...? Let me just get\l"
+	.string "my hand on it...there!$"
+
+DR_MM_ExitGate_Text_0:
+# 422 "data/maps/MirrohInterior_1F/scripts.pory"
+	.string "Wait.... I think I just saw something\n"
+	.string "glinting in the rubble at the far end of\l"
+	.string "this passage. I should go investigate\l"
+	.string "before climbing any higher up Mt. Mirroh.$"

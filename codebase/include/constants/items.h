@@ -1030,7 +1030,9 @@
 
 #define ITEM_BLOOD_STOCKING 858   // Dreamstone Ruination: Deliklaws's own hold item (its Blood form; 25% lifesteal on contact)
 
-#define ITEMS_COUNT 859
+#define ITEM_DREAMSTONE_SHARD 859   // Dreamstone Ruination: Mt. Mirroh 1F, the rubble of the old Peak exit (key item; user 2026-12-02)
+
+#define ITEMS_COUNT 860
 #define ITEM_FIELD_ARROW ITEMS_COUNT
 
 

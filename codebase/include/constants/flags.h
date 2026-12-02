@@ -1814,6 +1814,7 @@
 #define FLAG_DR_MM_SHARD_FOUND                      (DR_FLAGS_START + 0x2F)   // 1F: the Dreamstone Shard taken from the rubble
 #define FLAG_DR_MM_SUMMIT_DONE                      (DR_FLAGS_START + 0x30)   // the Peak: the summit scene played (Chapter 1's climax)
 #define FLAG_DR_MM_HIDE_SUMMIT_LATE                 (DR_FLAGS_START + 0x31)   // the Peak: Baradus, his Crabominable, Kimaris, Marshadow (on-transition)
+#define FLAG_DR_MM_HIDE_SLIP_PAIR                   (DR_FLAGS_START + 0x32)   // the slip: Kimaris and Eden by the south altar (on-transition: shown after the summit)
 #define DR_FLAGS_END                                (DR_FLAGS_START + 0x1FF)
 
 #define FLAGS_COUNT (DR_FLAGS_END + 1)

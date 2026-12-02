@@ -386,4 +386,46 @@ script DR_MM_Captive {
     release
     end
 }
+
+// The rubble at the old Peak exit: the Dreamstone Shard (user 2026-12-02: Osrid's words, the item's description)
+script DR_MM_Rubble {
+    lockall
+    if (flag(FLAG_DR_MM_SHARD_FOUND)) {
+        msgbox(format("A small pile of rubble."), MSGBOX_AUTOCLOSE)
+        releaseall
+        end
+    }
+    msgbox(format("A small pile of rubble.\pSomething glints faintly between the stones."))
+    closemessage
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("This pink light...I feel a strange warmth. Could it be...? Let me just get my hand on it...there!"))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    giveitem(ITEM_DREAMSTONE_SHARD)
+    setflag(FLAG_DR_MM_SHARD_FOUND)
+    releaseall
+    end
+}
+
+// The Peak exit without the Shard: Osrid turns back (user 2026-12-02)
+script DR_MM_ExitGate {
+    if (flag(FLAG_DR_MM_SHARD_FOUND)) {
+        end
+    }
+    lockall
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
+    waitmovement(0)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("Wait.... I think I just saw something glinting in the rubble at the far end of this passage. I should go investigate before climbing any higher up Mt. Mirroh."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down))
+    waitmovement(0)
+    releaseall
+    end
+}
 // DR_MT_MIRROH_PEOPLE end

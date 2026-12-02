@@ -1,1 +1,24 @@
-mapscripts AncientCormoriaSlip_MapScripts {}
+mapscripts AncientCormoriaSlip_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION: DR_MM_Slip_OnTransition
+}
+
+// DR_MT_MIRROH_PEOPLE begin (tools/art/mt_mirroh/people/build_people.py; do not edit here)
+raw `
+    .set LOCALID_MM_SLIP_EDEN, 1
+    .set LOCALID_MM_SLIP_KIMARIS, 2
+`
+
+script DR_MM_Slip_OnTransition {
+    if (flag(FLAG_DR_MM_SUMMIT_DONE)) {
+        clearflag(FLAG_DR_MM_HIDE_SLIP_PAIR)
+    } else {
+        setflag(FLAG_DR_MM_HIDE_SLIP_PAIR)
+    }
+    end
+}
+
+// Kimaris and Eden by the south altar: what they say here is the slip's own story, to be written with the user
+script DR_MM_SlipPerson {
+    end
+}
+// DR_MT_MIRROH_PEOPLE end

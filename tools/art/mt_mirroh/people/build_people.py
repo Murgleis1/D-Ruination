@@ -69,6 +69,9 @@ ONE_OBJS = [
 ]
 # the only way into the east end of the top band (the torture, the Peak exit) crosses x 42, rows 2-5
 ONE_TRIGS = [trig(42, y, 'DR_MM_TortureTrigger') for y in (2, 3, 4, 5)]
+# the Peak exit (54,1) is reached only from (54,2): without the Shard, Osrid turns back (user 2026-12-02)
+ONE_TRIGS.append(trig(54, 2, 'DR_MM_ExitGate'))
+ONE_BG = {(4, 2): 'DR_MM_Rubble'}      # the rubble at the old Peak exit: the Shard
 
 
 def trainer(name, const, intro, lose, after):
@@ -179,6 +182,48 @@ script DR_MM_Captive {
     release
     end
 }
+
+// The rubble at the old Peak exit: the Dreamstone Shard (user 2026-12-02: Osrid's words, the item's description)
+script DR_MM_Rubble {
+    lockall
+    if (flag(FLAG_DR_MM_SHARD_FOUND)) {
+        msgbox(format("A small pile of rubble."), MSGBOX_AUTOCLOSE)
+        releaseall
+        end
+    }
+    msgbox(format("A small pile of rubble.\\pSomething glints faintly between the stones."))
+    closemessage
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(%(SH)s)
+    closemessage
+    hideportrait
+    speakername(NULL)
+    giveitem(ITEM_DREAMSTONE_SHARD)
+    setflag(FLAG_DR_MM_SHARD_FOUND)
+    releaseall
+    end
+}
+
+// The Peak exit without the Shard: Osrid turns back (user 2026-12-02)
+script DR_MM_ExitGate {
+    if (flag(FLAG_DR_MM_SHARD_FOUND)) {
+        end
+    }
+    lockall
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
+    waitmovement(0)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(%(GATE)s)
+    closemessage
+    hideportrait
+    speakername(NULL)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down))
+    waitmovement(0)
+    releaseall
+    end
+}
 ''' % {'T1': F("Talk, heretic. Where is Goma sending her best men?"),
        'T2': F("...Silversun... the palace... the Queen-Regent..."),
        'T3': F("Hurry it up, Lonnie, we've company. It's that masked freak the lookout was raving on about."),
@@ -188,16 +233,27 @@ script DR_MM_Captive {
        'B1': F("By the Fire, I thought I was going to die there. They took the girl I came up with... the new "
                "recruit, Eden. / The Cardinal dragged her up to the summit by her hair as an offering, he said. I "
                "don't know what for... he can't do anything without the shard, so why..."),
-       'B2': F(B2)},
+       'B2': F(B2),
+       'SH': F("This pink light...I feel a strange warmth. Could it be...? Let me just get my hand on it...there!"),
+       'GATE': F("Wait.... I think I just saw something glinting in the rubble at the far end of this passage. I should "
+                 "go investigate before climbing any higher up Mt. Mirroh.")},
 ])
 
 MAPS = {
     'MtMirrohExterior': (EXT_OBJS, [], EXT_PORY, None),
     'MirrohInterior_1F': (ONE_OBJS, ONE_TRIGS, ONE_PORY, 'DR_MM_1F_OnTransition'),
 }
+BGS = {'MirrohInterior_1F': ONE_BG}
+
+
+def _later_maps():
+    import peak_scene as PS
+    MAPS['MirrohPeak'] = (PS.PEAK_OBJS, PS.PEAK_TRIGS, PS.PEAK_PORY, 'DR_MM_Peak_OnTransition')
+    MAPS['AncientCormoriaSlip'] = (PS.SLIP_OBJS, [], PS.SLIP_PORY, 'DR_MM_Slip_OnTransition')
 
 
 def install():
+    _later_maps()
     lays = {l['id']: l for l in json.load(open('%s/data/layouts/layouts.json' % C))['layouts'] if 'id' in l}
     for name, (objs, trigs, pory, on_transition) in MAPS.items():
         p = '%s/data/maps/%s/map.json' % (C, name)
@@ -224,6 +280,9 @@ def install():
             e = elev(t['x'], t['y'])
             t['elevation'] = e if 0 < e < 15 else 3
             m['coord_events'].append(t)
+        for b in m.get('bg_events', []):
+            if (b['x'], b['y']) in BGS.get(name, {}):
+                b['script'] = BGS[name][(b['x'], b['y'])]
         json.dump(m, open(p, 'w'), indent=2)
         open(p, 'a').write('\n')
         p = '%s/data/maps/%s/scripts.pory' % (C, name)

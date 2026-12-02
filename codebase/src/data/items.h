@@ -14677,4 +14677,20 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_BloodStocking,
         .iconPalette = gItemIconPalette_BloodStocking,
     },
+
+    [ITEM_DREAMSTONE_SHARD] =    // Dreamstone Ruination: Mt. Mirroh 1F, in the rubble (user 2026-12-02: its words)
+    {
+        .name = _("Dreamstone Shard"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "A shard of smooth,\n"
+            "pink stone that\n"
+            "glows brilliantly."),
+        .importance = 1,
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .iconPic = gItemIcon_DreamstoneShard,
+        .iconPalette = gItemIconPalette_DreamstoneShard,
+    },
 };

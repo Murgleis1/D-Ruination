@@ -1909,6 +1909,8 @@ const u32 gItemIcon_SparklingOpal[] = INCBIN_U32("graphics/items/icons/sparkling
 const u32 gItemIconPalette_SparklingOpal[] = INCBIN_U32("graphics/items/icon_palettes/sparkling_opal.gbapal.lz");
 const u32 gItemIcon_BloodStocking[] = INCBIN_U32("graphics/items/icons/blood_stocking.4bpp.lz");
 const u32 gItemIconPalette_BloodStocking[] = INCBIN_U32("graphics/items/icon_palettes/blood_stocking.gbapal.lz");
+const u32 gItemIcon_DreamstoneShard[] = INCBIN_U32("graphics/items/icons/dreamstone_shard.4bpp.lz");
+const u32 gItemIconPalette_DreamstoneShard[] = INCBIN_U32("graphics/items/icon_palettes/dreamstone_shard.gbapal.lz");
 
 const u32 gItemIcon_Scanner[] = INCBIN_U32("graphics/items/icons/scanner.4bpp.lz");
 const u32 gItemIconPalette_Scanner[] = INCBIN_U32("graphics/items/icon_palettes/scanner.gbapal.lz");
