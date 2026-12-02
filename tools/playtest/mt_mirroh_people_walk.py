@@ -66,6 +66,8 @@ def fight(label, expect, foes=(1,)):
             b = G_BMONS + BMON_SIZE * i
             poke(b + BMON_HP, ram(b + BMON_MAXHP, 2))
             poke(b + 2, struct.pack('<HHHHH', 999, 999, 999, 999, 999))
+            poke(b + 37, bytes([20, 20, 20, 20]))         # PP kept up: a long walk of battles
+            poke(b + 12, struct.pack('<H', 399))   # MOVE_DARK_PULSE: a first move that hits (it was Bulk Up)
         tail.append(('%s battle end %d' % (label, k), g.frame().copy())); del tail[:-6]
         g.run(4, 'A'); g.run(30)
     shots.extend(tail[:-1])
@@ -167,8 +169,31 @@ check('both torturers beaten', tflag('TRAINER_DR_MIRROH_TORTURER_LONNIE') and tf
 check('B1 and B2 read (%d pages)' % n, n >= 3)
 shot('the captive standing')
 go_wild('MirrohInterior_1F', (46, 4)); g.run(3, 'UP'); g.run(12); talk('the captive again')
-go_wild('MirrohInterior_1F', (54, 2)); press('UP', 30); press('UP', 260)
+
+# ---- 4. the Peak exit without the Shard; the rubble; the Peak ----
+go_wild('MirrohInterior_1F', (54, 3)); g.walk('UP', 1); g.run(5)
+n = pages('the exit gate', 6); g.run(60)
+check('without the Shard, Osrid turns back (%d pages)' % n, n >= 1 and where(g)[0] == (54, 3), where(g))
+n = 0
+for attempt in range(4):                           # a wild battle may start on the last step: run, try again
+    ok = go_wild('MirrohInterior_1F', (4, 3)); g.run(60)
+    if cb2() != CB2_OVERWORLD: battle('MirrohInterior_1F', 'land'); continue
+    g.run(3, 'UP'); g.run(12); g.run(2, 'A')
+    n = pages('the rubble', 10); g.run(60)
+    if flag('FLAG_DR_MM_SHARD_FOUND'): break
+check('below the rubble at (4,3)', ok, where(g))
+check('the Shard taken (%d pages)' % n, flag('FLAG_DR_MM_SHARD_FOUND'))
+shot('the Shard found')
+go_wild('MirrohInterior_1F', (54, 3)); g.walk('UP', 1); g.run(30)
+if cb2() != CB2_OVERWORLD: battle('MirrohInterior_1F', 'land'); go_wild('MirrohInterior_1F', (54, 2))
+check('with the Shard, no turning back', where(g)[0] == (54, 2), where(g))
+for _ in range(6):                                 # a wild battle on the way is run from (1F still has wild tables)
+    if on('MirrohPeak'): break
+    if cb2() != CB2_OVERWORLD: battle('MirrohInterior_1F', 'land'); continue
+    if where(g)[0] not in ((54, 2), (54, 1)): go_wild('MirrohInterior_1F', (54, 2))
+    g.run(20); press('UP', 260)
 check('up onto the Peak', on('MirrohPeak'), where(g))
+exec(open(os.path.join(P, 'mt_mirroh_summit_walk.py')).read())
 
 sheet(OUT, cols=5)
 print('ALL OK' if ok_all else 'SOME PROBLEMS')
