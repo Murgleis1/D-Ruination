@@ -359,7 +359,7 @@
 #define TRAINER_DR_MIRROH_ACOLYTE_GUNILDA   255 // 1F, past the rest stop (A1)
 #define TRAINER_DR_MIRROH_ACOLYTE_CORVIN    256 // 1F, the upper level by the great crystal (A2)
 #define TRAINER_DR_MIRROH_SCHOLAR_WYSTAN    257 // 1F, the crystal maze (S)
-#define TRAINER_DR_MIRROH_ADVENTURER_OSBERT 258 // 1F, by the frozen river (V)
+#define TRAINER_DR_MIRROH_ADVENTURER_DUNCAN 258 // 1F, by the frozen river (V)
 #define TRAINER_DR_MIRROH_TORTURER_LONNIE   259 // 1F, 8a: the torture double with Isolde
 #define TRAINER_DR_MIRROH_TORTURER_ISOLDE   260 // 1F, 8a: Lonnie's partner
 #define TRAINER_DR_MIRROH_ACOLYTE_GARRICK   261 // the Peak, the switchbacks (P1)

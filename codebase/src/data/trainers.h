@@ -25169,10 +25169,10 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11909
-    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_ADVENTURER_OSBERT] =
+    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_ADVENTURER_DUNCAN] =
     {
 #line 11910
-        .trainerName = _("Osbert"),
+        .trainerName = _("Duncan"),
 #line 11911
         .trainerClass = TRAINER_CLASS_ADVENTURER,
 #line 11912

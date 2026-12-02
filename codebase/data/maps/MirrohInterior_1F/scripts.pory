@@ -277,7 +277,7 @@ script MirrohInterior_1F_EventScript_Rubble {
 raw `
     .set LOCALID_MM_GUNILDA, 1
     .set LOCALID_MM_WYSTAN, 2
-    .set LOCALID_MM_OSBERT, 3
+    .set LOCALID_MM_DUNCAN, 3
     .set LOCALID_MM_CORVIN, 4
     .set LOCALID_MM_LONNIE, 5
     .set LOCALID_MM_CAPTIVE_KNEEL, 6
@@ -303,8 +303,8 @@ script DR_MM_Wystan {
     end
 }
 
-script DR_MM_Osbert {
-    trainerbattle_single(TRAINER_DR_MIRROH_ADVENTURER_OSBERT, format("I came up to see the ice falls and found the whole mountain crawling with insane cultists. I'm in a foul mood, friend."), format("Fair enough. At least you aren't one of them."))
+script DR_MM_Duncan {
+    trainerbattle_single(TRAINER_DR_MIRROH_ADVENTURER_DUNCAN, format("I came up to see the ice falls and found the whole mountain crawling with insane cultists. I'm in a foul mood, friend."), format("Fair enough. At least you aren't one of them."))
     msgbox(format("I'm heading down at first light. Whatever those devils are after, I want no part of it."), MSGBOX_AUTOCLOSE)
     end
 }

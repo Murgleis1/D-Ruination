@@ -2,7 +2,7 @@
 exit in (chapel_vigil_walk.py's way), with the Wraith Badge set so Route 13's trail is open:
   1. The exterior: the lookout Hesketh before the cave mouth (13,11), sight 3: the battle (Snorunt 21, Alolan Vulpix
      21); his line; he flees into the cave and is gone (FLAG_DR_MM_LOOKOUT_FLED).
-  2. 1F: each trainer met by stepping into their sight: Gunilda, Wystan, Osbert, Corvin; teams checked.
+  2. 1F: each trainer met by stepping into their sight: Gunilda, Wystan, Duncan, Corvin; teams checked.
   3. 8a: across x 42 in the top band: the torture lines; the double (Lonnie: Swinub 23, Vanillite 24; Isolde: Snom 23,
      Alolan Sandshrew 24); they run up to the Peak and are gone; the captive gets up (the kneeling object gone, the
      standing one at (46,3)); B1, B2; spoken to again, B2. Then up the exit onto the Peak.
@@ -135,14 +135,14 @@ go_wild('MtMirrohExterior', (13, 11)); press('UP', 260)
 check('into 1F', on('MirrohInterior_1F'), where(g))
 
 # ---- 2. 1F's trainers ----
-T = {'Gunilda': ('A1', 44, 40, 'R', 2), 'Wystan': ('S', 49, 31, 'L', 3), 'Osbert': ('V', 16, 25, 'D', 2),
+T = {'Gunilda': ('A1', 44, 40, 'R', 2), 'Wystan': ('S', 49, 31, 'L', 3), 'Duncan': ('V', 16, 25, 'D', 2),
      'Corvin': ('A2', 29, 14, 'D', 1)}
 EXP = {'Gunilda': [('SPHEAL', 22), ('BERGMITE', 23)], 'Wystan': [('NOSEPASS', 22), ('CRYOGONAL', 23)],
-       'Osbert': [('ROLYCOLY', 22), ('GEODUDE_ALOLA', 23)], 'Corvin': [('CUBCHOO', 22), ('SNOVER', 23)]}
+       'Duncan': [('ROLYCOLY', 22), ('GEODUDE_ALOLA', 23)], 'Corvin': [('CUBCHOO', 22), ('SNOVER', 23)]}
 CONST = {'Gunilda': 'TRAINER_DR_MIRROH_ACOLYTE_GUNILDA', 'Wystan': 'TRAINER_DR_MIRROH_SCHOLAR_WYSTAN',
-         'Osbert': 'TRAINER_DR_MIRROH_ADVENTURER_OSBERT', 'Corvin': 'TRAINER_DR_MIRROH_ACOLYTE_CORVIN'}
+         'Duncan': 'TRAINER_DR_MIRROH_ADVENTURER_DUNCAN', 'Corvin': 'TRAINER_DR_MIRROH_ACOLYTE_CORVIN'}
 left = dict(T)
-for name in ('Gunilda', 'Wystan', 'Osbert', 'Corvin'):
+for name in ('Gunilda', 'Wystan', 'Duncan', 'Corvin'):
     t = left.pop(name)
     meet('MirrohInterior_1F', name, t, list(left.values()), EXP[name])
     check(name + ' beaten', tflag(CONST[name]))

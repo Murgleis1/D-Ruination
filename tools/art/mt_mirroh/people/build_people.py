@@ -2,7 +2,7 @@
 rebuild of the maps). Placements: placements.py. Lines and teams: docs/mt_mirroh_trainers_draft.md v3 (the user's).
 
 Exterior: the lookout (Hesketh) in front of the cave mouth; beaten, he flees inside.
-1F: Gunilda, Wystan, Osbert, Corvin; 8a, the torture by the old Peak exit: Lonnie and Isolde over the kneeling
+1F: Gunilda, Wystan, Duncan, Corvin; 8a, the torture by the old Peak exit: Lonnie and Isolde over the kneeling
 Beads cultist, a double battle, they run up to the Peak, and the captive gets up (the kneeling object swapped for
 the standing one, user 2026-12-01) and speaks B1, B2.
 Nameplates (bible 20's rule): none on the acolytes' and trainers' own lines; role labels in the multi-speaker scene.
@@ -60,7 +60,7 @@ script DR_MM_Lookout_Flee {
 ONE_OBJS = [
     obj('GUNILDA', 'DR_ACOLYTE', 44, 40, 'R', 'DR_MM_Gunilda', sight=2),
     obj('WYSTAN', 'DR_SCHOLAR', 49, 31, 'L', 'DR_MM_Wystan', sight=3),
-    obj('OSBERT', 'DR_ADVENTURER', 16, 25, 'D', 'DR_MM_Osbert', sight=2),
+    obj('DUNCAN', 'DR_ADVENTURER', 16, 25, 'D', 'DR_MM_Duncan', sight=2),
     obj('CORVIN', 'DR_ACOLYTE_M', 29, 14, 'D', 'DR_MM_Corvin', sight=1),
     obj('LONNIE', 'DR_ACOLYTE_M', 45, 3, 'R', 'DR_MM_Torturer', 'FLAG_DR_MM_TORTURE_DONE'),
     obj('CAPTIVE_KNEEL', 'DR_BEADS_M_KNEEL', 46, 3, 'D', 'DR_MM_CaptiveKneel', 'FLAG_DR_MM_TORTURE_DONE'),
@@ -100,7 +100,7 @@ ONE_PORY = ''.join([
             "priceless!", "Oh, you made me drop my notes!",
             "Those hooded invaders keep smashing the formations, hunting for something that sounds like a mineral. "
             "Barbaric beyond belief."),
-    trainer('Osbert', 'TRAINER_DR_MIRROH_ADVENTURER_OSBERT',
+    trainer('Duncan', 'TRAINER_DR_MIRROH_ADVENTURER_DUNCAN',
             "I came up to see the ice falls and found the whole mountain crawling with insane cultists. I'm in a foul "
             "mood, friend.", "Fair enough. At least you aren't one of them.",
             "I'm heading down at first light. Whatever those devils are after, I want no part of it."),

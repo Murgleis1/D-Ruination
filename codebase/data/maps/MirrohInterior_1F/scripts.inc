@@ -330,7 +330,7 @@ MirrohInterior_1F_EventScript_Rubble::
 # 279 "data/maps/MirrohInterior_1F/scripts.pory"
     .set LOCALID_MM_WYSTAN, 2
 # 280 "data/maps/MirrohInterior_1F/scripts.pory"
-    .set LOCALID_MM_OSBERT, 3
+    .set LOCALID_MM_DUNCAN, 3
 # 281 "data/maps/MirrohInterior_1F/scripts.pory"
     .set LOCALID_MM_CORVIN, 4
 # 282 "data/maps/MirrohInterior_1F/scripts.pory"
@@ -366,11 +366,11 @@ DR_MM_Wystan::
 	end
 
 
-DR_MM_Osbert::
+DR_MM_Duncan::
 # 307 "data/maps/MirrohInterior_1F/scripts.pory"
-	trainerbattle_single TRAINER_DR_MIRROH_ADVENTURER_OSBERT, DR_MM_Osbert_Text_0, DR_MM_Osbert_Text_1
+	trainerbattle_single TRAINER_DR_MIRROH_ADVENTURER_DUNCAN, DR_MM_Duncan_Text_0, DR_MM_Duncan_Text_1
 # 308 "data/maps/MirrohInterior_1F/scripts.pory"
-	msgbox DR_MM_Osbert_Text_2, MSGBOX_AUTOCLOSE
+	msgbox DR_MM_Duncan_Text_2, MSGBOX_AUTOCLOSE
 	end
 
 
@@ -975,18 +975,18 @@ DR_MM_Wystan_Text_2:
 	.string "that sounds like a mineral. Barbaric\l"
 	.string "beyond belief.$"
 
-DR_MM_Osbert_Text_0:
+DR_MM_Duncan_Text_0:
 # 307 "data/maps/MirrohInterior_1F/scripts.pory"
 	.string "I came up to see the ice falls and found\n"
 	.string "the whole mountain crawling with insane\l"
 	.string "cultists. I'm in a foul mood, friend.$"
 
-DR_MM_Osbert_Text_1:
+DR_MM_Duncan_Text_1:
 # 307 "data/maps/MirrohInterior_1F/scripts.pory"
 	.string "Fair enough. At least you aren't one of\n"
 	.string "them.$"
 
-DR_MM_Osbert_Text_2:
+DR_MM_Duncan_Text_2:
 # 308 "data/maps/MirrohInterior_1F/scripts.pory"
 	.string "I'm heading down at first light.\n"
 	.string "Whatever those devils are after, I want\l"
