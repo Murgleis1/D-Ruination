@@ -510,6 +510,7 @@ static bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, u8 ar
     if (gMapHeader.mapLayoutId != LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_WILD_MONS && flags & WILD_CHECK_KEEN_EYE && !IsAbilityAllowingEncounter(level))
         return FALSE;
 
+    DrRouteNotes_RecordWildSlot(area, wildMonIndex); // DR: the PokéLog's route notes reveal a 1% slot once met wild
     CreateWildMon(wildMonInfo->wildPokemon[wildMonIndex].species, level);
     return TRUE;
 }
@@ -1158,4 +1159,44 @@ u8 ChooseHiddenMonIndex(void)
 bool32 MapHasNoEncounterData(void)
 {
     return (GetCurrentMapWildMonHeaderId() == HEADER_NONE);
+}
+
+STATIC_ASSERT(WILD_AREA_LAND == DR_WILD_LAND && WILD_AREA_WATER == DR_WILD_WATER && WILD_AREA_FISHING == DR_WILD_FISHING, DrWildAreas);
+
+// DR: each slot's chance in percent, for the PokéLog's route notes (src/dr_route_notes.c).
+// rod: for fishing, which rod the slot belongs to (0 old, 1 good, 2 super); otherwise 0.
+u32 DrWildSlotChance(u32 area, u32 slot, u8 *rod)
+{
+    static const u8 sLandEnds[LAND_WILD_COUNT] = {
+        ENCOUNTER_CHANCE_LAND_MONS_SLOT_0, ENCOUNTER_CHANCE_LAND_MONS_SLOT_1, ENCOUNTER_CHANCE_LAND_MONS_SLOT_2,
+        ENCOUNTER_CHANCE_LAND_MONS_SLOT_3, ENCOUNTER_CHANCE_LAND_MONS_SLOT_4, ENCOUNTER_CHANCE_LAND_MONS_SLOT_5,
+        ENCOUNTER_CHANCE_LAND_MONS_SLOT_6, ENCOUNTER_CHANCE_LAND_MONS_SLOT_7, ENCOUNTER_CHANCE_LAND_MONS_SLOT_8,
+        ENCOUNTER_CHANCE_LAND_MONS_SLOT_9, ENCOUNTER_CHANCE_LAND_MONS_SLOT_10, ENCOUNTER_CHANCE_LAND_MONS_SLOT_11,
+    };
+    static const u8 sWaterEnds[WATER_WILD_COUNT] = {
+        ENCOUNTER_CHANCE_WATER_MONS_SLOT_0, ENCOUNTER_CHANCE_WATER_MONS_SLOT_1, ENCOUNTER_CHANCE_WATER_MONS_SLOT_2,
+        ENCOUNTER_CHANCE_WATER_MONS_SLOT_3, ENCOUNTER_CHANCE_WATER_MONS_SLOT_4,
+    };
+    static const u8 sFishEnds[FISH_WILD_COUNT] = {
+        ENCOUNTER_CHANCE_FISHING_MONS_OLD_ROD_SLOT_0, ENCOUNTER_CHANCE_FISHING_MONS_OLD_ROD_SLOT_1,
+        ENCOUNTER_CHANCE_FISHING_MONS_GOOD_ROD_SLOT_2, ENCOUNTER_CHANCE_FISHING_MONS_GOOD_ROD_SLOT_3,
+        ENCOUNTER_CHANCE_FISHING_MONS_GOOD_ROD_SLOT_4, ENCOUNTER_CHANCE_FISHING_MONS_SUPER_ROD_SLOT_5,
+        ENCOUNTER_CHANCE_FISHING_MONS_SUPER_ROD_SLOT_6, ENCOUNTER_CHANCE_FISHING_MONS_SUPER_ROD_SLOT_7,
+        ENCOUNTER_CHANCE_FISHING_MONS_SUPER_ROD_SLOT_8, ENCOUNTER_CHANCE_FISHING_MONS_SUPER_ROD_SLOT_9,
+    };
+    static const u8 sFishRod[FISH_WILD_COUNT] = {0, 0, 1, 1, 1, 2, 2, 2, 2, 2};
+    *rod = 0;
+    switch (area)
+    {
+    case WILD_AREA_LAND:
+        return slot < LAND_WILD_COUNT ? sLandEnds[slot] - (slot ? sLandEnds[slot - 1] : 0) : 0;
+    case WILD_AREA_WATER:
+        return slot < WATER_WILD_COUNT ? sWaterEnds[slot] - (slot ? sWaterEnds[slot - 1] : 0) : 0;
+    case WILD_AREA_FISHING:
+        if (slot >= FISH_WILD_COUNT)
+            return 0;
+        *rod = sFishRod[slot];
+        return sFishEnds[slot] - ((slot && sFishRod[slot - 1] == sFishRod[slot]) ? sFishEnds[slot - 1] : 0);
+    }
+    return 0;
 }

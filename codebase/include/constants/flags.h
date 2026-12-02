@@ -1816,6 +1816,10 @@
 #define FLAG_DR_MM_HIDE_SUMMIT_LATE                 (DR_FLAGS_START + 0x31)   // the Peak: Baradus, his Crabominable, Kimaris, Marshadow (on-transition)
 #define FLAG_DR_MM_HIDE_SLIP_PAIR                   (DR_FLAGS_START + 0x32)   // the slip: Kimaris and Eden by the south altar (on-transition: shown after the summit)
 #define FLAG_DR_ITEM_R13_NUGGET                     (DR_FLAGS_START + 0x33)   // Route 13's hidden glade: a Nugget (2026-12-02, toward an egg before Kimaris)
+// DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
+// (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
+#define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)
+#define DR_ROUTE_NOTES_MAX_MAPS                     128
 #define DR_FLAGS_END                                (DR_FLAGS_START + 0x1FF)
 
 #define FLAGS_COUNT (DR_FLAGS_END + 1)

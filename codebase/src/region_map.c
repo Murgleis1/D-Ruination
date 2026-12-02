@@ -1425,6 +1425,18 @@ u16 CorrectSpecialMapSecId(u16 mapSecId)
     return CorrectSpecialMapSecId_Internal(mapSecId);
 }
 
+// DR: put the (unzoomed) cursor back where it was, for the PokéLog's route notes (src/dr_route_notes.c). Call after
+// InitRegionMap and before CreateRegionMapCursor, which places the sprite from cursorPosX/Y.
+void DrRegionMapSetCursor(u16 x, u16 y)
+{
+    sRegionMap->cursorPosX = x;
+    sRegionMap->cursorPosY = y;
+    sRegionMap->mapSecId = GetMapSecIdAt(x, y);
+    sRegionMap->mapSecType = GetMapsecType(sRegionMap->mapSecId);
+    GetMapName(sRegionMap->mapSecName, sRegionMap->mapSecId, MAP_NAME_LENGTH);
+    GetPositionOfCursorWithinMapSec();
+}
+
 static void GetPositionOfCursorWithinMapSec(void)
 {
     u16 x;

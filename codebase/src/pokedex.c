@@ -1599,11 +1599,14 @@ static void ResetPokedexView(struct PokedexView *pokedexView)
         pokedexView->unkArr3[i] = 0;
 }
 
+void CB2_DrOpenPokeLog(void);
+
 void CB2_OpenPokedex(void)
 {
     if (POKEDEX_PLUS_HGSS)
     {
-        CB2_OpenPokedexPlusHGSS();
+        // DR: the PokéLog opens on the region map and its route notes; B there goes on to the index
+        CB2_DrOpenPokeLog();
         return;
     }
 

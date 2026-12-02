@@ -46,6 +46,13 @@ bool8 StandardWildEncounter_Debug(void);
 u32 CalculateChainFishingShinyRolls(void);
 void CreateWildMon(u16 species, u8 level);
 u16 GetCurrentMapWildMonHeaderId(void);
+// DR: the wild areas as wild_encounter.c numbers them (checked there), for the PokéLog's route notes
+#define DR_WILD_LAND    0
+#define DR_WILD_WATER   1
+#define DR_WILD_FISHING 3
+u32 DrWildSlotChance(u32 area, u32 slot, u8 *rod);
+void DrRouteNotes_RecordWildSlot(u32 area, u32 slot);
+bool32 DrRouteNotes_SlotKnown(u8 mapGroup, u8 mapNum, u32 slot);
 u8 ChooseWildMonIndex_Land(void);
 u8 ChooseWildMonIndex_WaterRock(void);
 u8 ChooseHiddenMonIndex(void);
