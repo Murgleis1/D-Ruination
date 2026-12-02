@@ -85,10 +85,10 @@ def male(g):
             v = g[y][x]
             if y >= low:
                 out[y][x] = {5: 0xC, 6: 0xC, 7: 0xD, 0xC: 0xD, 0xD: 0xE}.get(v, v)
+            elif v == 0xF and 0 < x < 15 and g[y][x - 1] in SKIN and g[y][x + 1] in SKIN:
+                out[y][x] = 0xF        # his eyes stay black (not the robe's dark gold)
             elif v == 0xF and y > top + 6 and is_interior(g, x, y):
-                out[y][x] = 7          # black shirt -> dark crimson robe
-            elif v == 7 and 0 < x < 15 and g[y][x - 1] in SKIN and g[y][x + 1] in SKIN:
-                out[y][x] = 0xF        # his eyes: Magma's near-black, kept black (not the hood's dark gold)
+                out[y][x] = 7          # black shirt -> dark robe
             else:
                 out[y][x] = {0xC: 0xD, 0xD: 0xE}.get(v, v)
     accents(out)

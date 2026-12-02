@@ -36,8 +36,8 @@ def front(name):
     out = np.zeros(rgb.shape, np.uint8); out[:] = (255, 0, 255); out[op] = rgb[op]   # corner = background key
     p = os.path.join(I, name + '_front.png'); Image.fromarray(out).save(p); return p, len(cols), worst
 
-def walker(name):
-    rgb, op, cols, worst = reduce(os.path.join(O, name + '_ow.png'))
+def walker(name, src=None):
+    rgb, op, cols, worst = reduce(os.path.join(O, (src or name + '_ow') + '.png'))
     p = os.path.join(I, name + '_ow.png'); as_p(rgb, op, cols).save(p, transparency=0); return p, len(cols), worst
 
 def board(pairs):
@@ -60,12 +60,12 @@ def board(pairs):
 if __name__ == '__main__':
     os.makedirs(I, exist_ok=True)
     af, an, aw = front('acolyte'); cf, cn, cw = front('cardinal'); mf, mn, mw = front('acolyte_m')
-    aw_p, awn, aww = walker('acolyte'); cw_p, cwn, cww = walker('cardinal'); mw_p, mwn, mww = walker('acolyte_m')
+    aw_p, awn, aww = walker('acolyte', 'acolyte_ow_v2'); cw_p, cwn, cww = walker('cardinal'); mw_p, mwn, mww = walker('acolyte_m')   # acolyte: v2, face forward (user 2026-12-01)
     for lab, n, w in (('acolyte front', an, aw), ('cardinal front', cn, cw), ('male front', mn, mw), ('acolyte walker', awn, aww),
                       ('cardinal walker', cwn, cww), ('male walker', mwn, mww)):
         print('%-16s %2d colours, largest shift %.1f' % (lab, n, w))
     board([(os.path.join(O, 'acolyte_front_64.png'), af), (os.path.join(O, 'cardinal_front_64.png'), cf),
-           (os.path.join(O, 'acolyte_ow.png'), aw_p), (os.path.join(O, 'cardinal_ow.png'), cw_p)])
+           (os.path.join(O, 'acolyte_ow_v2.png'), aw_p), (os.path.join(O, 'cardinal_ow.png'), cw_p)])
     if '--register' in sys.argv:
         reg = os.path.join(R, 'tools/art/register_trainer_sprite.py')
         subprocess.run([sys.executable, reg, 'ACOLYTE', 'Acolyte', 'Sword Cult acolyte (user 2026-12-01)', af, aw_p], cwd=R, check=True)

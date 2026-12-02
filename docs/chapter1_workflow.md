@@ -197,7 +197,7 @@ Once the next few phases of Chapter 1 are further along, the user wants **anothe
   and red eye kept; front fitted to 64x64 (nearest keeps the one-pixel trim whole; an area shrink smeared the mask colour
   onto the cloak), overworld converted to Emerald's 9 frames at 32x32. Acolyte robe black, ice at the hood rim, cuff,
   belt and hem, boots black. **MonoMyth 84/89/90 are one short hunched hooded figure in three facings (east, south, west)
-  with no north and no walk frames** (the "blank north frames"): usable as static kneeling acolytes; **MonoMyth 217
+  with no north and no walk frames** (the "blank north frames"): usable as static kneeling acolytes *(corrected by the user 2026-12-01: not a kneel; 84/89/90 are the female acolyte standing, face forward, and 217 is her with her head turned down; the installed walker is now 89/90/84, `acolyte_f_v2.py`)*; **MonoMyth 217
   (navy robe, gold band and face plate, all 9 frames) recoloured is offered as the walking acolyte.**
 - **Baradus (user 2026-11-25): his sunglasses go sky blue** to contrast with his black hair, beard and clothes, and his
   coat takes the trim; "make sure any changes you do reflect properly across all his assets" (battle front, overworld,
