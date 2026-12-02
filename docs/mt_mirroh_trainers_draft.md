@@ -132,3 +132,12 @@ Fixed with the user's agreement: "mineral", "team", "You", "pointless", "I'm no 
 ## Open
 - The Cardinal is **Urbanus**; the Beads cultist stays unnamed; one torturer is **Lonnie** (the user's lines).
 - Exact spots: a mock on each map after the roster is set.
+
+## The Shard and the Cardinal's death: the user's words (2026-12-02)
+
+- **The Peak exit without the Shard** (Osrid, "Nomad" nameplate and portrait): "Wait.... I think I just saw something glinting in the rubble at the far end of this passage. I should go investigate before climbing any higher up Mt. Mirroh."
+- **The rubble** (Osrid): "This pink light...I feel a strange warmth. Could it be...? Let me just get my hand on it...there!" Then: Osrid obtained the Dreamstone Shard!
+- **The Shard's description:** "A shard of smooth, pink stone that glows brilliantly." Its bag icon: `tools/art/items/dreamstone_shard.py` (approved: "the shard is good").
+- **Urbanus's scream** as the Crabominable strikes, before the red flash: "Nnngh... AAAAAAAAGH!" (approved).
+- **His remains:** a mangled-remains object; the first draft (`tools/art/mt_mirroh/people/remains.py`) is too tidy: "more messy like a broken corpse" (user), with Ghost Grey's corpse art as the inspiration.
+
