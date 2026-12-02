@@ -228,6 +228,8 @@ The world finds his absence of fear *unsettling*. People who cannot intimidate h
 
 **Phase 2: Ting-Lu is brought out.** The moment Ting-Lu appears on the battlefield is *the moment the player realizes Nemo is the Usurper.* The mystery and the boss reveal collapse into a single moment of recognition.
 
+**Ting-Lu's battle build `[PROPOSED 2026-12-02, Claude's draft; level 84 user 2026-12-02]`:** Lv 84, Vessel of Ruin, Leftovers, Adamant, 252 HP / 252 Atk / 4 SpD, perfect IVs; Ruination / Earthquake / Payback / Stealth Rock (the weight of inevitability: it sits, takes the blows and grinds each Pokémon down). Reasoning and counters: `docs/trial_teams_relevel.md`. `[OPEN]` whether phase 2 is its own battle and whether the player's party is healed between the phases.
+
 **Nemo's quiet line before bringing out Ting-Lu** (suggested, exact phrasing `[OPEN]`): *"You should know who I am before you defeat me."* No gloating. A man without fear, owning what he's done.
 
 **The mutual recognition during the Trial:**

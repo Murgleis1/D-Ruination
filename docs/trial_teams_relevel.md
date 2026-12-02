@@ -3,7 +3,7 @@
 **Status (2026-12-02):** levels proposed, with the user's answers folded in:
 - Falco's whole team at 47, as bible/10 says.
 - Ting-Lu at 84.
-- Perfect IVs and optimum EV builds after Trial 2.
+- Perfect IVs and optimum EV builds after Trial 2; Reid's IVs like Kimaris's.
 - Sinistcha in its Masterpiece form.
 - Falco's Kilowattrel has Competitive.
 - Items: the user left the open ones to Claude; the picks are below, with the reasons.
@@ -40,7 +40,10 @@ Three builds follow the bible's design notes:
 
 Kimaris (Trial 1) keeps his built 20s with a 31/EV ace.
 
-**Trial 2 (Reid)** is not settled yet: Kimaris's 20s, or perfect like the rest?
+**Trial 2 (Reid) has IVs like Kimaris's team** (user 2026-12-02): 20 across the board, no EVs, and his ace built as
+Crowley is (31 HP and 31 SpA, 252 HP / 252 SpA / 4 SpD, Modest; Phlegein attacks from the special side as Crowley does).
+This is partly to soften the steep challenge curve through the first two Trials. Reid also has one of the strongest teams
+in the game because of his Heatran, and the lower IVs balance that out a bit.
 
 ## Items chosen for the open slots (user 2026-12-02: Claude's call)
 
@@ -81,12 +84,12 @@ overrides.
 
 | Slot | Pokémon | Level | Ability | Item | Nature; EVs | Moves (how it knows each at this level) | Evolution check |
 |---|---|---|---|---|---|---|---|
-| 1 | Magmar | **25** | Flame Body | Eviolite | IVs/EVs open (below) | Flamethrower (TM); Thunderbolt (grant); Focus Blast (TM); Sunny Day (TM) | **under its natural level** (evolves in at 30) |
-| 2 | Coalossal | **24** | Steam Engine | Weakness Policy | IVs/EVs open (below) | Rock Slide (TM); Heat Crash (grant (learns it at 35)); Stealth Rock (TM); Rapid Spin (Lv 1) | **under its natural level** (evolves in at 34) |
-| 3 | Charmeleon | **25** | Solar Power | Eviolite | IVs/EVs open (below) | Flamethrower (Lv 24); Dragon Pulse (TM); Solar Beam (grant); Roost (grant) | evolves at 36, stays as it is |
-| 4 | Arcanine | **25** | Intimidate | Sitrus Berry | IVs/EVs open (below) | Extreme Speed (on evolving); Flare Blitz (Lv 1); Morning Sun (egg move); Snarl (grant) |  |
-| 5 | Torkoal | **24** | Drought | Leftovers | IVs/EVs open (below) | Lava Plume (grant (learns it at 28)); Earth Power (TM); Yawn (egg move); Body Press (TM) |  |
-| Ace | Phlegein (shiny Heatran) | **26** | Earth Eater* | Passho Berry | IVs/EVs open (below) | Torch Song (grant); Magnet Bomb (grant); Freeze-Dry (grant); Scorching Sands (grant) |  |
+| 1 | Magmar | **25** | Flame Body | Eviolite | IVs 20, no EVs (as Kimaris's) | Flamethrower (TM); Thunderbolt (grant); Focus Blast (TM); Sunny Day (TM) | **under its natural level** (evolves in at 30) |
+| 2 | Coalossal | **24** | Steam Engine | Weakness Policy | IVs 20, no EVs (as Kimaris's) | Rock Slide (TM); Heat Crash (grant (learns it at 35)); Stealth Rock (TM); Rapid Spin (Lv 1) | **under its natural level** (evolves in at 34) |
+| 3 | Charmeleon | **25** | Solar Power | Eviolite | IVs 20, no EVs (as Kimaris's) | Flamethrower (Lv 24); Dragon Pulse (TM); Solar Beam (grant); Roost (grant) | evolves at 36, stays as it is |
+| 4 | Arcanine | **25** | Intimidate | Sitrus Berry | IVs 20, no EVs (as Kimaris's) | Extreme Speed (on evolving); Flare Blitz (Lv 1); Morning Sun (egg move); Snarl (grant) |  |
+| 5 | Torkoal | **24** | Drought | Leftovers | IVs 20, no EVs (as Kimaris's) | Lava Plume (grant (learns it at 28)); Earth Power (TM); Yawn (egg move); Body Press (TM) |  |
+| Ace | Phlegein (shiny Heatran) | **26** | Earth Eater* | Passho Berry | Modest; IVs 31 HP / 31 SpA, the rest 20; 252 HP / 252 SpA / 4 SpD (as Crowley) | Torch Song (grant); Magnet Bomb (grant); Freeze-Dry (grant); Scorching Sands (grant) |  |
 
 ## Trial 3: Manus Surge (Electric), cap 34 (was 31)
 
@@ -165,7 +168,30 @@ overrides.
 | 5 | Krookodile | **83** | Moxie | Choice Scarf | Jolly; 252 Atk / 252 Spe / 4 HP | Earthquake (Lv 36); Knock Off (TM); Stone Edge (TM); Close Combat (TM) |  |
 | Ace | Manticore (shiny Gliscor) | **84** | Adaptability* | Leftovers | Adamant; 252 HP / 252 Atk / 4 Def | Beak Blast (grant); Earthquake (TM); Rest (TM); Sleep Talk (TM) |  |
 
-**Phase 2: Ting-Lu, level 84** (user 2026-12-02; at the cap, like Manticore). Its ability, item, moves and build are `[OPEN]`: bible/10 gives none yet. Perfect IVs like the rest of the team.
+**Phase 2: Ting-Lu, level 84** (user 2026-12-02; at the cap, like Manticore). **Build PROPOSED 2026-12-02 (Claude's
+draft, for approval):**
+
+| Pokémon | Level | Ability | Item | Nature; EVs (IVs 31) | Moves (all natural by 84) |
+|---|---|---|---|---|---|
+| Ting-Lu | **84** | Vessel of Ruin | Leftovers | Adamant; 252 HP / 252 Atk / 4 SpD | Ruination (Lv 50); Earthquake (Lv 70); Payback (Lv 10); Stealth Rock (TM) |
+
+- **The idea: the weight of inevitability.** Ting-Lu doesn't race the player. It sits, takes the blows, and grinds every
+  Pokémon that faces it down to nothing.
+- **Ruination** halves the target's HP whatever its bulk. It is Ting-Lu's own signature, and the cruellest expression of
+  the Treasure.
+- **Payback** doubles when the user moves last. Ting-Lu's base Speed is 45, so it nearly always moves last, which makes
+  Payback a 100-power Dark attack from the same type as Ting-Lu.
+- **Earthquake** is the Ground attack from Ting-Lu's own type, the earth thrown skyward of the Upheaval Badge.
+- **Stealth Rock** makes every switch-in pay: the player will be switching, because one Pokémon rarely beats Ting-Lu
+  alone.
+- **Vessel of Ruin** (its own ability) cuts the Special Attack of every other Pokémon on the field by a quarter. With base
+  125 Defense and the full HP investment, it is hard to dent from either side, so the EVs go to Attack rather than
+  Special Defense.
+- **Leftovers** is its only healing: Ting-Lu learns no recovery move but Rest.
+- **What beats it:** Fighting, Water, Grass, Ice, Bug and Fairy attacks; physical attackers, which Vessel of Ruin doesn't
+  touch; status and Taunt (to stop the Rocks); and fast hitters that strike twice before Payback lands at full power.
+- **Ruination leaves the target at half,** so Ting-Lu needs a second hit to finish anything. That gives the player a turn
+  to respond every time.
 
 ## What re-levelling changed, and what it didn't
 
@@ -202,5 +228,8 @@ The party's order is its send-out order. Kimaris's ace goes out last. Two teams 
 
 ## Still open
 
-1. **Trial 2 (Reid): IVs and EVs.** Kimaris's 20s, or perfect like Trials 3–9?
-2. **Ting-Lu (Trial 9, phase 2):** its ability, item, moves and build. Bible/10 gives none yet.
+1. **Approve Ting-Lu's build** above.
+2. **How phase 2 runs.** Is it a second battle with Ting-Lu alone, straight after phase 1? Does the player's party carry
+   over unhealed, or is it healed between the two? This decides how hard Ting-Lu should be. Unhealed, the build above is
+   already a hard finish. Healed, against a full fresh team, it may want more (for example Spikes in place of Payback, or
+   a stat boost on entry like a totem's).
