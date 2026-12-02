@@ -353,7 +353,7 @@ if __name__ == '__main__':
     card9 = ow9(co2, 32, 32)
     walker = acolyte_walker()
     kneel = acolyte_kneeler()
-    for n, a in (('cardinal_ow', cardinal_walker()), ('acolyte_ow', walker)):   # the Cardinal: MonoMyth 131 (v2)
+    for n, a in (('acolyte_ow', walker),):   # the Cardinal's walker: cardinal_kakugo.py (v4, from Kakugo)
         Image.fromarray(a).save(os.path.join(OUT, n + '.png'))
     for n, a in zip(('S', 'W', 'E'), kneel):
         Image.fromarray(a).save(os.path.join(OUT, 'acolyte_kneel_%s.png' % n))
@@ -370,20 +370,28 @@ if __name__ == '__main__':
 
 
 def cardinal_walker():
-    """v2 (user 2026-12-01: the Cardinal's "giant head and tiny body looks unnatural as an overworld sprite"):
-    MonoMyth 131, a grey hooded figure with a pale mask and one red eye, in normal proportions with all 9 frames
-    (16x32, as every person here): the robe onto the cult's dark grey, light-blue piping where the hood meets the
-    mask, the mask kept pale, the eye red as on the front."""
-    a = np.array(Image.open(os.path.join(MM, '131.png')).convert('RGBA')); src = a.copy()
-    robe = {(136, 136, 144): BLACK[1], (64, 64, 80): BLACK[3]}
-    mask = {(208, 208, 208), (248, 248, 248)}
-    h, w = a.shape[:2]; c = lambda x, y: tuple(int(v) for v in src[y, x, :3])
-    for y, x in zip(*np.nonzero(src[..., 3])):
-        k = c(x, y)
-        if k in robe: a[y, x, :3] = robe[k]
-        elif k == (160, 64, 112): a[y, x, :3] = (216, 32, 40)
-    for y, x in zip(*np.nonzero(src[..., 3])):
-        if c(x, y) in robe and any(0 <= x + dx < w and 0 <= y + dy < h and src[y + dy, x + dx, 3] and c(x + dx, y + dy) in mask
-                                   and (x + dx) // 16 == x // 16 for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
-            a[y, x, :3] = ICE[1]
+    """v3 (user 2026-12-01: v2's MonoMyth 131 "is not a cardinal ... you replaced him with a Dusclops"; v1, the user's
+    own sheet, had a "giant head and tiny body"): the acolytes' hooded robe walker (MonoMyth 217 in the cult's dark
+    grey, people-sized) with the Cardinal's face: the face plate and the skin under it become his pale mask, one red
+    eye in it (centred facing south, forward facing west; none from behind); his piping a step paler than an
+    acolyte's (his rank)."""
+    a = acolyte_walker(); src = a.copy()
+    plate = {(160, 216, 248): (236, 236, 240), (104, 168, 224): (200, 200, 210),
+             (152, 88, 64): (216, 216, 224), (112, 64, 48): (176, 176, 188), (176, 120, 96): (236, 236, 240)}
+    for f in range(9):
+        x0 = f * 16; south = f in (0, 3, 4); west = f in (2, 7, 8)
+        if not (south or west): continue
+        face = [(y, x) for y in range(17, 24) for x in range(x0, x0 + 16)
+                if src[y, x, 3] and tuple(int(v) for v in src[y, x, :3]) in plate and not (y >= 22 and tuple(int(v) for v in src[y, x, :3]) in ((160, 216, 248), (104, 168, 224)))]
+        for y, x in face: a[y, x, :3] = plate[tuple(int(v) for v in src[y, x, :3])]
+        if face:
+            ys = [p[0] for p in face]; xs = [p[1] for p in face]; ey = (min(ys) + max(ys)) // 2
+            ex = (min(xs) + max(xs)) // 2 if south else min(xs) + 1
+            a[ey, ex, :3] = (216, 32, 40)
+            if south: a[ey, ex + 1, :3] = (216, 32, 40)
+    # his rank: the piping a step paler than an acolyte's, as the near-white rim of his cloak on the front
+    for y, x in zip(*np.nonzero(a[..., 3])):
+        k = tuple(int(v) for v in a[y, x, :3])
+        if k == ICE[1]: a[y, x, :3] = ICE[0]
+        elif k == ICE[2]: a[y, x, :3] = ICE[1]
     return a
