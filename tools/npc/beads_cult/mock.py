@@ -1,6 +1,6 @@
 """Beads Cult mock board: battle fronts and overworld walkers, Magma originals beside the redesign.
 
-Run after redesign.py and walkers.py -> assets/npc_survey/beads_cult_v2.png
+Run after redesign.py and walkers.py -> assets/npc_survey/beads_cult_v3.png
 """
 from pathlib import Path
 from PIL import Image, ImageDraw
@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw
 H = Path(__file__).resolve().parent
 R = H.parents[2]
 C = R / 'codebase'
-OUT = R / 'assets/npc_survey/beads_cult_v2.png'
+OUT = R / 'assets/npc_survey/beads_cult_v3.png'
 BG, PANEL, TXT = (40, 40, 48), (120, 120, 134), (255, 230, 90)
 
 

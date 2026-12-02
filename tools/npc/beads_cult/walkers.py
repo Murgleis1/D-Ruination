@@ -1,4 +1,4 @@
-"""Beads Cult overworld walkers, recoloured and reshaped from Emerald's Magma members.
+"""Beads Cult overworld walkers (2026-12-01: dark gold base, dark blue trim), recoloured and reshaped from Emerald's Magma members.
 
 Crimson hood and coat, peak rounded off, gold bead clasp at the brow and gold
 bead on the chest, umber trousers, leather boots and gloves, and (female) dark
@@ -14,10 +14,10 @@ OUT = Path(__file__).resolve().parent / 'out'
 PAL = [
     (115, 197, 164),                                   # 0 transparent
     (255, 213, 180), (255, 197, 148), (222, 148, 115), (123, 65, 65),  # 1-4 skin
-    (208, 66, 66), (158, 28, 46), (70, 10, 24),       # 5-7 crimson light/mid/dark
-    (240, 200, 88),                                    # 8 gold
+    (200, 160, 64), (150, 112, 34), (84, 58, 14),     # 5-7 dark gold base light/mid/dark
+    (62, 88, 148),                                     # 8 dark blue trim
     (120, 86, 62), (72, 50, 38),                       # 9-a hair brown
-    (172, 120, 40),                                    # b gold dark
+    (30, 44, 92),                                      # b dark blue trim, shade
     (126, 100, 82), (88, 66, 54),                      # c-d umber trousers
     (54, 38, 30),                                      # e leather
     (0, 0, 0),                                         # f black

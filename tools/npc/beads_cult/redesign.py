@@ -4,7 +4,9 @@ one should have un-adorned arms instead of those rings"; the direction agreed: c
 hood without the horns and a gold bead clasp at the brow, a gold ring of beads in place of the M, dark umber trousers,
 dark leather boots; his arm rings gone and a crimson robe panel over the trousers; her bare legs into trousers; her long
 blue hair (first read as a scarf) dark brown). Worked on the palette indices of codebase/graphics/trainers/front_pics/magma_grunt_{m,f}.png.
-Run: python3 redesign.py -> out/beads_m_front.png, out/beads_f_front.png, assets/npc_survey/beads_cult_v1.png"""
+Recoloured 2026-12-01 at the user's word: dark gold base, dark blue trim (slot names below
+still say crimson/gold; read them as base/trim).
+Run: python3 redesign.py -> out/beads_m_front.png, out/beads_f_front.png, assets/npc_survey/beads_cult_v3.png"""
 import os
 import numpy as np
 from PIL import Image, ImageDraw
@@ -12,8 +14,9 @@ H = os.path.dirname(os.path.abspath(__file__)); R = os.path.normpath(os.path.joi
 C = os.path.join(R, 'codebase')
 A, B, CC, D, E, F = 10, 11, 12, 13, 14, 15       # Magma's indices: dark red, light grey, light red, red, white, black
 G1, G2 = 7, 9                                    # gold light / dark (the male's free slots; the female's scarf slots)
-CRIMSON = {A: (100, 16, 34), D: (158, 28, 46), CC: (208, 66, 66)}
-GOLD = {G1: (240, 200, 88), G2: (172, 120, 40)}
+# colours (user 2026-12-01): a dark gold base, dark blue for the trim
+ROBE = {A: (96, 68, 18), D: (150, 112, 34), CC: (200, 160, 64)}
+TRIM = {G1: (62, 88, 148), G2: (30, 44, 92)}
 UMBER = {5: (126, 100, 82), 6: (92, 70, 58), 8: (58, 44, 38)}
 
 def load(nm):
@@ -89,7 +92,7 @@ def male():
             elif a[y, x] == D: a[y, x] = 8
             elif a[y, x] == A: a[y, x] = F
     pal = pal.copy()
-    for k, c in {**CRIMSON, **GOLD, **UMBER}.items(): pal[k] = c
+    for k, c in {**ROBE, **TRIM, **UMBER}.items(): pal[k] = c
     return a, pal
 
 def female():
@@ -116,8 +119,8 @@ def female():
         for x in range(36, 46):
             if a[y, x] == F and a[y, x - 1] not in (0,) and a[y, x + 1] not in (0,) and a[y - 1, x] not in (0,) and a[y + 1, x] not in (0,): a[y, x] = D
     bead_ring(a, 39, 26)
-    for y in range(32, 35):                                  # the buckle
-        for x in range(36, 42):
+    for y in range(32, 36):                                  # the buckle
+        for x in range(34, 42):
             if a[y, x] == E: a[y, x] = G1
             elif a[y, x] == B: a[y, x] = G2
     # the skirt -> a crimson robe skirt; the bare legs -> umber trousers
@@ -139,7 +142,7 @@ def female():
             elif a[y, x] == D: a[y, x] = 8
             elif a[y, x] == A: a[y, x] = F
     pal = pal.copy()
-    for k, c in {**CRIMSON, **GOLD, **UMBER}.items(): pal[k] = c       # 7/9: her hair's slots, now the gold
+    for k, c in {**ROBE, **TRIM, **UMBER}.items(): pal[k] = c       # 7/9: her hair's slots, now the gold
     return a, pal
 
 def rgba(a, pal):
@@ -159,4 +162,4 @@ if __name__ == '__main__':
     for i, (o, lab) in enumerate(tiles):
         x = 10 + i * (64 * S + 16); bg = Image.new('RGBA', (64 * S, 64 * S), (120, 120, 134, 255))
         bg.alpha_composite(Image.fromarray(o).resize((64 * S, 64 * S), Image.NEAREST)); sheet.paste(bg, (x, 26)); d.text((x, 8), lab, fill=(255, 230, 90))
-    sheet.save(os.path.join(R, 'assets/npc_survey/beads_cult_v1.png')); print('ok')
+    sheet.save(os.path.join(R, 'assets/npc_survey/beads_cult_v3.png')); print('ok')
