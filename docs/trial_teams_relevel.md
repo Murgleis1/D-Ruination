@@ -1,6 +1,6 @@
 # Trial teams 2–9, re-levelled to the new caps
 
-**Status (2026-12-02):** levels proposed, with the user's answers folded in:
+**Status (2026-12-02):** settled, with the user's answers folded in:
 - Falco's whole team at 47, as bible/10 says.
 - Ting-Lu at 84, fought in a second battle straight after phase 1, the party unhealed.
 - Perfect IVs and optimum EV builds after Trial 2; Reid's IVs like Kimaris's.
