@@ -1,8 +1,9 @@
 # Templar Citadel, stage 2: people, dialogue and trainers (v2 lines; BUILT and walked 2026-12-01)
 
 The layered order (bible 16.10): the Citadel's maps are built and walked (the courtyard, the four houses, the cathedral
-and its offices). This is the people layer. Story pieces stay for stage 4 and are only noted here: Loulan meeting the
-player inside and leading them to the heart of the cathedral, Ambrose in the cathedral after Trial 1, the Templar at
+and its offices). This is the people layer. Story pieces stay for stage 4 and are only noted here: (superseded, user 2026-12-02: Loulan handles the Rufflet quest
+on her own in the courtyard, then moves into the cathedral as an optional NPC; Ambrose is not part of the quest and only
+says a little extra if the Rufflet was rescued), Ambrose in the cathedral after Trial 1, the Templar at
 Mt. Mirroh's entrance who turns back a player who hasn't visited Ambrose, the chapter's ending in the nave.
 
 **When the player first arrives:** after Hollow Hill and Mirroh, usually before Trial 1 (the Citadel road is open to
