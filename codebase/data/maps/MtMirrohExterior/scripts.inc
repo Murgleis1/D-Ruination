@@ -372,6 +372,41 @@ MtMirrohExterior_EventScript_ToRoute13_39::
 	return
 
 
+# 262 "data/maps/MtMirrohExterior/scripts.pory"
+
+# 263 "data/maps/MtMirrohExterior/scripts.pory"
+    .set LOCALID_MM_LOOKOUT, 2
+
+DR_MM_Lookout::
+# 267 "data/maps/MtMirrohExterior/scripts.pory"
+	trainerbattle_single TRAINER_DR_MIRROH_LOOKOUT_HESKETH, DR_MM_Lookout_Text_0, DR_MM_Lookout_Text_1, DR_MM_Lookout_Flee
+# 268 "data/maps/MtMirrohExterior/scripts.pory"
+	goto DR_MM_Lookout_Flee
+	return
+
+
+DR_MM_Lookout_Flee::
+# 272 "data/maps/MtMirrohExterior/scripts.pory"
+	lockall
+# 273 "data/maps/MtMirrohExterior/scripts.pory"
+	msgbox DR_MM_Lookout_Flee_Text_0
+# 274 "data/maps/MtMirrohExterior/scripts.pory"
+	closemessage
+# 275 "data/maps/MtMirrohExterior/scripts.pory"
+	applymovement LOCALID_MM_LOOKOUT, DR_MM_Lookout_Flee_Movement_0
+# 276 "data/maps/MtMirrohExterior/scripts.pory"
+	waitmovement 0
+# 277 "data/maps/MtMirrohExterior/scripts.pory"
+	playse SE_EXIT
+# 278 "data/maps/MtMirrohExterior/scripts.pory"
+	removeobject LOCALID_MM_LOOKOUT
+# 279 "data/maps/MtMirrohExterior/scripts.pory"
+	setflag FLAG_DR_MM_LOOKOUT_FLED
+# 280 "data/maps/MtMirrohExterior/scripts.pory"
+	releaseall
+	end
+
+
 # 25 "data/maps/MtMirrohExterior/scripts.pory"
 MtMirrohExterior_BreechTrigger_Movement_0:
 # 25 "data/maps/MtMirrohExterior/scripts.pory"
@@ -480,6 +515,14 @@ MtMirrohExterior_NPC_D_Movement_0:
 MtMirrohExterior_NPC_E_Movement_0:
 # 212 "data/maps/MtMirrohExterior/scripts.pory"
 	face_left
+	step_end
+
+# 275 "data/maps/MtMirrohExterior/scripts.pory"
+DR_MM_Lookout_Flee_Movement_0:
+# 275 "data/maps/MtMirrohExterior/scripts.pory"
+	face_up
+# 275 "data/maps/MtMirrohExterior/scripts.pory"
+	walk_fast_up
 	step_end
 
 MtMirrohExterior_BreechTrigger_Text_0:
@@ -653,3 +696,20 @@ MtMirrohExterior_Medicham_Text_0:
 # 243 "data/maps/MtMirrohExterior/scripts.pory"
 	.string "She's meditating with her trainer...best\n"
 	.string "not disturb her.$"
+
+DR_MM_Lookout_Text_0:
+# 267 "data/maps/MtMirrohExterior/scripts.pory"
+	.string "Halt, masked one. Mt. Mirroh belongs to\n"
+	.string "the Sword now. If you've come up here\l"
+	.string "knowing that, then you must be ready to\l"
+	.string "die!$"
+
+DR_MM_Lookout_Text_1:
+# 267 "data/maps/MtMirrohExterior/scripts.pory"
+	.string "Curse you!$"
+
+DR_MM_Lookout_Flee_Text_0:
+# 273 "data/maps/MtMirrohExterior/scripts.pory"
+	.string "Shit, you're strong. This can't be\n"
+	.string "happening. The others need to hear of\l"
+	.string "this. Don't come any closer!$"

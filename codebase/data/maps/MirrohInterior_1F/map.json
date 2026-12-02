@@ -13,7 +13,112 @@
   "show_map_name": true,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": 0,
-  "object_events": [],
+  "object_events": [
+    {
+      "graphics_id": "OBJ_EVENT_GFX_DR_ACOLYTE",
+      "x": 44,
+      "y": 40,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
+      "script": "DR_MM_Gunilda",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_DR_SCHOLAR",
+      "x": 49,
+      "y": 31,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "DR_MM_Wystan",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_DR_ADVENTURER",
+      "x": 16,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
+      "script": "DR_MM_Osbert",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_DR_ACOLYTE_M",
+      "x": 29,
+      "y": 14,
+      "elevation": 4,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "1",
+      "script": "DR_MM_Corvin",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_DR_ACOLYTE_M",
+      "x": 45,
+      "y": 3,
+      "elevation": 5,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DR_MM_Torturer",
+      "flag": "FLAG_DR_MM_TORTURE_DONE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_DR_BEADS_M_KNEEL",
+      "x": 46,
+      "y": 3,
+      "elevation": 5,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DR_MM_CaptiveKneel",
+      "flag": "FLAG_DR_MM_TORTURE_DONE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_DR_ACOLYTE",
+      "x": 47,
+      "y": 3,
+      "elevation": 5,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DR_MM_Torturer",
+      "flag": "FLAG_DR_MM_TORTURE_DONE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_DR_BEADS_M",
+      "x": 46,
+      "y": 3,
+      "elevation": 5,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DR_MM_Captive",
+      "flag": "FLAG_DR_MM_HIDE_CAPTIVE_UP"
+    }
+  ],
   "warp_events": [
     {
       "x": 55,
@@ -30,7 +135,44 @@
       "dest_warp_id": "1"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 42,
+      "y": 2,
+      "elevation": 5,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "DR_MM_TortureTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 42,
+      "y": 3,
+      "elevation": 5,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "DR_MM_TortureTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 42,
+      "y": 4,
+      "elevation": 5,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "DR_MM_TortureTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 42,
+      "y": 5,
+      "elevation": 5,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "DR_MM_TortureTrigger"
+    }
+  ],
   "bg_events": [
     {
       "type": "sign",

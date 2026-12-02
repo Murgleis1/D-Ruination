@@ -257,3 +257,27 @@ script MtMirrohExterior_EventScript_ToRoute13_39 {
     setvar(VAR_TEMP_1, 1)
     warp(MAP_ROUTE13, 9, 1)
 }
+
+// DR_MT_MIRROH_PEOPLE begin (tools/art/mt_mirroh/people/build_people.py; do not edit here)
+raw `
+    .set LOCALID_MM_LOOKOUT, 2
+`
+
+script DR_MM_Lookout {
+    trainerbattle_single(TRAINER_DR_MIRROH_LOOKOUT_HESKETH, format("Halt, masked one. Mt. Mirroh belongs to the Sword now. If you've come up here knowing that, then you must be ready to die!"), format("Curse you!"), DR_MM_Lookout_Flee)
+    goto(DR_MM_Lookout_Flee)
+}
+
+script DR_MM_Lookout_Flee {
+    lockall
+    msgbox(format("Shit, you're strong. This can't be happening. The others need to hear of this. Don't come any closer!"))
+    closemessage
+    applymovement(LOCALID_MM_LOOKOUT, moves(face_up walk_fast_up))
+    waitmovement(0)
+    playse(SE_EXIT)
+    removeobject(LOCALID_MM_LOOKOUT)
+    setflag(FLAG_DR_MM_LOOKOUT_FLED)
+    releaseall
+    end
+}
+// DR_MT_MIRROH_PEOPLE end

@@ -9,7 +9,9 @@ raw`
     .set LOCALID_GRUNT2, 10        
 `
 
-mapscripts MirrohInterior_1F_MapScripts {}
+mapscripts MirrohInterior_1F_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION: DR_MM_1F_OnTransition
+}
 
 
 
@@ -270,3 +272,118 @@ script MirrohInterior_1F_SomberGrunts_Trigger{
 script MirrohInterior_1F_EventScript_Rubble {
     msgbox("A small pile of rubble.\pSomething glints faintly between\nthe stones.")
 }
+
+// DR_MT_MIRROH_PEOPLE begin (tools/art/mt_mirroh/people/build_people.py; do not edit here)
+raw `
+    .set LOCALID_MM_GUNILDA, 1
+    .set LOCALID_MM_WYSTAN, 2
+    .set LOCALID_MM_OSBERT, 3
+    .set LOCALID_MM_CORVIN, 4
+    .set LOCALID_MM_LONNIE, 5
+    .set LOCALID_MM_CAPTIVE_KNEEL, 6
+    .set LOCALID_MM_ISOLDE, 7
+    .set LOCALID_MM_CAPTIVE_UP, 8
+`
+
+script DR_MM_Gunilda {
+    trainerbattle_single(TRAINER_DR_MIRROH_ACOLYTE_GUNILDA, format("So you're the little bastard our lookout was shrieking about. If I put you down right here, they'll make me a Cardinal!"), format("No... no, no! I don't want to die!"))
+    msgbox(format("Go ahead and climb. All that awaits you is a slow, merciless death. Such is the way of the Sword of Ruin."), MSGBOX_AUTOCLOSE)
+    end
+}
+
+script DR_MM_Corvin {
+    trainerbattle_single(TRAINER_DR_MIRROH_ACOLYTE_CORVIN, format("The Cardinal wants this cave picked clean... and you're in my way, churl!"), format("Losing here like this... I might as well be dead."))
+    msgbox(format("We've turned over every rock from here to the bridges. Whatever it is, it's well hidden. Not that it matters now..."), MSGBOX_AUTOCLOSE)
+    end
+}
+
+script DR_MM_Wystan {
+    trainerbattle_single(TRAINER_DR_MIRROH_SCHOLAR_WYSTAN, format("Mind where you tread! Some of these crystals were growing before the empire was founded. They're priceless!"), format("Oh, you made me drop my notes!"))
+    msgbox(format("Those hooded invaders keep smashing the formations, hunting for something that sounds like a mineral. Barbaric beyond belief."), MSGBOX_AUTOCLOSE)
+    end
+}
+
+script DR_MM_Osbert {
+    trainerbattle_single(TRAINER_DR_MIRROH_ADVENTURER_OSBERT, format("I came up to see the ice falls and found the whole mountain crawling with insane cultists. I'm in a foul mood, friend."), format("Fair enough. At least you aren't one of them."))
+    msgbox(format("I'm heading down at first light. Whatever those devils are after, I want no part of it."), MSGBOX_AUTOCLOSE)
+    end
+}
+
+script DR_MM_1F_OnTransition {
+    if (flag(FLAG_DR_MM_TORTURE_DONE) && !flag(FLAG_DR_MM_SUMMIT_DONE)) {
+        clearflag(FLAG_DR_MM_HIDE_CAPTIVE_UP)
+    } else {
+        setflag(FLAG_DR_MM_HIDE_CAPTIVE_UP)
+    }
+    end
+}
+
+// 8a: crossing into the east end of the top band, the player comes upon the torture
+script DR_MM_TortureTrigger {
+    if (flag(FLAG_DR_MM_TORTURE_DONE)) {
+        end
+    }
+    lockall
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_right))
+    waitmovement(0)
+    delay(16)
+    speakername("Acolyte")
+    msgbox(format("Talk, heretic. Where is Goma sending her best men?"))
+    speakername("Beads Cultist")
+    msgbox(format("...Silversun... the palace... the Queen-Regent..."))
+    closemessage
+    applymovement(LOCALID_MM_ISOLDE, moves(emote_exclamation_mark))
+    waitmovement(0)
+    speakername("Acolyte")
+    msgbox(format("Hurry it up, Lonnie, we've company. It's that masked freak the lookout was raving on about."))
+    closemessage
+    applymovement(LOCALID_MM_LONNIE, moves(face_left))
+    waitmovement(0)
+    speakername("Lonnie")
+    msgbox(format("You picked a poor time to come calling, whelp. Two blades are better than one. Let's see you fight us both at once!"))
+    closemessage
+    speakername(NULL)
+    trainerbattle_two_trainers(TRAINER_DR_MIRROH_TORTURER_LONNIE, format("Fall back!"), TRAINER_DR_MIRROH_TORTURER_ISOLDE, format("The Cardinal needs to know... this one isn't normal!"))
+    // they run up to the Peak: Isolde along the top row, Lonnie round the captive
+    applymovement(LOCALID_MM_ISOLDE, moves(walk_fast_right * 7 walk_fast_up * 2))
+    applymovement(LOCALID_MM_LONNIE, moves(walk_fast_down walk_fast_right * 6 walk_fast_up walk_fast_right * 3 walk_fast_up * 2))
+    waitmovement(LOCALID_MM_ISOLDE)
+    removeobject(LOCALID_MM_ISOLDE)
+    waitmovement(LOCALID_MM_LONNIE)
+    playse(SE_EXIT)
+    removeobject(LOCALID_MM_LONNIE)
+    delay(30)
+    // the captive gets up (user 2026-12-01)
+    removeobject(LOCALID_MM_CAPTIVE_KNEEL)
+    addobject(LOCALID_MM_CAPTIVE_UP)
+    clearflag(FLAG_DR_MM_HIDE_CAPTIVE_UP)
+    delay(20)
+    applymovement(LOCALID_MM_CAPTIVE_UP, moves(face_left))
+    waitmovement(0)
+    speakername("Beads Cultist")
+    msgbox(format("By the Fire, I thought I was going to die there. They took the girl I came up with... the new recruit, Eden.\pThe Cardinal dragged her up to the summit by her hair as an offering, he said. I don't know what for... he can't do anything without the shard, so why..."))
+    msgbox(format("Go... I'll find my own way down. I'm no friend of yours, but I hate the Sword. Do what you must."))
+    closemessage
+    speakername(NULL)
+    setflag(FLAG_DR_MM_TORTURE_DONE)
+    releaseall
+    end
+}
+
+// spoken to before the trigger (not reachable in practice: the trigger line comes first)
+script DR_MM_Torturer {
+    end
+}
+
+script DR_MM_CaptiveKneel {
+    end
+}
+
+script DR_MM_Captive {
+    lock
+    faceplayer
+    msgbox(format("Go... I'll find my own way down. I'm no friend of yours, but I hate the Sword. Do what you must."), MSGBOX_AUTOCLOSE)
+    release
+    end
+}
+// DR_MT_MIRROH_PEOPLE end

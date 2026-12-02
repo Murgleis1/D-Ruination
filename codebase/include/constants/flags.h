@@ -1808,6 +1808,12 @@
 #define FLAG_DR_NECRO_FIRE_SE                       (DR_FLAGS_START + 0x29)   // Felix's
 #define FLAG_DR_KIMARIS_MET                         (DR_FLAGS_START + 0x2A)   // his full welcome given (a rematch gets its last line)
 #define FLAG_DR_REGISTRY_RUFFLET_SEEN               (DR_FLAGS_START + 0x2B)   // the registry keeper's awe at Loulan's Emergent chick, said once
+#define FLAG_DR_MM_LOOKOUT_FLED                     (DR_FLAGS_START + 0x2C)   // Mt. Mirroh: the lookout fled into the cave (hides him)
+#define FLAG_DR_MM_TORTURE_DONE                     (DR_FLAGS_START + 0x2D)   // 1F: the torturers beaten and fled (hides them and the kneeling captive)
+#define FLAG_DR_MM_HIDE_CAPTIVE_UP                  (DR_FLAGS_START + 0x2E)   // 1F: the captive standing (on-transition: shown after the torture, until the summit)
+#define FLAG_DR_MM_SHARD_FOUND                      (DR_FLAGS_START + 0x2F)   // 1F: the Dreamstone Shard taken from the rubble
+#define FLAG_DR_MM_SUMMIT_DONE                      (DR_FLAGS_START + 0x30)   // the Peak: the summit scene played (Chapter 1's climax)
+#define FLAG_DR_MM_HIDE_SUMMIT_LATE                 (DR_FLAGS_START + 0x31)   // the Peak: Baradus, his Crabominable, Kimaris, Marshadow (on-transition)
 #define DR_FLAGS_END                                (DR_FLAGS_START + 0x1FF)
 
 #define FLAGS_COUNT (DR_FLAGS_END + 1)
