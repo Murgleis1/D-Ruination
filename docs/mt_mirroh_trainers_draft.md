@@ -13,6 +13,9 @@ torturers if wanted); the Cardinal in your masked villain, recoloured (same mock
 **Lines:** drafts for you to refine. The dialogue rules; insults varied. Nameplates: only in the multi-speaker scenes
 (the Cardinal, Eden, Baradus, Kimaris, the Beads cultist); the acolytes' trainer lines have none.
 
+**Male and female acolytes (user 2026-12-01):** male: the lookout, A2 (upper level), Lonnie (T1), P1 (the switchbacks);
+female: A1, Lonnie's partner (T2), P2.
+
 ## The lines (the user's revision, 2026-12-01)
 Fixed with the user's agreement: "mineral", "team", "You", "pointless", "I'm no friend", "Sword of Ruin", "Hmm",
 "breath" for "oxygen". **Kept on purpose:** "provocate" (Baradus bullies with needless words; bible 12), "Shit".
