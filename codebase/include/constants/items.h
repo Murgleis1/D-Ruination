@@ -1032,7 +1032,9 @@
 
 #define ITEM_DREAMSTONE_SHARD 859   // Dreamstone Ruination: Mt. Mirroh 1F, the rubble of the old Peak exit (key item; user 2026-12-02)
 
-#define ITEMS_COUNT 860
+#define ITEM_WARDING_RING 860       // Dreamstone Ruination: from Archbishop Ambrose for the Sparkling Opal (key item; worn, a Repel at will)
+
+#define ITEMS_COUNT 861
 #define ITEM_FIELD_ARROW ITEMS_COUNT
 
 

@@ -14693,4 +14693,20 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_DreamstoneShard,
         .iconPalette = gItemIconPalette_DreamstoneShard,
     },
+
+    [ITEM_WARDING_RING] =        // Dreamstone Ruination: Archbishop Ambrose, for the Sparkling Opal (user 2026-11-20 / 2026-12-02)
+    {
+        .name = _("Warding Ring"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "A blessed ring that\n"
+            "wards off weaker\n"
+            "wild Pokémon."),
+        .importance = 1,
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_FIELD,
+        .fieldUseFunc = ItemUseOutOfBattle_WardingRing,
+        .iconPic = gItemIcon_WardingRing,
+        .iconPalette = gItemIconPalette_WardingRing,
+    },
 };

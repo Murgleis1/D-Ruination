@@ -1666,6 +1666,8 @@ extern const u32 gItemIcon_BloodStocking[];           // Dreamstone Ruination
 extern const u32 gItemIconPalette_BloodStocking[];
 extern const u32 gItemIcon_DreamstoneShard[];          // Dreamstone Ruination
 extern const u32 gItemIconPalette_DreamstoneShard[];
+extern const u32 gItemIcon_WardingRing[];               // Dreamstone Ruination
+extern const u32 gItemIconPalette_WardingRing[];
 extern const u32 gItemIcon_KeyToRoom1[];
 extern const u32 gItemIconPalette_Key[];
 extern const u32 gItemIcon_KeyToRoom2[];

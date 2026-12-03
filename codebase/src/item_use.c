@@ -250,6 +250,33 @@ void ItemUseOutOfBattle_ExpShare(u8 taskId)
 #endif
 }
 
+// DR: the Warding Ring (Archbishop Ambrose, for the Sparkling Opal): worn, it works as a Repel for as long as it's on
+// (wild_encounter.c, IsWildLevelAllowedByRepel). Used from the Key Items pocket or a registered SELECT, it goes on
+// or off.
+static const u8 sText_WardingRingOn[] = _("{PLAYER} put on the Warding Ring.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_WardingRingOff[] = _("{PLAYER} took off the Warding Ring.{PAUSE_UNTIL_PRESS}");
+
+void ItemUseOutOfBattle_WardingRing(u8 taskId)
+{
+    const u8 *text;
+    FlagToggle(FLAG_DR_WARDING_RING_ON);
+    if (FlagGet(FLAG_DR_WARDING_RING_ON))
+    {
+        PlaySE(SE_EXP_MAX);
+        text = sText_WardingRingOn;
+    }
+    else
+    {
+        PlaySE(SE_PC_OFF);
+        text = sText_WardingRingOff;
+    }
+    StringExpandPlaceholders(gStringVar4, text);
+    if (!gTasks[taskId].data[2]) // to account for pressing select in the overworld
+        DisplayItemMessageOnField(taskId, gStringVar4, Task_CloseCantUseKeyItemMessage);
+    else
+        DisplayItemMessage(taskId, FONT_NORMAL, gStringVar4, CloseItemMessage);
+}
+
 void ItemUseOutOfBattle_Bike(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;
