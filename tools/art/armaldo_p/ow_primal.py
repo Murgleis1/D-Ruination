@@ -35,28 +35,28 @@ def recolour(c):
 def mane(c, row, size):
     """a white ruff behind the head and shoulders, its edge cut into crimson-tipped spikes, drawn under the body
     (as the front sprite's mane frames its body); row: 0 down, 1 left, 2 right, 3 up"""
-    m = c[:, :, 3] > 0
+    m = c[:, :, 3] > 0; N = c.shape[0]; k = N / 64
     ys, xs = np.nonzero(m); top, bot, lft, rgt = ys.min(), ys.max(), xs.min(), xs.max(); w = rgt - lft
     big = size == 'B'
-    rx, ry, L = (17, 13, 6) if big else (14, 10, 4)
+    rx, ry, L = (17 * k, 13 * k, max(3, round(6 * k))) if big else (14 * k, 10 * k, max(2, round(4 * k)))
     if row in (0, 3):
-        cx, cy = (lft + rgt) / 2, top + (13 if row == 0 else 12)
+        cx, cy = (lft + rgt) / 2, top + (13 if row == 0 else 12) * k
         a0, a1 = -200, 20
     else:
         face = -1 if row == 1 else 1                      # the way it faces
         cx = (lft + w * 0.50) if row == 1 else (rgt - w * 0.50)
-        cy = top + 14; rx, ry = (rx - 6, ry - 1)
+        cy = top + 14 * k; rx, ry = (rx - 6 * k, ry - 1 * k)
         a0, a1 = (-115, 40) if row == 1 else (140, 295)
-    n = 14 if big else 11
+    n = max(7, round((14 if big else 11) * k))
     poly = [(cx, cy)]
     for k in range(2 * n + 1):
         a = math.radians(a0 + (a1 - a0) * k / (2 * n))
         r = 1.0 if k % 2 == 0 else 1.0 + L / ry
         poly.append((cx + math.cos(a) * rx * r * (1 + (L / rx if k % 2 else 0) - (L / ry if k % 2 else 0)), cy + math.sin(a) * ry * r))
-    im = Image.new('L', (64, 64), 0); ImageDraw.Draw(im).polygon(poly, fill=255)
+    im = Image.new('L', (N, N), 0); ImageDraw.Draw(im).polygon(poly, fill=255)
     mm = np.array(im) > 0
-    canvas = np.zeros((64, 64, 4), np.uint8)
-    yy, xx = np.mgrid[0:64, 0:64]
+    canvas = np.zeros((N, N, 4), np.uint8)
+    yy, xx = np.mgrid[0:N, 0:N]
     d = np.hypot((xx - cx) / rx, (yy - cy) / ry)
     canvas[mm] = WHITE + (255,)
     canvas[mm & (yy > cy + 2)] = SHADE + (255,)
@@ -65,13 +65,13 @@ def mane(c, row, size):
         a = math.radians(a0 + (a1 - a0) * (k - 1) / (2 * n))
         for t in np.linspace(0.45, 1.0, 12):
             px, py = int(round(cx + math.cos(a) * rx * t)), int(round(cy + math.sin(a) * ry * t))
-            if 0 <= px < 64 and 0 <= py < 64 and mm[py, px]: canvas[py, px] = SHADE + (255,)
+            if 0 <= px < N and 0 <= py < N and mm[py, px]: canvas[py, px] = SHADE + (255,)
     canvas[mm & (d > 1.0 + 0.55 * L / ry)] = TIP + (255,)
     canvas[mm & (d > 1.0 + 0.85 * L / ry)] = TIPD + (255,)
     ink = np.zeros_like(mm)
     for dy, dx in ((0, 1), (0, -1), (1, 0), (-1, 0)):
         sh = np.zeros_like(mm)
-        sh[max(dy, 0):64 + min(dy, 0), max(dx, 0):64 + min(dx, 0)] = mm[max(-dy, 0):64 + min(-dy, 0), max(-dx, 0):64 + min(-dx, 0)]
+        sh[max(dy, 0):N + min(dy, 0), max(dx, 0):N + min(dx, 0)] = mm[max(-dy, 0):N + min(-dy, 0), max(-dx, 0):N + min(-dx, 0)]
         ink |= sh
     ink &= ~mm
     out = np.zeros_like(c)
