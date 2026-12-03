@@ -225,3 +225,127 @@ script EventScript_DrUseApexFruit {
     releaseall
     end
 }
+
+
+// ---- Walk the Talk, the Tavern rumour-monger (user 2026-12-02; docs/walk_rumours_draft.md) ----
+// Walker, "Walk the Talk": in every Tavern at (10, 7), with tales of the rare (1%) Pokémon on the roads around the
+// town, as hints and never by name, and one strange happening per Tavern. Ghost Grey's spectacled clerk (JoeyZeed).
+
+script DR_Walk_Greet {
+    speakername("Walk")
+    if (!flag(FLAG_DR_WALK_MET)) {
+        setflag(FLAG_DR_WALK_MET)
+        msgbox(format("The name's Walker, traveller, though most folk call me Walk the Talk. I've never once run short of a tale, you see, and I've worn out eleven pairs of boots gathering them. If it can be caught in the wilds, I have most likely seen it."))
+        message(format("Pull up a stool and mind the wobbly leg. Which road shall I tell you of?"))
+    } else {
+        message(format("Back for another tale, are you? Pull up a stool and mind the wobbly leg. Which road shall it be?"))
+    }
+    waitmessage
+}
+
+script DR_Walk_Bye {
+    msgbox(format("Off with you, then, you tale-starved turnip. The roads aren't going anywhere."))
+    speakername(NULL)
+    closemessage
+    release
+    end
+}
+
+script DR_Walk_End {
+    speakername(NULL)
+    closemessage
+    release
+    end
+}
+
+script DR_Walk_Route11 {
+    msgbox(format("Past the farmhouse on Route 11 I once met a black bull whose horns smoked like a smith's tongs. The farmers swear it's a tale to frighten off cattle thieves. That same week a round pink cow trailed me half a mile for the apple in my pack."))
+    goto(DR_Walk_End)
+}
+script DR_Walk_HollowHill {
+    msgbox(format("The priests will tell you Hollow Hill holds only ghosts, but they don't sleep out there. I've heard a howl in those trees that stank of brimstone and seen red eyes low in the brambles. Another night a pale fox with a ruff like white smoke walked straight past my fire and never once looked at it."))
+    goto(DR_Walk_End)
+}
+script DR_Walk_Route13 {
+    msgbox(format("Under the pines on Route 13 a pup came sniffing at my boots with a helmet of rock on its brow. Up on the switchbacks the herders talk of a white beast with a black horn curved like a sickle. They say it stands on the high ledges the night before a snowslide."))
+    goto(DR_Walk_End)
+}
+script DR_Walk_MirrohSlopes {
+    msgbox(format("The slopes of Mt. Mirroh keep a little fox white as hoarfrost, its tails curled like new ferns. I saw a blue pup there too, standing on two legs, and it knew I was afraid before I'd made a sound. It watched me like a squire sizing up a knight."))
+    goto(DR_Walk_End)
+}
+script DR_Walk_MirrohCaves {
+    msgbox(format("In the caves under Mt. Mirroh something chews the rock walls, and you'll find its leavings by the gravel. Deeper in, a snowflake the size of a shield drifts along the ceiling on chains of ice. It hums when it passes, and the cold follows it."))
+    goto(DR_Walk_End)
+}
+script DR_Walk_MirrohPeak {
+    msgbox(format("On the peak the wind sharpens everything, and I mean the birds. One came down on a crag with feathers like a rack of daggers. A grey weasel with a violet crest stalked it from the rocks, and its claws dripped something that hissed in the snow."))
+    goto(DR_Walk_End)
+}
+
+script DR_Walk_Pelluca {
+    lock
+    faceplayer
+    call(DR_Walk_Greet)
+    dynmultipush("Route 11", 0)
+    dynmultipush("Hollow Hill", 1)
+    dynmultipush("Strange happenings", 2)
+    dynmultipush("Nothing", 3)
+    dynmultistack(0, 0, FALSE, 5, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: goto(DR_Walk_Route11)
+        case 1: goto(DR_Walk_HollowHill)
+        case 2:
+            msgbox(format("The fishermen won't say it to a priest, but the water by the sealed cave has turned warm in the dead of winter. Their nets come up full of Crawdaunt and torn to ribbons. Something down there is breeding, and it isn't fish."))
+            goto(DR_Walk_End)
+    }
+    goto(DR_Walk_Bye)
+}
+
+script DR_Walk_Mirroh {
+    lock
+    faceplayer
+    call(DR_Walk_Greet)
+    dynmultipush("Hollow Hill", 0)
+    dynmultipush("Route 13", 1)
+    dynmultipush("Mt. Mirroh slopes", 2)
+    dynmultipush("Mt. Mirroh caves", 3)
+    dynmultipush("Mt. Mirroh peak", 4)
+    dynmultipush("Strange happenings", 5)
+    dynmultipush("Nothing", 6)
+    dynmultistack(0, 0, FALSE, 5, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: goto(DR_Walk_HollowHill)
+        case 1: goto(DR_Walk_Route13)
+        case 2: goto(DR_Walk_MirrohSlopes)
+        case 3: goto(DR_Walk_MirrohCaves)
+        case 4: goto(DR_Walk_MirrohPeak)
+        case 5:
+            msgbox(format("In the Necropolis the candles burn blue on nights no one has lit them. The gravediggers keep a tally of the nights it happens. It's been more of them this year than last."))
+            goto(DR_Walk_End)
+    }
+    goto(DR_Walk_Bye)
+}
+
+script DR_Walk_Citadel {
+    lock
+    faceplayer
+    call(DR_Walk_Greet)
+    dynmultipush("Route 13", 0)
+    dynmultipush("Mt. Mirroh slopes", 1)
+    dynmultipush("Mt. Mirroh caves", 2)
+    dynmultipush("Mt. Mirroh peak", 3)
+    dynmultipush("Strange happenings", 4)
+    dynmultipush("Nothing", 5)
+    dynmultistack(0, 0, FALSE, 5, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: goto(DR_Walk_Route13)
+        case 1: goto(DR_Walk_MirrohSlopes)
+        case 2: goto(DR_Walk_MirrohCaves)
+        case 3: goto(DR_Walk_MirrohPeak)
+        case 4:
+            msgbox(format("A shepherd on the north slope told me the stones up there sing when the moon is full. I laughed and called him a mutton-headed dreamer. The next full moon I heard it for myself, low and slow, like a hymn sung under the snow."))
+            goto(DR_Walk_End)
+    }
+    goto(DR_Walk_Bye)
+}

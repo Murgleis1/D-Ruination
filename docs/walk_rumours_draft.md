@@ -1,6 +1,6 @@
-# Walker the Talker ("Walk"), the Tavern rumour-monger (DRAFT 2026-12-02, for the user's approval)
+# Walk the Talk, the Tavern rumour-monger (lines approved 2026-12-02, BUILT and walked)
 
-**Who (user 2026-12-02):** Walker the Talker, or Walk for short. He's in every Tavern, bearing tales of rare Pokémon
+**Who (user 2026-12-02):** his full name is Walker; most people call him Walk the Talk, because he never runs out of tales to tell. He has seen it all, so he has plenty to babble on about. He's in every Tavern, bearing tales of rare Pokémon
 and strange phenomena he has seen on his travels throughout the empire. His line (user): "If it can be caught in the
 wilds, I have most likely seen it."
 
@@ -23,10 +23,10 @@ pawnbroker colours (user's pick): an umber coat, yellowed lenses in gold rims.
 
 ## Lines
 
-**Introduction (first meeting):**
-"Walker's the name, though the regulars call me Walk, and the ones in their cups call me Walker the Talker. I've worn
-out eleven pairs of boots on the empire's roads and slept in half its ditches. If it can be caught in the wilds, I have
-most likely seen it."
+**Introduction (first meeting; revised by the user 2026-12-02):**
+"The name's Walker, traveller, though most folk call me Walk the Talk. I've never once run short of a tale, you see, and
+I've worn out eleven pairs of boots gathering them. If it can be caught in the wilds, I have most likely seen it."
+Then: "Pull up a stool and mind the wobbly leg. Which road shall I tell you of?"
 
 **Greeting after:** "Back for another tale, are you? Pull up a stool and mind the wobbly leg. Which road shall it be?"
 
@@ -48,8 +48,17 @@ The rumours below hint at the hidden Pokémon; the PokéLog keeps them as "???" 
 - **Mirroh:** "In the Necropolis the candles burn blue on nights no one has lit them. The gravediggers keep a tally of the nights it happens. It's been more of them this year than last."
 - **Templar Citadel:** "A shepherd on the north slope told me the stones up there sing when the moon is full. I laughed and called him a mutton-headed dreamer. The next full moon I heard it for myself, low and slow, like a hymn sung under the snow."
 
-## Open
+## Built (2026-12-02)
 
-1. Approve or rewrite the lines.
-2. Nameplate: he's a named character who recurs in every Tavern, so "Walk"?
-3. Should the "Strange happenings" stay, and do they fit your plans for Chapter 1's mysteries?
+- **Scripts:** `data/scripts/dr_tavern.pory`.
+  - `DR_Walk_Pelluca`, `DR_Walk_Mirroh` and `DR_Walk_Citadel` give each Tavern its menu.
+  - The greeting and the tales are shared.
+  - `FLAG_DR_WALK_MET` records the first meeting in any Tavern.
+  - His nameplate is "Walk".
+- **Placement:** each Tavern's map.json has him at (10, 7), facing the table.
+- **Walked:**
+  - `tools/playtest/walk_talk_walk.py`, Pelluca: the intro, Route 11's tale, the return greeting, the strange
+    happening, Nothing, and B.
+  - `tools/playtest/walk_talk_mirroh_walk.py`, Mirroh: the seven-line menu scrolls; the peak's tale; the strange
+    happening.
+  - Both ALL OK. The Citadel's Tavern uses the same script pieces and placement.
