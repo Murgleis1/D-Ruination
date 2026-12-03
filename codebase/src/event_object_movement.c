@@ -337,6 +337,7 @@ static void (*const sMovementTypeCallbacks[])(struct Sprite *) =
     [MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_LEFT] = MovementType_WalkSlowlyInPlace,
     [MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_RIGHT] = MovementType_WalkSlowlyInPlace,
     [MOVEMENT_TYPE_FOLLOW_PLAYER] = MovementType_FollowPlayer,
+    [MOVEMENT_TYPE_DR_LEAD_BY_HAND] = MovementType_DrLeadByHand,
 };
 
 static const bool8 sMovementTypeHasRange[NUM_MOVEMENT_TYPES] = {
@@ -466,6 +467,7 @@ const u8 gInitialMovementTypeFacingDirections[NUM_MOVEMENT_TYPES] = {
     [MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_LEFT] = DIR_WEST,
     [MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_RIGHT] = DIR_EAST,
     [MOVEMENT_TYPE_FOLLOW_PLAYER] = DIR_SOUTH,
+    [MOVEMENT_TYPE_DR_LEAD_BY_HAND] = DIR_NORTH,
 };
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -5536,6 +5538,53 @@ bool8 MovementType_FollowPlayer_Moving(struct ObjectEvent *objectEvent, struct S
     return FALSE;
 }
 
+// Dreamstone Ruination: Eden, led by the hand through the Ancient Cormoria slip (user 2026-12-03: "She would be
+// following behind you instead of your pokemon cause your holding her hand and guiding her"). An ordinary object that
+// steps into the tile the player has just left, at the player's pace; no Poke Ball, no bobbing, and the player passes
+// through her as through a follower Pokemon (GetObjectObjectCollidesWith). She faces where she last walked.
+movement_type_def(MovementType_DrLeadByHand, gMovementTypeFuncs_DrLeadByHand)
+
+bool8 MovementType_DrLeadByHand_Step(struct ObjectEvent *objectEvent, struct Sprite *sprite)
+{
+    struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId];
+    s16 targetX = player->previousCoords.x, targetY = player->previousCoords.y;
+    s16 x = objectEvent->currentCoords.x, y = objectEvent->currentCoords.y;
+    u32 direction;
+
+    if (player->currentCoords.x == targetX && player->currentCoords.y == targetY)
+        return FALSE;       // the player is not stepping
+    if (x == targetX && y == targetY)
+        return FALSE;       // already where the player was
+    ClearObjectEventMovement(objectEvent, sprite);
+    if (abs(x - targetX) + abs(y - targetY) > 1)
+    {
+        // left behind (the map just loaded, or a scene moved the player): join the player where they were
+        MoveObjectEventToMapCoords(objectEvent, targetX, targetY);
+        return FALSE;
+    }
+    direction = GetDirectionToFace(x, y, targetX, targetY);
+    if (gSprites[gPlayerAvatar.spriteId].data[4] == MOVE_SPEED_FAST_1)
+        objectEvent->movementActionId = GetWalkFastMovementAction(direction);
+    else
+        objectEvent->movementActionId = GetWalkNormalMovementAction(direction);
+    sprite->sActionFuncId = 0;
+    objectEvent->singleMovementActive = TRUE;
+    sprite->sTypeFuncId = 1;
+    return TRUE;
+}
+
+bool8 MovementType_DrLeadByHand_Moving(struct ObjectEvent *objectEvent, struct Sprite *sprite)
+{
+    if (gMovementActionFuncs[objectEvent->movementActionId][sprite->sActionFuncId](objectEvent, sprite))
+    {
+        objectEvent->movementActionId = MOVEMENT_ACTION_NONE;
+        sprite->sActionFuncId = 0;
+        objectEvent->singleMovementActive = FALSE;
+        sprite->sTypeFuncId = 0;
+    }
+    return FALSE;
+}
+
 // single function for updating an OW mon's walk-in-place movements
 static bool32 UpdateMonMoveInPlace(struct ObjectEvent *objectEvent, struct Sprite *sprite)
 {
@@ -6334,7 +6383,7 @@ u32 GetObjectObjectCollidesWith(struct ObjectEvent *objectEvent, s16 x, s16 y, b
     for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
     {
         curObject = &gObjectEvents[i];
-        if (curObject->active && (curObject->movementType != MOVEMENT_TYPE_FOLLOW_PLAYER || objectEvent != &gObjectEvents[gPlayerAvatar.objectEventId]) && curObject != objectEvent)
+        if (curObject->active && ((curObject->movementType != MOVEMENT_TYPE_FOLLOW_PLAYER && curObject->movementType != MOVEMENT_TYPE_DR_LEAD_BY_HAND) || objectEvent != &gObjectEvents[gPlayerAvatar.objectEventId]) && curObject != objectEvent)
         {
             // check for collision if curObject is active, not the object in question, and not exempt from collisions
             if ((curObject->currentCoords.x == x && curObject->currentCoords.y == y) || (curObject->previousCoords.x == x && curObject->previousCoords.y == y))

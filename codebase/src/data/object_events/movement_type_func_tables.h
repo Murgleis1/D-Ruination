@@ -401,6 +401,12 @@ bool8 (*const gCopyPlayerMovementFuncs[])(struct ObjectEvent *, struct Sprite *,
     [COPY_MOVE_EMPTY_2]       = CopyablePlayerMovement_None,
 };
 
+// Dreamstone Ruination: Eden led by the hand (the Ancient Cormoria slip; user 2026-12-03)
+u8 (*const gMovementTypeFuncs_DrLeadByHand[])(struct ObjectEvent *, struct Sprite *) = {
+    MovementType_DrLeadByHand_Step,
+    MovementType_DrLeadByHand_Moving,
+};
+
 u8 (*const gMovementTypeFuncs_FollowPlayer[])(struct ObjectEvent *, struct Sprite *) = {
     MovementType_FollowPlayer_Shadow,
     MovementType_FollowPlayer_Active,

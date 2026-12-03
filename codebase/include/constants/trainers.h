@@ -212,6 +212,7 @@
 #define TRAINER_BACK_PIC_GABRIELLE              10
 #define TRAINER_BACK_PIC_STEVEN                 11
 #define TRAINER_BACK_PIC_OSRID                  12
+#define TRAINER_BACK_PIC_EDEN                   13   // Dreamstone Ruination: Eden beside the player (the slip's double; user's sprite recoloured, tools/art/eden_back)
 
 
 #define FACILITY_CLASS_HIKER                 0x0

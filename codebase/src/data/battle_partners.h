@@ -155,3 +155,240 @@ F_TRAINER_FEMALE |
             },
         },
     },
+#line 66
+    [DIFFICULTY_NORMAL][PARTNER_DR_EDEN_SLIP_1] =
+    {
+#line 67
+        .trainerName = _("Eden"),
+#line 68
+        .trainerClass = TRAINER_CLASS_BRIGAND,
+#line 69
+        .trainerPic = TRAINER_BACK_PIC_EDEN,
+        .encounterMusic_gender =
+#line 70
+F_TRAINER_FEMALE | 
+#line 71
+            TRAINER_ENCOUNTER_MUSIC_FEMALE,
+        .partySize = 3,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 73
+            .nickname = COMPOUND_STRING("Pilfer"),
+#line 73
+            .species = SPECIES_THIEVUL,
+#line 73
+            .gender = TRAINER_MON_MALE,
+#line 73
+            .heldItem = ITEM_LIGHT_CLAY,
+#line 77
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 75
+            .ability = ABILITY_PRANKSTER,
+#line 74
+            .lvl = 25,
+            .nature = NATURE_HARDY,
+#line 76
+            .isShiny = TRUE,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 77
+                MOVE_BADDY_BAD,
+                MOVE_GLARE,
+                MOVE_HEX,
+                MOVE_PARTING_SHOT,
+            },
+            },
+            {
+#line 82
+            .species = SPECIES_TINKATINK,
+#line 82
+            .gender = TRAINER_MON_FEMALE,
+#line 84
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 83
+            .lvl = 25,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 85
+            .species = SPECIES_GLIMMET,
+#line 85
+            .gender = TRAINER_MON_FEMALE,
+#line 88
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 87
+            .ability = ABILITY_CORROSION,
+#line 86
+            .lvl = 24,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 88
+                MOVE_TOXIC,
+                MOVE_ANCIENT_POWER,
+                MOVE_ACID_SPRAY,
+                MOVE_MORTAL_SPIN,
+            },
+            },
+        },
+    },
+#line 93
+    [DIFFICULTY_NORMAL][PARTNER_DR_EDEN_SLIP_2] =
+    {
+#line 94
+        .trainerName = _("Eden"),
+#line 95
+        .trainerClass = TRAINER_CLASS_BRIGAND,
+#line 96
+        .trainerPic = TRAINER_BACK_PIC_EDEN,
+        .encounterMusic_gender =
+#line 97
+F_TRAINER_FEMALE | 
+#line 98
+            TRAINER_ENCOUNTER_MUSIC_FEMALE,
+        .partySize = 3,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 100
+            .nickname = COMPOUND_STRING("Pilfer"),
+#line 100
+            .species = SPECIES_THIEVUL,
+#line 100
+            .gender = TRAINER_MON_MALE,
+#line 100
+            .heldItem = ITEM_LIGHT_CLAY,
+#line 104
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 102
+            .ability = ABILITY_PRANKSTER,
+#line 101
+            .lvl = 25,
+            .nature = NATURE_HARDY,
+#line 103
+            .isShiny = TRUE,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 104
+                MOVE_BADDY_BAD,
+                MOVE_GLARE,
+                MOVE_HEX,
+                MOVE_PARTING_SHOT,
+            },
+            },
+            {
+#line 109
+            .species = SPECIES_FRIGIBAX,
+#line 109
+            .gender = TRAINER_MON_FEMALE,
+#line 111
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 110
+            .lvl = 25,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 112
+            .species = SPECIES_GLIMMET,
+#line 112
+            .gender = TRAINER_MON_FEMALE,
+#line 115
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 114
+            .ability = ABILITY_CORROSION,
+#line 113
+            .lvl = 24,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 115
+                MOVE_TOXIC,
+                MOVE_ANCIENT_POWER,
+                MOVE_ACID_SPRAY,
+                MOVE_MORTAL_SPIN,
+            },
+            },
+        },
+    },
+#line 120
+    [DIFFICULTY_NORMAL][PARTNER_DR_EDEN_SLIP_3] =
+    {
+#line 121
+        .trainerName = _("Eden"),
+#line 122
+        .trainerClass = TRAINER_CLASS_BRIGAND,
+#line 123
+        .trainerPic = TRAINER_BACK_PIC_EDEN,
+        .encounterMusic_gender =
+#line 124
+F_TRAINER_FEMALE | 
+#line 125
+            TRAINER_ENCOUNTER_MUSIC_FEMALE,
+        .partySize = 3,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 127
+            .nickname = COMPOUND_STRING("Pilfer"),
+#line 127
+            .species = SPECIES_THIEVUL,
+#line 127
+            .gender = TRAINER_MON_MALE,
+#line 127
+            .heldItem = ITEM_LIGHT_CLAY,
+#line 131
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 129
+            .ability = ABILITY_PRANKSTER,
+#line 128
+            .lvl = 25,
+            .nature = NATURE_HARDY,
+#line 130
+            .isShiny = TRUE,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 131
+                MOVE_BADDY_BAD,
+                MOVE_GLARE,
+                MOVE_HEX,
+                MOVE_PARTING_SHOT,
+            },
+            },
+            {
+#line 136
+            .species = SPECIES_TEDDIURSA,
+#line 136
+            .gender = TRAINER_MON_FEMALE,
+#line 138
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 137
+            .lvl = 25,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 139
+            .species = SPECIES_GLIMMET,
+#line 139
+            .gender = TRAINER_MON_FEMALE,
+#line 142
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 141
+            .ability = ABILITY_CORROSION,
+#line 140
+            .lvl = 24,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 142
+                MOVE_TOXIC,
+                MOVE_ANCIENT_POWER,
+                MOVE_ACID_SPRAY,
+                MOVE_MORTAL_SPIN,
+            },
+            },
+        },
+    },

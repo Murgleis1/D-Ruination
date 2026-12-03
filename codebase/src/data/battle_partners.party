@@ -62,3 +62,84 @@ Zoroark-Hisui
 Level: 33
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
+
+=== PARTNER_DR_EDEN_SLIP_1 ===
+Name: Eden
+Class: Brigand
+Pic: Eden
+Gender: Female
+Music: Female
+
+Pilfer (Thievul) (M) @ Light Clay
+Level: 25
+Ability: Prankster
+Shiny: Yes
+- Baddy Bad
+- Glare
+- Hex
+- Parting Shot
+
+Tinkatink (F)
+Level: 25
+
+Glimmet (F)
+Level: 24
+Ability: Corrosion
+- Toxic
+- Ancient Power
+- Acid Spray
+- Mortal Spin
+
+=== PARTNER_DR_EDEN_SLIP_2 ===
+Name: Eden
+Class: Brigand
+Pic: Eden
+Gender: Female
+Music: Female
+
+Pilfer (Thievul) (M) @ Light Clay
+Level: 25
+Ability: Prankster
+Shiny: Yes
+- Baddy Bad
+- Glare
+- Hex
+- Parting Shot
+
+Frigibax (F)
+Level: 25
+
+Glimmet (F)
+Level: 24
+Ability: Corrosion
+- Toxic
+- Ancient Power
+- Acid Spray
+- Mortal Spin
+
+=== PARTNER_DR_EDEN_SLIP_3 ===
+Name: Eden
+Class: Brigand
+Pic: Eden
+Gender: Female
+Music: Female
+
+Pilfer (Thievul) (M) @ Light Clay
+Level: 25
+Ability: Prankster
+Shiny: Yes
+- Baddy Bad
+- Glare
+- Hex
+- Parting Shot
+
+Teddiursa (F)
+Level: 25
+
+Glimmet (F)
+Level: 24
+Ability: Corrosion
+- Toxic
+- Ancient Power
+- Acid Spray
+- Mortal Spin
