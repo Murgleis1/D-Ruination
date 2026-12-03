@@ -1,4 +1,105 @@
-# Archbishop Ambrose after Trial 1 (approved by the user 2026-12-02)
+# Archbishop Ambrose after Trial 1: draft v2 (awaiting the user's approval)
+
+**Why v2 (user 2026-12-02):** a talk this important would not happen in the open nave; he would take the player into
+his private study. "Took" the Wraith Badge is wrong: it was earned. The rest audited against the story so far.
+
+## Staging
+
+1. **The nave.** After the first badge Ambrose stands at the altar, as now. Spoken to: a short greeting, then he asks
+   the player to walk with him.
+2. **The walk.** He walks to the chancel's east door (his study) and the player follows him through it.
+3. **The study.** He goes round to his chair behind the desk; the player stops before it, between the visitor chairs.
+   The novice clerk is at the desk; Ambrose sends him out (he walks out the door) and the talk happens there.
+4. **Afterwards** Ambrose stays at his desk in the study; the nave's altar is empty.
+
+## Lines (nameplate "Ambrose"; the clerk gets no nameplate and has no lines here)
+
+**In the nave, opening if the Rufflet was rescued** *(positive; the user's approved line A, unchanged)*:
+"So you're the Rainhawk who pulled Loulan's Rufflet from the Marauders on Route 11. She has spoken of little else at
+supper, to the bishops' great weariness. Few would chase armed thieves through Hollow Hill for a chick that wasn't
+theirs."
+
+**In the nave, opening otherwise** *(neutral)*: "You'll be the Rainhawk, then."
+
+**In the nave, for everyone:**
+- N1 *(neutral)*: "I am Ambrose Caymen, Archbishop of the Order. Lord Kimaris's Braviary reached me this morning with
+  word that you had earned his Wraith Badge, and that you would call on me before you climbed."
+- N2 *(neutral)*: "Come, walk with me to my study. Half the bishops in the Citadel cross this nave before supper, and
+  I would rather we spoke behind a closed door."
+
+**In the study:**
+- S1 *(neutral, to the clerk)*: "Leave us a while, and close the door on your way out. The letters will keep until
+  morning."
+- S2 *(neutral)*: "Cadmus wrote to me as well, from Pelluca. A prisoner's blast split the floor of our hall there,
+  and he tells me you went down into the ice beneath it. He also says you carry something he would not trust to a
+  letter."
+- S3 *(neutral)*: "Cadmus seldom keeps anything from me. I've thought of little else since his letter came. What did
+  you find down there, Rainhawk?"
+- *(narration)* "{PLAYER} handed the Sparkling Opal to Archbishop Ambrose." *(the Opal leaves the bag)*
+- S4 *(positive)*: "Arceus preserve us... A Sparkling Opal. The doctrine holds that they form only where Arceus has
+  set foot in this world. For centuries the Order has had nothing of them but whispers and a handful of sightings no
+  one could prove."
+- S5 *(positive)*: "And it lay beneath Pelluca, in a shrine older than the Empire. Someone knelt to Arceus in that ice
+  before Cormor ever raised a banner. This is the first true proof of Arceus that any of us has held in centuries,
+  Rainhawk."
+- *(narration, optional; see question 2)* "Ambrose turned the Opal over in his hands for a long while before he set it
+  down."
+- S6 *(neutral)*: "It goes up to the Sanctum tonight, under guard. I mean to see that shrine with my own eyes once the
+  mountain is quiet again."
+- S7 *(neutral)*: "Take this ring. It was blessed in the Sanctum for pilgrims on the high roads, and while you wear it
+  the weaker wild Pokémon will keep their distance."
+  - "{PLAYER} received the Warding Ring!"
+- S8 *(neutral)*: "And for going down into the ice beneath Pelluca, choose one of these from the reliquary."
+  - The choice: Never-Melt Ice, Metal Coat or Soft Sand.
+- S9 *(negative)*: "Now, the mountain. Since the grey robes came I've kept a Templar at the head of the Mirroh trail,
+  with orders to turn back anyone I hadn't seen myself. Lord Kimaris believes those robes are why his dead won't rest,
+  and I've no cause to doubt him."
+- S10 *(negative)*: "My bishops have counselled me to keep my Templars home this winter. You'll climb without them, I'm
+  afraid. My man on the trail will let you pass now." *(sets `FLAG_DR_AMBROSE_MET`)*
+- S11 *(positive)*: "Arceus keep you on the mountain, Rainhawk. Once you've reported to Lord Kimaris, come and tell me
+  what you saw up there."
+
+**Spoken to again (in the study):** "The Opal sits in the Sanctum now, under guard day and night. I've been up to look
+at it four times since vespers. Go carefully on Mt. Mirroh, Rainhawk."
+
+## What the audit changed, and why
+
+- **"Taken" the badge:** now "earned", as the Route 13 guard already says.
+- **"Come up, these steps...":** gone; the talk is in the study.
+- **Cadmus:** v1 never mentioned him, though Cadmus is the one who sent the player to Ambrose with the Opal and the two
+  are old friends. Now Ambrose has Cadmus's letter, which is how he knows about the blast and the ice. Cadmus would
+  not name the Opal in a letter, so it is still a reveal. "Cadmus seldom keeps anything from me" is quiet dramatic
+  irony: Cadmus holds back from him over the Joustroll egg (bible 07).
+- **"Where my own Templars feared to tread":** gone. The Pelluca Templars hung the rope and remarked on the cold; nothing
+  says they were afraid.
+- **"Not one of us has ever held one":** now matches canon: whispers and unproven sightings, and the first physical
+  proof in centuries.
+- **"What you've carried up this mountain" / "Arceus walked here":** the shrine is under Pelluca, not here.
+- **"The ones the old soldiers call the Swords of Ruin":** invented and off; in Chapter 1 everyone says "grey robes"
+  (see question 1).
+- **"Go up and see what those robes are digging for":** Kimaris already gave that charge and his permission. Ambrose
+  now explains his own Templar's gate instead (why the player had to see him first), and backs Kimaris.
+- **"I would send a company of Templars myself, but voices in my chapter house...":** now his bishops' counsel, stated
+  plainly, which keeps the hint at the cult-aligned bishops without him confiding in a stranger.
+- **The farewell:** Kimaris asked for the report first ("we'll speak with Cadmus and Ambrose afterwards"), so Ambrose
+  says to come once the player has reported to Kimaris.
+- **The ring:** "the wild things will keep their distance" overstated it; only weaker ones do.
+- **S6** seeds the chapter's end, where Ambrose goes to Pelluca with Cadmus to study the shrine.
+
+## Questions
+
+1. **The cult's name.** Should Ambrose say "Swords of Ruin" here (bible 20 says he talks about them), or keep to
+   "grey robes" like everyone else in Chapter 1 and save the name? I lean to "grey robes".
+2. **The narration line** about turning the Opal over in his hands: a faint hint at his covetousness (bible 07).
+   Keep it or cut it?
+3. **The study clerk's line** today says "His Grace has gone up to pray", but Ambrose is not at the Citadel before the
+   first Trial. Suggested: "His Grace is away from the Citadel and left word that his letters must wait for him. I
+   can take a message. The pile on his desk is already taller than I am." After Trial 1 the clerk is sent out in
+   the scene and does not come back.
+
+---
+
+# v1 (built 2026-12-02, superseded by v2)
 
 **Where:** the cathedral's chancel, at the altar. He appears only once the Wraith Badge is won (`FLAG_BADGE01_GET`).
 Before that the visit ends with Loulan, as now.
