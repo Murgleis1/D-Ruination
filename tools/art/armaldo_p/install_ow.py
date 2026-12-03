@@ -1,8 +1,8 @@
 """Install the slip's overworld objects (user 2026-12-03; art: ow_primal.py option B, "the great mane", and
 dark_fireball.py):
-  OBJ_EVENT_GFX_DR_ARMALDO              347  the Armaldo before the change (the user's sheet), 64x64
+  OBJ_EVENT_GFX_DR_ARMALDO              347  the Armaldo before the change: the game's own 32x32 (user: size A)
   OBJ_EVENT_GFX_DR_ARMALDO_GLOW         348  the same, in the light that closes round it
-  OBJ_EVENT_GFX_DR_ARMALDO_PRIMAL       349  Primal Armaldo, the great mane (B), 64x64
+  OBJ_EVENT_GFX_DR_ARMALDO_PRIMAL       349  Primal Armaldo, the great mane (B), 32x32
   OBJ_EVENT_GFX_DR_ARMALDO_PRIMAL_GLOW  350  the same, glowing as it rushes in
   OBJ_EVENT_GFX_DR_DARK_FIREBALL        351  Crowley's Infernal Parade, 32x32, flickering as it flies
   OBJ_EVENT_GFX_DR_IMPACT_DARK          352  the summit's hit spark (DR_IMPACT's frames) in the fireball's violets
@@ -15,7 +15,7 @@ import numpy as np
 from PIL import Image
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.normpath(os.path.join(H, '..', '..', '..')); C = os.path.join(R, 'codebase')
 sys.path.insert(0, H)
-import ow_primal, dark_fireball
+import ow_primal, dark_fireball, ow_size
 PEOPLE = os.path.join(C, 'graphics/object_events/pics/people')
 
 def nine(cells):          # rows: 0 down, 1 left, 2 right, 3 up; frames stand, step, stand, step
@@ -47,19 +47,21 @@ def glowpal(pal, k=0.6):
     return [pal[0]] + [tuple(int(v * (1 - k) + 255 * k) for v in c) for c in pal[1:]]
 
 GFX = [  # suffix, Camel, pic stem, pal stem, w, h
-    ('ARMALDO', 'DrArmaldo', 'dr_armaldo', 'dr_armaldo', 64, 64),
-    ('ARMALDO_GLOW', 'DrArmaldoGlow', 'dr_armaldo', 'dr_armaldo_glow', 64, 64),
-    ('ARMALDO_PRIMAL', 'DrArmaldoPrimal', 'dr_armaldo_primal', 'dr_armaldo_primal', 64, 64),
-    ('ARMALDO_PRIMAL_GLOW', 'DrArmaldoPrimalGlow', 'dr_armaldo_primal', 'dr_armaldo_primal_glow', 64, 64),
+    ('ARMALDO', 'DrArmaldo', 'dr_armaldo', 'dr_armaldo', 32, 32),
+    ('ARMALDO_GLOW', 'DrArmaldoGlow', 'dr_armaldo', 'dr_armaldo_glow', 32, 32),
+    ('ARMALDO_PRIMAL', 'DrArmaldoPrimal', 'dr_armaldo_primal', 'dr_armaldo_primal', 32, 32),
+    ('ARMALDO_PRIMAL_GLOW', 'DrArmaldoPrimalGlow', 'dr_armaldo_primal', 'dr_armaldo_primal_glow', 32, 32),
     ('DARK_FIREBALL', 'DrDarkFireball', 'dr_dark_fireball', 'dr_dark_fireball', 32, 32),
     ('IMPACT_DARK', 'DrImpactDark', 'dr_impact', 'dr_impact_dark', 32, 32),
 ]
 FIRST_GFX, FIRST_TAG = 347, 0x11A0
 
 def art():
-    C4 = ow_primal.cells(ow_primal.sheet())
+    # the size (user 2026-12-03, "the games own, so size A, looks the best"): the game's own 32x32 overworld Armaldo,
+    # the same art and colours as the user's sheet, at follower size; the Primal's great mane sized to it
+    C4 = ow_size.game32()
     idx, pal = quantize(nine(C4)); save('dr_armaldo', idx, pal); save_pal('dr_armaldo_glow', glowpal(pal))
-    P = ow_primal.build('B')
+    P = ow_size.primal(C4)
     idx, pal = quantize(nine(P)); save('dr_armaldo_primal', idx, pal); save_pal('dr_armaldo_primal_glow', glowpal(pal))
     fr = [dark_fireball.frame(k) for k in range(3)]
     idx, pal = quantize([fr[i] for i in (0, 0, 0, 1, 2, 1, 2, 1, 2)]); save('dr_dark_fireball', idx, pal)
@@ -99,7 +101,7 @@ def wire():
           'const u16 gObjectEventPal_DrOsridSeated[] = INCBIN_U16("graphics/object_events/pics/people/osrid_seated.gbapal");\n')
     picname = {'dr_armaldo': 'DrArmaldo', 'dr_armaldo_primal': 'DrArmaldoPrimal', 'dr_dark_fireball': 'DrDarkFireball', 'dr_impact': 'DrImpact'}
     tables = ''.join('static const struct SpriteFrameImage sPicTable_%s[] = { overworld_ascending_frames(gObjectEventPic_%s, %d, %d), };\n'
-                     % (picname[st], picname[st], 8 if st.startswith('dr_armaldo') else 4, 8 if st.startswith('dr_armaldo') else 4)
+                     % (picname[st], picname[st], 4, 4)
                      for st in stems)
     block(os.path.join(C, 'src/data/object_events/object_event_pic_tables.h'), tables,
           'static const struct SpriteFrameImage sPicTable_DrOsridSeated[] = { overworld_ascending_frames(gObjectEventPic_DrOsridSeated, 2, 4), };\n')
@@ -145,7 +147,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Dr%s = {
     open(p, 'w').write(s)
     p = os.path.join(C, 'spritesheet_rules.mk'); s = open(p).read()
     s = re.sub(r'\n# DR_SLIP_OW begin.*?# DR_SLIP_OW end\n', '\n', s, flags=re.S)
-    rules = ''.join('\n$(OBJEVENTGFXDIR)/people/%s.4bpp: %%.4bpp: %%.png\n\t$(GFX) $< $@ -mwidth %d -mheight %d\n' % (st, 8 if st.startswith('dr_armaldo') else 4, 8 if st.startswith('dr_armaldo') else 4) for st in stems if st != 'dr_impact')
+    rules = ''.join('\n$(OBJEVENTGFXDIR)/people/%s.4bpp: %%.4bpp: %%.png\n\t$(GFX) $< $@ -mwidth %d -mheight %d\n' % (st, 4, 4) for st in stems if st != 'dr_impact')
     a = '$(OBJEVENTGFXDIR)/people/osrid_seated.4bpp: %.4bpp: %.png\n\t$(GFX) $< $@ -mwidth 2 -mheight 4\n'
     s = s.replace(a, a + '\n# DR_SLIP_OW begin' + rules + '# DR_SLIP_OW end\n')
     open(p, 'w').write(s)
