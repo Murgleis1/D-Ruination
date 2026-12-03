@@ -16,6 +16,9 @@ LOSE = os.environ.get('LOSE') == '1'
 _src = open(os.path.join(P, 'mt_mirroh_people_walk.py')).read().split('sheet(OUT, cols=5)')[0]
 exec(compile(_src, 'mt_mirroh_people_walk', 'exec'))
 OUT = '/home/claude/repo/assets/ancient_cormoria_reference/ingame_slip_story%s.png' % ('_lose' if LOSE else '')
+_summit = [x for x in shots if x[0].startswith('summit box')][:12]
+if _summit:
+    _keep = list(shots); shots[:] = _summit; sheet('/home/claude/repo/assets/mt_mirroh_reference/ingame_summit_eden_lying.png', cols=4); shots[:] = _keep
 shots.clear()
 open('/tmp/slip_arrival.state', 'wb').write(bytes(g.state()))
 
@@ -168,7 +171,7 @@ for k in range(200):
 g.run(200)
 check('7. home: Pelluca\'s chapel (8,13)', on('PellucaTemplarHall') and where(g)[0] == (8, 13), where(g))
 check('7. FLAG_DR_SLIP_DONE', flag('FLAG_DR_SLIP_DONE'))
-o = objs(); check('7. Cadmus, Ambrose, Kimaris, Eden there', {(6, 10), (10, 10), (9, 13), (7, 13)} <= set(o.values()), o)
+o = objs(); check('7. Cadmus, Ambrose, Kimaris, Eden (slumped) there', {(6, 10), (10, 10), (9, 13), (7, 13)} <= set(o.values()), o)
 shot('7. home')
 sheet(OUT, cols=5)
 print('ALL OK' if ok_all else 'SOME PROBLEMS')

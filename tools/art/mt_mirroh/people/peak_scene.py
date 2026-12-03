@@ -20,7 +20,7 @@ PEAK_OBJS = [
     # one tile up from the mock's (23,19): from (23,18) her sight covers the stair's foot, so she cannot be skirted
     obj('ROWENA', 'DR_ACOLYTE', 23, 18, 'R', 'DR_MM_Rowena', sight=2),
     obj('URBANUS', 'DR_CARDINAL', 25, 12, 'U', 'DR_MM_SummitPerson', 'FLAG_DR_MM_SUMMIT_DONE'),
-    obj('EDEN', 'EDEN', 27, 12, 'L', 'DR_MM_SummitPerson', 'FLAG_DR_MM_SUMMIT_DONE'),
+    obj('EDEN', 'DR_EDEN_COLLAPSED', 27, 12, 'L', 'DR_MM_SummitPerson', 'FLAG_DR_MM_SUMMIT_DONE'),   # lying hurt in the snow (user 2026-12-03)
     # the late ones wait below the stairs, off screen, and walk up
     obj('BARADUS', 'BARADUS', 24, 19, 'U', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),
     obj('CRAB', 'SPECIES_SHINY(CRABOMINABLE)', 25, 19, 'U', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),

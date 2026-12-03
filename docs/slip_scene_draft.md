@@ -33,7 +33,7 @@ Nameplates: Kimaris, Eden, and "Nomad" for Osrid; narration has none.
 - **Kimaris** *(neutral)*: "Are you both all right? I saw that beast drink in the shard's light and change before my
   eyes. Forgive me for leaving you to face it."
 - **Eden** *(negative)*: "I'm fine... I'm only... tired..."
-- *(narration)* "Eden's legs gave way beneath her."
+- *(narration, as she sinks down kneeling, her head bowed)* "Eden's legs gave way beneath her."
 - **Nomad** *(negative, the user's line)*: "We need to get out of here. I don't know how much longer she can stay out
   here."
 - **Kimaris** *(neutral)*: "Agreed. Crowley and I can feel a pull from the altar ahead, the same as your shard's.

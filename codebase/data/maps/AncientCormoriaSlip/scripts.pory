@@ -22,6 +22,7 @@ script DR_Slip_OnTransition {
     setflag(FLAG_TEMP_16)
     setflag(FLAG_TEMP_17)
     setflag(FLAG_TEMP_18)
+    setflag(FLAG_TEMP_1A)
     if (flag(FLAG_DR_SLIP_INTRO_DONE)) {
         setflag(FLAG_TEMP_19)
         getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
@@ -350,6 +351,12 @@ script DR_Slip_Ambush {
     closemessage
     hideportrait
     speakername(NULL)
+    copyvar(VAR_TEMP_5, VAR_TEMP_1)
+    addvar(VAR_TEMP_5, 1)
+    setobjectxyperm(11, VAR_TEMP_0, VAR_TEMP_5)
+    removeobject(1)
+    clearflag(FLAG_TEMP_1A)
+    addobject(11)
     playse(SE_FALL)
     msgbox(format("Eden's legs gave way beneath her."))
     closemessage
@@ -380,11 +387,9 @@ script DR_Slip_Ambush {
         applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_fast_left * 2 walk_fast_up * 6 face_up))
         waitmovement(0)
     }
-    setobjectxy(1, 23, 7)
+    setobjectxy(11, 23, 7)
     setobjectxy(7, 25, 7)
     setobjectxy(8, 26, 7)
-    applymovement(1, moves(face_up))
-    waitmovement(0)
     applymovement(7, moves(face_up))
     waitmovement(0)
     applymovement(8, moves(face_up))

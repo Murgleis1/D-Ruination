@@ -203,6 +203,8 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrArmaldoPr
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrArmaldoPrimalGlow;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrDarkFireball;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrImpactDark;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrEdenSlumped;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrEdenCollapsed;
 // DR_SLIP_OW extern end
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Roxanne;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Brawly;
@@ -466,6 +468,8 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DR_ARMALDO_PRIMAL_GLOW] = &gObjectEventGraphicsInfo_DrArmaldoPrimalGlow,
     [OBJ_EVENT_GFX_DR_DARK_FIREBALL] = &gObjectEventGraphicsInfo_DrDarkFireball,
     [OBJ_EVENT_GFX_DR_IMPACT_DARK] = &gObjectEventGraphicsInfo_DrImpactDark,
+    [OBJ_EVENT_GFX_DR_EDEN_SLUMPED] = &gObjectEventGraphicsInfo_DrEdenSlumped,
+    [OBJ_EVENT_GFX_DR_EDEN_COLLAPSED] = &gObjectEventGraphicsInfo_DrEdenCollapsed,
     // DR_SLIP_OW end
     [OBJ_EVENT_GFX_PALE_VELUZA] = &gObjectEventGraphicsInfo_PaleVeluza,
     [OBJ_EVENT_GFX_MERCHANTMAN] = &gObjectEventGraphicsInfo_Merchantman,

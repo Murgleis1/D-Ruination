@@ -53,6 +53,8 @@ GFX = [  # suffix, Camel, pic stem, pal stem, w, h
     ('ARMALDO_PRIMAL_GLOW', 'DrArmaldoPrimalGlow', 'dr_armaldo_primal', 'dr_armaldo_primal_glow', 32, 32),
     ('DARK_FIREBALL', 'DrDarkFireball', 'dr_dark_fireball', 'dr_dark_fireball', 32, 32),
     ('IMPACT_DARK', 'DrImpactDark', 'dr_impact', 'dr_impact_dark', 32, 32),
+    ('EDEN_SLUMPED', 'DrEdenSlumped', 'dr_eden_slumped', 'dr_eden_slumped', 16, 32),   # Eden's legs give way (user 2026-12-03; tools/npc/eden_slumped, option A)
+    ('EDEN_COLLAPSED', 'DrEdenCollapsed', 'dr_eden_collapsed', 'dr_eden_collapsed', 32, 32),   # Eden lying hurt on Mt. Mirroh's summit (user 2026-12-03; option B)
 ]
 FIRST_GFX, FIRST_TAG = 347, 0x11A0
 
@@ -65,6 +67,9 @@ def art():
     idx, pal = quantize(nine(P)); save('dr_armaldo_primal', idx, pal); save_pal('dr_armaldo_primal_glow', glowpal(pal))
     fr = [dark_fireball.frame(k) for k in range(3)]
     idx, pal = quantize([fr[i] for i in (0, 0, 0, 1, 2, 1, 2, 1, 2)]); save('dr_dark_fireball', idx, pal)
+    sys.path.insert(0, os.path.join(R, 'tools/npc/eden_slumped')); import eden_slumped as ES
+    g = ES.sitting(); im = Image.fromarray(np.tile(g, (1, 9))); im.putpalette(ES.PAL); im.save(os.path.join(PEOPLE, 'dr_eden_slumped.png'))
+    g = ES.lying(); im = Image.fromarray(np.tile(g, (1, 9))); im.putpalette(ES.PAL); im.save(os.path.join(PEOPLE, 'dr_eden_collapsed.png'))
     imp = dark_fireball.impact(); frames = [imp[:, i * 32:(i + 1) * 32] for i in range(imp.shape[1] // 32)]
     _, pal = quantize(frames)
     # the dark spark keeps DR_IMPACT's own frames and index order: map its palette entry for entry
@@ -99,9 +104,11 @@ def wire():
     pals = ''.join('const u16 gObjectEventPal_%s[] = INCBIN_U16("graphics/object_events/pics/people/%s.gbapal");\n' % (g[1], g[3]) for g in GFX)
     block(os.path.join(C, 'src/data/object_events/object_event_graphics.h'), pics + pals,
           'const u16 gObjectEventPal_DrOsridSeated[] = INCBIN_U16("graphics/object_events/pics/people/osrid_seated.gbapal");\n')
-    picname = {'dr_armaldo': 'DrArmaldo', 'dr_armaldo_primal': 'DrArmaldoPrimal', 'dr_dark_fireball': 'DrDarkFireball', 'dr_impact': 'DrImpact'}
+    picname = {'dr_armaldo': 'DrArmaldo', 'dr_armaldo_primal': 'DrArmaldoPrimal', 'dr_dark_fireball': 'DrDarkFireball', 'dr_impact': 'DrImpact',
+               'dr_eden_slumped': 'DrEdenSlumped', 'dr_eden_collapsed': 'DrEdenCollapsed'}
+    dims = {g[2]: (g[4] // 8, g[5] // 8) for g in GFX}
     tables = ''.join('static const struct SpriteFrameImage sPicTable_%s[] = { overworld_ascending_frames(gObjectEventPic_%s, %d, %d), };\n'
-                     % (picname[st], picname[st], 4, 4)
+                     % (picname[st], picname[st], dims[st][0], dims[st][1])
                      for st in stems)
     block(os.path.join(C, 'src/data/object_events/object_event_pic_tables.h'), tables,
           'static const struct SpriteFrameImage sPicTable_DrOsridSeated[] = { overworld_ascending_frames(gObjectEventPic_DrOsridSeated, 2, 4), };\n')
@@ -147,7 +154,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Dr%s = {
     open(p, 'w').write(s)
     p = os.path.join(C, 'spritesheet_rules.mk'); s = open(p).read()
     s = re.sub(r'\n# DR_SLIP_OW begin.*?# DR_SLIP_OW end\n', '\n', s, flags=re.S)
-    rules = ''.join('\n$(OBJEVENTGFXDIR)/people/%s.4bpp: %%.4bpp: %%.png\n\t$(GFX) $< $@ -mwidth %d -mheight %d\n' % (st, 4, 4) for st in stems if st != 'dr_impact')
+    rules = ''.join('\n$(OBJEVENTGFXDIR)/people/%s.4bpp: %%.4bpp: %%.png\n\t$(GFX) $< $@ -mwidth %d -mheight %d\n' % (st, dims[st][0], dims[st][1]) for st in stems if st != 'dr_impact')
     a = '$(OBJEVENTGFXDIR)/people/osrid_seated.4bpp: %.4bpp: %.png\n\t$(GFX) $< $@ -mwidth 2 -mheight 4\n'
     s = s.replace(a, a + '\n# DR_SLIP_OW begin' + rules + '# DR_SLIP_OW end\n')
     open(p, 'w').write(s)

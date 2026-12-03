@@ -373,8 +373,10 @@
 #define OBJ_EVENT_GFX_DR_ARMALDO_PRIMAL_GLOW          350   // the Ancient Cormoria slip (user 2026-12-03)
 #define OBJ_EVENT_GFX_DR_DARK_FIREBALL                351   // the Ancient Cormoria slip (user 2026-12-03)
 #define OBJ_EVENT_GFX_DR_IMPACT_DARK                  352   // the Ancient Cormoria slip (user 2026-12-03)
+#define OBJ_EVENT_GFX_DR_EDEN_SLUMPED                 353   // the Ancient Cormoria slip (user 2026-12-03)
+#define OBJ_EVENT_GFX_DR_EDEN_COLLAPSED               354   // the Ancient Cormoria slip (user 2026-12-03)
 // DR_SLIP_OW gfx end
-#define NUM_OBJ_EVENT_GFX                          353
+#define NUM_OBJ_EVENT_GFX                          355
 
 
 // These are dynamic object gfx ids.
@@ -538,6 +540,8 @@
 #define OBJ_EVENT_PAL_TAG_DR_ARMALDO_PRIMAL_GLOW  0x11A3
 #define OBJ_EVENT_PAL_TAG_DR_DARK_FIREBALL        0x11A4
 #define OBJ_EVENT_PAL_TAG_DR_IMPACT_DARK          0x11A5
+#define OBJ_EVENT_PAL_TAG_DR_EDEN_SLUMPED         0x11A6
+#define OBJ_EVENT_PAL_TAG_DR_EDEN_COLLAPSED       0x11A7
 // DR_SLIP_OW pal end
 #define OBJ_EVENT_PAL_TAG_DR_IMPACT             0x119D
 #define OBJ_EVENT_PAL_TAG_DR_URBANUS_REMAINS    0x119C

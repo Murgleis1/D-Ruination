@@ -80,10 +80,10 @@ def line(k):
     return says(who, text, portrait, expr)
 
 # ---------------------------------------------------------------- the slip's objects
-EDEN, KIM_S, ARM, ARM_GLOW, PRIMAL, PRIMAL_GLOW, KIM_N, CROWLEY, FIREBALL, SPARK = range(1, 11)
+EDEN, KIM_S, ARM, ARM_GLOW, PRIMAL, PRIMAL_GLOW, KIM_N, CROWLEY, FIREBALL, SPARK, SLUMP = range(1, 12)
 TF = {ARM: 'FLAG_TEMP_11', ARM_GLOW: 'FLAG_TEMP_12', PRIMAL: 'FLAG_TEMP_13', PRIMAL_GLOW: 'FLAG_TEMP_14',
       KIM_N: 'FLAG_TEMP_15', CROWLEY: 'FLAG_TEMP_16', FIREBALL: 'FLAG_TEMP_17', SPARK: 'FLAG_TEMP_18',
-      KIM_S: 'FLAG_TEMP_19'}
+      KIM_S: 'FLAG_TEMP_19', SLUMP: 'FLAG_TEMP_1A'}
 
 def obj(gfx, x, y, mv, script='0x0', flag='0', sight='0'):
     return {"graphics_id": gfx, "x": x, "y": y, "elevation": 3, "movement_type": mv, "movement_range_x": 0,
@@ -101,6 +101,7 @@ OBJS = [
     obj('OBJ_EVENT_GFX_SPECIES_SHINY(SPIRITOMB)', 21, 12, 'MOVEMENT_TYPE_FACE_RIGHT', flag=TF[CROWLEY]),
     obj('OBJ_EVENT_GFX_DR_DARK_FIREBALL', 22, 12, 'MOVEMENT_TYPE_FACE_RIGHT', flag=TF[FIREBALL]),
     obj('OBJ_EVENT_GFX_DR_IMPACT_DARK', 24, 12, 'MOVEMENT_TYPE_FACE_DOWN', flag=TF[SPARK]),
+    obj('OBJ_EVENT_GFX_DR_EDEN_SLUMPED', 24, 14, 'MOVEMENT_TYPE_FACE_DOWN', flag=TF[SLUMP]),   # her legs give way (user 2026-12-03)
     obj('OBJ_EVENT_GFX_POKE_BALL', 47, 47, 'MOVEMENT_TYPE_LOOK_AROUND', 'Common_EventScript_FindItem', 'FLAG_DR_ITEM_SLIP_FULL_RESTORE', 'ITEM_FULL_RESTORE'),
     obj('OBJ_EVENT_GFX_POKE_BALL', 42, 28, 'MOVEMENT_TYPE_LOOK_AROUND', 'Common_EventScript_FindItem', 'FLAG_DR_ITEM_SLIP_MAX_REVIVE', 'ITEM_MAX_REVIVE'),
     obj('OBJ_EVENT_GFX_POKE_BALL', 5, 35, 'MOVEMENT_TYPE_LOOK_AROUND', 'Common_EventScript_FindItem', 'FLAG_DR_ITEM_SLIP_KINGS_ROCK', 'ITEM_KINGS_ROCK'),
@@ -308,14 +309,18 @@ def after():
     o += '    playmoncry(SPECIES_ARMALDO_PRIMAL, CRY_MODE_FAINT)\n' + move(PRIMAL, 'lock_facing_direction jump_2_right jump_2_right')
     o += hide(PRIMAL, TF[PRIMAL]) + '    waitmoncry\n    playse(SE_M_STRENGTH)\n' + shake(6, 2)
     o += move('OBJ_EVENT_ID_PLAYER', 'face_left') + line('K5') + line('K6')
-    o += move(EDEN, 'walk_in_place_slow_down') + line('E3') + '    playse(SE_FALL)\n' + line('N4')
+    o += move(EDEN, 'walk_in_place_slow_down') + line('E3')
+    # her legs give way: she sinks down where she stands (her slumped frame; user 2026-12-03)
+    o += ('    copyvar(VAR_TEMP_5, VAR_TEMP_1)\n    addvar(VAR_TEMP_5, 1)\n'
+          '    setobjectxyperm(%d, VAR_TEMP_0, VAR_TEMP_5)\n    removeobject(%d)\n' % (SLUMP, EDEN))
+    o += show(SLUMP, TF[SLUMP]) + '    playse(SE_FALL)\n' + line('N4')
     o += line('O1') + line('K7')
     # to the north altar (in the dark), then the Shard
     o += '    fadescreen(FADE_TO_BLACK)\n'
     o += per_x(lambda x: move('OBJ_EVENT_ID_PLAYER', ('walk_fast_right * %d ' % (24 - x) if x < 24 else '') +
                               ('walk_fast_left * %d ' % (x - 24) if x > 24 else '') + 'walk_fast_up * 6 face_up'))
-    o += '    setobjectxy(%d, 23, 7)\n    setobjectxy(%d, 25, 7)\n    setobjectxy(%d, 26, 7)\n' % (EDEN, KIM_N, CROWLEY)
-    o += move(EDEN, 'face_up') + move(KIM_N, 'face_up') + move(CROWLEY, 'face_up')
+    o += '    setobjectxy(%d, 23, 7)\n    setobjectxy(%d, 25, 7)\n    setobjectxy(%d, 26, 7)\n' % (SLUMP, KIM_N, CROWLEY)
+    o += move(KIM_N, 'face_up') + move(CROWLEY, 'face_up')
     o += '    fadescreen(FADE_FROM_BLACK)\n'
     o += line('N5') + '    playse(SE_M_DETECT)\n    fadescreenspeed(FADE_TO_WHITE, 4)\n    fadescreenspeed(FADE_FROM_WHITE, 4)\n'
     o += line('N6') + move(KIM_N, 'face_left') + line('K8')
@@ -342,7 +347,7 @@ HALL_OBJS = [
     obj('OBJ_EVENT_GFX_CADMUS', 6, 10, 'MOVEMENT_TYPE_FACE_RIGHT', 'DR_Hall_Return_Person', 'FLAG_DR_HIDE_HALL_RETURN'),
     obj('OBJ_EVENT_GFX_AMBROSE', 10, 10, 'MOVEMENT_TYPE_FACE_LEFT', 'DR_Hall_Return_Person', 'FLAG_DR_HIDE_HALL_RETURN'),
     obj('OBJ_EVENT_GFX_KIMARIS', 9, 13, 'MOVEMENT_TYPE_FACE_UP', 'DR_Hall_Return_Person', 'FLAG_DR_HIDE_HALL_RETURN'),
-    obj('OBJ_EVENT_GFX_EDEN', 7, 13, 'MOVEMENT_TYPE_FACE_UP', 'DR_Hall_Return_Person', 'FLAG_DR_HIDE_HALL_RETURN'),
+    obj('OBJ_EVENT_GFX_DR_EDEN_SLUMPED', 7, 13, 'MOVEMENT_TYPE_FACE_DOWN', 'DR_Hall_Return_Person', 'FLAG_DR_HIDE_HALL_RETURN'),
 ]
 HALL_PORY = '''// DR_SLIP_RETURN begin (tools/art/ancient_cormoria/slip_scene.py)
 // Home from the slip (user 2026-12-03): Cadmus and Ambrose at the split floor, discussing the ice chamber; Osrid,

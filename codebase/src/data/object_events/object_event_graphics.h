@@ -621,12 +621,16 @@ const u16 gObjectEventPal_DrOsridSeated[] = INCBIN_U16("graphics/object_events/p
 const u32 gObjectEventPic_DrArmaldo[] = INCBIN_U32("graphics/object_events/pics/people/dr_armaldo.4bpp");
 const u32 gObjectEventPic_DrArmaldoPrimal[] = INCBIN_U32("graphics/object_events/pics/people/dr_armaldo_primal.4bpp");
 const u32 gObjectEventPic_DrDarkFireball[] = INCBIN_U32("graphics/object_events/pics/people/dr_dark_fireball.4bpp");
+const u32 gObjectEventPic_DrEdenSlumped[] = INCBIN_U32("graphics/object_events/pics/people/dr_eden_slumped.4bpp");
+const u32 gObjectEventPic_DrEdenCollapsed[] = INCBIN_U32("graphics/object_events/pics/people/dr_eden_collapsed.4bpp");
 const u16 gObjectEventPal_DrArmaldo[] = INCBIN_U16("graphics/object_events/pics/people/dr_armaldo.gbapal");
 const u16 gObjectEventPal_DrArmaldoGlow[] = INCBIN_U16("graphics/object_events/pics/people/dr_armaldo_glow.gbapal");
 const u16 gObjectEventPal_DrArmaldoPrimal[] = INCBIN_U16("graphics/object_events/pics/people/dr_armaldo_primal.gbapal");
 const u16 gObjectEventPal_DrArmaldoPrimalGlow[] = INCBIN_U16("graphics/object_events/pics/people/dr_armaldo_primal_glow.gbapal");
 const u16 gObjectEventPal_DrDarkFireball[] = INCBIN_U16("graphics/object_events/pics/people/dr_dark_fireball.gbapal");
 const u16 gObjectEventPal_DrImpactDark[] = INCBIN_U16("graphics/object_events/pics/people/dr_impact_dark.gbapal");
+const u16 gObjectEventPal_DrEdenSlumped[] = INCBIN_U16("graphics/object_events/pics/people/dr_eden_slumped.gbapal");
+const u16 gObjectEventPal_DrEdenCollapsed[] = INCBIN_U16("graphics/object_events/pics/people/dr_eden_collapsed.gbapal");
 // DR_SLIP_OW end
 
 //SHUBUBU

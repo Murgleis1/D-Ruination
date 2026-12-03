@@ -5257,7 +5257,15 @@ $(OBJEVENTGFXDIR)/people/dr_armaldo_primal.4bpp: %.4bpp: %.png
 
 $(OBJEVENTGFXDIR)/people/dr_dark_fireball.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 4 -mheight 4
+
+$(OBJEVENTGFXDIR)/people/dr_eden_slumped.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+$(OBJEVENTGFXDIR)/people/dr_eden_collapsed.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
 # DR_SLIP_OW end
+
+
 
 
 
