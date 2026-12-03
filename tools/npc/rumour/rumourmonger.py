@@ -101,3 +101,16 @@ if __name__ == '__main__':
         sheet.paste(fl, (x0, y + 14)); d.text((x0, y + 98), 'game scale', fill=(200, 200, 200))
     os.makedirs(os.path.join(R, 'assets/npc_survey'), exist_ok=True)
     sheet.save(os.path.join(R, 'assets/npc_survey/rumourmonger_v1.png')); print(sheet.size)
+
+
+def walker(scheme_name='C  pawnbroker umber', path=None):
+    """The chosen colouring (user 2026-12-02: the pawnbroker) as a 144x32 indexed walker, index 0 transparent."""
+    sc = SCHEMES[scheme_name]; fr = frames()
+    cols = [(0, 255, 0)] + [sc[k] for k in sorted(sc)]
+    idx = np.zeros((32, 144), np.uint8)
+    for f in range(9):
+        r = regions(fr[f], FACING[f])
+        for k in sorted(sc): idx[:, f * 16:(f + 1) * 16][r == k] = 1 + sorted(sc).index(k)
+    im = Image.fromarray(idx, 'P'); im.putpalette([v for c in cols for v in c] + [0] * (768 - 3 * len(cols)))
+    if path: im.save(path)
+    return im
