@@ -180,7 +180,7 @@ DR_R13_TrailGuard_Text_0:
 	.string "Mirroh is yours, Rainhawk. The grey\l"
 	.string "robes have been seen above the\l"
 	.string "switchbacks, so keep your Pokémon\l"
-	.string "close.$"
+	.string "close and your wits about you.$"
 
 DR_R13_TrailGuard_Text_1:
 # 40 "data/maps/Route13/scripts.pory"

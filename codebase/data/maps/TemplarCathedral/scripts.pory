@@ -9,9 +9,9 @@ script DR_Nave_LoulanFlags {
     if (flag(FLAG_DR_LOULAN_REWARD_GIVEN)) {
         clearflag(FLAG_DR_HIDE_NAVE_LOULAN)
     }
-    // Ambrose waits at the altar only once the Wraith Badge is won
+    // Ambrose waits at the altar once the Wraith Badge is won, until he has taken the player to his study
     setflag(FLAG_DR_HIDE_NAVE_AMBROSE)
-    if (flag(FLAG_BADGE01_GET)) {
+    if (flag(FLAG_BADGE01_GET) && !flag(FLAG_DR_AMBROSE_MET) && !flag(FLAG_DR_AMBROSE_STUDY_SCENE)) {
         clearflag(FLAG_DR_HIDE_NAVE_AMBROSE)
     }
 }
@@ -62,71 +62,41 @@ script DR_Nave_Cleric {
 // DR_CITADEL_PEOPLE end
 
 
-// ---- Archbishop Ambrose after Trial 1 (user-approved scene 2026-12-02; docs/ambrose_scene_draft.md) ----
-// At the altar (11,10) once the Wraith Badge is won. He takes the Sparkling Opal and gives the Warding Ring, a choice
-// of a bravery reward for the ice path, and the errand up Mt. Mirroh; FLAG_DR_AMBROSE_MET opens the Templar's trail.
-// If the Rufflet was rescued, its line opens the scene (it reads as a first meeting).
+// ---- Archbishop Ambrose after Trial 1 (user's lines 2026-12-03; docs/ambrose_scene_draft.md) ----
+// At the altar (11,10) once the Wraith Badge is won. A short greeting in the open nave, then he takes the player to his
+// study behind the chancel's east door (18,7), where the talk goes on (TemplarCathedralStudy). The player can only
+// speak to him from below (11,11) or from his right (12,10); his way out steps round whichever of the two they hold.
 script DR_Nave_Ambrose {
     lock
     faceplayer
     speakername("Ambrose")
-    if (flag(FLAG_DR_AMBROSE_MET)) {
-        showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
-        msgbox(format("The Opal sits in the Sanctum now, under guard day and night. I've been up to look at it four times since vespers. Go carefully on Mt. Mirroh, Rainhawk."))
-        goto(DR_Nave_Ambrose_End)
-    }
     if (flag(FLAG_DR_RUFFLET_RESCUED)) {
         showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_POSITIVE)
-        msgbox(format("So you're the Rainhawk who pulled Loulan's Rufflet from the Marauders on Route 11. She has spoken of little else at supper, to the bishops' great weariness. Few would chase armed thieves through Hollow Hill for a chick that wasn't theirs."))
+        msgbox(format("So you're the Rainhawk who pulled Loulan's Rufflet from the Marauders on Route 11. She has spoken of little else since returning, much to the bishops' exasperation. Few would chase armed thieves through Hollow Hill for a chick that wasn't theirs."))
         showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
-        msgbox(format("I am Ambrose Caymen, Archbishop of the Order. Kimaris sent word that you'd taken his Wraith Badge, and that I should expect you. Come up, come up; these steps have seen worse boots than yours."))
     } else {
         showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
-        msgbox(format("Kimaris sent word that the Rainhawk had taken his Wraith Badge, and that I should expect you. Come up, come up; these steps have seen worse boots than yours. I am Ambrose Caymen, Archbishop of the Order, though I'm told you've already met half my Templars in the courtyard."))
+        msgbox(format("Well met, Rainhawk. Your deeds in Sevii were quite a thing if the songs being spun by every troubadour are anything to judge by."))
     }
-    msgbox(format("They tell me you went down beneath Pelluca's church when its floor split open. Few would have, with the ice still groaning under them. Did you find anything down there?"))
-    hideportrait
-    speakername(NULL)
-    msgbox(format("{PLAYER} showed Archbishop Ambrose the Sparkling Opal."))
-    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_POSITIVE)
-    speakername("Ambrose")
-    msgbox(format("Arceus preserve us... A Sparkling Opal forms only where Arceus has set foot in this world. The Order has hunted for one since before my grandfather's grandfather took his vows. Not one of us has ever held one, Rainhawk."))
-    msgbox(format("And under Pelluca, in a shrine older than the Empire itself. Do you understand what you've carried up this mountain in your pocket? Arceus walked here, and someone knelt to it before Cormor ever drew breath."))
-    removeitem(ITEM_SPARKLING_OPAL)
-    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
-    msgbox(format("This ring was blessed in the Sanctum for pilgrims on the high roads, and I can think of no one who has earned it more. While you wear it, the wild things of the road will keep their distance. Take it off whenever you'd rather they didn't."))
-    hideportrait
-    speakername(NULL)
-    giveitem(ITEM_WARDING_RING)
-    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
-    speakername("Ambrose")
-    message(format("And for going down into the ice where my own Templars feared to tread, choose one of these from the reliquary."))
-    waitmessage
-    dynmultipush("Never-Melt Ice", 0)
-    dynmultipush("Metal Coat", 1)
-    dynmultipush("Soft Sand", 2)
-    dynmultistack(19, 0, TRUE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
-    hideportrait
-    speakername(NULL)
-    switch (var(VAR_RESULT)) {
-        case 1: giveitem(ITEM_METAL_COAT)
-        case 2: giveitem(ITEM_SOFT_SAND)
-        default: giveitem(ITEM_NEVER_MELT_ICE)
-    }
-    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEGATIVE)
-    speakername("Ambrose")
-    msgbox(format("Now, the grim part. Grey robes have been seen above the switchbacks of Mt. Mirroh, the ones the old soldiers call the Swords of Ruin. Kimaris believes they're why his dead won't rest, and I've no cause to doubt him."))
-    msgbox(format("I would send a company of Templars after them myself, but there are voices in my own chapter house who'd rather I kept them home. Go up and see what those robes are digging for. My Templar on the trail will let you pass."))
-    setflag(FLAG_DR_AMBROSE_MET)
-    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_POSITIVE)
-    msgbox(format("Arceus keep you on the mountain, Rainhawk. Come and tell me what you find when you're down again."))
-    goto(DR_Nave_Ambrose_End)
-}
-
-script DR_Nave_Ambrose_End {
+    msgbox(format("I am Ambrose Caymen, Archbishop of the Order. Lord Kimaris's letter reached me this morning with word that you had earned his Wraith Badge, and that you would call on me before your ascent."))
+    msgbox(format("We have much to discuss. Come, walk with me to my study. Half the clergy in the Citadel cross this chamber before supper, and I hold discretion in high regard."))
     hideportrait
     speakername(NULL)
     closemessage
-    release
+    getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+    if (var(VAR_TEMP_1) == 10) {
+        applymovement(6, moves(walk_down walk_right * 2 walk_down walk_right * 4 walk_up * 3 walk_right walk_up * 2))
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(delay_16 * 2 walk_down walk_right walk_down walk_right * 4 walk_up * 3 walk_right walk_up face_up))
+    } else {
+        applymovement(6, moves(walk_right * 2 walk_down * 2 walk_right * 4 walk_up * 3 walk_right walk_up * 2))
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(delay_16 * 2 walk_right * 2 walk_down walk_right * 4 walk_up * 3 walk_right walk_up face_up))
+    }
+    waitmovement(0)
+    setflag(FLAG_DR_HIDE_NAVE_AMBROSE)
+    removeobject(6)
+    setflag(FLAG_DR_AMBROSE_STUDY_SCENE)
+    playse(SE_EXIT)
+    warp(MAP_TEMPLAR_CATHEDRAL_STUDY, 0)
+    waitstate
     end
 }

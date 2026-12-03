@@ -181,6 +181,8 @@ Per Section 7 — Nemo Korolev: **Nemo's interception of Ting-Lu is the single a
 
 ### Sword Cult (Chien-Pao) `[LOCKED]`
 
+- **What the Templars know in Chapter 1 `[user 2026-12-03]`:** the phrases **"Sword Acolytes"** and **"Sword of Ruin"** are known from the little picked up in a few clashes between acolytes and Templars, but **what they mean is completely unknown to the Templars and to Ambrose**. Anything about the Treasures of Ruin is known to very few: those who were of the Widening Eye, and the early generations of the royal family, closer to Cormor's time. Common folk in Chapter 1 just say "grey robes". Ambrose's scene is the first place the player hears "Sword Acolytes" ("these self-identified Sword Acolytes").
+
 - **The dominant active cult.** Has been since absorbing the Tablets Cult and taking Wo-Chien before the game began.
 - Led by **Harbinger Baradus** (full profile below)
 - **Second-in-command: Silas Moray, Vizier of Commerce** (full profile in Section 7)

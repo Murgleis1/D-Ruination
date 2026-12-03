@@ -441,6 +441,8 @@ This origin retroactively reframes the Cormorian state's moral standing:
 
 The deep cosmology was originally preserved by the nomadic tribes that lived in the unnamed region before Cormoria's founding — the tribes Cormor came from, the tribes Phancero had decimated. Their oral traditions carried the truth. As Cormoria was founded and the empire grew, these tribes were displaced or assimilated, and **their oral traditions gradually died out across the generations.** The carriers of the lost histories became fewer and fewer.
 
+**Where Cormor came from `[user 2026-12-03]`:** Cormor and the Blue Moon Hermit were of **the nomadic tribes depicted in Pokémon Legends: Arceus**. They **came to the nameless, untamed region that would become Cormoria in pursuit of Phancero**: they were not born there. (So Ambrose can say, of the Pelluca shrine, that Arceus was worshipped there "long before Cormor ever set foot in this region".)
+
 **The Blue Moon Hermit is essentially the last of his tribe** — the last living person who carries the full oral tradition of the pre-Cormorian nomadic peoples. His name "Blue Moon" itself is a tradition-marker carried from those tribes (the moon being the symbol of the deep cosmological truth, per the lunar motif running through Keerin, the Blue Moon Hermit, the Blue Moon Teddiursa line, and the Book of the Moon).
 
 #### The deep cosmology surfaces through two mechanisms `[LOCKED v0.9.4]`

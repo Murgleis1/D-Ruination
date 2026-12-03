@@ -1822,6 +1822,9 @@
 #define FLAG_DR_AMBROSE_MET                         (DR_FLAGS_START + 0x37)   // the player has had their audience with Ambrose after Trial 1
 #define FLAG_DR_WARDING_RING_ON                     (DR_FLAGS_START + 0x38)   // the Warding Ring is worn (a Repel while set)
 #define FLAG_DR_HIDE_NAVE_AMBROSE                   (DR_FLAGS_START + 0x39)   // Ambrose at the altar only after Trial 1 (on-transition)
+#define FLAG_DR_AMBROSE_STUDY_SCENE                 (DR_FLAGS_START + 0x3A)   // Ambrose's talk moved from the nave into his study (set for the walk, cleared at its end)
+#define FLAG_DR_HIDE_STUDY_AMBROSE                  (DR_FLAGS_START + 0x3B)   // Ambrose at his desk in the study: during his scene and after it (on-transition)
+#define FLAG_DR_HIDE_STUDY_CLERK                    (DR_FLAGS_START + 0x3C)   // the study's novice clerk, sent out in Ambrose's scene (on-transition)
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

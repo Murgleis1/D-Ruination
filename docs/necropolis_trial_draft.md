@@ -83,7 +83,7 @@ the build. (v1-v3 are in git history.)
 - *(Kimaris stamps your card. You have passed the Trial!)*
 - In addition, here is a special TM I cherish highly. It teaches your Pokémon one of my most prized and valuable skills, the move Infernal Parade. It pairs incredibly well with other skills that cause status ailments such as Will-O-Wisp, so use it wisely.
 - *(You have received TM18 Infernal Parade.)*
-- The guards at the north-west gate will let you up the pass to Mt. Mirroh now. The dead of this lake have been restless since autumn, and I believe the trouble lies up on that mountain with that group in the grey cloaks. You have my permission to ascend to Mt. Mirroh's peak and investigate what they are doing. Report your findings to me when you return and we'll speak with Cadmus and Ambrose afterwards.
+- The guard at the fork on Route 13 will let you up the trail to Mt. Mirroh now. Call on Archbishop Ambrose at Templar Citadel before you climb. The dead have been more restless than usual, and I believe the trouble lies with that group in the grey cloaks. They are guided by a terrible power, though the true shape of it escapes my sight. You have my permission to ascend to Mt. Mirroh's peak and investigate. Report what you learn to me upon your return and we'll speak with Cadmus and Ambrose afterwards. *(Revised by the user 2026-12-03, with Ambrose's scene: the dead are restless more widely than his lake; the grey robes' passing stirred Hollow Hill too, bible 20.)*
 
 ### Settled on the revision (user 2026-11-30)
 - Spellings fixed above (Wraith, Houndstone, that entails, Will-O-Wisp, Pokémon; Lugh's and Gram's "the bonfire is now alight").
@@ -142,6 +142,6 @@ the build. (v1-v3 are in git history.)
   without it, "This trail climbs to Mt. Mirroh. Lord Kimaris has closed it to any Trainer who hasn't earned his Wraith
   Badge. The paved road east leads to Templar Citadel, and it's open to all."; with it, "Lord Kimaris sent word down that
   you've earned his Wraith Badge. The trail to Mt. Mirroh is yours, Rainhawk. The grey robes have been seen above the
-  switchbacks, so keep your Pokémon close."
+  switchbacks, so keep your Pokémon close and your wits about you." *(user 2026-12-03)*
 - **Not yet:** the Templar at Mt. Mirroh's entrance who wants Ambrose seen first (with the Citadel's stage); the lake's
   and the chamber's battle backgrounds (they show the defaults: a cave, a plain hall); the ID Card's back (mock v2 sent).

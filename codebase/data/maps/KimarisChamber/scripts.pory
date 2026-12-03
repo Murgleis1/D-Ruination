@@ -15,7 +15,7 @@ script DR_KC_Kimaris {
     faceplayer
     if (flag(FLAG_BADGE01_GET)) {
         speakername("Kimaris")
-        msgbox(format("The guard at the fork on Route 13 will let you up the trail to Mt. Mirroh now. Call on Archbishop Ambrose at Templar Citadel before you climb, for he expects you."))
+        msgbox(format("The guard at the fork on Route 13 will let you up the trail to Mt. Mirroh now. Call on Archbishop Ambrose at Templar Citadel before you climb."))
         release
         end
     }
@@ -61,7 +61,7 @@ script DR_KC_Kimaris {
     closemessage
     giveitem(ITEM_TM18)
     speakername("Kimaris")
-    msgbox(format("The guard at the fork on Route 13 will let you up the trail to Mt. Mirroh now. Call on Archbishop Ambrose at Templar Citadel before you climb, for he expects you. The dead of this lake have been restless since autumn, and I believe the trouble lies up on that mountain with that group in the grey cloaks. You have my permission to ascend to Mt. Mirroh's peak and investigate what they are doing. Report your findings to me when you return and we'll speak with Cadmus and Ambrose afterwards."))
+    msgbox(format("The guard at the fork on Route 13 will let you up the trail to Mt. Mirroh now. Call on Archbishop Ambrose at Templar Citadel before you climb. The dead have been more restless than usual, and I believe the trouble lies with that group in the grey cloaks. They are guided by a terrible power, though the true shape of it escapes my sight. You have my permission to ascend to Mt. Mirroh's peak and investigate. Report what you learn to me upon your return and we'll speak with Cadmus and Ambrose afterwards."))
     release
     end
 }

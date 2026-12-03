@@ -15,7 +15,7 @@ closed by the guard line; Ambrose is not yet in the cathedral.
 
 **Dialogue rules:** a medieval manner; clever medieval insults, mixed up, from rough or teasing speakers (user 2026-11-30); a hint or a piece of the world in every line; no "if X, then Y" shapes, no
 setup-and-payoff, no paired opposites, no balance turns, no cause and result in one line, no maxims or quotable
-closers; no em dashes; three or four sentences at most. No nameplates (user 2026-12-01: only named characters of some importance get one).
+closers; no em dashes; three or four sentences at most. *(User 2026-12-03, on balance turns ("X, but not Y"): an appropriate one used sparingly is fine, e.g. Ambrose's "Lord Umbra is many things, but a fretter he is not"; the problem was using them constantly, to the point of being distracting and lazy. The same for a deliberate closer such as his "One never knows when the mountain may swallow up a man", which foreshadows the portal.)* No nameplates (user 2026-12-01: only named characters of some importance get one).
 
 **What the lines seed:** the Route 15 incident; the Marauders below the pass; the Sword Cult on the mountain; Silas Moray's
 reach into the order (bible 07: some bishops are secretly cult-aligned); the Braviary post (the chapter's ending, where

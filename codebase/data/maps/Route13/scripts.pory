@@ -35,7 +35,7 @@ script DR_R13_TrailGuard {
     lock
     faceplayer
     if (flag(FLAG_BADGE01_GET)) {
-        msgbox(format("Lord Kimaris sent word down that you've earned his Wraith Badge. The trail to Mt. Mirroh is yours, Rainhawk. The grey robes have been seen above the switchbacks, so keep your Pokémon close."))
+        msgbox(format("Lord Kimaris sent word down that you've earned his Wraith Badge. The trail to Mt. Mirroh is yours, Rainhawk. The grey robes have been seen above the switchbacks, so keep your Pokémon close and your wits about you."))
     } else {
         msgbox(format("This trail climbs to Mt. Mirroh. Lord Kimaris has closed it to any Trainer who hasn't earned his Wraith Badge. The paved road east leads to Templar Citadel, and it's open to all."))
     }

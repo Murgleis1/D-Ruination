@@ -1,4 +1,79 @@
-# Archbishop Ambrose after Trial 1: draft v2 (awaiting the user's approval)
+# Archbishop Ambrose after Trial 1: v3, the user's lines (2026-12-03), BUILT
+
+Built in `TemplarCathedral/scripts.pory` (the nave) and `TemplarCathedralStudy/scripts.pory` (the study); walked:
+`tools/playtest/ambrose_scene_walk.py` (RUFFLET=1 spoken to from below; RUFFLET=0 from his right, both ALL OK).
+
+**Staging:** the greeting at the altar (11,10); he walks to the chancel's east door (18,7) and the player follows;
+in the study he goes round behind his desk (6,3) and the player stops before it (6,6); he sends the clerk out (the
+clerk walks out the door). Afterwards he stays at his desk, spoken to from beside it (5,3); the altar is empty.
+
+**Before Trial 1, the clerk in the study** (no nameplate): "His Grace is away from the Citadel and left word that his
+letters must wait for him. I can take a message. The pile on his desk is already taller than I am."
+
+**The nave** (nameplate "Ambrose"):
+- *(positive, if the Rufflet was rescued)* "So you're the Rainhawk who pulled Loulan's Rufflet from the Marauders on
+  Route 11. She has spoken of little else since returning, much to the bishops' exasperation. Few would chase armed
+  thieves through Hollow Hill for a chick that wasn't theirs."
+- *(neutral, otherwise)* "Well met, Rainhawk. Your deeds in Sevii were quite a thing if the songs being spun by every
+  troubadour are anything to judge by." *(Sevii only in this branch: the Rufflet line already opens on recognising
+  the player, and "Well met" after it would greet twice.)*
+- *(neutral)* "I am Ambrose Caymen, Archbishop of the Order. Lord Kimaris's letter reached me this morning with word
+  that you had earned his Wraith Badge, and that you would call on me before your ascent."
+- *(neutral)* "We have much to discuss. Come, walk with me to my study. Half the clergy in the Citadel cross this
+  chamber before supper, and I hold discretion in high regard."
+
+**The study:**
+- *(neutral, to the clerk)* "Leave us a while, and close the door on your way out. I will send for you if need be."
+- *(neutral)* "Cadmus's letter has illustrated a myriad of troubling developments at our chapel in Pelluca Valley. A
+  prisoner's blast split the floor of our hall there, and he tells me you went down into the ice that had been buried
+  beneath it. He also says you would have something for my eyes alone."
+- *(neutral)* "Lord Umbra is many things, but a fretter he is not. What did you find down there, Rainhawk? Show me."
+- *(narration)* "{PLAYER} handed the Sparkling Opal to Archbishop Ambrose." *(the Opal leaves the bag)*
+- *(positive)* "Arceus preserve us... A divine Opal. The doctrine holds that they form only where Arceus has set foot
+  in this world. For centuries the Order has had nothing of them but whispers and a handful of sightings no one could
+  prove."
+- *(positive)* "And to think it all lay right beneath Pelluca, in a shrine older than the Empire itself. Generations of
+  people knelt to Arceus where that altar was sealed long before Cormor ever set foot in this region. This is the
+  first true proof of Arceus that any of us has held in centuries, Rainhawk."
+- *(narration, kept: the player needs to see him looking at it)* "Ambrose turned the Opal over in his hands for a long
+  while before he set it down."
+- *(neutral)* "It goes up to the Sanctum tonight, under guard. I mean to see that shrine with my own eyes once the
+  mountain is quiet again."
+- *(neutral)* "Take this ring. It was blessed in the Sanctum for bishops travelling the dangerous wastelands, and while
+  you wear it the weaker feral Pokémon will keep their distance." *("feral" is his word, for flavour; the bag text
+  keeps "wild".)* Then "{PLAYER} received the Warding Ring!"
+- *(neutral)* "And for the unbridled courage that led you down into the ice beneath Pelluca alone, I offer you one of
+  these treasures from our reliquary." Never-Melt Ice / Metal Coat / Soft Sand (B can't back out).
+- *(negative)* "Now, about Mt. Mirroh. Since the grey robes arrived and swarmed the mountain, I've kept a Templar at
+  the head of the Mirroh trail with orders to turn back anyone I hadn't seen myself. He has even fought a few of these
+  self-identified Sword Acolytes himself. Lord Kimaris believes those robes are also the reason that Hollow Hill is
+  more disturbed than usual, and I've no cause to doubt him."
+- *(negative)* "My bishops have counselled me to keep the main company of Templars home this winter in order to secure
+  ourselves from potential invasion. You'll climb without their aid, as I believe their activities may be a ruse in
+  order to draw out my men from our Citadel and leave it unprotected. The man I had stationed near the mountain
+  entrance will let you pass, so you may proceed unhindered for reconnaissance." *(sets `FLAG_DR_AMBROSE_MET`)*
+- *(positive)* "May Arceus bless you and protect you on the mountain, Rainhawk. Upon your return, we shall make
+  detailed plans for a proper reprisal against these heretics."
+
+**Spoken to again, at his desk:** "The Opal sits in the Sanctum now, under guard day and night. I've been up to look
+at it four times since vespers. Tread carefully while you are within Mt. Mirroh, Rainhawk. One never knows when the
+mountain may swallow up a man." *(the closer is deliberate: it foreshadows the portal)*
+
+**Revised with it (user 2026-12-03):** Kimaris's badge line ("...Call on Archbishop Ambrose at Templar Citadel before
+you climb. The dead have been more restless than usual, and I believe the trouble lies with that group in the grey
+cloaks. They are guided by a terrible power, though the true shape of it escapes my sight. You have my permission to
+ascend to Mt. Mirroh's peak and investigate. Report what you learn to me upon your return and we'll speak with Cadmus
+and Ambrose afterwards."; his short spoken-again line drops "for he expects you" to match); the Route 13 guard's
+"...so keep your Pokémon close and your wits about you."
+
+**Settled by the user 2026-12-03:** Cormor came into the region from the Legends Arceus tribes, chasing Phancero
+(bible 01); the grey robes' passing disturbed Hollow Hill, and through it the Necropolis's dead, since Baradus is
+Chien-Pao's vessel (bible 20); "Sword Acolytes" / "Sword of Ruin" are phrases the Templars know without knowing their
+meaning (bible 12).
+
+---
+
+# v2 (my redraft, superseded by v3)
 
 **Why v2 (user 2026-12-02):** a talk this important would not happen in the open nave; he would take the player into
 his private study. "Took" the Wraith Badge is wrong: it was earned. The rest audited against the story so far.

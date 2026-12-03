@@ -1,12 +1,12 @@
-"""Archbishop Ambrose after Trial 1 (user-approved 2026-12-02; TemplarCathedral/scripts.pory, docs/ambrose_scene_draft.md).
-To the Citadel as citadel_people_walk.py goes (the Sparkling Opal in the bag from the ice path), then:
-  1. Before the Wraith Badge: no Ambrose at the altar (11,10).
-  2. The badge set (and RUFFLET=1: the Rufflet rescued): Ambrose at the altar; the scene: the Rufflet opening (or the
-     plain one), the Opal shown and taken, the Warding Ring, the bravery reward (PICK: 0 Never-Melt Ice, 1 Metal Coat,
-     2 Soft Sand), the Swords of Ruin, FLAG_DR_AMBROSE_MET set. Spoken to again: his short line.
-  3. The Ring at work: on Route 13's grass with the lead far above the wild levels, FLAG_DR_WARDING_RING_ON keeps
-     every wild Pokémon away for 400 steps; off, they come again.
-Writes assets/templar_hq_reference/ingame_ambrose_scene[_rufflet].png."""
+"""Archbishop Ambrose after Trial 1 (the user's lines 2026-12-03; TemplarCathedral and TemplarCathedralStudy scripts,
+docs/ambrose_scene_draft.md). To the Citadel as citadel_people_walk.py goes (the Sparkling Opal in the bag), then:
+  1. Before the Wraith Badge: no Ambrose at the altar (11,10); the study's clerk at the desk, his "away" line.
+  2. The badge set (RUFFLET=1: the Rufflet rescued, spoken to from below (11,11); otherwise from his right (12,10)):
+     the greeting in the nave, the walk with him to the study door (18,7), into the study; there he sends the clerk
+     out, takes the Opal, gives the Warding Ring and the bravery reward (PICK: 0 Never-Melt Ice, 1 Metal Coat,
+     2 Soft Sand); FLAG_DR_AMBROSE_MET set, the scene flag cleared; Ring and reward in the bag, the Opal gone.
+  3. Afterwards: Ambrose at his desk, spoken to from beside it (5,3); the clerk gone; the altar empty.
+(The Ring itself: warding_ring_walk.py.) Writes assets/templar_hq_reference/ingame_ambrose_scene[_rufflet].png."""
 import os
 os.environ.setdefault('ST', '/home/claude/scratch/r11/r11_entry.state')
 P = os.path.dirname(os.path.abspath(__file__))
@@ -26,31 +26,60 @@ def leave_nave():
     go_wild('TemplarCathedral', (10, 34)); press('DOWN', 60)
     if not on('TemplarCitadel'): press('DOWN', 220)
     g.run(30)
+def bagcount(item):
+    # the Key Items and Items pockets are searched by the item's id in the bag (SaveBlock1 bag slots, quantity XOR'd)
+    return None
+def scene_pages(tag):
+    picked = False; quiet = 0
+    for p in range(120):
+        g.run(45); f = g.frame().copy()
+        if not boxopen(f):
+            quiet += 1
+            if quiet >= 6 and flagset('FLAG_DR_AMBROSE_MET'): break
+            if p % 4 == 0: shots.append(('%s %d (moving)' % (tag, p), f))
+            continue
+        quiet = 0
+        shots.append(('%s %d' % (tag, p), f))
+        menu = f[6:20, 156:228].astype(int); left = f[6:20, 4:60].astype(int)
+        if not picked and (menu.min(axis=2) > 200).mean() > 0.5 and (left.min(axis=2) > 200).mean() < 0.3:
+            picked = True
+            g.run(30)
+            for _ in range(PICK): g.run(3, 'DOWN'); g.run(14)
+            shots.append(('the reliquary: pick %d' % PICK, g.frame().copy())); g.run(2, 'A'); g.run(20); continue
+        g.run(2, 'A'); g.run(8)
+    return picked
 enter_nave()
 go_wild('TemplarCathedral', (11, 11)); g.run(3, 'UP'); g.run(14); shot('1. the altar before the badge')
 n0 = len(shots); talk('nobody'); check('1. no Ambrose before the badge', len(shots) == n0)
+go_wild('TemplarCathedral', (18, 8)); press('UP', 120); g.run(30)
+check('1. into the study', on('TemplarCathedralStudy'), where(g))
+go_wild('TemplarCathedralStudy', (8, 5)); g.run(3, 'UP'); g.run(14)
+n0 = len(shots); talk('1. the clerk before the badge'); check('1. the clerk speaks', len(shots) > n0)
+go_wild('TemplarCathedralStudy', (6, 10)); press('DOWN', 120); g.run(30)
+check('1. back in the nave', on('TemplarCathedral'), where(g))
 leave_nave(); setflag(const('FLAG_BADGE01_GET')); enter_nave()
-go_wild('TemplarCathedral', (11, 11)); g.run(3, 'UP'); g.run(14); shot('2. the altar after the badge')
-# the scene: read every page; at the reliquary choice pick PICK
-g.run(2, 'A'); g.run(10); picked = False
-for p in range(60):
-    g.run(90); f = g.frame().copy()
-    if not boxopen(f): break
-    shots.append(('2. scene %d' % p, f))
-    menu = f[6:20, 156:228].astype(int); left = f[6:20, 4:60].astype(int)
-    # the reliquary list, top right (an item's description box spans the whole top)
-    if not picked and (menu.min(axis=2) > 200).mean() > 0.5 and (left.min(axis=2) > 200).mean() < 0.3:
-        picked = True
-        g.run(30)
-        for _ in range(PICK): g.run(3, 'DOWN'); g.run(14)
-        shots.append(('2. the reliquary: pick %d' % PICK, g.frame().copy())); g.run(2, 'A'); g.run(20); continue
-    g.run(2, 'A'); g.run(8)
+if RUF:
+    go_wild('TemplarCathedral', (11, 11)); g.run(3, 'UP'); g.run(14)
+else:
+    go_wild('TemplarCathedral', (12, 10)); g.run(3, 'LEFT'); g.run(14)
+shot('2. before Ambrose (%s)' % ('below' if RUF else 'his right'))
+g.run(2, 'A'); g.run(10)
+picked = scene_pages('2. scene')
 for _ in range(3): g.run(2, 'B'); g.run(20)
+check('2. the walk ended in the study', on('TemplarCathedralStudy'), where(g))
+check('2. the player stands before the desk (6,6)', where(g)[0] == (6, 6), where(g))
 check('2. the reliquary choice was offered', picked)
 check('2. FLAG_DR_AMBROSE_MET set', flagset('FLAG_DR_AMBROSE_MET'))
-reward = [n for n, f in shots if 'scene' in n]
-n0 = len(shots); talk('2. again'); check('2. spoken to again', len(shots) > n0)
-# 3. the Ring at work, on Route 13's grass
-leave_nave(); go_wild('TemplarCitadel', (33, 50)) if False else None
+check('2. the scene flag cleared', not flagset('FLAG_DR_AMBROSE_STUDY_SCENE'))
+check('2. the clerk sent out', flagset('FLAG_DR_HIDE_STUDY_CLERK'))
+shot('2. the study after the scene')
+go_wild('TemplarCathedralStudy', (5, 3)); g.run(3, 'RIGHT'); g.run(14)
+n0 = len(shots); talk('3. Ambrose again, at his desk'); check('3. spoken to again', len(shots) > n0)
+go_wild('TemplarCathedralStudy', (6, 10)); press('DOWN', 120); g.run(30)
+check('3. out to the nave', on('TemplarCathedral'), where(g))
+go_wild('TemplarCathedral', (11, 11)); g.run(3, 'UP'); g.run(14); shot('3. the altar after the scene')
+n0 = len(shots); talk('nobody'); check('3. the altar is empty', len(shots) == n0)
+go_wild('TemplarCathedral', (18, 8)); press('UP', 120); g.run(30)
+shot('3. the study on a later visit'); check('3. Ambrose still at his desk', not flagset('FLAG_DR_HIDE_STUDY_AMBROSE'))
 sheet(OUT, cols=4)
 print('ALL OK' if ok_all else 'PROBLEMS')

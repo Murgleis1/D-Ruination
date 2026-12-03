@@ -81,7 +81,7 @@ LINES = {
     10: ('DR_Nave_Priest', None, True, "Peace be with you, child. These walls were raised in Arceus's own colours. Sit as long as you like. The Archbishop leads vespers when his duties allow."),
     11: ('DR_Nave_Pilgrim', None, False, "Shh. I'm counting the panes in the rose window. I've lost my place twice now."),
     12: ('DR_Nave_Cleric', None, True, "The offices lie off the cloister walks either side. The registry is noisy, I warn you. The Braviaries shriek something terrible at feeding time."),
-    13: ('DR_Study_Clerk', None, True, "His Grace has gone up to pray and asked that no one disturb him. I can take a message. The pile on his desk is already taller than I am."),
+    13: ('DR_Study_Clerk', None, True, "His Grace is away from the Citadel and left word that his letters must wait for him. I can take a message. The pile on his desk is already taller than I am."),
     14: ('DR_Bishops_Elder', None, True, "The Archbishop carries the whole order on his shoulders these days. We counsel him as best we can. Arceus grant him clear sight."),
     15: ('DR_Bishops_Smiling', None, True, "Come up from Mirroh, have you? You'll be wanting the mountain next, I expect. Vizier Silas Moray sends the order a gift every season. Such a generous friend to us."),
     16: ('DR_Dorm_Novice', None, True, "I took my vows only last month. Sister Loulan says the first winter is the hardest. My feet haven't been warm since I arrived."),
@@ -125,6 +125,9 @@ SPECIAL = {
 """),
 }
 
+# people who come and go with the story: number -> the flag that hides them (set on-transition by their map's script)
+FLAGS = {13: 'FLAG_DR_HIDE_STUDY_CLERK'}   # the clerk, sent out in Ambrose's scene (user 2026-12-03)
+
 def _script(name, plate, face, text):
     out = 'script %s {\n    lock\n' % name
     if face: out += '    faceplayer\n'
@@ -138,7 +141,7 @@ for _m, _rows in _pl.P.items():
     objs = list(objs)
     for n, who, gfx, x, y, f in _rows:
         name, body = SPECIAL[n] if n in SPECIAL else (LINES[n][0], _script(*LINES[n]))
-        objs.append(obj('OBJ_EVENT_GFX_' + gfx, x, y, FACING[f], name))
+        objs.append(obj('OBJ_EVENT_GFX_' + gfx, x, y, FACING[f], name, FLAGS.get(n, '0')))
         pory += '\n// %s. %s\n' % (n, who) + body
     PEOPLE[_m] = (objs, pory)
 
