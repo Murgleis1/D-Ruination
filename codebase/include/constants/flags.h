@@ -1818,6 +1818,7 @@
 #define FLAG_DR_ITEM_R13_NUGGET                     (DR_FLAGS_START + 0x33)   // Route 13's hidden glade: a Nugget (2026-12-02, toward an egg before Kimaris)
 #define FLAG_DR_WALK_MET                            (DR_FLAGS_START + 0x34)   // Walk the Talk has introduced himself (any Tavern)
 #define FLAG_DR_EGG_SALESMAN_MET                    (DR_FLAGS_START + 0x35)   // Mirroh's Egg salesman has given his pitch
+#define FLAG_DR_HIDE_NAVE_LOULAN                    (DR_FLAGS_START + 0x36)   // Loulan in the cathedral nave once the Rufflet quest is done (on-transition)
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

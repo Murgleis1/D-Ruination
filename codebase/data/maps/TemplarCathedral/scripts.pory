@@ -1,4 +1,25 @@
-mapscripts TemplarCathedral_MapScripts {}
+mapscripts TemplarCathedral_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION: DR_Nave_LoulanFlags
+}
+
+// Loulan (user 2026-12-02): once the Rufflet quest is done (her reward given) she leaves the courtyard and stands in
+// the nave with her Eiscue, an optional NPC like the others here.
+script DR_Nave_LoulanFlags {
+    setflag(FLAG_DR_HIDE_NAVE_LOULAN)
+    if (flag(FLAG_DR_LOULAN_REWARD_GIVEN)) {
+        clearflag(FLAG_DR_HIDE_NAVE_LOULAN)
+    }
+}
+
+script DR_Nave_Loulan {
+    lock
+    faceplayer
+    speakername("Loulan")
+    msgbox(format("I still walk to the rookery every morning out of habit, and every morning the nest is empty. That chick had a temper even then, you know. It bit three of our squires and never once bit me."))
+    speakername(NULL)
+    release
+    end
+}
 
 // The gold grille over the stair up to the Sanctum (sealed until Ambrose is beaten; the Sanctum is built, unreached).
 script TemplarCathedral_EventScript_SanctumGrille {

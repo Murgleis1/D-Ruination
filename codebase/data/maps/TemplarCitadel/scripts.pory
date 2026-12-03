@@ -30,7 +30,8 @@ script TemplarCitadel_EventScript_Route15Guard {
 // Rufflet; the un-chosen one is sold later by a Victory Cape merchant (bible 20, Beat 6).
 script DR_Citadel_LoulanFlags {
     setflag(FLAG_DR_HIDE_HQ_LOULAN)
-    if (flag(FLAG_DR_R11_THEFT_SEEN)) {
+    // (user 2026-12-02: once the quest is done she goes back into the cathedral, an optional NPC in the nave)
+    if (flag(FLAG_DR_R11_THEFT_SEEN) && !flag(FLAG_DR_LOULAN_REWARD_GIVEN)) {
         clearflag(FLAG_DR_HIDE_HQ_LOULAN)
     }
 }
