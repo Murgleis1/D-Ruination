@@ -5,7 +5,8 @@ docs/ambrose_scene_draft.md). To the Citadel as citadel_people_walk.py goes (the
      the greeting in the nave, the walk with him to the study door (18,7), into the study; there he sends the clerk
      out, takes the Opal, gives the Warding Ring and the bravery reward (PICK: 0 Never-Melt Ice, 1 Metal Coat,
      2 Soft Sand); FLAG_DR_AMBROSE_MET set, the scene flag cleared; Ring and reward in the bag, the Opal gone.
-  3. Afterwards: Ambrose at his desk, spoken to from beside it (5,3); the clerk gone; the altar empty.
+  (Ambrose sits once at his desk; Osrid sits in the visitor chair (6,5) after the clerk leaves, and stands at the end.)
+  3. Afterwards: Ambrose seated at his desk, spoken to from beside it (5,3); the clerk gone; the altar empty.
 (The Ring itself: warding_ring_walk.py.) Writes assets/templar_hq_reference/ingame_ambrose_scene[_rufflet].png."""
 import os
 os.environ.setdefault('ST', '/home/claude/scratch/r11/r11_entry.state')
@@ -72,14 +73,15 @@ check('2. the reliquary choice was offered', picked)
 check('2. FLAG_DR_AMBROSE_MET set', flagset('FLAG_DR_AMBROSE_MET'))
 check('2. the scene flag cleared', not flagset('FLAG_DR_AMBROSE_STUDY_SCENE'))
 check('2. the clerk sent out', flagset('FLAG_DR_HIDE_STUDY_CLERK'))
+check('2. Osrid up from the chair, Ambrose seated', flagset('FLAG_DR_HIDE_STUDY_OSRID_SEATED') and not flagset('FLAG_DR_HIDE_STUDY_AMBROSE_SEATED'))
 shot('2. the study after the scene')
 go_wild('TemplarCathedralStudy', (5, 3)); g.run(3, 'RIGHT'); g.run(14)
-n0 = len(shots); talk('3. Ambrose again, at his desk'); check('3. spoken to again', len(shots) > n0)
+shot('3. beside the desk'); n0 = len(shots); talk('3. Ambrose again, at his desk'); check('3. spoken to again', len(shots) > n0)
 go_wild('TemplarCathedralStudy', (6, 10)); press('DOWN', 120); g.run(30)
 check('3. out to the nave', on('TemplarCathedral'), where(g))
 go_wild('TemplarCathedral', (11, 11)); g.run(3, 'UP'); g.run(14); shot('3. the altar after the scene')
 n0 = len(shots); talk('nobody'); check('3. the altar is empty', len(shots) == n0)
 go_wild('TemplarCathedral', (18, 8)); press('UP', 120); g.run(30)
-shot('3. the study on a later visit'); check('3. Ambrose still at his desk', not flagset('FLAG_DR_HIDE_STUDY_AMBROSE'))
+shot('3. the study on a later visit'); check('3. Ambrose still seated at his desk', not flagset('FLAG_DR_HIDE_STUDY_AMBROSE_SEATED'))
 sheet(OUT, cols=4)
 print('ALL OK' if ok_all else 'PROBLEMS')

@@ -614,6 +614,9 @@ const u32 gObjectEventPic_DrImpact[] = INCBIN_U32("graphics/object_events/pics/p
 const u16 gObjectEventPal_DrImpact[] = INCBIN_U16("graphics/object_events/pics/people/dr_impact.gbapal");
 const u32 gObjectEventPic_DrWalk[] = INCBIN_U32("graphics/object_events/pics/people/dr_walk.4bpp");
 const u16 gObjectEventPal_DrWalk[] = INCBIN_U16("graphics/object_events/pics/people/dr_walk.gbapal");
+const u32 gObjectEventPic_DrAmbroseSeated[] = INCBIN_U32("graphics/object_events/pics/people/ambrose_seated.4bpp");
+const u32 gObjectEventPic_DrOsridSeated[] = INCBIN_U32("graphics/object_events/pics/people/osrid_seated.4bpp");
+const u16 gObjectEventPal_DrOsridSeated[] = INCBIN_U16("graphics/object_events/pics/people/osrid_seated.gbapal");
 
 //SHUBUBU
 const u32 gObjectEventPic_ShububuNormalRunning[] = INCBIN_U32("graphics/object_events/pics/custom/shububu/walking.4bpp", "graphics/object_events/pics/custom/shububu/running.4bpp");

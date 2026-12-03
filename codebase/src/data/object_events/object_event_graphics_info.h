@@ -6712,3 +6712,43 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrWalk = {
     .images = sPicTable_DrWalk,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+
+// Ambrose seated at his desk in the study; shares his walking palette (tools/npc/seated; user 2026-12-03)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrAmbroseSeated = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_AMBROSE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 512,
+    .width = 32,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = TRUE,
+    .compressed = FALSE,
+    .tracks = TRACKS_NONE,
+    .oam = &gObjectEventBaseOam_32x32,
+    .subspriteTables = sOamTables_32x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_DrAmbroseSeated,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
+// Osrid seated in the study's visitor chair, back to the camera, the chair drawn over him (tools/npc/seated; user 2026-12-03)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrOsridSeated = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DR_OSRID_SEATED,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = TRUE,
+    .compressed = FALSE,
+    .tracks = TRACKS_NONE,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_DrOsridSeated,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};

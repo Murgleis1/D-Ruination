@@ -364,7 +364,9 @@
 #define OBJ_EVENT_GFX_DR_URBANUS_REMAINS             342   // Cardinal Urbanus's remains on Mt. Mirroh's summit (user 2026-12-02)
 #define OBJ_EVENT_GFX_DR_IMPACT                      343   // A hit spark: Mach Punch on Mt. Mirroh's summit (user 2026-12-02)
 #define OBJ_EVENT_GFX_DR_WALK                        344   // Walker the Talker, the Tavern rumour-monger (Ghost Grey overworld 65 by JoeyZeed, pawnbroker colours; user 2026-12-02)
-#define NUM_OBJ_EVENT_GFX                          345
+#define OBJ_EVENT_GFX_DR_AMBROSE_SEATED              345   // Ambrose seated at his desk in the study (tools/npc/seated, option A; user 2026-12-03)
+#define OBJ_EVENT_GFX_DR_OSRID_SEATED                346   // Osrid seated in the study's visitor chair, back to the camera, the chair drawn in (option A; user 2026-12-03)
+#define NUM_OBJ_EVENT_GFX                          347
 
 
 // These are dynamic object gfx ids.
@@ -520,6 +522,7 @@
 #define OBJ_EVENT_PAL_TAG_DR_SCHOLAR            0x113A
 #define OBJ_EVENT_PAL_TAG_DR_ANSELM             0x113B
 #define OBJ_EVENT_PAL_TAG_DR_WALK               0x119E
+#define OBJ_EVENT_PAL_TAG_DR_OSRID_SEATED       0x119F
 #define OBJ_EVENT_PAL_TAG_DR_IMPACT             0x119D
 #define OBJ_EVENT_PAL_TAG_DR_URBANUS_REMAINS    0x119C
 #define OBJ_EVENT_PAL_TAG_DR_BEADS_M_KNEEL      0x119B

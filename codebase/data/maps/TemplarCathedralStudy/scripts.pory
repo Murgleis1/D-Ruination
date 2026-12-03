@@ -5,17 +5,23 @@ mapscripts TemplarCathedralStudy_MapScripts {
     ]
 }
 
-// Who is in the study (user 2026-12-03): the clerk at the desk until Ambrose sends him out; Ambrose at his desk (6,3),
-// behind it, from his scene on. During the scene he comes in just ahead of the player, at (6,9).
+// Who is in the study (user 2026-12-03): the clerk at the desk until Ambrose sends him out; Ambrose seated at his desk
+// (6,3) from his scene on. During the scene he walks in just ahead of the player, from (6,9), and sits; Osrid sits in
+// the visitor chair (6,5) for the talk (seated frames: tools/npc/seated).
 script DR_Study_Flags {
     setflag(FLAG_DR_HIDE_STUDY_CLERK)
     if (!flag(FLAG_DR_AMBROSE_MET)) {
         clearflag(FLAG_DR_HIDE_STUDY_CLERK)
     }
     setflag(FLAG_DR_HIDE_STUDY_AMBROSE)
-    if (flag(FLAG_DR_AMBROSE_MET) || flag(FLAG_DR_AMBROSE_STUDY_SCENE)) {
+    if (flag(FLAG_DR_AMBROSE_STUDY_SCENE)) {
         clearflag(FLAG_DR_HIDE_STUDY_AMBROSE)
     }
+    setflag(FLAG_DR_HIDE_STUDY_AMBROSE_SEATED)
+    if (flag(FLAG_DR_AMBROSE_MET)) {
+        clearflag(FLAG_DR_HIDE_STUDY_AMBROSE_SEATED)
+    }
+    setflag(FLAG_DR_HIDE_STUDY_OSRID_SEATED)
     if (flag(FLAG_DR_AMBROSE_STUDY_SCENE)) {
         setobjectxyperm(2, 6, 9)
         setobjectmovementtype(2, MOVEMENT_TYPE_FACE_UP)
@@ -32,6 +38,13 @@ script DR_Study_AmbroseScene {
     applymovement(2, moves(walk_up * 3 walk_left walk_up * 3 walk_right face_down))
     applymovement(OBJ_EVENT_ID_PLAYER, moves(delay_16 * 2 walk_up * 4 face_up))
     waitmovement(0)
+    waitmovement(2)     // his walk is the longer: he must be at the chair before he is swapped for his seated self
+    // he sits
+    setflag(FLAG_DR_HIDE_STUDY_AMBROSE)
+    removeobject(2)
+    clearflag(FLAG_DR_HIDE_STUDY_AMBROSE_SEATED)
+    addobject(3)
+    delay(16)
     speakername("Ambrose")
     showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
     msgbox(format("Leave us a while, and close the door on your way out. I will send for you if need be."))
@@ -43,6 +56,12 @@ script DR_Study_AmbroseScene {
     playse(SE_EXIT)
     setflag(FLAG_DR_HIDE_STUDY_CLERK)
     removeobject(1)
+    // Osrid takes the visitor's chair
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_up set_invisible))
+    waitmovement(0)
+    clearflag(FLAG_DR_HIDE_STUDY_OSRID_SEATED)
+    addobject(4)
+    delay(16)
     speakername("Ambrose")
     showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
     msgbox(format("Cadmus's letter has illustrated a myriad of troubling developments at our chapel in Pelluca Valley. A prisoner's blast split the floor of our hall there, and he tells me you went down into the ice that had been buried beneath it. He also says you would have something for my eyes alone."))
@@ -91,14 +110,18 @@ script DR_Study_AmbroseScene {
     hideportrait
     speakername(NULL)
     closemessage
+    // Osrid stands and steps back from the chair
+    setflag(FLAG_DR_HIDE_STUDY_OSRID_SEATED)
+    removeobject(4)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(set_visible walk_down face_up))
+    waitmovement(0)
     releaseall
     end
 }
 
-// Spoken to again, at his desk (from (5,3), beside it)
+// Spoken to again, seated at his desk (from (5,3), beside it)
 script DR_Study_Ambrose {
     lock
-    faceplayer
     speakername("Ambrose")
     showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
     msgbox(format("The Opal sits in the Sanctum now, under guard day and night. I've been up to look at it four times since vespers. Tread carefully while you are within Mt. Mirroh, Rainhawk. One never knows when the mountain may swallow up a man."))

@@ -2,8 +2,8 @@
 you (Osrid) not sitting in the chair across from him?").
 
 Ambrose sits in his gold armchair behind the desk, facing the player: his south-facing standing frame, lowered, legs
-dropped (the desk hides them), drawn 32 wide so he sits centred on the two-tile chair (object at (6,3); a 32-wide
-object is centred on its tile, so the figure sits 8 px right of it). Shares his walking palette.
+dropped (the desk hides them), drawn 32 wide so he sits centred on the two-tile chair (object at (6,3); a 32-wide object is centred
+on its tile, so the figure sits in the frame's right half, on the line between the chair's two tiles). Shares his walking palette.
 Osrid sits in the visitor chair at (6,5), his back to the camera: his north-facing standing frame, lowered so his
 head and shoulders show over the chair's back, with the chair itself (copied from the study's tiles) drawn over his
 body, so the chair's back hides him the way it would (an object draws over the map, so the chair has to be part of the

@@ -37,8 +37,34 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "DR_Study_Ambrose",
+      "script": "0x0",
       "flag": "FLAG_DR_HIDE_STUDY_AMBROSE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_DR_AMBROSE_SEATED",
+      "x": 6,
+      "y": 3,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DR_Study_Ambrose",
+      "flag": "FLAG_DR_HIDE_STUDY_AMBROSE_SEATED"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_DR_OSRID_SEATED",
+      "x": 6,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_DR_HIDE_STUDY_OSRID_SEATED"
     }
   ],
   "warp_events": [

@@ -5,7 +5,9 @@ Built in `TemplarCathedral/scripts.pory` (the nave) and `TemplarCathedralStudy/s
 
 **Staging:** the greeting at the altar (11,10); he walks to the chancel's east door (18,7) and the player follows;
 in the study he goes round behind his desk (6,3) and the player stops before it (6,6); he sends the clerk out (the
-clerk walks out the door). Afterwards he stays at his desk, spoken to from beside it (5,3); the altar is empty.
+clerk walks out the door). He sits in his armchair as he reaches it; once the clerk has gone, Osrid sits in the left
+visitor chair (6,5), back to the camera, and at the end he stands and steps back (user 2026-12-03, seated frames option
+A). Afterwards Ambrose stays seated at his desk, spoken to from beside it (5,3); the altar is empty.
 
 **Before Trial 1, the clerk in the study** (no nameplate): "His Grace is away from the Citadel and left word that his
 letters must wait for him. I can take a message. The pile on his desk is already taller than I am."

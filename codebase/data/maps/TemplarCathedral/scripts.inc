@@ -130,16 +130,18 @@ DR_Nave_Ambrose_5:
 # 94 "data/maps/TemplarCathedral/scripts.pory"
 	waitmovement 0
 # 95 "data/maps/TemplarCathedral/scripts.pory"
-	setflag FLAG_DR_HIDE_NAVE_AMBROSE
+	waitmovement 6
 # 96 "data/maps/TemplarCathedral/scripts.pory"
-	removeobject 6
+	setflag FLAG_DR_HIDE_NAVE_AMBROSE
 # 97 "data/maps/TemplarCathedral/scripts.pory"
-	setflag FLAG_DR_AMBROSE_STUDY_SCENE
+	removeobject 6
 # 98 "data/maps/TemplarCathedral/scripts.pory"
-	playse SE_EXIT
+	setflag FLAG_DR_AMBROSE_STUDY_SCENE
 # 99 "data/maps/TemplarCathedral/scripts.pory"
-	warp MAP_TEMPLAR_CATHEDRAL_STUDY, 0
+	playse SE_EXIT
 # 100 "data/maps/TemplarCathedral/scripts.pory"
+	warp MAP_TEMPLAR_CATHEDRAL_STUDY, 0
+# 101 "data/maps/TemplarCathedral/scripts.pory"
 	waitstate
 	end
 
