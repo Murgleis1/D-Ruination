@@ -6,8 +6,24 @@
 
 mapscripts PellucaTemplarHall_MapScripts {
     MAP_SCRIPT_ON_TRANSITION {
+        call(DR_Hall_Return_Flags)
         if (flag(FLAG_DR_CHURCH_BLASTED)) {
             setmaplayoutindex(LAYOUT_PELLUCA_TEMPLAR_HALL_RUINED)
         }
     }
 }
+
+// DR_SLIP_RETURN begin (tools/art/ancient_cormoria/slip_scene.py)
+// Home from the slip (user 2026-12-03): Cadmus and Ambrose at the split floor, discussing the ice chamber; Osrid,
+// Kimaris and Eden appear beside them. The chapter's last part is written next with the user.
+script DR_Hall_Return_Flags {
+    setflag(FLAG_DR_HIDE_HALL_RETURN)
+    if (flag(FLAG_DR_SLIP_DONE)) {
+        clearflag(FLAG_DR_HIDE_HALL_RETURN)
+    }
+}
+
+script DR_Hall_Return_Person {
+    end
+}
+// DR_SLIP_RETURN end

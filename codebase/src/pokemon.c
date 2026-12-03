@@ -5973,6 +5973,10 @@ u16 GetBattleBGM(void)
             return MUS_VS_TRAINER;
         }
     }
+    else if (GetMonData(&gEnemyParty[0], MON_DATA_SPECIES, NULL) == SPECIES_ARMALDO_PRIMAL)
+    {
+        return MUS_VS_KYOGRE_GROUDON;   // Dreamstone Ruination: the slip's boss, epic battle music (user 2026-12-03)
+    }
     else
     {
         return MUS_VS_WILD;

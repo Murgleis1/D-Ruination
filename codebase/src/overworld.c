@@ -1226,6 +1226,15 @@ void Overworld_PlaySpecialMapMusic(void)
 {
     u16 music = GetCurrLocationDefaultMusic();
 
+    // Dreamstone Ruination: the slip's neck to the north altar is silent, after a battle there too (user 2026-12-03:
+    // "pure silence as we approach the altar")
+    if (FlagGet(FLAG_DR_SLIP_SILENT) && gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(ANCIENT_CORMORIA_SLIP)
+     && gSaveBlock1Ptr->location.mapNum == MAP_NUM(ANCIENT_CORMORIA_SLIP))
+    {
+        StopMapMusic();
+        return;
+    }
+
     if (music != MUS_ABNORMAL_WEATHER && music != MUS_NONE)
     {
         if (gSaveBlock1Ptr->savedMusic)
@@ -1240,6 +1249,13 @@ void Overworld_PlaySpecialMapMusic(void)
 
     if (music != GetCurrentMapMusic())
         PlayNewMapMusic(music);
+}
+
+// Dreamstone Ruination: the slip's music fades out as the player walks on toward the altar (user 2026-12-03: "pure
+// silence as we approach the altar"); unlike fadeoutbgm, the script does not wait for the fade
+void DrSlipFadeOutMusic(void)
+{
+    FadeOutMapMusic(4);
 }
 
 void Overworld_SetSavedMusic(u16 songNum)

@@ -68,7 +68,8 @@ def cells(r):
         for x in range(W):
             ch = P.G[y, x]
             if ch == '~': beh[y, x] = 0x10                                     # MB_POND_WATER
-            elif ch in '.r' and not solid[y, x]: beh[y, x] = 0x21              # MB_SAND
+            elif ch == 'r' and not solid[y, x]: beh[y, x] = 0x06               # MB_DEEP_SAND: the dunes, where wild Pokemon are met (user 2026-12-03)
+            elif ch == '.' and not solid[y, x]: beh[y, x] = 0x21               # MB_SAND
     F = P.FALLS
     for x in range(F['x0'], F['x1'] + 1):
         for y in range(F['top'], F['top'] + F['rows']): beh[y, x] = 0x13; solid[y, x] = True   # MB_WATERFALL

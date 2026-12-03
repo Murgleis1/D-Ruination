@@ -4156,6 +4156,13 @@ bool32 IsDeliklawsBattle(void)
         && (species == SPECIES_DELIBIRD_EMERGENT || species == SPECIES_DELIBIRD_EMERGENT_BLOOD);
 }
 
+// Dreamstone Ruination: the Ancient Cormoria slip's boss, Armaldo-P, fought beside Eden (user 2026-12-03)
+bool32 IsArmaldoPrimalBattle(void)
+{
+    return !(gBattleTypeFlags & BATTLE_TYPE_TRAINER)
+        && GetMonData(&gEnemyParty[0], MON_DATA_SPECIES) == SPECIES_ARMALDO_PRIMAL;
+}
+
 u8 IsRunningFromBattleImpossible(u32 battler)
 {
     u32 holdEffect, i;

@@ -1003,6 +1003,7 @@ const u16 gMissStringIds[] =
 };
 
 static const u8 sText_DrNoEscape[] = _("THERE. IS. NO. ESCAPE.\p");   // Deliklaws's intro (user 2026-11-30)
+static const u8 sText_DrArmaldoEvolved[] = _("Armaldo...just evolved?!\nIt wants to fight!\p");   // the slip's boss (user 2026-12-03)
 
 const u16 gNoEscapeStringIds[] =
 {
@@ -2176,6 +2177,8 @@ void BufferStringBattle(u16 stringID, u32 battler)
         {
             if (IsDeliklawsBattle())         // Dreamstone Ruination: its intro (user 2026-11-30)
                 stringPtr = sText_DrNoEscape;
+            else if (IsArmaldoPrimalBattle())    // Dreamstone Ruination: the slip's boss (user 2026-12-03)
+                stringPtr = sText_DrArmaldoEvolved;
             else if (gBattleTypeFlags & BATTLE_TYPE_LEGENDARY)
                 stringPtr = sText_LegendaryPkmnAppeared;
             else if (IsDoubleBattle() && IsValidForBattle(&gEnemyParty[gBattlerPartyIndexes[GetBattlerAtPosition(B_POSITION_OPPONENT_RIGHT)]]))

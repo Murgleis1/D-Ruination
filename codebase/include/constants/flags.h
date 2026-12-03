@@ -1827,6 +1827,14 @@
 #define FLAG_DR_HIDE_STUDY_CLERK                    (DR_FLAGS_START + 0x3C)   // the study's novice clerk, sent out in Ambrose's scene (on-transition)
 #define FLAG_DR_HIDE_STUDY_AMBROSE_SEATED           (DR_FLAGS_START + 0x3D)   // Ambrose seated at his desk: from the moment he sits in his scene (on-transition)
 #define FLAG_DR_HIDE_STUDY_OSRID_SEATED             (DR_FLAGS_START + 0x3E)   // Osrid seated in the visitor chair, only while the talk lasts (on-transition)
+// The Ancient Cormoria slip's story (user 2026-12-03; tools/art/ancient_cormoria/slip_scene.py)
+#define FLAG_DR_ITEM_SLIP_FULL_RESTORE              (DR_FLAGS_START + 0x3F)   // behind the skull
+#define FLAG_DR_ITEM_SLIP_MAX_REVIVE                (DR_FLAGS_START + 0x40)   // by the oasis pool
+#define FLAG_DR_ITEM_SLIP_KINGS_ROCK                (DR_FLAGS_START + 0x41)   // the west pocket past the dunes
+#define FLAG_DR_SLIP_INTRO_DONE                     (DR_FLAGS_START + 0x42)   // Kimaris has gone ahead; Eden is led by the hand
+#define FLAG_DR_SLIP_SILENT                         (DR_FLAGS_START + 0x43)   // on the neck to the north altar: no sandstorm, no music (src/overworld.c)
+#define FLAG_DR_SLIP_DONE                           (DR_FLAGS_START + 0x44)   // the Shard took them home from the north altar
+#define FLAG_DR_HIDE_HALL_RETURN                    (DR_FLAGS_START + 0x45)   // Pelluca's chapel: Cadmus, Ambrose, Kimaris and Eden at the split floor (on-transition)
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

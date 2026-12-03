@@ -249,7 +249,7 @@ BGS = {'MirrohInterior_1F': ONE_BG}
 def _later_maps():
     import peak_scene as PS
     MAPS['MirrohPeak'] = (PS.PEAK_OBJS, PS.PEAK_TRIGS, PS.PEAK_PORY, 'DR_MM_Peak_OnTransition')
-    MAPS['AncientCormoriaSlip'] = (PS.SLIP_OBJS, [], PS.SLIP_PORY, 'DR_MM_Slip_OnTransition')
+    # the slip has its own story now: tools/art/ancient_cormoria/slip_scene.py owns its objects and scripts (2026-12-03)
 
 
 def install():

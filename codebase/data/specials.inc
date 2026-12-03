@@ -596,5 +596,6 @@ gSpecials::
 	def_special DrSetBattleTerrain
 	def_special DrGrantTrialBlessing
 	def_special DrHorrorFlashRed
+	def_special DrSlipFadeOutMusic
 	def_special DrHorrorFlashBlack
 	def_special DrHorrorFlashClear
