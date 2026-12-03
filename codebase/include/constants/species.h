@@ -1649,7 +1649,10 @@
 #define SPECIES_DELIBIRD_EMERGENT                       1528
 #define SPECIES_DELIBIRD_EMERGENT_BLOOD                 1529
 
-#define SPECIES_EGG                                     (SPECIES_DELIBIRD_EMERGENT_BLOOD + 1)
+// Armaldo-P, Primal Armaldo (user 2026-12-03): the Ancient Cormoria slip's boss; sprite and cry from the user's TRE.gba.
+#define SPECIES_ARMALDO_PRIMAL                          1530
+
+#define SPECIES_EGG                                     (SPECIES_ARMALDO_PRIMAL + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

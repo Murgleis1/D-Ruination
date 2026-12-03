@@ -2615,6 +2615,10 @@ Cry_Anorith::
 	.align 2
 Cry_Armaldo::
 	.incbin "sound/direct_sound_samples/cries/armaldo.bin"
+
+	.align 2
+Cry_ArmaldoPrimal::     @ Dreamstone Ruination: Armaldo-P, from the user's TRE.gba (user 2026-12-03)
+	.incbin "sound/direct_sound_samples/cries/armaldo_primal.bin"
 .endif @ P_FAMILY_ANORITH
 
 .if P_FAMILY_FEEBAS == TRUE

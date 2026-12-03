@@ -12678,6 +12678,9 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u32 gMonBackPic_Armaldo[] = INCBIN_U32("graphics/pokemon/armaldo/back_gba.4bpp.lz");
     const u32 gMonShinyPalette_Armaldo[] = INCBIN_U32("graphics/pokemon/armaldo/shiny_gba.gbapal.lz");
 #endif //P_GBA_STYLE_SPECIES_GFX
+    // Dreamstone Ruination: Armaldo-P, the slip's boss (front sprite and palette from the user's TRE.gba; user 2026-12-03)
+    const u32 gMonFrontPic_ArmaldoPrimal[] = INCBIN_U32("graphics/pokemon/armaldo/primal/anim_front.4bpp.lz");
+    const u32 gMonPalette_ArmaldoPrimal[] = INCBIN_U32("graphics/pokemon/armaldo/primal/normal.gbapal.lz");
 #if !P_GBA_STYLE_SPECIES_ICONS
     const u8 gMonIcon_Armaldo[] = INCBIN_U8("graphics/pokemon/armaldo/icon.4bpp");
 #else

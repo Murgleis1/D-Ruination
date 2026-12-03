@@ -1441,6 +1441,11 @@ static const struct SpriteFrameImage sPicTable_DrImpact[] = { overworld_ascendin
 static const struct SpriteFrameImage sPicTable_DrWalk[] = { overworld_ascending_frames(gObjectEventPic_DrWalk, 2, 4), };
 static const struct SpriteFrameImage sPicTable_DrAmbroseSeated[] = { overworld_ascending_frames(gObjectEventPic_DrAmbroseSeated, 4, 4), };
 static const struct SpriteFrameImage sPicTable_DrOsridSeated[] = { overworld_ascending_frames(gObjectEventPic_DrOsridSeated, 2, 4), };
+// DR_SLIP_OW begin (tools/art/armaldo_p/install_ow.py)
+static const struct SpriteFrameImage sPicTable_DrArmaldo[] = { overworld_ascending_frames(gObjectEventPic_DrArmaldo, 8, 8), };
+static const struct SpriteFrameImage sPicTable_DrArmaldoPrimal[] = { overworld_ascending_frames(gObjectEventPic_DrArmaldoPrimal, 8, 8), };
+static const struct SpriteFrameImage sPicTable_DrDarkFireball[] = { overworld_ascending_frames(gObjectEventPic_DrDarkFireball, 4, 4), };
+// DR_SLIP_OW end
 static const struct SpriteFrameImage sPicTable_PaleVeluza[] = { obj_frame_tiles(gObjectEventPic_PaleVeluza), };
 static const struct SpriteFrameImage sPicTable_Merchantman[] = { obj_frame_tiles(gObjectEventPic_Merchantman), };
 static const struct SpriteFrameImage sPicTable_FishingSloop[] = { obj_frame_tiles(gObjectEventPic_FishingSloop), };

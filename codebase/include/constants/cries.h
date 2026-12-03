@@ -2426,6 +2426,7 @@ enum {
 #if P_FAMILY_PECHARUNT
     CRY_PECHARUNT,
 #endif //P_FAMILY_PECHARUNT
+    CRY_ARMALDO_PRIMAL,     // Dreamstone Ruination: Armaldo-P (from the user's TRE.gba; user 2026-12-03)
     CRY_COUNT,
 };
 

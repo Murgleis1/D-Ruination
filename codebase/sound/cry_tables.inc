@@ -2424,6 +2424,7 @@ gCryTable::
 .if P_FAMILY_PECHARUNT == TRUE
 	cry Cry_Pecharunt
 .endif @ P_FAMILY_PECHARUNT
+	cry Cry_ArmaldoPrimal  @ Dreamstone Ruination (user 2026-12-03)
 .endif @ P_CRIES_ENABLED
 
 	.align 2
@@ -4852,4 +4853,5 @@ gCryTable_Reverse::
 .if P_FAMILY_PECHARUNT == TRUE
 	cry_reverse Cry_Pecharunt
 .endif @ P_FAMILY_PECHARUNT
+	cry_reverse Cry_ArmaldoPrimal
 .endif @ P_CRIES_ENABLED

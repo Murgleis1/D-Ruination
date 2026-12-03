@@ -196,6 +196,14 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrImpact;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrWalk;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrAmbroseSeated;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrOsridSeated;
+// DR_SLIP_OW extern begin (tools/art/armaldo_p/install_ow.py)
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrArmaldo;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrArmaldoGlow;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrArmaldoPrimal;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrArmaldoPrimalGlow;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrDarkFireball;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrImpactDark;
+// DR_SLIP_OW extern end
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Roxanne;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Brawly;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Wattson;
@@ -451,6 +459,14 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DR_WALK] = &gObjectEventGraphicsInfo_DrWalk,
     [OBJ_EVENT_GFX_DR_AMBROSE_SEATED] = &gObjectEventGraphicsInfo_DrAmbroseSeated,
     [OBJ_EVENT_GFX_DR_OSRID_SEATED] = &gObjectEventGraphicsInfo_DrOsridSeated,
+    // DR_SLIP_OW begin
+    [OBJ_EVENT_GFX_DR_ARMALDO] = &gObjectEventGraphicsInfo_DrArmaldo,
+    [OBJ_EVENT_GFX_DR_ARMALDO_GLOW] = &gObjectEventGraphicsInfo_DrArmaldoGlow,
+    [OBJ_EVENT_GFX_DR_ARMALDO_PRIMAL] = &gObjectEventGraphicsInfo_DrArmaldoPrimal,
+    [OBJ_EVENT_GFX_DR_ARMALDO_PRIMAL_GLOW] = &gObjectEventGraphicsInfo_DrArmaldoPrimalGlow,
+    [OBJ_EVENT_GFX_DR_DARK_FIREBALL] = &gObjectEventGraphicsInfo_DrDarkFireball,
+    [OBJ_EVENT_GFX_DR_IMPACT_DARK] = &gObjectEventGraphicsInfo_DrImpactDark,
+    // DR_SLIP_OW end
     [OBJ_EVENT_GFX_PALE_VELUZA] = &gObjectEventGraphicsInfo_PaleVeluza,
     [OBJ_EVENT_GFX_MERCHANTMAN] = &gObjectEventGraphicsInfo_Merchantman,
     [OBJ_EVENT_GFX_FISHING_SLOOP] = &gObjectEventGraphicsInfo_FishingSloop,

@@ -366,7 +366,15 @@
 #define OBJ_EVENT_GFX_DR_WALK                        344   // Walker the Talker, the Tavern rumour-monger (Ghost Grey overworld 65 by JoeyZeed, pawnbroker colours; user 2026-12-02)
 #define OBJ_EVENT_GFX_DR_AMBROSE_SEATED              345   // Ambrose seated at his desk in the study (tools/npc/seated, option A; user 2026-12-03)
 #define OBJ_EVENT_GFX_DR_OSRID_SEATED                346   // Osrid seated in the study's visitor chair, back to the camera, the chair drawn in (option A; user 2026-12-03)
-#define NUM_OBJ_EVENT_GFX                          347
+// DR_SLIP_OW gfx begin (tools/art/armaldo_p/install_ow.py)
+#define OBJ_EVENT_GFX_DR_ARMALDO                      347   // the Ancient Cormoria slip (user 2026-12-03)
+#define OBJ_EVENT_GFX_DR_ARMALDO_GLOW                 348   // the Ancient Cormoria slip (user 2026-12-03)
+#define OBJ_EVENT_GFX_DR_ARMALDO_PRIMAL               349   // the Ancient Cormoria slip (user 2026-12-03)
+#define OBJ_EVENT_GFX_DR_ARMALDO_PRIMAL_GLOW          350   // the Ancient Cormoria slip (user 2026-12-03)
+#define OBJ_EVENT_GFX_DR_DARK_FIREBALL                351   // the Ancient Cormoria slip (user 2026-12-03)
+#define OBJ_EVENT_GFX_DR_IMPACT_DARK                  352   // the Ancient Cormoria slip (user 2026-12-03)
+// DR_SLIP_OW gfx end
+#define NUM_OBJ_EVENT_GFX                          353
 
 
 // These are dynamic object gfx ids.
@@ -523,6 +531,14 @@
 #define OBJ_EVENT_PAL_TAG_DR_ANSELM             0x113B
 #define OBJ_EVENT_PAL_TAG_DR_WALK               0x119E
 #define OBJ_EVENT_PAL_TAG_DR_OSRID_SEATED       0x119F
+// DR_SLIP_OW pal begin (tools/art/armaldo_p/install_ow.py)
+#define OBJ_EVENT_PAL_TAG_DR_ARMALDO              0x11A0
+#define OBJ_EVENT_PAL_TAG_DR_ARMALDO_GLOW         0x11A1
+#define OBJ_EVENT_PAL_TAG_DR_ARMALDO_PRIMAL       0x11A2
+#define OBJ_EVENT_PAL_TAG_DR_ARMALDO_PRIMAL_GLOW  0x11A3
+#define OBJ_EVENT_PAL_TAG_DR_DARK_FIREBALL        0x11A4
+#define OBJ_EVENT_PAL_TAG_DR_IMPACT_DARK          0x11A5
+// DR_SLIP_OW pal end
 #define OBJ_EVENT_PAL_TAG_DR_IMPACT             0x119D
 #define OBJ_EVENT_PAL_TAG_DR_URBANUS_REMAINS    0x119C
 #define OBJ_EVENT_PAL_TAG_DR_BEADS_M_KNEEL      0x119B

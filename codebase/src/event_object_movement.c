@@ -570,6 +570,14 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_DrAnselm, OBJ_EVENT_PAL_TAG_DR_ANSELM},
     {gObjectEventPal_DrWalk, OBJ_EVENT_PAL_TAG_DR_WALK},
     {gObjectEventPal_DrOsridSeated, OBJ_EVENT_PAL_TAG_DR_OSRID_SEATED},
+    // DR_SLIP_OW begin
+    {gObjectEventPal_DrArmaldo, OBJ_EVENT_PAL_TAG_DR_ARMALDO},
+    {gObjectEventPal_DrArmaldoGlow, OBJ_EVENT_PAL_TAG_DR_ARMALDO_GLOW},
+    {gObjectEventPal_DrArmaldoPrimal, OBJ_EVENT_PAL_TAG_DR_ARMALDO_PRIMAL},
+    {gObjectEventPal_DrArmaldoPrimalGlow, OBJ_EVENT_PAL_TAG_DR_ARMALDO_PRIMAL_GLOW},
+    {gObjectEventPal_DrDarkFireball, OBJ_EVENT_PAL_TAG_DR_DARK_FIREBALL},
+    {gObjectEventPal_DrImpactDark, OBJ_EVENT_PAL_TAG_DR_IMPACT_DARK},
+    // DR_SLIP_OW end
     {gObjectEventPal_DrImpact, OBJ_EVENT_PAL_TAG_DR_IMPACT},
     {gObjectEventPal_DrUrbanusRemains, OBJ_EVENT_PAL_TAG_DR_URBANUS_REMAINS},
     {gObjectEventPal_DrBeadsMKneel, OBJ_EVENT_PAL_TAG_DR_BEADS_M_KNEEL},

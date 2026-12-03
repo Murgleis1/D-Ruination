@@ -8843,6 +8843,77 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .levelUpLearnset = sArmaldoLevelUpLearnset,
         .teachableLearnset = sArmaldoTeachableLearnset,
     },
+
+    // Dreamstone Ruination: Armaldo-P, Primal Armaldo (user 2026-12-03). The Ancient Cormoria slip's boss: an Armaldo
+    // that changed as it drank the Dreamstone Shard's energy. Stats from the user's TRE.gba ("Team Rocket Dragonsden");
+    // ability Intimidate (user); front sprite and cry from TRE; never caught (the boss battle forbids it).
+    [SPECIES_ARMALDO_PRIMAL] =
+    {
+        .baseHP        = 75,
+        .baseAttack    = 155,
+        .baseDefense   = 120,
+        .baseSpeed     = 75,
+        .baseSpAttack  = 70,
+        .baseSpDefense = 100,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_BUG),
+        .catchRate = 3,
+        .expYield = 250,
+        .evYield_Attack = 3,
+        .genderRatio = PERCENT_FEMALE(12.5),
+        .eggCycles = 30,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_ERRATIC,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_INTIMIDATE, ABILITY_INTIMIDATE, ABILITY_INTIMIDATE },
+        .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Armaldo"),
+        .cryId = CRY_ARMALDO_PRIMAL,
+        .natDexNum = NATIONAL_DEX_ARMALDO,
+        .categoryName = _("Plate"),
+        .height = 18,
+        .weight = 890,
+        .description = COMPOUND_STRING(
+            "An Armaldo changed by the energy of a\n"
+            "Dreamstone. A great mane of feathers\n"
+            "has burst from its plates, and it\n"
+            "attacks anything that moves."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_ArmaldoPrimal,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
+        ),
+        .frontAnimId = ANIM_V_SHAKE,
+        .backPic = gMonBackPic_Armaldo,
+        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 56) : MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 5 : 0,
+        .backAnimId = BACK_ANIM_V_SHAKE,
+        .palette = gMonPalette_ArmaldoPrimal,
+        .shinyPalette = gMonPalette_ArmaldoPrimal,
+        .iconSprite = gMonIcon_Armaldo,
+        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 0 : 2,
+        SHADOW(-2, 11, SHADOW_SIZE_L)
+        FOOTPRINT(Armaldo)
+        OVERWORLD(
+            sPicTable_Armaldo,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Armaldo,
+            gShinyOverworldPalette_Armaldo
+        )
+        .levelUpLearnset = sArmaldoLevelUpLearnset,
+        .teachableLearnset = sArmaldoTeachableLearnset,
+    },
 #endif //P_FAMILY_ANORITH
 
 #if P_FAMILY_FEEBAS

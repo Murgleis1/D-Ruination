@@ -617,6 +617,17 @@ const u16 gObjectEventPal_DrWalk[] = INCBIN_U16("graphics/object_events/pics/peo
 const u32 gObjectEventPic_DrAmbroseSeated[] = INCBIN_U32("graphics/object_events/pics/people/ambrose_seated.4bpp");
 const u32 gObjectEventPic_DrOsridSeated[] = INCBIN_U32("graphics/object_events/pics/people/osrid_seated.4bpp");
 const u16 gObjectEventPal_DrOsridSeated[] = INCBIN_U16("graphics/object_events/pics/people/osrid_seated.gbapal");
+// DR_SLIP_OW begin (tools/art/armaldo_p/install_ow.py)
+const u32 gObjectEventPic_DrArmaldo[] = INCBIN_U32("graphics/object_events/pics/people/dr_armaldo.4bpp");
+const u32 gObjectEventPic_DrArmaldoPrimal[] = INCBIN_U32("graphics/object_events/pics/people/dr_armaldo_primal.4bpp");
+const u32 gObjectEventPic_DrDarkFireball[] = INCBIN_U32("graphics/object_events/pics/people/dr_dark_fireball.4bpp");
+const u16 gObjectEventPal_DrArmaldo[] = INCBIN_U16("graphics/object_events/pics/people/dr_armaldo.gbapal");
+const u16 gObjectEventPal_DrArmaldoGlow[] = INCBIN_U16("graphics/object_events/pics/people/dr_armaldo_glow.gbapal");
+const u16 gObjectEventPal_DrArmaldoPrimal[] = INCBIN_U16("graphics/object_events/pics/people/dr_armaldo_primal.gbapal");
+const u16 gObjectEventPal_DrArmaldoPrimalGlow[] = INCBIN_U16("graphics/object_events/pics/people/dr_armaldo_primal_glow.gbapal");
+const u16 gObjectEventPal_DrDarkFireball[] = INCBIN_U16("graphics/object_events/pics/people/dr_dark_fireball.gbapal");
+const u16 gObjectEventPal_DrImpactDark[] = INCBIN_U16("graphics/object_events/pics/people/dr_impact_dark.gbapal");
+// DR_SLIP_OW end
 
 //SHUBUBU
 const u32 gObjectEventPic_ShububuNormalRunning[] = INCBIN_U32("graphics/object_events/pics/custom/shububu/walking.4bpp", "graphics/object_events/pics/custom/shububu/running.4bpp");

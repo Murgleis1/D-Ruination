@@ -5248,6 +5248,18 @@ $(OBJEVENTGFXDIR)/people/ambrose_seated.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/osrid_seated.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+# DR_SLIP_OW begin
+$(OBJEVENTGFXDIR)/people/dr_armaldo.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 8 -mheight 8
+
+$(OBJEVENTGFXDIR)/people/dr_armaldo_primal.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 8 -mheight 8
+
+$(OBJEVENTGFXDIR)/people/dr_dark_fireball.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+# DR_SLIP_OW end
+
+
 $(OBJEVENTGFXDIR)/people/dr_impact.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 4 -mheight 4
 

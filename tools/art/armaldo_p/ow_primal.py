@@ -16,7 +16,8 @@ H = os.path.dirname(os.path.abspath(__file__)); R = os.path.normpath(os.path.joi
 SRC = os.path.join(R, 'assets/armaldo_p/user_armaldo_ow_sheet.png')
 BODY = {(16, 64, 96): (40, 40, 72), (56, 104, 144): (88, 88, 136), (96, 144, 176): (112, 112, 168),
         (128, 168, 200): (136, 136, 184)}
-WHITE, SHADE, TIP, TIPD, INK = (248, 248, 248), (200, 200, 216), (232, 72, 96), (176, 40, 64), (0, 0, 0)
+# the mane in the sheet's own colours (its eye-whites and crimson), so the Primal keeps to one 16-colour palette
+WHITE, SHADE, TIP, TIPD, INK = (232, 232, 248), (192, 192, 208), (192, 64, 104), (160, 40, 80), (0, 0, 0)
 
 def sheet():
     return np.array(Image.open(SRC).convert('RGBA'))
