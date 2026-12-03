@@ -42,10 +42,12 @@ Route13_EventScript_ToMtMirroh9::
 	return
 
 
-# 30 "data/maps/Route13/scripts.pory"
+# 29 "data/maps/Route13/scripts.pory"
 
-# 31 "data/maps/Route13/scripts.pory"
+# 30 "data/maps/Route13/scripts.pory"
     .set LOCALID_R13_TRAIL_GUARD, 1
+# 31 "data/maps/Route13/scripts.pory"
+    .set LOCALID_R13_MIRROH_TEMPLAR, 4
 
 DR_R13_TrailGuard::
 # 35 "data/maps/Route13/scripts.pory"
@@ -108,6 +110,51 @@ DR_R13_Maud::
 	end
 
 
+DR_R13_MirrohTemplar::
+# 80 "data/maps/Route13/scripts.pory"
+	lock
+# 81 "data/maps/Route13/scripts.pory"
+	faceplayer
+# 82 "data/maps/Route13/scripts.pory"
+	goto_if_set FLAG_DR_AMBROSE_MET, DR_R13_MirrohTemplar_2
+# 85 "data/maps/Route13/scripts.pory"
+	msgbox DR_R13_MirrohTemplar_Text_1
+DR_R13_MirrohTemplar_1:
+# 87 "data/maps/Route13/scripts.pory"
+	release
+	end
+
+DR_R13_MirrohTemplar_2:
+# 83 "data/maps/Route13/scripts.pory"
+	msgbox DR_R13_MirrohTemplar_Text_0
+	goto DR_R13_MirrohTemplar_1
+
+
+DR_R13_MirrohTemplarGate::
+# 92 "data/maps/Route13/scripts.pory"
+	goto_if_set FLAG_DR_AMBROSE_MET, DR_R13_MirrohTemplarGate_2
+# 95 "data/maps/Route13/scripts.pory"
+	lockall
+# 96 "data/maps/Route13/scripts.pory"
+	applymovement LOCALID_R13_MIRROH_TEMPLAR, DR_R13_MirrohTemplarGate_Movement_0
+# 97 "data/maps/Route13/scripts.pory"
+	waitmovement 0
+# 98 "data/maps/Route13/scripts.pory"
+	msgbox DR_R13_MirrohTemplar_Text_1
+# 99 "data/maps/Route13/scripts.pory"
+	closemessage
+# 100 "data/maps/Route13/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, DR_R13_TrailGate_Movement_1
+# 101 "data/maps/Route13/scripts.pory"
+	waitmovement 0
+# 102 "data/maps/Route13/scripts.pory"
+	releaseall
+	end
+
+DR_R13_MirrohTemplarGate_2:
+	end
+
+
 # 51 "data/maps/Route13/scripts.pory"
 DR_R13_TrailGate_Movement_0:
 # 51 "data/maps/Route13/scripts.pory"
@@ -118,6 +165,12 @@ DR_R13_TrailGate_Movement_0:
 DR_R13_TrailGate_Movement_1:
 # 55 "data/maps/Route13/scripts.pory"
 	walk_down
+	step_end
+
+# 96 "data/maps/Route13/scripts.pory"
+DR_R13_MirrohTemplarGate_Movement_0:
+# 96 "data/maps/Route13/scripts.pory"
+	face_right
 	step_end
 
 DR_R13_TrailGuard_Text_0:
@@ -177,3 +230,18 @@ DR_R13_Maud_Text_2:
 	.string "Say nothing of me to the Marauders\l"
 	.string "down the road. I'll find my own way back\l"
 	.string "to them.$"
+
+DR_R13_MirrohTemplar_Text_0:
+# 83 "data/maps/Route13/scripts.pory"
+	.string "So you've had your audience with the\n"
+	.string "Archbishop. Mind the ice on the\l"
+	.string "switchbacks; it's claimed better\l"
+	.string "climbers than either of us.$"
+
+DR_R13_MirrohTemplar_Text_1:
+# 85 "data/maps/Route13/scripts.pory"
+	.string "Hold there, Rainhawk. The Archbishop\n"
+	.string "has asked to see you at the cathedral\l"
+	.string "before anyone sets foot on Mt. Mirroh.\l"
+	.string "Go and speak with him, and the trail will\l"
+	.string "still be here when you come back.$"

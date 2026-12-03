@@ -26,9 +26,9 @@ script Route13_EventScript_ToMtMirroh9 {
 }
 
 // ---- The Mt. Mirroh trail at the fork (2026-11-30): a Langerin guard holds it for Kimaris until the Wraith Badge ----
-// (the Templar at Mt. Mirroh's own entrance, who wants Ambrose visited first, comes with the Citadel's stage)
 raw `
     .set LOCALID_R13_TRAIL_GUARD, 1
+    .set LOCALID_R13_MIRROH_TEMPLAR, 4
 `
 
 script DR_R13_TrailGuard {
@@ -70,5 +70,35 @@ script DR_R13_Gareth {
 script DR_R13_Maud {
     trainerbattle_single(TRAINER_DR_R13_BANDIT_MAUD, format("You there, stop! I lost the rest of the gang somewhere below the pass, and I have not eaten since yesterday. Hand over your purse and nobody gets pecked."), format("Curse it all! Staravia, come back here."))
     msgbox(format("Rip will have my hide for wandering off. Say nothing of me to the Marauders down the road. I'll find my own way back to them."), MSGBOX_AUTOCLOSE)
+    end
+}
+
+// ---- The Templar at the top of the Mt. Mirroh trail (user 2026-12-02): he turns back a player who hasn't yet had
+// their audience with Archbishop Ambrose at Templar Citadel (FLAG_DR_AMBROSE_MET, set in Ambrose's scene).
+// He stands at (7,2) beside the trail's last steps, facing them; the gate is (8,1) and (9,1).
+script DR_R13_MirrohTemplar {
+    lock
+    faceplayer
+    if (flag(FLAG_DR_AMBROSE_MET)) {
+        msgbox(format("So you've had your audience with the Archbishop. Mind the ice on the switchbacks; it's claimed better climbers than either of us."))
+    } else {
+        msgbox(format("Hold there, Rainhawk. The Archbishop has asked to see you at the cathedral before anyone sets foot on Mt. Mirroh. Go and speak with him, and the trail will still be here when you come back."))
+    }
+    release
+    end
+}
+
+script DR_R13_MirrohTemplarGate {
+    if (flag(FLAG_DR_AMBROSE_MET)) {
+        end
+    }
+    lockall
+    applymovement(LOCALID_R13_MIRROH_TEMPLAR, moves(face_right))
+    waitmovement(0)
+    msgbox(format("Hold there, Rainhawk. The Archbishop has asked to see you at the cathedral before anyone sets foot on Mt. Mirroh. Go and speak with him, and the trail will still be here when you come back."))
+    closemessage
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down))
+    waitmovement(0)
+    releaseall
     end
 }

@@ -27,7 +27,7 @@ n = open_card(); print('ID Card at menu row', n); ok &= n is not None
 g.run(60); shot('front'); g.run(3, 'A'); g.run(80); shot('back (no Trials won)')
 g.run(3, 'A'); g.run(80); shot('front again'); g.run(3, 'B'); g.run(80)
 ok &= cb2() != CARD_CB2; shot('closed')
-setflag(const('FLAG_BADGE01_GET')); g.run(5)
+setflag(const('FLAG_BADGE01_GET')); setflag(const('FLAG_DR_AMBROSE_MET')); g.run(5)
 n = open_card(); g.run(60); shot('front, Wraith stamped'); g.run(3, 'A'); g.run(80); shot('back, Wraith earned')
 g.run(3, 'B'); g.run(80)
 print('ALL OK' if ok else 'PROBLEM')

@@ -110,7 +110,7 @@ def meet(mapname, label, t, others, expect):
 
 # ---- to Route 13, the badge set, up the trail to the mountain ----
 check('Lower Mirroh', on('MirrohLower'), where(g))
-setflag(const('FLAG_BADGE01_GET'))
+setflag(const('FLAG_BADGE01_GET')); setflag(const('FLAG_DR_AMBROSE_MET'))
 go_wild('MirrohLower', (15, 8)); press('UP', 60); press('UP', 260)
 if not on('MirrohUpper'): press('UP', 260)
 go_wild('MirrohUpper', (13, 10)); press('UP'); go_wild('MirrohNWGatehouse', (4, 2)); press('UP', 260)
