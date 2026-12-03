@@ -188,6 +188,7 @@ def minstrel():
     idx, pal = load('mm_0')
     pal[1], pal[2], pal[3], pal[4] = (64, 128, 152), (40, 80, 104), (96, 168, 184), (150, 206, 214)   # teal
     pal[14], pal[11] = (232, 184, 72), (184, 128, 48)          # coat mustard
+    pal[8], pal[13] = (240, 204, 172), (204, 156, 124)         # skin fair (user 2026-12-02: "make sure the minstrel is white", apart from MonoMyth's)
     return idx, pal
 
 

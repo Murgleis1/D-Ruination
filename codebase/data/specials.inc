@@ -551,6 +551,8 @@ gSpecials::
 	def_special DrParchmentOn
 	def_special DrParchmentOff
 	def_special DrSetLastEggCycles
+	def_special DrEggSalesman_PickSpecies
+	def_special DrEggSalesman_Finish
 	def_special TryGetWallpaperWithWaldaPhrase
 	def_special PlayerNotAtTrainerHillEntrance
 	def_special GetBattlePyramidHint

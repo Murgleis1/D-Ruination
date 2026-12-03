@@ -24,3 +24,74 @@ mart DR_MP_ShopStock {
     ITEM_ESCAPE_ROPE
 }
 // ---- end of Mirroh people ----
+
+// ---- Mirroh's Egg salesman (user 2026-11-21 / 2026-12-02; docs/egg_salesman_draft.md; src/dr_egg_salesman.c) ----
+// Behind the shop's second counter. 25,000 an egg; the player picks a type; 75% a first-stage Pokémon of it, 25% a
+// rarer strong single-stage one; perfect IVs, normal shiny odds, hatching in about 800-900 steps.
+const DR_EGG_PRICE = 25000
+
+script DR_EggSalesman {
+    lock
+    faceplayer
+    showmoneybox(0, 0)
+    if (!flag(FLAG_DR_EGG_SALESMAN_MET)) {
+        setflag(FLAG_DR_EGG_SALESMAN_MET)
+        msgbox(format("Eggs from every corner of the empire, traveller, gathered by my own hand. Every one comes from champion stock and hatches strong as an ox. Name the kind you fancy and it's yours for twenty-five thousand."))
+        message(format("A few rarer creatures got mixed into this batch, and I haven't had the time to sort them out. Their eggs look the same as all the rest. You might carry home something special for the same price."))
+    } else {
+        message(format("Eggs from every corner of the empire, traveller, gathered by my own hand. Every one comes from champion stock and hatches strong as an ox. Name the kind you fancy and it's yours for twenty-five thousand."))
+    }
+    waitmessage
+    dynmultipush("Normal", 0)
+    dynmultipush("Fire", 1)
+    dynmultipush("Water", 2)
+    dynmultipush("Grass", 3)
+    dynmultipush("Electric", 4)
+    dynmultipush("Ice", 5)
+    dynmultipush("Fighting", 6)
+    dynmultipush("Poison", 7)
+    dynmultipush("Ground", 8)
+    dynmultipush("Flying", 9)
+    dynmultipush("Psychic", 10)
+    dynmultipush("Bug", 11)
+    dynmultipush("Rock", 12)
+    dynmultipush("Ghost", 13)
+    dynmultipush("Dark", 14)
+    dynmultipush("Steel", 15)
+    dynmultipush("Fairy", 16)
+    dynmultipush("Nothing", 17)
+    dynmultistack(20, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)   // right of the money box
+    if (var(VAR_RESULT) > 16) {
+        msgbox(format("Suit yourself. The eggs will keep."))
+        goto(DR_EggSalesman_End)
+    }
+    copyvar(VAR_0x8004, VAR_RESULT)
+    getpartysize
+    if (var(VAR_RESULT) >= PARTY_SIZE) {
+        msgbox(format("You've no room to carry it, traveller. Come back when you do."))
+        goto(DR_EggSalesman_End)
+    }
+    checkmoney(DR_EGG_PRICE)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Twenty-five thousand, I said. Come back when your purse is heavier, you penny-pinching knave."))
+        goto(DR_EggSalesman_End)
+    }
+    removemoney(DR_EGG_PRICE)
+    updatemoneybox
+    playse(SE_SHOP)
+    special(DrEggSalesman_PickSpecies)
+    giveegg(VAR_0x8004)
+    special(DrEggSalesman_Finish)
+    playfanfare(MUS_OBTAIN_ITEM)
+    msgbox(format("{PLAYER} received the Egg!"))
+    waitfanfare
+    msgbox(format("Mind you keep it warm on the road. It'll hatch sooner than you'd think."))
+    goto(DR_EggSalesman_End)
+}
+
+script DR_EggSalesman_End {
+    hidemoneybox
+    closemessage
+    release
+    end
+}

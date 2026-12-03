@@ -47,7 +47,8 @@ EDITS = {
     # (user 2026-11-26: the lower robe gold, as on his walker: "make sure the old man's pants area is gold like the
     # front sprite"; 10 is the skirt, its shading (13 from row 37) moves to the orb's gold, 12)
     'MM_68': ('minstrel', 'the turban and bag teal, the shirt mustard', {
-        8: (96, 168, 184), 7: (64, 128, 152), 5: (40, 80, 104), 13: (232, 184, 72), 12: (184, 128, 48)}),
+        8: (96, 168, 184), 7: (64, 128, 152), 5: (40, 80, 104), 13: (232, 184, 72), 12: (184, 128, 48),
+        11: (248, 220, 196), 9: (220, 176, 148)}),   # skin fair (user 2026-12-02: the minstrel white, apart from MonoMyth's)
     'FA_14': ('witch', 'the hat and cloak moss green, the hair plum', {
         5: (128, 160, 104), 6: (96, 128, 80), 7: (64, 92, 60), 8: (40, 60, 40), 11: (156, 96, 156), 13: (120, 64, 120),
         12: (80, 40, 80)}),

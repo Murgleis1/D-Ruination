@@ -1,4 +1,4 @@
-# Mirroh's Egg salesman (DRAFT 2026-12-02, for the user's approval)
+# Mirroh's Egg salesman (BUILT and walked 2026-12-02; lines as drafted, open to the user's revision)
 
 Settled by the user (bible/20 §4):
 - **The price is 25,000 an egg** (user 2026-12-02). The user wants players to have the means to make a strategic
@@ -91,3 +91,33 @@ the treasure can buy one egg before the Trial. Buying two before Kimaris is out 
    "his current batch". Or is it one fixed stock?
 4. **Pool sizes:** Poison and Ice have thin rare pools (Seviper; Lapras and Cryogonal), so their 25% is nearly a sure
    thing. Keep them thin, or add to them?
+
+## Built (2026-12-02)
+
+**Where and who:**
+- Behind the specialty shop's second counter at (9, 2), facing down. The player talks across the counter from (9, 4).
+- Sprite: the Minstrel walker, a stand-in the user can swap. The Minstrel's skin is now fair, apart from MonoMyth's
+  (user 2026-12-02), on both his walker and his battle front.
+
+**Code:**
+- `src/dr_egg_salesman.c`, with the pools generated from `tools/egg_salesman/pools.py`.
+- `DrEggSalesman_PickSpecies` rolls 1 in 4 for the rare pool.
+- `DrEggSalesman_Finish` sets the egg just given to 31 IVs in every stat and 6 hatch cycles.
+
+**Script:** `MirrohSpecialtyShop/scripts.pory`, `DR_EggSalesman`.
+- The money box sits top left and the 17-type menu (scrolling, plus Nothing) top right.
+- The first visit gives the pitch and the mixed-batch line; later visits give the pitch alone.
+- He refuses a full party and a short purse; a sale takes 25,000.
+- `FLAG_DR_EGG_SALESMAN_MET` records the first visit.
+
+**New lines (not in the draft):**
+- Nothing: "Suit yourself. The eggs will keep."
+- Full party: "You've no room to carry it, traveller. Come back when you do."
+- After buying, changed so it doesn't repeat the Burglar's "Keep it warm and keep walking" or Walk's boots: "Mind you
+  keep it warm on the road. It'll hatch sooner than you'd think."
+
+**Walk:** `tools/playtest/egg_salesman_walk.py`, ALL OK:
+- With no gold he refuses.
+- With 60,000 a Ghost egg leaves 35,000. It was a Dhelmise from the rare pool, 31 in all six IVs, 6 cycles.
+- Nothing works.
+- 40 Fire eggs: 12 rare (Heatmor 3, Torkoal 4, Oricorio 5) and 28 first-stage.
