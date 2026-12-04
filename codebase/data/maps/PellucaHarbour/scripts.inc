@@ -348,17 +348,17 @@ PellucaHarbour_EventScript_ChooseEgg_6:
 
 PellucaHarbour_EventScript_ChooseEgg_9:
 # 173 "data/maps/PellucaHarbour/scripts.pory"
-	setvar VAR_0x8004, SPECIES_SQUIRTLE
+	setvar VAR_0x8004, SPECIES_PIKACHU
 	goto PellucaHarbour_EventScript_ChooseEgg_1
 
 PellucaHarbour_EventScript_ChooseEgg_12:
 # 178 "data/maps/PellucaHarbour/scripts.pory"
-	setvar VAR_0x8004, SPECIES_CHESPIN
+	setvar VAR_0x8004, SPECIES_ELEKID
 	goto PellucaHarbour_EventScript_ChooseEgg_1
 
 PellucaHarbour_EventScript_ChooseEgg_14:
 # 183 "data/maps/PellucaHarbour/scripts.pory"
-	setvar VAR_0x8004, SPECIES_CHIMCHAR
+	setvar VAR_0x8004, SPECIES_TYNAMO
 	goto PellucaHarbour_EventScript_ChooseEgg_1
 
 
@@ -890,7 +890,7 @@ PellucaHarbour_EventScript_Fisherman_Text_0:
 # 83 "data/maps/PellucaHarbour/scripts.pory"
 	.string "The tide's turning, and the fish turn\n"
 	.string "with it. Try the river up Mt. Mirroh one\l"
-	.string "day, they say the Basculin there fight\l"
+	.string "day. They say the Basculin there fight\l"
 	.string "like wolves.$"
 
 PellucaHarbour_EventScript_Fisherman_Text_1:
@@ -959,18 +959,21 @@ PellucaHarbour_EventScript_EggOldMan_Text_3:
 
 PellucaHarbour_EventScript_ChooseEgg_Text_0:
 # 171 "data/maps/PellucaHarbour/scripts.pory"
-	.string "The blue egg, cool as river stone. Will\n"
-	.string "you take this one?$"
+	.string "The yellow egg, warm to the touch, and\n"
+	.string "it tingles in your hand. Will you take\l"
+	.string "this one?$"
 
 PellucaHarbour_EventScript_ChooseEgg_Text_1:
 # 176 "data/maps/PellucaHarbour/scripts.pory"
-	.string "The green egg, hard with spines. Will you\n"
-	.string "take this one?$"
+	.string "The egg banded black and gold, that\n"
+	.string "snaps with sparks when you touch it.\l"
+	.string "Will you take this one?$"
 
 PellucaHarbour_EventScript_ChooseEgg_Text_2:
 # 181 "data/maps/PellucaHarbour/scripts.pory"
-	.string "The warm egg that smells of ash. Will you\n"
-	.string "take this one?$"
+	.string "The pale egg, smooth and cool, with\n"
+	.string "faint lights drifting under its shell.\l"
+	.string "Will you take this one?$"
 
 PellucaHarbour_EventScript_ChooseEgg_Text_3:
 # 191 "data/maps/PellucaHarbour/scripts.pory"

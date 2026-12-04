@@ -1,16 +1,16 @@
 """The Burglar Egg walked (2026-11-27): from Pelluca's west gate (the blast set, as the lab scene sets it) down to the
 harbour; the old man beside the Tavern's door gives the quest; the two coins and the key, in order, along the beach; the
 burglar appears by House Umbra's sealed door and battles (Skwovet, Klefki; test help: their HP set to 1); he runs off and
-the loot is recovered; the old man offers the eggs by their look (the blue one refused, the green one taken), the
+the loot is recovered; the old man offers the eggs by their look (the yellow one refused, the banded one taken), the
 shiny-tease question (answered NO); then the player walks the quay until the egg hatches, and the hatch is filmed.
-EGG=blue|green|warm picks the egg (default green). Needs the r11_entry state.
+EGG=yellow|banded|pale picks the egg (Pikachu, Elekid, Tynamo; default banded; user 2026-12-04). Needs the r11_entry state.
 Writes assets/pelluca_reference/ingame_burglar_egg_walk.png."""
 import os, sys, struct
 os.environ.setdefault('ST', '/home/claude/scratch/r11/r11_entry.state')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 _src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ch1_wild_walk.py')).read().split('# ---- the walk ----')[0]
 exec(compile(_src, 'ch1_wild_walk', 'exec'))
-EGG = os.environ.get('EGG', 'green')
+EGG = os.environ.get('EGG', 'banded')
 OUT = '/home/claude/repo/assets/pelluca_reference/ingame_burglar_egg_walk.png'
 ok_all = True
 def check(name, cond, info=''):
@@ -30,6 +30,12 @@ def mon(i):
     gi = ORDERS[pid % 24].index('G'); G = sec[gi * 12:gi * 12 + 12]
     return SPNAME.get(struct.unpack_from('<H', G, 0)[0] & 0x7FF), bool(b[19] & 0x04), G[9]
 HB = 'PellucaHarbour'
+_Grid = Grid
+class Grid(_Grid):
+    """the finale's harbour objects (Cadmus 21, the Templar 22 and the Braviary 23) are hidden until Chapter 1 ends"""
+    def __init__(self, m):
+        _Grid.__init__(self, m)
+        if m == HB: self.objs -= {(28, 18), (32, 17), (31, 17)}
 
 for _ in range(6): g.tap('A'); g.run(30)
 setflag(const('FLAG_DR_STATUE_AWAKENED'))
@@ -76,7 +82,7 @@ def to_question(label):
         shot('%s (page %d)' % (label, p)); g.run(2, 'A')
     return False
 g.run(2, 'A')
-choice = {'blue': 0, 'green': 1, 'warm': 2}[EGG]
+choice = {'yellow': 0, 'banded': 1, 'pale': 2}[EGG]
 for i in range(3):
     check('egg question %d asked' % i, to_question('egg question %d' % i))
     if i == choice: g.run(2, 'A'); break                                               # YES
@@ -87,7 +93,7 @@ g.run(100)
 check('the egg is in the party', party() == before + 1, (before, party()))
 check('the egg is recorded', flag('FLAG_DR_BURGLAR_EGG_RECEIVED'))
 egg = mon(party() - 1); print('the egg:', egg)
-check('it is a %s egg with 6 hatch cycles left' % {'blue': 'Squirtle', 'green': 'Chespin', 'warm': 'Chimchar'}[EGG], egg == ({'blue': 'SQUIRTLE', 'green': 'CHESPIN', 'warm': 'CHIMCHAR'}[EGG], True, 6), egg)
+check('it is a %s egg with 6 hatch cycles left' % {'yellow': 'Pikachu', 'banded': 'Elekid', 'pale': 'Tynamo'}[EGG], egg == ({'yellow': 'PIKACHU', 'banded': 'ELEKID', 'pale': 'TYNAMO'}[EGG], True, 6), egg)
 # 5. walk the quay till it hatches
 steps, hatched = 0, False
 for _ in range(8): g.run(2, 'B'); g.run(30)
@@ -102,7 +108,7 @@ print('steps walked before the hatch began:', steps, 'the egg now:', mon(party()
 check('it hatches within about 900 steps', hatched and steps <= 950, steps)
 for k in range(9): g.run(90); shot('hatching %d' % k); g.run(2, 'A' if k < 7 else 'B')
 for _ in range(10): g.run(2, 'B'); g.run(30)
-check('it hatched as a %s' % EGG, mon(party() - 1)[:2] == ({'blue': 'SQUIRTLE', 'green': 'CHESPIN', 'warm': 'CHIMCHAR'}[EGG], False), mon(party() - 1))
+check('it hatched as a %s' % EGG, mon(party() - 1)[:2] == ({'yellow': 'PIKACHU', 'banded': 'ELEKID', 'pale': 'TYNAMO'}[EGG], False), mon(party() - 1))
 for _ in range(10): g.run(2, 'B'); g.run(30)
 print('ALL OK' if ok_all else 'PROBLEM')
 sheet(OUT, cols=5)

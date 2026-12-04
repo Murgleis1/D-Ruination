@@ -80,7 +80,7 @@ script PellucaHarbour_EventScript_Fisherman {
     lock
     faceplayer
     if (flag(FLAG_DR_RECEIVED_OLD_ROD)) {
-        msgbox(format("The tide's turning, and the fish turn with it. Try the river up Mt. Mirroh one day, they say the Basculin there fight like wolves."))
+        msgbox(format("The tide's turning, and the fish turn with it. Try the river up Mt. Mirroh one day. They say the Basculin there fight like wolves."))
     } elif (flag(FLAG_DR_WIMPOD_DONE)) {
         msgbox(format("A Wimpod, was it? The Sevii fishermen call them shore-scavengers, and a hungry one will strip a net bare before dawn. Here, take my old rod for your trouble. Cast it off any pier or riverbank and see what bites."))
         giveitem(ITEM_OLD_ROD)
@@ -107,7 +107,7 @@ script PellucaHarbour_EventScript_Fisherman {
 // An old man outside the Seaside Tavern (beside its door, not blocking it) was robbed of his purse and house key; the
 // three eggs he keeps for Vizier Umbra were left behind. The burglar fled along the beach dropping coins: two coins
 // and the key, found in order, lead to him by House Umbra's sealed door in the cliff. Beaten (Skwovet, Klefki), he
-// gives up the loot; the old man lets the player choose one egg by its look (Squirtle, Chespin or Chimchar), with the
+// gives up the loot; the old man lets the player choose one egg by its look (Pikachu, Elekid or Tynamo; user 2026-12-04), with the
 // shiny-tease question, and its hatch time cut so it hatches in the sandbox or on Route 11.
 const LOCALID_HB_EGG_OLD_MAN = 16
 const LOCALID_HB_BURGLAR_COIN1 = 17
@@ -168,19 +168,19 @@ script PellucaHarbour_EventScript_EggOldMan {
 script PellucaHarbour_EventScript_ChooseEgg {
     setvar(VAR_0x8004, SPECIES_NONE)
     while (var(VAR_0x8004) == SPECIES_NONE) {
-        msgbox(format("The blue egg, cool as river stone. Will you take this one?"), MSGBOX_YESNO)
+        msgbox(format("The yellow egg, warm to the touch, and it tingles in your hand. Will you take this one?"), MSGBOX_YESNO)
         if (var(VAR_RESULT) == YES) {
-            setvar(VAR_0x8004, SPECIES_SQUIRTLE)
+            setvar(VAR_0x8004, SPECIES_PIKACHU)
             break
         }
-        msgbox(format("The green egg, hard with spines. Will you take this one?"), MSGBOX_YESNO)
+        msgbox(format("The egg banded black and gold, that snaps with sparks when you touch it. Will you take this one?"), MSGBOX_YESNO)
         if (var(VAR_RESULT) == YES) {
-            setvar(VAR_0x8004, SPECIES_CHESPIN)
+            setvar(VAR_0x8004, SPECIES_ELEKID)
             break
         }
-        msgbox(format("The warm egg that smells of ash. Will you take this one?"), MSGBOX_YESNO)
+        msgbox(format("The pale egg, smooth and cool, with faint lights drifting under its shell. Will you take this one?"), MSGBOX_YESNO)
         if (var(VAR_RESULT) == YES) {
-            setvar(VAR_0x8004, SPECIES_CHIMCHAR)
+            setvar(VAR_0x8004, SPECIES_TYNAMO)
             break
         }
     }

@@ -875,7 +875,7 @@ DR_Tavern_Sage_Nature_Text_0:
 
 DR_Tavern_Sage_Nature_Text_1:
 # 135 "data/scripts/dr_tavern.pory"
-	.string "You'll need ¥2,000 for that.$"
+	.string "You'll need two thousand corms for that.$"
 
 DR_Tavern_Sage_Nature_Text_2:
 # 139 "data/scripts/dr_tavern.pory"

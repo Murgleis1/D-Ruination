@@ -124,7 +124,7 @@ script DR_Tavern_Sage_Relearn {
 
 script DR_Tavern_Sage_Nature {
     showmoneybox(18, 0)
-    msgbox(format("Changing a Pokémon's temper takes time and a good deal of patience. It costs ¥2,000. Shall we?"), MSGBOX_YESNO)
+    msgbox(format("Changing a Pokémon's temper takes time and a good deal of patience. It costs two thousand corms. Shall we?"), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         hidemoneybox
         goto(DR_Tavern_Sage_Bye)
@@ -132,7 +132,7 @@ script DR_Tavern_Sage_Nature {
     checkmoney(DR_SAGE_NATURE_PRICE)
     if (var(VAR_RESULT) == FALSE) {
         hidemoneybox
-        msgbox(format("You'll need ¥2,000 for that."))
+        msgbox(format("You'll need two thousand corms for that."))
         goto(DR_Tavern_Sage_Bye)
     }
     hidemoneybox
@@ -259,7 +259,7 @@ script DR_Walk_End {
 }
 
 script DR_Walk_Route11 {
-    msgbox(format("Past the farmhouse on Route 11 I once met a black bull whose horns smoked like a smith's tongs. The farmers swear it's a tale to frighten off cattle thieves. That same week a round pink cow trailed me half a mile for the apple in my pack."))
+    msgbox(format("Past the farmhouse on Route 11 I once met a black bull that came up out of the brook with water jetting from its horns like a pair of fountains. The farmers swear it's a tale to frighten off cattle thieves. That same week a round pink cow trailed me half a mile for the apple in my pack."))
     goto(DR_Walk_End)
 }
 script DR_Walk_HollowHill {
