@@ -22,35 +22,38 @@ SHINY  = [(152,208,160),(32,32,32),(48,48,48),(0,0,0),(48,40,104),(248,184,0),(2
 # Rows of (y, x0, text): '.' keeps Raichu's pixel, '0' clears it (Raichu's ears), others are palette indices.
 K = {'.': None, '0': 0, 'B': 11, 'C': 12, 'D': 13}
 K.update({str(i): i for i in range(1, 10)})
-FACE = [  # front and back views: two conical horns splayed out, a yellow spike outside each, a ruff at the cheeks
+FACE = [  # down view. Each side of the head carries a row of three, front to back (user 2026-12-04): a dark orange
+          # spike, the tall brown horn, a smaller yellow spike; the two rows run parallel. Facing us: the orange spike
+          # low and in front, the brown horn behind it, the yellow one peeking out behind on the inner side.
     (2, "00000000000000000"),
     (3, "00000000000000000"),
-    (4, "00000000000000000"),
-    (5, "00000000000000000"),
-    (6, "00000100000100000"),
-    (7, "00001C10001C10000"),
-    (8, "01001C21012C10010"),
-    (9, "1611CC21012CC1161"),
-    (10, "1661C2210122C1661"),
-    (11, "1561C2210122C1651"),
-    (12, "01551224442215510"),
-    (13, "00011147974111000"),
+    (4, "00000100000100000"),
+    (5, "00001C10001C10000"),
+    (6, "00011C11011C11000"),
+    (7, "00181C16161C18100"),
+    (8, "00181C26162C18100"),
+    (9, "01871C25152C17810"),
+    (10, "01871C25152C17810"),
+    (11, "01877221412277810"),
+    (12, "00177444444477100"),
+    (13, "00011478887411000"),
     (14, "00001378887310000"),
     (15, "00019388888391000"),
     (16, "00193888888839100"),
     (17, "00138888888883100"),
 ]
-SIDE = [  # side view (facing left): the two horns upright, the yellow spike behind the rear one; the ear cleared
-    (4, "0000000000000000"),
-    (5, "0000000010000000"),
-    (6, "00000001C1000000"),
-    (7, "00000001C2100000"),
-    (8, "00001001C2101000"),
-    (9, "0001C11CC2116100"),
-    (10, "0001C21CC2166100"),
-    (11, "001CC21C22165100"),
-    (12, "001C221C22551000"),
-    (13, "0014444444510000"),
+SIDE = [  # side view (facing left): the near row in order, orange spike in front, brown horn, yellow spike behind
+    (3, "0000000000000000"),
+    (4, "0000001000000000"),
+    (5, "000001C100000000"),
+    (6, "000001C100000000"),
+    (7, "000101C210000000"),
+    (8, "001811C210100000"),
+    (9, "001811C211610000"),
+    (10, "018711C216610000"),
+    (11, "018771C226510000"),
+    (12, "0187722255100000"),
+    (13, "0014444445100000"),
     (14, "...44888744100.."),
     (15, ".......887741000"),
     (16, "......8877941..."),
@@ -107,7 +110,10 @@ def draw_tail(px, f):
             for i, c in enumerate(text):
                 px[X + x0 + i + t[2], t[1] + dy] = K[c]
 
-VIEWS = {0: (FACE, 8), 1: (FACE, 8), 2: (FACE, 7), 3: (FACE, 7), 4: (SIDE, 5), 5: (SIDE, 5)}
+_SWAP = str.maketrans('8765', '6587')     # orange (8 light, 7 dark) <-> yellow (6 light, 5 dark)
+BACK = [(y, t.translate(_SWAP) if y <= 11 else t) for y, t in FACE]   # (the head below row 11 keeps its fur colours)
+BACK = [(y, "00155444444455100" if y == 12 else t) for y, t in BACK]
+VIEWS = {0: (FACE, 8), 1: (FACE, 8), 2: (BACK, 7), 3: (BACK, 7), 4: (SIDE, 5), 5: (SIDE, 5)}
 
 def build():
     im = Image.open(SRC)
