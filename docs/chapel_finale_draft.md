@@ -1,7 +1,7 @@
-# The end of Chapter 1: Pelluca's chapel and the farewell (v2: the user's lines, 2026-12-04)
+# The end of Chapter 1: Pelluca's chapel and the farewell (v2: the user's lines, 2026-12-04), BUILT
 
 The user's revision of draft v1, with typos fixed and the proposed small fixes below applied (each listed under
-"What I changed"). **Not built yet.** House rules: medieval manner, no em dashes, at most four sentences a box (long
+"What I changed"). **Built 2026-12-04** (`tools/art/finale/finale_scene.py`, `src/dr_finale.c`; walked by `tools/playtest/finale_walk.py`). House rules: medieval manner, no em dashes, at most four sentences a box (long
 lines are split into boxes at build time, at sentence ends). Nameplates: Cadmus, Ambrose, Kimaris, Eden, "Nomad" for
 Osrid; narration and the Templar sister have none. Cadmus keeps his neutral portrait for the Baradus warning (user).
 

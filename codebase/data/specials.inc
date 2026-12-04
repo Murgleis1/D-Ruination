@@ -597,5 +597,7 @@ gSpecials::
 	def_special DrGrantTrialBlessing
 	def_special DrHorrorFlashRed
 	def_special DrSlipFadeOutMusic
+	def_special DrBraviaryFlyOff
+	def_special DrChapter1End
 	def_special DrHorrorFlashBlack
 	def_special DrHorrorFlashClear

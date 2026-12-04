@@ -14709,4 +14709,20 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_WardingRing,
         .iconPalette = gItemIconPalette_WardingRing,
     },
+
+    [ITEM_BRAVIARY_PASS] =       // Dreamstone Ruination: Archbishop Ambrose, the end of Chapter 1 (user 2026-12-03/04)
+    {
+        .name = _("Braviary Pass"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "A Templar writ. Any\n"
+            "Templar's Braviary\n"
+            "will fly its bearer."),
+        .importance = 1,
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .iconPic = gItemIcon_TriPass,          // placeholder icon until the user approves one of its own
+        .iconPalette = gItemIconPalette_TriPass,
+    },
 };

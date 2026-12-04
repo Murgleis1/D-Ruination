@@ -6,24 +6,440 @@
 
 mapscripts PellucaTemplarHall_MapScripts {
     MAP_SCRIPT_ON_TRANSITION {
-        call(DR_Hall_Return_Flags)
+        call(DR_Finale_HallFlags)
         if (flag(FLAG_DR_CHURCH_BLASTED)) {
             setmaplayoutindex(LAYOUT_PELLUCA_TEMPLAR_HALL_RUINED)
         }
     }
+    MAP_SCRIPT_ON_FRAME_TABLE [
+        VAR_TEMP_9, 1: DR_Finale_Chapel
+    ]
 }
 
-// DR_SLIP_RETURN begin (tools/art/ancient_cormoria/slip_scene.py)
-// Home from the slip (user 2026-12-03): Cadmus and Ambrose at the split floor, discussing the ice chamber; Osrid,
-// Kimaris and Eden appear beside them. The chapter's last part is written next with the user.
-script DR_Hall_Return_Flags {
+// DR_FINALE begin (tools/art/finale/finale_scene.py)
+// The end of Chapter 1, in the chapel (user 2026-12-03/04; lines: docs/chapel_finale_draft.md v2). Home from the slip,
+// Osrid, Kimaris and Eden stand on the split floor before Cadmus and Ambrose; a Templar sister is in the room.
+script DR_Finale_HallFlags {
     setflag(FLAG_DR_HIDE_HALL_RETURN)
-    if (flag(FLAG_DR_SLIP_DONE)) {
+    setflag(FLAG_TEMP_11)
+    setflag(FLAG_TEMP_12)
+    setflag(FLAG_TEMP_13)
+    if (flag(FLAG_DR_SLIP_DONE) && !flag(FLAG_DR_CHAPEL_FINALE_DONE)) {
         clearflag(FLAG_DR_HIDE_HALL_RETURN)
+        clearflag(FLAG_TEMP_11)
+        setvar(VAR_TEMP_9, 1)
     }
 }
 
 script DR_Hall_Return_Person {
     end
 }
-// DR_SLIP_RETURN end
+
+script DR_Finale_Person {
+    end
+}
+
+script DR_Finale_Chapel {
+    lockall
+    setvar(VAR_TEMP_9, 2)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    delay(30)
+    msgbox(format("The light faded. {PLAYER} stood on the split floor of Pelluca's chapel, Eden at his feet and Kimaris at his back."))
+    closemessage
+    applymovement(2, moves(emote_exclamation_mark))
+    waitmovement(2)
+    applymovement(1, moves(face_down))
+    applymovement(2, moves(face_down))
+    waitmovement(2)
+    waitmovement(1)
+    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEGATIVE)
+    speakername("Ambrose")
+    msgbox(format("Do my eyes deceive me... Lord Kimaris? And the Rainhawk? It appears as though you simply materialized out of the void! How could this be?"))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Kimaris")
+    msgbox(format("Your Grace. Vizier Umbra. Forgive the extraordinary entrance. It has been... a rather eventful day. Far too eventful for my liking."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    msgbox(format("{PLAYER} and Kimaris told them of Baradus's appearance, the time slip that followed, and all that had transpired in ancient Mirroh."))
+    closemessage
+    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEGATIVE)
+    speakername("Ambrose")
+    msgbox(format("My word... it is a wonder you are both alive. To think that their leader was there in person. And you have managed to bring back the young lady who blew a hole through my chapel's floor as well. We may have to consider some kind of punishment for her, perhaps an interrogation-"))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("Wait... she is badly hurt, Ambrose. Let her be tended. Trust me when I say that this could very well be a blessing in disguise."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Ambrose")
+    msgbox(format("...Your instincts have seldom been wrong in such matters, Cadmus. And if those murderous grey-robed heretics are now operating so boldly throughout Cormoria, anyone who can provide insight into their machinations is quite valuable."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    applymovement(2, moves(walk_right * 3 walk_down * 2))
+    waitmovement(2)
+    applymovement(5, moves(face_up))
+    waitmovement(5)
+    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Ambrose")
+    msgbox(format("Sister, take her to the Academy's dormitory in the northwest and see her wounds dressed in one of the empty rooms. Keep her comfortable, but do not let your eyes wander from her for too long. We have already learned all too well just how... “inventive” this young woman can be when it comes to the art of escape."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    applymovement(5, moves(face_down face_up))
+    waitmovement(5)
+    delay(8)
+    applymovement(5, moves(walk_down * 2 walk_left * 6 walk_up))
+    waitmovement(5)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_left))
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    removeobject(4)
+    clearflag(FLAG_TEMP_12)
+    addobject(6)
+    applymovement(6, moves(walk_in_place_slow_down))
+    waitmovement(6)
+    applymovement(6, moves(face_right))
+    waitmovement(6)
+    showportrait(PORTRAIT_EDEN, PORTRAIT_EXPR_NEGATIVE)
+    speakername("Eden")
+    msgbox(format("Nomad... wait. Thank you for saving my life. I need to repay you somehow, I need-"))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    applymovement(5, moves(face_down))
+    waitmovement(5)
+    applymovement(5, moves(walk_down * 5 walk_right walk_down))
+    applymovement(6, moves(walk_down * 6 walk_right walk_down))
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_down))
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    waitmovement(5)
+    waitmovement(6)
+    playse(SE_EXIT)
+    removeobject(5)
+    removeobject(6)
+    setflag(FLAG_TEMP_11)
+    setflag(FLAG_TEMP_12)
+    delay(30)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    applymovement(2, moves(face_left))
+    waitmovement(2)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE)
+    speakername("Cadmus")
+    msgbox(format("At ease, Rainhawk. No harm will come to her. You have my word."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("...Thank you."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("As I said, I believe Eden has more value than she yet realizes. But that is a matter for another day."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("More importantly, let us speak of the man you met. Harbinger Baradus."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("What little I have heard of him is frightening, and I like none of it. One thing I can tell you is that he is not a subject of our Empire. From how you describe his manner of speech, my gut tells me he likely hails from Tellius, or perhaps the distant reaches of Aevium. But I would need to see him myself to be more certain."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("Several years ago, a man of his description was sighted as the chief suspect in the massacre that saw the southern slums of Silversun cordoned off and their remaining residents relocated. Not a soul lives there today, and the investigation is still ongoing."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    applymovement(3, moves(face_up))
+    waitmovement(3)
+    showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEGATIVE)
+    speakername("Kimaris")
+    msgbox(format("I've heard of that place! I was told the residents were evacuated because a great swarm of Ghost-types suddenly appeared and turned the place into a living hellscape. Scores of people died before anyone could be evacuated."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEGATIVE)
+    speakername("Kimaris")
+    msgbox(format("So you are saying that was all Baradus's doing? Utter madness."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("My point is that the man behind that incident and the man you encountered at the peak are likely one and the same. And if that is the case, you are extremely lucky to be alive."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("You both said he had a Crabominable. But one surviving witness to the incident I described spoke of a strangely coloured Beartic at the man's side... one trained to the very height of its power."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("Interesting. That means he has a training policy similar to Surge's, my former commander."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("Explain."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("Surge would make each Pokémon he wanted at the core of his team fight alone, relentlessly. He never let his stronger Pokémon fight beside it to share the experience. He believed it weakened a Pokémon's true combat instincts on the battlefield. Baradus may hold similar beliefs."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Ambrose")
+    msgbox(format("It would not surprise me if that were the case."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    applymovement(3, moves(face_left))
+    waitmovement(3)
+    showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEGATIVE)
+    speakername("Kimaris")
+    msgbox(format("Nomad, you've had a hard time of it, huh? My condolences. Surge sounds like a real bastard... no offense to bastards or anything. Geh."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_right))
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("Don't worry about it. He's a vile man, but he never scared me. Baradus, however... I put on a good show of confidence up there, but I truly thought I was going to die. He's terrifying."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    applymovement(3, moves(face_up))
+    waitmovement(3)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("I concur. All three of you, hear me well. Do not seek that man out, and do not confront him again if you can help it. Not in the near future, at least... not yet."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    msgbox(format("{PLAYER} handed the Dreamstone Shard to Cadmus."))
+    closemessage
+    removeitem(ITEM_DREAMSTONE_SHARD)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("Thank you, Rainhawk. This takes one weight off my mind... but sets a few new ones upon it."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("Listen well, everyone. I once told Nomad here that two cults hunted these Dreamstone fragments. I can name them now with confidence, from everything we have discussed here today. The Sword of Ruin, whom you have met... and another, that calls itself the Beads of Ruin."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("If there are others beyond those two, I have not seen nor heard of them, at least not in Cormoria."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("Both of them are competing for a whole Dreamstone, and I can think of only one reason why. I believe they both mean to use it as a catalyst. They are rival orders, seeking to revive different but perhaps related primordial evils."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("Why they compete instead of cooperating, the nature of these evils, the ends these cults seek in the aftermath of such catastrophes... there is so much we need to learn, and I fear our window to learn it is already narrowing."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Ambrose")
+    msgbox(format("Then the Rainhawk ought not linger here. He is seeking both Trials and Shards, no? Your road lies east, young man. Seek out the Ashland clan, on the far side of the region."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE)
+    speakername("Cadmus")
+    msgbox(format("I agree. And should your road take you up Mt. Ceram, through the labyrinth beneath it and on toward the deserts beyond... we may be able to kill two Staraptor with one stone."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("As for you two... the time is coming when we must deal with these usurpers. But that time is not today."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("Return to your territories. Gather what you can, make your preparations, and send word to one another. Above all, be vigilant."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Kimaris")
+    msgbox(format("Lord Umbra, have you ever known me not to be vigilant? Think of what I have to put up with back at the catacombs all day."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE)
+    speakername("Cadmus")
+    msgbox(format("...Point taken. I am beating a dead Mudsdale, then."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEGATIVE)
+    speakername("Ambrose")
+    msgbox(format("Cadmus, what should we do? It feels as though we have stepped on the shadow of something we would have been happier not knowing about."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("Maybe so. I fear the reach of both cults extends further than we would like. Into the high courts of Silversun, and the merchant guilds besides. Beyond the four of us in this room, I do not know whom we can trust."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Ambrose")
+    msgbox(format("Save perhaps one. I will say it again: Reid Ashland is hot of blood, but his principles are iron, and there is nothing he would not do for his family."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_SMILE)
+    speakername("Kimaris")
+    msgbox(format("Reid, huh? He's about my age, isn't he? He could no more serve a cult than he could hold his temper. If we want a friend in the east, he is the one."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE)
+    speakername("Cadmus")
+    msgbox(format("Then we are agreed. But Reid will not hear such things from just anyone, Rainhawk. You must earn his ear... and with a man like Reid, that means besting him in his Trial."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    applymovement(2, moves(walk_left))
+    waitmovement(2)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_right))
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_POSITIVE)
+    speakername("Ambrose")
+    msgbox(format("And thus we adjourn. Rainhawk, I have something for you. Consider it the Order's thanks, for the Opal and for all you have endured."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    giveitem(ITEM_BRAVIARY_PASS)
+    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Ambrose")
+    msgbox(format("Show it to any Templar keeping a Braviary outside a Tavern. For a small offering of fifty corms to the Order, they will fly you to any town you have visited before."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Ambrose")
+    msgbox(format("There is one waiting outside Pelluca's Tavern even now."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("This is a wonderful gift, Your Grace. I will make good use of it."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_POSITIVE)
+    speakername("Ambrose")
+    msgbox(format("I know you will! Good luck, and safe travels."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    applymovement(2, moves(walk_down * 7 walk_left * 4 walk_down))
+    waitmovement(2)
+    playse(SE_EXIT)
+    removeobject(2)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_right))
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    applymovement(3, moves(face_left))
+    waitmovement(3)
+    showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Kimaris")
+    msgbox(format("Well, that's my cue to head back to Mirroh. That was quite the adventure, comrade. Next time we meet, I hope it is across an arena, with my full team behind me."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_SMILE)
+    speakername("Kimaris")
+    msgbox(format("Until then, do try to stay out of the past. We've too much to live for in the present, eh?"))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("...Indeed we do. Take care, old chum."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    applymovement(3, moves(walk_down))
+    waitmovement(3)
+    playse(SE_BALL_OPEN)
+    clearflag(FLAG_TEMP_13)
+    addobject(7)
+    playmoncry(SPECIES_SPIRITOMB, CRY_MODE_NORMAL)
+    applymovement(7, moves(jump_in_place_down))
+    waitmovement(7)
+    waitmoncry
+    applymovement(3, moves(walk_down * 5 walk_left walk_down))
+    applymovement(7, moves(walk_down * 6 walk_left walk_down))
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_down))
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    waitmovement(3)
+    waitmovement(7)
+    playse(SE_EXIT)
+    removeobject(3)
+    removeobject(7)
+    setflag(FLAG_TEMP_13)
+    delay(30)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    applymovement(1, moves(face_down))
+    waitmovement(1)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("Well, my Prince... I suppose it is time you were on your way."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    setflag(FLAG_DR_CHAPEL_FINALE_DONE)
+    setflag(FLAG_DR_FAREWELL_PENDING)
+    clearflag(FLAG_DR_HIDE_HARBOUR_BRAVIARY)
+    warp(MAP_PELLUCA_HARBOUR, 28, 17)
+    waitstate
+    releaseall
+}
+// DR_FINALE end

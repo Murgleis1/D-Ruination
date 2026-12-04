@@ -1,9 +1,11 @@
 mapscripts PellucaHarbour_MapScripts {
     MAP_SCRIPT_ON_TRANSITION {
+        call(DR_Finale_HarbourFlags)
         setflag(FLAG_VISITED_PELLUCA_CITY)
         call(PellucaHarbour_EventScript_BurglarFlags)
     }
     MAP_SCRIPT_ON_FRAME_TABLE [
+        VAR_TEMP_9, 1: DR_Finale_Farewell
         VAR_UNUSED_0x404E, 1: PellucaHarbour_Arrival
     ]
 }
@@ -253,3 +255,123 @@ script PellucaHarbour_EventScript_BurglarBeaten {
     release
     end
 }
+
+// DR_FINALE begin (tools/art/finale/finale_scene.py)
+// The end of Chapter 1, outside Pelluca's Tavern (user 2026-12-03/04; lines: docs/chapel_finale_draft.md v2).
+// The Templar and her Braviary stay by the Tavern from now on (the Pelluca flight point; the flights themselves come
+// with Chapter 2, when there is somewhere to fly).
+script DR_Finale_HarbourFlags {
+    setflag(FLAG_TEMP_11)
+    if (flag(FLAG_DR_FAREWELL_PENDING)) {
+        clearflag(FLAG_TEMP_11)
+        setvar(VAR_TEMP_9, 1)
+    }
+}
+
+script DR_Finale_HarbourPerson {
+    end
+}
+
+script DR_Finale_BraviaryTemplar {
+    lock
+    faceplayer
+    msgbox(format("For a small offering of fifty corms to the Order, my Braviary will carry the bearer of a Braviary Pass to any town they have visited."))
+    release
+}
+
+script DR_Finale_Braviary {
+    lock
+    faceplayer
+    playmoncry(SPECIES_BRAVIARY, CRY_MODE_NORMAL)
+    msgbox(format("Braviary: Kreeah!"))
+    waitmoncry
+    release
+}
+
+script DR_Finale_Farewell {
+    lockall
+    setvar(VAR_TEMP_9, 2)
+    clearflag(FLAG_DR_FAREWELL_PENDING)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_down))
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    delay(30)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("This Braviary will carry you to your next destination, Agustrei Heights. It is a fine place to build ties, and to prepare for your second Trial."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("There is something else. I did not wish Ambrose or Kimaris to hear it, so I tell you now. I have heard rumblings that a Dreamstone shard may be up for auction somewhere in that city. Find out the truth of it for me... quietly."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("It will be done."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Cadmus")
+    msgbox(format("And do not trouble yourself over Eden. I will speak with her myself."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("I hope she agrees to help."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE)
+    speakername("Cadmus")
+    msgbox(format("{PLAYER}... I am so very proud of all you have done. You will grow far stronger than you are now. This is only the beginning."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE)
+    speakername("Cadmus")
+    msgbox(format("One day you will wear your true name proudly, without a mask, for all to see and all to know. And no one will be happier to see that day come than I."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("...Me too. I..."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE)
+    speakername("Cadmus")
+    msgbox(format("Say no more. The day is far too early for tears. Farewell, my boy, and Arceus keep you until we meet again. Take flight!"))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    playmoncry(SPECIES_BRAVIARY, CRY_MODE_NORMAL)
+    applymovement(23, moves(walk_left * 2))
+    waitmovement(23)
+    waitmoncry
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_right))
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(jump_right))
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    setvar(VAR_0x8004, 23)
+    special(DrBraviaryFlyOff)
+    waitstate
+    delay(40)
+    applymovement(21, moves(face_right))
+    waitmovement(21)
+    delay(30)
+    applymovement(21, moves(face_up))
+    waitmovement(21)
+    delay(90)
+    setflag(FLAG_DR_CHAPTER1_DONE)
+    fadescreenspeed(FADE_TO_WHITE, 6)
+    delay(30)
+    special(DrChapter1End)
+    waitstate
+    releaseall
+}
+// DR_FINALE end

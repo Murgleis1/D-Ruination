@@ -1835,6 +1835,10 @@
 #define FLAG_DR_SLIP_SILENT                         (DR_FLAGS_START + 0x43)   // on the neck to the north altar: no sandstorm, no music (src/overworld.c)
 #define FLAG_DR_SLIP_DONE                           (DR_FLAGS_START + 0x44)   // the Shard took them home from the north altar
 #define FLAG_DR_HIDE_HALL_RETURN                    (DR_FLAGS_START + 0x45)   // Pelluca's chapel: Cadmus, Ambrose, Kimaris and Eden at the split floor (on-transition)
+#define FLAG_DR_CHAPEL_FINALE_DONE                  (DR_FLAGS_START + 0x46)   // the end of Chapter 1: the chapel talk is over (tools/art/finale)
+#define FLAG_DR_FAREWELL_PENDING                    (DR_FLAGS_START + 0x47)   // the farewell outside Pelluca's Tavern is next
+#define FLAG_DR_HIDE_HARBOUR_BRAVIARY               (DR_FLAGS_START + 0x48)   // the Templar and her Braviary outside Pelluca's Tavern (on-transition)
+#define FLAG_DR_CHAPTER1_DONE                       (DR_FLAGS_START + 0x49)   // Chapter 1 is over: loading the save shows the Chapter 2 card and returns to the title
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

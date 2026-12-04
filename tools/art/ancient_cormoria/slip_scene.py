@@ -1,6 +1,6 @@
 """The Ancient Cormoria slip's story (user 2026-12-03; bible 20, 8e) and the landing in Pelluca's chapel.
-Owns AncientCormoriaSlip's events (objects, triggers, weather) and scripts, and a marked block in PellucaTemplarHall
-(its map.json objects named DR_Hall_Return*, its scripts between // DR_SLIP_RETURN begin/end).
+Owns AncientCormoriaSlip's events (objects, triggers, weather) and scripts. The landing in Pelluca's chapel and
+what follows belong to tools/art/finale/finale_scene.py.
   Arrival: Osrid, Kimaris and Eden by the south altar; Kimaris goes ahead north to scout; Osrid leads Eden by the
     hand (MOVEMENT_TYPE_DR_LEAD_BY_HAND: she walks behind him in place of his Pokemon).
   The way north: a sandstorm (Dreamstone Mysteries' Ancient Cormoria; its music, MUS_ROUTE113); wild Pokemon on the
@@ -384,28 +384,7 @@ def pory():
                        arm=ARM, armg=ARM_GLOW, primg=PRIMAL_GLOW, prim=PRIMAL, spark=SPARK, ambush=ambush(),
                        after=after(), retry=retry())
 
-# ---------------------------------------------------------------- Pelluca's chapel: the landing
-HALL_OBJS = [
-    obj('OBJ_EVENT_GFX_CADMUS', 6, 10, 'MOVEMENT_TYPE_FACE_RIGHT', 'DR_Hall_Return_Person', 'FLAG_DR_HIDE_HALL_RETURN'),
-    obj('OBJ_EVENT_GFX_AMBROSE', 10, 10, 'MOVEMENT_TYPE_FACE_LEFT', 'DR_Hall_Return_Person', 'FLAG_DR_HIDE_HALL_RETURN'),
-    obj('OBJ_EVENT_GFX_KIMARIS', 9, 13, 'MOVEMENT_TYPE_FACE_UP', 'DR_Hall_Return_Person', 'FLAG_DR_HIDE_HALL_RETURN'),
-    obj('OBJ_EVENT_GFX_DR_EDEN_SLUMPED', 7, 13, 'MOVEMENT_TYPE_FACE_DOWN', 'DR_Hall_Return_Person', 'FLAG_DR_HIDE_HALL_RETURN'),
-]
-HALL_PORY = '''// DR_SLIP_RETURN begin (tools/art/ancient_cormoria/slip_scene.py)
-// Home from the slip (user 2026-12-03): Cadmus and Ambrose at the split floor, discussing the ice chamber; Osrid,
-// Kimaris and Eden appear beside them. The chapter's last part is written next with the user.
-script DR_Hall_Return_Flags {
-    setflag(FLAG_DR_HIDE_HALL_RETURN)
-    if (flag(FLAG_DR_SLIP_DONE)) {
-        clearflag(FLAG_DR_HIDE_HALL_RETURN)
-    }
-}
-
-script DR_Hall_Return_Person {
-    end
-}
-// DR_SLIP_RETURN end
-'''
+# Pelluca's chapel (the landing) belongs to tools/art/finale/finale_scene.py since 2026-12-04.
 
 def install():
     p = os.path.join(C, 'data/maps/AncientCormoriaSlip/map.json'); m = json.load(open(p))
@@ -413,16 +392,6 @@ def install():
     m['object_events'] = OBJS; m['coord_events'] = TRIGS
     json.dump(m, open(p, 'w'), indent=2); open(p, 'a').write('\n')
     open(os.path.join(C, 'data/maps/AncientCormoriaSlip/scripts.pory'), 'w').write(pory())
-    # the chapel
-    p = os.path.join(C, 'data/maps/PellucaTemplarHall/map.json'); m = json.load(open(p))
-    m['object_events'] = [o for o in m['object_events'] if o.get('script') != 'DR_Hall_Return_Person'] + HALL_OBJS
-    json.dump(m, open(p, 'w'), indent=2); open(p, 'a').write('\n')
-    p = os.path.join(C, 'data/maps/PellucaTemplarHall/scripts.pory'); s = open(p).read()
-    s = re.sub(r'\n?// DR_SLIP_RETURN begin.*?// DR_SLIP_RETURN end\n', '\n', s, flags=re.S)
-    if 'call(DR_Hall_Return_Flags)' not in s:
-        s = s.replace('    MAP_SCRIPT_ON_TRANSITION {\n', '    MAP_SCRIPT_ON_TRANSITION {\n        call(DR_Hall_Return_Flags)\n', 1)
-    s = s.rstrip('\n') + '\n\n' + HALL_PORY
-    open(p, 'w').write(s)
     print('slip scene installed')
 
 if __name__ == '__main__':

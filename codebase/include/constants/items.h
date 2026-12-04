@@ -1034,7 +1034,9 @@
 
 #define ITEM_WARDING_RING 860       // Dreamstone Ruination: from Archbishop Ambrose for the Sparkling Opal (key item; worn, a Repel at will)
 
-#define ITEMS_COUNT 861
+#define ITEM_BRAVIARY_PASS 861      // Dreamstone Ruination: from Archbishop Ambrose at the end of Chapter 1 (key item; Templar Braviary flights, 50 corms each)
+
+#define ITEMS_COUNT 862
 #define ITEM_FIELD_ARROW ITEMS_COUNT
 
 
