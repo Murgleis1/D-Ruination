@@ -22,38 +22,42 @@ SHINY  = [(152,208,160),(32,32,32),(48,48,48),(0,0,0),(48,40,104),(248,184,0),(2
 # Rows of (y, x0, text): '.' keeps Raichu's pixel, '0' clears it (Raichu's ears), others are palette indices.
 K = {'.': None, '0': 0, 'B': 11, 'C': 12, 'D': 13}
 K.update({str(i): i for i in range(1, 10)})
-FACE = [  # down view. Each side of the head carries a row of three, front to back (user 2026-12-04): a dark orange
-          # spike, the tall brown horn, a smaller yellow spike; the two rows run parallel. Facing us: the orange spike
-          # low and in front, the brown horn behind it, the yellow one peeking out behind on the inner side.
-    (2, "00000000000000000"),
-    (3, "00000000000000000"),
-    (4, "00000100000100000"),
-    (5, "00001C10001C10000"),
-    (6, "00011C11011C11000"),
-    (7, "00181C16161C18100"),
-    (8, "00181C26162C18100"),
-    (9, "01871C25152C17810"),
-    (10, "01871C25152C17810"),
-    (11, "01877221412277810"),
-    (12, "00177444444477100"),
-    (13, "00011478887411000"),
-    (14, "00001378887310000"),
-    (15, "00019388888391000"),
-    (16, "00193888888839100"),
-    (17, "00138888888883100"),
+# Gorochu's head (user 2026-12-04): on each side, front to back, a dark orange spike, the tall brown horn and a
+# smaller yellow spike, the two rows parallel. Drawn the way the game's spiky followers are (Raichu, Typhlosion,
+# Jolteon): short tapered wedges that fan out from the head, outlined in the sprite's dark brown. The brown horn keeps
+# Raichu's ear wedge and angle, recoloured (light-brown face, dark-brown edge); the yellow spike tucks up behind it on
+# the inner side; the orange spike sits out at the cheek, as on the front battle sprite.
+# Left half, x 4..16 ('.' keeps Raichu's pixel, '0' clears it); the right half is its mirror.
+FACE_L = [
+    (5, "0000000000000"),
+    (6, "0001000000000"),
+    (7, "0001C10000000"),
+    (8, "0001C21001000"),
+    (9, "00001C2116100"),
+    (10, "00001CC216510"),
+    (11, "000001C221510"),
+    (12, "001001CC22110"),
+    (13, "0018101C21444"),
+    (14, "0001871123788"),
+    (15, "0001777113888"),
+    (16, "0000117738888"),
+    (17, "0000001388888"),
 ]
-SIDE = [  # side view (facing left): the near row in order, orange spike in front, brown horn, yellow spike behind
-    (3, "0000000000000000"),
-    (4, "0000001000000000"),
-    (5, "000001C100000000"),
-    (6, "000001C100000000"),
-    (7, "000101C210000000"),
-    (8, "001811C210100000"),
-    (9, "001811C211610000"),
-    (10, "018711C216610000"),
-    (11, "018771C226510000"),
-    (12, "0187722255100000"),
-    (13, "0014444445100000"),
+# from behind, the row's back end is nearest: the yellow spike is the one out at the cheek, the orange one behind
+_BACK_SWAP = {9: "00001C2118100", 10: "00001CC218710", 11: "000001C221710",
+              13: "0016101C21444", 14: "0001651123788", 15: "0001555113888", 16: "0000115538888"}
+BACK_L = [(y, _BACK_SWAP.get(y, t)) for y, t in FACE_L]
+SIDE = [  # side view (facing left), x 5..20: the near row fanned, orange forward, the horn rising back, yellow behind
+    (4, "0000000000000000"),
+    (5, "0000000000001000"),
+    (6, "000000000001C100"),
+    (7, "000000000001C100"),
+    (8, "00000000001C2100"),
+    (9, "0000000001CC2100"),
+    (10, "000100001CC22110"),
+    (11, "00181001CC221161"),
+    (12, "0018711CC2216510"),
+    (13, "0001771C22165100"),
     (14, "...44888744100.."),
     (15, ".......887741000"),
     (16, "......8877941..."),
@@ -61,6 +65,21 @@ SIDE = [  # side view (facing left): the near row in order, orange spike in fron
     (18, ".......879......"),
     (19, "........79......"),
 ]
+
+def _mirror(rows_l, x_left, centre2):
+    """rows for the whole head from the left half: x_left is the half's first column, centre2 twice the centre x"""
+    out = []
+    for y, t in rows_l:
+        cells = {x_left + i: c for i, c in enumerate(t)}
+        for x, c in list(cells.items()):
+            m = centre2 - x
+            if m not in cells: cells[m] = c
+        x0 = min(cells); out.append((y, x0, ''.join(cells.get(x, '.') for x in range(x0, max(cells) + 1))))
+    return out
+
+VIEWS = {0: _mirror(FACE_L, 4, 32), 1: _mirror(FACE_L, 4, 32), 2: _mirror(BACK_L, 3, 30), 3: _mirror(BACK_L, 3, 30),
+         4: [(y, 5, t) for y, t in SIDE], 5: [(y, 5, t) for y, t in SIDE]}
+
 # the tail: Raichu's lightning bolt becomes Gorochu's yellow crescent blade on a thin black cord
 # (x, y) offsets from an anchor; down view (blade left of the body), the up view mirrors it, the side view sweeps up
 CRESCENT_DOWN = [  # (y offset, x0, text); anchor = the bolt's top row
@@ -110,17 +129,12 @@ def draw_tail(px, f):
             for i, c in enumerate(text):
                 px[X + x0 + i + t[2], t[1] + dy] = K[c]
 
-_SWAP = str.maketrans('8765', '6587')     # orange (8 light, 7 dark) <-> yellow (6 light, 5 dark)
-BACK = [(y, t.translate(_SWAP) if y <= 11 else t) for y, t in FACE]   # (the head below row 11 keeps its fur colours)
-BACK = [(y, "00155444444455100" if y == 12 else t) for y, t in BACK]
-VIEWS = {0: (FACE, 8), 1: (FACE, 8), 2: (BACK, 7), 3: (BACK, 7), 4: (SIDE, 5), 5: (SIDE, 5)}
-
 def build():
     im = Image.open(SRC)
     assert im.size == (192, 32) and im.mode == 'P'
     out = im.copy(); px = out.load()
-    for f, (rows, x0) in VIEWS.items():
-        for y, t in rows:
+    for f, rows in VIEWS.items():
+        for y, x0, t in rows:
             for i, c in enumerate(t):
                 if K[c] is not None: px[f * 32 + x0 + i, y] = K[c]
         if f in (4, 5):   # the side view's tan belly shade (12) becomes Gorochu's cream shade (13): 12 is the horns
