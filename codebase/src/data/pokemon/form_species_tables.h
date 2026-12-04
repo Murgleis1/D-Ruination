@@ -2214,3 +2214,12 @@ static const u16 sTerapagosFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_TERAPAGOS
+
+#if P_FAMILY_TYNAMO
+// Dreamstone Ruination (user 2026-12-04): Mega Eelektross
+static const u16 sEelektrossFormSpeciesIdTable[] = {
+    SPECIES_EELEKTROSS,
+    SPECIES_EELEKTROSS_MEGA,
+    FORM_SPECIES_END,
+};
+#endif //P_FAMILY_TYNAMO

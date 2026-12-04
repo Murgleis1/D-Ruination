@@ -1652,7 +1652,12 @@
 // Armaldo-P, Primal Armaldo (user 2026-12-03): the Ancient Cormoria slip's boss; sprite and cry from the user's TRE.gba.
 #define SPECIES_ARMALDO_PRIMAL                          1530
 
-#define SPECIES_EGG                                     (SPECIES_ARMALDO_PRIMAL + 1)
+// Gorochu (user 2026-12-04): Pikachu's Lv 40 branch, Electric/Fire; sprites from the user's TRE.gba.
+#define SPECIES_GOROCHU                                 1531
+// Mega Eelektross (user 2026-12-04; Legends: Z-A's, the sprites from the user's Elite_Redux.gba): Eelevate.
+#define SPECIES_EELEKTROSS_MEGA                         1532
+
+#define SPECIES_EGG                                     (SPECIES_EELEKTROSS_MEGA + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

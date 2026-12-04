@@ -14710,6 +14710,23 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_WardingRing,
     },
 
+    [ITEM_EELEKTROSSITE] =       // Dreamstone Ruination: Mega Eelektross (icon: Manectite's until it gets its own)
+    {
+        .name = _("Eelektrossite"),
+        .price = 1500,
+        .holdEffect = HOLD_EFFECT_MEGA_STONE,
+        .description = COMPOUND_STRING(
+            "This stone enables\n"
+            "Eelektross to Mega\n"
+            "Evolve in battle."),
+        .pocket = POCKET_ITEMS,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 80,
+        .iconPic = gItemIcon_Manectite,
+        .iconPalette = gItemIconPalette_Manectite,
+    },
+
     [ITEM_BRAVIARY_PASS] =       // Dreamstone Ruination: Archbishop Ambrose, the end of Chapter 1 (user 2026-12-03/04)
     {
         .name = _("Braviary Pass"),

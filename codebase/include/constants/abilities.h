@@ -337,7 +337,9 @@
 #define ABILITY_TERAFORM_ZERO 309
 #define ABILITY_POISON_PUPPETEER 310
 
-#define ABILITIES_COUNT_GEN9 311
+#define ABILITY_EELEVATE 311        // Dreamstone Ruination: Mega Eelektross (Legends: Z-A / Champions): Levitate + a stat on each KO
+
+#define ABILITIES_COUNT_GEN9 312
 
 #define ABILITIES_COUNT ABILITIES_COUNT_GEN9
 

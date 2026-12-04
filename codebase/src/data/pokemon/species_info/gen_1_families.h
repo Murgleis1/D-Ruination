@@ -2910,7 +2910,8 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .formSpeciesIdTable = sPikachuFormSpeciesIdTable,
         .formChangeTable = sPikachuFormChangeTable,
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_THUNDER_STONE, SPECIES_RAICHU},
-                                {EVO_NONE, 0, SPECIES_RAICHU_ALOLA}),
+                                {EVO_NONE, 0, SPECIES_RAICHU_ALOLA},
+                                {EVO_LEVEL, 40, SPECIES_GOROCHU}),     // Dreamstone Ruination (user 2026-12-04)
     },
 
 #if P_COSPLAY_PIKACHU_FORMS
@@ -3964,6 +3965,71 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .formSpeciesIdTable = sRaichuFormSpeciesIdTable,
     },
 #endif //P_ALOLAN_FORMS
+
+    // Dreamstone Ruination (user 2026-12-04): Gorochu, Pikachu's other branch at Lv 40 (Raichu still comes from a
+    // Thunder Stone). Electric/Fire, a special attacker; TRE's 555 total moved from Attack into Sp. Atk and Speed
+    // (user). Transistor / Filter / Static (hidden). Sprites from the user's TRE.gba; Raichu's cry for now (user).
+    [SPECIES_GOROCHU] =
+    {
+        .baseHP        = 70,
+        .baseAttack    = 85,
+        .baseDefense   = 65,
+        .baseSpeed     = 110,
+        .baseSpAttack  = 135,
+        .baseSpDefense = 90,
+        .types = MON_TYPES(TYPE_ELECTRIC, TYPE_FIRE),
+        .catchRate = 45,
+        .expYield = 243,
+        .evYield_SpAttack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 10,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_FAIRY),
+        .abilities = { ABILITY_TRANSISTOR, ABILITY_FILTER, ABILITY_STATIC },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Gorochu"),
+        .cryId = CRY_RAICHU,
+        .natDexNum = NATIONAL_DEX_GOROCHU,
+        .categoryName = _("Fire Mouse"),
+        .height = 11,
+        .weight = 420,
+        .description = COMPOUND_STRING(
+            "Its cheeks hold so much charge that the\n"
+            "air around them catches fire. Angered,\n"
+            "its tail burns white-hot and leaves\n"
+            "scorched lightning tracks behind it."),
+        .pokemonScale = 365,
+        .pokemonOffset = 12,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Gorochu,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 3,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .frontAnimId = ANIM_GROW_VIBRATE,
+        .backPic = gMonBackPic_Gorochu,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 4,
+        .backAnimId = BACK_ANIM_SHAKE_FLASH_YELLOW,
+        .palette = gMonPalette_Gorochu,
+        .shinyPalette = gMonShinyPalette_Gorochu,
+        .iconSprite = gMonIcon_Gorochu,
+        .iconPalIndex = 0,
+        SHADOW(2, 10, SHADOW_SIZE_M)
+        FOOTPRINT(Raichu)
+        OVERWORLD(
+            sPicTable_Raichu,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Raichu,
+            gShinyOverworldPalette_Raichu
+        )
+        .levelUpLearnset = sGorochuLevelUpLearnset,
+        .teachableLearnset = sGorochuTeachableLearnset,
+    },
 #endif //P_FAMILY_PIKACHU
 
 #if P_FAMILY_SANDSHREW
@@ -16110,7 +16176,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .baseSpeed     = 95,
         .baseSpAttack  = 95,
         .baseSpDefense = 85,
-        .types = MON_TYPES(TYPE_ELECTRIC),
+        .types = MON_TYPES(TYPE_ELECTRIC, TYPE_FIGHTING),     // Dreamstone Ruination (user 2026-12-04)
         .catchRate = 30,
     #if P_UPDATED_EXP_YIELDS >= GEN_8
         .expYield = 270,

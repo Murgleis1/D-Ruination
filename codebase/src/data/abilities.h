@@ -2408,4 +2408,14 @@ const struct Ability gAbilitiesInfo[ABILITIES_COUNT] =
         .cantBeSwapped = TRUE,
         .cantBeTraced = TRUE,
     },
+
+    // Dreamstone Ruination: Mega Eelektross's own (Pokémon Champions): immune to Ground like Levitate, and its
+    // highest stat rises each time it knocks out a foe, like Beast Boost.
+    [ABILITY_EELEVATE] =
+    {
+        .name = _("Eelevate"),
+        .description = COMPOUND_STRING("Floats; KOs boost best stat."),
+        .aiRating = 8,
+        .breakable = TRUE,
+    },
 };

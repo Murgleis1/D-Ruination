@@ -1324,3 +1324,11 @@ static const struct FormChange sTerapagosFormChangeTable[] = {
 
 #undef WHEN_LEARNED
 #undef WHEN_FORGOTTEN
+
+#if P_FAMILY_TYNAMO
+// Dreamstone Ruination (user 2026-12-04): Mega Eelektross
+static const struct FormChange sEelektrossFormChangeTable[] = {
+    {FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM,    SPECIES_EELEKTROSS_MEGA, ITEM_EELEKTROSSITE},
+    {FORM_CHANGE_TERMINATOR},
+};
+#endif //P_FAMILY_TYNAMO
