@@ -23,6 +23,7 @@ script DR_Slip_OnTransition {
     setflag(FLAG_TEMP_17)
     setflag(FLAG_TEMP_18)
     setflag(FLAG_TEMP_1A)
+    setflag(FLAG_TEMP_1B)
     if (flag(FLAG_DR_SLIP_INTRO_DONE)) {
         setflag(FLAG_TEMP_19)
         getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
@@ -47,30 +48,68 @@ script DR_Slip_Intro {
     delay(40)
     applymovement(2, moves(face_left))
     waitmovement(0)
-    showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEGATIVE)
-    speakername("Kimaris")
-    msgbox(format("Easy, Rainhawk, stay where you are a moment. The ground is steady and the air is warm, yet I know not one stone of this place."))
-    closemessage
-    hideportrait
-    speakername(NULL)
-    showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEUTRAL)
-    speakername("Kimaris")
-    msgbox(format("That shard of yours is humming like a struck bell, and something to the north hums back. I'll go ahead and see what waits for us there."))
-    closemessage
-    hideportrait
-    speakername(NULL)
     applymovement(OBJ_EVENT_ID_PLAYER, moves(face_right))
     waitmovement(0)
     showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEUTRAL)
     speakername("Kimaris")
-    msgbox(format("The girl can barely stand. Keep hold of her and follow me north."))
+    msgbox(format("Easy does it now, Master Alban. My instinct tells me we have slipped into Mt. Mirroh's distant past... though how far back exactly I could not tell you. But look at all this heat and sand... it must be more than a few centuries."))
     closemessage
     hideportrait
     speakername(NULL)
-    applymovement(2, moves(walk_up * 8))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("Centuries? Your reckoning is off, necromancer. Mirroh was certainly a desert at one point... but it was hundreds of thousands of years ago."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_SMILE)
+    speakername("Kimaris")
+    msgbox(format("Hmn. And how, pray tell, would you have knowledge of such things, Rainhawk? Was your previous occupation in life that of a time traveler?"))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("If only. I had... access, let's say, to many old books growing up. Especially the musings of naturalists who speculated greatly about the lands and beasts of Cormoria before the Empire, and what they were like."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Kimaris")
+    msgbox(format("Touché. You may be far better read than I. Unusual for a Nomad, even one with a military background..."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEGATIVE)
+    speakername("Kimaris")
+    msgbox(format("Moving on to more pertinent matters. I've noticed that shard of yours is humming like a struck bell... and something around here is resonating with it. It reminds me of the sense I get when I commune with the souls of the departed."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Kimaris")
+    msgbox(format("I'll scout around and see what waits for us in this area. I won't be long... and be careful with the girl. She's clearly hurt."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    applymovement(2, moves(walk_faster_up * 8))
     waitmovement(0)
     removeobject(2)
     setflag(FLAG_TEMP_19)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
+    waitmovement(0)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEGATIVE)
+    speakername("Nomad")
+    msgbox(format("Hmn... I can make better time without him, I think. I'm worried about Eden."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("I can feel something too from this shard... it feels as though it is resonating with something to the north. I'll head up that way."))
+    closemessage
+    hideportrait
+    speakername(NULL)
     applymovement(OBJ_EVENT_ID_PLAYER, moves(face_left))
     waitmovement(0)
     applymovement(1, moves(face_right))
@@ -87,8 +126,12 @@ script DR_Slip_Intro {
 
 script DR_Slip_Eden {
     lock
-    msgbox(format("Eden's breathing is laboured... She's barely conscious. You need to do something soon."))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEGATIVE)
+    speakername("Nomad")
+    msgbox(format("Eden's breathing is labored... She's barely conscious. I need to do something soon... or she may perish. I can't let that happen."))
     closemessage
+    hideportrait
+    speakername(NULL)
     release
     end
 }
@@ -140,6 +183,12 @@ script DR_Slip_Ambush {
     playse(SE_M_DETECT)
     msgbox(format("The Dreamstone Shard flared in {PLAYER}'s pack!"))
     closemessage
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEGATIVE)
+    speakername("Nomad")
+    msgbox(format("What's that... is it evolving? That isn't possible...!"))
+    closemessage
+    hideportrait
+    speakername(NULL)
     removeobject(3)
     clearflag(FLAG_TEMP_12)
     addobject(4)
@@ -207,12 +256,35 @@ script DR_Slip_Ambush {
     closemessage
     hideportrait
     speakername(NULL)
-    showportrait(PORTRAIT_EDEN, PORTRAIT_EXPR_ANGER)
-    speakername("Eden")
-    msgbox(format("Let go of my hand, I can still fight. Pilfer, out you come!"))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEGATIVE)
+    speakername("Nomad")
+    msgbox(format("I don't know, but I'll protect you. Just stand back-"))
     closemessage
     hideportrait
     speakername(NULL)
+    showportrait(PORTRAIT_EDEN, PORTRAIT_EXPR_ANGER)
+    speakername("Eden")
+    msgbox(format("NO, let go of my hand, I can fight. Pilfer, out you come!"))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    copyvar(VAR_TEMP_5, VAR_TEMP_1)
+    addvar(VAR_TEMP_5, 1)
+    switch (var(VAR_TEMP_0)) {
+        case 23:
+        setobjectxyperm(12, 24, VAR_TEMP_5)
+        case 24:
+        setobjectxyperm(12, 25, VAR_TEMP_5)
+        case 25:
+        setobjectxyperm(12, 26, VAR_TEMP_5)
+        case 26:
+        setobjectxyperm(12, 25, VAR_TEMP_5)
+    }
+    playse(SE_BALL_OPEN)
+    clearflag(FLAG_TEMP_1B)
+    addobject(12)
+    playmoncry(SPECIES_THIEVUL, CRY_MODE_NORMAL)
+    waitmoncry
     msgbox(format("Choose three of your Pokémon to fight beside Eden."))
     closemessage
 
@@ -276,7 +348,7 @@ script DR_Slip_Ambush {
     playbgm(MUS_DR_KIMARIS, FALSE)
     showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_ANGER)
     speakername("Kimaris")
-    msgbox(format("Crowley! Burn it!"))
+    msgbox(format("Crowley, burn it now! Infernal Parade!"))
     closemessage
     hideportrait
     speakername(NULL)
@@ -329,6 +401,28 @@ script DR_Slip_Ambush {
     setvar(VAR_0x8007, 2)
     special(ShakeCamera)
     waitstate
+    switch (var(VAR_TEMP_0)) {
+        case 23:
+        applymovement(7, moves(jump_2_right face_right))
+        applymovement(8, moves(jump_right face_right))
+        waitmovement(7)
+        waitmovement(8)
+        case 24:
+        applymovement(7, moves(jump_2_right walk_right * 1 face_right))
+        applymovement(8, moves(jump_2_right face_right))
+        waitmovement(7)
+        waitmovement(8)
+        case 25:
+        applymovement(7, moves(jump_2_right walk_right * 2 face_right))
+        applymovement(8, moves(jump_2_right walk_right * 1 face_right))
+        waitmovement(7)
+        waitmovement(8)
+        case 26:
+        applymovement(7, moves(jump_2_right walk_right * 3 face_right))
+        applymovement(8, moves(jump_2_right walk_right * 2 face_right))
+        waitmovement(7)
+        waitmovement(8)
+    }
     applymovement(OBJ_EVENT_ID_PLAYER, moves(face_left))
     waitmovement(0)
     showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_SMILE)
@@ -337,6 +431,10 @@ script DR_Slip_Ambush {
     closemessage
     hideportrait
     speakername(NULL)
+    playmoncry(SPECIES_SPIRITOMB, CRY_MODE_NORMAL)
+    applymovement(8, moves(jump_in_place_right jump_in_place_right))
+    waitmovement(0)
+    waitmoncry
     showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEUTRAL)
     speakername("Kimaris")
     msgbox(format("Are you both all right? I saw that beast drink in the shard's light and change before my eyes. Forgive me for leaving you to face it."))
@@ -347,7 +445,7 @@ script DR_Slip_Ambush {
     waitmovement(0)
     showportrait(PORTRAIT_EDEN, PORTRAIT_EXPR_NEGATIVE)
     speakername("Eden")
-    msgbox(format("I'm fine... I'm only... tired..."))
+    msgbox(format("I'm fine... I'm only... so tired..."))
     closemessage
     hideportrait
     speakername(NULL)
@@ -358,17 +456,28 @@ script DR_Slip_Ambush {
     clearflag(FLAG_TEMP_1A)
     addobject(11)
     playse(SE_FALL)
-    msgbox(format("Eden's legs gave way beneath her."))
-    closemessage
+    playse(SE_BALL)
+    removeobject(12)
+    setflag(FLAG_TEMP_1B)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_down))
+    waitmovement(0)
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEGATIVE)
     speakername("Nomad")
-    msgbox(format("We need to get out of here. I don't know how much longer she can stay out here."))
+    msgbox(format("Eden...! Don't lie down here, you need to stay awake!"))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_left))
+    waitmovement(0)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEGATIVE)
+    speakername("Nomad")
+    msgbox(format("We need to get out of here right now. I don't know how much longer she can last."))
     closemessage
     hideportrait
     speakername(NULL)
     showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEUTRAL)
     speakername("Kimaris")
-    msgbox(format("Agreed. Crowley and I can feel a pull from the altar ahead, the same as your shard's. Bring the shard out, Rainhawk."))
+    msgbox(format("Agreed. Crowley and I can feel a pull from the altar just ahead, the same as your shard's. Bring the shard out, Rainhawk."))
     closemessage
     hideportrait
     speakername(NULL)
@@ -406,7 +515,7 @@ script DR_Slip_Ambush {
     waitmovement(0)
     showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEGATIVE)
     speakername("Kimaris")
-    msgbox(format("Here it comes again! Rainhawk, grab the girl and hold on to me!"))
+    msgbox(format("Oh for Giratina's sake, here the blasted light comes again! Rainhawk, grab the girl tight and hold on to me!"))
     closemessage
     hideportrait
     speakername(NULL)
@@ -437,6 +546,8 @@ script DR_Slip_Retry {
     setflag(FLAG_TEMP_14)
     removeobject(5)
     setflag(FLAG_TEMP_13)
+    removeobject(12)
+    setflag(FLAG_TEMP_1B)
     applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_fast_down * 2 face_up))
     waitmovement(0)
     getplayerxy(VAR_TEMP_0, VAR_TEMP_1)

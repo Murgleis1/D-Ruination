@@ -46,31 +46,51 @@ def hide(lid, flag):
     return '    removeobject(%s)\n    setflag(%s)\n' % (lid, flag)
 
 # ---------------------------------------------------------------- the lines (draft: docs/slip_scene_draft.md)
-L = dict(
-    K1=("Kimaris", "Easy, Rainhawk, stay where you are a moment. The ground is steady and the air is warm, yet I "
-        "know not one stone of this place.", 'NEGATIVE'),
-    K2=("Kimaris", "That shard of yours is humming like a struck bell, and something to the north hums back. I'll "
-        "go ahead and see what waits for us there.", 'NEUTRAL'),
-    K3=("Kimaris", "The girl can barely stand. Keep hold of her and follow me north.", 'NEUTRAL'),
+L = dict(   # the user's lines (2026-12-03), with the fixes agreed: typos; "reckoning" and "the lands and beasts of
+            # Cormoria before the Empire" for the modern words; boxes of more than four sentences split
+    K1=("Kimaris", "Easy does it now, Master Alban. My instinct tells me we have slipped into Mt. Mirroh's distant "
+        "past... though how far back exactly I could not tell you. But look at all this heat and sand... it must be "
+        "more than a few centuries.", 'NEUTRAL'),
+    O1=("Nomad", "Centuries? Your reckoning is off, necromancer. Mirroh was certainly a desert at one point... but it "
+        "was hundreds of thousands of years ago.", 'NEUTRAL'),
+    K2=("Kimaris", "Hmn. And how, pray tell, would you have knowledge of such things, Rainhawk? Was your previous "
+        "occupation in life that of a time traveler?", 'SMILE'),
+    O2=("Nomad", "If only. I had... access, let's say, to many old books growing up. Especially the musings of "
+        "naturalists who speculated greatly about the lands and beasts of Cormoria before the Empire, and what they "
+        "were like.", 'NEUTRAL'),
+    K3=("Kimaris", "Touché. You may be far better read than I. Unusual for a Nomad, even one with a military "
+        "background...", 'NEUTRAL'),
+    K4=("Kimaris", "Moving on to more pertinent matters. I've noticed that shard of yours is humming like a struck "
+        "bell... and something around here is resonating with it. It reminds me of the sense I get when I commune "
+        "with the souls of the departed.", 'NEGATIVE'),
+    K5=("Kimaris", "I'll scout around and see what waits for us in this area. I won't be long... and be careful with "
+        "the girl. She's clearly hurt.", 'NEUTRAL'),
+    O3=("Nomad", "Hmn... I can make better time without him, I think. I'm worried about Eden.", 'NEGATIVE'),
+    O4=("Nomad", "I can feel something too from this shard... it feels as though it is resonating with something to "
+        "the north. I'll head up that way.", 'NEUTRAL'),
     N1="{PLAYER} took Eden by the hand. She could barely keep her feet.",
-    EDEN="Eden's breathing is laboured... She's barely conscious. You need to do something soon.",   # the user's line
+    EDEN=("Nomad", "Eden's breathing is labored... She's barely conscious. I need to do something soon... or she may "
+          "perish. I can't let that happen.", 'NEGATIVE'),
     N2="The Dreamstone Shard flared in {PLAYER}'s pack!",
+    O5=("Nomad", "What's that... is it evolving? That isn't possible...!", 'NEGATIVE'),
     E1=("Eden", "Nomad...? What in the world is that thing?", 'NEGATIVE'),
-    E2=("Eden", "Let go of my hand, I can still fight. Pilfer, out you come!", 'ANGER'),
+    O6=("Nomad", "I don't know, but I'll protect you. Just stand back-", 'NEGATIVE'),
+    E2=("Eden", "NO, let go of my hand, I can fight. Pilfer, out you come!", 'ANGER'),
     N3="Choose three of your Pokémon to fight beside Eden.",
-    K4=("Kimaris", "Crowley! Burn it!", 'ANGER'),
-    K5=("Kimaris", "Ohhh, who's the fiercest, most wonderful little legion of spooksters in all creation? You are, "
+    K6=("Kimaris", "Crowley, burn it now! Infernal Parade!", 'ANGER'),
+    K7=("Kimaris", "Ohhh, who's the fiercest, most wonderful little legion of spooksters in all creation? You are, "
         "Crowley! Yes, you are!", 'SMILE'),
-    K6=("Kimaris", "Are you both all right? I saw that beast drink in the shard's light and change before my eyes. "
+    K8=("Kimaris", "Are you both all right? I saw that beast drink in the shard's light and change before my eyes. "
         "Forgive me for leaving you to face it.", 'NEUTRAL'),
-    E3=("Eden", "I'm fine... I'm only... tired...", 'NEGATIVE'),
-    N4="Eden's legs gave way beneath her.",
-    O1=("Nomad", "We need to get out of here. I don't know how much longer she can stay out here.", 'NEGATIVE'),   # the user's line
-    K7=("Kimaris", "Agreed. Crowley and I can feel a pull from the altar ahead, the same as your shard's. Bring the "
-        "shard out, Rainhawk.", 'NEUTRAL'),
+    E3=("Eden", "I'm fine... I'm only... so tired...", 'NEGATIVE'),
+    O7=("Nomad", "Eden...! Don't lie down here, you need to stay awake!", 'NEGATIVE'),
+    O8=("Nomad", "We need to get out of here right now. I don't know how much longer she can last.", 'NEGATIVE'),
+    K9=("Kimaris", "Agreed. Crowley and I can feel a pull from the altar just ahead, the same as your shard's. Bring "
+        "the shard out, Rainhawk.", 'NEUTRAL'),
     N5="{PLAYER} held the Dreamstone Shard out toward the altar.",
     N6="The altar blazed with the Shard's light!",
-    K8=("Kimaris", "Here it comes again! Rainhawk, grab the girl and hold on to me!", 'NEGATIVE'),
+    K10=("Kimaris", "Oh for Giratina's sake, here the blasted light comes again! Rainhawk, grab the girl tight and hold "
+         "on to me!", 'NEGATIVE'),
 )
 def line(k):
     v = L[k]
@@ -80,10 +100,10 @@ def line(k):
     return says(who, text, portrait, expr)
 
 # ---------------------------------------------------------------- the slip's objects
-EDEN, KIM_S, ARM, ARM_GLOW, PRIMAL, PRIMAL_GLOW, KIM_N, CROWLEY, FIREBALL, SPARK, SLUMP = range(1, 12)
+EDEN, KIM_S, ARM, ARM_GLOW, PRIMAL, PRIMAL_GLOW, KIM_N, CROWLEY, FIREBALL, SPARK, SLUMP, PILFER = range(1, 13)
 TF = {ARM: 'FLAG_TEMP_11', ARM_GLOW: 'FLAG_TEMP_12', PRIMAL: 'FLAG_TEMP_13', PRIMAL_GLOW: 'FLAG_TEMP_14',
       KIM_N: 'FLAG_TEMP_15', CROWLEY: 'FLAG_TEMP_16', FIREBALL: 'FLAG_TEMP_17', SPARK: 'FLAG_TEMP_18',
-      KIM_S: 'FLAG_TEMP_19', SLUMP: 'FLAG_TEMP_1A'}
+      KIM_S: 'FLAG_TEMP_19', SLUMP: 'FLAG_TEMP_1A', PILFER: 'FLAG_TEMP_1B'}
 
 def obj(gfx, x, y, mv, script='0x0', flag='0', sight='0'):
     return {"graphics_id": gfx, "x": x, "y": y, "elevation": 3, "movement_type": mv, "movement_range_x": 0,
@@ -102,6 +122,7 @@ OBJS = [
     obj('OBJ_EVENT_GFX_DR_DARK_FIREBALL', 22, 12, 'MOVEMENT_TYPE_FACE_RIGHT', flag=TF[FIREBALL]),
     obj('OBJ_EVENT_GFX_DR_IMPACT_DARK', 24, 12, 'MOVEMENT_TYPE_FACE_DOWN', flag=TF[SPARK]),
     obj('OBJ_EVENT_GFX_DR_EDEN_SLUMPED', 24, 14, 'MOVEMENT_TYPE_FACE_DOWN', flag=TF[SLUMP]),   # her legs give way (user 2026-12-03)
+    obj('OBJ_EVENT_GFX_SPECIES_SHINY(THIEVUL)', 25, 14, 'MOVEMENT_TYPE_FACE_UP', flag=TF[PILFER]),   # Pilfer, out beside Eden (user 2026-12-03)
     obj('OBJ_EVENT_GFX_POKE_BALL', 47, 47, 'MOVEMENT_TYPE_LOOK_AROUND', 'Common_EventScript_FindItem', 'FLAG_DR_ITEM_SLIP_FULL_RESTORE', 'ITEM_FULL_RESTORE'),
     obj('OBJ_EVENT_GFX_POKE_BALL', 42, 28, 'MOVEMENT_TYPE_LOOK_AROUND', 'Common_EventScript_FindItem', 'FLAG_DR_ITEM_SLIP_MAX_REVIVE', 'ITEM_MAX_REVIVE'),
     obj('OBJ_EVENT_GFX_POKE_BALL', 5, 35, 'MOVEMENT_TYPE_LOOK_AROUND', 'Common_EventScript_FindItem', 'FLAG_DR_ITEM_SLIP_KINGS_ROCK', 'ITEM_KINGS_ROCK'),
@@ -266,10 +287,11 @@ script DR_Slip_Retry {
 '''
 
 def intro():
-    o = move(KIM_S, 'face_left') + line('K1') + line('K2')
-    o += move('OBJ_EVENT_ID_PLAYER', 'face_right') + line('K3')
-    o += move(KIM_S, 'walk_up * 8')
+    o = move(KIM_S, 'face_left') + move('OBJ_EVENT_ID_PLAYER', 'face_right')
+    o += line('K1') + line('O1') + line('K2') + line('O2') + line('K3') + line('K4') + line('K5')
+    o += move(KIM_S, 'walk_faster_up * 8')                     # he runs ahead (user)
     o += hide(KIM_S, TF[KIM_S])
+    o += move('OBJ_EVENT_ID_PLAYER', 'face_up') + line('O3') + line('O4')     # Osrid, to himself
     o += move('OBJ_EVENT_ID_PLAYER', 'face_left') + move(EDEN, 'face_right')
     o += '    playse(SE_SELECT)\n' + line('N1')
     o += move('OBJ_EVENT_ID_PLAYER', 'face_up')
@@ -280,7 +302,7 @@ def ambush():
     o += '    playse(SE_M_ROCK_THROW)\n' + show(ARM, TF[ARM]) + move(ARM, 'jump_in_place_down')
     o += '    playmoncry(SPECIES_ARMALDO, CRY_MODE_ENCOUNTER)\n    waitmoncry\n'
     o += move('OBJ_EVENT_ID_PLAYER', 'emote_exclamation_mark')
-    o += '    playse(SE_M_DETECT)\n' + line('N2')
+    o += '    playse(SE_M_DETECT)\n' + line('N2') + line('O5')
     # the light closes round it: it flickers between itself and its glow, faster, then changes in a flash
     for d in (12, 10, 8, 6, 4):
         o += '    removeobject(%d)\n' % ARM + show(ARM_GLOW, TF[ARM_GLOW]) + '    delay(%d)\n' % d
@@ -291,15 +313,27 @@ def ambush():
     o += '    playmoncry(SPECIES_ARMALDO_PRIMAL, CRY_MODE_ROAR_1)\n' + shake(16, 3) + '    waitmoncry\n'
     o += move(PRIMAL_GLOW, 'walk_faster_down * 3')
     o += move(EDEN, 'face_up') + move(EDEN, 'emote_exclamation_mark')
-    o += line('E1') + line('E2') + line('N3')
+    o += line('E1') + line('O6') + line('E2')
+    # Pilfer comes out and stands beside them both (user): by Eden, on the side away from the neck's edge
+    o += '    copyvar(VAR_TEMP_5, VAR_TEMP_1)\n    addvar(VAR_TEMP_5, 1)\n'          # Eden's row, behind the player
+    o += per_x(lambda x: '    setobjectxyperm(%d, %d, VAR_TEMP_5)\n' % (PILFER, x + 1 if x < 26 else x - 1))
+    o += '    playse(SE_BALL_OPEN)\n' + show(PILFER, TF[PILFER])
+    o += '    playmoncry(SPECIES_THIEVUL, CRY_MODE_NORMAL)\n    waitmoncry\n'
+    o += line('N3')
     return o
+
+def kimaris_over(x):
+    """Kimaris jumps down off the west rock and comes to stand beside the player; Crowley floats after him"""
+    k = 'jump_2_right' + (' walk_right * %d' % (x - 23) if x > 23 else '') + ' face_right'
+    c = ('jump_right' if x == 23 else 'jump_2_right' + (' walk_right * %d' % (x - 24) if x > 24 else '')) + ' face_right'
+    return move(KIM_N, k, False) + move(CROWLEY, c, False) + '    waitmovement(%d)\n    waitmovement(%d)\n' % (KIM_N, CROWLEY)
 
 def after():
     o = hide(PRIMAL_GLOW, TF[PRIMAL_GLOW]) + show(PRIMAL, TF[PRIMAL])
     o += '    delay(30)\n' + move(PRIMAL, 'walk_in_place_slow_down')
     o += '    playmoncry(SPECIES_ARMALDO_PRIMAL, CRY_MODE_ROAR_2)\n' + move(PRIMAL, 'jump_in_place_down') + '    waitmoncry\n'
     o += move('OBJ_EVENT_ID_PLAYER', 'emote_exclamation_mark')
-    o += '    playbgm(MUS_DR_KIMARIS, FALSE)\n' + line('K4')
+    o += '    playbgm(MUS_DR_KIMARIS, FALSE)\n' + line('K6')
     o += '    playse(SE_M_TELEPORT)\n' + show(KIM_N, TF[KIM_N]) + show(CROWLEY, TF[CROWLEY])
     o += '    playmoncry(SPECIES_SPIRITOMB, CRY_MODE_NORMAL)\n    delay(20)\n'
     o += '    playse(SE_M_SACRED_FIRE)\n' + show(FIREBALL, TF[FIREBALL])
@@ -308,14 +342,21 @@ def after():
     o += hide(SPARK, TF[SPARK])
     o += '    playmoncry(SPECIES_ARMALDO_PRIMAL, CRY_MODE_FAINT)\n' + move(PRIMAL, 'lock_facing_direction jump_2_right jump_2_right')
     o += hide(PRIMAL, TF[PRIMAL]) + '    waitmoncry\n    playse(SE_M_STRENGTH)\n' + shake(6, 2)
-    o += move('OBJ_EVENT_ID_PLAYER', 'face_left') + line('K5') + line('K6')
+    # Kimaris jumps down and comes over (user: "yes to ... Kimaris jumping down")
+    o += per_x(kimaris_over)
+    o += move('OBJ_EVENT_ID_PLAYER', 'face_left') + line('K7')
+    # Crowley hops about, happy at the praise (an action, no words)
+    o += '    playmoncry(SPECIES_SPIRITOMB, CRY_MODE_NORMAL)\n' + move(CROWLEY, 'jump_in_place_right jump_in_place_right') + '    waitmoncry\n'
+    o += line('K8')
     o += move(EDEN, 'walk_in_place_slow_down') + line('E3')
-    # her legs give way: she sinks down where she stands (her slumped frame; user 2026-12-03)
+    # her legs give way: she sinks down where she stands (her slumped frame); Pilfer back into his ball
     o += ('    copyvar(VAR_TEMP_5, VAR_TEMP_1)\n    addvar(VAR_TEMP_5, 1)\n'
           '    setobjectxyperm(%d, VAR_TEMP_0, VAR_TEMP_5)\n    removeobject(%d)\n' % (SLUMP, EDEN))
-    o += show(SLUMP, TF[SLUMP]) + '    playse(SE_FALL)\n' + line('N4')
-    o += line('O1') + line('K7')
-    # to the north altar (in the dark), then the Shard
+    o += show(SLUMP, TF[SLUMP]) + '    playse(SE_FALL)\n'
+    o += '    playse(SE_BALL)\n' + hide(PILFER, TF[PILFER])
+    o += move('OBJ_EVENT_ID_PLAYER', 'face_down') + line('O7')
+    o += move('OBJ_EVENT_ID_PLAYER', 'face_left') + line('O8') + line('K9')
+    # to the north altar, in the dark (Eden cannot walk now), then the Shard
     o += '    fadescreen(FADE_TO_BLACK)\n'
     o += per_x(lambda x: move('OBJ_EVENT_ID_PLAYER', ('walk_fast_right * %d ' % (24 - x) if x < 24 else '') +
                               ('walk_fast_left * %d ' % (x - 24) if x > 24 else '') + 'walk_fast_up * 6 face_up'))
@@ -323,7 +364,7 @@ def after():
     o += move(KIM_N, 'face_up') + move(CROWLEY, 'face_up')
     o += '    fadescreen(FADE_FROM_BLACK)\n'
     o += line('N5') + '    playse(SE_M_DETECT)\n    fadescreenspeed(FADE_TO_WHITE, 4)\n    fadescreenspeed(FADE_FROM_WHITE, 4)\n'
-    o += line('N6') + move(KIM_N, 'face_left') + line('K8')
+    o += line('N6') + move(KIM_N, 'face_left') + line('K10')
     o += '    playse(SE_M_TELEPORT)\n' + shake(20, 3)
     o += ('    setflag(FLAG_DR_SLIP_DONE)\n    clearflag(FLAG_DR_SLIP_SILENT)\n    savebgm(MUS_DUMMY)\n'
           '    delay(40)\n    warpwhitefade(MAP_PELLUCA_TEMPLAR_HALL, 8, 13)\n    waitstate\n    releaseall\n')
@@ -331,6 +372,7 @@ def after():
 
 def retry():
     o = '    removeobject(%d)\n    setflag(%s)\n    removeobject(%d)\n    setflag(%s)\n' % (PRIMAL_GLOW, TF[PRIMAL_GLOW], PRIMAL, TF[PRIMAL])
+    o += '    removeobject(%d)\n    setflag(%s)\n' % (PILFER, TF[PILFER])
     o += move('OBJ_EVENT_ID_PLAYER', 'walk_fast_down * 2 face_up')
     o += '    getplayerxy(VAR_TEMP_0, VAR_TEMP_1)\n    setobjectxy(%d, VAR_TEMP_0, VAR_TEMP_1)\n' % EDEN
     o += move(EDEN, 'face_up') + '    setvar(VAR_TEMP_2, 0)\n'

@@ -1003,7 +1003,7 @@ const u16 gMissStringIds[] =
 };
 
 static const u8 sText_DrNoEscape[] = _("THERE. IS. NO. ESCAPE.\p");   // Deliklaws's intro (user 2026-11-30)
-static const u8 sText_DrArmaldoEvolved[] = _("Armaldo...just evolved?!\nIt wants to fight!\p");   // the slip's boss (user 2026-12-03)
+static const u8 sText_DrArmaldoEvolved[] = _("Armaldo...it evolved!!\nIt wants to fight!\p");   // the slip's boss (user 2026-12-03, revised)
 
 const u16 gNoEscapeStringIds[] =
 {
