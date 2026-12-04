@@ -53,7 +53,7 @@ No rod and no Surf are given in Chapter 1 today. Pelluca's fishing table is Drea
 | 7 | 5 | Bounsweet | 8-10 | The farmhouse orchard |
 | 8 | 4 | Nidoran♀ | 8-10 | Denth's Nidorino came from these fields |
 | 9 | 4 | Nidoran♂ | 8-10 | |
-| 10 | **1** | **Paldean Tauros (Blaze Breed)** | 9-10 | **Kimaris chase** (user 2026-11-27, replacing Ponyta): the farm's bull to go with its Miltank. Fighting/Fire with Intimidate. As a Fire type it can't be burned, so Will-O-Wisp does nothing, and **Flame Charge**, moved to level 10 for this game (user 2026-11-27; it was 15), hits Shedinja, Dhelmise and Honedge. Its Fighting moves can't touch his Ghosts. BST 490 |
+| 10 | **1** | **Paldean Tauros (Aqua Breed)** | 9-10 | **Kimaris chase** (user 2026-12-04, replacing the Blaze Breed, which replaced Ponyta on 2026-11-27): the farm's bull to go with its Miltank. Fighting/Water with Intimidate. **Aqua Jet**, moved to level 10 for this game, gives it a priority Water hit. Its Fighting moves can't touch Kimaris's Ghosts. BST 490 |
 | 11 | **1** | **Miltank** | 10 | **Lore chase:** the farm's prize. **Scrappy** lets its Normal moves (Stomp, Rollout) hit Ghosts, and it is immune to theirs. BST 490 |
 
 **Fishing**, only if an Old Rod is given (rule below): Magikarp 70% and Wooper 30%, levels 5-10. Wooper is Water/Ground, and Ground hits Gastly and Honedge.
@@ -171,8 +171,8 @@ Pelluca City and the Harbour: Magikarp 70% and Arrokuda 30%, levels 5-10. These 
 
 | What his team asks for | Ways to get it before Kimaris |
 |---|---|
-| Hit Shedinja (Fire, Flying, Rock, Ghost or Dark) | Fletchling's Ember and Fletchinder; Peck from Taillow, Hoothoot, Murkrow and Swablu; Starly's Wing Attack; Nacli's Rock Throw; the Hollow Hill Ghosts' Lick and Astonish; Poochyena's and Greavard's Bite; Seedot's Astonish; Snubbull's Fire Fang; E. Rufflet; Blaze Tauros's Flame Charge, Houndour and H. Growlithe as rares; Litwick |
-| Shrug off Will-O-Wisp | Flash Fire (Houndour, H. Growlithe, Litwick); Fire types can't be burned (Blaze Tauros, Fletchinder); Purifying Salt (Nacli); Guts turns burns to power (Taillow); Natural Cure (Phantump, Swablu); Magic Guard (Clefairy) |
+| Hit Shedinja (Fire, Flying, Rock, Ghost or Dark) | Fletchling's Ember and Fletchinder; Peck from Taillow, Hoothoot, Murkrow and Swablu; Starly's Wing Attack; Nacli's Rock Throw; the Hollow Hill Ghosts' Lick and Astonish; Poochyena's and Greavard's Bite; Seedot's Astonish; Snubbull's Fire Fang; E. Rufflet; Houndour and H. Growlithe as rares; Litwick |
+| Shrug off Will-O-Wisp | Flash Fire (Houndour, H. Growlithe, Litwick); Fire types can't be burned (Fletchinder); Purifying Salt (Nacli); Guts turns burns to power (Taillow); Natural Cure (Phantump, Swablu); Magic Guard (Clefairy) |
 | Outlast Curse, stop the stall | Magic Guard (Clefairy); switching clears Curse; Taunt (Sneasel) |
 | Wall his Ghost moves | Normal types (Lechonk, Lillipup, Hoothoot, Stantler, Swablu, Miltank, H. Zorua); Dark types resist them |
 | Beat Crowley (Ghost/Dark, weak only to Fairy) | **Three Fairy-types before Kimaris (user 2026-11-30), physical and special:** Spritzee (Route 11, 10%: Fairy Wind, Draining Kiss at 12), Mawile (Hollow Hill, 10%: Metal Claw, Covet at 9, Bite at 12), Clefairy (Route 13, 10%: Disarming Voice, Draining Kiss at 15, Magic Guard); Tinkatink (Double Slap, Covet). Disarming Voice from Lechonk (5) and Swablu (4). Snubbull and Morelull are Fairy types but learn no Fairy attack before 18 |
@@ -187,7 +187,7 @@ Every row has at least two answers in the common slots, plus more from the gifts
 3. ~~Gate Mt. Mirroh~~ **Settled (user):** Kimaris keeps the player off the mountain until Trial 1. Build note: Route 13's trigger up the mountain still warps straight in.
 4. ~~Cave encounters~~ **Settled (user):** 1F and the ascent both have wild Pokémon. The 1F floor tiles get marked as cave floor again.
 5. **The Litwick in the chapel: yes (user), with a clever way to obtain it** (to design).
-6. ~~Species swaps~~ **Settled (user 2026-11-27):** Ponyta out, Blaze Breed Tauros in; no other swaps.
+6. ~~Species swaps~~ **Settled (user 2026-11-27):** Ponyta out, Blaze Breed Tauros in; no other swaps. **2026-12-04:** Blaze Breed out, Aqua Breed in (user).
 
 ## Revision (user 2026-11-30): three Fairy-types before Kimaris
 The user: there should be more than one team that can beat Kimaris, and three Fairy options (besides Tinkatink), with

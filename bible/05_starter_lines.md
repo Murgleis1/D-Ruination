@@ -441,10 +441,10 @@ All three stages share an **identical 17-move backbone**, themed around build fl
 | 8 | Metal Claw | Steel physical, 50 BP, 10% +1 Atk |
 | 13 | Covet | **Retyped to Fairy globally** (see Section 9). Item-steal effect preserved. |
 | 19 | Low Sweep | Fighting physical, -1 Spe on hit |
-| 24 | Bulk Up | +1 Atk +1 Def setup |
+| 24 | Play Rough | Fairy STAB physical, 90 BP. `[AMENDED 2026-12-04 — starter audit]` Moved from Lv 37 so the line has Fairy STAB before the badge-1 cap lifts. |
 | 30 | Behemoth Bash | **Tinkatuff signature (Cormorian variant — see below).** Normal physical, 100/95/10, with Steel-effectiveness override. |
 | 33 | Brutal Swing | Dark physical spread-hit |
-| 37 | Play Rough | Fairy STAB physical, 90 BP |
+| 37 | Bulk Up | +1 Atk +1 Def setup. `[AMENDED 2026-12-04 — starter audit]` Moved from Lv 24 (swapped with Play Rough). |
 | 40 | Body Slam | Normal physical, 30% paralysis (Pixilate-retyped to Fairy with the para chance preserved) |
 | 48 | Body Press | Fighting physical scaling off Def — pairs with Tinkaton's 125 Def |
 | 55 | Headlong Rush | Ground physical, 120 BP with -1 Def/SpD |
