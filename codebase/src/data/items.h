@@ -14722,7 +14722,7 @@ const struct Item gItemsInfo[] =
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-        .iconPic = gItemIcon_TriPass,          // placeholder icon until the user approves one of its own
-        .iconPalette = gItemIconPalette_TriPass,
+        .iconPic = gItemIcon_BraviaryPass,     // option A of assets/braviary_pass/pass_icon_v1.png (user 2026-12-04)
+        .iconPalette = gItemIconPalette_BraviaryPass,
     },
 };

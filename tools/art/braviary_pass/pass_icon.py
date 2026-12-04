@@ -99,5 +99,30 @@ def board():
     os.makedirs(os.path.join(R, 'assets/braviary_pass'), exist_ok=True)
     p = os.path.join(R, 'assets/braviary_pass/pass_icon_v1.png'); out.save(p); print(p)
 
-if __name__ == '__main__':
+if __name__ == '__main__' and '--install' not in sys.argv:
     board()
+
+def install(k):
+    im = OPTS[k]()
+    cols = [(0, 255, 0)]
+    for c in im.getdata():
+        if c[3] and c[:3] not in cols: cols.append(c[:3])
+    assert len(cols) <= 16, len(cols)
+    cols = [tuple(v & 0xF8 for v in c) if i else c for i, c in enumerate(cols)]
+    raw = [(0, 255, 0)] + [tuple(v for v in c) for c in cols[1:]]
+    idx = Image.new('P', (24, 24)); flat = [v for c in raw for v in c] + [0] * (48 - 3 * len(raw))
+    idx.putpalette(flat + [0] * (768 - 48))
+    src = list(im.getdata()); m = {}
+    for c in src:
+        if c[3] and c[:3] not in m: m[c[:3]] = 1 + [cc for cc in cols[1:]].index(tuple(v & 0xF8 for v in c[:3]))
+    idx.putdata([m[c[:3]] if c[3] else 0 for c in src])
+    idx.save(os.path.join(C, 'graphics/items/icons/braviary_pass.png'))
+    with open(os.path.join(C, 'graphics/items/icon_palettes/braviary_pass.pal'), 'w') as f:
+        f.write('JASC-PAL\r\n0100\r\n16\r\n')
+        for i in range(16):
+            c = raw[i] if i < len(raw) else (0, 0, 0)
+            f.write('%d %d %d\r\n' % c)
+    print('installed option', k, len(raw), 'colours')
+
+if __name__ == '__main__' and '--install' in sys.argv:
+    install(sys.argv[sys.argv.index('--install') + 1])

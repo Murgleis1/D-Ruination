@@ -1913,6 +1913,8 @@ const u32 gItemIcon_DreamstoneShard[] = INCBIN_U32("graphics/items/icons/dreamst
 const u32 gItemIconPalette_DreamstoneShard[] = INCBIN_U32("graphics/items/icon_palettes/dreamstone_shard.gbapal.lz");
 const u32 gItemIcon_WardingRing[] = INCBIN_U32("graphics/items/icons/warding_ring.4bpp.lz");
 const u32 gItemIconPalette_WardingRing[] = INCBIN_U32("graphics/items/icon_palettes/warding_ring.gbapal.lz");
+const u32 gItemIcon_BraviaryPass[] = INCBIN_U32("graphics/items/icons/braviary_pass.4bpp.lz");
+const u32 gItemIconPalette_BraviaryPass[] = INCBIN_U32("graphics/items/icon_palettes/braviary_pass.gbapal.lz");
 
 const u32 gItemIcon_Scanner[] = INCBIN_U32("graphics/items/icons/scanner.4bpp.lz");
 const u32 gItemIconPalette_Scanner[] = INCBIN_U32("graphics/items/icon_palettes/scanner.gbapal.lz");
