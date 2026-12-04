@@ -39,3 +39,6 @@ Each will be encountered, defeated, or witnessed being absorbed/destroyed by the
 > **Baradus — appearance canon (author, 2026-11-16):** Baradus is of the **Yo'aki tribe**: his skin
 > is darker and bronzed, and every depiction (portraits, battle sprite, overworld sprite) carries it.
 > He wears facial hair — at least a five o'clock shadow.
+
+
+> **Baradus — what Cadmus has heard (end of Chapter 1, user 2026-12-04):** not a subject of the Empire; from the account of his speech Cadmus guesses **Tellius** (Pokémon Empire's setting) or the distant reaches of **Aevium** (an Easter egg for Pokémon Rejuvenation's setting). Several years before the game, a man of his description was the **chief suspect in the massacre in Silversun's southern slums**: a sudden swarm of Ghost-types turned the quarter into a hellscape, scores died before anyone could be evacuated, the survivors were relocated and the quarter is cordoned off, empty, the investigation still open (Kimaris had heard the Ghost-type account). **A surviving witness saw the suspect with a strangely coloured Beartic, trained to the height of its power: foreshadowing Baradus's real team** (on the summit he came lightly armed with his shiny Crabominable). Cadmus warns Osrid, Kimaris and Ambrose not to seek him out or confront him, "not yet".

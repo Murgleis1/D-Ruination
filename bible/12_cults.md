@@ -550,3 +550,6 @@ The specifics of the scene are deliberately small. Maybe Baradus places a hand o
 
 ---
 
+
+
+- **End of Chapter 1 (user 2026-12-04):** Cadmus names the **Sword of Ruin** and the **Beads of Ruin** before Osrid, Kimaris and Ambrose: **rival orders**, competing for a whole Dreamstone as a catalyst to revive different but perhaps related primordial evils (in line with the Treasures of Ruin's rivalry in mainline lore and with the four-way split above); he knows of no others in Cormoria. He fears their reach runs into Silversun's high courts and the merchant guilds.

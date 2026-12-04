@@ -124,13 +124,11 @@ Osrid; narration and the Templar sister have none. Cadmus keeps his neutral port
 - Kimaris's "no offense to bastards" kept: I read it as Kimaris catching himself, since "Nomad Alban" is by his cover
   a bastard of House Alban (bible 01). Tell me if that is not the joke.
 
-## Questions
-1. **Kimaris and Reid's age.** The bible has Kimaris roughly Cadmus's age (they grew up together at the Academy) and
-   Reid at 23, so "He's about my age, isn't he?" would be wrong on its face. Is it meant as Kimaris joking about
-   feeling young, or should it go? A light version: "He's about my age, isn't he? In spirit, at least."
-2. **Osrid on Surge.** The bible has Osrid still carrying Boran Surge's "Pokémon as weapons" outlook at the start of
-   his arc, unlearning it through his starter. "He's a vile man" is a clear break with his mentor at the end of
-   Chapter 1. Keep it as a sign of how far he has come, or soften it ("He's a hard man")?
-3. **New lore to record in the bible:** the Silversun southern-slums massacre (Ghost-types, the quarter cordoned off,
-   investigation ongoing, Baradus the chief suspect), the witness's strangely coloured Beartic, Aevium as a foreign
-   land beside Tellius, and the two cults as rivals (matches bible 12's four-way split).
+## Settled with the user (2026-12-04)
+1. **Kimaris's line stands:** Kimaris is young, a little younger than Reid (23) and close to Osrid's age; the bible's
+   "roughly Cadmus's age" was wrong and is fixed (bible 07 and 10).
+2. **"He's a vile man" stands:** Osrid hates Surge but suppresses it; three years of reserve training, then seven
+   years drafted under Surge; mixed feelings of resentment, hatred and trauma alongside a real debt (bible 04).
+3. **The Beartic:** the witness saw the suspect, Baradus, with a strangely coloured Beartic: foreshadowing his real
+   team. Aevium (Pokémon Rejuvenation) and Tellius (Pokémon Empire) are Easter eggs. The cults are rivals, as the
+   Treasures of Ruin are in mainline lore. Recorded in bible 09 and 12.
