@@ -1415,7 +1415,7 @@ DR_Slip_Intro_Text_3:
 # 61 "data/maps/AncientCormoriaSlip/scripts.pory"
 	.string "Centuries? Your reckoning is off,\n"
 	.string "necromancer. Mirroh was certainly a\l"
-	.string "desert at one point... but it was\l"
+	.string "desert at one point... but that was\l"
 	.string "hundreds of thousands of years ago.$"
 
 DR_Slip_Intro_Text_4:
@@ -1430,9 +1430,9 @@ DR_Slip_Intro_Text_5:
 	.string "If only. I had... access, let's say, to\n"
 	.string "many old books growing up. Especially\l"
 	.string "the musings of naturalists who\l"
-	.string "speculated greatly about the lands and\l"
-	.string "beasts of Cormoria before the Empire,\l"
-	.string "and what they were like.$"
+	.string "speculated greatly about what the\l"
+	.string "lands and beasts of Cormoria were like\l"
+	.string "before the Empire.$"
 
 DR_Slip_Intro_Text_6:
 # 79 "data/maps/AncientCormoriaSlip/scripts.pory"
@@ -1464,8 +1464,8 @@ DR_Slip_Intro_Text_9:
 
 DR_Slip_Intro_Text_10:
 # 109 "data/maps/AncientCormoriaSlip/scripts.pory"
-	.string "I can feel something too from this\n"
-	.string "shard... it feels as though it is\l"
+	.string "I can feel something from this shard\n"
+	.string "too... it feels as though it is\l"
 	.string "resonating with something to the north.\l"
 	.string "I'll head up that way.$"
 
@@ -1507,7 +1507,7 @@ DR_Slip_Ambush_Text_4:
 
 DR_Slip_Ambush_Text_5:
 # 267 "data/maps/AncientCormoriaSlip/scripts.pory"
-	.string "NO, let go of my hand, I can fight.\n"
+	.string "NO! Let go of my hand. I can fight.\n"
 	.string "Pilfer, out you come!$"
 
 DR_Slip_Ambush_Text_6:
@@ -1539,7 +1539,7 @@ DR_Slip_Ambush_Text_10:
 
 DR_Slip_Ambush_Text_11:
 # 466 "data/maps/AncientCormoriaSlip/scripts.pory"
-	.string "Eden...! Don't lie down here, you need to\n"
+	.string "Eden...! Don't lie down here. You need to\n"
 	.string "stay awake!$"
 
 DR_Slip_Ambush_Text_12:
@@ -1565,6 +1565,6 @@ DR_Slip_Ambush_Text_15:
 
 DR_Slip_Ambush_Text_16:
 # 518 "data/maps/AncientCormoriaSlip/scripts.pory"
-	.string "Oh for Giratina's sake, here the blasted\n"
-	.string "light comes again! Rainhawk, grab the\l"
-	.string "girl tight and hold on to me!$"
+	.string "Oh, for Giratina's sake, here the\n"
+	.string "blasted light comes again! Rainhawk,\l"
+	.string "grab the girl tight and hold on to me!$"

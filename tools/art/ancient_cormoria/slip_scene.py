@@ -51,13 +51,13 @@ L = dict(   # the user's lines (2026-12-03), with the fixes agreed: typos; "reck
     K1=("Kimaris", "Easy does it now, Master Alban. My instinct tells me we have slipped into Mt. Mirroh's distant "
         "past... though how far back exactly I could not tell you. But look at all this heat and sand... it must be "
         "more than a few centuries.", 'NEUTRAL'),
-    O1=("Nomad", "Centuries? Your reckoning is off, necromancer. Mirroh was certainly a desert at one point... but it "
+    O1=("Nomad", "Centuries? Your reckoning is off, necromancer. Mirroh was certainly a desert at one point... but that "
         "was hundreds of thousands of years ago.", 'NEUTRAL'),
     K2=("Kimaris", "Hmn. And how, pray tell, would you have knowledge of such things, Rainhawk? Was your previous "
         "occupation in life that of a time traveler?", 'SMILE'),
     O2=("Nomad", "If only. I had... access, let's say, to many old books growing up. Especially the musings of "
-        "naturalists who speculated greatly about the lands and beasts of Cormoria before the Empire, and what they "
-        "were like.", 'NEUTRAL'),
+        "naturalists who speculated greatly about what the lands and beasts of Cormoria were like before the "
+        "Empire.", 'NEUTRAL'),
     K3=("Kimaris", "Touché. You may be far better read than I. Unusual for a Nomad, even one with a military "
         "background...", 'NEUTRAL'),
     K4=("Kimaris", "Moving on to more pertinent matters. I've noticed that shard of yours is humming like a struck "
@@ -66,7 +66,7 @@ L = dict(   # the user's lines (2026-12-03), with the fixes agreed: typos; "reck
     K5=("Kimaris", "I'll scout around and see what waits for us in this area. I won't be long... and be careful with "
         "the girl. She's clearly hurt.", 'NEUTRAL'),
     O3=("Nomad", "Hmn... I can make better time without him, I think. I'm worried about Eden.", 'NEGATIVE'),
-    O4=("Nomad", "I can feel something too from this shard... it feels as though it is resonating with something to "
+    O4=("Nomad", "I can feel something from this shard too... it feels as though it is resonating with something to "
         "the north. I'll head up that way.", 'NEUTRAL'),
     N1="{PLAYER} took Eden by the hand. She could barely keep her feet.",
     EDEN=("Nomad", "Eden's breathing is labored... She's barely conscious. I need to do something soon... or she may "
@@ -75,7 +75,7 @@ L = dict(   # the user's lines (2026-12-03), with the fixes agreed: typos; "reck
     O5=("Nomad", "What's that... is it evolving? That isn't possible...!", 'NEGATIVE'),
     E1=("Eden", "Nomad...? What in the world is that thing?", 'NEGATIVE'),
     O6=("Nomad", "I don't know, but I'll protect you. Just stand back-", 'NEGATIVE'),
-    E2=("Eden", "NO, let go of my hand, I can fight. Pilfer, out you come!", 'ANGER'),
+    E2=("Eden", "NO! Let go of my hand. I can fight. Pilfer, out you come!", 'ANGER'),
     N3="Choose three of your Pokémon to fight beside Eden.",
     K6=("Kimaris", "Crowley, burn it now! Infernal Parade!", 'ANGER'),
     K7=("Kimaris", "Ohhh, who's the fiercest, most wonderful little legion of spooksters in all creation? You are, "
@@ -83,13 +83,13 @@ L = dict(   # the user's lines (2026-12-03), with the fixes agreed: typos; "reck
     K8=("Kimaris", "Are you both all right? I saw that beast drink in the shard's light and change before my eyes. "
         "Forgive me for leaving you to face it.", 'NEUTRAL'),
     E3=("Eden", "I'm fine... I'm only... so tired...", 'NEGATIVE'),
-    O7=("Nomad", "Eden...! Don't lie down here, you need to stay awake!", 'NEGATIVE'),
+    O7=("Nomad", "Eden...! Don't lie down here. You need to stay awake!", 'NEGATIVE'),
     O8=("Nomad", "We need to get out of here right now. I don't know how much longer she can last.", 'NEGATIVE'),
     K9=("Kimaris", "Agreed. Crowley and I can feel a pull from the altar just ahead, the same as your shard's. Bring "
         "the shard out, Rainhawk.", 'NEUTRAL'),
     N5="{PLAYER} held the Dreamstone Shard out toward the altar.",
     N6="The altar blazed with the Shard's light!",
-    K10=("Kimaris", "Oh for Giratina's sake, here the blasted light comes again! Rainhawk, grab the girl tight and hold "
+    K10=("Kimaris", "Oh, for Giratina's sake, here the blasted light comes again! Rainhawk, grab the girl tight and hold "
          "on to me!", 'NEGATIVE'),
 )
 def line(k):
