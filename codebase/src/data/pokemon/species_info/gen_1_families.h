@@ -4019,13 +4019,13 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         SHADOW(2, 10, SHADOW_SIZE_M)
         FOOTPRINT(Raichu)
         OVERWORLD(
-            sPicTable_Raichu,
+            sPicTable_Gorochu,
             SIZE_32x32,
             SHADOW_SIZE_M,
             TRACKS_FOOT,
             sAnimTable_Following,
-            gOverworldPalette_Raichu,
-            gShinyOverworldPalette_Raichu
+            gOverworldPalette_Gorochu,
+            gShinyOverworldPalette_Gorochu
         )
         .levelUpLearnset = sGorochuLevelUpLearnset,
         .teachableLearnset = sGorochuTeachableLearnset,

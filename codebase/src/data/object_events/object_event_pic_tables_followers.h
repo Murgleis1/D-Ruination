@@ -262,6 +262,10 @@ static const struct SpriteFrameImage sPicTable_PikachuWorld[] = {
 static const struct SpriteFrameImage sPicTable_Raichu[] = {
     overworld_ascending_frames(gObjectEventPic_Raichu, 4, 4),
 };
+// Dreamstone Ruination: Gorochu
+static const struct SpriteFrameImage sPicTable_Gorochu[] = {
+    overworld_ascending_frames(gObjectEventPic_Gorochu, 4, 4),
+};
 #if P_GENDER_DIFFERENCES
 static const struct SpriteFrameImage sPicTable_RaichuF[] = {
     overworld_ascending_frames(gObjectEventPic_RaichuF, 4, 4),

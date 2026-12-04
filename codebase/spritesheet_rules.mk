@@ -1113,6 +1113,11 @@ $(POKEMONGFXDIR)/pikachu/overworldf.4bpp: %.4bpp: %.png
 $(POKEMONGFXDIR)/raichu/overworld.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 12 -mheight 12
 
+# Dreamstone Ruination: Gorochu's follower (tools/art/species_refinement/gorochu_follower.py); 32x32 frames, as
+# Raichu's prebuilt overworld.4bpp is (the 12x12 rules above are for the 96x96 sheets this build doesn't use)
+$(POKEMONGFXDIR)/gorochu/overworld.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+
 $(POKEMONGFXDIR)/raichu/overworldf.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 12 -mheight 12
 

@@ -1,8 +1,8 @@
 """Gorochu follower (overworld) sprite, built from Raichu's 6-frame 32x32 sheet.
 
 Same indices as Raichu's sheet: the body ramp (4,7,8,9) is recoloured to Gorochu's
-red-orange, the belly shades to its cream, and a small yellow crest is drawn on the
-head in every frame (front, back, side). Writes a preview by default; --install
+red-orange, the belly shades to its cream; Raichu's ears are replaced by Gorochu's two
+brown horns with their yellow spikes, and a spiky ruff, in every frame (front, back, side). Writes a preview by default; --install
 writes graphics/pokemon/gorochu/overworld.png + overworld_normal.pal / overworld_shiny.pal.
 """
 import sys, os
@@ -14,30 +14,114 @@ OUT = os.path.join(ROOT, 'graphics/pokemon/gorochu')
 
 NORMAL = [(152,208,160),(72,32,24),(112,56,40),(0,0,0),(112,40,32),(248,184,0),(248,216,88),
           (160,48,32),(232,104,48),(208,72,40),(232,232,248),(248,232,208),(176,120,80),(224,200,160),(0,0,0),(0,0,0)]
-SHINY  = [(152,208,160),(32,32,32),(80,80,80),(0,0,0),(48,40,104),(248,184,0),(248,216,88),
-          (72,64,144),(136,120,216),(96,88,184),(232,232,248),(248,232,208),(176,120,80),(224,200,160),(0,0,0),(0,0,0)]
+SHINY  = [(152,208,160),(32,32,32),(48,48,48),(0,0,0),(48,40,104),(248,184,0),(248,216,88),
+          (72,64,144),(136,120,216),(96,88,184),(232,232,248),(248,232,208),(80,80,80),(224,200,160),(0,0,0),(0,0,0)]
 
-# crest patterns: (dx, dy, index) relative to an anchor per view
-CREST_FRONT = [(1,0,1),(3,0,1),
-               (0,1,1),(1,1,6),(2,1,1),(3,1,6),(4,1,1),
-               (0,2,1),(1,2,6),(2,2,6),(3,2,6),(4,2,1),
-               (0,3,1),(1,3,5),(2,3,6),(3,3,5),(4,3,1),
-               (1,4,5),(2,4,5),(3,4,5)]
-CREST_SIDE = [(1,0,1),(3,0,1),
-              (0,1,1),(1,1,6),(2,1,1),(3,1,6),(4,1,1),
-              (0,2,1),(1,2,5),(2,2,6),(3,2,5),
-              (1,3,5),(2,3,5)]
-ANCHORS = {0: (CREST_FRONT, 14, 9), 1: (CREST_FRONT, 14, 9),
-           2: (CREST_FRONT, 13, 9), 3: (CREST_FRONT, 13, 9),
-           4: (CREST_SIDE, 8, 10), 5: (CREST_SIDE, 8, 10)}
+# Gorochu's head, drawn over Raichu's (user 2026-12-04: "as visually close as possible to Gorochu, especially the
+# ears"; Gorochu has two tall brown horns, light-brown faced, with a yellow flame spike beside each, and a spiky ruff).
+# Rows of (y, x0, text): '.' keeps Raichu's pixel, '0' clears it (Raichu's ears), others are palette indices.
+K = {'.': None, '0': 0, 'B': 11, 'C': 12, 'D': 13}
+K.update({str(i): i for i in range(1, 10)})
+FACE = [  # front and back views: two conical horns splayed out, a yellow spike outside each, a ruff at the cheeks
+    (2, "00000000000000000"),
+    (3, "00000000000000000"),
+    (4, "00000000000000000"),
+    (5, "00000000000000000"),
+    (6, "00000100000100000"),
+    (7, "00001C10001C10000"),
+    (8, "01001C21012C10010"),
+    (9, "1611CC21012CC1161"),
+    (10, "1661C2210122C1661"),
+    (11, "1561C2210122C1651"),
+    (12, "01551224442215510"),
+    (13, "00011147974111000"),
+    (14, "00001378887310000"),
+    (15, "00019388888391000"),
+    (16, "00193888888839100"),
+    (17, "00138888888883100"),
+]
+SIDE = [  # side view (facing left): the two horns upright, the yellow spike behind the rear one; the ear cleared
+    (4, "0000000000000000"),
+    (5, "0000000010000000"),
+    (6, "00000001C1000000"),
+    (7, "00000001C2100000"),
+    (8, "00001001C2101000"),
+    (9, "0001C11CC2116100"),
+    (10, "0001C21CC2166100"),
+    (11, "001CC21C22165100"),
+    (12, "001C221C22551000"),
+    (13, "0014444444510000"),
+    (14, "...44888744100.."),
+    (15, ".......887741000"),
+    (16, "......8877941..."),
+    (17, "......88799....."),
+    (18, ".......879......"),
+    (19, "........79......"),
+]
+# the tail: Raichu's lightning bolt becomes Gorochu's yellow crescent blade on a thin black cord
+# (x, y) offsets from an anchor; down view (blade left of the body), the up view mirrors it, the side view sweeps up
+CRESCENT_DOWN = [  # (y offset, x0, text); anchor = the bolt's top row
+    (0, 2, "1"),
+    (1, 1, "161"),
+    (2, 1, "1661"),
+    (3, 0, "1661"),
+    (4, 0, "1651"),
+    (5, 0, "1651"),
+    (6, 0, "1651"),
+    (7, 0, "16551"),
+    (8, 1, "16551"),
+    (9, 2, "15151"),
+    (10, 3, "1113333"),
+]
+CRESCENT_SIDE = [
+    (0, 25, "11"),
+    (1, 25, "161"),
+    (2, 26, "161"),
+    (3, 26, "1661"),
+    (4, 26, "1561"),
+    (5, 25, "15561"),
+    (6, 24, "15561"),
+    (7, 23, "15161"),
+    (8, 23, "3111"),
+]
+TAIL = {0: ('down', 16), 1: ('down', 15), 2: ('up', 16), 3: ('up', 17), 4: ('side', 11, 0), 5: ('side', 10, -2)}
+
+def draw_tail(px, f):
+    t = TAIL[f]; X = f * 32
+    if t[0] in ('down', 'up'):
+        for y in range(14, 30):
+            for x in range(32):
+                v = px[X + x, y]
+                if t[0] == 'down' and (x <= 8 or (x == 9 and v == 4)): px[X + x, y] = 0
+                if t[0] == 'up' and (x >= 23 and v in (4, 5, 6)): px[X + x, y] = 0
+        for dy, x0, text in CRESCENT_DOWN:
+            for i, c in enumerate(text):
+                x = x0 + i
+                if t[0] == 'up': x = 31 - x
+                px[X + x, t[1] + dy] = K[c]
+    else:
+        for y in range(8, 22):
+            for x in range(21, 32):
+                if px[X + x, y] in (4, 5, 6): px[X + x, y] = 0
+        for dy, x0, text in CRESCENT_SIDE:
+            for i, c in enumerate(text):
+                px[X + x0 + i + t[2], t[1] + dy] = K[c]
+
+VIEWS = {0: (FACE, 8), 1: (FACE, 8), 2: (FACE, 7), 3: (FACE, 7), 4: (SIDE, 5), 5: (SIDE, 5)}
 
 def build():
     im = Image.open(SRC)
     assert im.size == (192, 32) and im.mode == 'P'
     out = im.copy(); px = out.load()
-    for f, (pat, ax, ay) in ANCHORS.items():
-        for dx, dy, c in pat:
-            px[f*32+ax+dx, ay+dy] = c
+    for f, (rows, x0) in VIEWS.items():
+        for y, t in rows:
+            for i, c in enumerate(t):
+                if K[c] is not None: px[f * 32 + x0 + i, y] = K[c]
+        if f in (4, 5):   # the side view's tan belly shade (12) becomes Gorochu's cream shade (13): 12 is the horns
+            for y in range(20, 32):
+                for x in range(32):
+                    if px[f * 32 + x, y] == 12: px[f * 32 + x, y] = 13
+        draw_tail(px, f)
     return out
 
 def with_pal(im, pal):
