@@ -420,8 +420,8 @@ DR_R11_Loulan_Text_1:
 	.string "Ambrose.\p"
 	.string "I took a blow to the arm and can't give\n"
 	.string "chase. Please, bring it back to me. I'll\l"
-	.string "be waiting for you at Templar HQ, north\l"
-	.string "of Mirroh.$"
+	.string "be waiting for you at the Templar\l"
+	.string "Citadel, north of Mirroh.$"
 
 DR_R11_Farmer_Text_0:
 # 116 "data/maps/Route11/scripts.pory"

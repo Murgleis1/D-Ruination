@@ -48,7 +48,7 @@ script DR_MSH_Night {
     applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
     waitmovement(0)
     delay(60)
-    msgbox(format("Night falls over Mirroh. You eat with the family and wait for the specter to appear."))
+    msgbox(format("Night falls over Mirroh. You eat with the family and wait for the spectre to appear."))
     closemessage
     delay(50)
     playse(SE_M_STRENGTH)
@@ -94,7 +94,7 @@ script DR_MSH_FatherAfter {
     if (var(VAR_DR_DELIKLAWS) == 3 || var(VAR_DR_DELIKLAWS) == 6) {
         msgbox(format("You caught the horrible thing? Better that it fights for you than the alternative. I heard nothing after you went out, and I didn't dare open the door until first light.\pWe will sleep tonight and every night after in peace. Thank you, Rainhawk."))
     } elif (var(VAR_DR_DELIKLAWS) == 4 || var(VAR_DR_DELIKLAWS) == 7) {
-        msgbox(format("Is it done? You exorcized it? Thank Arceus. My family will sleep tonight in peace. Thank you, Rainhawk."))
+        msgbox(format("Is it done? You exorcised it? Thank Arceus. My family will sleep tonight in peace. Thank you, Rainhawk."))
     } else {
         msgbox(format("I watched your fight. You must have injured it severely... it ran off into the pines. Even though you were not able to defeat it, I thank you for standing up for us, Rainhawk.\pI have a feeling it will not be coming back."))
     }
@@ -106,7 +106,7 @@ script DR_MP_WoodWife {
     lock
     faceplayer
     if (var(VAR_DR_DELIKLAWS) >= 6) {
-        msgbox(format("Peace of mind.... I'd almost forgotten what that feels like. Thank you for saving us, Rainhawk. You will always be welcome in our home whenever you pass through Mirroh."))
+        msgbox(format("Peace of mind... I'd almost forgotten what that feels like. Thank you for saving us, Rainhawk. You will always be welcome in our home whenever you pass through Mirroh."))
     } elif (var(VAR_DR_DELIKLAWS) >= 1) {
         msgbox(format("I've barred the shutters, though what good that will do remains to be seen. Arceus watch over you out there."))
     } else {

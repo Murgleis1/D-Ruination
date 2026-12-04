@@ -11,7 +11,7 @@ script MirrohGatehouse_EventScript_Guard {
 // Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
 
 script DR_MP_SouthGuard1 {
-    msgbox(format("State your business in Mirroh. ...well I'll be damned, you're that masked war hero everyone's talking about. Go on through, and thank you for your service. Mind the ice on the steps up to the lower town."), MSGBOX_NPC)
+    msgbox(format("State your business in Mirroh. ...Well, I'll be damned, you're that masked war hero everyone's talking about. Go on through, and thank you for your service. Mind the ice on the steps up to the lower town."), MSGBOX_NPC)
     end
 }
 

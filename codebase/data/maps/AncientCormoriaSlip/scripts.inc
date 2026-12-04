@@ -1423,7 +1423,7 @@ DR_Slip_Intro_Text_4:
 	.string "Hmn. And how, pray tell, would you have\n"
 	.string "knowledge of such things, Rainhawk?\l"
 	.string "Was your previous occupation in life\l"
-	.string "that of a time traveler?$"
+	.string "that of a time traveller?$"
 
 DR_Slip_Intro_Text_5:
 # 73 "data/maps/AncientCormoriaSlip/scripts.pory"
@@ -1476,7 +1476,7 @@ DR_Slip_Intro_Text_11:
 
 DR_Slip_Eden_Text_0:
 # 131 "data/maps/AncientCormoriaSlip/scripts.pory"
-	.string "Eden's breathing is labored... She's\n"
+	.string "Eden's breathing is laboured... She's\n"
 	.string "barely conscious. I need to do\l"
 	.string "something soon... or she may perish. I\l"
 	.string "can't let that happen.$"

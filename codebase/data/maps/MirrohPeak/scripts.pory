@@ -540,11 +540,11 @@ script DR_MM_Summit {
     waitmovement(0)
     delay(10)
     speakername("Cardinal")
-    msgbox(format("I had my suspicions when your appearance was reported to me, but I'm still surprised. Why is a decorated warrior of your caliber out here all alone, interfering in our business?\pWere you hired by someone? I have many questions, but they'll have to wait."))
+    msgbox(format("I had my suspicions when your appearance was reported to me, but I'm still surprised. Why is a decorated warrior of your calibre out here all alone, interfering in our business?\pWere you hired by someone? I have many questions, but they'll have to wait."))
     closemessage
     speakername(NULL)
     speakername("Cardinal")
-    msgbox(format("The ancient powers that reside in these ruins only resonate with a certain kind of mineral. One made up of the compressed energies of countless Pokémon over millions of years.\pI will stab the shard directly into this young woman's skull upon the altar, and the doors of the past and future will open to us...."))
+    msgbox(format("The ancient powers that reside in these ruins only resonate with a certain kind of mineral. One made up of the compressed energies of countless Pokémon over millions of years.\pI will stab the shard directly into this young woman's skull upon the altar, and the doors of the past and future will open to us..."))
     closemessage
     speakername(NULL)
     showportrait(PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL)
@@ -698,7 +698,7 @@ script DR_MM_Summit {
     waitmovement(0)
     showportrait(PORTRAIT_BARADUS, PORTRAIT_EXPR_ANGER)
     speakername("Baradus")
-    msgbox(format("....first these vermin, now you, wicked pawn of Giratina? Worthless boy. You CANNOT stop me from my objective, I WILL NOT be denied-"))
+    msgbox(format("...First these vermin, now you, wicked pawn of Giratina? Worthless boy. You CANNOT stop me from my objective, I WILL NOT be denied-"))
     closemessage
     hideportrait
     speakername(NULL)

@@ -2,7 +2,7 @@
 @ Dreamstone Ruination - reusable "shiny-tease" helper (bible S16.5)
 @
 @ At a scripted egg/encounter the player is asked whether the Pokemon "seems
-@ oddly colored - shining, or a trick of the light?". Answer YES -> the next
+@ oddly coloured - shining, or a trick of the light?". Answer YES -> the next
 @ wild/gift Pokemon is guaranteed shiny; NO -> normal. Used by the Burglar Egg,
 @ the Fisherman's Wimpod, and (later) the Trial-4 Joustroll egg.
 @
@@ -26,5 +26,5 @@ DrShinyTease_SetShiny::
 	return
 
 DrShinyTease_Text_Ask:
-	.string "It looks oddly colored…\n"
+	.string "It looks oddly coloured…\n"
 	.string "Is it shining, or a trick of the light?$"

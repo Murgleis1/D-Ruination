@@ -297,7 +297,7 @@ DR_MP_WoodFather_Text_3:
 DR_MSH_Night_Text_0:
 # 51 "data/maps/MirrohSnowyHouse/scripts.pory"
 	.string "Night falls over Mirroh. You eat with\n"
-	.string "the family and wait for the specter to\l"
+	.string "the family and wait for the spectre to\l"
 	.string "appear.$"
 
 DR_MSH_Night_Text_1:
@@ -326,7 +326,7 @@ DR_MSH_FatherAfter_Text_0:
 
 DR_MSH_FatherAfter_Text_1:
 # 97 "data/maps/MirrohSnowyHouse/scripts.pory"
-	.string "Is it done? You exorcized it? Thank\n"
+	.string "Is it done? You exorcised it? Thank\n"
 	.string "Arceus. My family will sleep tonight in\l"
 	.string "peace. Thank you, Rainhawk.$"
 
@@ -342,7 +342,7 @@ DR_MSH_FatherAfter_Text_2:
 
 DR_MP_WoodWife_Text_0:
 # 109 "data/maps/MirrohSnowyHouse/scripts.pory"
-	.string "Peace of mind.... I'd almost forgotten\n"
+	.string "Peace of mind... I'd almost forgotten\n"
 	.string "what that feels like. Thank you for\l"
 	.string "saving us, Rainhawk. You will always be\l"
 	.string "welcome in our home whenever you pass\l"

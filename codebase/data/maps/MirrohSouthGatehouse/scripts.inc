@@ -32,9 +32,9 @@ MirrohGatehouse_EventScript_Guard_Text_0:
 
 DR_MP_SouthGuard1_Text_0:
 # 14 "data/maps/MirrohSouthGatehouse/scripts.pory"
-	.string "State your business in Mirroh. ...well I'll\n"
-	.string "be damned, you're that masked war hero\l"
-	.string "everyone's talking about. Go on\l"
+	.string "State your business in Mirroh. ...Well,\n"
+	.string "I'll be damned, you're that masked war\l"
+	.string "hero everyone's talking about. Go on\l"
 	.string "through, and thank you for your\l"
 	.string "service. Mind the ice on the steps up to\l"
 	.string "the lower town.$"

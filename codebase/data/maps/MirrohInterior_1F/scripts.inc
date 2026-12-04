@@ -1008,7 +1008,7 @@ DR_MM_TortureTrigger_Text_2:
 DR_MM_TortureTrigger_Text_3:
 # 333 "data/maps/MirrohInterior_1F/scripts.pory"
 	.string "...Silversun... the palace... the\n"
-	.string "Queen-Regent...$"
+	.string "Regent-Queen...$"
 
 DR_MM_TortureTrigger_Text_4:
 # 338 "data/maps/MirrohInterior_1F/scripts.pory"
@@ -1067,13 +1067,13 @@ DR_MM_Rubble_Text_2:
 
 DR_MM_Rubble_Text_3:
 # 402 "data/maps/MirrohInterior_1F/scripts.pory"
-	.string "This pink light...I feel a strange\n"
+	.string "This pink light... I feel a strange\n"
 	.string "warmth. Could it be...? Let me just get\l"
-	.string "my hand on it...there!$"
+	.string "my hand on it... there!$"
 
 DR_MM_ExitGate_Text_0:
 # 422 "data/maps/MirrohInterior_1F/scripts.pory"
-	.string "Wait.... I think I just saw something\n"
+	.string "Wait... I think I just saw something\n"
 	.string "glinting in the rubble at the far end of\l"
 	.string "this passage. I should go investigate\l"
 	.string "before climbing any higher up Mt. Mirroh.$"

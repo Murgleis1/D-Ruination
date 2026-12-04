@@ -770,9 +770,9 @@ DR_HH_Helga_Text_2:
 # 44 "data/maps/HollowHill/scripts.pory"
 	.string "I raised that man's spirit with a rite\n"
 	.string "out of my grandmother's book. Now he\l"
-	.string "floats about it day and night, and I\l"
-	.string "daren't go near enough to lay him back\l"
-	.string "to rest.$"
+	.string "floats about his grave day and night,\l"
+	.string "and I daren't go near enough to lay him\l"
+	.string "back to rest.$"
 
 DR_HH_Denth_Text_0:
 # 49 "data/maps/HollowHill/scripts.pory"

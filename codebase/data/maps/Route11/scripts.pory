@@ -83,7 +83,7 @@ script DR_R11_Loulan {
     lock
     faceplayer
     speakername("Loulan")          // she gives her name here (user 2026-12-01)
-    msgbox(format("Rainhawk, thank Arceus. I am Loulan, a knight of the Arceus Templar. Those were Marauders, and they've taken a Rufflet chick unlike any other living, one I was raising for Archbishop Ambrose.\pI took a blow to the arm and can't give chase. Please, bring it back to me. I'll be waiting for you at Templar HQ, north of Mirroh."))
+    msgbox(format("Rainhawk, thank Arceus. I am Loulan, a knight of the Arceus Templar. Those were Marauders, and they've taken a Rufflet chick unlike any other living, one I was raising for Archbishop Ambrose.\pI took a blow to the arm and can't give chase. Please, bring it back to me. I'll be waiting for you at the Templar Citadel, north of Mirroh."))
     speakername(NULL)
     closemessage
     getplayerxy(VAR_0x8004, VAR_0x8005)

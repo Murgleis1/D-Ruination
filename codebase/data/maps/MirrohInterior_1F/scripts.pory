@@ -330,7 +330,7 @@ script DR_MM_TortureTrigger {
     speakername("Acolyte")
     msgbox(format("Talk, heretic. Where is Goma sending her best men?"))
     speakername("Beads Cultist")
-    msgbox(format("...Silversun... the palace... the Queen-Regent..."))
+    msgbox(format("...Silversun... the palace... the Regent-Queen..."))
     closemessage
     applymovement(LOCALID_MM_ISOLDE, moves(emote_exclamation_mark))
     waitmovement(0)
@@ -399,7 +399,7 @@ script DR_MM_Rubble {
     closemessage
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
     speakername("Nomad")
-    msgbox(format("This pink light...I feel a strange warmth. Could it be...? Let me just get my hand on it...there!"))
+    msgbox(format("This pink light... I feel a strange warmth. Could it be...? Let me just get my hand on it... there!"))
     closemessage
     hideportrait
     speakername(NULL)
@@ -419,7 +419,7 @@ script DR_MM_ExitGate {
     waitmovement(0)
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
     speakername("Nomad")
-    msgbox(format("Wait.... I think I just saw something glinting in the rubble at the far end of this passage. I should go investigate before climbing any higher up Mt. Mirroh."))
+    msgbox(format("Wait... I think I just saw something glinting in the rubble at the far end of this passage. I should go investigate before climbing any higher up Mt. Mirroh."))
     closemessage
     hideportrait
     speakername(NULL)

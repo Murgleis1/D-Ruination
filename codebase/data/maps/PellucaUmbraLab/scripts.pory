@@ -75,12 +75,12 @@ script DR_Lab_Briefing{
     msgbox(format("How I miss those days..."))
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
     msgbox(format("But let us return to the present.\pTo the public, you are Nomad Alban: a Rainhawk, a war hero of the Sevii campaign, and now head of security for the Ministry of Education.\pThe post will let you travel freely throughout the Empire, and few will interrogate you. If anyone questions your authority, they are questioning MY authority as Vizier of Education. Use it well."))
-    msgbox(format("Moving on. You will live among the Academy's students, as your new post requires. The dormitory northwest of here has a room with your cover name on the door, the largest on the first floor. It isn't much, but the door locks and the bed is soft."))
+    msgbox(format("Moving on. You will live among the Academy's students, as your new post requires. The dormitory northwest of here has a room with your cover name on the door, the largest on the ground floor. It isn't much, but the door locks and the bed is soft."))
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
     special(DrSetPrinceNameplate)
     msgbox(format("That's all well and good. But why did it take ten years to bring me home? After Father's assassination, I thought-"))
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
-    msgbox(format("Because there was too much back then I didn't know... only that you were the next target.\pHiding you from your father's assassins required drastic measures. A new identity, a Nomad discarded by the Albans... it was the perfect smokescreen.\pI meant for you to wait out the danger at a military academy overseas, among the children of minor nobles and soldiers. From there, a quiet commission, or better yet a place in the reserves, where I could keep watch over you and recall you formally when the time was right.\pFive years ago, our territorial dispute with Kanto escalated, and you were sent to the front lines. I lost track of you completely until very recently, I am ashamed to admit.\pBut now... I have a much clearer idea of what is happening in Cormoria, and of those I believe brought about Eldred's demise.\pThe time was right to bring you home, though I wish to Arceus it were under better circumstances. But... you are here now, and stronger than I could have ever hoped. Your father would be proud."))
+    msgbox(format("Because there was too much back then I didn't know... only that you were the next target.\pHiding you from your father's assassins required drastic measures. A new identity, a Nomad discarded by the Albans... it was the perfect smokescreen.\pI meant for you to wait out the danger at a military academy overseas, among the children of minor nobles and soldiers. From there, a quiet commission, or better yet a place in the reserves, where I could keep watch over you and recall you formally when the time was right.\pSeven years ago, our territorial dispute with Kanto escalated, and you were sent to the front lines. I lost track of you completely until very recently, I am ashamed to admit.\pBut now... I have a much clearer idea of what is happening in Cormoria, and of those I believe brought about Eldred's demise.\pThe time was right to bring you home, though I wish to Arceus it were under better circumstances. But... you are here now, and stronger than I could have ever hoped. Your father would be proud."))
     msgbox(format("You have two missions. The first is the one the whole Empire will see.\pA Rainhawk who clears every Trial has the right to challenge the Champion. She is someone you know quite well... someone who loves you even more than I do."))
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
     special(DrSetPrinceNameplate)
@@ -159,7 +159,7 @@ script DR_Lab_BallFrigibax{
     lock
     faceplayer
     showmonpicshiny(SPECIES_FRIGIBAX, 10, 3)
-    msgbox(format("Heraldic Frigibax.\pI hatched this one from an egg I found on Mt. Mirroh. Note its coloring. In all my years I have never seen another like it.\pIt favors Dragon and Ice moves, and it hits harder than anything else here, though it is slow to come into its own. Be patient with it.\pIts final form, Baxcalibur, is so rare that only one other has been recorded on this continent in two hundred years.\pOne old text claims it can grow stronger still with the help of a special stone. I have found nothing to confirm it."))
+    msgbox(format("Heraldic Frigibax.\pI hatched this one from an egg I found on Mt. Mirroh. Note its colouring. In all my years I have never seen another like it.\pIt favours Dragon and Ice moves, and it hits harder than anything else here, though it is slow to come into its own. Be patient with it.\pIts final form, Baxcalibur, is so rare that only one other has been recorded on this continent in two hundred years.\pOne old text claims it can grow stronger still with the help of a special stone. I have found nothing to confirm it."))
     hidemonpic
     msgbox(format("Take the Heraldic Frigibax as your partner?"), MSGBOX_YESNO)
     if (var(VAR_RESULT) == 1){
@@ -380,7 +380,7 @@ script DR_Lab_EdenWins{
     waitmovement(0)
     showportrait(PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL)
     speakername("Thief")
-    msgbox(format("Ow! Hey! Get this walking suit of armor off me!"))
+    msgbox(format("Ow! Hey! Get this walking suit of armour off me!"))
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
     msgbox(format("Do not despair, Rainhawk. Many Trainers lose their first battle. The ones that become true champions are those that learn from that loss."))
     msgbox(format("As for you, child... the Templars keep their holes very deep, and very dark. And they are not known for their mercy.\pNeptune, our guest is leaving. Escort her."))
@@ -447,7 +447,7 @@ script DR_Lab_ShardBriefing{
     special(DrSetPrinceNameplate)
     msgbox(format("Then where do I begin? There must be something I can do, novice or not."))
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
-    msgbox(format("West, past Route 11, toward Mirroh. Kimaris Langerin oversees the first Trial there, and there are rumors of a piece on the mountain above it."))
+    msgbox(format("West, past Route 11, toward Mirroh. Kimaris Langerin oversees the first Trial there, and there are rumours of a piece on the mountain above it."))
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE)
     msgbox(format("But first, take a day to settle in. See the valley, and get to know your new partner. Learn its habits before someone else tests them for you."))
     hideportrait

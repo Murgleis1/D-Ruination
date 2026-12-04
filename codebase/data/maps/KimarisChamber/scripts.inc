@@ -205,7 +205,7 @@ DR_KC_Kimaris_Text_1:
 
 DR_KC_Kimaris_Text_2:
 # 24 "data/maps/KimarisChamber/scripts.pory"
-	.string "Aha...the masked Rainhawk that has\n"
+	.string "Aha... the masked Rainhawk that has\n"
 	.string "everyone so fired up. Welcome to my\l"
 	.string "humble abode, Challenger of the Nine\l"
 	.string "Trials. Cadmus let me know you were\l"
@@ -222,10 +222,10 @@ DR_KC_Kimaris_Text_3:
 
 DR_KC_Kimaris_Text_4:
 # 40 "data/maps/KimarisChamber/scripts.pory"
-	.string "Now then.... the spirits in this region\n"
+	.string "Now then... the spirits in this region\n"
 	.string "tell me many things, but they cannot\l"
 	.string "seem to get a true read on you.\l"
-	.string "Intriguing as that may be.... I do not\l"
+	.string "Intriguing as that may be... I do not\l"
 	.string "plan to lose here, not on my pride as a\l"
 	.string "Trial Baron of the Empire and all that\l"
 	.string "entails. Let us see if you can create a\l"
@@ -239,7 +239,7 @@ DR_KC_Kimaris_Text_5:
 DR_KC_Kimaris_Text_6:
 # 47 "data/maps/KimarisChamber/scripts.pory"
 	.string "You are more than I could have hoped\n"
-	.string "for Rainhawk. We have much to discuss\l"
+	.string "for, Rainhawk. We have much to discuss\l"
 	.string "after that. And Crowley, my darling boy,\l"
 	.string "you were magnificent. Papa is so very\l"
 	.string "proud of you!$"
@@ -247,9 +247,9 @@ DR_KC_Kimaris_Text_6:
 DR_KC_Kimaris_Text_7:
 # 49 "data/maps/KimarisChamber/scripts.pory"
 	.string "Here is the Wraith Badge stamp, Master\n"
-	.string "Alban. It will raise your level cap and\l"
-	.string "some other minor benefits. See more\l"
-	.string "details on your card.$"
+	.string "Alban. It raises your level cap and\l"
+	.string "grants a few lesser privileges besides.\l"
+	.string "Your card holds the details.$"
 
 DR_KC_Kimaris_Text_8:
 # 52 "data/maps/KimarisChamber/scripts.pory"
@@ -274,7 +274,7 @@ DR_KC_Kimaris_Text_10:
 	.string "Citadel before you climb. The dead have\l"
 	.string "been more restless than usual, and I\l"
 	.string "believe the trouble lies with that group\l"
-	.string "in the grey cloaks. They are guided by a\l"
+	.string "in the grey robes. They are guided by a\l"
 	.string "terrible power, though the true shape\l"
 	.string "of it escapes my sight. You have my\l"
 	.string "permission to ascend to Mt. Mirroh's\l"

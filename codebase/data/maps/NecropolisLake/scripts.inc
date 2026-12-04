@@ -247,10 +247,9 @@ DR_NL_Lugh_Text_0:
 	.string "Welcome to the Lake of Lament,\n"
 	.string "Rainhawk. I am Lugh, a servitor of the\l"
 	.string "Langerin family and an apprentice to\l"
-	.string "the arts of necromancy. We have just\l"
-	.string "recently obtained the level of\l"
-	.string "necessary skill and knowledge to\l"
-	.string "harness Ghost-types in battle, so I\l"
+	.string "the arts of necromancy. We have only\l"
+	.string "lately gained the skill and knowledge to\l"
+	.string "command Ghost-types in battle, so I\l"
 	.string "hope you will give me a good fight!$"
 
 DR_NL_Lugh_Text_1:
@@ -261,11 +260,11 @@ DR_NL_Lugh_Text_1:
 DR_NL_Lugh_Text_2:
 # 63 "data/maps/NecropolisLake/scripts.pory"
 	.string "Isn't it amazing how Ghosts have\n"
-	.string "natural immunity to the physical power\l"
-	.string "of Normal and Fighting types? And in\l"
-	.string "the case of the Gastly line, they often\l"
-	.string "have Ground immunity on top of that due\l"
-	.string "to their ability to levitate.$"
+	.string "natural immunity to Normal- and\l"
+	.string "Fighting-type moves? And in the case\l"
+	.string "of the Gastly line, they often have\l"
+	.string "Ground immunity on top of that due to\l"
+	.string "their ability to levitate.$"
 
 DR_NL_Felix_Text_0:
 # 77 "data/maps/NecropolisLake/scripts.pory"
@@ -295,13 +294,13 @@ DR_NL_Dale_Text_0:
 # 92 "data/maps/NecropolisLake/scripts.pory"
 	.string "Greetings, foolish challenger. I am Dale\n"
 	.string "Langerin, eldest of the House of\l"
-	.string "Langerin. Eight winters ago, Champion\l"
-	.string "Rhydia named our youngest brother\l"
-	.string "Kimaris head of the house, and Gram and\l"
-	.string "I were tasked to test the mettle of\l"
-	.string "those who believe themselves worthy of\l"
-	.string "the Wraith Badge's Trial. Are you\l"
-	.string "worthy? We will see right now.$"
+	.string "Langerin. Eight winters ago, the\l"
+	.string "Regent-Queen named our youngest\l"
+	.string "brother Kimaris head of the house, and\l"
+	.string "Gram and I were tasked to test the\l"
+	.string "mettle of those who believe themselves\l"
+	.string "worthy of the Wraith Badge's Trial. Are\l"
+	.string "you worthy? We will see right now.$"
 
 DR_NL_Dale_Text_1:
 # 92 "data/maps/NecropolisLake/scripts.pory"
@@ -312,7 +311,7 @@ DR_NL_Dale_Text_1:
 
 DR_NL_Dale_Text_2:
 # 93 "data/maps/NecropolisLake/scripts.pory"
-	.string "I'll throw you a bone...no pun intended.\n"
+	.string "I'll throw you a bone... no pun intended.\n"
 	.string "Kimaris's Shedinja can be harmed only by\l"
 	.string "Fire, Flying, Rock, Ghost or Dark moves.\l"
 	.string "The power of its Wonder Guard makes it\l"
@@ -324,7 +323,7 @@ DR_NL_Gram_Text_0:
 	.string "Langerin. A few men in grey robes came\l"
 	.string "down to this lake twice since the first\l"
 	.string "snow, and Dale and I drove them back.\l"
-	.string "Their impunity and lack of respect for\l"
+	.string "Their impudence and lack of respect for\l"
 	.string "the dead has filled me with rage, and I'm\l"
 	.string "craving a good fight. Let us see if you\l"
 	.string "can deliver.$"
@@ -341,5 +340,5 @@ DR_NL_Gram_Text_2:
 	.string "Out of respect for you, I'll share this\n"
 	.string "much. Kimaris leans on Curse, and that\l"
 	.string "blasted Spiritomb of his can use it with\l"
-	.string "priority due to its unique Prankster\l"
+	.string "priority thanks to its Prankster\l"
 	.string "ability. Be wary of it.$"

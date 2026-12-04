@@ -1122,7 +1122,7 @@ DR_Lab_Briefing_Text_8:
 	.string "Academy's students, as your new post\l"
 	.string "requires. The dormitory northwest of\l"
 	.string "here has a room with your cover name on\l"
-	.string "the door, the largest on the first\l"
+	.string "the door, the largest on the ground\l"
 	.string "floor. It isn't much, but the door locks\l"
 	.string "and the bed is soft.$"
 
@@ -1150,11 +1150,11 @@ DR_Lab_Briefing_Text_10:
 	.string "reserves, where I could keep watch over\l"
 	.string "you and recall you formally when the\l"
 	.string "time was right.\p"
-	.string "Five years ago, our territorial dispute\n"
-	.string "with Kanto escalated, and you were sent\l"
-	.string "to the front lines. I lost track of you\l"
-	.string "completely until very recently, I am\l"
-	.string "ashamed to admit.\p"
+	.string "Seven years ago, our territorial\n"
+	.string "dispute with Kanto escalated, and you\l"
+	.string "were sent to the front lines. I lost\l"
+	.string "track of you completely until very\l"
+	.string "recently, I am ashamed to admit.\p"
 	.string "But now... I have a much clearer idea of\n"
 	.string "what is happening in Cormoria, and of\l"
 	.string "those I believe brought about Eldred's\l"
@@ -1329,10 +1329,10 @@ DR_Lab_BallFrigibax_Text_0:
 # 162 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Heraldic Frigibax.\p"
 	.string "I hatched this one from an egg I found\n"
-	.string "on Mt. Mirroh. Note its coloring. In all\l"
+	.string "on Mt. Mirroh. Note its colouring. In all\l"
 	.string "my years I have never seen another like\l"
 	.string "it.\p"
-	.string "It favors Dragon and Ice moves, and it\n"
+	.string "It favours Dragon and Ice moves, and it\n"
 	.string "hits harder than anything else here,\l"
 	.string "though it is slow to come into its own.\l"
 	.string "Be patient with it.\p"
@@ -1561,7 +1561,7 @@ DR_Lab_EdenWins_Text_5:
 
 DR_Lab_EdenWins_Text_6:
 # 383 "data/maps/PellucaUmbraLab/scripts.pory"
-	.string "Ow! Hey! Get this walking suit of armor\n"
+	.string "Ow! Hey! Get this walking suit of armour\n"
 	.string "off me!$"
 
 DR_Lab_EdenWins_Text_7:
@@ -1696,7 +1696,7 @@ DR_Lab_ShardBriefing_Text_15:
 # 450 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "West, past Route 11, toward Mirroh.\n"
 	.string "Kimaris Langerin oversees the first\l"
-	.string "Trial there, and there are rumors of a\l"
+	.string "Trial there, and there are rumours of a\l"
 	.string "piece on the mountain above it.$"
 
 DR_Lab_ShardBriefing_Text_16:

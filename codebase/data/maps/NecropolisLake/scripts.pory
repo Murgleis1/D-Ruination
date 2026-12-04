@@ -59,15 +59,15 @@ script DR_NL_Arch {
 
 // ---- Lugh, the SW bonfire ----
 script DR_NL_Lugh {
-    trainerbattle_single(TRAINER_DR_NECRO_LUGH, format("Welcome to the Lake of Lament, Rainhawk. I am Lugh, a servitor of the Langerin family and an apprentice to the arts of necromancy. We have just recently obtained the level of necessary skill and knowledge to harness Ghost-types in battle, so I hope you will give me a good fight!"), format("You beat me, so the bonfire is now alight! Lord Dale won't be pleased."), DR_NL_LughLit)
-    msgbox(format("Isn't it amazing how Ghosts have natural immunity to the physical power of Normal and Fighting types? And in the case of the Gastly line, they often have Ground immunity on top of that due to their ability to levitate."), MSGBOX_NPC)
+    trainerbattle_single(TRAINER_DR_NECRO_LUGH, format("Welcome to the Lake of Lament, Rainhawk. I am Lugh, a servitor of the Langerin family and an apprentice to the arts of necromancy. We have only lately gained the skill and knowledge to command Ghost-types in battle, so I hope you will give me a good fight!"), format("You beat me, so the bonfire is now alight! Lord Dale won't be pleased."), DR_NL_LughLit)
+    msgbox(format("Isn't it amazing how Ghosts have natural immunity to Normal- and Fighting-type moves? And in the case of the Gastly line, they often have Ground immunity on top of that due to their ability to levitate."), MSGBOX_NPC)
     end
 }
 
 script DR_NL_LughLit {
     setflag(FLAG_DR_NECRO_FIRE_SW)
     call(DR_NL_FireFlares)
-    msgbox(format("Isn't it amazing how Ghosts have natural immunity to the physical power of Normal and Fighting types? And in the case of the Gastly line, they often have Ground immunity on top of that due to their ability to levitate."), MSGBOX_DEFAULT)
+    msgbox(format("Isn't it amazing how Ghosts have natural immunity to Normal- and Fighting-type moves? And in the case of the Gastly line, they often have Ground immunity on top of that due to their ability to levitate."), MSGBOX_DEFAULT)
     release
     end
 }
@@ -89,30 +89,30 @@ script DR_NL_FelixLit {
 
 // ---- Dale Langerin, the NW bonfire ----
 script DR_NL_Dale {
-    trainerbattle_single(TRAINER_DR_NECRO_DALE, format("Greetings, foolish challenger. I am Dale Langerin, eldest of the House of Langerin. Eight winters ago, Champion Rhydia named our youngest brother Kimaris head of the house, and Gram and I were tasked to test the mettle of those who believe themselves worthy of the Wraith Badge's Trial. Are you worthy? We will see right now."), format("Well fought. The fire is yours. It has not had a reason to burn in many months, so consider yourself in rare company."), DR_NL_DaleLit)
-    msgbox(format("I'll throw you a bone...no pun intended. Kimaris's Shedinja can be harmed only by Fire, Flying, Rock, Ghost or Dark moves. The power of its Wonder Guard makes it immune to all other types."), MSGBOX_NPC)
+    trainerbattle_single(TRAINER_DR_NECRO_DALE, format("Greetings, foolish challenger. I am Dale Langerin, eldest of the House of Langerin. Eight winters ago, the Regent-Queen named our youngest brother Kimaris head of the house, and Gram and I were tasked to test the mettle of those who believe themselves worthy of the Wraith Badge's Trial. Are you worthy? We will see right now."), format("Well fought. The fire is yours. It has not had a reason to burn in many months, so consider yourself in rare company."), DR_NL_DaleLit)
+    msgbox(format("I'll throw you a bone... no pun intended. Kimaris's Shedinja can be harmed only by Fire, Flying, Rock, Ghost or Dark moves. The power of its Wonder Guard makes it immune to all other types."), MSGBOX_NPC)
     end
 }
 
 script DR_NL_DaleLit {
     setflag(FLAG_DR_NECRO_FIRE_NW)
     call(DR_NL_FireFlares)
-    msgbox(format("I'll throw you a bone...no pun intended. Kimaris's Shedinja can be harmed only by Fire, Flying, Rock, Ghost or Dark moves. The power of its Wonder Guard makes it immune to all other types."), MSGBOX_DEFAULT)
+    msgbox(format("I'll throw you a bone... no pun intended. Kimaris's Shedinja can be harmed only by Fire, Flying, Rock, Ghost or Dark moves. The power of its Wonder Guard makes it immune to all other types."), MSGBOX_DEFAULT)
     release
     end
 }
 
 // ---- Gram Langerin, the NE bonfire ----
 script DR_NL_Gram {
-    trainerbattle_single(TRAINER_DR_NECRO_GRAM, format("I am Gram Langerin, second son of House Langerin. A few men in grey robes came down to this lake twice since the first snow, and Dale and I drove them back. Their impunity and lack of respect for the dead has filled me with rage, and I'm craving a good fight. Let us see if you can deliver."), format("Impressive. The bonfire is now alight. When all four burn, only then will the door to our youngest brother's chamber open."), DR_NL_GramLit)
-    msgbox(format("Out of respect for you, I'll share this much. Kimaris leans on Curse, and that blasted Spiritomb of his can use it with priority due to its unique Prankster ability. Be wary of it."), MSGBOX_NPC)
+    trainerbattle_single(TRAINER_DR_NECRO_GRAM, format("I am Gram Langerin, second son of House Langerin. A few men in grey robes came down to this lake twice since the first snow, and Dale and I drove them back. Their impudence and lack of respect for the dead has filled me with rage, and I'm craving a good fight. Let us see if you can deliver."), format("Impressive. The bonfire is now alight. When all four burn, only then will the door to our youngest brother's chamber open."), DR_NL_GramLit)
+    msgbox(format("Out of respect for you, I'll share this much. Kimaris leans on Curse, and that blasted Spiritomb of his can use it with priority thanks to its Prankster ability. Be wary of it."), MSGBOX_NPC)
     end
 }
 
 script DR_NL_GramLit {
     setflag(FLAG_DR_NECRO_FIRE_NE)
     call(DR_NL_FireFlares)
-    msgbox(format("Out of respect for you, I'll share this much. Kimaris leans on Curse, and that blasted Spiritomb of his can use it with priority due to its unique Prankster ability. Be wary of it."), MSGBOX_DEFAULT)
+    msgbox(format("Out of respect for you, I'll share this much. Kimaris leans on Curse, and that blasted Spiritomb of his can use it with priority thanks to its Prankster ability. Be wary of it."), MSGBOX_DEFAULT)
     release
     end
 }

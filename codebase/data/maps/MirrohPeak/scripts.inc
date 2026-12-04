@@ -2077,7 +2077,7 @@ DR_MM_Summit_Text_1:
 	.string "I had my suspicions when your\n"
 	.string "appearance was reported to me, but I'm\l"
 	.string "still surprised. Why is a decorated\l"
-	.string "warrior of your caliber out here all\l"
+	.string "warrior of your calibre out here all\l"
 	.string "alone, interfering in our business?\p"
 	.string "Were you hired by someone? I have many\n"
 	.string "questions, but they'll have to wait.$"
@@ -2092,7 +2092,7 @@ DR_MM_Summit_Text_2:
 	.string "I will stab the shard directly into this\n"
 	.string "young woman's skull upon the altar, and\l"
 	.string "the doors of the past and future will\l"
-	.string "open to us....$"
+	.string "open to us...$"
 
 DR_MM_Summit_Text_3:
 # 551 "data/maps/MirrohPeak/scripts.pory"
@@ -2229,7 +2229,7 @@ DR_MM_Summit_Text_24:
 
 DR_MM_Summit_Text_25:
 # 701 "data/maps/MirrohPeak/scripts.pory"
-	.string "....first these vermin, now you, wicked\n"
+	.string "...First these vermin, now you, wicked\n"
 	.string "pawn of Giratina? Worthless boy. You\l"
 	.string "CANNOT stop me from my objective, I\l"
 	.string "WILL NOT be denied-$"

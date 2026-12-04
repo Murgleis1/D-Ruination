@@ -64,7 +64,7 @@ script DR_Slip_Intro {
     speakername(NULL)
     showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_SMILE)
     speakername("Kimaris")
-    msgbox(format("Hmn. And how, pray tell, would you have knowledge of such things, Rainhawk? Was your previous occupation in life that of a time traveler?"))
+    msgbox(format("Hmn. And how, pray tell, would you have knowledge of such things, Rainhawk? Was your previous occupation in life that of a time traveller?"))
     closemessage
     hideportrait
     speakername(NULL)
@@ -128,7 +128,7 @@ script DR_Slip_Eden {
     lock
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEGATIVE)
     speakername("Nomad")
-    msgbox(format("Eden's breathing is labored... She's barely conscious. I need to do something soon... or she may perish. I can't let that happen."))
+    msgbox(format("Eden's breathing is laboured... She's barely conscious. I need to do something soon... or she may perish. I can't let that happen."))
     closemessage
     hideportrait
     speakername(NULL)

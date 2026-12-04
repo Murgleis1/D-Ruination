@@ -131,7 +131,7 @@ PellucaReflection_Cutscene_Text_3:
 	.string "I am pleased to inform you that, for\n"
 	.string "your actions on that beach and in light\l"
 	.string "of your injuries, you have been granted\l"
-	.string "an honorable discharge from further\l"
+	.string "an honourable discharge from further\l"
 	.string "military service, with lifetime benefits.\p"
 	.string "You have also been raised to the rank\n"
 	.string "of Rainhawk. At twenty, you are the\l"
@@ -158,7 +158,7 @@ PellucaReflection_Cutscene_Text_3:
 PellucaReflection_Cutscene_Text_4:
 # 30 "data/maps/PellucaReflection/scripts.pory"
 	.string "Your immediate orders are as follows.\n"
-	.string "The Pale Veluza waits in the harbor\l"
+	.string "The Pale Veluza waits in the harbour\l"
 	.string "south of your barracks. You are to\l"
 	.string "board her and return home. She sails for\l"
 	.string "Pelluca Valley, where I will meet you at\l"

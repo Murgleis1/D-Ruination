@@ -21,7 +21,7 @@ script DR_KC_Kimaris {
     }
     if (!flag(FLAG_DR_KIMARIS_MET)) {
         speakername("Kimaris")
-        msgbox(format("Aha...the masked Rainhawk that has everyone so fired up. Welcome to my humble abode, Challenger of the Nine Trials. Cadmus let me know you were coming, though you arrived sooner than I anticipated."))
+        msgbox(format("Aha... the masked Rainhawk that has everyone so fired up. Welcome to my humble abode, Challenger of the Nine Trials. Cadmus let me know you were coming, though you arrived sooner than I anticipated."))
         closemessage
         applymovement(LOCALID_KIMARIS, moves(face_right))
         waitmovement(0)
@@ -37,16 +37,16 @@ script DR_KC_Kimaris {
         applymovement(LOCALID_KIMARIS, moves(face_down))
         waitmovement(0)
         speakername("Kimaris")
-        msgbox(format("Now then.... the spirits in this region tell me many things, but they cannot seem to get a true read on you. Intriguing as that may be.... I do not plan to lose here, not on my pride as a Trial Baron of the Empire and all that entails. Let us see if you can create a miracle today!"))
+        msgbox(format("Now then... the spirits in this region tell me many things, but they cannot seem to get a true read on you. Intriguing as that may be... I do not plan to lose here, not on my pride as a Trial Baron of the Empire and all that entails. Let us see if you can create a miracle today!"))
         setflag(FLAG_DR_KIMARIS_MET)
     } else {
         speakername("Kimaris")
         msgbox(format("Let us see if you can create a miracle today!"))
     }
     closemessage
-    trainerbattle_no_intro(TRAINER_DR_KIMARIS, format("You are more than I could have hoped for Rainhawk. We have much to discuss after that. And Crowley, my darling boy, you were magnificent. Papa is so very proud of you!"))
+    trainerbattle_no_intro(TRAINER_DR_KIMARIS, format("You are more than I could have hoped for, Rainhawk. We have much to discuss after that. And Crowley, my darling boy, you were magnificent. Papa is so very proud of you!"))
     speakername("Kimaris")
-    msgbox(format("Here is the Wraith Badge stamp, Master Alban. It will raise your level cap and some other minor benefits. See more details on your card."))
+    msgbox(format("Here is the Wraith Badge stamp, Master Alban. It raises your level cap and grants a few lesser privileges besides. Your card holds the details."))
     closemessage
     playfanfare(MUS_OBTAIN_BADGE)
     message(format("Kimaris stamps your card. You have passed the Trial!"))
@@ -61,7 +61,7 @@ script DR_KC_Kimaris {
     closemessage
     giveitem(ITEM_TM18)
     speakername("Kimaris")
-    msgbox(format("The guard at the fork on Route 13 will let you up the trail to Mt. Mirroh now. Call on Archbishop Ambrose at Templar Citadel before you climb. The dead have been more restless than usual, and I believe the trouble lies with that group in the grey cloaks. They are guided by a terrible power, though the true shape of it escapes my sight. You have my permission to ascend to Mt. Mirroh's peak and investigate. Report what you learn to me upon your return and we'll speak with Cadmus and Ambrose afterwards."))
+    msgbox(format("The guard at the fork on Route 13 will let you up the trail to Mt. Mirroh now. Call on Archbishop Ambrose at Templar Citadel before you climb. The dead have been more restless than usual, and I believe the trouble lies with that group in the grey robes. They are guided by a terrible power, though the true shape of it escapes my sight. You have my permission to ascend to Mt. Mirroh's peak and investigate. Report what you learn to me upon your return and we'll speak with Cadmus and Ambrose afterwards."))
     release
     end
 }

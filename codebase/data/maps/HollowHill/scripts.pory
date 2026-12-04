@@ -41,7 +41,7 @@ script DR_HH_Alphonse {
 
 script DR_HH_Helga {
     trainerbattle_single(TRAINER_DR_HH_WITCH_HELGA, format("Don't look at me like that! I only wanted to ask the dead man where he'd hidden his coin, and now he won't lie back down."), format("Fine, fine! Just don't tell the Templars it was me."))
-    msgbox(format("I raised that man's spirit with a rite out of my grandmother's book. Now he floats about it day and night, and I daren't go near enough to lay him back to rest."), MSGBOX_AUTOCLOSE)
+    msgbox(format("I raised that man's spirit with a rite out of my grandmother's book. Now he floats about his grave day and night, and I daren't go near enough to lay him back to rest."), MSGBOX_AUTOCLOSE)
     end
 }
 
