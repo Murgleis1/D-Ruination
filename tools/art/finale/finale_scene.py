@@ -202,6 +202,12 @@ HARBOUR_PORY = '''// DR_FINALE begin (tools/art/finale/finale_scene.py)
 // with Chapter 2, when there is somewhere to fly).
 script DR_Finale_HarbourFlags {
     setflag(FLAG_TEMP_11)
+    // the Templar and her Braviary stand by the Tavern only from the end of Chapter 1 on (flags start clear)
+    if (flag(FLAG_DR_CHAPEL_FINALE_DONE)) {
+        clearflag(FLAG_DR_HIDE_HARBOUR_BRAVIARY)
+    } else {
+        setflag(FLAG_DR_HIDE_HARBOUR_BRAVIARY)
+    }
     if (flag(FLAG_DR_FAREWELL_PENDING)) {
         clearflag(FLAG_TEMP_11)
         setvar(VAR_TEMP_9, 1)

@@ -455,14 +455,24 @@ PellucaHarbour_EventScript_BurglarBeaten::
 DR_Finale_HarbourFlags::
 # 264 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_TEMP_11
-# 265 "data/maps/PellucaHarbour/scripts.pory"
-	goto_if_set FLAG_DR_FAREWELL_PENDING, DR_Finale_HarbourFlags_1
+# 266 "data/maps/PellucaHarbour/scripts.pory"
+	goto_if_set FLAG_DR_CHAPEL_FINALE_DONE, DR_Finale_HarbourFlags_2
+# 269 "data/maps/PellucaHarbour/scripts.pory"
+	setflag FLAG_DR_HIDE_HARBOUR_BRAVIARY
+DR_Finale_HarbourFlags_1:
+# 271 "data/maps/PellucaHarbour/scripts.pory"
+	goto_if_set FLAG_DR_FAREWELL_PENDING, DR_Finale_HarbourFlags_5
 	return
 
-DR_Finale_HarbourFlags_1:
-# 266 "data/maps/PellucaHarbour/scripts.pory"
-	clearflag FLAG_TEMP_11
+DR_Finale_HarbourFlags_2:
 # 267 "data/maps/PellucaHarbour/scripts.pory"
+	clearflag FLAG_DR_HIDE_HARBOUR_BRAVIARY
+	goto DR_Finale_HarbourFlags_1
+
+DR_Finale_HarbourFlags_5:
+# 272 "data/maps/PellucaHarbour/scripts.pory"
+	clearflag FLAG_TEMP_11
+# 273 "data/maps/PellucaHarbour/scripts.pory"
 	setvar VAR_TEMP_9, 1
 	return
 
@@ -472,64 +482,52 @@ DR_Finale_HarbourPerson::
 
 
 DR_Finale_BraviaryTemplar::
-# 276 "data/maps/PellucaHarbour/scripts.pory"
+# 282 "data/maps/PellucaHarbour/scripts.pory"
 	lock
-# 277 "data/maps/PellucaHarbour/scripts.pory"
+# 283 "data/maps/PellucaHarbour/scripts.pory"
 	faceplayer
-# 278 "data/maps/PellucaHarbour/scripts.pory"
+# 284 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox DR_Finale_BraviaryTemplar_Text_0
-# 279 "data/maps/PellucaHarbour/scripts.pory"
+# 285 "data/maps/PellucaHarbour/scripts.pory"
 	release
 	return
 
 
 DR_Finale_Braviary::
-# 283 "data/maps/PellucaHarbour/scripts.pory"
+# 289 "data/maps/PellucaHarbour/scripts.pory"
 	lock
-# 284 "data/maps/PellucaHarbour/scripts.pory"
+# 290 "data/maps/PellucaHarbour/scripts.pory"
 	faceplayer
-# 285 "data/maps/PellucaHarbour/scripts.pory"
+# 291 "data/maps/PellucaHarbour/scripts.pory"
 	playmoncry SPECIES_BRAVIARY, CRY_MODE_NORMAL
-# 286 "data/maps/PellucaHarbour/scripts.pory"
+# 292 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox DR_Finale_Braviary_Text_0
-# 287 "data/maps/PellucaHarbour/scripts.pory"
+# 293 "data/maps/PellucaHarbour/scripts.pory"
 	waitmoncry
-# 288 "data/maps/PellucaHarbour/scripts.pory"
+# 294 "data/maps/PellucaHarbour/scripts.pory"
 	release
 	return
 
 
 DR_Finale_Farewell::
-# 292 "data/maps/PellucaHarbour/scripts.pory"
-	lockall
-# 293 "data/maps/PellucaHarbour/scripts.pory"
-	setvar VAR_TEMP_9, 2
-# 294 "data/maps/PellucaHarbour/scripts.pory"
-	clearflag FLAG_DR_FAREWELL_PENDING
-# 295 "data/maps/PellucaHarbour/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, PellucaHarbour_EventScript_Fisherman_Movement_0
-# 296 "data/maps/PellucaHarbour/scripts.pory"
-	waitmovement OBJ_EVENT_ID_PLAYER
-# 297 "data/maps/PellucaHarbour/scripts.pory"
-	delay 30
 # 298 "data/maps/PellucaHarbour/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+	lockall
 # 299 "data/maps/PellucaHarbour/scripts.pory"
-	speakername DR_Finale_Farewell_Text_0
+	setvar VAR_TEMP_9, 2
 # 300 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_1
+	clearflag FLAG_DR_FAREWELL_PENDING
 # 301 "data/maps/PellucaHarbour/scripts.pory"
-	closemessage
+	applymovement OBJ_EVENT_ID_PLAYER, PellucaHarbour_EventScript_Fisherman_Movement_0
 # 302 "data/maps/PellucaHarbour/scripts.pory"
-	hideportrait
+	waitmovement OBJ_EVENT_ID_PLAYER
 # 303 "data/maps/PellucaHarbour/scripts.pory"
-	speakername NULL
+	delay 30
 # 304 "data/maps/PellucaHarbour/scripts.pory"
 	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
 # 305 "data/maps/PellucaHarbour/scripts.pory"
 	speakername DR_Finale_Farewell_Text_0
 # 306 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_2
+	msgbox DR_Finale_Farewell_Text_1
 # 307 "data/maps/PellucaHarbour/scripts.pory"
 	closemessage
 # 308 "data/maps/PellucaHarbour/scripts.pory"
@@ -537,11 +535,11 @@ DR_Finale_Farewell::
 # 309 "data/maps/PellucaHarbour/scripts.pory"
 	speakername NULL
 # 310 "data/maps/PellucaHarbour/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
 # 311 "data/maps/PellucaHarbour/scripts.pory"
-	speakername PellucaHarbour_Arrival_Text_6
+	speakername DR_Finale_Farewell_Text_0
 # 312 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_3
+	msgbox DR_Finale_Farewell_Text_2
 # 313 "data/maps/PellucaHarbour/scripts.pory"
 	closemessage
 # 314 "data/maps/PellucaHarbour/scripts.pory"
@@ -549,11 +547,11 @@ DR_Finale_Farewell::
 # 315 "data/maps/PellucaHarbour/scripts.pory"
 	speakername NULL
 # 316 "data/maps/PellucaHarbour/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
 # 317 "data/maps/PellucaHarbour/scripts.pory"
-	speakername DR_Finale_Farewell_Text_0
+	speakername PellucaHarbour_Arrival_Text_6
 # 318 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_4
+	msgbox DR_Finale_Farewell_Text_3
 # 319 "data/maps/PellucaHarbour/scripts.pory"
 	closemessage
 # 320 "data/maps/PellucaHarbour/scripts.pory"
@@ -561,11 +559,11 @@ DR_Finale_Farewell::
 # 321 "data/maps/PellucaHarbour/scripts.pory"
 	speakername NULL
 # 322 "data/maps/PellucaHarbour/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
 # 323 "data/maps/PellucaHarbour/scripts.pory"
-	speakername PellucaHarbour_Arrival_Text_6
+	speakername DR_Finale_Farewell_Text_0
 # 324 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_5
+	msgbox DR_Finale_Farewell_Text_4
 # 325 "data/maps/PellucaHarbour/scripts.pory"
 	closemessage
 # 326 "data/maps/PellucaHarbour/scripts.pory"
@@ -573,11 +571,11 @@ DR_Finale_Farewell::
 # 327 "data/maps/PellucaHarbour/scripts.pory"
 	speakername NULL
 # 328 "data/maps/PellucaHarbour/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
 # 329 "data/maps/PellucaHarbour/scripts.pory"
-	speakername DR_Finale_Farewell_Text_0
+	speakername PellucaHarbour_Arrival_Text_6
 # 330 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_6
+	msgbox DR_Finale_Farewell_Text_5
 # 331 "data/maps/PellucaHarbour/scripts.pory"
 	closemessage
 # 332 "data/maps/PellucaHarbour/scripts.pory"
@@ -589,7 +587,7 @@ DR_Finale_Farewell::
 # 335 "data/maps/PellucaHarbour/scripts.pory"
 	speakername DR_Finale_Farewell_Text_0
 # 336 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_7
+	msgbox DR_Finale_Farewell_Text_6
 # 337 "data/maps/PellucaHarbour/scripts.pory"
 	closemessage
 # 338 "data/maps/PellucaHarbour/scripts.pory"
@@ -597,11 +595,11 @@ DR_Finale_Farewell::
 # 339 "data/maps/PellucaHarbour/scripts.pory"
 	speakername NULL
 # 340 "data/maps/PellucaHarbour/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
 # 341 "data/maps/PellucaHarbour/scripts.pory"
-	speakername PellucaHarbour_Arrival_Text_6
+	speakername DR_Finale_Farewell_Text_0
 # 342 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_8
+	msgbox DR_Finale_Farewell_Text_7
 # 343 "data/maps/PellucaHarbour/scripts.pory"
 	closemessage
 # 344 "data/maps/PellucaHarbour/scripts.pory"
@@ -609,11 +607,11 @@ DR_Finale_Farewell::
 # 345 "data/maps/PellucaHarbour/scripts.pory"
 	speakername NULL
 # 346 "data/maps/PellucaHarbour/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
 # 347 "data/maps/PellucaHarbour/scripts.pory"
-	speakername DR_Finale_Farewell_Text_0
+	speakername PellucaHarbour_Arrival_Text_6
 # 348 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_9
+	msgbox DR_Finale_Farewell_Text_8
 # 349 "data/maps/PellucaHarbour/scripts.pory"
 	closemessage
 # 350 "data/maps/PellucaHarbour/scripts.pory"
@@ -621,52 +619,64 @@ DR_Finale_Farewell::
 # 351 "data/maps/PellucaHarbour/scripts.pory"
 	speakername NULL
 # 352 "data/maps/PellucaHarbour/scripts.pory"
-	playmoncry SPECIES_BRAVIARY, CRY_MODE_NORMAL
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
 # 353 "data/maps/PellucaHarbour/scripts.pory"
-	applymovement 23, DR_Finale_Farewell_Movement_0
+	speakername DR_Finale_Farewell_Text_0
 # 354 "data/maps/PellucaHarbour/scripts.pory"
-	waitmovement 23
+	msgbox DR_Finale_Farewell_Text_9
 # 355 "data/maps/PellucaHarbour/scripts.pory"
-	waitmoncry
+	closemessage
 # 356 "data/maps/PellucaHarbour/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, DR_Finale_Farewell_Movement_1
+	hideportrait
 # 357 "data/maps/PellucaHarbour/scripts.pory"
-	waitmovement OBJ_EVENT_ID_PLAYER
+	speakername NULL
 # 358 "data/maps/PellucaHarbour/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, DR_Finale_Farewell_Movement_2
+	playmoncry SPECIES_BRAVIARY, CRY_MODE_NORMAL
 # 359 "data/maps/PellucaHarbour/scripts.pory"
-	waitmovement OBJ_EVENT_ID_PLAYER
+	applymovement 23, DR_Finale_Farewell_Movement_0
 # 360 "data/maps/PellucaHarbour/scripts.pory"
-	setvar VAR_0x8004, 23
+	waitmovement 23
 # 361 "data/maps/PellucaHarbour/scripts.pory"
-	special DrBraviaryFlyOff
+	waitmoncry
 # 362 "data/maps/PellucaHarbour/scripts.pory"
-	waitstate
+	applymovement OBJ_EVENT_ID_PLAYER, DR_Finale_Farewell_Movement_1
 # 363 "data/maps/PellucaHarbour/scripts.pory"
-	delay 40
+	waitmovement OBJ_EVENT_ID_PLAYER
 # 364 "data/maps/PellucaHarbour/scripts.pory"
-	applymovement 21, DR_Finale_Farewell_Movement_1
+	applymovement OBJ_EVENT_ID_PLAYER, DR_Finale_Farewell_Movement_2
 # 365 "data/maps/PellucaHarbour/scripts.pory"
-	waitmovement 21
+	waitmovement OBJ_EVENT_ID_PLAYER
 # 366 "data/maps/PellucaHarbour/scripts.pory"
-	delay 30
+	setvar VAR_0x8004, 23
 # 367 "data/maps/PellucaHarbour/scripts.pory"
-	applymovement 21, PellucaHarbour_Arrival_Movement_0
+	special DrBraviaryFlyOff
 # 368 "data/maps/PellucaHarbour/scripts.pory"
-	waitmovement 21
+	waitstate
 # 369 "data/maps/PellucaHarbour/scripts.pory"
-	delay 90
+	delay 40
 # 370 "data/maps/PellucaHarbour/scripts.pory"
-	setflag FLAG_DR_CHAPTER1_DONE
+	applymovement 21, DR_Finale_Farewell_Movement_1
 # 371 "data/maps/PellucaHarbour/scripts.pory"
-	fadescreenspeed FADE_TO_WHITE, 6
+	waitmovement 21
 # 372 "data/maps/PellucaHarbour/scripts.pory"
 	delay 30
 # 373 "data/maps/PellucaHarbour/scripts.pory"
-	special DrChapter1End
+	applymovement 21, PellucaHarbour_Arrival_Movement_0
 # 374 "data/maps/PellucaHarbour/scripts.pory"
-	waitstate
+	waitmovement 21
 # 375 "data/maps/PellucaHarbour/scripts.pory"
+	delay 90
+# 376 "data/maps/PellucaHarbour/scripts.pory"
+	setflag FLAG_DR_CHAPTER1_DONE
+# 377 "data/maps/PellucaHarbour/scripts.pory"
+	fadescreenspeed FADE_TO_WHITE, 6
+# 378 "data/maps/PellucaHarbour/scripts.pory"
+	delay 30
+# 379 "data/maps/PellucaHarbour/scripts.pory"
+	special DrChapter1End
+# 380 "data/maps/PellucaHarbour/scripts.pory"
+	waitstate
+# 381 "data/maps/PellucaHarbour/scripts.pory"
 	releaseall
 	return
 
@@ -807,23 +817,23 @@ PellucaHarbour_EventScript_BurglarBeaten_Movement_0:
 	walk_fast_right
 	step_end
 
-# 353 "data/maps/PellucaHarbour/scripts.pory"
+# 359 "data/maps/PellucaHarbour/scripts.pory"
 DR_Finale_Farewell_Movement_0:
-# 353 "data/maps/PellucaHarbour/scripts.pory"
+# 359 "data/maps/PellucaHarbour/scripts.pory"
 	walk_left
-# 353 "data/maps/PellucaHarbour/scripts.pory"
+# 359 "data/maps/PellucaHarbour/scripts.pory"
 	walk_left
 	step_end
 
-# 356 "data/maps/PellucaHarbour/scripts.pory"
+# 362 "data/maps/PellucaHarbour/scripts.pory"
 DR_Finale_Farewell_Movement_1:
-# 356 "data/maps/PellucaHarbour/scripts.pory"
+# 362 "data/maps/PellucaHarbour/scripts.pory"
 	face_right
 	step_end
 
-# 358 "data/maps/PellucaHarbour/scripts.pory"
+# 364 "data/maps/PellucaHarbour/scripts.pory"
 DR_Finale_Farewell_Movement_2:
-# 358 "data/maps/PellucaHarbour/scripts.pory"
+# 364 "data/maps/PellucaHarbour/scripts.pory"
 	jump_right
 	step_end
 
@@ -1010,29 +1020,29 @@ PellucaHarbour_EventScript_BurglarBeaten_Text_1:
 	.string "purse and house key.$"
 
 DR_Finale_BraviaryTemplar_Text_0:
-# 278 "data/maps/PellucaHarbour/scripts.pory"
+# 284 "data/maps/PellucaHarbour/scripts.pory"
 	.string "For a small offering of fifty corms to\n"
 	.string "the Order, my Braviary will carry the\l"
 	.string "bearer of a Braviary Pass to any town\l"
 	.string "they have visited.$"
 
 DR_Finale_Braviary_Text_0:
-# 286 "data/maps/PellucaHarbour/scripts.pory"
+# 292 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Braviary: Kreeah!$"
 
 DR_Finale_Farewell_Text_0:
-# 299 "data/maps/PellucaHarbour/scripts.pory"
+# 305 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Cadmus$"
 
 DR_Finale_Farewell_Text_1:
-# 300 "data/maps/PellucaHarbour/scripts.pory"
+# 306 "data/maps/PellucaHarbour/scripts.pory"
 	.string "This Braviary will carry you to your\n"
 	.string "next destination, Agustrei Heights. It\l"
 	.string "is a fine place to build ties, and to\l"
 	.string "prepare for your second Trial.$"
 
 DR_Finale_Farewell_Text_2:
-# 306 "data/maps/PellucaHarbour/scripts.pory"
+# 312 "data/maps/PellucaHarbour/scripts.pory"
 	.string "There is something else. I did not wish\n"
 	.string "Ambrose or Kimaris to hear it, so I tell\l"
 	.string "you now. I have heard rumblings that a\l"
@@ -1041,38 +1051,38 @@ DR_Finale_Farewell_Text_2:
 	.string "truth of it for me... quietly.$"
 
 DR_Finale_Farewell_Text_3:
-# 312 "data/maps/PellucaHarbour/scripts.pory"
+# 318 "data/maps/PellucaHarbour/scripts.pory"
 	.string "It will be done.$"
 
 DR_Finale_Farewell_Text_4:
-# 318 "data/maps/PellucaHarbour/scripts.pory"
+# 324 "data/maps/PellucaHarbour/scripts.pory"
 	.string "And do not trouble yourself over Eden.\n"
 	.string "I will speak with her myself.$"
 
 DR_Finale_Farewell_Text_5:
-# 324 "data/maps/PellucaHarbour/scripts.pory"
+# 330 "data/maps/PellucaHarbour/scripts.pory"
 	.string "I hope she agrees to help.$"
 
 DR_Finale_Farewell_Text_6:
-# 330 "data/maps/PellucaHarbour/scripts.pory"
+# 336 "data/maps/PellucaHarbour/scripts.pory"
 	.string "{PLAYER}... I am so very proud of all\n"
 	.string "you have done. You will grow far\l"
 	.string "stronger than you are now. This is only\l"
 	.string "the beginning.$"
 
 DR_Finale_Farewell_Text_7:
-# 336 "data/maps/PellucaHarbour/scripts.pory"
+# 342 "data/maps/PellucaHarbour/scripts.pory"
 	.string "One day you will wear your true name\n"
 	.string "proudly, without a mask, for all to see\l"
 	.string "and all to know. And no one will be\l"
 	.string "happier to see that day come than I.$"
 
 DR_Finale_Farewell_Text_8:
-# 342 "data/maps/PellucaHarbour/scripts.pory"
+# 348 "data/maps/PellucaHarbour/scripts.pory"
 	.string "...Me too. I...$"
 
 DR_Finale_Farewell_Text_9:
-# 348 "data/maps/PellucaHarbour/scripts.pory"
+# 354 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Say no more. The day is far too early for\n"
 	.string "tears. Farewell, my boy, and Arceus keep\l"
 	.string "you until we meet again. Take flight!$"
