@@ -17,6 +17,7 @@
 #include "malloc.h"
 #include "util.h"
 #include "item_icon.h"
+#include "portrait.h"
 #include "constants/field_specials.h"
 #include "constants/items.h"
 #include "constants/script_menu.h"
@@ -1167,6 +1168,11 @@ int ConvertPixelWidthToTileWidth(int width)
 int ScriptMenu_AdjustLeftCoordFromWidth(int left, int width)
 {
     int adjustedLeft = left;
+
+    // Dreamstone (user 2026-12-05): while a portrait stands over the parchment box (columns 19-28), a choice menu
+    // opens to its left: the window's right frame (column left + width + 1) at column 17 at most, a column clear.
+    if (IsMsgPortraitActive() && IsParchmentDialog() && left + width + 1 > 17)
+        return (16 - width < 0) ? 0 : 16 - width;
 
     if (left + width > MAX_MULTICHOICE_WIDTH)
     {

@@ -35,6 +35,10 @@
 //   The field text box window starts at baseBlock 0x194 (tile 404) and Yes/No
 //   at 0x125 (tile 293), so tiles below 293 are free. An 80x80 portrait is
 //   10x10 = 100 tiles, placed at 0x080 (tile 128) and ending at 228 -- clear.
+//   Moved (2026-12-05) to 0x260 (tiles 608-707): script menus (CreateWindowFromRect, field_specials, apprentice)
+//   allocate from tile 100, so a 3-item choice menu (11x6 = 66 tiles, 100-165) wrote its text into the bust's top
+//   rows. BG0's character block runs from 0x8000 up to the tilemaps at 0xE000 (tile 768); above the parchment
+//   frame (0x240-0x25D) nothing in the field uses it.
 //   BG palettes 0-12 belong to the map tilesets and 15 to the text box, so the
 //   portrait takes slot 13 and leaves 14 spare.
 //
@@ -53,7 +57,7 @@
 
 #define PORTRAIT_BG           0
 #define PORTRAIT_PALETTE      13
-#define PORTRAIT_BASE_BLOCK   0x080
+#define PORTRAIT_BASE_BLOCK   0x260
 
 // Tilemap position in 8px units: bottom right, bottom row 13 sits on the frame.
 #define PORTRAIT_TILEMAP_LEFT 19

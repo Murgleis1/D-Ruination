@@ -238,6 +238,7 @@ void AddTextPrinterWithCustomSpeedForMessage(bool8 allowSkippingDelayWithButtonP
 // blackletter on a tab above it; the page's top steps up 3 px under a portrait. Other screens keep their own boxes
 // (their BG0 layouts differ), so the frame is drawn only on the overworld, from tiles loaded there.
 static EWRAM_DATA bool8 sParchmentFrameLoaded = FALSE;
+static EWRAM_DATA u8 sParchmentTabRightX = 0;      // the name tab's right edge on screen (px); 0 = no tab
 
 bool32 IsParchmentDialog(void)
 {
@@ -265,6 +266,7 @@ static void DrawParchmentFrame(u8 bg)
 
     // a tab left by the last speaker (rows 12-13 left of the portrait's columns, 19-28)
     FillBgTilemapBufferRect(bg, 0, 0, 12, 19, 2, DLG_WINDOW_PALETTE_NUM);
+    sParchmentTabRightX = 0;
     for (r = 0; r < 6; r++)
         for (c = 0; c < 30; c++)
             if ((v = map[r][c]) != 0xFFFF)
@@ -288,6 +290,7 @@ void DrawParchmentNameTab(const u8 *name)
     if (nameW > (s32)ww - 10)
         nameW = ww - 10;
     xr = nameW + 9;                                                // the tab's right rim (window x)
+    sParchmentTabRightX = 16 + xr;
     FillWindowPixelBuffer(1, PIXEL_FILL(0));
     FillWindowPixelRect(1, TAB_RIM,  0,      5, xr,           1);  // top rim (its corner at xr left open)
     FillWindowPixelRect(1, TAB_RIM,  xr,     6, 1,            15); // right rim
@@ -669,14 +672,31 @@ void DisplayItemMessageOnField(u8 taskId, const u8 *string, TaskFunc callback)
     CopyWindowToVram(0, COPYWIN_FULL);
 }
 
+// Dreamstone (user 2026-12-05): while a portrait stands over the parchment box, the YES/NO box opens to its left
+// (window columns 12-16, its frame 11-17) on the same rows, just above the page; two rows higher if a long name's tab
+// reaches under it.
+static void YesNoTemplate(struct WindowTemplate *t)
+{
+    *t = sYesNo_WindowTemplates;
+    if (!(IsMsgPortraitActive() && IsParchmentDialog()))
+        return;
+    t->tilemapLeft = 12;
+    if (sParchmentTabRightX >= 11 * 8)
+        t->tilemapTop -= 2;
+}
+
 void DisplayYesNoMenuDefaultYes(void)
 {
-    CreateYesNoMenu(&sYesNo_WindowTemplates, STD_WINDOW_BASE_TILE_NUM, STD_WINDOW_PALETTE_NUM, 0);
+    struct WindowTemplate t;
+    YesNoTemplate(&t);
+    CreateYesNoMenu(&t, STD_WINDOW_BASE_TILE_NUM, STD_WINDOW_PALETTE_NUM, 0);
 }
 
 void DisplayYesNoMenuWithDefault(u8 initialCursorPos)
 {
-    CreateYesNoMenu(&sYesNo_WindowTemplates, STD_WINDOW_BASE_TILE_NUM, STD_WINDOW_PALETTE_NUM, initialCursorPos);
+    struct WindowTemplate t;
+    YesNoTemplate(&t);
+    CreateYesNoMenu(&t, STD_WINDOW_BASE_TILE_NUM, STD_WINDOW_PALETTE_NUM, initialCursorPos);
 }
 
 u32 GetPlayerTextSpeed(void)
