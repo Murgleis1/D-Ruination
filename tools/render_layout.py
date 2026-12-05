@@ -31,9 +31,16 @@ def load_ts(d):
     mt = np.frombuffer(open(os.path.join(d, 'metatiles.bin'), 'rb').read(), '<u2')
     return tiles, pals, mt.reshape(-1, 12)
 
+# Layouts deleted from the game whose tilesets the art generators still sample (fb33e987a, 2026-11-24, deleted 15
+# unused Dreamstone Mysteries maps; the Necropolis and Mirroh generators take Dreamstone Mysteries' gravestone and snow
+# metatiles from the graveyard's tileset pair, which stays)
+REMOVED = {'LAYOUT_MIRROH_BASE_CAMP_GRAVEYARD': {'id': 'LAYOUT_MIRROH_BASE_CAMP_GRAVEYARD', 'width': 20, 'height': 38,
+           'primary_tileset': 'gTileset_Snow', 'secondary_tileset': 'gTileset_SnowCableCar'}}
+
 class TS:
     def __init__(self, layout):
-        L = [l for l in json.load(open(os.path.join(C, 'data/layouts/layouts.json')))['layouts'] if l.get('id') == layout][0]
+        L = ([l for l in json.load(open(os.path.join(C, 'data/layouts/layouts.json')))['layouts'] if l.get('id') == layout]
+             or [REMOVED[layout]])[0]
         self.L = L
         self.pt, self.pp, self.pm = load_ts(ts_dir(L['primary_tileset']))
         self.st, self.sp, self.sm = load_ts(ts_dir(L['secondary_tileset']))

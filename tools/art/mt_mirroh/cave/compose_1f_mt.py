@@ -145,7 +145,9 @@ def compose(seed=7):
             Y = Y0 + yy; lay, la = (mid, mid_a) if Y >= foot else (top, top_a); row = a[yy]
             if not (0 <= Y < H * S): continue
             lay[Y, X0:X0 + rgb.shape[1]][row] = rgb[yy][row]; la[Y, X0:X0 + rgb.shape[1]] |= row
+    BOULDERS = []                                      # (top-left cells: re-stamped last, see below)
     def boulder(bx, by):
+        BOULDERS.append((2 * bx, 2 * by))
         for j in (0, 1):
             for i in (0, 1):
                 x, y = 2 * bx + i, 2 * by + j; img[blk(x, y)] = floor
@@ -278,6 +280,7 @@ def compose(seed=7):
         return good
     drnd = random.Random(seed + 11)
     def place_boulder(x, y):
+        BOULDERS.append((x, y))
         for j in (0, 1):
             for i in (0, 1):
                 t = V.meta(BOULDER[j][i]); a = ~(t == floor).all(2); mid[blk(x + i, y + j)][a] = t[a]; mid_a[blk(x + i, y + j)] |= a
@@ -473,6 +476,15 @@ def compose(seed=7):
         ty = int(32 - 26 * np.sqrt(max(0, 1 - ((ix - 23.5) / 17.0) ** 2))) + 1
         for k in range(ln): region[ty + k, ix:ix + (1 if k > ln // 2 else 2)] = (214, 238, 255) if k < ln - 1 else (250, 254, 255)
     glow = arch & (yy > 22); region[glow] = (region[glow] * 0.5 + np.array([70, 100, 150]) * 0.5).astype(np.uint8)
+    # (audit 2026-12-04: a great crystal's sprite overhangs its block by half a cell and reaches up into the block above,
+    # and the shards at the feet of a maze wall fill between neighbouring blocks, so a boulder beside or above a crystal
+    # had glass painted across it.) The boulders occlude: each is stamped again over everything, and the crystals' tips
+    # on the top layer are cleared where they would cross it.
+    for (x, y) in BOULDERS:
+        for j in (0, 1):
+            for i in (0, 1):
+                t = V.meta(BOULDER[j][i]); a = ~(t == floor).all(2); b = blk(x + i, y + j)
+                mid[b][a] = t[a]; mid_a[b] |= a; top_a[b] &= ~a
     flat = img.copy(); flat[mid_a] = mid[mid_a]; flat[top_a] = top[top_a]
     LEVEL = dict(C1.LEVEL, **{'|': 0, 'r': 0, '=': 3})
     solid = np.zeros((H, W), bool); beh = np.zeros((H, W), int); elev = np.zeros((H, W), int)

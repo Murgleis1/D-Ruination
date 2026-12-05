@@ -213,6 +213,12 @@ def compose():
     # the grand entrance stands out from it (its back against the wall, as in Crown), the dark within the way down
     v3.L = np.zeros((H, W), int); v3.L[0:9, 2:42] = 1; v3.FACES = {1: 2}
     v3.walls(M)
+    # (audit 2026-12-04: the level map's raised slope gave it side parapets at x 2 and 41 running up behind the wall,
+    # under the trees closing the slope: stubs of wall showed above the corner towers and at the top edge. The slope is
+    # snow under the trees: only the wall across, and its corner towers, are wall.)
+    for y in range(0, 8):
+        for x in (2, 41):
+            if M.gtag[y, x] == 'wall': M.ground(x, y, ef(0xed), 'snow')
     palisade(M, 15, 8)
     # the slope above the wall: closed by trees
     for x in range(2, 42, 2): trees(M, x, 1, 3)

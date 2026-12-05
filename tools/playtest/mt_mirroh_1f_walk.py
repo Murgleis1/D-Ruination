@@ -30,7 +30,10 @@ def step(g, d): _step(g, d); flee(g)
 walklib.step = step
 from PIL import Image, ImageDraw
 g = GBA('/home/claude/repo/codebase/pokeemerald.gba')
-g.restore(gzip.decompress(open('/home/claude/scratch/r13/route13_entry.state', 'rb').read())); g.run(10)
+# (2026-12-04: warped in at the way in from a save past Pelluca's west gate: the chained Route 13 state rotted as
+# story scenes were added on the way, and Route 13's exit has the Templar gate scene since)
+sys.path.insert(0, '/home/claude/repo/tools/playtest'); from dr_warp import warp
+g.restore(gzip.decompress(open('/home/claude/scratch/r11/r11_entry.state', 'rb').read())); g.run(10)
 shots = []; ok_all = True
 def shot(n): g.run(20); shots.append((n, g.frame().copy()))
 def press(d, n=1, wait=40):
@@ -64,8 +67,13 @@ class Grid(_Grid):
         _Grid.__init__(self, m)
         if m == 'MirrohInterior_1F': self.objs -= {(6, 8), (6, 9)}
 walklib.Grid = Grid
-go(g, 'Route13', (8, 1), log=lambda *a: None); press('UP', wait=200)
-r = go(g, X, (13, 11), log=lambda *a: None); press('UP', wait=200); g.run(120); p = where(g); shot('the way in'); m1 = p[1]
+import dr_consts                                          # (the people stage's four 1F trainers, met and fought in
+for _t in ('ACOLYTE_GUNILDA', 'SCHOLAR_WYSTAN', 'ADVENTURER_DUNCAN', 'ACOLYTE_CORVIN'):   # (people_walk: here, beaten)
+    set_flag(g, dr_consts.const('TRAINER_FLAGS_START') + dr_consts.const('TRAINER_DR_MIRROH_' + _t))
+for _f in ('FLAG_DR_MM_TORTURE_DONE', 'FLAG_DR_MM_SUMMIT_DONE', 'FLAG_DR_MM_SHARD_FOUND'):   # (the story scenes on the
+    set_flag(g, dr_consts.const(_f))                      # way, walked in mt_mirroh_people_walk and the peak walks: done)
+set_flag(g, dr_consts.const('FLAG_SYS_WILD_ENCOUNTERS'))   # (OW_FLAG_NO_ENCOUNTER: the route's geometry walked, no wilds)
+r = warp(g, F, 55, 57); g.run(60); p = where(g); shot('the way in'); m1 = p[1]
 check('into 1F at the way in', r and p[0] in ((55, 58), (55, 57)), p)
 r = go(g, F, (41, 43), log=lambda *a: None); shot('the rest stop'); check('the rest stop', r, where(g))
 r = go(g, F, (33, 30), log=lambda *a: None); shot('over bridge 2, the middle cave'); check('over bridge 2', r, where(g))
