@@ -45,7 +45,7 @@ def church():
     o += say('Cadmus', "Surely her explosives couldn't have been this strong. Maybe enough to collapse the jail, but-")
     o += mv(CAD, 'face_left')
     o += say('Templar', "No, Vizier. The blast tore through the back wall of the cell... and as you can see, it has compounded a large-scale collapse across the entire foundation of the chapel. / I had already left the room, thankfully, but I would assume in the aftermath of the blast that she took her Pokémon and all of her things. She likely slipped out the shattered wall in the back before the dust had even settled.")
-    o += say('Nomad', "...To be fair, she said she wouldn't stay in a cell for long.")
+    o += say('Nomad', "...In all fairness, she said she wouldn't stay in a cell for long.")
     o += say('Templar', "There is nothing comedic about this. The explosion has opened a great chasm into some undiscovered icy hell below, and the air has turned to dead cold since the floor split. / This entire building could fall through at any moment.")
     o += mv(CAD, 'face_right') + '    delay(20)\n'
     o += say('Cadmus', "That girl's powder did not make these cracks. It only woke them. I saw them in the cell room this very morning... / The whole church has been sitting on a fault, and now we must see what is down there.")

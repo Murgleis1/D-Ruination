@@ -47,7 +47,7 @@ After "...Learn its habits before someone else tests them for you.":
 - **Templar** *(turns as the player enters)*: "Rainhawk. Mind your step. The foundation has been shattered and you could fall through without a word into the abyss below."
 - **Cadmus**: "Surely her explosives couldn't have been this strong. Maybe enough to collapse the jail, but-"
 - **Templar**: "No, Vizier. The blast tore through the back wall of the cell... and as you can see, it has compounded a large-scale collapse across the entire foundation of the chapel. / I had already left the room, thankfully, but I would assume in the aftermath of the blast that she took her Pokémon and all of her things. She likely slipped out the shattered wall in the back before the dust had even settled."
-- **Nomad**: "...To be fair, she said she wouldn't stay in a cell for long."
+- **Nomad**: "...In all fairness, she said she wouldn't stay in a cell for long."
 - **Templar**: "There is nothing comedic about this. The explosion has opened a great chasm into some undiscovered icy hell below, and the air has turned to dead cold since the floor split. / This entire building could fall through at any moment."
 - **Cadmus**: "That girl's powder did not make these cracks. It only woke them. I saw them in the cell room this very morning... / The whole church has been sitting on a fault, and now we must see what is down there."
 - **Cadmus**: "What say you, Rainhawk? I must send word to the Templar leadership at the Citadel. Can you descend a little ways and see what, if anything, lies down below?"

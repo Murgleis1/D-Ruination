@@ -519,7 +519,7 @@ script DR_Escape_Church {
     closemessage
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
     speakername("Nomad")
-    msgbox(format("...To be fair, she said she wouldn't stay in a cell for long."))
+    msgbox(format("...In all fairness, she said she wouldn't stay in a cell for long."))
     closemessage
     hideportrait
     speakername(NULL)
