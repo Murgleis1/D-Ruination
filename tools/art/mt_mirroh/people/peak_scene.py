@@ -81,12 +81,12 @@ SUMMIT_A = ''.join([
     move(U, 'face_down'),
     '    delay(10)\n',
     says('Cardinal', "I had my suspicions when your appearance was reported to me, but I'm still surprised. Why is a "
-         "decorated warrior of your caliber out here all alone, interfering in our business? / Were you hired by "
+         "decorated warrior of your calibre out here all alone, interfering in our business? / Were you hired by "
          "someone? I have many questions, but they'll have to wait."),
     says('Cardinal', "The ancient powers that reside in these ruins only resonate with a certain kind of mineral. One "
          "made up of the compressed energies of countless Pokémon over millions of years. / I will stab the shard "
          "directly into this young woman's skull upon the altar, and the doors of the past and future will open to "
-         "us...."),
+         "us..."),
     says('Eden', "Nomad... Alban, please help me. He's going to kill everyone on this mountain, he was ordered to-",
          'EDEN', 'NEUTRAL'),
     move(U, 'face_right'),
@@ -166,7 +166,7 @@ SUMMIT_B = ''.join([
          "uninvited guests.", 'KIMARIS', 'POSITIVE'),
     # the Crabominable falls back to the centre and faces them
     move(C, 'walk_left walk_left walk_left walk_up face_down'),
-    says('Baradus', "....first these vermin, now you, wicked pawn of Giratina? Worthless boy. You CANNOT stop me from "
+    says('Baradus', "...First these vermin, now you, wicked pawn of Giratina? Worthless boy. You CANNOT stop me from "
          "my objective, I WILL NOT be denied-", 'BARADUS', 'ANGER'),
     '    playmoncry(SPECIES_CRABOMINABLE, CRY_MODE_ENCOUNTER)\n',
     move(C, 'walk_in_place_fast_down'),

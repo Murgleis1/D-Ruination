@@ -54,7 +54,7 @@ L = dict(   # the user's lines (2026-12-03), with the fixes agreed: typos; "reck
     O1=("Nomad", "Centuries? Your reckoning is off, necromancer. Mirroh was certainly a desert at one point... but that "
         "was hundreds of thousands of years ago.", 'NEUTRAL'),
     K2=("Kimaris", "Hmn. And how, pray tell, would you have knowledge of such things, Rainhawk? Was your previous "
-        "occupation in life that of a time traveler?", 'SMILE'),
+        "occupation in life that of a time traveller?", 'SMILE'),
     O2=("Nomad", "If only. I had... access, let's say, to many old books growing up. Especially the musings of "
         "naturalists who speculated greatly about what the lands and beasts of Cormoria were like before the "
         "Empire.", 'NEUTRAL'),
@@ -69,7 +69,7 @@ L = dict(   # the user's lines (2026-12-03), with the fixes agreed: typos; "reck
     O4=("Nomad", "I can feel something from this shard too... it feels as though it is resonating with something to "
         "the north. I'll head up that way.", 'NEUTRAL'),
     N1="{PLAYER} took Eden by the hand. She could barely keep her feet.",
-    EDEN=("Nomad", "Eden's breathing is labored... She's barely conscious. I need to do something soon... or she may "
+    EDEN=("Nomad", "Eden's breathing is laboured... She's barely conscious. I need to do something soon... or she may "
           "perish. I can't let that happen.", 'NEGATIVE'),
     N2="The Dreamstone Shard flared in {PLAYER}'s pack!",
     O5=("Nomad", "What's that... is it evolving? That isn't possible...!", 'NEGATIVE'),

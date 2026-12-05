@@ -225,7 +225,7 @@ script DR_MM_ExitGate {
     end
 }
 ''' % {'T1': F("Talk, heretic. Where is Goma sending her best men?"),
-       'T2': F("...Silversun... the palace... the Queen-Regent..."),
+       'T2': F("...Silversun... the palace... the Regent-Queen..."),
        'T3': F("Hurry it up, Lonnie, we've company. It's that masked freak the lookout was raving on about."),
        'T4': F("You picked a poor time to come calling, whelp. Two blades are better than one. Let's see you fight "
                "us both at once!"),
@@ -234,8 +234,8 @@ script DR_MM_ExitGate {
                "recruit, Eden. / The Cardinal dragged her up to the summit by her hair as an offering, he said. I "
                "don't know what for... he can't do anything without the shard, so why..."),
        'B2': F(B2),
-       'SH': F("This pink light...I feel a strange warmth. Could it be...? Let me just get my hand on it...there!"),
-       'GATE': F("Wait.... I think I just saw something glinting in the rubble at the far end of this passage. I should "
+       'SH': F("This pink light... I feel a strange warmth. Could it be...? Let me just get my hand on it... there!"),
+       'GATE': F("Wait... I think I just saw something glinting in the rubble at the far end of this passage. I should "
                  "go investigate before climbing any higher up Mt. Mirroh.")},
 ])
 
