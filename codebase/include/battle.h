@@ -2,6 +2,7 @@
 #define GUARD_BATTLE_H
 
 // should they be included here or included individually by every file?
+#include "constants/abilities.h"
 #include "constants/battle.h"
 #include "constants/form_change_types.h"
 #include "battle_main.h"
@@ -1297,6 +1298,12 @@ static inline bool32 IsBattlerSideProtected(u32 battler)
                                                    | SIDE_STATUS_QUICK_GUARD
                                                    | SIDE_STATUS_CRAFTY_SHIELD
                                                    | SIDE_STATUS_MAT_BLOCK);
+}
+
+// Dreamstone Ruination: Twin Spark (Logan's Togedemaru) is Parental Bond under its own name.
+static inline bool32 IsParentalBondAbility(u32 ability)
+{
+    return ability == ABILITY_PARENTAL_BOND || ability == ABILITY_TWIN_SPARK;
 }
 
 #endif // GUARD_BATTLE_H

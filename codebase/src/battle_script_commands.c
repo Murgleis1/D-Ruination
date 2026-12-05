@@ -1217,7 +1217,7 @@ static void Cmd_attackcanceler(void)
         return;
 
     if (gSpecialStatuses[gBattlerAttacker].parentalBondState == PARENTAL_BOND_OFF
-     && GetBattlerAbility(gBattlerAttacker) == ABILITY_PARENTAL_BOND
+     && IsParentalBondAbility(GetBattlerAbility(gBattlerAttacker))
      && IsMoveAffectedByParentalBond(gCurrentMove, gBattlerAttacker)
      && !(gAbsentBattlerFlags & (1u << gBattlerTarget))
      && GetActiveGimmick(gBattlerAttacker) != GIMMICK_Z_MOVE)
@@ -3883,7 +3883,7 @@ void SetMoveEffect(bool32 primary, bool32 certain)
                 gBattleStruct->moveDamage[gEffectBattler] = (gBattleMons[gEffectBattler].maxHP) / 4;
                 if (gBattleStruct->moveDamage[gEffectBattler] == 0)
                     gBattleStruct->moveDamage[gEffectBattler] = 1;
-                if (GetBattlerAbility(gEffectBattler) == ABILITY_PARENTAL_BOND)
+                if (IsParentalBondAbility(GetBattlerAbility(gEffectBattler)))
                     gBattleStruct->moveDamage[gEffectBattler] *= 2;
 
                 BattleScriptPush(gBattlescriptCurrInstr + 1);

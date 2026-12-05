@@ -338,8 +338,9 @@
 #define ABILITY_POISON_PUPPETEER 310
 
 #define ABILITY_EELEVATE 311        // Dreamstone Ruination: Mega Eelektross (Legends: Z-A / Champions): Levitate + a stat on each KO
+#define ABILITY_TWIN_SPARK 312      // Dreamstone Ruination: Scholar Logan's Togedemaru "Squall": Parental Bond under its own name
 
-#define ABILITIES_COUNT_GEN9 312
+#define ABILITIES_COUNT_GEN9 313
 
 #define ABILITIES_COUNT ABILITIES_COUNT_GEN9
 
