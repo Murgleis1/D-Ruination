@@ -156,13 +156,13 @@ def wrap2(s, maxw, font, spacing):
         else: out.append(cur); cur = w
     return out + [cur]
 
-def name_tab2(img, x, name, font='black', spacing=0):
+def name_tab2(img, x, name, font='black', spacing=0, drop=0):
     w = width2(name, font, spacing) + 12; h = 16; y = Y0 - h + 2
     img[y, x + 1:x + w - 1] = RIM
     img[y + 1:Y0 + 2, x] = RIM; img[y + 1:Y0 + 2, x + w - 1] = RIM
     img[y + 1, x + 1:x + w - 1] = GOLD; img[y + 2:Y0 + 2, x + 1] = GOLD; img[y + 2:Y0 + 2, x + w - 2] = GOLD
     img[y + 2:Y0 + 3, x + 2:x + w - 2] = WHITE
-    text2(img, x + 6, y + 1, name, font, NAME_RED, spacing)
+    text2(img, x + 6, y + 1 + drop, name, font, NAME_RED, spacing)
 
 def variant2(font, ink, spacing=0, shadow=None):
     img = scene()
@@ -223,3 +223,31 @@ def mock_v3():
 
 if __name__ == '__main__':
     mock_v3()
+
+
+# ---- v4 (user 2026-12-05: A "looks amazing"; the name a pixel or two lower in its tab) ----
+def variant4(drop):
+    DARK, SH = (52, 40, 34), (222, 214, 200)
+    img = scene()
+    b, a = box_art(); paste(img, b, a, X0, Y0)
+    raise_under_portrait(img, 150)
+    name_tab2(img, 14, 'Cadmus', 'black', 0, drop)
+    body = "Surely her explosives couldn't have been this strong. Maybe enough to collapse the jail, but..."
+    for i, l in enumerate(wrap2(body, 206, 'normal', 0)[:2]): text2(img, 16, 119 + 14 * i, l, 'normal', DARK, 0, SH)
+    return img
+
+def mock_v4():
+    panels = [('A as approved', variant4(0)), ('name 1 px lower', variant4(1)), ('name 2 px lower', variant4(2))]
+    S = 3; W, H = 240 * S, 160 * S
+    out = Image.new('RGB', (W, 3 * (H + 22)), (24, 18, 18)); d = ImageDraw.Draw(out)
+    crop = lambda im: Image.fromarray(im[96:160, 0:120]).resize((W, int(W * 64 / 120)), Image.NEAREST)
+    out = Image.new('RGB', (3 * W // 2 + 24, int(W * 64 / 120) // 2 + 22), (24, 18, 18)); d = ImageDraw.Draw(out)
+    for i, (lab, im) in enumerate(panels):
+        x = i * (W // 2 + 12)
+        out.paste(crop(im).resize((W // 2, int(W * 64 / 120) // 2), Image.NEAREST), (x, 20)); d.text((x + 4, 4), lab, fill=(247, 181, 66))
+    out = out.resize((out.size[0] * 2, out.size[1] * 2), Image.NEAREST)
+    out.save(R + 'assets/textbox_reference/mock_v4_name_drop.png')
+    Image.fromarray(variant4(2)).resize((720, 480), Image.NEAREST).save(R + 'assets/textbox_reference/mock_v4.png'); print('v4 ok')
+
+if __name__ == '__main__':
+    mock_v4()
