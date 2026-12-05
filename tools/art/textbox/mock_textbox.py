@@ -196,3 +196,30 @@ def mock_v2():
 
 if __name__ == '__main__' and os.environ.get('V2', '1') == '1':
     mock_v2()
+
+
+# ---- v3 (user 2026-12-05: "the screenshot I just gave you is my favored format overall... the character's name in red
+# using that fancy font, but the text itself in the box should be darker and more easy to read with a less cursivey
+# font") ----
+def variant3(shadow):
+    DARK = (52, 40, 34)
+    img = scene()
+    b, a = box_art(); paste(img, b, a, X0, Y0)
+    raise_under_portrait(img, 150)
+    name_tab2(img, 14, 'Cadmus', 'black')
+    body = "Surely her explosives couldn't have been this strong. Maybe enough to collapse the jail, but..."
+    for i, l in enumerate(wrap2(body, 206, 'normal', 0)[:2]): text2(img, 16, 119 + 14 * i, l, 'normal', DARK, 0, shadow)
+    return img
+
+def mock_v3():
+    panels = [('A  name: blackletter in red; text: our font, dark ink, soft shadow', variant3((222, 214, 200))),
+              ('B  the same without the shadow', variant3(None))]
+    S = 3; W, H = 240 * S, 160 * S
+    out = Image.new('RGB', (2 * W + 12, H + 22), (24, 18, 18)); d = ImageDraw.Draw(out)
+    for i, (lab, im) in enumerate(panels):
+        x = i * (W + 12)
+        out.paste(Image.fromarray(im).resize((W, H), Image.NEAREST), (x, 20)); d.text((x + 4, 4), lab, fill=(247, 181, 66))
+    out.save(R + 'assets/textbox_reference/mock_v3.png'); print('v3 ok')
+
+if __name__ == '__main__':
+    mock_v3()
