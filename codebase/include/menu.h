@@ -13,7 +13,7 @@
 #define DLW_WIN_PLATE_SIZE  8
 // Dreamstone: the parchment dialogue box's frame tiles (BG0, field only: tiles 0x23D-0x2FF are free there)
 #define PARCHMENT_FRAME_BASE_TILE 0x240
-#define PARCHMENT_TAB_WIDTH 12          // window 1, the name tab: tiles, from column 2 (rows 12-14)
+#define PARCHMENT_TAB_WIDTH 14          // window 1, the name tab: tiles, from column 2 (rows 12-14)
 
 #define MENU_NOTHING_CHOSEN -2
 #define MENU_B_PRESSED -1

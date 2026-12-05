@@ -1923,8 +1923,8 @@ DR_Escape_Church_Text_2:
 
 DR_Escape_Church_Text_3:
 # 522 "data/maps/PellucaTemplarHall/scripts.pory"
-	.string "...To be fair, she said she wouldn't stay\n"
-	.string "in a cell for long.$"
+	.string "...In all fairness, she said she wouldn't\n"
+	.string "stay in a cell for long.$"
 
 DR_Escape_Church_Text_4:
 # 526 "data/maps/PellucaTemplarHall/scripts.pory"
