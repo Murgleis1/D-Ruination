@@ -2285,7 +2285,7 @@
               {
                 "min_level": 25,
                 "max_level": 25,
-                "species": "SPECIES_PIKACHU"
+                "species": "SPECIES_NATU"
               },
               {
                 "min_level": 27,
@@ -2295,7 +2295,7 @@
               {
                 "min_level": 27,
                 "max_level": 27,
-                "species": "SPECIES_PIKACHU"
+                "species": "SPECIES_NATU"
               },
               {
                 "min_level": 29,
@@ -6973,7 +6973,7 @@
               {
                 "min_level": 25,
                 "max_level": 25,
-                "species": "SPECIES_PIKACHU"
+                "species": "SPECIES_NATU"
               },
               {
                 "min_level": 27,
@@ -6983,7 +6983,7 @@
               {
                 "min_level": 27,
                 "max_level": 27,
-                "species": "SPECIES_PIKACHU"
+                "species": "SPECIES_NATU"
               },
               {
                 "min_level": 29,
@@ -11695,22 +11695,22 @@
               {
                 "min_level": 34,
                 "max_level": 38,
-                "species": "SPECIES_TYNAMO"
+                "species": "SPECIES_LUMINEON"
               },
               {
                 "min_level": 34,
                 "max_level": 38,
-                "species": "SPECIES_TYNAMO"
+                "species": "SPECIES_BARRASKEWDA"
               },
               {
                 "min_level": 34,
                 "max_level": 38,
-                "species": "SPECIES_TYNAMO"
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
                 "min_level": 34,
                 "max_level": 38,
-                "species": "SPECIES_TYNAMO"
+                "species": "SPECIES_SLOWPOKE_GALAR"
               }
             ]
           }
@@ -13173,22 +13173,22 @@
               {
                 "min_level": 30,
                 "max_level": 34,
-                "species": "SPECIES_TYNAMO"
+                "species": "SPECIES_FINNEON"
               },
               {
                 "min_level": 30,
                 "max_level": 34,
-                "species": "SPECIES_TYNAMO"
+                "species": "SPECIES_CARVANHA"
               },
               {
                 "min_level": 30,
                 "max_level": 34,
-                "species": "SPECIES_TYNAMO"
+                "species": "SPECIES_CARVANHA"
               },
               {
                 "min_level": 30,
                 "max_level": 34,
-                "species": "SPECIES_TYNAMO"
+                "species": "SPECIES_CLODSIRE"
               }
             ]
           }
