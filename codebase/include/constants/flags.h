@@ -1839,6 +1839,14 @@
 #define FLAG_DR_FAREWELL_PENDING                    (DR_FLAGS_START + 0x47)   // the farewell outside Pelluca's Tavern is next
 #define FLAG_DR_HIDE_HARBOUR_BRAVIARY               (DR_FLAGS_START + 0x48)   // the Templar and her Braviary outside Pelluca's Tavern (on-transition)
 #define FLAG_DR_CHAPTER1_DONE                       (DR_FLAGS_START + 0x49)   // Chapter 1 is over: loading the save shows the Chapter 2 card and returns to the title
+// Eden's escape and the church (user 2026-12-04; docs/ch1_eden_escape_final.md; tools/story/eden_escape.py)
+#define FLAG_DR_HIDE_LAB_CADMUS                     (DR_FLAGS_START + 0x4A)   // the lab: Cadmus is out, from the blast until the Opal is shown (on-transition)
+#define FLAG_DR_CHURCH_SCENE_DONE                   (DR_FLAGS_START + 0x4B)   // the chapel after the blast: Cadmus has sent the player down
+#define FLAG_DR_OPAL_SHOWN                          (DR_FLAGS_START + 0x4C)   // back up from the ice with the Opal: Cadmus sends him on to Ambrose
+#define FLAG_DR_HIDE_ESCAPE_CADMUS                  (DR_FLAGS_START + 0x4D)   // the chapel: Cadmus by the split (on-transition)
+#define FLAG_DR_HIDE_ESCAPE_TEMPLAR                 (DR_FLAGS_START + 0x4E)   // the chapel: the cell's Templar keeping watch (on-transition)
+#define FLAG_DR_ICE_FELL                            (DR_FLAGS_START + 0x4F)   // the ice path: the player just fell through; the line on the landing is next
+#define FLAG_DR_OSWIN_MET                           (DR_FLAGS_START + 0x50)   // Brother Oswin, Mt. Mirroh: his first words are spoken
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

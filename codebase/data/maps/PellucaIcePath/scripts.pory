@@ -16,6 +16,9 @@ mapscripts PellucaIcePath_MapScripts {
             }
         } else {
             special(DrIcePathReset)
+            if (flag(FLAG_DR_ICE_FELL)) {
+                setvar(VAR_TEMP_1, 1)
+            }
         }
     }
     MAP_SCRIPT_ON_RESUME {
@@ -24,6 +27,7 @@ mapscripts PellucaIcePath_MapScripts {
     MAP_SCRIPT_ON_FRAME_TABLE [
         VAR_ICE_STEP_COUNT, 87: PellucaIcePath_EventScript_Solved
         VAR_ICE_STEP_COUNT, 0: PellucaIcePath_EventScript_FallThroughIce
+        VAR_TEMP_1, 1: PellucaIcePath_EventScript_GaveWay
     ]
 }
 
@@ -52,8 +56,21 @@ script PellucaIcePath_EventScript_FallThroughIce {
     waitmovement(0)
     playse(SE_FALL)
     delay(60)
+    setflag(FLAG_DR_ICE_FELL)
     warpsilent(MAP_PELLUCA_ICE_PATH, 0)
     waitstate
+    end
+}
+
+// back on the landing after a fall (user 2026-12-04, docs/ch1_eden_escape_final.md)
+script PellucaIcePath_EventScript_GaveWay {
+    lockall
+    setvar(VAR_TEMP_1, 0)
+    clearflag(FLAG_DR_ICE_FELL)
+    delay(20)
+    msgbox(format("The ice gave way! {PLAYER} hauled himself back up onto the landing."))
+    closemessage
+    releaseall
     end
 }
 

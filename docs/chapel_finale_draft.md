@@ -40,7 +40,7 @@ Osrid; narration and the Templar sister have none. Cadmus keeps his neutral port
 ## 2. Cadmus on Eden, and on Baradus
 - **Cadmus** *(smile)*: "At ease, Rainhawk. No harm will come to her. You have my word."
 - **Nomad**: "...Thank you."
-- **Cadmus** *(neutral)*: "As I said, I believe Eden has more value than she yet realizes. But that is a matter for another day."
+- **Cadmus** *(neutral)*: "As I said, I believe Eden has more value than she yet realises. But that is a matter for another day."
 - **Cadmus** *(neutral)*: "More importantly, let us speak of the man you met. Harbinger Baradus."
 - **Cadmus** *(neutral)*: "What little I have heard of him is frightening, and I like none of it. One thing I can tell you is that he is not a subject of our Empire. From how you describe his manner of speech, my gut tells me he likely hails from Tellius, or perhaps the distant reaches of Aevium. But I would need to see him myself to be more certain."
 - **Cadmus** *(neutral)*: "Several years ago, a man of his description was sighted as the chief suspect in the massacre that saw the southern slums of Silversun cordoned off and their remaining residents relocated. Not a soul lives there today, and the investigation is still ongoing."

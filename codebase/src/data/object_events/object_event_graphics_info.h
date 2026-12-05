@@ -1163,6 +1163,26 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrCoin = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// Eden's strongbox: her belongings, kept outside the Templar holding cell (user 2026-12-04; tools/art/strongbox)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrStrongbox = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DR_STRONGBOX,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 128,
+    .width = 16,
+    .height = 16,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_S,
+    .inanimate = TRUE,
+    .compressed = FALSE,
+    .tracks = TRACKS_NONE,
+    .oam = &gObjectEventBaseOam_16x16,
+    .subspriteTables = sOamTables_16x16,
+    .anims = sAnimTable_Inanimate,
+    .images = sPicTable_DrStrongbox,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 // Burglar Fenwick: Ruination's commoner man B recoloured to his battle picture (blue-black hair, darker beige tunic)
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrBurglar = {
     .tileTag = TAG_NONE,

@@ -104,6 +104,32 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "DR_Finale_Person",
       "flag": "FLAG_TEMP_13"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_CADMUS",
+      "x": 6,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DR_Escape_Person",
+      "flag": "FLAG_DR_HIDE_ESCAPE_CADMUS"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_TEMPLAR",
+      "x": 4,
+      "y": 9,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DR_Escape_Templar",
+      "flag": "FLAG_DR_HIDE_ESCAPE_TEMPLAR"
     }
   ],
   "warp_events": [

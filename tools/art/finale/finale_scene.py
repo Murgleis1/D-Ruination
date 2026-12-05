@@ -74,7 +74,7 @@ def chapel():
     # Cadmus on Eden, and on Baradus
     o += say('Cadmus', "At ease, Rainhawk. No harm will come to her. You have my word.", 'SMILE')
     o += say('Nomad', "...Thank you.")
-    o += say('Cadmus', "As I said, I believe Eden has more value than she yet realizes. But that is a matter for another day.")
+    o += say('Cadmus', "As I said, I believe Eden has more value than she yet realises. But that is a matter for another day.")
     o += say('Cadmus', "More importantly, let us speak of the man you met. Harbinger Baradus.")
     o += say('Cadmus', "What little I have heard of him is frightening, and I like none of it. One thing I can tell you is that he is not a subject of our Empire. From how you describe his manner of speech, my gut tells me he likely hails from Tellius, or perhaps the distant reaches of Aevium. But I would need to see him myself to be more certain.")
     o += say('Cadmus', "Several years ago, a man of his description was sighted as the chief suspect in the massacre that saw the southern slums of Silversun cordoned off and their remaining residents relocated. Not a soul lives there today, and the investigation is still ongoing.")
@@ -261,9 +261,13 @@ def set_block(path, block, on_trans, frame):
     open(path, 'w').write(s.rstrip('\n') + '\n\n' + block)
 
 def install():
-    n = set_objs(os.path.join(C, 'data/maps/PellucaTemplarHall/map.json'),
-                 lambda sc: sc.startswith('DR_Hall_Return') or sc.startswith('DR_Finale_'), HALL_OBJS)
-    assert n == 0, 'the chapel has other objects: local ids would shift'
+    # the chapel: the finale's seven objects first (ids 1-7), then Eden's escape's (tools/story/eden_escape.py, ids 8-9)
+    hj = os.path.join(C, 'data/maps/PellucaTemplarHall/map.json'); hm = json.load(open(hj))
+    esc = [o for o in hm['object_events'] if o.get('script', '').startswith('DR_Escape_')]
+    other = [o for o in hm['object_events'] if not o.get('script', '').startswith(('DR_Hall_Return', 'DR_Finale_', 'DR_Escape_'))]
+    assert not other, 'the chapel has other objects: local ids would shift'
+    hm['object_events'] = HALL_OBJS + esc
+    json.dump(hm, open(hj, 'w'), indent=2); open(hj, 'a').write('\n')
     set_block(os.path.join(C, 'data/maps/PellucaTemplarHall/scripts.pory'), HALL_PORY % chapel(),
               'DR_Finale_HallFlags', 'DR_Finale_Chapel')
     n = set_objs(os.path.join(C, 'data/maps/PellucaHarbour/map.json'), lambda sc: sc.startswith('DR_Finale_'), HARBOUR_OBJS)

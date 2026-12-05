@@ -2,6 +2,7 @@ raw `
     .set LOCALID_DRM_EDEN,    1
     .set LOCALID_DRM_CADMUS,  2
     .set LOCALID_DRM_TEMPLAR, 3
+    .set LOCALID_DRM_STRONGBOX, 4
 `
 
 // ============ DREAMSTONE RUINATION - Chapter 1: Eden in the Templar holding cell ============
@@ -23,6 +24,27 @@ script DR_Monastery_Cell {
     applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
     waitmovement(0)
     delay(30)
+    // the crack in the wall: foreshadowing the blast (user 2026-12-04, docs/ch1_eden_escape_final.md 2a)
+    applymovement(LOCALID_DRM_CADMUS, moves(face_left))
+    waitmovement(LOCALID_DRM_CADMUS)
+    delay(20)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    msgbox(format("These walls have seen better days. That crack runs halfway up to the ceiling."))
+    hideportrait
+    closemessage
+    applymovement(LOCALID_DRM_TEMPLAR, moves(face_left))
+    waitmovement(LOCALID_DRM_TEMPLAR)
+    speakername("Templar")
+    msgbox(format("The monastery is old, Vizier. Old stone settles. A few cracks are only its age showing, nothing to trouble yourself over."))
+    closemessage
+    applymovement(LOCALID_DRM_CADMUS, moves(face_up))
+    waitmovement(LOCALID_DRM_CADMUS)
+    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
+    msgbox(format("...As you say. Then let us begin."))
+    hideportrait
+    closemessage
+    applymovement(LOCALID_DRM_TEMPLAR, moves(face_up))
+    waitmovement(LOCALID_DRM_TEMPLAR)
     speakername("Templar")
     msgbox(format("State your name."))
     showportrait(PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL)
@@ -38,6 +60,18 @@ script DR_Monastery_Cell {
     closemessage
     speakername("Templar")
     msgbox(format("The Pokémon you stole will remain in the Order's keeping."))
+    closemessage
+    // he glances at the strongbox by the cell (her belongings), and her eyes follow it
+    applymovement(LOCALID_DRM_TEMPLAR, moves(face_right))
+    waitmovement(LOCALID_DRM_TEMPLAR)
+    delay(16)
+    applymovement(LOCALID_DRM_EDEN, moves(face_right))
+    waitmovement(LOCALID_DRM_EDEN)
+    delay(30)
+    applymovement(LOCALID_DRM_TEMPLAR, moves(face_up))
+    waitmovement(LOCALID_DRM_TEMPLAR)
+    applymovement(LOCALID_DRM_EDEN, moves(face_down))
+    waitmovement(LOCALID_DRM_EDEN)
     showportrait(PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL)
     msgbox(format("For now."))
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
