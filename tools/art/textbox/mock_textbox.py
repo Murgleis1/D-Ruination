@@ -1,0 +1,122 @@
+"""Mock: MonoMyth's parchment dialogue box (Luciano's reading of Athanto's legend, North Edelweiss museum) on our scenes.
+
+Source: the user's screenshot (assets/textbox_reference/monomyth_museum_box_user.png), recovered to native pixels at
+5.62x (monomyth_museum_native.png). The box, in screen coordinates: x 3-236, y 115-158 (44 rows): a white page in a
+gold border with a frost-rope ornament down its left margin and a notch top and bottom centre, sitting on a dark-
+rimmed brown cover that shows at the sides and the bottom (an open book).
+
+Variants (user 2026-12-05, to choose from):
+  A  the parchment box, our font, the speaker's name inline as now ("Cadmus: ...")
+  B  the parchment box, the blackletter (FONT_BLACKLETTER, already in the game), name inline
+  C  B plus MonoMyth's portrait framing: the page's top steps up under the portrait (names stay inline, user 2026-11-16)
+Usage: python3 tools/art/textbox/mock_textbox.py  -> assets/textbox_reference/mock_v1.png"""
+import os, sys
+import numpy as np
+from PIL import Image, ImageDraw
+R = '/home/claude/repo/'
+sys.path.insert(0, R + 'tools/art/pokelog/route_notes')
+import gbafont as GF
+
+SRC = np.asarray(Image.open(R + 'assets/textbox_reference/monomyth_museum_native.png').convert('RGB')).astype(np.uint8)[1:161, 1:241]
+WHITE, GOLD, RIM, BROWN, BROWN_D, FROST = (255, 255, 255), (247, 181, 66), (33, 24, 24), (173, 82, 49), (123, 57, 49), (222, 231, 239)
+BOX_PAL = {WHITE, GOLD, RIM, BROWN, BROWN_D, FROST}
+Y0, Y1, X0, X1 = 115, 159, 3, 237              # the box's rows and columns (end exclusive)
+INK = (99, 99, 99)
+
+def box_art():
+    """the box as RGBA (44 x 234): text and the arrow cleaned off, the picture behind it transparent"""
+    b = SRC[Y0:Y1, X0:X1].copy()
+    h, w = b.shape[:2]
+    alpha = np.zeros((h, w), bool)
+    for y in range(h):
+        for x in range(w):
+            alpha[y, x] = tuple(int(v) for v in b[y, x]) in BOX_PAL
+    # text and arrow (any non-box colour inside the page) to white
+    for y in range(h):
+        row = [x for x in range(w) if alpha[y, x]]
+        if not row: continue
+        for x in range(row[0], row[-1] + 1):
+            if not alpha[y, x] and 3 <= y <= 36 and 8 <= x <= w - 8: b[y, x] = WHITE; alpha[y, x] = True
+    return b, alpha
+
+def stretch(b, a, width):
+    """widen/narrow the box to `width`: left cap 20, the notch kept at the centre, plain columns repeated"""
+    w = b.shape[1]; mid = 117 - X0
+    L, Rc, N = b[:, :20], b[:, w - 20:], b[:, mid - 6:mid + 6]
+    La, Ra, Na = a[:, :20], a[:, w - 20:], a[:, mid - 6:mid + 6]
+    plain, plain_a = b[:, 60:61], a[:, 60:61]
+    fill = width - 40 - 12
+    lf = fill // 2; rf = fill - lf
+    nb = np.concatenate([L] + [plain] * lf + [N] + [plain] * rf + [Rc], 1)
+    na = np.concatenate([La] + [plain_a] * lf + [Na] + [plain_a] * rf + [Ra], 1)
+    return nb, na
+
+def paste(img, b, a, x, y):
+    h, w = b.shape[:2]
+    sub = img[y:y + h, x:x + w]; sub[a[:sub.shape[0], :sub.shape[1]]] = b[:sub.shape[0], :sub.shape[1]][a[:sub.shape[0], :sub.shape[1]]]
+
+def text(img, x, y, s, font):
+    I = Image.fromarray(img); s = s.replace("'", '\u2019')
+    GF.text(I, (x, y), s, k=font, fg=INK, sh=(206, 206, 206) if font == 'normal' else None)
+    img[:] = np.asarray(I)
+
+def wrap(s, maxw, font):
+    out, cur = [], ''
+    for w in s.split(' '):
+        t = (cur + ' ' + w).strip()
+        if GF.width(t.replace("'", '\u2019'), font) <= maxw: cur = t
+        else: out.append(cur); cur = w
+    return out + [cur]
+
+def raise_under_portrait(img, xs, k=6):
+    """MonoMyth's step: the page's top rises k px from column xs to the right edge, with a short slope"""
+    top = img[Y0:Y0 + 4, xs:X1 - 6].copy()                       # rim, gold, the page's top line
+    img[Y0 - k:Y0 + 4, xs + k:X1 - 6] = np.concatenate([top[:, k:], np.tile(np.array(WHITE, np.uint8), (4, 0, 1))[:, :0]], 1)[:, :X1 - 6 - xs - k] if False else img[Y0 - k:Y0 + 4, xs + k:X1 - 6]
+    for i in range(k + 1):                                        # the slope, then the raised run
+        x = xs + i; yt = Y0 - i
+        img[yt, x] = RIM; img[yt + 1, x] = GOLD
+        img[yt + 2:Y0 + 2, x] = WHITE
+    xr = xs + k + 1
+    img[Y0 - k, xr:X1 - 4] = RIM; img[Y0 - k + 1, xr:X1 - 5] = GOLD; img[Y0 - k + 2:Y0 + 3, xr:X1 - 6] = WHITE
+    # the right edge carried up
+    img[Y0 - k:Y0 + 2, X1 - 4] = RIM; img[Y0 - k + 1:Y0 + 3, X1 - 5] = GOLD; img[Y0 - k:Y0, X1 - 3] = BROWN; img[Y0 - k:Y0, X1 - 2] = RIM
+
+def name_tab(img, x, name):
+    w = GF.width(name, 'black') + 12; h = 16; y = Y0 - h + 2
+    img[y, x + 1:x + w - 1] = RIM
+    img[y + 1:Y0 + 2, x] = RIM; img[y + 1:Y0 + 2, x + w - 1] = RIM
+    img[y + 1, x + 1:x + w - 1] = GOLD; img[y + 2:Y0 + 2, x + 1] = GOLD; img[y + 2:Y0 + 2, x + w - 2] = GOLD
+    img[y + 2:Y0 + 3, x + 2:x + w - 2] = WHITE
+    text(img, x + 6, y + 1, name, 'black')
+
+def scene():
+    sheet = np.asarray(Image.open(R + 'assets/eden_escape_reference/ingame_escape_B.png').convert('RGB')).astype(np.uint8)
+    return sheet[184:344, 240:480].copy()            # Cadmus in the chapel, his portrait up (escape walk 2c)
+
+def variant(kind):
+    img = scene()
+    img[112:160] = img[111]                          # (our box's rows: covered by the new box; the scene's last row repeated)
+    img[112:160] = scene()[112:160]
+    b, a = box_art()
+    paste(img, b, a, X0, Y0)
+    body = "Surely her explosives couldn't have been this strong. Maybe enough to collapse the jail, but..."
+    if kind == 'A':
+        lines = wrap('Cadmus: ' + body, 206, 'normal')[:2]; f = 'normal'
+    elif kind == 'B':
+        lines = wrap('Cadmus: ' + body, 206, 'black')[:2]; f = 'black'
+    else:
+        raise_under_portrait(img, 150)               # (names stay inline: the user's choice, 2026-11-16)
+        lines = wrap('Cadmus: ' + body, 206, 'black')[:2]; f = 'black'
+    for i, l in enumerate(lines): text(img, 16, 119 + 14 * i, l, f)
+    return img
+
+if __name__ == '__main__':
+    cur = scene()
+    panels = [('Now (stock frame)', cur), ('A  parchment, our font', variant('A')), ('B  parchment, blackletter', variant('B')),
+              ('C  B + the page stepping up under the portrait', variant('C'))]
+    S = 3; W, H = 240 * S, 160 * S
+    out = Image.new('RGB', (2 * W + 12, 2 * (H + 22)), (24, 18, 18)); d = ImageDraw.Draw(out)
+    for i, (lab, im) in enumerate(panels):
+        x, y = (i % 2) * (W + 12), (i // 2) * (H + 22)
+        out.paste(Image.fromarray(im).resize((W, H), Image.NEAREST), (x, y + 20)); d.text((x + 4, y + 4), lab, fill=(247, 181, 66))
+    out.save(R + 'assets/textbox_reference/mock_v1.png'); print('ok')
