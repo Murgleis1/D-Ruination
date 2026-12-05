@@ -42,7 +42,8 @@ setflag(const('FLAG_DR_STATUE_AWAKENED'))
 for t in range(1, const('TRAINERS_COUNT')):
     if t != const('TRAINER_DR_PELLUCA_BURGLAR'): setflag(const('TRAINER_FLAGS_START') + t)
 setflag(const('FLAG_DR_CHURCH_BLASTED')); g.run(5)          # (verify_nomad.py skips the story; the lab scene sets this)
-go_wild('PellucaCity', (38, 36)); g.run(12, 'DOWN'); g.run(260)
+from dr_warp import warp                                   # (2026-12-04: the r11_entry state now stands on Route 11,
+warp(g, 'PellucaCity', 38, 36); g.run(12, 'DOWN'); g.run(260)   # past the gate: warped back into the city)
 # 1. the old man
 go_wild(HB, (27, 18)); face('UP'); shot('the old man by the Tavern door'); talk('the old man', maxpages=10)
 check('the quest has begun', flag('FLAG_DR_BURGLAR_QUEST_STARTED'))
