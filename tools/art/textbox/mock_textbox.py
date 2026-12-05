@@ -120,3 +120,79 @@ if __name__ == '__main__':
         x, y = (i % 2) * (W + 12), (i // 2) * (H + 22)
         out.paste(Image.fromarray(im).resize((W, H), Image.NEAREST), (x, y + 20)); d.text((x + 4, y + 4), lab, fill=(247, 181, 66))
     out.save(R + 'assets/textbox_reference/mock_v1.png'); print('ok')
+
+
+# ---- v2 (user 2026-12-05: "this reads off well" of C with the name on a tab; the font a bit easier to read; the
+# speaker's name in red) ----
+NAME_RED = (189, 41, 41)
+def text2(img, x, y, s, font, ink, spacing=0, shadow=None):
+    """one character at a time so letter spacing can be widened; shadow one pixel right and down, as our fonts'"""
+    I = Image.fromarray(img); s = s.replace("'", '’')
+    g, W, H = GF.font(font)
+    for ch in s:
+        c = GF.cm.get(ch, 0)
+        gx, gy = (c % 16) * 16, (c // 16) * 16
+        for yy in range(H):
+            for xx in range(16):
+                v = g.getpixel((gx + xx, gy + yy))
+                if v == 1:
+                    if shadow:
+                        for dx, dy in ((1, 0), (0, 1), (1, 1)):
+                            if g.getpixel((gx + min(15, xx + dx), gy + min(H - 1, yy + dy))) != 1:
+                                I.putpixel((x + xx + dx, y + yy + dy), shadow)
+                    I.putpixel((x + xx, y + yy), ink)
+                elif v == 2 and font == 'normal' and shadow: I.putpixel((x + xx, y + yy), shadow)
+        x += (W[c] if c < len(W) else 6) + spacing
+    img[:] = np.asarray(I)
+
+def width2(s, font, spacing):
+    s = s.replace("'", '’'); return GF.width(s, font) + spacing * len(s)
+
+def wrap2(s, maxw, font, spacing):
+    out, cur = [], ''
+    for w in s.split(' '):
+        t = (cur + ' ' + w).strip()
+        if width2(t, font, spacing) <= maxw: cur = t
+        else: out.append(cur); cur = w
+    return out + [cur]
+
+def name_tab2(img, x, name, font='black', spacing=0):
+    w = width2(name, font, spacing) + 12; h = 16; y = Y0 - h + 2
+    img[y, x + 1:x + w - 1] = RIM
+    img[y + 1:Y0 + 2, x] = RIM; img[y + 1:Y0 + 2, x + w - 1] = RIM
+    img[y + 1, x + 1:x + w - 1] = GOLD; img[y + 2:Y0 + 2, x + 1] = GOLD; img[y + 2:Y0 + 2, x + w - 2] = GOLD
+    img[y + 2:Y0 + 3, x + 2:x + w - 2] = WHITE
+    text2(img, x + 6, y + 1, name, font, NAME_RED, spacing)
+
+def variant2(font, ink, spacing=0, shadow=None):
+    img = scene()
+    b, a = box_art(); paste(img, b, a, X0, Y0)
+    raise_under_portrait(img, 150)
+    name_tab2(img, 14, 'Cadmus', font, spacing)
+    body = "Surely her explosives couldn't have been this strong. Maybe enough to collapse the jail, but..."
+    for i, l in enumerate(wrap2(body, 206, font, spacing)[:2]): text2(img, 16, 119 + 14 * i, l, font, ink, spacing, shadow)
+    return img
+
+def mock_v2():
+    DARK = (52, 40, 34)                                  # a warm near-black ink
+    SH = (222, 214, 200)                                 # a faint parchment shadow
+    panels = [('1  as in your screenshot (grey ink)', variant2('black', INK)),
+              ('2  darker ink', variant2('black', DARK)),
+              ('3  darker ink, +1 px between letters', variant2('black', DARK, 1)),
+              ('4  darker ink, +1 px, soft shadow', variant2('black', DARK, 1, SH)),
+              ('5  our font, darker ink, shadow (for comparison)', variant2('normal', DARK, 0, SH)),
+              ('6  as 3, close up', None)]
+    S = 2; W, H = 240 * S, 160 * S
+    out = Image.new('RGB', (3 * W + 24, 2 * (H + 22)), (24, 18, 18)); d = ImageDraw.Draw(out)
+    for i, (lab, im) in enumerate(panels):
+        x, y = (i % 3) * (W + 12), (i // 3) * (H + 22)
+        if im is None:
+            im3 = panels[2][1][100:160, 0:120]
+            out.paste(Image.fromarray(im3).resize((W, int(W * 60 / 120)), Image.NEAREST), (x, y + 20 + (H - int(W * 0.5)) // 2))
+        else:
+            out.paste(Image.fromarray(im).resize((W, H), Image.NEAREST), (x, y + 20))
+        d.text((x + 4, y + 4), lab, fill=(247, 181, 66))
+    out.save(R + 'assets/textbox_reference/mock_v2.png'); print('v2 ok')
+
+if __name__ == '__main__' and os.environ.get('V2', '1') == '1':
+    mock_v2()
