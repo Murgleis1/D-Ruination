@@ -110,6 +110,10 @@ def compose(seed=11):
                 # reads as a stump: its own rounded band ends instead)
                 sm = ('out', 0x27B) if cls(x - 1, y) != 'W' else ('out', 0x27E) if cls(x + 1, y) != 'W' else ('out', 0x27C)
             if sm in (('pok', 0x2F), ('pok', 0x37)): sm = ('out', 0x29C)   # (the Peak of Kings' blank flank pieces: its stacked rock)
+            if me == 'W' and sm in (('out', 0x26D), ('out', 0x26E)) and cls(x, y - 1) != 'W':
+                # (user 2026-12-04, broken cliffs: a band's top corner the samples never showed fell back on a slope
+                # piece, a diagonal against straight bands; the rounded band end, as the like corners have)
+                sm = ('out', 0x27B) if cls(x - 1, y) != 'W' else ('out', 0x27E) if cls(x + 1, y) != 'W' else sm
             ids[(x, y)] = sm; img[blk(x, y)] = V.meta(sm)
     # ---- the summit's shoulders (rows 10-16) drawn as mirror images, west onto east (user 2026-11-24, on the east
     # shoulder: "this doesn't look right": its learned tiles came out as a Peak of Kings diagonal and a slope piece where

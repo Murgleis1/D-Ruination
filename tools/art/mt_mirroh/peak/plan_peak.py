@@ -143,6 +143,47 @@ def picture(out):
 
 settle_foot()
 
+def tidy_foot():
+    """(user 2026-12-04: "I see broken trees and cliffs here ... make sure there aren't other broken trees, cliffs,
+    formations"): DM's foot has shapes the Mt. Thunder dressing can't draw whole. A pine pocket closed in by cliff, or
+    a lone pine wedged against cliff (no 2x2 to make a whole tree of), came out as a crown with no trunk; a cliff a
+    tile or two wide splitting a raised snow top came out as floating band fragments. Pockets and wedged pines become
+    cliff; the thin cliffs inside a raised top become top; slivers of top become cliff. Nothing walked changes."""
+    def n4(x, y): return [(x + dx, y + dy) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)) if 0 <= x + dx < W and 68 <= y + dy < H]
+    def comps(ch):
+        cells = {(x, y) for y in range(68, H) for x in range(W) if G[y, x] == ch}; out = []
+        while cells:
+            a = cells.pop(); c = {a}; q = [a]
+            while q:
+                for nb in n4(*q.pop()):
+                    if nb in cells: cells.discard(nb); c.add(nb); q.append(nb)
+            out.append(c)
+        return out
+    for c in comps('T'):                                   # pine pockets closed in by cliff
+        if all(G[ny, nx] == '#' for (x, y) in c for (nx, ny) in n4(x, y) if (nx, ny) not in c):
+            for (x, y) in c: G[y, x] = '#'
+    def in_square(x, y):
+        return any(all(0 <= x + i < W and 68 <= y + j < H and G[y + j, x + i] == 'T' for i in (a, a + 1) for j in (b, b + 1))
+                   for a in (-1, 0) for b in (-1, 0))
+    for y in range(68, H):                                 # lone pines wedged against cliff
+        for x in range(W):
+            if G[y, x] == 'T' and not in_square(x, y) and sum(G[ny, nx] == '#' for nx, ny in n4(x, y)) >= 2: G[y, x] = '#'
+    for y in range(68, H):                                 # a lone pine hanging off a whole tree: open snow
+        for x in range(W):
+            if G[y, x] == 'T' and not in_square(x, y) and any(G[ny, nx] == 'T' and in_square(nx, ny) for nx, ny in n4(x, y)):
+                G[y, x] = '.'
+    for _ in range(3):                                     # thin cliffs inside a raised top
+        for y in range(68, H):
+            for x in range(W):
+                if G[y, x] != '#': continue
+                lr = 0 < x and G[y, x - 1] == 'P' and ((x + 1 < W and G[y, x + 1] == 'P') or (x + 2 < W and G[y, x + 2] == 'P'))
+                ud = y > 68 and y + 1 < H and G[y - 1, x] == 'P' and G[y + 1, x] == 'P'
+                if lr or ud: G[y, x] = 'P'
+    for c in comps('P'):                                   # slivers of top
+        if len(c) < 6:
+            for (x, y) in c: G[y, x] = '#'
+tidy_foot()
+
 if __name__ == '__main__':
     seen = check()
     miss = [n for n, p in SPOTS.items() if G[p[1], p[0]] in '.gSE' and p not in seen]
