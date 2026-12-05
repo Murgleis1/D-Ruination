@@ -99,7 +99,7 @@ overrides.
 | 2 | Hisuian Electrode | **32** | Static | Magnet | Timid; 252 SpA / 252 Spe / 4 HP | Electro Ball (Lv 22); Energy Ball (Lv 29); Agility (grant); Thunderbolt (TM) |  |
 | 3 | Eelektross | **33** | Levitate | Sitrus Berry | Modest; 252 HP / 252 SpA / 4 SpD | Thunderbolt (TM); Venoshock (grant); Toxic (TM); Flamethrower (TM) | **under its natural level** (evolves in at 39) |
 | 4 | Kilowattrel | **33** | Competitive | Leftovers | Timid; 252 SpA / 252 Spe / 4 HP | Buzzy Buzz (grant); Air Slash (grant); Roost (Lv 23); Tailwind (TM) |  |
-| 5 | Togedemaru | **32** | Sturdy | Quick Claw | Jolly; 252 Atk / 252 Spe / 4 HP | Zing Zap (grant (learns it at 40)); Iron Head (TM); Toxic (TM); Thunder Wave (TM) |  |
+| 5 | Morpeko (F) | **32** | Hunger Switch | Focus Sash | Jolly; 252 Atk / 252 Spe / 4 HP | Aura Wheel (grant (learns it at 55)); Seed Bomb (TM); Protect (TM); Thunder Wave (TM) |  |
 | Ace | Modal (shiny Toxtricity) | **34** | Poison Puppeteer* | Air Balloon | Modest; 252 HP / 252 SpA / 4 SpD (no Speed: bible/10 has him outspeedable) | Rising Voltage (grant); Venoshock (grant); Toxic (Lv 32); Electric Terrain (grant) |  |
 
 ## Trial 4: Simone Sylphon (Normal, doubles), cap 40 (was 36)
@@ -212,7 +212,7 @@ kept as it stands for the unhealed carry-over (user 2026-12-02).**
   already in bible/18 as engineering tasks.
 - **Grants that weren't named in the bible's notes** are listed in the tables:
   - Zarude's Power Whip (learns it at 84) and Synthesis (66) at 61.
-  - Togedemaru's Zing Zap (40) at 32.
+  - Morpeko's Aura Wheel (55) at 32 (Morpeko replaced Togedemaru, user 2026-12-05).
   - Coalossal's Heat Crash (35) at 24.
   - Torkoal's Lava Plume (28) at 24.
 

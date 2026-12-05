@@ -146,7 +146,9 @@ Opt-in per character (the Pokémon Empire model): **dialogue is portrait-less by
      - fight 1: **Leftovers**
      - fight 2: **Loaded Dice**
      - fight 3: **33 Full Restores and 33 Max Elixirs**
-   `[OPEN]` his questions (subject and count per meeting) and his teams.
+   **Signature Pokémon (user 2026-12-05): Togedemaru**, in all three of his teams, walking behind him in the overworld
+   as Rip's Pancham does. (It was on Manus Surge's Trial 3 team; the user gave Manus a Morpeko in its place.)
+   `[OPEN]` his questions (subject and count per meeting), the rest of his teams, and his Togedemaru's set.
    Battle front: MonoMyth's post-game Monty (front 114) with Logan's dark blue hair, **flipped**, his clothes **light grey
    with orange**, re-cut from MonoMyth's karate gi into a **tunic** (light grey, a dark leather belt with an orange
    buckle, trousers the same light grey) (user 2026-11-26). **Trainer class: Scholar** ("Scholar Logan").
