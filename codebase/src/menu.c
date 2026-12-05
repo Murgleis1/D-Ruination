@@ -21,6 +21,8 @@
 #include "task.h"
 #include "text_window.h"
 #include "window.h"
+#include "overworld.h"
+#include "portrait.h"
 #include "config/overworld.h"
 #include "constants/songs.h"
 
@@ -82,6 +84,8 @@ static const u8 sTextSpeedFrameDelays[] =
     [OPTIONS_TEXT_SPEED_FAST] = 1
 };
 
+#include "data/text_window_parchment.h"
+
 static const struct WindowTemplate sStandardTextBox_WindowTemplates[] =
 {
     {
@@ -93,14 +97,14 @@ static const struct WindowTemplate sStandardTextBox_WindowTemplates[] =
         .paletteNum = 15,
         .baseBlock = 0x194
     },
-    {
+    {   // the name: the parchment box's name tab (rows 12-14, drawn whole into the window; DrawParchmentNameTab)
         .bg = 0,
         .tilemapLeft = 2,
-        .tilemapTop = 13,
-        .width = DLW_WIN_PLATE_SIZE,
-        .height = 2,
+        .tilemapTop = 12,
+        .width = PARCHMENT_TAB_WIDTH,
+        .height = 3,
         .paletteNum = 15,
-        .baseBlock = (0x194 - (DLW_WIN_PLATE_SIZE*2)),
+        .baseBlock = (0x194 - (PARCHMENT_TAB_WIDTH * 3)),
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -229,10 +233,85 @@ void AddTextPrinterWithCustomSpeedForMessage(bool8 allowSkippingDelayWithButtonP
     AddTextPrinterParameterized2(0, gDrParchmentMode ? FONT_BLACKLETTER : FONT_NORMAL, gStringVar4, speed, NULL, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);
 }
 
+// Dreamstone (user 2026-12-05): every text box on the overworld is MonoMyth's parchment page (the museum's box):
+// a white page in a gold border with a frost rope down its margin, on a brown cover; the speaker's name in red
+// blackletter on a tab above it; the page's top steps up 3 px under a portrait. Other screens keep their own boxes
+// (their BG0 layouts differ), so the frame is drawn only on the overworld, from tiles loaded there.
+static EWRAM_DATA bool8 sParchmentFrameLoaded = FALSE;
+
+bool32 IsParchmentDialog(void)
+{
+    return gMain.callback2 == CB2_Overworld;
+}
+
+static bool32 UseParchmentFrame(void)
+{
+    return sParchmentFrameLoaded && IsParchmentDialog();
+}
+
+static void LoadParchmentFrameGfx(void)
+{
+    sParchmentFrameLoaded = IsParchmentDialog();
+    if (!sParchmentFrameLoaded)
+        return;
+    LoadBgTiles(0, gParchmentFrame_Gfx, PARCHMENT_FRAME_NUM_TILES * TILE_SIZE_4BPP, PARCHMENT_FRAME_BASE_TILE);
+    LoadPalette(gParchmentDialog_Pal, BG_PLTT_ID(DLG_WINDOW_PALETTE_NUM), PLTT_SIZE_4BPP);
+}
+
+static void DrawParchmentFrame(u8 bg)
+{
+    u32 r, c, v;
+    const u16 (*map)[30] = sParchmentFrameMap[IsMsgPortraitActive() ? 1 : 0];
+
+    // a tab left by the last speaker (rows 12-13 left of the portrait's columns, 19-28)
+    FillBgTilemapBufferRect(bg, 0, 0, 12, 19, 2, DLG_WINDOW_PALETTE_NUM);
+    for (r = 0; r < 6; r++)
+        for (c = 0; c < 30; c++)
+            if ((v = map[r][c]) != 0xFFFF)
+                FillBgTilemapBufferRect(bg, PARCHMENT_FRAME_BASE_TILE + v, c, 14 + r, 1, 1, DLG_WINDOW_PALETTE_NUM);
+}
+
+// The name tab (mock v5): its left edge is frame tiles in column 1; the rest is drawn into window 1 (x 16-111,
+// y 96-119): rim and gold round a white page joining the box's page, the name in red blackletter 2 px lower than
+// the tab's top line; right of the tab, the box's own top edge (rim y 115, gold 116, page 117-119).
+#define TAB_RIM   10
+#define TAB_GOLD  11
+#define TAB_PAGE  1
+#define TAB_RED   15
+void DrawParchmentNameTab(const u8 *name)
+{
+    static const u8 colors[3] = {TEXT_COLOR_TRANSPARENT, TAB_RED, TEXT_COLOR_TRANSPARENT};
+    u32 r, xr, ww = PARCHMENT_TAB_WIDTH * 8;
+    u8 saved[3];
+    s32 nameW = GetStringWidth(FONT_BLACKLETTER, name, 0);
+
+    if (nameW > (s32)ww - 10)
+        nameW = ww - 10;
+    xr = nameW + 9;                                                // the tab's right rim (window x)
+    FillWindowPixelBuffer(1, PIXEL_FILL(0));
+    FillWindowPixelRect(1, TAB_RIM,  0,      5, xr,           1);  // top rim (its corner at xr left open)
+    FillWindowPixelRect(1, TAB_RIM,  xr,     6, 1,            15); // right rim
+    FillWindowPixelRect(1, TAB_GOLD, 0,      6, xr,           1);  // top gold
+    FillWindowPixelRect(1, TAB_GOLD, xr - 1, 7, 1,            14); // right gold
+    FillWindowPixelRect(1, TAB_PAGE, 0,      7, xr - 1,       15); // the tab's page
+    FillWindowPixelRect(1, TAB_RIM,  xr + 1, 19, ww - xr - 1, 1);  // the box's top edge, right of the tab
+    FillWindowPixelRect(1, TAB_GOLD, xr + 1, 20, ww - xr - 1, 1);
+    FillWindowPixelRect(1, TAB_PAGE, 0,      21, ww,          3);  // the page under it all
+    // (text colours are global: the message's printer is already running, so print the name and put them back)
+    SaveTextColors(&saved[0], &saved[1], &saved[2]);
+    AddTextPrinterParameterized3(1, FONT_BLACKLETTER, 4, 8, colors, TEXT_SKIP_DRAW, name);
+    RestoreTextColors(&saved[0], &saved[1], &saved[2]);
+    PutWindowTilemap(1);
+    for (r = 0; r < 3; r++)
+        FillBgTilemapBufferRect(0, PARCHMENT_FRAME_BASE_TILE + sParchmentTabEdge[r], 1, 12 + r, 1, 1, DLG_WINDOW_PALETTE_NUM);
+    CopyWindowToVram(1, COPYWIN_FULL);
+}
+
 void LoadMessageBoxAndBorderGfx(void)
 {
     LoadMessageBoxGfx(0, DLG_WINDOW_BASE_TILE_NUM, BG_PLTT_ID(DLG_WINDOW_PALETTE_NUM));
     LoadUserWindowBorderGfx(0, STD_WINDOW_BASE_TILE_NUM, BG_PLTT_ID(STD_WINDOW_PALETTE_NUM));
+    LoadParchmentFrameGfx();
 }
 
 void LoadSignPostWindowFrameGfx(void)
@@ -240,10 +319,16 @@ void LoadSignPostWindowFrameGfx(void)
     Menu_LoadStdPal();
     LoadSignBoxGfx(0, DLG_WINDOW_BASE_TILE_NUM, BG_PLTT_ID(DLG_WINDOW_PALETTE_NUM));
     LoadUserWindowBorderGfx(0, STD_WINDOW_BASE_TILE_NUM, BG_PLTT_ID(STD_WINDOW_PALETTE_NUM));
+    LoadParchmentFrameGfx();
 }
 
 static void WindowFunc_DrawSignFrame(u8 bg, u8 tilemapLeft, u8 tilemapTop, u8 width, u8 height, u8 paletteNum)
 {
+    if (UseParchmentFrame())
+    {
+        DrawParchmentFrame(bg);
+        return;
+    }
     FillBgTilemapBufferRect(bg,
             DLG_WINDOW_BASE_TILE_NUM + 0,
             tilemapLeft - 2,
@@ -464,6 +549,11 @@ static void WindowFunc_DrawStandardFrame(u8 bg, u8 tilemapLeft, u8 tilemapTop, u
 
 static void WindowFunc_DrawDialogueFrame(u8 bg, u8 L, u8 T, u8 w, u8 h, u8 paletteNum)
  {
+     if (UseParchmentFrame())
+     {
+         DrawParchmentFrame(bg);
+         return;
+     }
      // Erase a name plate left by WindowFunc_DrawDialogueFrameWithPlate: it occupies row T-2 at
      // columns L-1 .. L+PW only. Clearing the whole row (width w) wiped the bottom tile row of the
      // message portrait, which stands on this row at columns 19-28 (2026-11-16: faces cut off).
@@ -535,6 +625,8 @@ static void WindowFunc_ClearStdWindowAndFrame(u8 bg, u8 tilemapLeft, u8 tilemapT
 
 static void WindowFunc_ClearDialogWindowAndFrame(u8 bg, u8 tilemapLeft, u8 tilemapTop, u8 width, u8 height, u8 paletteNum)
 {
+    if (UseParchmentFrame())    // the name tab's top row (12), left of the portrait's columns
+        FillBgTilemapBufferRect(bg, 0, 0, 12, 19, 1, STD_WINDOW_PALETTE_NUM);
     FillBgTilemapBufferRect(bg, 0, tilemapLeft - 3, tilemapTop - 2, width + 6, height + 3, STD_WINDOW_PALETTE_NUM);}
 
 void SetStandardWindowBorderStyle(u8 windowId, bool8 copyToVram)

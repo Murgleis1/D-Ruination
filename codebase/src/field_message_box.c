@@ -12,8 +12,9 @@
 #include "line_break.h"
 
 // Speaker names: TRUE = inline "Name: text" (MonoMyth style, user 2026-11-16);
-// FALSE = the nameplate above the text box.
-#define SPEAKER_NAME_INLINE TRUE
+// FALSE = above the text box: on the overworld the parchment box's name tab, in red blackletter (user 2026-12-05,
+// mock v5); elsewhere the old nameplate.
+#define SPEAKER_NAME_INLINE FALSE
 static const u8 sText_SpeakerSeparator[] = _(": ");
 
 static EWRAM_DATA u8 sFieldMessageBoxMode = 0;
@@ -21,6 +22,8 @@ EWRAM_DATA u8 gWalkAwayFromSignpostTimer = 0;
 EWRAM_DATA const u8* gSpeakerName = NULL;
 // The speaker named by the last inline "Name:" (see ExpandStringAndStartDrawFieldMessage).
 static EWRAM_DATA u8 sLastInlineSpeaker[32] = {0};
+// The name for the parchment box's tab, drawn with the frame (Task_DrawFieldMessage); EOS = no tab.
+static EWRAM_DATA u8 sTabName[32] = {0};
 
 static void ExpandStringAndStartDrawFieldMessage(const u8 *, bool32);
 static void StartDrawFieldMessage(void);
@@ -50,7 +53,12 @@ static void Task_DrawFieldMessage(u8 taskId)
             task->tState++;
             break;
         case 1:
-            if (!SPEAKER_NAME_INLINE && gSpeakerName != NULL && !FlagGet(FLAG_SUPPRESS_SPEAKER_NAME)) {
+            if (IsParchmentDialog()) {
+                DrawDialogueFrame(0, TRUE);
+                if (sTabName[0] != EOS)
+                    DrawParchmentNameTab(sTabName);
+            }
+            else if (!SPEAKER_NAME_INLINE && gSpeakerName != NULL && !FlagGet(FLAG_SUPPRESS_SPEAKER_NAME)) {
                 DrawDialogueFrameWithNameplate(0, TRUE);
                 PutWindowTilemap(1);
                 CopyWindowToVram(1, COPYWIN_FULL);
@@ -144,6 +152,15 @@ extern int GetDialogFramePlateWidth();
 
 static void ExpandStringAndStartDrawFieldMessage(const u8 *str, bool32 allowSkippingDelayWithButtonPress)
 {
+    sTabName[0] = EOS;
+    if (IsParchmentDialog() && !gDrParchmentMode && gSpeakerName != NULL && !FlagGet(FLAG_SUPPRESS_SPEAKER_NAME)) {
+        // the parchment box: the name on its tab (drawn with the frame), the message as written
+        StringExpandPlaceholders(sTabName, gSpeakerName);
+        StringExpandPlaceholders(gStringVar4, str);
+        AddTextPrinterForMessage(allowSkippingDelayWithButtonPress);
+        CreateTask_DrawFieldMessage();
+        return;
+    }
     if (gDrParchmentMode) {
         // A letter on parchment: no speaker name; the script wrapped the text for the normal font, so re-wrap it
         // for the blackletter (same width, two lines per page; its paragraph breaks kept).
@@ -208,6 +225,7 @@ static void ExpandStringAndStartDrawFieldMessage(const u8 *str, bool32 allowSkip
 
 static void StartDrawFieldMessage(void)
 {
+    sTabName[0] = EOS;
     AddTextPrinterForMessage(TRUE);
     CreateTask_DrawFieldMessage();
 }
@@ -220,6 +238,7 @@ void HideFieldMessageBox(void)
     FreeMsgPortrait();
     gSpeakerName = NULL;
     sLastInlineSpeaker[0] = EOS;
+    sTabName[0] = EOS;
 }
 
 u8 GetFieldMessageBoxMode(void)
