@@ -376,8 +376,9 @@
 #define OBJ_EVENT_GFX_DR_EDEN_SLUMPED                 353   // the Ancient Cormoria slip (user 2026-12-03)
 #define OBJ_EVENT_GFX_DR_EDEN_COLLAPSED               354   // the Ancient Cormoria slip (user 2026-12-03)
 #define OBJ_EVENT_GFX_DR_STRONGBOX                    355   // Eden's strongbox outside the holding cell (tools/art/strongbox, user 2026-12-04)
+#define OBJ_EVENT_GFX_DR_CAMPFIRE                     356   // Brother Oswin's small fire, Mt. Mirroh (tools/art/campfire, user 2026-12-04)
 // DR_SLIP_OW gfx end
-#define NUM_OBJ_EVENT_GFX                          356
+#define NUM_OBJ_EVENT_GFX                          357
 
 
 // These are dynamic object gfx ids.
@@ -545,6 +546,7 @@
 #define OBJ_EVENT_PAL_TAG_DR_EDEN_COLLAPSED       0x11A7
 // DR_SLIP_OW pal end
 #define OBJ_EVENT_PAL_TAG_DR_STRONGBOX            0x11A8
+#define OBJ_EVENT_PAL_TAG_DR_CAMPFIRE             0x11A9
 #define OBJ_EVENT_PAL_TAG_DR_IMPACT             0x119D
 #define OBJ_EVENT_PAL_TAG_DR_URBANUS_REMAINS    0x119C
 #define OBJ_EVENT_PAL_TAG_DR_BEADS_M_KNEEL      0x119B

@@ -1183,6 +1183,26 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrStrongbox = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// Brother Oswin's small fire on Mt. Mirroh: 16x16, two frames that flicker (user 2026-12-04; tools/art/campfire)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrCampfire = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DR_CAMPFIRE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 128,
+    .width = 16,
+    .height = 16,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_S,
+    .inanimate = TRUE,
+    .compressed = FALSE,
+    .tracks = TRACKS_NONE,
+    .oam = &gObjectEventBaseOam_16x16,
+    .subspriteTables = sOamTables_16x16,
+    .anims = sAnimTable_DrFlicker,
+    .images = sPicTable_DrCampfire,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 // Burglar Fenwick: Ruination's commoner man B recoloured to his battle picture (blue-black hair, darker beige tunic)
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrBurglar = {
     .tileTag = TAG_NONE,

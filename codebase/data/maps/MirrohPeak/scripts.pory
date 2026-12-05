@@ -504,6 +504,8 @@ raw `
     .set LOCALID_MM_REMAINS, 9
     .set LOCALID_MM_SPARK_HIT, 10
     .set LOCALID_MM_SPARK_WALL, 11
+    .set LOCALID_MM_OSWIN, 12
+    .set LOCALID_MM_OSWIN_FIRE, 13
 `
 
 script DR_MM_Garrick {
@@ -806,6 +808,35 @@ script DR_MM_Summit {
     warpwhitefade(MAP_ANCIENT_CORMORIA_SLIP, 24, 50)
     waitstate
     releaseall
+    end
+}
+
+// Brother Oswin, the old Templar priest on the peak side (user 2026-12-04, docs/ch1_eden_escape_final.md 3): the only
+// help between the cave and the summit. He heals the party with the Tavern's jingle.
+script DR_MM_Oswin {
+    lock
+    faceplayer
+    if (!flag(FLAG_DR_OSWIN_MET)) {
+        msgbox(format("Easy there, son. You've come up through the caves, have you? His Grace kept the knights at home this winter, and I lost my chance to descend back to Mirroh before the heretics swarmed in.\pIf you care to, rest a moment and let me see to your Pokémon."))
+    } else {
+        msgbox(format("Back again? Sit, sit. The fire's warm and the Lord's mercy hasn't run dry yet."))
+    }
+    closemessage
+    fadescreen(FADE_TO_BLACK)
+    playfanfare(MUS_HEAL)
+    waitfanfare
+    special(HealPlayerParty)
+    fadescreen(FADE_FROM_BLACK)
+    if (!flag(FLAG_DR_OSWIN_MET)) {
+        setflag(FLAG_DR_OSWIN_MET)
+        msgbox(format("There. Arceus keep you, Rainhawk. Come back down to me whenever you need mending. I will leave later when the mountain is clear."))
+        closemessage
+    }
+    release
+    end
+}
+
+script DR_MM_OswinFire {
     end
 }
 // DR_MT_MIRROH_PEOPLE end

@@ -31,6 +31,10 @@ PEAK_OBJS = [
     # drawn over everyone when they appear (setobjectsubpriority 0), so the spark is seen on top of the blow
     obj('SPARK_HIT', 'DR_IMPACT', 24, 14, 'D', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),
     obj('SPARK_WALL', 'DR_IMPACT', 24, 12, 'D', 'DR_MM_SummitPerson', 'FLAG_DR_MM_HIDE_SUMMIT_LATE'),
+    # Brother Oswin by his small fire, just outside the cave's upper mouth (26,101), on the ledge's lower row so the
+    # way west to the path north stays open (user 2026-12-04, docs/ch1_eden_escape_final.md 3); last, so no id moves
+    obj('OSWIN', 'DR_TEMPLAR_PRIEST', 24, 103, 'L', 'DR_MM_Oswin'),
+    obj('OSWIN_FIRE', 'DR_CAMPFIRE', 23, 103, 'D', 'DR_MM_OswinFire'),
 ]
 PEAK_TRIGS = [trig(24, 15, 'DR_MM_Summit'), trig(25, 15, 'DR_MM_Summit')]
 
@@ -250,6 +254,38 @@ script DR_MM_SummitPerson {
 // 8: the summit (docs/mt_mirroh_trainers_draft.md sections 5-7, the user's words)
 script DR_MM_Summit {
 ''', SUMMIT_A, SUMMIT_B, SUMMIT_C, '}\n',
+    '''
+// Brother Oswin, the old Templar priest on the peak side (user 2026-12-04, docs/ch1_eden_escape_final.md 3): the only
+// help between the cave and the summit. He heals the party with the Tavern's jingle.
+script DR_MM_Oswin {
+    lock
+    faceplayer
+    if (!flag(FLAG_DR_OSWIN_MET)) {
+        msgbox(%s)
+    } else {
+        msgbox(%s)
+    }
+    closemessage
+    fadescreen(FADE_TO_BLACK)
+    playfanfare(MUS_HEAL)
+    waitfanfare
+    special(HealPlayerParty)
+    fadescreen(FADE_FROM_BLACK)
+    if (!flag(FLAG_DR_OSWIN_MET)) {
+        setflag(FLAG_DR_OSWIN_MET)
+        msgbox(%s)
+        closemessage
+    }
+    release
+    end
+}
+
+script DR_MM_OswinFire {
+    end
+}
+''' % (F("Easy there, son. You've come up through the caves, have you? His Grace kept the knights at home this winter, and I lost my chance to descend back to Mirroh before the heretics swarmed in. / If you care to, rest a moment and let me see to your Pokémon."),
+         F("Back again? Sit, sit. The fire's warm and the Lord's mercy hasn't run dry yet."),
+         F("There. Arceus keep you, Rainhawk. Come back down to me whenever you need mending. I will leave later when the mountain is clear.")),
 ])
 
 SLIP_PORY = '''
