@@ -251,3 +251,32 @@ def mock_v4():
 
 if __name__ == '__main__':
     mock_v4()
+
+
+# ---- v5 (user 2026-12-05: "almost perfect"; the name 2 px lower; the text 2 px lower, off the tab) ----
+def variant5(name_drop=2, text_drop=2):
+    DARK, SH = (52, 40, 34), (222, 214, 200)
+    img = scene()
+    b, a = box_art(); paste(img, b, a, X0, Y0)
+    raise_under_portrait(img, 150)
+    name_tab2(img, 14, 'Cadmus', 'black', 0, name_drop)
+    body = "Surely her explosives couldn't have been this strong. Maybe enough to collapse the jail, but..."
+    for i, l in enumerate(wrap2(body, 206, 'normal', 0)[:2]):
+        text2(img, 16, 119 + text_drop + 14 * i, l, 'normal', DARK, 0, SH)
+    return img
+
+def mock_v5():
+    a, b = variant4(2), variant5()
+    # the lowest inked row of the text against the page's bottom border (gold at row 152)
+    ink = [y for y in range(120, 160) if ((b[y, 16:220] == (52, 40, 34)).all(1)).any()]
+    print('text rows', ink[0], '-', ink[-1], '(gold border at 152)')
+    W = 720
+    crop = lambda im: Image.fromarray(im[96:160, 0:150]).resize((150 * 5, 64 * 5), Image.NEAREST)
+    out = Image.new('RGB', (2 * 750 + 16, 320 + 24), (24, 18, 18)); d = ImageDraw.Draw(out)
+    for i, (lab, im) in enumerate([('v4: name 2 px lower', a), ('v5: and the text 2 px lower', b)]):
+        out.paste(crop(im), (i * 766, 22)); d.text((i * 766 + 4, 4), lab, fill=(247, 181, 66))
+    out.save(R + 'assets/textbox_reference/mock_v5_text_drop.png')
+    Image.fromarray(b).resize((720, 480), Image.NEAREST).save(R + 'assets/textbox_reference/mock_v5.png'); print('v5 ok')
+
+if __name__ == '__main__':
+    mock_v5()
