@@ -482,14 +482,12 @@ script DR_Escape_Person {
 script DR_Escape_Templar {
     lock
     faceplayer
-    speakername("Templar")
     if (flag(FLAG_DR_OPAL_SHOWN)) {
         msgbox(format("No one goes down without the Vizier's leave. Not that many would care to."))
     } else {
         msgbox(format("We've tied a rope off below, beside where you'll land. Just climb it when you want to come back up."))
     }
     closemessage
-    speakername(NULL)
     release
     end
 }
@@ -505,10 +503,8 @@ script DR_Escape_Church {
     waitmovement(9)
     applymovement(9, moves(emote_exclamation_mark))
     waitmovement(9)
-    speakername("Templar")
     msgbox(format("Rainhawk. Mind your step. The foundation has been shattered and you could fall through without a word into the abyss below."))
     closemessage
-    speakername(NULL)
     applymovement(8, moves(face_down))
     waitmovement(8)
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
@@ -519,20 +515,16 @@ script DR_Escape_Church {
     speakername(NULL)
     applymovement(8, moves(face_left))
     waitmovement(8)
-    speakername("Templar")
     msgbox(format("No, Vizier. The blast tore through the back wall of the cell... and as you can see, it has compounded a large-scale collapse across the entire foundation of the chapel.\pI had already left the room, thankfully, but I would assume in the aftermath of the blast that she took her Pokémon and all of her things. She likely slipped out the shattered wall in the back before the dust had even settled."))
     closemessage
-    speakername(NULL)
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
     speakername("Nomad")
     msgbox(format("...To be fair, she said she wouldn't stay in a cell for long."))
     closemessage
     hideportrait
     speakername(NULL)
-    speakername("Templar")
     msgbox(format("There is nothing comedic about this. The explosion has opened a great chasm into some undiscovered icy hell below, and the air has turned to dead cold since the floor split.\pThis entire building could fall through at any moment."))
     closemessage
-    speakername(NULL)
     applymovement(8, moves(face_right))
     waitmovement(8)
     delay(20)
@@ -556,10 +548,8 @@ script DR_Escape_Church {
     closemessage
     hideportrait
     speakername(NULL)
-    speakername("Templar")
     msgbox(format("We've tied a rope off below, beside where you'll land. Just climb it when you want to come back up. I will watch over this area in the meantime to make sure no others come in and compound our problems."))
     closemessage
-    speakername(NULL)
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE)
     speakername("Cadmus")
     msgbox(format("Take care down there. If you find nothing but ice, come straight back to us. I will return after I have sent for assistance."))
@@ -600,10 +590,8 @@ script DR_Escape_Opal {
     msgbox(format("{PLAYER} showed them the Sparkling Opal."))
     closemessage
     waitfanfare
-    speakername("Templar")
     msgbox(format("Arceus preserve us... A shrine to the Lord beneath our very floor, older than the church itself? Vizier, if this is what I think it is..."))
     closemessage
-    speakername(NULL)
     applymovement(8, moves(face_right))
     waitmovement(8)
     delay(16)

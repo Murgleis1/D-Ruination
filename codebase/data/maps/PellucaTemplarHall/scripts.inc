@@ -938,115 +938,115 @@ DR_Escape_Templar::
 # 484 "data/maps/PellucaTemplarHall/scripts.pory"
 	faceplayer
 # 485 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername DR_Escape_Templar_Text_0
-# 486 "data/maps/PellucaTemplarHall/scripts.pory"
 	goto_if_set FLAG_DR_OPAL_SHOWN, DR_Escape_Templar_2
-# 489 "data/maps/PellucaTemplarHall/scripts.pory"
-	msgbox DR_Escape_Templar_Text_2
+# 488 "data/maps/PellucaTemplarHall/scripts.pory"
+	msgbox DR_Escape_Templar_Text_1
 DR_Escape_Templar_1:
-# 491 "data/maps/PellucaTemplarHall/scripts.pory"
+# 490 "data/maps/PellucaTemplarHall/scripts.pory"
 	closemessage
-# 492 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername NULL
-# 493 "data/maps/PellucaTemplarHall/scripts.pory"
+# 491 "data/maps/PellucaTemplarHall/scripts.pory"
 	release
 	end
 
 DR_Escape_Templar_2:
-# 487 "data/maps/PellucaTemplarHall/scripts.pory"
-	msgbox DR_Escape_Templar_Text_1
+# 486 "data/maps/PellucaTemplarHall/scripts.pory"
+	msgbox DR_Escape_Templar_Text_0
 	goto DR_Escape_Templar_1
 
 
 DR_Escape_Church::
-# 498 "data/maps/PellucaTemplarHall/scripts.pory"
+# 496 "data/maps/PellucaTemplarHall/scripts.pory"
 	lockall
-# 499 "data/maps/PellucaTemplarHall/scripts.pory"
+# 497 "data/maps/PellucaTemplarHall/scripts.pory"
 	setvar VAR_TEMP_A, 3
-# 500 "data/maps/PellucaTemplarHall/scripts.pory"
+# 498 "data/maps/PellucaTemplarHall/scripts.pory"
 	delay 20
-# 501 "data/maps/PellucaTemplarHall/scripts.pory"
+# 499 "data/maps/PellucaTemplarHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, DR_Escape_Church_Movement_0
-# 502 "data/maps/PellucaTemplarHall/scripts.pory"
+# 500 "data/maps/PellucaTemplarHall/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 503 "data/maps/PellucaTemplarHall/scripts.pory"
+# 501 "data/maps/PellucaTemplarHall/scripts.pory"
 	delay 10
-# 504 "data/maps/PellucaTemplarHall/scripts.pory"
+# 502 "data/maps/PellucaTemplarHall/scripts.pory"
 	applymovement 9, DR_Finale_Chapel_Movement_2
+# 503 "data/maps/PellucaTemplarHall/scripts.pory"
+	waitmovement 9
+# 504 "data/maps/PellucaTemplarHall/scripts.pory"
+	applymovement 9, DR_Finale_Chapel_Movement_1
 # 505 "data/maps/PellucaTemplarHall/scripts.pory"
 	waitmovement 9
 # 506 "data/maps/PellucaTemplarHall/scripts.pory"
-	applymovement 9, DR_Finale_Chapel_Movement_1
-# 507 "data/maps/PellucaTemplarHall/scripts.pory"
-	waitmovement 9
-# 508 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername DR_Escape_Templar_Text_0
-# 509 "data/maps/PellucaTemplarHall/scripts.pory"
 	msgbox DR_Escape_Church_Text_0
-# 510 "data/maps/PellucaTemplarHall/scripts.pory"
+# 507 "data/maps/PellucaTemplarHall/scripts.pory"
 	closemessage
-# 511 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername NULL
-# 512 "data/maps/PellucaTemplarHall/scripts.pory"
+# 508 "data/maps/PellucaTemplarHall/scripts.pory"
 	applymovement 8, DR_Finale_Chapel_Movement_2
-# 513 "data/maps/PellucaTemplarHall/scripts.pory"
+# 509 "data/maps/PellucaTemplarHall/scripts.pory"
 	waitmovement 8
-# 514 "data/maps/PellucaTemplarHall/scripts.pory"
+# 510 "data/maps/PellucaTemplarHall/scripts.pory"
 	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
-# 515 "data/maps/PellucaTemplarHall/scripts.pory"
+# 511 "data/maps/PellucaTemplarHall/scripts.pory"
 	speakername DR_Finale_Chapel_Text_7
-# 516 "data/maps/PellucaTemplarHall/scripts.pory"
+# 512 "data/maps/PellucaTemplarHall/scripts.pory"
 	msgbox DR_Escape_Church_Text_1
-# 517 "data/maps/PellucaTemplarHall/scripts.pory"
+# 513 "data/maps/PellucaTemplarHall/scripts.pory"
 	closemessage
-# 518 "data/maps/PellucaTemplarHall/scripts.pory"
+# 514 "data/maps/PellucaTemplarHall/scripts.pory"
 	hideportrait
-# 519 "data/maps/PellucaTemplarHall/scripts.pory"
+# 515 "data/maps/PellucaTemplarHall/scripts.pory"
 	speakername NULL
-# 520 "data/maps/PellucaTemplarHall/scripts.pory"
+# 516 "data/maps/PellucaTemplarHall/scripts.pory"
 	applymovement 8, DR_Finale_Chapel_Movement_6
-# 521 "data/maps/PellucaTemplarHall/scripts.pory"
+# 517 "data/maps/PellucaTemplarHall/scripts.pory"
 	waitmovement 8
-# 522 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername DR_Escape_Templar_Text_0
-# 523 "data/maps/PellucaTemplarHall/scripts.pory"
+# 518 "data/maps/PellucaTemplarHall/scripts.pory"
 	msgbox DR_Escape_Church_Text_2
-# 524 "data/maps/PellucaTemplarHall/scripts.pory"
+# 519 "data/maps/PellucaTemplarHall/scripts.pory"
 	closemessage
+# 520 "data/maps/PellucaTemplarHall/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 521 "data/maps/PellucaTemplarHall/scripts.pory"
+	speakername DR_Finale_Chapel_Text_14
+# 522 "data/maps/PellucaTemplarHall/scripts.pory"
+	msgbox DR_Escape_Church_Text_3
+# 523 "data/maps/PellucaTemplarHall/scripts.pory"
+	closemessage
+# 524 "data/maps/PellucaTemplarHall/scripts.pory"
+	hideportrait
 # 525 "data/maps/PellucaTemplarHall/scripts.pory"
 	speakername NULL
 # 526 "data/maps/PellucaTemplarHall/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 527 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername DR_Finale_Chapel_Text_14
-# 528 "data/maps/PellucaTemplarHall/scripts.pory"
-	msgbox DR_Escape_Church_Text_3
-# 529 "data/maps/PellucaTemplarHall/scripts.pory"
-	closemessage
-# 530 "data/maps/PellucaTemplarHall/scripts.pory"
-	hideportrait
-# 531 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername NULL
-# 532 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername DR_Escape_Templar_Text_0
-# 533 "data/maps/PellucaTemplarHall/scripts.pory"
 	msgbox DR_Escape_Church_Text_4
+# 527 "data/maps/PellucaTemplarHall/scripts.pory"
+	closemessage
+# 528 "data/maps/PellucaTemplarHall/scripts.pory"
+	applymovement 8, DR_Finale_Chapel_Movement_8
+# 529 "data/maps/PellucaTemplarHall/scripts.pory"
+	waitmovement 8
+# 530 "data/maps/PellucaTemplarHall/scripts.pory"
+	delay 20
+# 531 "data/maps/PellucaTemplarHall/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+# 532 "data/maps/PellucaTemplarHall/scripts.pory"
+	speakername DR_Finale_Chapel_Text_7
+# 533 "data/maps/PellucaTemplarHall/scripts.pory"
+	msgbox DR_Escape_Church_Text_5
 # 534 "data/maps/PellucaTemplarHall/scripts.pory"
 	closemessage
 # 535 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername NULL
+	hideportrait
 # 536 "data/maps/PellucaTemplarHall/scripts.pory"
-	applymovement 8, DR_Finale_Chapel_Movement_8
+	speakername NULL
 # 537 "data/maps/PellucaTemplarHall/scripts.pory"
-	waitmovement 8
+	applymovement 8, DR_Finale_Chapel_Movement_2
 # 538 "data/maps/PellucaTemplarHall/scripts.pory"
-	delay 20
+	waitmovement 8
 # 539 "data/maps/PellucaTemplarHall/scripts.pory"
 	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
 # 540 "data/maps/PellucaTemplarHall/scripts.pory"
 	speakername DR_Finale_Chapel_Text_7
 # 541 "data/maps/PellucaTemplarHall/scripts.pory"
-	msgbox DR_Escape_Church_Text_5
+	msgbox DR_Escape_Church_Text_6
 # 542 "data/maps/PellucaTemplarHall/scripts.pory"
 	closemessage
 # 543 "data/maps/PellucaTemplarHall/scripts.pory"
@@ -1054,27 +1054,27 @@ DR_Escape_Church::
 # 544 "data/maps/PellucaTemplarHall/scripts.pory"
 	speakername NULL
 # 545 "data/maps/PellucaTemplarHall/scripts.pory"
-	applymovement 8, DR_Finale_Chapel_Movement_2
-# 546 "data/maps/PellucaTemplarHall/scripts.pory"
-	waitmovement 8
-# 547 "data/maps/PellucaTemplarHall/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
-# 548 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername DR_Finale_Chapel_Text_7
-# 549 "data/maps/PellucaTemplarHall/scripts.pory"
-	msgbox DR_Escape_Church_Text_6
-# 550 "data/maps/PellucaTemplarHall/scripts.pory"
-	closemessage
-# 551 "data/maps/PellucaTemplarHall/scripts.pory"
-	hideportrait
-# 552 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername NULL
-# 553 "data/maps/PellucaTemplarHall/scripts.pory"
 	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 554 "data/maps/PellucaTemplarHall/scripts.pory"
+# 546 "data/maps/PellucaTemplarHall/scripts.pory"
 	speakername DR_Finale_Chapel_Text_14
-# 555 "data/maps/PellucaTemplarHall/scripts.pory"
+# 547 "data/maps/PellucaTemplarHall/scripts.pory"
 	msgbox DR_Escape_Church_Text_7
+# 548 "data/maps/PellucaTemplarHall/scripts.pory"
+	closemessage
+# 549 "data/maps/PellucaTemplarHall/scripts.pory"
+	hideportrait
+# 550 "data/maps/PellucaTemplarHall/scripts.pory"
+	speakername NULL
+# 551 "data/maps/PellucaTemplarHall/scripts.pory"
+	msgbox DR_Escape_Church_Text_8
+# 552 "data/maps/PellucaTemplarHall/scripts.pory"
+	closemessage
+# 553 "data/maps/PellucaTemplarHall/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
+# 554 "data/maps/PellucaTemplarHall/scripts.pory"
+	speakername DR_Finale_Chapel_Text_7
+# 555 "data/maps/PellucaTemplarHall/scripts.pory"
+	msgbox DR_Escape_Church_Text_9
 # 556 "data/maps/PellucaTemplarHall/scripts.pory"
 	closemessage
 # 557 "data/maps/PellucaTemplarHall/scripts.pory"
@@ -1082,113 +1082,113 @@ DR_Escape_Church::
 # 558 "data/maps/PellucaTemplarHall/scripts.pory"
 	speakername NULL
 # 559 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername DR_Escape_Templar_Text_0
-# 560 "data/maps/PellucaTemplarHall/scripts.pory"
-	msgbox DR_Escape_Church_Text_8
-# 561 "data/maps/PellucaTemplarHall/scripts.pory"
-	closemessage
-# 562 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername NULL
-# 563 "data/maps/PellucaTemplarHall/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
-# 564 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername DR_Finale_Chapel_Text_7
-# 565 "data/maps/PellucaTemplarHall/scripts.pory"
-	msgbox DR_Escape_Church_Text_9
-# 566 "data/maps/PellucaTemplarHall/scripts.pory"
-	closemessage
-# 567 "data/maps/PellucaTemplarHall/scripts.pory"
-	hideportrait
-# 568 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername NULL
-# 569 "data/maps/PellucaTemplarHall/scripts.pory"
 	applymovement 8, DR_Escape_Church_Movement_1
-# 570 "data/maps/PellucaTemplarHall/scripts.pory"
+# 560 "data/maps/PellucaTemplarHall/scripts.pory"
 	waitmovement 8
-# 571 "data/maps/PellucaTemplarHall/scripts.pory"
+# 561 "data/maps/PellucaTemplarHall/scripts.pory"
 	playse SE_EXIT
-# 572 "data/maps/PellucaTemplarHall/scripts.pory"
+# 562 "data/maps/PellucaTemplarHall/scripts.pory"
 	removeobject 8
-# 573 "data/maps/PellucaTemplarHall/scripts.pory"
+# 563 "data/maps/PellucaTemplarHall/scripts.pory"
 	setflag FLAG_DR_HIDE_ESCAPE_CADMUS
-# 574 "data/maps/PellucaTemplarHall/scripts.pory"
+# 564 "data/maps/PellucaTemplarHall/scripts.pory"
 	applymovement 9, DR_Finale_Chapel_Movement_0
-# 575 "data/maps/PellucaTemplarHall/scripts.pory"
+# 565 "data/maps/PellucaTemplarHall/scripts.pory"
 	waitmovement 9
-# 576 "data/maps/PellucaTemplarHall/scripts.pory"
+# 566 "data/maps/PellucaTemplarHall/scripts.pory"
 	setflag FLAG_DR_CHURCH_SCENE_DONE
-# 577 "data/maps/PellucaTemplarHall/scripts.pory"
+# 567 "data/maps/PellucaTemplarHall/scripts.pory"
 	releaseall
 	end
 
 
 DR_Escape_Opal::
-# 582 "data/maps/PellucaTemplarHall/scripts.pory"
+# 572 "data/maps/PellucaTemplarHall/scripts.pory"
 	lockall
-# 583 "data/maps/PellucaTemplarHall/scripts.pory"
+# 573 "data/maps/PellucaTemplarHall/scripts.pory"
 	setvar VAR_TEMP_A, 3
-# 584 "data/maps/PellucaTemplarHall/scripts.pory"
+# 574 "data/maps/PellucaTemplarHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, DR_Finale_Chapel_Movement_2
-# 585 "data/maps/PellucaTemplarHall/scripts.pory"
+# 575 "data/maps/PellucaTemplarHall/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 586 "data/maps/PellucaTemplarHall/scripts.pory"
+# 576 "data/maps/PellucaTemplarHall/scripts.pory"
 	delay 20
-# 587 "data/maps/PellucaTemplarHall/scripts.pory"
+# 577 "data/maps/PellucaTemplarHall/scripts.pory"
 	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
-# 588 "data/maps/PellucaTemplarHall/scripts.pory"
+# 578 "data/maps/PellucaTemplarHall/scripts.pory"
 	speakername DR_Finale_Chapel_Text_7
-# 589 "data/maps/PellucaTemplarHall/scripts.pory"
+# 579 "data/maps/PellucaTemplarHall/scripts.pory"
 	msgbox DR_Escape_Opal_Text_0
-# 590 "data/maps/PellucaTemplarHall/scripts.pory"
+# 580 "data/maps/PellucaTemplarHall/scripts.pory"
 	closemessage
-# 591 "data/maps/PellucaTemplarHall/scripts.pory"
+# 581 "data/maps/PellucaTemplarHall/scripts.pory"
 	hideportrait
-# 592 "data/maps/PellucaTemplarHall/scripts.pory"
+# 582 "data/maps/PellucaTemplarHall/scripts.pory"
 	speakername NULL
-# 593 "data/maps/PellucaTemplarHall/scripts.pory"
+# 583 "data/maps/PellucaTemplarHall/scripts.pory"
 	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 594 "data/maps/PellucaTemplarHall/scripts.pory"
+# 584 "data/maps/PellucaTemplarHall/scripts.pory"
 	speakername DR_Finale_Chapel_Text_14
-# 595 "data/maps/PellucaTemplarHall/scripts.pory"
+# 585 "data/maps/PellucaTemplarHall/scripts.pory"
 	msgbox DR_Escape_Opal_Text_1
-# 596 "data/maps/PellucaTemplarHall/scripts.pory"
+# 586 "data/maps/PellucaTemplarHall/scripts.pory"
 	closemessage
-# 597 "data/maps/PellucaTemplarHall/scripts.pory"
+# 587 "data/maps/PellucaTemplarHall/scripts.pory"
 	hideportrait
-# 598 "data/maps/PellucaTemplarHall/scripts.pory"
+# 588 "data/maps/PellucaTemplarHall/scripts.pory"
 	speakername NULL
-# 599 "data/maps/PellucaTemplarHall/scripts.pory"
+# 589 "data/maps/PellucaTemplarHall/scripts.pory"
 	playfanfare MUS_OBTAIN_ITEM
-# 600 "data/maps/PellucaTemplarHall/scripts.pory"
+# 590 "data/maps/PellucaTemplarHall/scripts.pory"
 	msgbox DR_Escape_Opal_Text_2
-# 601 "data/maps/PellucaTemplarHall/scripts.pory"
+# 591 "data/maps/PellucaTemplarHall/scripts.pory"
 	closemessage
-# 602 "data/maps/PellucaTemplarHall/scripts.pory"
+# 592 "data/maps/PellucaTemplarHall/scripts.pory"
 	waitfanfare
-# 603 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername DR_Escape_Templar_Text_0
-# 604 "data/maps/PellucaTemplarHall/scripts.pory"
+# 593 "data/maps/PellucaTemplarHall/scripts.pory"
 	msgbox DR_Escape_Opal_Text_3
-# 605 "data/maps/PellucaTemplarHall/scripts.pory"
+# 594 "data/maps/PellucaTemplarHall/scripts.pory"
 	closemessage
-# 606 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername NULL
-# 607 "data/maps/PellucaTemplarHall/scripts.pory"
+# 595 "data/maps/PellucaTemplarHall/scripts.pory"
 	applymovement 8, DR_Finale_Chapel_Movement_8
-# 608 "data/maps/PellucaTemplarHall/scripts.pory"
+# 596 "data/maps/PellucaTemplarHall/scripts.pory"
 	waitmovement 8
-# 609 "data/maps/PellucaTemplarHall/scripts.pory"
+# 597 "data/maps/PellucaTemplarHall/scripts.pory"
 	delay 16
-# 610 "data/maps/PellucaTemplarHall/scripts.pory"
+# 598 "data/maps/PellucaTemplarHall/scripts.pory"
 	applymovement 8, DR_Finale_Chapel_Movement_0
-# 611 "data/maps/PellucaTemplarHall/scripts.pory"
+# 599 "data/maps/PellucaTemplarHall/scripts.pory"
 	waitmovement 8
+# 600 "data/maps/PellucaTemplarHall/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+# 601 "data/maps/PellucaTemplarHall/scripts.pory"
+	speakername DR_Finale_Chapel_Text_7
+# 602 "data/maps/PellucaTemplarHall/scripts.pory"
+	msgbox DR_Escape_Opal_Text_4
+# 603 "data/maps/PellucaTemplarHall/scripts.pory"
+	closemessage
+# 604 "data/maps/PellucaTemplarHall/scripts.pory"
+	hideportrait
+# 605 "data/maps/PellucaTemplarHall/scripts.pory"
+	speakername NULL
+# 606 "data/maps/PellucaTemplarHall/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 607 "data/maps/PellucaTemplarHall/scripts.pory"
+	speakername DR_Finale_Chapel_Text_14
+# 608 "data/maps/PellucaTemplarHall/scripts.pory"
+	msgbox DR_Escape_Opal_Text_5
+# 609 "data/maps/PellucaTemplarHall/scripts.pory"
+	closemessage
+# 610 "data/maps/PellucaTemplarHall/scripts.pory"
+	hideportrait
+# 611 "data/maps/PellucaTemplarHall/scripts.pory"
+	speakername NULL
 # 612 "data/maps/PellucaTemplarHall/scripts.pory"
 	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
 # 613 "data/maps/PellucaTemplarHall/scripts.pory"
 	speakername DR_Finale_Chapel_Text_7
 # 614 "data/maps/PellucaTemplarHall/scripts.pory"
-	msgbox DR_Escape_Opal_Text_4
+	msgbox DR_Escape_Opal_Text_6
 # 615 "data/maps/PellucaTemplarHall/scripts.pory"
 	closemessage
 # 616 "data/maps/PellucaTemplarHall/scripts.pory"
@@ -1196,11 +1196,11 @@ DR_Escape_Opal::
 # 617 "data/maps/PellucaTemplarHall/scripts.pory"
 	speakername NULL
 # 618 "data/maps/PellucaTemplarHall/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
 # 619 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername DR_Finale_Chapel_Text_14
+	speakername DR_Finale_Chapel_Text_7
 # 620 "data/maps/PellucaTemplarHall/scripts.pory"
-	msgbox DR_Escape_Opal_Text_5
+	msgbox DR_Escape_Opal_Text_7
 # 621 "data/maps/PellucaTemplarHall/scripts.pory"
 	closemessage
 # 622 "data/maps/PellucaTemplarHall/scripts.pory"
@@ -1208,42 +1208,18 @@ DR_Escape_Opal::
 # 623 "data/maps/PellucaTemplarHall/scripts.pory"
 	speakername NULL
 # 624 "data/maps/PellucaTemplarHall/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
-# 625 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername DR_Finale_Chapel_Text_7
-# 626 "data/maps/PellucaTemplarHall/scripts.pory"
-	msgbox DR_Escape_Opal_Text_6
-# 627 "data/maps/PellucaTemplarHall/scripts.pory"
-	closemessage
-# 628 "data/maps/PellucaTemplarHall/scripts.pory"
-	hideportrait
-# 629 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername NULL
-# 630 "data/maps/PellucaTemplarHall/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
-# 631 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername DR_Finale_Chapel_Text_7
-# 632 "data/maps/PellucaTemplarHall/scripts.pory"
-	msgbox DR_Escape_Opal_Text_7
-# 633 "data/maps/PellucaTemplarHall/scripts.pory"
-	closemessage
-# 634 "data/maps/PellucaTemplarHall/scripts.pory"
-	hideportrait
-# 635 "data/maps/PellucaTemplarHall/scripts.pory"
-	speakername NULL
-# 636 "data/maps/PellucaTemplarHall/scripts.pory"
 	applymovement 8, DR_Escape_Opal_Movement_0
-# 637 "data/maps/PellucaTemplarHall/scripts.pory"
+# 625 "data/maps/PellucaTemplarHall/scripts.pory"
 	waitmovement 8
-# 638 "data/maps/PellucaTemplarHall/scripts.pory"
+# 626 "data/maps/PellucaTemplarHall/scripts.pory"
 	playse SE_EXIT
-# 639 "data/maps/PellucaTemplarHall/scripts.pory"
+# 627 "data/maps/PellucaTemplarHall/scripts.pory"
 	removeobject 8
-# 640 "data/maps/PellucaTemplarHall/scripts.pory"
+# 628 "data/maps/PellucaTemplarHall/scripts.pory"
 	setflag FLAG_DR_HIDE_ESCAPE_CADMUS
-# 641 "data/maps/PellucaTemplarHall/scripts.pory"
+# 629 "data/maps/PellucaTemplarHall/scripts.pory"
 	setflag FLAG_DR_OPAL_SHOWN
-# 642 "data/maps/PellucaTemplarHall/scripts.pory"
+# 630 "data/maps/PellucaTemplarHall/scripts.pory"
 	releaseall
 	end
 
@@ -1450,65 +1426,65 @@ DR_Finale_Chapel_Movement_16:
 	walk_down
 	step_end
 
-# 501 "data/maps/PellucaTemplarHall/scripts.pory"
+# 499 "data/maps/PellucaTemplarHall/scripts.pory"
 DR_Escape_Church_Movement_0:
-# 501 "data/maps/PellucaTemplarHall/scripts.pory"
+# 499 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_up
-# 501 "data/maps/PellucaTemplarHall/scripts.pory"
+# 499 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_up
-# 501 "data/maps/PellucaTemplarHall/scripts.pory"
+# 499 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_up
-# 501 "data/maps/PellucaTemplarHall/scripts.pory"
+# 499 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_up
-# 501 "data/maps/PellucaTemplarHall/scripts.pory"
+# 499 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_up
-# 501 "data/maps/PellucaTemplarHall/scripts.pory"
+# 499 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_up
-# 501 "data/maps/PellucaTemplarHall/scripts.pory"
+# 499 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_up
 	step_end
 
-# 569 "data/maps/PellucaTemplarHall/scripts.pory"
+# 559 "data/maps/PellucaTemplarHall/scripts.pory"
 DR_Escape_Church_Movement_1:
-# 569 "data/maps/PellucaTemplarHall/scripts.pory"
+# 559 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
-# 569 "data/maps/PellucaTemplarHall/scripts.pory"
+# 559 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_right
-# 569 "data/maps/PellucaTemplarHall/scripts.pory"
+# 559 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
-# 569 "data/maps/PellucaTemplarHall/scripts.pory"
+# 559 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
-# 569 "data/maps/PellucaTemplarHall/scripts.pory"
+# 559 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
-# 569 "data/maps/PellucaTemplarHall/scripts.pory"
+# 559 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
-# 569 "data/maps/PellucaTemplarHall/scripts.pory"
+# 559 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
-# 569 "data/maps/PellucaTemplarHall/scripts.pory"
+# 559 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
-# 569 "data/maps/PellucaTemplarHall/scripts.pory"
+# 559 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
-# 569 "data/maps/PellucaTemplarHall/scripts.pory"
+# 559 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
-# 569 "data/maps/PellucaTemplarHall/scripts.pory"
+# 559 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
 	step_end
 
-# 636 "data/maps/PellucaTemplarHall/scripts.pory"
+# 624 "data/maps/PellucaTemplarHall/scripts.pory"
 DR_Escape_Opal_Movement_0:
-# 636 "data/maps/PellucaTemplarHall/scripts.pory"
+# 624 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
-# 636 "data/maps/PellucaTemplarHall/scripts.pory"
+# 624 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
-# 636 "data/maps/PellucaTemplarHall/scripts.pory"
+# 624 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
-# 636 "data/maps/PellucaTemplarHall/scripts.pory"
+# 624 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
-# 636 "data/maps/PellucaTemplarHall/scripts.pory"
+# 624 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
-# 636 "data/maps/PellucaTemplarHall/scripts.pory"
+# 624 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
-# 636 "data/maps/PellucaTemplarHall/scripts.pory"
+# 624 "data/maps/PellucaTemplarHall/scripts.pory"
 	walk_down
 	step_end
 
@@ -1908,35 +1884,31 @@ DR_Finale_Chapel_Text_56:
 	.string "you were on your way.$"
 
 DR_Escape_Templar_Text_0:
-# 485 "data/maps/PellucaTemplarHall/scripts.pory"
-	.string "Templar$"
-
-DR_Escape_Templar_Text_1:
-# 487 "data/maps/PellucaTemplarHall/scripts.pory"
+# 486 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "No one goes down without the Vizier's\n"
 	.string "leave. Not that many would care to.$"
 
-DR_Escape_Templar_Text_2:
-# 489 "data/maps/PellucaTemplarHall/scripts.pory"
+DR_Escape_Templar_Text_1:
+# 488 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "We've tied a rope off below, beside\n"
 	.string "where you'll land. Just climb it when you\l"
 	.string "want to come back up.$"
 
 DR_Escape_Church_Text_0:
-# 509 "data/maps/PellucaTemplarHall/scripts.pory"
+# 506 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "Rainhawk. Mind your step. The\n"
 	.string "foundation has been shattered and you\l"
 	.string "could fall through without a word into\l"
 	.string "the abyss below.$"
 
 DR_Escape_Church_Text_1:
-# 516 "data/maps/PellucaTemplarHall/scripts.pory"
+# 512 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "Surely her explosives couldn't have\n"
 	.string "been this strong. Maybe enough to\l"
 	.string "collapse the jail, but-$"
 
 DR_Escape_Church_Text_2:
-# 523 "data/maps/PellucaTemplarHall/scripts.pory"
+# 518 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "No, Vizier. The blast tore through the\n"
 	.string "back wall of the cell... and as you can\l"
 	.string "see, it has compounded a large-scale\l"
@@ -1950,12 +1922,12 @@ DR_Escape_Church_Text_2:
 	.string "before the dust had even settled.$"
 
 DR_Escape_Church_Text_3:
-# 528 "data/maps/PellucaTemplarHall/scripts.pory"
+# 522 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "...To be fair, she said she wouldn't stay\n"
 	.string "in a cell for long.$"
 
 DR_Escape_Church_Text_4:
-# 533 "data/maps/PellucaTemplarHall/scripts.pory"
+# 526 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "There is nothing comedic about this.\n"
 	.string "The explosion has opened a great chasm\l"
 	.string "into some undiscovered icy hell below,\l"
@@ -1965,7 +1937,7 @@ DR_Escape_Church_Text_4:
 	.string "at any moment.$"
 
 DR_Escape_Church_Text_5:
-# 541 "data/maps/PellucaTemplarHall/scripts.pory"
+# 533 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "That girl's powder did not make these\n"
 	.string "cracks. It only woke them. I saw them in\l"
 	.string "the cell room this very morning...\p"
@@ -1974,7 +1946,7 @@ DR_Escape_Church_Text_5:
 	.string "there.$"
 
 DR_Escape_Church_Text_6:
-# 549 "data/maps/PellucaTemplarHall/scripts.pory"
+# 541 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "What say you, Rainhawk? I must send\n"
 	.string "word to the Templar leadership at the\l"
 	.string "Citadel. Can you descend a little ways\l"
@@ -1982,12 +1954,12 @@ DR_Escape_Church_Text_6:
 	.string "below?$"
 
 DR_Escape_Church_Text_7:
-# 555 "data/maps/PellucaTemplarHall/scripts.pory"
+# 547 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "...Cave exploration isn't really my\n"
 	.string "speciality, but I can take a look.$"
 
 DR_Escape_Church_Text_8:
-# 560 "data/maps/PellucaTemplarHall/scripts.pory"
+# 551 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "We've tied a rope off below, beside\n"
 	.string "where you'll land. Just climb it when you\l"
 	.string "want to come back up. I will watch over\l"
@@ -1996,21 +1968,21 @@ DR_Escape_Church_Text_8:
 	.string "problems.$"
 
 DR_Escape_Church_Text_9:
-# 565 "data/maps/PellucaTemplarHall/scripts.pory"
+# 555 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "Take care down there. If you find\n"
 	.string "nothing but ice, come straight back to\l"
 	.string "us. I will return after I have sent for\l"
 	.string "assistance.$"
 
 DR_Escape_Opal_Text_0:
-# 589 "data/maps/PellucaTemplarHall/scripts.pory"
+# 579 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "By the beasts, what happened down\n"
 	.string "there, Rainhawk? We heard the whole\l"
 	.string "church groan beneath us, and then... was\l"
 	.string "that singing?$"
 
 DR_Escape_Opal_Text_1:
-# 595 "data/maps/PellucaTemplarHall/scripts.pory"
+# 585 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "I can scarcely believe it myself.\n"
 	.string "There's a shrine below us, older than\l"
 	.string "anything I've ever seen. A statue of\l"
@@ -2019,19 +1991,19 @@ DR_Escape_Opal_Text_1:
 	.string "and this fell from it.$"
 
 DR_Escape_Opal_Text_2:
-# 600 "data/maps/PellucaTemplarHall/scripts.pory"
+# 590 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "{PLAYER} showed them the Sparkling\n"
 	.string "Opal.$"
 
 DR_Escape_Opal_Text_3:
-# 604 "data/maps/PellucaTemplarHall/scripts.pory"
+# 593 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "Arceus preserve us... A shrine to the\n"
 	.string "Lord beneath our very floor, older than\l"
 	.string "the church itself? Vizier, if this is\l"
 	.string "what I think it is...$"
 
 DR_Escape_Opal_Text_4:
-# 614 "data/maps/PellucaTemplarHall/scripts.pory"
+# 602 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "Then it is not for us to analyse here.\n"
 	.string "Archbishop Ambrose must see this with\l"
 	.string "his own eyes as soon as possible... and\l"
@@ -2040,12 +2012,12 @@ DR_Escape_Opal_Text_4:
 	.string "know of these developments.$"
 
 DR_Escape_Opal_Text_5:
-# 620 "data/maps/PellucaTemplarHall/scripts.pory"
+# 608 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "How convenient. It's only a little north\n"
 	.string "of Mirroh, is it not?$"
 
 DR_Escape_Opal_Text_6:
-# 626 "data/maps/PellucaTemplarHall/scripts.pory"
+# 614 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "Essentially, yes. The Templar Citadel\n"
 	.string "lies east of the fork on Route 13, past\l"
 	.string "Mirroh. The Archbishop will not receive\l"
@@ -2054,7 +2026,7 @@ DR_Escape_Opal_Text_6:
 	.string "Opal close, and speak of it to no one.$"
 
 DR_Escape_Opal_Text_7:
-# 632 "data/maps/PellucaTemplarHall/scripts.pory"
+# 620 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "Not quite the start to your journey I\n"
 	.string "had in mind, but I suppose the\l"
 	.string "circumstances could be worse. Tread\l"

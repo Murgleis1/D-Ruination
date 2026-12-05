@@ -19,9 +19,10 @@ def F(t):
 PORT = {'Cadmus': 'CADMUS', 'Nomad': 'OSRID'}
 
 def say(who, text, expr='NEUTRAL'):
-    """a portrait line with its nameplate; the Templar (no portrait) keeps the label the cell scene gives him"""
+    """a portrait line with its nameplate; the Templar (no portrait) has no nameplate in the church (user 2026-12-05:
+    unnecessary there)"""
     if who == 'Templar':
-        return '    speakername("Templar")\n    msgbox(%s)\n    closemessage\n    speakername(NULL)\n' % F(text)
+        return '    msgbox(%s)\n    closemessage\n' % F(text)
     return ('    showportrait(PORTRAIT_%s, PORTRAIT_EXPR_%s)\n    speakername("%s")\n    msgbox(%s)\n    closemessage\n'
             '    hideportrait\n    speakername(NULL)\n' % (PORT[who], expr, who, F(text)))
 
@@ -107,14 +108,12 @@ script DR_Escape_Person {
 script DR_Escape_Templar {
     lock
     faceplayer
-    speakername("Templar")
     if (flag(FLAG_DR_OPAL_SHOWN)) {
         msgbox(%(after)s)
     } else {
         msgbox(%(rope)s)
     }
     closemessage
-    speakername(NULL)
     release
     end
 }
