@@ -3,7 +3,12 @@ the ledge; the plateau path to the cave mouth; into 1F and back out; the bridge 
 down from the foot; the secret ladder's rock in place; back down to Route 13."""
 import sys, gzip
 sys.path.insert(0, '/home/claude/scratch/dorm')
-from walklib import GBA, go, where
+from walklib import GBA, where
+import walklib as _wl
+def go(g, m, t, **k):                                    # (a wild battle mid-path ends a go early: try again)
+    for _ in range(4):
+        if _wl.go(g, m, t, **k): return True
+    return False
 import walklib, struct, re
 # wild battles: the mountain keeps Dreamstone Mysteries' encounters until stage 5; the walk runs from them (B moves
 # the text on and backs out of any submenu; RIGHT, DOWN is RUN in the action menu)
@@ -30,7 +35,15 @@ def step(g, d): _step(g, d); flee(g)
 walklib.step = step
 from PIL import Image, ImageDraw
 g = GBA('/home/claude/repo/codebase/pokeemerald.gba')
-g.restore(gzip.decompress(open('/home/claude/scratch/r13/route13_entry.state', 'rb').read())); g.run(10)
+# (2026-12-04: from any Chapter 1 save past Pelluca's west gate, warped to the top of Route 13: the chained Route 13
+# state rotted as story scenes were added on the way)
+sys.path.insert(0, '/home/claude/repo/tools/playtest'); from dr_warp import warp
+g.restore(gzip.decompress(open('/home/claude/scratch/r11/r11_entry.state', 'rb').read())); g.run(10)
+import dr_consts                                          # (the lookout who stands in the cave mouth until his scene:
+_f = dr_consts.const('FLAG_DR_MM_LOOKOUT_FLED')           # walked by mt_mirroh_people_walk; here he has fled)
+_st = bytearray(g.state()); _sb1 = struct.unpack_from('<I', _st, 0x19000 + 0x6A08)[0]
+_st[0x21000 + _sb1 - 0x02000000 + dr_consts.saveblock1_offsets()[0] + _f // 8] |= 1 << (_f % 8); g.restore(bytes(_st))
+warp(g, 'MtMirrohExterior', 38, 77)   # (Route 13's exit has the Templar gate scene since; walked by r13_mirroh_templar_walk)
 shots = []; ok_all = True
 def shot(n): g.run(20); shots.append((n, g.frame().copy()))
 def press(d, n=1, wait=40):
@@ -40,7 +53,7 @@ def check(name, cond, info=''):
     global ok_all
     print('%-46s %s %s' % (name, 'ok' if cond else 'PROBLEM', info)); ok_all &= bool(cond)
 X = 'MtMirrohExterior'
-go(g, 'Route13', (8, 1), log=lambda *a: None); press('UP', wait=200); p = where(g); shot('arrived at the foot')
+p = where(g); shot('arrived at the foot')
 check('Route 13 fades onto the foot', p[0][0] in (38, 39) and p[0][1] >= 77, p); mx = p[1]
 
 r = go(g, X, (37, 44), log=lambda *a: None); check('up the stair past the ledge', r, where(g)); shot('the stair up')

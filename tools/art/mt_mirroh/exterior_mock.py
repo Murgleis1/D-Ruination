@@ -23,6 +23,8 @@ BASE = os.path.join(REPO, 'assets', 'mt_mirroh_reference', 'dm_exterior.png')
 DOJO = {(x, y) for x in range(33, 49) for y in range(4, 12)}
 LOWER_MOUTH = [(11, 64), (11, 65)]
 CAVE = (13, 10)
+POCKET, POCKET_SRC = [(12, 27), (13, 27), (14, 27), (15, 27)], (13, 28)   # (a sealed snow pocket in the cliff, and the
+# rounded cliff end beside it: filled with the plain cliff face from the row below)
 # the secret way down to B1F, Alaric's ritual site (user 2026-11-23: right by the main entrance into the mountain): a
 # ladder hole in the ice west of the cave mouth, above two rocks, under a Rock Smash rock (an object, placed by the build;
 # Rock Smash comes later in the game, so in Chapter 1 the rock stays)
@@ -89,8 +91,14 @@ def compose():
     tree |= DOJO
     for x in range(W):                                              # (the top edge closed: pinewood)
         if not solid[0, x]: tree |= {(x, 0)}
-    plain_snow = {(x, y) for (x, y) in snow_cells if min(cells[(x, y)][3:6]) > 225 and max(cells[(x, y)][3:6]) - min(cells[(x, y)][3:6]) < 20}
-    plain_ice = {(x, y) for (x, y) in ice_cells if not (cells[(x, y)][4] - cells[(x, y)][3] > 10)}
+    # (user 2026-12-04, broken formations: the cell average let through cells with a grass sprig or a twig in them,
+    # and copied under a pine they poked out round its crown; a plain cell now has no green and no dark pixel at all)
+    def spotless(x, y, darkest):
+        c = cell_of(dm, x, y).astype(int)
+        return not ((c[..., 1] - c[..., 0] > 20) & (c[..., 1] >= c[..., 2] - 10)).any() and c.sum(-1).min() > darkest
+    plain_snow = {(x, y) for (x, y) in snow_cells if min(cells[(x, y)][3:6]) > 225 and max(cells[(x, y)][3:6]) - min(cells[(x, y)][3:6]) < 20
+                  and spotless(x, y, 450)}
+    plain_ice = {(x, y) for (x, y) in ice_cells if not (cells[(x, y)][4] - cells[(x, y)][3] > 10) and spotless(x, y, 300)}
     def ground_near(x, y, pool, default):
         for r in range(1, 12):                                  # (the nearest plain ground of that kind: DM's own texture)
             for n in ((x - r, y), (x + r, y), (x, y - r), (x, y + r)):
@@ -165,6 +173,17 @@ def compose():
                     if not ((nb[..., 1] - nb[..., 0] > 20) & (nb[..., 1] >= nb[..., 2] - 10)).any():
                         reg[gm] = nb[gm]; break
             else: reg[gm] = ICE[gm]
+    # (user 2026-12-04, broken trees) DM's pine tips peeking into the open snow above its pines (they stood a cell
+    # over their foot): the green and the snow on it painted out with the plain ground beside, as over the cliffs
+    from scipy.ndimage import binary_dilation as _bd
+    for (x, y), (col, el, b, r, g, bl) in cells.items():
+        if col != 0 or (x, y) in tree or b == 'MB_TALL_GRASS' or not any((x + d, y + 1) in tree for d in (-1, 0, 1)): continue
+        reg = img[y * 16:y * 16 + 16, x * 16:x * 16 + 16]; rr = reg.astype(int)
+        gm = (rr[..., 1] - rr[..., 0] > 20) & (rr[..., 1] >= rr[..., 2] - 10)
+        if not gm.any(): continue
+        gm = gm | (_bd(gm, iterations=1) & (rr.sum(-1) < 640))
+        fill = ground_near(x, y, plain_ice, ICE) if b == 'MB_MOUNTAIN_TOP' else ground_near(x, y, plain_snow, SNOW)
+        reg[gm] = fill[gm]
     # its tall grass: Route 13's ice grass, on DM's snow
     grass = mm.cut_ids('ef', [[0xf0]], EFG)[0][0]
     for y in range(H):
@@ -193,6 +212,13 @@ def compose():
     from scipy.ndimage import binary_fill_holes
     m = binary_fill_holes(m)
     x, y = SECRET; reg = img[y * 16:y * 16 + 16, x * 16:x * 16 + 16]; reg[m] = lad[m]
+    # (user 2026-12-04): a pocket of snow sealed inside the ice cliff (DM's, never reached) read as a hole in the
+    # cliff: the plain cliff face below carries on, solid (a copy of the cliff end beside it showed a row of rounded
+    # bases mid-cliff)
+    sx, sy = POCKET_SRC; src = img[sy * 16:sy * 16 + 16, sx * 16:sx * 16 + 16].copy()
+    for (x, y) in POCKET:
+        img[y * 16:y * 16 + 16, x * 16:x * 16 + 16] = src
+        solid[y, x] = True; beh[y, x] = 0
     print('lone wood cells (shrubs):', len(lone_shrub))
     return img, solid, beh
 
