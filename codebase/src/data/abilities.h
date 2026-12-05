@@ -2414,7 +2414,7 @@ const struct Ability gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_EELEVATE] =
     {
         .name = _("Eelevate"),
-        .description = COMPOUND_STRING("Floats; KOs boost best stat."),
+        .description = COMPOUND_STRING("Floats; KOs boost top stat."),
         .aiRating = 8,
         .breakable = TRUE,
     },

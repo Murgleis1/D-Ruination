@@ -1163,13 +1163,9 @@ static bool8 TryProduceOrHatchEgg(struct DayCare *daycare)
             daycare->mons[i].steps++, validEggs++;
     }
 
-    // Check if an egg should be produced
-    if (daycare->offspringPersonality == 0 && validEggs == DAYCARE_MON_COUNT && (daycare->mons[1].steps & 0xFF) == 0xFF)
-    {
-        u8 compatibility = ModifyBreedingScoreForOvalCharm(GetDaycareCompatibilityScore(daycare));
-        if (compatibility > (Random() * 100u) / USHRT_MAX)
-            TriggerPendingDaycareEgg();
-    }
+    // Dreamstone Ruination has no breeding (user 2026-12-05): the Day Care never produces an egg. Gift eggs still
+    // hatch by walking, below.
+    (void)validEggs;
 
     // Try to hatch Egg
     daycare->stepCounter++;

@@ -266,8 +266,10 @@ void HyperTrain(struct ScriptContext *ctx)
 
     if (stat < NUM_STATS && partyIndex < PARTY_SIZE)
     {
-        bool32 data = 31;
-        SetMonData(&gPlayerParty[partyIndex], MON_DATA_HP_IV + stat, &data);
+        // (the imported codebase wrote 31 into the IV, overwriting it; Hyper Training sets the stat's Hyper Trained flag,
+        // which counts it as 31 in stat calculation and keeps the true IV)
+        bool32 data = TRUE;
+        SetMonData(&gPlayerParty[partyIndex], MON_DATA_HYPER_TRAINED_HP + stat, &data);
         CalculateMonStats(&gPlayerParty[partyIndex]);
     }
 }

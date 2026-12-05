@@ -17941,16 +17941,15 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         // Dreamstone Ruination — Cormorian variant.
         // Repurposed as Baxcalibur's late-game signature (Lv 77).
         // Zacian does not appear in Ruination; this overwrite is safe.
-        // TODO(Ruination): wire the Fairy-effectiveness override in
-        // src/battle_util.c damage-calc path (parallels Freeze-Dry's
-        // type-override pattern). Stats below are final; effect is stub.
+        // Its type override (super-effective on Fairy regardless of the resolved type) is the engine's
+        // EFFECT_SUPER_EFFECTIVE_ON_ARG, as Freeze-Dry's on Water (wired 2026-12-05).
         // PP normalized to 10 (consistent across the three Lv 77 starter aces:
         // Behemoth Blade / Moongeist Beam / Sunsteel Strike).
         .name = COMPOUND_STRING("Behemoth Blade"),
         .description = COMPOUND_STRING(
-            "Strikes as a Cormorian dragon-\n"
-            "sword. Super-effective on Fairy."),
-        .effect = EFFECT_HIT,
+            "Strikes as a dragon-sword.\n"
+            "Super-effective on Fairy."),
+        .effect = EFFECT_SUPER_EFFECTIVE_ON_ARG,
         .power = 120,
         .type = TYPE_DRAGON,
         .accuracy = 95,
@@ -17958,6 +17957,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .target = MOVE_TARGET_SELECTED,
         .priority = 0,
         .category = DAMAGE_CATEGORY_PHYSICAL,
+        .argument = { .type = TYPE_FAIRY },
         .makesContact = TRUE,
         .slicingMove = TRUE,
         .metronomeBanned = TRUE,
@@ -17986,20 +17986,13 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         // Zamazenta does not appear in Ruination; this overwrite
         // of the canonical Zamazenta-Crowned signature is safe.
         //
-        // TODO(Ruination): wire the Steel-effectiveness override in
-        // src/battle_util.c damage-calc path. The override forces
-        // super-effective damage on Steel targets REGARDLESS of
-        // resolved type at use-time. Crucial when Pixilate retypes
-        // Behemoth Bash to Fairy (Steel resists Fairy, but the
-        // override forces 2x effectiveness anyway). Mirrors the
-        // pattern of Behemoth Blade (Fairy override) and Mountain
-        // Gale (Water override). Stats below are final; effect
-        // is stub.
+        // Its type override (super-effective on Steel regardless of the resolved type) is the engine's
+        // EFFECT_SUPER_EFFECTIVE_ON_ARG, as Freeze-Dry's on Water (wired 2026-12-05).
         .name = COMPOUND_STRING("Behemoth Bash"),
         .description = COMPOUND_STRING(
             "Cormorian anti-Steel hammer.\n"
-            "Crushes Steel-type defenses."),
-        .effect = EFFECT_HIT,
+            "Crushes Steel defenses."),
+        .effect = EFFECT_SUPER_EFFECTIVE_ON_ARG,
         .power = 100,
         .type = TYPE_NORMAL,
         .accuracy = 95,
@@ -18007,6 +18000,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .target = MOVE_TARGET_SELECTED,
         .priority = 0,
         .category = DAMAGE_CATEGORY_PHYSICAL,
+        .argument = { .type = TYPE_STEEL },
         .makesContact = TRUE,
         .metronomeBanned = TRUE,
         .copycatBanned = TRUE,
@@ -19294,15 +19288,13 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         // Master-Tutor-taught move that gates the Arctibax -> Baxcalibur
         // evolution at Lv 45+. Buffed power/accuracy/PP and given a
         // Freeze-Dry-style type override.
-        // TODO(Ruination): wire the Water-effectiveness override in
-        // src/battle_util.c damage-calc path (mirror Freeze-Dry's
-        // existing type-override pattern). Stats below are final;
-        // effect is stub.
+        // Its type override (super-effective on Water regardless of the resolved type) is the engine's
+        // EFFECT_SUPER_EFFECTIVE_ON_ARG, as Freeze-Dry's on Water (wired 2026-12-05).
         .name = COMPOUND_STRING("Mountain Gale"),
         .description = COMPOUND_STRING(
-            "Giant ice chunks crush the foe.\n"
+            "Giant ice chunks crush foes.\n"
             "May flinch. Hits Water hard."),
-        .effect = EFFECT_HIT,
+        .effect = EFFECT_SUPER_EFFECTIVE_ON_ARG,
         .power = 95,
         .type = TYPE_ICE,
         .accuracy = 95,
@@ -19310,6 +19302,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .target = MOVE_TARGET_SELECTED,
         .priority = 0,
         .category = DAMAGE_CATEGORY_PHYSICAL,
+        .argument = { .type = TYPE_WATER },
         .additionalEffects = ADDITIONAL_EFFECTS({
             .moveEffect = MOVE_EFFECT_FLINCH,
             .chance = 33,

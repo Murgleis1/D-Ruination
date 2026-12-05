@@ -8322,9 +8322,9 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .weight = 10,
         .description = COMPOUND_STRING(
             "It lures Pokémon in with its pattern that\n"
-            "looks just like a Poké Sphere, then releases\n"
-            "its poison spores. Why it resembles a\n"
-            "Poké Sphere is unknown."),
+            "looks just like a Poké Sphere, then\n"
+            "releases its poison spores. Why it\n"
+            "resembles a Poké Sphere is unknown."),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,

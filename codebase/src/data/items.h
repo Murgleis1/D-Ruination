@@ -191,8 +191,8 @@ const struct Item gItemsInfo[] =
         .name = _("Great Sphere"),
         .price = 600,
         .description = COMPOUND_STRING(
-            "A good Sphere with a\n"
-            "higher catch rate\n"
+            "A good Sphere with\n"
+            "a higher catch rate\n"
             "than a Poké Sphere."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
@@ -207,9 +207,9 @@ const struct Item gItemsInfo[] =
         .name = _("Ultra Sphere"),
         .price = (I_PRICE >= GEN_7) ? 800 : 1200,
         .description = COMPOUND_STRING(
-            "A better Sphere with\n"
-            "a higher catch rate\n"
-            "than a Great Sphere."),
+            "Even better than a\n"
+            "Great Sphere at\n"
+            "catching Pokémon."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -271,8 +271,8 @@ const struct Item gItemsInfo[] =
         .name = _("Net Sphere"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "A Sphere that works\n"
-            "well on Water- and\n"
+            "Works well on\n"
+            "Water-type and\n"
             "Bug-type Pokémon."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
@@ -287,9 +287,9 @@ const struct Item gItemsInfo[] =
         .name = _("Nest Sphere"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "A Sphere that works\n"
-            "better on weaker\n"
-            "Pokémon."),
+            "A Sphere that\n"
+            "works better on\n"
+            "weaker Pokémon."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -303,9 +303,9 @@ const struct Item gItemsInfo[] =
         .name = _("Dive Sphere"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "A Sphere that works\n"
-            "better on Pokémon\n"
-            "on the ocean floor."),
+            "Works better on\n"
+            "Pokémon on the\n"
+            "ocean floor."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -367,7 +367,7 @@ const struct Item gItemsInfo[] =
         .name = _("Repeat Sphere"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "A Sphere that works\n"
+            "A Sphere that is\n"
             "better on Pokémon\n"
             "caught before."),
         .pocket = POCKET_POKE_BALLS,
@@ -399,9 +399,9 @@ const struct Item gItemsInfo[] =
         .name = _("Level Sphere"),
         .price = (I_PRICE >= GEN_7) ? 0 : 300,
         .description = COMPOUND_STRING(
-            "A Sphere that works\n"
-            "well on lower\n"
-            "level Pokémon."),
+            "Works well on\n"
+            "lower-level\n"
+            "Pokémon."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -415,9 +415,9 @@ const struct Item gItemsInfo[] =
         .name = _("Lure Sphere"),
         .price = (I_PRICE >= GEN_7) ? 0 : 300,
         .description = COMPOUND_STRING(
-            "A Sphere that works\n"
-            "well on fished\n"
-            "up Pokémon."),
+            "A Sphere that\n"
+            "works well on\n"
+            "fished-up Pokémon."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -431,9 +431,9 @@ const struct Item gItemsInfo[] =
         .name = _("Moon Sphere"),
         .price = (I_PRICE >= GEN_7) ? 0 : 300,
         .description = COMPOUND_STRING(
-            "A Sphere that works\n"
-            "well on Moon\n"
-            "Stone users."),
+            "A Sphere that\n"
+            "works well on\n"
+            "Moon Stone users."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -447,9 +447,9 @@ const struct Item gItemsInfo[] =
         .name = _("Friend Sphere"),
         .price = (I_PRICE >= GEN_7) ? 0 : 300,
         .description = COMPOUND_STRING(
-            "A Sphere that makes\n"
-            "a Pokémon friendly\n"
-            "when caught."),
+            "A Sphere that\n"
+            "makes a caught\n"
+            "Pokémon friendly."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -512,9 +512,9 @@ const struct Item gItemsInfo[] =
         .price = 0,
         .description = COMPOUND_STRING(
         #if B_DREAM_BALL_MODIFIER >= GEN_8
-            "A Sphere that works\n"
-            "well on sleeping\n"
-            "Pokémon."),
+            "A Sphere that\n"
+            "works well on\n"
+            "sleeping Pokémon."),
         #else
             "A Poké Sphere used in\n"
             "the Entree Forest."),
@@ -564,8 +564,8 @@ const struct Item gItemsInfo[] =
         .name = _("Park Sphere"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A special Sphere for\n"
-            "the Pal Park."),
+            "A special Sphere\n"
+            "for the Pal Park."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -579,8 +579,9 @@ const struct Item gItemsInfo[] =
         .name = _("Beast Sphere"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A Sphere designed to\n"
-            "catch Ultra Beasts."),
+            "A Sphere designed\n"
+            "to catch Ultra\n"
+            "Beasts."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -10597,9 +10598,9 @@ const struct Item gItemsInfo[] =
         .name = _("Ice Beam"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Blasts the foe with\n"
-            "an icy beam that may\n"
-            "freeze it."),
+            "Blasts the foe\n"
+            "with an icy beam\n"
+            "that may freeze it."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -10612,9 +10613,9 @@ const struct Item gItemsInfo[] =
         .name = _("Blizzard"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Hits the foe with an\n"
-            "icy storm that may\n"
-            "freeze it."),
+            "Hits the foe with\n"
+            "an icy storm that\n"
+            "may freeze it."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -10747,9 +10748,9 @@ const struct Item gItemsInfo[] =
         .name = _("Body Press"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Does more damage the\n"
-            "higher the user's\n"
-            "Def."),
+            "Does more damage\n"
+            "the higher the\n"
+            "user's Defense."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -10807,9 +10808,9 @@ const struct Item gItemsInfo[] =
         .name = _("Psychic Fangs"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Chomps with psychic\n"
-            "fangs. Destroys any\n"
-            "barriers."),
+            "Bites with psychic\n"
+            "fangs. Destroys\n"
+            "any barriers."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -10822,9 +10823,9 @@ const struct Item gItemsInfo[] =
         .name = _("Throat Chop"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Chops the throat to\n"
-            "disable sound moves\n"
-            "for a while."),
+            "Chops the throat\n"
+            "to disable sound\n"
+            "moves for a while."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -10942,8 +10943,8 @@ const struct Item gItemsInfo[] =
         .name = _("Fire Blast"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A huge blast of fire\n"
-            "that may also leave\n"
+            "A huge blast of\n"
+            "fire that may leave\n"
             "the foe burned."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
@@ -10958,8 +10959,8 @@ const struct Item gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING(
             "A reckless charge\n"
-            "that hurts the user.\n"
-            "May burn the foe."),
+            "that hurts the\n"
+            "user. May burn."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -11002,9 +11003,9 @@ const struct Item gItemsInfo[] =
         .name = _("Hydro Pump"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Blasts water at high\n"
-            "power to strike the\n"
-            "foe."),
+            "Blasts water at\n"
+            "high power to\n"
+            "strike the foe."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -11107,9 +11108,9 @@ const struct Item gItemsInfo[] =
         .name = _("Sappy Seed"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Giant stalk scatters\n"
-            "seeds that drain HP\n"
-            "every turn."),
+            "A giant stalk sows\n"
+            "seeds that drain\n"
+            "HP every turn."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -11213,8 +11214,8 @@ const struct Item gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING(
             "A stabbing attack\n"
-            "that may poison the\n"
-            "foe."),
+            "that may poison\n"
+            "the foe."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -11332,8 +11333,8 @@ const struct Item gItemsInfo[] =
         .name = _("Psyshock"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A psychic wave that\n"
-            "hits the foe's\n"
+            "A psychic wave\n"
+            "that hits the foe's\n"
             "physical Defense."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
@@ -11497,9 +11498,9 @@ const struct Item gItemsInfo[] =
         .name = _("Power Gem"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Attacks with rays of\n"
-            "light that sparkle\n"
-            "like diamonds."),
+            "Attacks with rays\n"
+            "of light that\n"
+            "sparkle like gems."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -11616,9 +11617,9 @@ const struct Item gItemsInfo[] =
         .name = _("Nasty Plot"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Thinks bad thoughts\n"
-            "to sharply boost\n"
-            "Sp. Atk."),
+            "Sharply boosts\n"
+            "Sp. Atk by thinking\n"
+            "bad thoughts."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -11676,9 +11677,9 @@ const struct Item gItemsInfo[] =
         .name = _("Play Rough"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Plays rough with the\n"
-            "foe. May lower\n"
-            "Attack."),
+            "Plays rough with\n"
+            "the foe. May lower\n"
+            "its Attack."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12902,8 +12903,8 @@ const struct Item gItemsInfo[] =
         .price = 0,
         .description = COMPOUND_STRING(
             "Give to Nurse Joy\n"
-            "on any route to heal\n"
-            "your Pokémon."),
+            "on any route to\n"
+            "heal your Pokémon."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14429,8 +14430,8 @@ const struct Item gItemsInfo[] =
         .name = _("Diamond"),
         .pluralName = _("Diamond"),
         .description = COMPOUND_STRING(
-            "A lustrous gleaming\n"
-            "gem that symbolizes\n"
+            "A lustrous gem\n"
+            "that symbolizes\n"
             "virtue."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
@@ -14440,11 +14441,25 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_ExpCandies,
     },
 
+    // (an unused slot from the original codebase import, defined in items.h without an entry: its empty name made
+    // every item-name width test read junk. Filled like ITEM_NONE so the numbering after it stays.)
+    [ITEM_DOG_TREAT] =
+    {
+        .name = _("????????"),
+        .price = 0,
+        .description = sQuestionMarksDesc,
+        .pocket = POCKET_ITEMS,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .iconPic = gItemIcon_QuestionMark,
+        .iconPalette = gItemIconPalette_QuestionMark,
+    },
+
     [ITEM_TIME_WATER] =
     {
         .name = _("Water of Time"),
         .description = COMPOUND_STRING(
-            "A bottle of mystical\n"
+            "A bottle of mystic\n"
             "glowing water. What\n"
             "is it used for?"),
         .importance = 1,
@@ -14635,9 +14650,9 @@ const struct Item gItemsInfo[] =
         .name = _("Apex Fruit"),
         .price = 5000,
         .description = COMPOUND_STRING(
-            "A rare fruit. Fed to\n"
-            "a Pokémon, it draws\n"
-            "out another ability."),
+            "A rare fruit that\n"
+            "draws out another\n"
+            "ability when fed."),
         .pocket = POCKET_ITEMS,
         .type = ITEM_USE_FIELD,
         .fieldUseFunc = ItemUseOutOfBattle_ApexFruit,
@@ -14650,9 +14665,9 @@ const struct Item gItemsInfo[] =
         .name = _("Sparkling Opal"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "Fell from the ice of\n"
-            "an Arceus statue. It\n"
-            "shimmers as if alive."),
+            "Shimmering as if\n"
+            "alive, it fell from\n"
+            "an Arceus statue."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14667,9 +14682,9 @@ const struct Item gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_BLOOD_STOCKING,
         .description = COMPOUND_STRING(
-            "A stocking stiff with\n"
-            "old blood. Deliklaws\n"
-            "grows fierce with it."),
+            "A stocking stiff\n"
+            "with old blood that\n"
+            "rouses Deliklaws."),
         .pocket = POCKET_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
