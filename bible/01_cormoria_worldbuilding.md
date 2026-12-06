@@ -198,7 +198,7 @@ The full Cormorian military rank structure, from lowest to highest:
 - **Knighthood is a sacrament, not a bureaucratic transaction.** It is one of the empire's most religiously charged ceremonies, conducted with Templar Arceus presence.
 - **New Houses are rare in the current era (user 2026-12-05):** a new House can still be incorporated and its surname
   blessed, but **no new House has been blessed in over a century.** **The blessing is performed by the reigning Emperor
-  or Empress on the Valkeerin Shrine island** (Section 13 — Valkeerin Shrine), fitting, since Cormor and Valkeerin named
+  or Empress on the Valkeerin Shrine island** (Section 15 — Valkeerin Shrine), fitting, since Cormor and Valkeerin named
   the founding Houses.
 
 **This is complementary to the Templar Arceus order (Section 4).** The Templars maintain Arceus's daily civic presence (Tavern operations, Braviary travel, religious infrastructure). The royal line maintains Arceus's *naming* prerogative — the right to declare new bloodlines blessed. Two complementary religious-civil functions, with the royal line holding the holier of the two.
