@@ -1,11 +1,13 @@
-"""Quest Log mock v1 (user 2026-12-06: "the aesthetic of the QuestLog to look parchment like and sharing the same
+"""Quest Log mock v2 (v1 + the Road of Trials' icon: the Empire's emblem) (user 2026-12-06: "the aesthetic of the QuestLog to look parchment like and sharing the same
 aesthetics as our PokeLog, maps and nice textboxes"). The PokeLog route notes' vellum and leather page and red
 blackletter header (tools/art/pokelog/route_notes/mock_notes.py), with the parchment dialogue box from the game for the
-description. Three screens: the Main tab, the Side tab, a quest's steps. Writes assets/quest_log/mock_v1.png."""
+description. Three screens: the Main tab, the Side tab, a quest's steps. Writes assets/quest_log/mock_v2.png."""
 import os, sys
 sys.path.insert(0, '/home/claude/repo/tools/art/pokelog/route_notes')
 from gbafont import text, width
 from PIL import Image, ImageDraw
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from emblem import emblem_icon
 R = '/home/claude/repo/'; G = R + 'codebase/graphics/'
 VEL=(248,232,208); INK=(48,24,16); PAN=(224,200,152); PAN2=(208,184,136); LEA=(160,104,64); LEA2=(96,56,32)
 RED=(152,40,32); SH=(208,184,136); GREY=(176,152,120)
@@ -69,15 +71,15 @@ def list_page(tab, rows, sel, desc):
         if i == sel: d.rectangle((1, Y+1, 238, Y+22), fill=PAN, outline=LEA)
         if icon is not None:
             ic = icon.crop((0, 2, icon.width, min(icon.height, 26))) if icon.height == 32 else icon
-            im.paste(ic, (4, Y + (24 - ic.height)//2), ic)
+            im.paste(ic, (3 + (24 - ic.width)//2, Y + (24 - ic.height)//2), ic)
         known = name != '??????'
-        text(im, (26, Y-2), name, 'normal', fg=INK if known else GREY, sh=SH)
+        text(im, (30, Y-2), name, 'normal', fg=INK if known else GREY, sh=SH)
         if known:
-            text(im, (26, Y+10), place, 'small', fg=LEA2)
+            text(im, (30, Y+10), place, 'small', fg=LEA2)
             sw = width(status, 'small')
             text(im, (222 - sw, Y+10), status, 'small', fg=RED if state == 'reward' else LEA2)
             seal(im, 225, Y+11, state)
-        d.line((24, Y+23, 236, Y+23), fill=PAN2)
+        d.line((28, Y+23, 236, Y+23), fill=PAN2)
     b = box(); im.paste(b, (0, 112))
     for k, line in enumerate(desc):
         text(im, (16, 120 + 2 + k*16), line, 'normal', fg=BOX_INK, sh=BOX_SH)
@@ -107,7 +109,7 @@ def main():
     old, fisher, loulan, cleric, wood, logan = (ow(n) for n in ['dr_old_man','dr_fisher','dr_loulan','dr_templar_cleric','dr_woodsman','dr_logan'])
     kim = ow('kimaris'); shard = item('dreamstone_shard'); opal = item('sparkling_opal')
     a = list_page('Main', [
-        (kim, 'The Road of Trials', 'Mirroh Necropolis', '0/9', None),
+        (emblem_icon(), 'The Road of Trials', 'Mirroh Necropolis', '0/9', None),
         (shard, "Cormor’s Legacy", 'Mt. Mirroh', '0/9', None)], 0,
         ['As Nomad Alban, I must win all nine', 'Trials of the Champion Initiative.'])
     b = list_page('Side', [
@@ -123,7 +125,7 @@ def main():
     for k, (im, cap) in enumerate([(a, '1. Main tab'), (b, '2. Side tab'), (c, '3. A on a quest: its steps')]):
         W.paste(im, (k*250, 14)); D.text((k*250 + 2, 1), cap, fill=(240,230,210))
     W = W.resize((W.width*2, W.height*2), Image.NEAREST)
-    os.makedirs(R + 'assets/quest_log', exist_ok=True); W.save(R + 'assets/quest_log/mock_v1.png'); print(W.size)
+    os.makedirs(R + 'assets/quest_log', exist_ok=True); W.save(R + 'assets/quest_log/mock_v2.png'); print(W.size)
 
 if __name__ == '__main__':
     main()
