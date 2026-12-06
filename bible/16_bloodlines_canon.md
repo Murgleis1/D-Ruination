@@ -2,9 +2,9 @@
 
 ## 12. Bloodlines and Canon Connections
 
-### Cormor Dream-Eater → the Cormorian Royal Dynasty → Osrid and Rhydia `[LOCKED]`
+### Cormor Dream-Weaver → the Cormorian Royal Dynasty → Osrid and Rhydia `[LOCKED]`
 
-- **Cormor Dream-Eater** is the founder of the Cormorian royal dynasty (Section 2 — The Cormorian founding myth)
+- **Cormor Dream-Weaver** is the founder of the Cormorian royal dynasty (Section 2 — The Cormorian founding myth)
 - A legendary brigand who lived in the pre-Empire era of what is now Cormoria
 - Sealed an ancient evil bird Pokemon whose name is "lost to all history" (author's note: this is **Phancero**, the cross-fandom glitch bird reference; never named in-game)
 - Uncovered a metal containment chamber containing what would become known as **Justice** (a shiny Iron Valiant from a distant future, mistaken for an evolved Ralts-demigod)

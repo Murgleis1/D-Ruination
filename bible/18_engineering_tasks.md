@@ -20,7 +20,7 @@ Story design and engineering proceed in parallel from v0.5 onward. The validatio
 
 **v0.9.1 (preceding)** locked the Nobility Concordance senate structure, Leyline Resonance phenomenon, Cult Cosmological Framework (three conditions + Arceus-avoidance + catalyst failure), Domdaniel (House Moray's generational ace), Brie Moray full entry, Silas's Domdaniel-rejection wound, Nemo's secret-savior recharacterization, Baradus's three-fears framework, Goma's envy framing, Sylphon & Stone full status + Silph Co / Devon Corp descendants, Marshadow's Necropolis-Assault late-game deployment, and the Cormoria-as-mother-region note.
 
-**v0.9 (preceding) was the Rhydia culmination patch** locking the original-purpose Rhydia character work and substantial worldbuilding (Cormor Dream-Eater origin, Justice's Iron Valiant truth, Generational Aces tier-system, Cormorian institutions).
+**v0.9 (preceding) was the Rhydia culmination patch** locking the original-purpose Rhydia character work and substantial worldbuilding (Cormor Dream-Weaver origin, Justice's Iron Valiant truth, Generational Aces tier-system, Cormorian institutions).
 
 **v0.8.2 (preceding)** locked the Hall of Fame unmasking sequence, the renunciation-not-amnesia epilogue framing, House Alban as Osrid's overseas cover identity, and the "Nomad" cultural designation.
 

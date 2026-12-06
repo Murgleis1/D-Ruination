@@ -30,7 +30,7 @@ script DR_Dorm_Cook {
 script DR_Dorm_StudentTables {
     lock
     faceplayer
-    msgbox(format("On debate nights a body can't hear himself think in here.\pLast week we argued whether Cormor Dream-Eater ever lived at all. Master Orphel never once said which side he favoured."))
+    msgbox(format("On debate nights a body can't hear himself think in here.\pLast week we argued whether Cormor Dream-Weaver ever lived at all. Master Orphel never once said which side he favoured."))
     closemessage
     release
     end

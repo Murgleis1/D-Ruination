@@ -42,6 +42,23 @@ This is the empire's institutional structure for recognizing martial-Pokémon ex
 
 **Trial level cap structure `[REVISED by the user 2026-11-30; was LOCKED v0.9.8]`:** Trial 1: 18 / Trial 2: 26 / Trial 3: 34 / Trial 4: 40 / Trial 5: 47 / Trial 6: 54 / Trial 7: 62 / Trial 8: 73 / Trial 9: 84 / Vizier Gauntlet & Champion fight: 90 / Necropolis Final Fight: 100. (v0.9.8 had 18 / 25 / 31 / 36 / 41 / 45 / 50 / 65 / 80.) The steps now run +8, +8, +6, +7, +7, +8, +11, +11, then +6 to the Vizier/Champion cap and +10 to the Necropolis Final, putting the player at L100 Mythical-tier for the game's final encounter. In the game: `src/caps.c` (a Trial's cap holds until its stamp is won). `[OPEN]` the Trial teams locked at the old caps (Reid at 25, Manus at 31, Simone at 36, Falco at 41, Indrid at 45, Bridget at 50, Brie at 65, Nemo at 80) are to be re-levelled to the new ones when each is built. **Levels: `docs/trial_teams_relevel.md`** (2026-12-02; ace at the cap, three at cap − 1, two at cap − 2, after Kimaris; Falco's whole team at 47, user; Ting-Lu 84, user). **Every Trial team after Trial 2 has perfect IVs and optimum EV builds (user 2026-12-02)**, by design: the Trial Barons are far harder than most modern gym leaders at similar levels. **Reid's team (Trial 2) has IVs like Kimaris's** (20s, the ace built as Crowley is; user 2026-12-02): partly to soften the steep curve through the first two Trials, and because Reid's Heatran makes his one of the strongest teams in the game. Above-cap encounters (Mt. Ceram L120 Roaring Moon/Walking Wake, Sable's early-80s Shiny Charm sidequest) are calibrated relative to these caps.
 
+**How Trial Barons fight at the level caps: the badges' binding `[NEW canon — user 2026-12-05]`.** The Road of Trials,
+also known as the **Champion Initiative**, enforces its caps through the badges themselves. **Each Trial's badge is
+enchanted by the finest enchanters in the Empire** (Section 9 — Lost technology: who keeps the craft) so that **its
+provider, the Trial Baron, can temporarily reduce their team's levels** to battle trainers at that Trial's level range,
+**under the latest rules established by the Cormorian League Association and the Concordance.** The **Wraith Badge**
+and its Baron are recognised as the authority and **first major milestone on the Road of Trials**: the badge lets
+Kimaris reduce his team to **18 or lower**, and it **enforces the effect in official challenges** taken at the
+designated place, **the Room of Trials beyond the Lake of Lament**. Each badge up to the **Upheaval Badge** (Trial 9) is
+enchanted the same way for higher caps. This is the in-world face of Section 1's rule that the senior Houses are far
+more dangerous than their Trial battles suggest.
+- **Claude's refinements, drafted for the library book (pending the user's approval, 2026-12-05):** the League
+  Association keeps the Road and its attendants and sets the measures, and the Concordance gives them the force of law
+  (it holds the making of laws, Section 1); when the rules change the badges are re-enchanted; on the Trial's own ground
+  a Baron cannot set the binding aside, and a Trial fought anywhere else is no Trial and earns no badge (why each Trial
+  has a fixed place); the Pokémon return to full strength, unharmed, when the battle ends. `[OPEN]` whether anything
+  binds the Viziers and the Champion (cap 90).
+
 **The 4 Viziers `[UPDATED v0.9.7]`** serve as attendants to the Champion and to the Royal Family. They are the empire's most senior officials in their respective domains:
 - **Vizier of Education — Cadmus Umbra** (Water-type master; Pokémon Philosopher; proto-Professor figure)
 - **Vizier of War — Glaive** (Dragon-type master; the second Solomonar in 1700+ years; ascends to the post mid-game after his revelation event)

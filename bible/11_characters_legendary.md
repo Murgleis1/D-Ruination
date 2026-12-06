@@ -6,7 +6,7 @@ A reclusive Cormorian lunar-mystic figure who fulfills *five* distinct functions
 
 #### The Hermit's true identity `[LOCKED v0.9.4]`
 
-**The Blue Moon Hermit's true name is Sage Lethys of the Celestica.** He has carried this title and tribal identity from the pre-Cormorian nomadic-tribe era — when he was a Sage of his people, alongside his brother-in-blood and brother-in-bond, Cormor Dream-Eater.
+**The Blue Moon Hermit's true name is Sage Lethys of the Celestica.** He has carried this title and tribal identity from the pre-Cormorian nomadic-tribe era — when he was a Sage of his people, alongside his brother-in-blood and brother-in-bond, Cormor Dream-Weaver.
 
 **He mentions his true name in passing, only once or twice across the entire story, in late-game dialogue:**
 
@@ -150,7 +150,7 @@ The Book becomes the *reward for nerds before they go and confront the Swords Of
   - A name from his nomadic-tribe lineage (`[OPEN]` whether this is canonical to the project)
 - `[OPEN]` Whether the Hermit has any post-quest presence in the story (e.g., a final dialogue after the Book compilation, possibly a reference in the epilogue)
 - ~~`[OPEN]` The Hermit's Pokemon team~~ — **RESOLVED v0.9.9**: full partnership-relay team locked (see *The Blue Moon Hermit's overworld ace* above) — Cresselia "Selene" / Ursaluna / Umbreon / Lunatone / Clefable / Drifblim. He fields a lone **regular Ursaluna** rather than a Bloodmoon, kept distinct from the player's Blue Moon line.
-- `[OPEN]` Whether the Hermit knew Cormor Dream-Eater directly through ancestry (his tribe was almost certainly the same one Cormor came from, given the oral-tradition continuity)
+- `[OPEN]` Whether the Hermit knew Cormor Dream-Weaver directly through ancestry (his tribe was almost certainly the same one Cormor came from, given the oral-tradition continuity)
 
 **Implementation effort:**
 

@@ -119,7 +119,7 @@ When they reunite at ~50% (Rhydia learns Osrid is the new Rainhawk), they begin 
 
 1. **Justice — the royal heirloom Iron Valiant**
    - **Species:** Iron Valiant (Paradox Pokemon, shiny variant)
-   - **In-world identity:** A uniquely-evolved demigod form of Ralts, discovered in a metal chamber by Cormor Dream-Eater centuries ago, the royal family's bonded ace across generations (Section 2 — Justice subsection)
+   - **In-world identity:** A uniquely-evolved demigod form of Ralts, discovered in a metal chamber by Cormor Dream-Weaver centuries ago, the royal family's bonded ace across generations (Section 2 — Justice subsection)
    - **Ability:** Sharpness (boosts slicing moves by 50%)
    - **Moveset:** Sacred Sword, Tachyon Cutter, Bitter Blade, Mighty Cleave (all four are slicing moves boosted by Sharpness)
    - **Item:** Choice Scarf (1.5× Speed)

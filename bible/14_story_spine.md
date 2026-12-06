@@ -287,6 +287,9 @@ Players can take *any combination* of three optional engagements before committi
   - Reward: the deepest cosmological lore in the project, with the Hermit's annotations contextualizing what the player is about to do at the Necropolis
 
 3. **The Mt. Silver / Future-Red Keerin Sidequest** `[LOCKED v0.9.4]` — **available only in Elite or Paragon difficulty modes** (Section 9 — Difficulty Modes; Section 7 — Future-Red entry; Section 9 — Keerin entry):
+  - **`[NEW canon — user 2026-12-05]` Valkeerin's test, "the past and the future", wins Dreamweaver.** Expanded below
+    (*Valkeerin's Test — the Past and the Future*); the bullets that follow are the sidequest as locked in v0.9.4, and
+    its Red fight is now the test's last battle.
   - Player reaches Keerin in `[OPEN]` (specific chamber location)
   - **`[user 2026-11-20]` Hollow Hill:** the trip to the distant future and the fight with Red happen **at Hollow Hill** (thinnest layer between dimensions, past and future), whose **summit unlocks only with Keerin in the party** (19_location_atlas.md). **`[OPEN]` reconcile:** with the Mt. Silver framing above (is Mt. Silver the future destination reached from Hollow Hill's summit, or replaced?) and with the order (Keerin joins *after* the fight here, but the summit needs Keerin in the party first).
   - Keerin tests the player's worthiness by transporting them to the top of Mt. Silver from Kanto (via dreamstone temporal-cosmological displacement)
@@ -298,6 +301,56 @@ Players can take *any combination* of three optional engagements before committi
   - Keerin can ONLY be used during the post-Champion Necropolis operation — *not* during pre-Necropolis content
   - **In Elite mode:** Keerin has Opportunist ability
   - **In Paragon mode:** Keerin has Wonder Guard ability + perfect IVs + perfect EV spread
+
+  **Valkeerin's Test — the Past and the Future `[NEW canon — user 2026-12-05; fleshed out for later design]`**
+
+  *What is canon (user):*
+  - **The prize is Dreamweaver**, Cormor's sword, originally crafted with **Valkeerin's blessing**, from which Cormor took
+    his title Dream-Weaver after he became a hero (Section 2 — *Dreamweaver*). It is **needed to fully seal the
+    Treasures of Ruin and break their resonance with the Dreamstones** (Section 9 — Dreamstone resonance).
+  - **Post-game only:** the player obtains it **after becoming Champion**, never before.
+  - **The test is to overcome "the past and the future"**: **three trainers, defeated in succession:**
+    1. **Cormor himself** — *the past.*
+    2. **The original protagonist of Dreamstone Mysteries** — *the future of Cormoria:* its future Champion, the DM
+       player, two thousand years on. **Canon name `[OPEN]`** (the user doesn't yet know what it should be).
+    3. **Red** — *the strongest trainer of the future*, last of all.
+
+  *What the bible already holds for each fight:*
+  - **Red:** the Future-Red fight is designed (this sidequest's v0.9.4 bullets above; Section 16 — *Mt. Silver →
+    Future-Red*): the shadowed older Red, silent until beaten, with Mewtwo, Urshifu (Rapid Strike), Yveltal, Mega
+    Rayquaza, Eternatus and Miraidon; Keerin plus two reserves (3v6); Keerin's line *"You must overcome the strongest
+    Trainer of the future in order to have a future of your own. Let us see if you are as worthy as Cormor was."*; his
+    line after defeat *"... so this is the power of the past. Interesting."*
+  - **Cormor:** the man is fully written (Section 2 — founding myth and the pact; Section 9 — *Cormor's True Status*:
+    immortal, weary after three centuries, asleep in the distant past until Keerin wakes him). `[OPEN]` the battle
+    itself (team, levels, setting, dialogue): no battle design for Cormor is in the bible as of 2026-12-05.
+  - **The Dreamstone Mysteries protagonist:** nothing yet beyond who he is. **To be designed later (user):** everything.
+
+  *Constraints any later design must keep:*
+  - **Cormor's sleep stays an open question** (Section 9, Avalon / Schrödinger framing: "the story does NOT resolve
+    it", and only Keerin decides when he wakes). So the Cormor battle should not wake him in the present: e.g. Keerin
+    takes the player down the same dreamstone path into the past, before the sleep, or Cormor is met as a memory held in
+    a Dreamstone. `[OPEN]` which.
+  - **The future must not be spoiled out of shape:** the DM protagonist is Professor Tenebris's old lab assistant, now
+    Champion (the recipient of the game's opening letter, Section 20), and his era is the aged, earthquake-reshaped
+    Cormoria the climax leaves behind (Section 9 — *How the climax actually goes*). Meeting him should not tell Osrid
+    how the Empire ends.
+  - **Red's fight is the hardest and comes last**; the DM protagonist's must sit between Cormor's and Red's in strength.
+
+  *Design prompts for the Dreamstone Mysteries protagonist fight (suggestions only, not canon):*
+  - **Name:** DM lets the player name him; options are DM's default name if it has one, a title in place of a name
+    ("the Champion of Cormoria"), or a new canon name.
+  - **Team:** Pokémon of his own era (the DM region's species and his DM starter line), perhaps Future Paradoxes to
+    carry "the future", answering Cormor's past with the age that follows.
+  - **Setting:** a place DM players know, seen as it is in his day (Section 11's DM-nostalgia principle), such as the
+    DM-era Mt. Ceram or Pelluca.
+  - **His side of it:** he is the descendant-era Champion facing the Empire's Champion; Tenebris's letter is the thread
+    (he is reading Cadmus's papers in his own time).
+
+  *Still open:* how the three battles run (healing between them, party rules beyond Red's 3v6, whether Keerin is in the
+  party for all three); whether Keerin joins *and* Dreamweaver is given, or one replaces the other; whether the test
+  stays Elite/Paragon-only now that the full seal needs the sword; and how Dreamweaver joins the Necropolis climax
+  (Section 9, where the seal holds only "to a degree").
 
 **The maximal-engagement player path:** A player who completes all three optional engagements arrives at the Necropolis Assault with:
 - Their starter at coronation-tier bonus form (Mega Baxcalibur / Bloodmoon Ursaluna with Lunacy / Tinkaton with Divine Cuirass)

@@ -65,7 +65,7 @@ The user has worked with multiple Claude sessions on this project. They are tech
 
 **Dreamstone Ruination** is a ROM hack of `dsmyst/dreamstone-mysteries` (itself a fork of `rh-hideout/pokeemerald-expansion`). It is a prequel to Dreamstone Mysteries set ~2000 years before that game's events, taking place in the ancient Cormorian Empire.
 
-The project has approximately tier-one ROM hack scope (comparable to Radical Red, Unbound, Empyrean). It features a deep cosmological backstory (Phancero, Cormor Dream-Eater, Keerin, Treasures of Ruin), three custom starter Pokemon lines with unique Cormorian visual identities (all mechanically guaranteed-unique from selection), custom fakemon (Joustroll/Jousteel/Keerin), and an ambitious story-driven first chapter ending in the first Trial.
+The project has approximately tier-one ROM hack scope (comparable to Radical Red, Unbound, Empyrean). It features a deep cosmological backstory (Phancero, Cormor Dream-Weaver, Keerin, Treasures of Ruin), three custom starter Pokemon lines with unique Cormorian visual identities (all mechanically guaranteed-unique from selection), custom fakemon (Joustroll/Jousteel/Keerin), and an ambitious story-driven first chapter ending in the first Trial.
 
 Project codename: `ruination` at the repo/operational level. The narrative title "Dreamstone Ruination" appears throughout the bible and commit messages. Both names are correct in their respective contexts. Do not "fix" one to the other in either direction.
 
@@ -901,7 +901,7 @@ This is what makes this project worth building. Internalize the user's tonal goa
 - A nominally-civilized imperial nation hiding genuine darkness
 - The kind of place where "noble" titles carry weight but the rank-and-file military has its own honor codes
 - Where children of "Nomad" rank are designated as expendable
-- Where the founding myth (Cormor Dream-Eater + Keerin pact) is whispered about but actively suppressed
+- Where the founding myth (Cormor Dream-Weaver + Keerin pact) is whispered about but actively suppressed
 
 ### The first Trial chapter is...
 

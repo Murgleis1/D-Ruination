@@ -213,7 +213,7 @@ Nemo retains his Sinnohian birth surname "Korolev" *with formal recognition from
 
 **Across the empire's entire ~2000-year history, the title has been bestowed only twice:**
 
-1. **The first Solomonar** — granted by Cormor Dream-Eater personally in his **third century** of rule (~1700 years before story start). The first Solomonar's identity is *forgotten to history* — even Lethys and Roma, who lived through that era, do not preserve the name. What survived in fragmentary Cormorian oral tradition is one detail: **the first Solomonar's ace was a shiny Haxorus, widely remembered as devastating in battle.** Nothing else of the first Solomonar's identity, accomplishments, or fate is preserved. Cormoria simply remembers that the title was *given* once, in Cormor's third century, and that a shiny Haxorus carried his partnership.
+1. **The first Solomonar** — granted by Cormor Dream-Weaver personally in his **third century** of rule (~1700 years before story start). The first Solomonar's identity is *forgotten to history* — even Lethys and Roma, who lived through that era, do not preserve the name. What survived in fragmentary Cormorian oral tradition is one detail: **the first Solomonar's ace was a shiny Haxorus, widely remembered as devastating in battle.** Nothing else of the first Solomonar's identity, accomplishments, or fate is preserved. Cormoria simply remembers that the title was *given* once, in Cormor's third century, and that a shiny Haxorus carried his partnership.
 
 2. **The second Solomonar** — **Glaive** (Section 7 — Glaive). Cormoria's modern-era dragon-master receives the title during the Act IV/V period as part of his ascent to Vizier of War. He is the **first recognized Solomonar in 1700+ years.**
 
@@ -287,7 +287,10 @@ Mega Evolution arrived in Cormoria through the Jalviss family's excavations — 
 
 This restriction creates a meaningful design constraint: **most player-side trainers in Cormoria do not Mega Evolve**, even those with Mega-capable Pokemon. The Frigibax-pick player's Mega Baxcalibur is an *earned political privilege*, not a casual battle tool.
 
-### The Cormorian founding myth — Cormor Dream-Eater `[LOCKED — substantially expanded v0.9.4]`
+### The Cormorian founding myth — Cormor Dream-Weaver `[LOCKED — substantially expanded v0.9.4]`
+
+**Name changed (user 2026-12-05): Cormor Dream-Weaver, not Dream-Eater** ("Dream-Eater sounds too ominous"). The title comes
+from his sword, **Dreamweaver** (below, *Dreamweaver — Cormor's blade and his title*).
 
 **Cormoria's founding is *not* the Arceus-blessed divine establishment that the empire's official mythology claims.** The true history is far older, far stranger, and far more cosmologically significant than the public mythology indicates. This subsection lays out the *full* origin — including the cosmological pre-history that connects Cormoria to canonical Pokemon's most layered lore.
 
@@ -330,9 +333,9 @@ It sought to **devour emotional energy, memories, and experiences** — the same
 
 It flew across the world. It eventually took up **temporary residence in an unnamed region mostly populated by early nomadic human tribes**. This region would, much later, become Cormoria — but at this point in history it was unnamed, inhabited by nomadic tribes that roamed the territory.
 
-#### Cormor Dream-Eater's pact with Keerin `[LOCKED v0.9.4]`
+#### Cormor Dream-Weaver's pact with Keerin `[LOCKED v0.9.4]`
 
-**Cormor Dream-Eater was a member of one of these nomadic tribes.** Not yet a brigand, not yet a king — a tribesman with his own life and journey. The full details of his pre-pact history are not explored in the game (`[OPEN]` for future design if needed).
+**Cormor Dream-Weaver was a member of one of these nomadic tribes.** Not yet a brigand, not yet a king — a tribesman with his own life and journey. The full details of his pre-pact history are not explored in the game (`[OPEN]` for future design if needed).
 
 **Phancero became responsible for the death of Cormor's fellow tribesmen and women.** This is critical character work for Cormor:
 
@@ -345,6 +348,23 @@ It flew across the world. It eventually took up **temporary residence in an unna
 **The pact gave Cormor specific powers:**
 - The ability to **fight alongside Keerin** (not control Keerin — *fight alongside* it)
 - The ability to **channel their combined power into vessels** — into physical objects
+
+#### Dreamweaver — Cormor's blade and his title `[NEW canon — user 2026-12-05]`
+
+- **Dreamweaver** is **Cormor's sword, originally crafted with Valkeerin's blessing** (Keerin's full name, Section 9 —
+  Keerin). **Cormor took his title, "Dream-Weaver", from the blade after he became a hero.**
+- **It matters at the end:** to **fully seal the Treasures of Ruin and break their resonance with the Dreamstones, the
+  player needs Dreamweaver** (Section 9 — Dreamstone resonance, the three-stone seal).
+- **Not the tribal sword:** the four sealing vessels below include "a sword", an ordinary tribal object of dreamstone
+  material that was corrupted into the Sword of Ruin (Chien-Pao's Treasure). Dreamweaver is Cormor's own blade, a
+  different weapon.
+- **Obtained only in the post-game, after the player becomes Champion (user 2026-12-05)**, by **overcoming "the past and
+  the future" in Valkeerin's test**: three battles in succession, against **Cormor himself**, then **the original
+  protagonist of Dreamstone Mysteries** (the future Champion of Cormoria; his canon name `[OPEN]`), and lastly **Red**.
+  This builds on the Keerin sidequest, whose Red fight it now ends: see Section 14, *Valkeerin's Test — the Past and
+  the Future*, for the test in full.
+- `[OPEN]` who forged it; how it sits with the sidequest being Elite/Paragon only while the full seal needs it; and how
+  it joins the climax (see Section 17).
 
 **The cosmic-scale partnership had specific cost considerations** `[OPEN]`. What Cormor sacrificed or pledged in exchange for Keerin's partnership is not yet locked. Likely his life-span, his post-mortem soul, or some specific lineage condition — pacts with cosmic Pokemon traditionally have such costs in canonical Pokemon lore.
 
@@ -433,8 +453,8 @@ This origin retroactively reframes the Cormorian state's moral standing:
 
 **A crucial framing point:** The Phancero origin and the true nature of the Treasures of Ruin are **deeply lost history**, NOT semi-known knowledge held by Cormorian scholars. In modern Cormoria:
 
-- **The public knows the Cormor + Keerin story as a fairy tale.** The standard narrative is that *Cormor Dream-Eater fended off a great evil in the past alongside the legendary beast Keerin and founded the nation.* This is treated like other folkloric founding myths — *atmospheric national heritage*, not literal historical record.
-- **Academic skepticism exists.** Among Cormorian philosophers and historians, *some genuinely doubt that Cormor Dream-Eater existed as a literal historical person, and some doubt that Keerin is a real Pokemon at all.* They are treated by some intellectuals as *abstract symbols of a contrived, cultivated national history* — convenient mythology designed to legitimize the dynasty. The empire's official insistence on Cormor and Keerin's literal existence is itself a *political position* that academics quietly question.
+- **The public knows the Cormor + Keerin story as a fairy tale.** The standard narrative is that *Cormor Dream-Weaver fended off a great evil in the past alongside the legendary beast Keerin and founded the nation.* This is treated like other folkloric founding myths — *atmospheric national heritage*, not literal historical record.
+- **Academic skepticism exists.** Among Cormorian philosophers and historians, *some genuinely doubt that Cormor Dream-Weaver existed as a literal historical person, and some doubt that Keerin is a real Pokemon at all.* They are treated by some intellectuals as *abstract symbols of a contrived, cultivated national history* — convenient mythology designed to legitimize the dynasty. The empire's official insistence on Cormor and Keerin's literal existence is itself a *political position* that academics quietly question.
 - **Almost no one in Cormoria knows the *deep* truth.** Phancero's existence, the Missingno connection, Arceus's shadow-self framing, the Treasures-as-inverted-dreamstones identity, Cormor's pact-cost — *none of this is part of Cormorian institutional knowledge.* Even Cadmus Umbra (Vizier of Education, the Pokemon Philosopher, the most learned scholar in Cormoria) **does not know these things**. He knows the fairy-tale level only.
 
 **Why the deep cosmology is lost:**
@@ -461,7 +481,7 @@ For Teddiursa-pickers, the compilation happens after the Ancient Peat Block ques
 
 Throughout the main story, characters reference the Cormor + Keerin founding myth in *fairy-tale terms*. The fragments do NOT reveal Phancero, Missingno, or the Treasures' true nature. They establish only the *publicly-known* cultural context:
 
-- **Cadmus Umbra** speaks about Cormor Dream-Eater as a historical figure in the fairy-tale sense — *"the brigand-founder who fended off a great evil with Keerin's help."* He treats the story as *probably-true but uncertain* (consistent with his philosophical character; an honest scholar acknowledges uncertainty about ancient history).
+- **Cadmus Umbra** speaks about Cormor Dream-Weaver as a historical figure in the fairy-tale sense — *"the brigand-founder who fended off a great evil with Keerin's help."* He treats the story as *probably-true but uncertain* (consistent with his philosophical character; an honest scholar acknowledges uncertainty about ancient history).
 - **Academic NPCs** the player may encounter in libraries, museums, or salon contexts express *active skepticism* — debating whether Cormor literally existed, whether Keerin is real, whether the founding myth is contrived state propaganda.
 - **The empire's official position** (encountered through museum exhibits, royal proclamations, ceremonial language) insists on the literal historical truth of Cormor and Keerin, but the public's *actual* belief varies.
 
@@ -479,7 +499,7 @@ The royal family's symbol and bonded ace. *Apparently* a uniquely-evolved demigo
 
 **The mythological framing (what Cormoria believes):**
 - A "uniquely special evolved demigod form of Ralts"
-- Discovered centuries ago in a strange metal chamber, uncovered by Cormor Dream-Eater
+- Discovered centuries ago in a strange metal chamber, uncovered by Cormor Dream-Weaver
 - Symbol of the Cormorian royal family and of *unbridled, untouchable power*
 - Studied by philosophers for centuries; never reproduced
 - Bonded with the royal family across generations
@@ -489,7 +509,7 @@ The royal family's symbol and bonded ace. *Apparently* a uniquely-evolved demigo
 - The shiny variant of this future-tech Pokemon
 - Resonated with a **future Cormorian dreamstone** (or a dreamstone in whatever region occupies Cormoria's geographic location in the far future) and was *pulled backward* into Cormoria's pre-Empire past
 - Sealed in a metal chamber by an **ancient civilization** whose identity is `[OPEN]` — the Paradox Pokemon's containment was either built by that civilization or brought with it from its native future
-- Cormor Dream-Eater's discovery of this chamber and the Pokemon inside is what *enabled* his establishment of the Cormorian dynasty
+- Cormor Dream-Weaver's discovery of this chamber and the Pokemon inside is what *enabled* his establishment of the Cormorian dynasty
 
 **Strategic deterrent role:**
 - Baradus and Goma have had to take such a long-term view of reviving the Treasures of Ruin precisely because Justice is their **single biggest worry** of being strong enough to eliminate their entire organizations in one fell swoop if they make even a single major miscalculation
@@ -591,7 +611,7 @@ The **Nobility Concordance** is the Cormorian Empire's senate-equivalent legisla
 
 **The constitutional origin of the Concordance `[LOCKED]`:**
 
-The Concordance exists because Cormoria's founder, **Cormor Dream-Eater**, was a *brigand* — not a divinely-blessed monarch (Section 2 — Cormorian founding myth). The noble houses of his era accepted his dynasty's legitimacy *on the condition* that they retain formal legislative authority through a senate-equivalent body. **The Concordance is the price Cormor paid to be a king.** The empire's self-limitation is built into its constitutional foundation precisely because its founder could not claim divine authority.
+The Concordance exists because Cormoria's founder, **Cormor Dream-Weaver**, was a *brigand* — not a divinely-blessed monarch (Section 2 — Cormorian founding myth). The noble houses of his era accepted his dynasty's legitimacy *on the condition* that they retain formal legislative authority through a senate-equivalent body. **The Concordance is the price Cormor paid to be a king.** The empire's self-limitation is built into its constitutional foundation precisely because its founder could not claim divine authority.
 
 **This silently explains Cormoria's enduring stability across centuries:** the brigand-founded dynasty produced one of the most institutionally robust monarchies in the Pokemon world, *because* its founder had to share power. Most monarchies built on claimed divine authority decay when divinity is questioned. Cormoria built questioning-power *into its constitution*.
 

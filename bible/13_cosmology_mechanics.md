@@ -53,6 +53,12 @@ A Dreamstone's resonance with a Treasure of Ruin can run in **either direction**
 - **Disruptor (competing stones):** if a *second* Dreamstone enters the resonance field while a Treasure is mid-ritual, the two stones destabilize the operation and can **shatter everything involved** — the Treasure and both Dreamstones. *(This is **not** what befell Alaric's ritual — that failure came from a **misaligned Leyline point**, not a competing stone — but the principle is why the cults keep their operations isolated and why the three-stone endgame below works.)*
 - **The three-stone macroresonance seal — the endgame `[LOCKED v0.9.14]`:** bring **all three Dreamstones into the same place as all four Treasures of Ruin**, and the compound resonance can **seal all four Treasures away completely** — and potentially unmake the root distortions themselves. This is **the same class of event Cormor used against Phancero** at the founding (Section 2 — Founding Myth): a calamity-scale macroresonance, here turned to *pacify* the Treasures rather than banish a distortion — suppressing their reality-warping capacity for (at least) a few thousand years.
 
+**Dreamweaver is required `[NEW canon — user 2026-12-05]`:** to **fully seal the Treasures of Ruin and break their
+resonance with the Dreamstones**, the player needs **Dreamweaver**, Cormor's sword, crafted with Valkeerin's blessing
+(Section 2 — *Dreamweaver — Cormor's blade and his title*). `[OPEN]` how this sits with *How the climax actually goes*
+below (the seal holds only "to a degree" and costs Osrid his memory): whether Dreamweaver is in hand at the Necropolis,
+missing, or found only in part.
+
 **Roma's reconstruction `[LOCKED v0.9.14]`:** the 9 scattered shards are inert as a catalyst until reassembled. **Madame Roma** (Section 7 — Madame Roma) can **reconstruct the shattered Mt. Mirroh Dreamstone from its nine Shards**, drawing on a **blessing given to her by Keerin** (Keerin, below). This is the in-fiction mechanism behind the reassembled-Dreamstone catalyst — Osrid recovers the shards; Roma makes them whole.
 
 **How the climax actually goes `[LOCKED v0.9.14]`:** despite Osrid and the empire's best efforts, the macroresonance seal at the Necropolis does **not** cleanly solve the problem. It seals the Treasures *to a degree*, but **releases far too much energy** — triggering a massive cascade of **earthquakes that permanently reshape the terrain of Cormoria** (the aged, altered land seen ~2,000 years later in *Dreamstone Mysteries*) — and the backlash **shocks Osrid**, wiping nearly all of his memory. His memory is restored only much later, in Paldea, when he reunites with Eden in a Pokémon battle (Section 5 — Protagonist).
@@ -63,7 +69,7 @@ A Dreamstone's resonance with a Treasure of Ruin can run in **either direction**
 
 **The three Dreamstones `[LOCKED v0.9.14 — expanded from the v0.9.7 "two Dreamstones" framing; "Mega" dropped 2026-11-18]`:**
 
-Lesser dreamstones are common across the wider world — most are *small fossils* that have absorbed hundreds of thousands of years of Pokémon and human memory since prehistory (the same material as above, at natural/positive polarity). But Cormoria's official history and mythology speak of **three Dreamstones** — the three stones **Cormor Dream-Eater, Keerin, and their companions used to seal away the calamity (Phancero)** before the empire was founded (Section 2 — Founding Myth). Only these three hold enough resonance to fully align with a Treasure of Ruin, which is exactly why the four Ruin Cults hunt them.
+Lesser dreamstones are common across the wider world — most are *small fossils* that have absorbed hundreds of thousands of years of Pokémon and human memory since prehistory (the same material as above, at natural/positive polarity). But Cormoria's official history and mythology speak of **three Dreamstones** — the three stones **Cormor Dream-Weaver, Keerin, and their companions used to seal away the calamity (Phancero)** before the empire was founded (Section 2 — Founding Myth). Only these three hold enough resonance to fully align with a Treasure of Ruin, which is exactly why the four Ruin Cults hunt them.
 
 **None of the three locations were publicly known.** It took the Widening Eye — and then the successor cults after it split — **years** of effort to even narrow down where the stones might be. The three:
 
@@ -71,7 +77,7 @@ Lesser dreamstones are common across the wider world — most are *small fossils
 2. **The Mt. Mirroh Dreamstone → the 9 shards.** Found by **Harbinger Alaric** through sheer luck — the one time he ever beat Baradus and Goma to anything (Section 8 — Vessels Cult). In his impatience to incarnate Ting-Lu he chose a Mt. Mirroh Leyline point that was **not** perfectly aligned; though the incarnation "succeeded," the misaligned resonance **shattered the Dreamstone into the nine Dreamstone Shards**, scattered across Cormoria through **miniature interdimensional rifts** torn into space-time by the force of Ting-Lu's incarnation. These 9 shards are the object of the parallel main quest (below), hunted by Osrid *and* by both surviving cults. **This resolves the prior `[OPEN]` shatter-cause: it was Alaric's misaligned Mt. Mirroh incarnation.**
 3. **The Necropolis Dreamstone** — hidden in the depths of the **Mirroh Necropolis**, guarded by **House Langerin** (reached by the secret way down behind the door at the back of Kimaris's Trial chamber, beside the Distortion gate; user 2026-11-21) (Section 8 — Necropolis; the Necropolis is also Chien-Pao's Leyline gate). Its location is buried so deep that **almost no one in the main cast knows it exists** — only **Madame Roma, the Blue Moon Hermit, and Kimaris Langerin** (Section 7). The late/post-game crisis turns on **Baradus discovering this stone's location** and realizing the Necropolis is Chien-Pao's Leyline point — which is why the game's final conflict takes place there.
 
-**Why the three are scattered `[soft canon — implication, not spelled out in-story]`:** the implication is that **Cormor Dream-Eater himself scattered the three Dreamstones apart** sometime before he "went missing" at the end of his ~300-year reign (Cormor's True Status, below), precisely so no one could reunite them and re-create a calamity-scale resonance. The cults' entire multi-generational project is the slow undoing of that safeguard.
+**Why the three are scattered `[soft canon — implication, not spelled out in-story]`:** the implication is that **Cormor Dream-Weaver himself scattered the three Dreamstones apart** sometime before he "went missing" at the end of his ~300-year reign (Cormor's True Status, below), precisely so no one could reunite them and re-create a calamity-scale resonance. The cults' entire multi-generational project is the slow undoing of that safeguard.
 
 **The quest — Umbra's secret main task for the prince:**
 
@@ -1292,6 +1298,13 @@ Substantial engineering work — see Section 14 for full task specifications. Ke
   Heavy, Dream, Safari, Sport, Park, Beast, Cherish and Strange Spheres) with their descriptions, and every player-visible
   "Poké Ball" in text (battle and menu strings, Pokédex entries, ability text, every map's script text) is a Poké Sphere;
   the Bag's pocket is "Spheres" ("Poké Spheres" overflows its title box). Code names and graphics are untouched.
+- **Who keeps the craft: Cormoria's enchanters (user 2026-12-05) `[NEW canon]`.** Athanto is famed for its phenomenal
+  spellcasters and the many remarkable tools they enchant, but **Cormoria has many enchanters of its own**, many of whom
+  compete with Athanto's, or at least try to. **Their art has been used to understand the technology of the forgotten
+  civilisations that first made things like PokéSpheres**: the enchanters have **re-created lost technologies** and made
+  life easier for everyone, contributing to everything **from PokéSpheres to the badges that form the foundation of the
+  League challenge** (Section 4 — the badges' binding). So there are two losses: the forgotten civilisations' original
+  craft, which Cormoria's enchanters partly recovered, and the Empire's own, lost again with its collapse.
 - **How it is told:** never stated outright and never spoiling the end of the game (the collapse). The player should be
   able to piece it together: the names themselves, item descriptions, a library book or two, NPC remarks about where
   Spheres and TMs come from and who keeps the craft, the way the technology is a little rougher than the player knows it.

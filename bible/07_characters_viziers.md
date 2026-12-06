@@ -258,7 +258,7 @@ At the egg-discovery beat, the player chooses one of two responses to the line *
 
 **Cadmus Umbra does NOT know the deep cosmological truth of Cormoria's founding.** Despite being the most learned scholar in Cormoria, despite being the Pokemon Philosopher, despite tutoring Rhydia from infancy — he carries only the *fairy-tale-level* version of the founding myth:
 
-- He knows that *Cormor Dream-Eater fended off a great evil in the past alongside the legendary beast Keerin, and founded the nation from that event.*
+- He knows that *Cormor Dream-Weaver fended off a great evil in the past alongside the legendary beast Keerin, and founded the nation from that event.*
 - He treats this as *probably-true-but-uncertain* historical record — consistent with his philosophical character. An honest scholar acknowledges uncertainty about ancient history.
 - **He does not know:**
   - That the "great evil" has a name (Phancero) or what it actually was (Arceus's shadow-self made manifest)

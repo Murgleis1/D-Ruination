@@ -76,7 +76,7 @@ DR_Dorm_StudentTables_Text_0:
 	.string "On debate nights a body can't hear\n"
 	.string "himself think in here.\p"
 	.string "Last week we argued whether Cormor\n"
-	.string "Dream-Eater ever lived at all. Master\l"
+	.string "Dream-Weaver ever lived at all. Master\l"
 	.string "Orphel never once said which side he\l"
 	.string "favoured.$"
 

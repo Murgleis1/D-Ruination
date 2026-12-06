@@ -325,7 +325,7 @@ These items emerged from the v0.9.7 character-expansion and parallel-quest patch
 - ~~**House Moray's generational ace**~~ — **RESOLVED in v0.9.1**: **Domdaniel** (shiny Scream Tail with Huge Power). Rejected Silas as a child; only bonds with Brie Moray (Silas's 15-year-old niece). See Section 2 — Generational Aces; Section 7 — Silas/Brie; Section 9 — Domdaniel combat profile.
 - ~~**Marshadow's specific late-game deployment trigger**~~ — **RESOLVED in v0.9.1**: The Sword Cult's late-game assault on the Mirroh Necropolis to use the Distortion gate as Chien-Pao's Leyline incarnation point. Kimaris deploys Marshadow in defense; player joins the defense as a playable beat. See Section 7 — Kimaris; Section 10 — Act V.
 - **Other senior houses' generational aces** — full inventory of which houses have them and what their identities are (Langerin's Marshadow and Moray's Domdaniel now locked; remaining houses' aces still open)
-- **Cormor Dream-Eater backstory specifics** — how the founding myth surfaces in-game, what Cormor himself was like as a person
+- **Cormor Dream-Weaver backstory specifics** — how the founding myth surfaces in-game, what Cormor himself was like as a person
 - ~~**Nobility Concordance** details~~ — **RESOLVED in v0.9.1**: Full senate-equivalent structure locked. See Section 2 — Nobility Concordance. Remaining sub-opens (presiding officer, specific named members, chamber location, voting mechanics) preserved as future design.
 - ~~**Sylphon & Stone** details~~ — **PARTIALLY RESOLVED in v0.9.1**: Full guild structure locked, including primary-funding-vehicle role for Beads Cult, mid-to-late-game exposure beat, and Silph Co. / Devon Corporation descendant lineages. See Section 2 — Sylphon & Stone; Section 12 — Sylphon/Stone lineage subsections.
 - **Sylphon and Stone family heads** — specific named characters within the guild leadership `[OPEN]` (deferred per design decision)
@@ -415,3 +415,9 @@ These items emerged from the v0.9.7 character-expansion and parallel-quest patch
 
 - `[PLANNED, user 2026-11-29]` **Deliklaws, a Chapter 1 post-Trial quest.** An undead **Ghost/Ice emergent deviation of Delibird**, a unique catchable Pokémon, originally **Krampird** from the game **AlteRed** (the user will provide the game for its assets). The quest opens after the Wraith Badge: the woodsman in Mirroh's snowy house asks the Rainhawk for help with the thing that walks his roof and the ice at night (his child has seen "a bird with white eyes... bloody claws and a mouth full of teeth"). Lines in `docs/mirroh_people_draft.md`. **BUILT 2026-11-30** (species, Blood Stocking form, sprites from Ghost Grey's Krampird, the night, the lunge, the blood transition, MUS_DR_DELIKLAWS; see `docs/mirroh_people_draft.md` item 6). Open: the user's revision of the father's drafted lines. **The Blood Stocking (user 2026-11-30; 2026-12-02: between Chapter 3 and Chapter 4, nothing for it in Chapter 1):** obtainable after Trial 3 and before Trial 4; a special side quest, or at least an item in a hard-to-reach area (it is very powerful, so it should take some work); the exact place not yet decided. The item exists (`ITEM_BLOOD_STOCKING`) but is placed nowhere yet.
 
+### Added 2026-12-05
+- **Dreamweaver** (Cormor's sword, crafted with Valkeerin's blessing; Section 2), won post-game in Valkeerin's test
+  (Cormor, the Dreamstone Mysteries protagonist, then Red): who forged it; the DM protagonist's canon name; whether the
+  test stays Elite/Paragon only when the full seal needs the sword; and how the sword fits the climax, where the
+  macroresonance seal holds only "to a degree".
+- **The badges' binding** (Section 4): whether the Viziers and the Champion (cap 90) are bound by anything similar.

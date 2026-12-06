@@ -59,7 +59,7 @@ The bible and DREAMSTONE_HANDOFF.md are the most important documents. They expla
 ### What's Been Built (Locked & Shipped)
 
 ✅ **Project bible v0.9.6** — ~5700 lines of locked design decisions covering:
-- Cosmology (Phancero, Cormor Dream-Eater, Keerin, Treasures of Ruin)
+- Cosmology (Phancero, Cormor Dream-Weaver, Keerin, Treasures of Ruin)
 - Cormorian Empire worldbuilding (military ranks, noble houses, geography, recent history)
 - The three starter Pokemon lines (Frigibax, Teddiursa Blue Moon, Tinkatink) with stats, abilities, learnsets
 - Mega Evolution policy
