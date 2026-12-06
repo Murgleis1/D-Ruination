@@ -85,55 +85,57 @@ DR_Lib_Hauntings::
 	msgbox DR_Lib_Hauntings_Text_0, MSGBOX_SIGN
 # 78 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	msgbox DR_Lib_Hauntings_Text_1, MSGBOX_SIGN
+# 79 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	msgbox DR_Lib_Hauntings_Text_2, MSGBOX_SIGN
 	end
 
 
 DR_Lib_Dragons::
-# 83 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 84 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	msgbox DR_Lib_Dragons_Text_0, MSGBOX_SIGN
 	end
 
 
 DR_Lib_Guilds::
-# 88 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 89 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	msgbox DR_Lib_Guilds_Text_0, MSGBOX_SIGN
 	end
 
 
 DR_Lib_Athanto::
-# 93 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 94 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	msgbox DR_Lib_Athanto_Text_0, MSGBOX_SIGN
 	end
 
 
 DR_Lib_Paldea::
-# 98 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 99 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	msgbox DR_Lib_Paldea_Text_0, MSGBOX_SIGN
 	end
 
 
 DR_Lib_Charter::
-# 103 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 104 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	msgbox DR_Lib_Charter_Text_0, MSGBOX_SIGN
 	end
 
 
 DR_Lib_RoadOfTrials::
-# 112 "data/maps/PellucaAcademyLibrary/scripts.pory"
-	msgbox DR_Lib_RoadOfTrials_Text_0, MSGBOX_SIGN
 # 113 "data/maps/PellucaAcademyLibrary/scripts.pory"
-	msgbox DR_Lib_RoadOfTrials_Text_1, MSGBOX_SIGN
+	msgbox DR_Lib_RoadOfTrials_Text_0, MSGBOX_SIGN
 # 114 "data/maps/PellucaAcademyLibrary/scripts.pory"
-	msgbox DR_Lib_RoadOfTrials_Text_2, MSGBOX_SIGN
+	msgbox DR_Lib_RoadOfTrials_Text_1, MSGBOX_SIGN
 # 115 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	msgbox DR_Lib_RoadOfTrials_Text_2, MSGBOX_SIGN
+# 116 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	msgbox DR_Lib_RoadOfTrials_Text_3, MSGBOX_SIGN
 	end
 
 
 DR_Lib_Enchanters::
-# 121 "data/maps/PellucaAcademyLibrary/scripts.pory"
-	msgbox DR_Lib_Enchanters_Text_0, MSGBOX_SIGN
 # 122 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	msgbox DR_Lib_Enchanters_Text_0, MSGBOX_SIGN
+# 123 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	msgbox DR_Lib_Enchanters_Text_1, MSGBOX_SIGN
 	end
 
@@ -313,38 +315,59 @@ DR_Lib_Justice_Text_0:
 DR_Lib_Hauntings_Text_0:
 # 77 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	.string "“Hauntings of the West.”\p"
-	.string "Ghost Pokémon gather about Hollow Hill\n"
-	.string "as moths about a lamp, and none can say\l"
-	.string "why. The fog there never fully lifts,\l"
-	.string "and woodsmen tell of voices in it.\p"
-	.string "Most folk cannot say whether to send\n"
-	.string "for the Templars or the Langerins when\l"
-	.string "the dead stir. In truth the Templars\l"
-	.string "come first, and only when they cannot\l"
-	.string "quiet the dead are the Langerins of Mt.\l"
-	.string "Mirroh formally called upon.\p"
-	.string "The worst of it in living memory came\n"
-	.string "after the massacre in Silversun's\l"
-	.string "southern slums, that walled warren of\l"
-	.string "rotting houses, narrow alleys and\l"
-	.string "tunnels. Ghosts poured into it by the\l"
-	.string "legion, as though a hole had been torn\l"
-	.string "to the netherworld, and the wound has\l"
-	.string "never closed.$"
+	.string "For thousands of years, Ghost Pokémon\n"
+	.string "have gathered about Hollow Hill as\l"
+	.string "moths to a torch, although the root\l"
+	.string "cause is a mystery lost to time. The fog\l"
+	.string "there never fully lifts, even in the\l"
+	.string "quietest seasons, and those who fell\l"
+	.string "timber throughout the forests only\l"
+	.string "work when the light is high in the sky.\l"
+	.string "To tread the foothills there after\l"
+	.string "sunset is the greatest of follies, and\l"
+	.string "few live to speak of such adventures.\p"
+	.string "In regards to the subject of Ghosts,\n"
+	.string "there is an education gap among the\l"
+	.string "Empire's citizenry of who is most ideal\l"
+	.string "to seek aid from in the face of a\l"
+	.string "supernatural occurrence.$"
 
 DR_Lib_Hauntings_Text_1:
 # 78 "data/maps/PellucaAcademyLibrary/scripts.pory"
-	.string "It took the Archbishop and Lord Kimaris\n"
-	.string "together, with two companies of their\l"
-	.string "finest clergy and sorcerers, to seal\l"
-	.string "the slums before the dead could sweep\l"
-	.string "across the city. What began the\l"
-	.string "catastrophe is still shrouded in\l"
+	.string "The answer is not always simple. While\n"
+	.string "the Templars are ideally trained for\l"
+	.string "minor hauntings and should always be\l"
+	.string "informed first, only when the threat\l"
+	.string "proves more formidable are the\l"
+	.string "Langerins of Mirroh formally called\l"
+	.string "upon for more extensive exorcisms.\p"
+	.string "Full-fledged spiritual disasters, while\n"
+	.string "rare throughout Cormoria's lifespan as\l"
+	.string "an empire, have in fact occurred before.\l"
+	.string "The worst of these in recent history\l"
+	.string "came after the massacre in Silversun's\l"
+	.string "southern slums, that walled warren of\l"
+	.string "rotting houses, narrow alleys and\l"
+	.string "tunnels.$"
+
+DR_Lib_Hauntings_Text_2:
+# 79 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	.string "Ghosts poured into it by the legion, as\n"
+	.string "though a hole had been torn to the\l"
+	.string "netherworld, and the wound has never\l"
+	.string "closed. It took the Archbishop and Lord\l"
+	.string "Kimaris together, with two companies of\l"
+	.string "their finest clergy and sorcerers, to\l"
+	.string "seal the slums before the dead could\l"
+	.string "sweep across the city.\p"
+	.string "The origin of this terrifying\n"
+	.string "pandemonium is still shrouded in\l"
 	.string "mystery, and agents of the Concordance\l"
-	.string "pursue the matter yet.$"
+	.string "pursue the matter yet, even into the\l"
+	.string "present day.$"
 
 DR_Lib_Dragons_Text_0:
-# 83 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 84 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	.string "“Of Dragons.”\p"
 	.string "Dragons are scarce in Cormoria, and\n"
 	.string "have been as long as records go back.\l"
@@ -356,7 +379,7 @@ DR_Lib_Dragons_Text_0:
 	.string "Vizier.$"
 
 DR_Lib_Guilds_Text_0:
-# 88 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 89 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	.string "“The Merchant Guilds.”\p"
 	.string "Two guilds rule the Empire's trade.\n"
 	.string "Sylphon & Stone deals in all a trainer\l"
@@ -370,7 +393,7 @@ DR_Lib_Guilds_Text_0:
 	.string "“Where?”$"
 
 DR_Lib_Athanto_Text_0:
-# 93 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 94 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	.string "“A Traveller's Account of Athanto.”\p"
 	.string "Far over the sea lies the kingdom of\n"
 	.string "Athanto, which trades with the Empire\l"
@@ -393,7 +416,7 @@ DR_Lib_Athanto_Text_0:
 	.string "forests felled to feed their armies.”$"
 
 DR_Lib_Paldea_Text_0:
-# 98 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 99 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	.string "“Paldea.”\p"
 	.string "Paldea is a young empire and a poor one.\n"
 	.string "A Paldean is born a lord or a serf, and a\l"
@@ -403,7 +426,7 @@ DR_Lib_Paldea_Text_0:
 	.string "Empire in their country.$"
 
 DR_Lib_Charter_Text_0:
-# 103 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 104 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	.string "The Academy's charter rests on the\n"
 	.string "stand.\p"
 	.string "“Founded at Pelluca by Cadmus Umbra,\n"
@@ -415,7 +438,7 @@ DR_Lib_Charter_Text_0:
 	.string "them.”$"
 
 DR_Lib_RoadOfTrials_Text_0:
-# 112 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 113 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	.string "A book lies open on the table.\p"
 	.string "“The Road of Trials.”\p"
 	.string "The Road of Trials, legally designated\n"
@@ -435,7 +458,7 @@ DR_Lib_RoadOfTrials_Text_0:
 	.string "battle.$"
 
 DR_Lib_RoadOfTrials_Text_1:
-# 113 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 114 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	.string "Trial Barons tend to be comprehensive\n"
 	.string "masters of particular Pokémon types,\l"
 	.string "and their Pokémon are trained to a\l"
@@ -460,7 +483,7 @@ DR_Lib_RoadOfTrials_Text_1:
 	.string "enchanted anew.$"
 
 DR_Lib_RoadOfTrials_Text_2:
-# 114 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 115 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	.string "Those who hold the seat of Trial Baron\n"
 	.string "cannot set aside the conditions under\l"
 	.string "which a badge's magic may be used. On\l"
@@ -481,7 +504,7 @@ DR_Lib_RoadOfTrials_Text_2:
 	.string "with the realms of the spirit.$"
 
 DR_Lib_RoadOfTrials_Text_3:
-# 115 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 116 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	.string "And so these “level caps” grow with\n"
 	.string "each badge obtained along the Champion\l"
 	.string "Initiative, each badge enchanted to a\l"
@@ -493,7 +516,7 @@ DR_Lib_RoadOfTrials_Text_3:
 	.string "full strength, none the worse.$"
 
 DR_Lib_Enchanters_Text_0:
-# 121 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 122 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	.string "A book lies open on the table.\p"
 	.string "“The Enchanters of the Empire.”\p"
 	.string "Whilst the spellcasters of Athanto are\n"
@@ -516,7 +539,7 @@ DR_Lib_Enchanters_Text_0:
 	.string "easier for everyone.$"
 
 DR_Lib_Enchanters_Text_1:
-# 122 "data/maps/PellucaAcademyLibrary/scripts.pory"
+# 123 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	.string "The fruits of their endless attempts to\n"
 	.string "recreate these lost miracles include\l"
 	.string "the Poké Spheres that fill every\l"
