@@ -90,6 +90,12 @@ A religious-civil order present in every Cormorian city. Templars serve Arceus d
 - **Provide the Braviary inter-city travel service** (Section 9)
 - **Maintain religious-civil order** as Arceus's intermediaries in the empire
 - **Operate as informal intelligence-gatherers** (their cross-city network is excellent for noticing political and cult activity)
+- **First answer to hauntings, then the Langerins: an escalation (user 2026-12-05).** The average Cormorian is unsure
+  whether the Templars or House Langerin should be called for Ghost-types. In practice **the Templars try first**; if
+  they cannot properly exorcise or deal with it (a Ghost-type, a true evil spirit, or even a devil from elsewhere), **they
+  formally call upon the Langerins.** In the **worst case, both Archbishop Ambrose and Kimaris are called in with their
+  top bishops and sorcerers**, collaborating in a high-level, military-style operation against a spiritual threat. (The
+  library's "Hauntings of the West": the Langerins are called "when the lesser priests cannot quiet the dead".)
 
 **Internal division:** The Templar Arceus order is **internally divided.** While the majority of Templars are doctrinally and personally opposed to the Ruin Cults (which they view as heretical anti-Arceus), **some Templars are secretly cult-aligned** — typically Silas-Moray-influenced or Baradus-bought. This creates an ongoing tension: the order *should* be a natural enemy of the cults, but its corruption limits its effectiveness.
 

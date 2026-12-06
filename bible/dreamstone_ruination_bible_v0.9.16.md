@@ -266,6 +266,10 @@ The full Cormorian military rank structure, from lowest to highest:
   did not give are **Ashland** and **Korolev** (Section 7 — Nemo).
 - **Knighting a Rainhawk into nobility = the royal line bestowing a new surname.** This is the moment a non-noble military hero becomes the founder of a new House.
 - **Knighthood is a sacrament, not a bureaucratic transaction.** It is one of the empire's most religiously charged ceremonies, conducted with Templar Arceus presence.
+- **New Houses are rare in the current era (user 2026-12-05):** a new House can still be incorporated and its surname
+  blessed, but **no new House has been blessed in over a century.** **The blessing is performed by the reigning Emperor
+  or Empress on the Valkeerin Shrine island** (Section 13 — Valkeerin Shrine), fitting, since Cormor and Valkeerin named
+  the founding Houses.
 
 **This is complementary to the Templar Arceus order (Section 4).** The Templars maintain Arceus's daily civic presence (Tavern operations, Braviary travel, religious infrastructure). The royal line maintains Arceus's *naming* prerogative — the right to declare new bloodlines blessed. Two complementary religious-civil functions, with the royal line holding the holier of the two.
 
@@ -956,6 +960,12 @@ A religious-civil order present in every Cormorian city. Templars serve Arceus d
 - **Provide the Braviary inter-city travel service** (Section 9)
 - **Maintain religious-civil order** as Arceus's intermediaries in the empire
 - **Operate as informal intelligence-gatherers** (their cross-city network is excellent for noticing political and cult activity)
+- **First answer to hauntings, then the Langerins: an escalation (user 2026-12-05).** The average Cormorian is unsure
+  whether the Templars or House Langerin should be called for Ghost-types. In practice **the Templars try first**; if
+  they cannot properly exorcise or deal with it (a Ghost-type, a true evil spirit, or even a devil from elsewhere), **they
+  formally call upon the Langerins.** In the **worst case, both Archbishop Ambrose and Kimaris are called in with their
+  top bishops and sorcerers**, collaborating in a high-level, military-style operation against a spiritual threat. (The
+  library's "Hauntings of the West": the Langerins are called "when the lesser priests cannot quiet the dead".)
 
 **Internal division:** The Templar Arceus order is **internally divided.** While the majority of Templars are doctrinally and personally opposed to the Ruin Cults (which they view as heretical anti-Arceus), **some Templars are secretly cult-aligned** — typically Silas-Moray-influenced or Baradus-bought. This creates an ongoing tension: the order *should* be a natural enemy of the cults, but its corruption limits its effectiveness.
 
@@ -9819,7 +9829,7 @@ Gated pacing: **Veddev is sealed** by a shadowy barrier until mid-game, forcing 
 - **Rivetshore City** `[PROPOSED — trial]` — *(SW coast)* — the empire's industrial-coastal engineering/port city (harbor, quarry, construction). **Candidate venue for Trial 3** (Manus Surge, Electric, Haywire, cap 34) — assistant proposal, unconfirmed. Gateway south to Windrunner via the Riptide Bridge. DM-fate: **Rivetshore City** (Ranger Institute + Day-Care).
 - **Riptide Bridge** `[LOCKED v0.9.10]` — *(south; Rivetshore → Windrunner)* — a long **water-crossing bridge-chain** (RBY Lavender-south feel) hard-gating the island.
 - **Windrunner Island** `[LOCKED v0.9.10]` — *(far south; its own island)* — hosts the **Raptora estate**; **Trial 5 venue** (Falco Raptora, Flying, Firmament, cap 47); unlocks the Z-Bracelet. DM-fate: replaced by a **Ranger HQ**.
-- **Valkeerin Shrine** `[LOCKED v0.9.10 — placement]` — *(south-central; small island)* — the **Mt.-Silver-equivalent**: a shrine to **Valkeerin** (Cormor's cosmic partner, Section 9) and the site of the post-Champion **Future-Red / Valkeerin** secret fight (Sections 7, 11).
+- **Valkeerin Shrine** `[LOCKED v0.9.10 — placement]` — *(south-central; small island)* — the **Mt.-Silver-equivalent**: a shrine to **Valkeerin** (Cormor's cosmic partner, Section 9) and the site of the post-Champion **Future-Red / Valkeerin** secret fight (Sections 7, 11). **Also where a new noble House's surname is blessed** (user 2026-12-05): the reigning Emperor or Empress performs the ceremony here, a rare occasion (none in over a century; Section 2 — surnames).
 - **Paragon Gate → Paragon Road → Victory Cape** `[LOCKED v0.9.10 — placement]` — *(SE; Victory Cape is **part of the mainland**: a big cape and shoreline stretching south from the coast below Fennilahl — user 2026-11-18, superseding "its own island")* — the endgame approach. **Paragon Gate** gates the lead-in (near Fennilahl Suburbs); **Paragon Road** runs down the cape to **Victory Cape**, the **Championship / Hall of Fame** venue and host of the fixed **Paragon Gauntlet** (Jordan → Wakahisa → Eden; Sections 8, 11). DM-fate: **Victory Road Cormoria / Victory Cape** (DM's Championship).
 
 ### 15.5 Trial venue assignments
