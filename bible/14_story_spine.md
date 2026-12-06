@@ -311,8 +311,10 @@ Players can take *any combination* of three optional engagements before committi
   - **Post-game only:** the player obtains it **after becoming Champion**, never before.
   - **The test is to overcome "the past and the future"**: **three trainers, defeated in succession:**
     1. **Cormor himself** — *the past.*
-    2. **The original protagonist of Dreamstone Mysteries** — *the future of Cormoria:* its future Champion, the DM
-       player, two thousand years on. **Canon name `[OPEN]`** (the user doesn't yet know what it should be).
+    2. **Champion Mist, the original protagonist of Dreamstone Mysteries** — *the future of Cormoria:* its future
+       Champion, two thousand years on. **Named by the user (2026-12-05): Mist**, after the game's creator, who went by
+       DM-Myst. He is DM's actual male protagonist, **the blue-haired, slightly darker-skinned sprite**; in the post-game
+       he is fought as **Champion Mist**.
     3. **Red** — *the strongest trainer of the future*, last of all.
 
   *What the bible already holds for each fight:*
@@ -324,7 +326,8 @@ Players can take *any combination* of three optional engagements before committi
   - **Cormor:** the man is fully written (Section 2 — founding myth and the pact; Section 9 — *Cormor's True Status*:
     immortal, weary after three centuries, asleep in the distant past until Keerin wakes him). `[OPEN]` the battle
     itself (team, levels, setting, dialogue): no battle design for Cormor is in the bible as of 2026-12-05.
-  - **The Dreamstone Mysteries protagonist:** nothing yet beyond who he is. **To be designed later (user):** everything.
+  - **Champion Mist (the Dreamstone Mysteries protagonist):** nothing yet beyond who he is and his name. **To be designed
+    later (user):** everything else.
 
   *Constraints any later design must keep:*
   - **Cormor's sleep stays an open question** (Section 9, Avalon / Schrödinger framing: "the story does NOT resolve
@@ -337,13 +340,13 @@ Players can take *any combination* of three optional engagements before committi
     how the Empire ends.
   - **Red's fight is the hardest and comes last**; the DM protagonist's must sit between Cormor's and Red's in strength.
 
-  *Design prompts for the Dreamstone Mysteries protagonist fight (suggestions only, not canon):*
+  *Design prompts for the Champion Mist fight (suggestions only, not canon):*
   - **Name:** **Dreamstone Mysteries has no canon names for its protagonists** (checked in the DM source,
     github.com/dsmyst/dreamstone-mysteries, 2026-12-05): the player signs Tenebris's employee form with a name of their
     own, the preset name for both genders is just "Trainer" (Emerald's preset name lists are commented out), and the
     "photograph" step offers five looks, **BOY, GIRL, PSYCHIC, BREEDER and LASS** (`src/main_menu.c`,
     `sMenuActions_Gender`); the blue-haired player character is the DM author's own sprite. In game he is a "Research
-    Associate" of Tenebris's lab. Options: a new canon name, or a title in place of one ("the Champion of Cormoria").
+    Associate" of Tenebris's lab. **Resolved by the user: Mist** (above).
   - **Team:** Pokémon of his own era (the DM region's species and his DM starter line), perhaps Future Paradoxes to
     carry "the future", answering Cormor's past with the age that follows.
   - **Setting:** a place DM players know, seen as it is in his day (Section 11's DM-nostalgia principle), such as the

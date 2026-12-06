@@ -359,8 +359,8 @@ It flew across the world. It eventually took up **temporary residence in an unna
   material that was corrupted into the Sword of Ruin (Chien-Pao's Treasure). Dreamweaver is Cormor's own blade, a
   different weapon.
 - **Obtained only in the post-game, after the player becomes Champion (user 2026-12-05)**, by **overcoming "the past and
-  the future" in Valkeerin's test**: three battles in succession, against **Cormor himself**, then **the original
-  protagonist of Dreamstone Mysteries** (the future Champion of Cormoria; his canon name `[OPEN]`), and lastly **Red**.
+  the future" in Valkeerin's test**: three battles in succession, against **Cormor himself**, then **Champion Mist**,
+  the original protagonist of Dreamstone Mysteries (the future Champion of Cormoria), and lastly **Red**.
   This builds on the Keerin sidequest, whose Red fight it now ends: see Section 14, *Valkeerin's Test — the Past and
   the Future*, for the test in full.
 - `[OPEN]` who forged it; how it sits with the sidequest being Elite/Paragon only while the full seal needs it; and how

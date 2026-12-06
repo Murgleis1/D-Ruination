@@ -417,7 +417,7 @@ These items emerged from the v0.9.7 character-expansion and parallel-quest patch
 
 ### Added 2026-12-05
 - **Dreamweaver** (Cormor's sword, crafted with Valkeerin's blessing; Section 2), won post-game in Valkeerin's test
-  (Cormor, the Dreamstone Mysteries protagonist, then Red): who forged it; the DM protagonist's canon name; whether the
+  (Cormor, Champion Mist, then Red): who forged it; the Cormor and Champion Mist battles themselves; whether the
   test stays Elite/Paragon only when the full seal needs the sword; and how the sword fits the climax, where the
   macroresonance seal holds only "to a degree".
 - **The badges' binding** (Section 4): whether the Viziers and the Champion (cap 90) are bound by anything similar.
