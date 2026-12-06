@@ -9777,8 +9777,9 @@ The bible requires the Royal Secret Villa *near House Moray's estate, far from t
   bleeding.** **Archbishop Ambrose and Kimaris, with two units of the best clergy and sorcerers**, worked together to
   **contain and seal the fallout to the slums** so it would not sweep across the city and further south (the worst
   case of the Templar-to-Langerin escalation, Section 4). **Home to several Silversun sidequests**, and **where the Blood
-  Stocking is hidden** (Deliklaws's item, Section 13 — Deliklaws). `[OPEN]` who or what caused the massacre, and when;
-  what the sidequests are.
+  Stocking is hidden** (Deliklaws's item, Section 13 — Deliklaws). **The catastrophe's origins are still shrouded in
+  mystery: an investigation in progress, led by agents of the Concordance** (user 2026-12-06; told in the library's
+  "Hauntings of the West"). `[OPEN]` who or what caused the massacre, and when; what the sidequests are.
 - **Silversun Palace** `[LOCKED v0.9.10]` — *(north; its own gated map adjacent to Silversun, large gate + guards)* — the **Royal Palace**. Holds **one of the three Dreamstones** `[LOCKED v0.9.15]` — sealed in the **same chamber where Justice the Iron Valiant was uncovered** (Section 9 — the three Dreamstones; Section 7 — Royal Family). **No cult knows the royals hold it**; the Beads and Sword Cults have only *hypothesized* that a Dreamstone lies in the capital. Also the site of Goma's **Royal Palace Assassination Plot** (Section 8) and a candidate **Chi-Yu** ritual site. Access gated until the story permits.
 - **Graymoon Keep** `[LOCKED v0.9.10]` — *(north, S of Silversun on Route 7)* — a **military outpost** guarding the capital's southern approach; also a popular **merchant waypoint** to Silversun (rare-goods trade to the garrison). *(Spelling: **Graymoon**.)*
 - **Sunset Tower** `[LOCKED v0.9.10 — placement]` — *(north-central, on Route 1)* — residence of **Madame Roma** (Roma Langerin — royal soothsayer, fossil-reviver, secret progenitor of House Langerin; Sections 7, 11). Fills the previously-`[OPEN]` "where Roma is based." A seer's tower, centrally placed so the player crosses her path, while her bloodline (Kimaris) holds Mirroh/T1 to the west.

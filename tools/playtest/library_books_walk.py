@@ -10,10 +10,10 @@ from PIL import Image, ImageDraw
 C = '/home/claude/repo/codebase/'
 OUT = '/home/claude/repo/assets/textbox_reference/'
 
-def read_book(g, stand, name):
+def read_book(g, stand, name, face='UP'):
     warp(g, 'PellucaAcademyLibrary', *stand); g.run(420)
     print(name, 'at', where(g))
-    g.run(10, 'UP'); g.run(20)                       # face the table
+    g.run(10, face); g.run(20)                       # face the book
     import numpy as np
     base = g.frame()[112:].astype(int).copy()       # the room with no box: open means the bottom differs from this
     pages = []; g.run(2, 'A')
@@ -32,6 +32,10 @@ def main():
     g.restore(gzip.decompress(open('/home/claude/scratch/r11/r11_entry.state', 'rb').read())); g.run(10)
     read_book(g, (13, 9), 'road_of_trials')
     read_book(g, (4, 13), 'enchanters')
+    if 'revised' in sys.argv:                        # the books revised 2026-12-06 (user)
+        read_book(g, (5, 4), 'concordance')
+        read_book(g, (13, 4), 'names')
+        read_book(g, (3, 9), 'hauntings', 'DOWN')
 
 if __name__ == '__main__':
     main()

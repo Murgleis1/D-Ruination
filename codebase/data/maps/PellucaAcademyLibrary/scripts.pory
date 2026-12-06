@@ -18,7 +18,7 @@ script DR_Lib_Legacy {
 }
 
 script DR_Lib_Concordance {
-    msgbox(format("“Of the Concordance.”\pThe great Houses of the old days bent the knee to Cormor on one condition: that the making of laws stay with them. So was the Nobility Concordance born.\pNo ruler since has governed without its leave, and the scholars count this the true reason the Empire has stood so long."), MSGBOX_SIGN)
+    msgbox(format("“Of the Concordance.”\pIn the Empire's early centuries the Crown and its Viziers decided all things, and the noble Houses had no voice in the making of laws but what the Crown allowed them.\pThe Nobility Concordance is a younger body. It gave the Houses their seat in the making of laws, and no ruler since has governed without its leave."), MSGBOX_SIGN)
     end
 }
 
@@ -28,7 +28,7 @@ script DR_Lib_Templars {
 }
 
 script DR_Lib_Names {
-    msgbox(format("“On Names.”\pA House name is a sacrament, granted by the royal line alone in Arceus's sight, and no other may give one.\pOnce only has the Crown suffered a name it did not give: the Ninth Trial's Baron, a Sinnohian orphan raised to Dawnstar, keeps his birth name Korolev by the Empress's own leave. Some of the old Houses have never forgiven it."), MSGBOX_SIGN)
+    msgbox(format("“On Names.”\pA House name is a sacrament. The first were given by Cormor and Valkeerin themselves, to the founding Houses of the Empire. Ever since, the royal line alone may grant one, in Arceus's sight, and it is the Emperor or Empress who blesses each new House on the island of the Valkeerin Shrine.\pIt is a rare rite. No new House has been blessed in over a century.\pTwice only has the Crown suffered a name it did not give. The Ashlands brought theirs with them when they fled Naljo, and the Ninth Trial's Baron, a Sinnohian orphan raised to Dawnstar, keeps his birth name Korolev by the Empress's own leave. Some of the old Houses have never forgiven the second."), MSGBOX_SIGN)
     end
 }
 
@@ -73,7 +73,9 @@ script DR_Lib_Justice {
 }
 
 script DR_Lib_Hauntings {
-    msgbox(format("“Hauntings of the West.”\pGhost Pokémon gather about Hollow Hill as moths about a lamp, and none can say why. The fog there never fully lifts, and woodsmen tell of voices in it.\pThe Langerins of Mt. Mirroh are called on when the lesser priests cannot quiet the dead."), MSGBOX_SIGN)
+    // Split across messages: one message may not exceed gStringVar4 (1000 bytes).
+    msgbox(format("“Hauntings of the West.”\pGhost Pokémon gather about Hollow Hill as moths about a lamp, and none can say why. The fog there never fully lifts, and woodsmen tell of voices in it.\pMost folk cannot say whether to send for the Templars or the Langerins when the dead stir. In truth the Templars come first, and only when they cannot quiet the dead are the Langerins of Mt. Mirroh formally called upon.\pThe worst of it in living memory came after the massacre in Silversun's southern slums, that walled warren of rotting houses, narrow alleys and tunnels. Ghosts poured into it by the legion, as though a hole had been torn to the netherworld, and the wound has never closed."), MSGBOX_SIGN)
+    msgbox(format("It took the Archbishop and Lord Kimaris together, with two companies of their finest clergy and sorcerers, to seal the slums before the dead could sweep across the city. What began the catastrophe is still shrouded in mystery, and agents of the Concordance pursue the matter yet."), MSGBOX_SIGN)
     end
 }
 
