@@ -1267,7 +1267,7 @@ script PellucaCity_NPC10 {
 script PellucaCity_NPC11 {
     lock
     faceplayer
-    msgbox(format("Worry is for tax collectors, friend.\p“Three stones had Cormor, and Keerin at his side...”\pThere's a second verse, but it fell out of the song long ago, and no one in all Cormoria can give it back to me."))
+    msgbox(format("Worry is for tax collectors, friend.\p“Three stones had Cormor, and Valkeerin at his side...”\pThere's a second verse, but it fell out of the song long ago, and no one in all Cormoria can give it back to me."))
     if (!flag(FLAG_PELLUCA_CITY_TM_GIVER)) {
         msgbox(format("A traveller paid me with this for a song. I've no use for it, so it's yours."))
         giveitem(ITEM_TM31)
@@ -1472,7 +1472,7 @@ script DR_PellucaCity_Arrival{
     waitmovement(0)
     waitmovement(LOCALID_DR_CADMUS)
     delay(30)
-    msgbox(format("For Prince {PLAYER}, Keerin's Chosen. Wherever you are, come home."), MSGBOX_SIGN)
+    msgbox(format("For Prince {PLAYER}, Valkeerin's Chosen. Wherever you are, come home."), MSGBOX_SIGN)
     closemessage
     delay(40)
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
@@ -1498,7 +1498,7 @@ script DR_PellucaCity_Arrival{
 // ================= Pelluca Valley, empire era (events pass 2026-11-16) =================
 script DR_PellucaCity_Shrine{
     lock
-    msgbox(format("For Prince {PLAYER}, Keerin's Chosen. Wherever you are, come home."), MSGBOX_SIGN)
+    msgbox(format("For Prince {PLAYER}, Valkeerin's Chosen. Wherever you are, come home."), MSGBOX_SIGN)
     release
     end
 }
@@ -1506,7 +1506,7 @@ script DR_PellucaCity_Shrine{
 script DR_PellucaCity_ShrineKeeper{
     lock
     faceplayer
-    msgbox(format("The night the twins were born, Keerin was seen over Silversun Palace. She chose the boy, they said. First time in generations."))
+    msgbox(format("The night the twins were born, Valkeerin was seen over Silversun Palace. She chose the boy, they said. First time in generations."))
     msgbox(format("Ten years now, and not one word of him. Most folk have stopped coming."))
     msgbox(format("Not the Regent-Queen, though. Her candles arrive every spring, right on time."))
     closemessage

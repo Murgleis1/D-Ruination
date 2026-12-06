@@ -577,7 +577,7 @@ form to them, mechanically.
 
 This is a project-specific design decision. For the Tinkatink line (Phase 1
 of the next development cycle), the same logic applies — write to
-`normal.pal`. For the Joustroll/Jousteel/Keerin lines (Phase 2), they're
+`normal.pal`. For the Joustroll/Jousteel/Valkeerin lines (Phase 2), they're
 new species so the normal/shiny distinction is whatever we define it to be.
 
 ### 10.6 Female Pokemon variants

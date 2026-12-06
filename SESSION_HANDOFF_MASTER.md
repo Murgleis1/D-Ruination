@@ -65,7 +65,7 @@ The user has worked with multiple Claude sessions on this project. They are tech
 
 **Dreamstone Ruination** is a ROM hack of `dsmyst/dreamstone-mysteries` (itself a fork of `rh-hideout/pokeemerald-expansion`). It is a prequel to Dreamstone Mysteries set ~2000 years before that game's events, taking place in the ancient Cormorian Empire.
 
-The project has approximately tier-one ROM hack scope (comparable to Radical Red, Unbound, Empyrean). It features a deep cosmological backstory (Phancero, Cormor Dream-Weaver, Keerin, Treasures of Ruin), three custom starter Pokemon lines with unique Cormorian visual identities (all mechanically guaranteed-unique from selection), custom fakemon (Joustroll/Jousteel/Keerin), and an ambitious story-driven first chapter ending in the first Trial.
+The project has approximately tier-one ROM hack scope (comparable to Radical Red, Unbound, Empyrean). It features a deep cosmological backstory (Phancero, Cormor Dream-Weaver, Valkeerin, Treasures of Ruin), three custom starter Pokemon lines with unique Cormorian visual identities (all mechanically guaranteed-unique from selection), custom fakemon (Joustroll/Jousteel/Valkeerin), and an ambitious story-driven first chapter ending in the first Trial.
 
 Project codename: `ruination` at the repo/operational level. The narrative title "Dreamstone Ruination" appears throughout the bible and commit messages. Both names are correct in their respective contexts. Do not "fix" one to the other in either direction.
 
@@ -90,9 +90,9 @@ These do not exist in canonical Pokemon. House Umbra cultivation is a centuries-
 
 **Important Jousteel anatomy detail (commonly misread by AI references):** what looks like a "wrench" on the upper edge of the Jousteel overworld AI reference is actually the floating crystalline streamer. From the front it's mostly hidden behind the helmet. From the back it's prominently visible as a flowing curl on the upper-left. From the sides it flows up-and-back behind the helmet. Do not interpret this as a metallic tool — it's a flowing cyan/blue crystalline ribbon attached at the back of the neck.
 
-### Keerin
+### Valkeerin
 
-A third fully custom fakemon mentioned in earlier project planning. Status in current phase pipeline: **[OPEN — confirm with user]**. Phase 2a delivered Joustroll/Jousteel sprite work only. Keerin sprite work and species data are not yet shipped. Before proceeding with Keerin-related work, confirm scope with user.
+A third fully custom fakemon mentioned in earlier project planning. Status in current phase pipeline: **[OPEN — confirm with user]**. Phase 2a delivered Joustroll/Jousteel sprite work only. Valkeerin sprite work and species data are not yet shipped. Before proceeding with Valkeerin-related work, confirm scope with user.
 
 ---
 
@@ -116,7 +116,7 @@ A third fully custom fakemon mentioned in earlier project planning. Status in cu
 | Item | Status | Notes |
 |---|---|---|
 | Joustroll/Jousteel species data integration (Phase 2b) | Not started | Stats, abilities, learnsets, evolution table, INCBIN hookups |
-| Keerin sprite work and species data | **[OPEN — confirm scope with user]** | Was mentioned in earlier planning; not delivered in Phase 2a |
+| Valkeerin sprite work and species data | **[OPEN — confirm scope with user]** | Was mentioned in earlier planning; not delivered in Phase 2a |
 
 ### PENDING / FUTURE PHASES
 
@@ -140,7 +140,7 @@ A third fully custom fakemon mentioned in earlier project planning. Status in cu
 - National dex slot placement among Gen 9 newcomers ([OPEN])
 - Hoenn regional dex inclusion ([OPEN])
 - Encounter availability — how the player acquires Joustroll/Jousteel in-game (gift event, story trigger, etc.) — [OPEN]
-- Keerin scope ([OPEN])
+- Valkeerin scope ([OPEN])
 - BST balance for Bloodmoon Ursaluna (560) vs Mega Baxcalibur (720) vs Tinkaton final form (TBD)
 - Whether the Blue Moon Hermit teaches other gating moves or only Blood Moon ([OPEN])
 - **Repo structure** — the codebase-as-zip pattern is fighting against ongoing development workflow. See Section 8 for the open question and three real options.
@@ -901,7 +901,7 @@ This is what makes this project worth building. Internalize the user's tonal goa
 - A nominally-civilized imperial nation hiding genuine darkness
 - The kind of place where "noble" titles carry weight but the rank-and-file military has its own honor codes
 - Where children of "Nomad" rank are designated as expendable
-- Where the founding myth (Cormor Dream-Weaver + Keerin pact) is whispered about but actively suppressed
+- Where the founding myth (Cormor Dream-Weaver + Valkeerin pact) is whispered about but actively suppressed
 
 ### The first Trial chapter is...
 

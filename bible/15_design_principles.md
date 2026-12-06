@@ -351,16 +351,16 @@ If a feature fails any of these, we either revise it or consciously document the
 
 ### Principle: The partnership-thesis is baked into Cormoria's founding myth `[LOCKED v0.9.4]`
 
-**Cormoria's existence is downstream of the most amazing bond that ever happened in Pokemon history.** Per Section 2 — Cormorian founding myth and Section 9 — Keerin entry:
+**Cormoria's existence is downstream of the most amazing bond that ever happened in Pokemon history.** Per Section 2 — Cormorian founding myth and Section 9 — Valkeerin entry:
 
-- Cormor + Keerin's pact is *the* foundational partnership-thesis event of the project's cosmology
-- Cormor saved reality not by *commanding* Keerin but by *partnering* with her — the firstborn-of-creation chose to share herself with a single mortal across the divine-mortal gap
+- Cormor + Valkeerin's pact is *the* foundational partnership-thesis event of the project's cosmology
+- Cormor saved reality not by *commanding* Valkeerin but by *partnering* with her — the firstborn-of-creation chose to share herself with a single mortal across the divine-mortal gap
 - **Every Cormorian institution, every noble house, every cultural tradition descends from this original act of partnership**
 - The partnership-thesis is not a *theme* imposed on Cormoria; it is the *foundation* on which Cormoria was built
 
 **This principle has implications for every design choice:**
 
-- **Trainer-Pokemon relationships are *historically real* in Cormoria.** The Templar Arceus order venerates the partnership-tradition; the surname-sacrament tradition is descended from Cormor's first Arceus-blessing of Roma; Glaive's eventual founding of the Blackthorn dragon-tradition is downstream of the Hermit's partnership-teaching which is downstream of the Cormor + Keerin tradition. **The thesis is *ambient* in Cormorian culture, not a moral lesson the game has to teach.**
+- **Trainer-Pokemon relationships are *historically real* in Cormoria.** The Templar Arceus order venerates the partnership-tradition; the surname-sacrament tradition is descended from Cormor's first Arceus-blessing of Roma; Glaive's eventual founding of the Blackthorn dragon-tradition is downstream of the Hermit's partnership-teaching which is downstream of the Cormor + Valkeerin tradition. **The thesis is *ambient* in Cormorian culture, not a moral lesson the game has to teach.**
 - **The four cults represent the *inversion* of the partnership-thesis.** They treat Pokemon as cosmic-tools to be incarnated and wielded — not as partners. The cults' fundamental cosmological error is *not understanding what the Treasures of Ruin actually are* — Cormoria's own founding-myth artifacts gradually corrupted by Phancero's residue. **Defeating the cults is not just stopping a power-grab; it is *re-affirming Cormoria's founding partnership-thesis* against its inverted form.**
 - **Osrid's renunciation (Veddev epilogue) is *consistent with* the founding thesis** — Cormor was a tribesman who became a king through cosmic accomplishment, and Osrid is a king who becomes a free man through cosmic accomplishment. The dynasty's truth is that royal identity is *earned-through-circumstance*, not divine-inherited. Osrid's renunciation completes a cycle the founding myth initiated.
 - **Modern Pokemon canon's partnership-thesis (the canonical "friendship beats strength" trope) is downstream of Cormoria's lost founding.** Pokemon canon teaches partnership-as-power-multiplier; Cormoria's founding myth is *why* that lesson has cosmic weight. Players who engage with the Book of the Moon learn this; players who don't still benefit from the texture.
@@ -375,7 +375,7 @@ If a feature fails any of these, we either revise it or consciously document the
 |---|---|
 | Member of nomadic Celestica tribe; lost his people to Phancero | Cormorian prince in exile; lost his father to House Nightfall's destruction |
 | Pursued vengeance through cosmic-tier mission | Pursues the cult war through political-military mission |
-| Pacted with Keerin (cosmic-tier partner) | Bonds with starter + Ting-Lu (cosmic-tier partners) |
+| Pacted with Valkeerin (cosmic-tier partner) | Bonds with starter + Ting-Lu (cosmic-tier partners) |
 | Used four dreamstone-material objects in resonance ritual | Uses Dreamstone catalyst in sealing ritual |
 | Erased Phancero from material world | Seals the four inverted-dreamstone Treasures, preventing Phancero's re-emergence |
 | Founded a dynasty | Renounces dynasty, founds the Berlitz line through Vandras's compassion |
@@ -383,7 +383,7 @@ If a feature fails any of these, we either revise it or consciously document the
 
 **Mirroring details:**
 
-- **The player's Mt. Silver Future-Red test mirrors Cormor's worthiness-test.** Keerin explicitly invokes this — *"Let us see if you are as worthy as Cormor was."* The same partner-Pokemon tests both heroes; the same partnership-thesis is enacted across the millennia gap.
+- **The player's Mt. Silver Future-Red test mirrors Cormor's worthiness-test.** Valkeerin explicitly invokes this — *"Let us see if you are as worthy as Cormor was."* The same partner-Pokemon tests both heroes; the same partnership-thesis is enacted across the millennia gap.
 - **The Necropolis Climactic Operation mirrors the original erasing ritual.** Both involve resonance-channeling through dreamstone-material objects to address a cosmic-tier threat; both succeed through partnership rather than domination.
 - **Cormor's eventual renunciation-of-engagement (sleep) mirrors Osrid's renunciation-of-identity (Veddev).** Both founding-figures eventually *step back* from the world they shaped, leaving their work to descendants.
 - **The Hermit's centuries-long grief-preservation mirrors the player's late-game discovery of the lost cosmology.** Lethys preserved what Cormoria forgot; the engaged player rediscovers it through the Book of the Moon. **The chain of partnership-tradition closes when the player reads what the Hermit has been preserving for thousands of years.**
@@ -396,7 +396,7 @@ If a feature fails any of these, we either revise it or consciously document the
 
 **Implementation implications:**
 
-- **Late-game dialogue should explicitly invoke Cormor at key moments.** Examples already locked: Keerin's pre-battle dialogue ("as worthy as Cormor was") and possibly Madame Roma or the Blue Moon Hermit dropping similar hints during late-game encounters.
+- **Late-game dialogue should explicitly invoke Cormor at key moments.** Examples already locked: Valkeerin's pre-battle dialogue ("as worthy as Cormor was") and possibly Madame Roma or the Blue Moon Hermit dropping similar hints during late-game encounters.
 - **The 7v9 final battle should have visual/audio cues that mirror the original erasing ritual** — possibly resonance-themed environmental effects, possibly Dreamstone-glow visuals during the sealing
 - **The post-Necropolis epilogue should have a quiet moment of historical resonance** — possibly the Hermit (if present at the post-game Book of the Moon compilation) reflecting on how the player walked Cormor's path
 

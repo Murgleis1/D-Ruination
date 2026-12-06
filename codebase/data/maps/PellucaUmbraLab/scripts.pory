@@ -216,7 +216,7 @@ script DR_Lab_AfterChoice{
     special(DrSetPrinceNameplate)
     msgbox(format("My sister, huh. She got her starter right before you sent me away, if I recall."))
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
-    msgbox(format("Your sister. Rhydia has held the Champion title for five years now, and she rules the Empire in your mother's name besides.\pShe is one of the most talented Trainers we have seen in generations, but our enemies are closing in... I believe her power will not be enough to save Cormoria.\pKeerin never chose her, my Prince.\pA man who beats the Champion in front of the whole Empire can tell everyone who he really is, and no one will dare touch him."))
+    msgbox(format("Your sister. Rhydia has held the Champion title for five years now, and she rules the Empire in your mother's name besides.\pShe is one of the most talented Trainers we have seen in generations, but our enemies are closing in... I believe her power will not be enough to save Cormoria.\pValkeerin never chose her, my Prince.\pA man who beats the Champion in front of the whole Empire can tell everyone who he really is, and no one will dare touch him."))
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
     special(DrSetPrinceNameplate)
     msgbox(format("Does Rhydia know I'm here? What about my mother?"))

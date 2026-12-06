@@ -49,15 +49,22 @@ provider, the Trial Baron, can temporarily reduce their team's levels** to battl
 **under the latest rules established by the Cormorian League Association and the Concordance.** The **Wraith Badge**
 and its Baron are recognised as the authority and **first major milestone on the Road of Trials**: the badge lets
 Kimaris reduce his team to **18 or lower**, and it **enforces the effect in official challenges** taken at the
-designated place, **the Room of Trials beyond the Lake of Lament**. Each badge up to the **Upheaval Badge** (Trial 9) is
+designated place, **the Summoning Chamber beyond the Lake of Lament** (user's first name for it, "the Room of Trials", superseded by the library text). Each badge up to the **Upheaval Badge** (Trial 9) is
 enchanted the same way for higher caps. This is the in-world face of Section 1's rule that the senior Houses are far
 more dangerous than their Trial battles suggest.
-- **Claude's refinements, drafted for the library book (pending the user's approval, 2026-12-05):** the League
-  Association keeps the Road and its attendants and sets the measures, and the Concordance gives them the force of law
-  (it holds the making of laws, Section 1); when the rules change the badges are re-enchanted; on the Trial's own ground
-  a Baron cannot set the binding aside, and a Trial fought anywhere else is no Trial and earns no badge (why each Trial
-  has a fixed place); the Pokémon return to full strength, unharmed, when the battle ends. `[OPEN]` whether anything
-  binds the Viziers and the Champion (cap 90).
+- **The library book, the user's own text (2026-12-05; "The Road of Trials", Pelluca Academy library, reading table by
+  the arms bank)** adds: the Road is **legally designated in recent years as the Champion Initiative**; most Barons
+  descend from the formative noble Houses, but **exceptional individuals from outside those lines have won the seat by
+  sheer cunning or prowess in battle** (Nemo Korolev is the living example); **many Barons could challenge the Viziers and
+  the Champion themselves** if they wished; the badges are enchanted by **the finest mages of the Empire's high court**;
+  the measures are **"sometimes called level caps"**, set by the League Association and given the force of law by the
+  Concordance, and **when they change the badges are enchanted anew**; a Baron **cannot set aside the conditions** of a
+  badge's magic, and **a Trial fought anywhere else is no Trial at all**; the Wraith Badge's place is **the Summoning
+  Chamber beyond the Lake of Lament, in the Catacombs of Mirroh**, where the Langerins dwell in their ongoing dialogue
+  with the realms of the spirit (**never "Lord Kimaris's" chamber: it predates him**, user); when the skirmish is settled
+  the Pokémon **return to full strength, none the worse**. The library's companion book, "The Enchanters of the Empire",
+  carries Section 9's enchanter canon (they recreate the lost works of forgotten civilisations older than Cormor:
+  Poké Spheres, and the badges). `[OPEN]` whether anything binds the Viziers and the Champion (cap 90).
 
 **The 4 Viziers `[UPDATED v0.9.7]`** serve as attendants to the Champion and to the Royal Family. They are the empire's most senior officials in their respective domains:
 - **Vizier of Education — Cadmus Umbra** (Water-type master; Pokémon Philosopher; proto-Professor figure)

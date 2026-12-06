@@ -350,7 +350,7 @@ The v0.9.4 patch added substantial new mechanics, characters, and content. These
       - IV/EV settings for enemy trainer Pokemon (competitive for Classic; max IVs + scaling EVs for Elite; max IVs + optimized EVs for Paragon)
       - Item-use restrictions (unlimited for Classic; one per battle / one per round for Elite + Paragon)
       - AI behavior (standard for Classic; intensified for Elite; ruthless for Paragon)
-    - Mode-locked content gates (Keerin sidequest only available in Elite or Paragon)
+    - Mode-locked content gates (Valkeerin sidequest only available in Elite or Paragon)
     - Player starter IV/EV settings (perfect from start in Paragon)
     - **This is the most architecturally significant engineering task in v0.9.4** — touches every battle in the game
 
@@ -377,14 +377,14 @@ The v0.9.4 patch added substantial new mechanics, characters, and content. These
     - Save-data architecture for randomizer state and seed
     - Compatibility logic with difficulty modes + Nuzlocke (all independent toggles)
 
-25. **Keerin Pokemon data variants** — `[MEDIUM]`
-    - Custom species data for Keerin (typing Normal/Ghost; BST ~720; full learnset)
+25. **Valkeerin Pokemon data variants** — `[MEDIUM]`
+    - Custom species data for Valkeerin (typing Normal/Ghost; BST ~720; full learnset)
     - **Two ability variants based on mode:**
-      - Elite mode: **Opportunist** ability (Keerin variant data flagged "Elite")
-      - Paragon mode: **Wonder Guard** ability (Keerin variant data flagged "Paragon"; perfect IVs and EV spread auto-applied)
+      - Elite mode: **Opportunist** ability (Valkeerin variant data flagged "Elite")
+      - Paragon mode: **Wonder Guard** ability (Valkeerin variant data flagged "Paragon"; perfect IVs and EV spread auto-applied)
     - Signature move designs `[OPEN]` — possibly a custom Normal STAB and a custom Ghost STAB
     - Sprite GBA-remastering from asset library (front, back, icon — normal + shiny palettes)
-    - **Overworld following sprites for Keerin** — new development needed (not in asset library)
+    - **Overworld following sprites for Valkeerin** — new development needed (not in asset library)
 
 26. **Mt. Silver Future-Red sidequest scripted scene** — `[MASTER SCRIPTING TASK — major]`
     - Mt. Silver map recreation (visually identical to canonical HG/SS summit; environmental effects optional)
@@ -392,17 +392,17 @@ The v0.9.4 patch added substantial new mechanics, characters, and content. These
     - Six custom-data legendary Pokemon at level 100 with optimized competitive kits:
       - Mewtwo (possibly Mega Mewtwo X or Y)
       - Urshifu Rapid Strike Form
-      - Yveltal (the Keerin-counter)
+      - Yveltal (the Valkeerin-counter)
       - Mega Rayquaza
       - Eternatus
       - Miraidon
-    - **3v6 battle constraint logic** — player allowed only Keerin + 2 reserve Pokemon for this battle
-    - Pre-battle Keerin dialogue + worthiness-test framing
+    - **3v6 battle constraint logic** — player allowed only Valkeerin + 2 reserve Pokemon for this battle
+    - Pre-battle Valkeerin dialogue + worthiness-test framing
     - Post-battle Future-Red dialogue + acknowledgment (`"... so this is the power of the past. Interesting."`)
     - Transportation effects (player transported to Mt. Silver, then blacks out and returns)
-    - Conditional party-add logic (Keerin joins post-victory)
+    - Conditional party-add logic (Valkeerin joins post-victory)
     - **Mode-gating** — sidequest only available in Elite or Paragon
-    - **Difficulty-variant logic** — Keerin variant (Opportunist in Elite, Wonder Guard in Paragon)
+    - **Difficulty-variant logic** — Valkeerin variant (Opportunist in Elite, Wonder Guard in Paragon)
 
 27. **Book of the Moon implementation** — `[MAJOR]`
     - Custom Key Item: "Book of the Moon" (compiled, post-Hermit-compilation)
@@ -439,7 +439,7 @@ The v0.9.4 patch added substantial new mechanics, characters, and content. These
     - **31a: Outer Necropolis combat sequence** — multi-stage scripted battle sequence; multiple combat encounters with cult Acolytes, Bishops, and possibly named cult lieutenants; ally NPCs (Kimaris with Marshadow at level 100, possibly Brie Moray with Domdaniel, possibly other house representatives, Templar Arceus operatives) fighting alongside the player
     - **31b: Inner Necropolis descent** — player pushes deeper through the mortuary complex toward the Distortion gate chamber; combat continues; environmental atmosphere (lit lanterns, ghost-touched mossy stone, darkened crypts)
     - **31c: Nemo death scene scripting** — finding Nemo dying in the gate chamber's antechamber; final dialogue ("help the prince put an end to this"); Ting-Lu pass to Osrid; Nemo's death animation/cinematic
-    - **31d: The 7v9 final battle at the Distortion gate chamber** — two consecutive double battles, no breaks, no healing between them; Baradus Stage 1 + Stage 2 teams; Crabominable conditional dialogue logic if in player party; possibly Keerin in player party if sidequest completed
+    - **31d: The 7v9 final battle at the Distortion gate chamber** — two consecutive double battles, no breaks, no healing between them; Baradus Stage 1 + Stage 2 teams; Crabominable conditional dialogue logic if in player party; possibly Valkeerin in player party if sidequest completed
     - **31e: Silas's psychic-constraint death scene** — Silas's intervention to constrain Baradus; psychic backlash; Silas dies; Pierra is saved
     - **31f: The sealing ritual** — Ting-Lu initiates the sealing; all four Treasures sealed; the Distortion gate is NOT hijacked; Phancero's potential re-emergence pathway is closed
     - **31g: The post-sealing transition** — Osrid presumed dead by Cormoria; physical exhaustion / transient unconsciousness; setting up the Vandras-finds-Veddev epilogue
@@ -463,9 +463,9 @@ The v0.9.4 patch added substantial new mechanics, characters, and content. These
     - These are *fairy-tale level* fragments only — the deep Phancero lore stays in the Book of the Moon for post-game engaged players
 
 35. **Difficulty-mode-aware content gating across the game** — `[MEDIUM — ongoing]`
-    - All Keerin sidequest entry points must check the mode flag
+    - All Valkeerin sidequest entry points must check the mode flag
     - Optional difficulty-mode-specific dialogue from NPCs (e.g., Cadmus Umbra acknowledging the player's chosen challenge level)
-    - Possibly difficulty-mode-specific rewards (Paragon-only rewards beyond Wonder Guard Keerin?) — `[OPEN]` design
+    - Possibly difficulty-mode-specific rewards (Paragon-only rewards beyond Wonder Guard Valkeerin?) — `[OPEN]` design
 
 ### v0.9.7 new engineering tasks (post-character-expansion patch)
 

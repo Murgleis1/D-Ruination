@@ -50,7 +50,7 @@ SECTIONS = {
  'Rivetshore City':      ('MAPSEC_RIVETSHORE_CITY',       'Rivetshore City'),
  'Riptide Bridge':       ('MAPSEC_DR_RIPTIDE_BRIDGE',     'Riptide Bridge'),
  'Windrunner Island':    ('MAPSEC_DR_WINDRUNNER_ISLAND',  'Windrunner Island'),
- 'Keerin Shrine':        ('MAPSEC_DR_KEERIN_SHRINE',      'Keerin Shrine'),
+ 'Valkeerin Shrine':        ('MAPSEC_DR_VALKEERIN_SHRINE',      'Valkeerin Shrine'),
  'Silversun Palace':     ('MAPSEC_DR_SILVERSUN_PALACE',   'Silversun Palace'),
  'Silversun City':       ('MAPSEC_SILVERSUN_CITY',        'Silversun City'),
  'Route 6':              ('MAPSEC_ROUTE6',                'Route 6'),

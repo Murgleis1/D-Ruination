@@ -879,8 +879,8 @@ PellucaHarbour_Arrival_Text_8:
 
 PellucaHarbour_Arrival_Text_9:
 # 55 "data/maps/PellucaHarbour/scripts.pory"
-	.string "For Prince {PLAYER}, Keerin's Chosen.\n"
-	.string "Wherever you are, come home.$"
+	.string "For Prince {PLAYER}, Valkeerin's\n"
+	.string "Chosen. Wherever you are, come home.$"
 
 PellucaHarbour_Arrival_Text_10:
 # 59 "data/maps/PellucaHarbour/scripts.pory"

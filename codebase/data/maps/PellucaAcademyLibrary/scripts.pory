@@ -8,7 +8,7 @@
 mapscripts PellucaAcademyLibrary_MapScripts {}
 
 script DR_Lib_Founding {
-    msgbox(format("“The Founding of Cormoria.”\pIn the age before the Empire, when the tribes still wandered, a great darkness fell upon the land. A tribesman named Cormor went out against it with the beast Keerin at his side, and the darkness was driven from the world.\pFrom that deed he raised a kingdom, and the kingdom took his name.\pSomeone has written in the margin, in a cramped hand: “Proof?”"), MSGBOX_SIGN)
+    msgbox(format("“The Founding of Cormoria.”\pIn the age before the Empire, when the tribes still wandered, a great darkness fell upon the land. A tribesman named Cormor went out against it with the beast Valkeerin at his side, and the darkness was driven from the world.\pFrom that deed he raised a kingdom, and the kingdom took his name.\pSomeone has written in the margin, in a cramped hand: “Proof?”"), MSGBOX_SIGN)
     end
 }
 
@@ -99,5 +99,24 @@ script DR_Lib_Paldea {
 
 script DR_Lib_Charter {
     msgbox(format("The Academy's charter rests on the stand.\p“Founded at Pelluca by Cadmus Umbra, Vizier of Education, under the Ministry of Education: the Eastern Charter Trainer Initiative.\pHere trainers shall learn to know their Pokémon before they learn to wield them.”"), MSGBOX_SIGN)
+    end
+}
+
+// The user's own texts (2026-12-05), laid open on the two reading tables beside their banks: the badges' binding by the
+// arms bank (Ranks, Sinnoh, Sevii), the enchanters by the strange-things bank (Justice, Hauntings, Dragons).
+// "enginuities" is the user's deliberate old spelling. The Summoning Chamber is never "Lord Kimaris's": it predates him.
+script DR_Lib_RoadOfTrials {
+    // Split across messages: one message may not exceed gStringVar4 (1000 bytes).
+    msgbox(format("A book lies open on the table.\p“The Road of Trials.”\pThe Road of Trials, legally designated in recent years as the Champion Initiative, is the way by which any trainer of the Empire may rise to stand before the Champion. It is made of nine badges, held and administered by the Trial Barons.\pWhile most who hold this position descend from Cormoria's formative noble Houses, there have been exceptional individuals throughout the Empire's history who came from outside those lines and won the position through sheer cunning or prowess in battle."), MSGBOX_SIGN)
+    msgbox(format("Trial Barons tend to be comprehensive masters of particular Pokémon types, and their Pokémon are trained to a strength no newcomer could hope to meet. Many could challenge the Viziers and the Champion themselves, if they so wished. How, then, does a fledgling trainer face one at all to earn a badge?\pThe answer lies in the badges themselves, or more truly, in their origins. Each is enchanted by the finest mages of the Empire's high court, and the Baron given authority over a badge may, through its magic, lower the levels of their own Pokémon for a time, to the measure their Trial demands.\pThese measures, sometimes called level caps, are set by the Cormorian League Association and given the force of law by the Concordance. Whenever the measures change, the badges are enchanted anew."), MSGBOX_SIGN)
+    msgbox(format("Those who hold the seat of Trial Baron cannot set aside the conditions under which a badge's magic may be used. On the Trial's own sanctioned ground, the badge's magic holds their Pokémon to its measure in every official challenge, and a Trial fought anywhere else is no Trial at all.\pLet us use the Wraith Badge, first milestone of the Road, as an example of the enchanters' methodologies. It binds Pokémon to the eighteenth level or below, and holds them there in the Summoning Chamber beyond the Lake of Lament, in the Catacombs of Mirroh, where the Langerins have dwelt for generations in their ongoing dialogue with the realms of the spirit."), MSGBOX_SIGN)
+    msgbox(format("And so these “level caps” grow with each badge obtained along the Champion Initiative, each badge enchanted to a higher measure, until the Upheaval Badge of the Ninth Trial.\pWhen a Trial's skirmish is settled in the place where the badge's magic is bound, the Barons' Pokémon return to their full strength, none the worse."), MSGBOX_SIGN)
+    end
+}
+
+script DR_Lib_Enchanters {
+    // Split across messages: one message may not exceed gStringVar4 (1000 bytes).
+    msgbox(format("A book lies open on the table.\p“The Enchanters of the Empire.”\pWhilst the spellcasters of Athanto are the most famous in the world, and the tools they enchant the most prized, Cormoria has enchanters of its own, and a good many of them will tell you they are Athanto's equal, or near enough.\pTheir greatest labour these past few centuries has been to untangle the works of advanced civilisations long forgotten, whose ruins still hold mechanical arts and enginuities that no living hand knows how to furnish.\pFrom those ruins, which predate the era of Cormor Dream-Weaver and his founding of imperial rule, the enchanters have learned much, and their breakthroughs have made life easier for everyone."), MSGBOX_SIGN)
+    msgbox(format("The fruits of their endless attempts to recreate these lost miracles include the Poké Spheres that fill every trainer's pack, and the badges of the Trials that form the foundation of the Champion Initiative."), MSGBOX_SIGN)
     end
 }

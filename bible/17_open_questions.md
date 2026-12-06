@@ -177,8 +177,8 @@ The following major opens are now CLOSED in v0.9.7:
 ### v0.9.4 closures (major cosmology and character locks)
 
 The following major opens are now CLOSED:
-- ~~**Phancero's nature, history, current state**~~ — **RESOLVED in v0.9.4**: Phancero is Arceus's shadow-self made manifest; Missingno is his first incursion; he was a worshipped fourth bird in early Kanto; erased (not sealed) from material world by Cormor + Keerin's pact; persists in the void. See Section 2 — Cormorian founding myth; Section 9 — Phancero entry.
-- ~~**Keerin's identity and lore**~~ — **RESOLVED in v0.9.4**: Arceus's first companion; reassigned as observer-extension; cosmic-tier strength (BST ~720); Normal/Ghost typing; Wonder Guard (Paragon) / Opportunist (Elite); pact-partner with Cormor; loves only Arceus + Cormor + Osrid (lesser). See Section 9 — Keerin entry.
+- ~~**Phancero's nature, history, current state**~~ — **RESOLVED in v0.9.4**: Phancero is Arceus's shadow-self made manifest; Missingno is his first incursion; he was a worshipped fourth bird in early Kanto; erased (not sealed) from material world by Cormor + Valkeerin's pact; persists in the void. See Section 2 — Cormorian founding myth; Section 9 — Phancero entry.
+- ~~**Valkeerin's identity and lore**~~ — **RESOLVED in v0.9.4**: Arceus's first companion; reassigned as observer-extension; cosmic-tier strength (BST ~720); Normal/Ghost typing; Wonder Guard (Paragon) / Opportunist (Elite); pact-partner with Cormor; loves only Arceus + Cormor + Osrid (lesser). See Section 9 — Valkeerin entry.
 - ~~**Cormor's pre-dynastic motivation**~~ — **RESOLVED in v0.9.4**: Vengeance for his Celestica tribesmen killed by Phancero. Was originally a blacksmith of the Celestica before becoming a wandering benevolent brigand with Lethys. See Section 2 — Cormorian founding myth.
 - ~~**Treasures of Ruin origin mechanism**~~ — **RESOLVED in v0.9.4**: They are inverted dreamstones — Cormor's original tribal artifacts (forged with Roma's miko-consecration) gradually corrupted by Phancero's residual contamination across centuries. See Section 2; Section 8 — Cult Cosmological Framework; Section 9 — Dreamstone polarity update.
 - ~~**Why Dreamstones resonate with Treasures**~~ — **RESOLVED in v0.9.4**: Same material, opposite polarity. Positive Dreamstones used to re-align inverted Treasure resonance frequency for material incarnation. See Section 9 — Dreamstone.
@@ -199,15 +199,15 @@ The following major opens are now CLOSED:
 These items emerged from v0.9.4 lock work and are deferred for future design:
 
 - **Phancero's specific typing in data tables** (likely Dark/Ghost or Normal/Ghost-mirror; placeholder data for any in-game scripted reference)
-- **Keerin's specific stat distribution** (120/120/120/120/120/120 mirror-of-Arceus vs. 120/100/130/130/130/110 observer-defensive specialization)
-- **Keerin's full learnset and signature moves** (likely Normal STAB + Ghost STAB + defensive support + Dark coverage)
-- **Keerin's specific encounter chamber location** for the Mt. Silver sidequest setup
+- **Valkeerin's specific stat distribution** (120/120/120/120/120/120 mirror-of-Arceus vs. 120/100/130/130/130/110 observer-defensive specialization)
+- **Valkeerin's full learnset and signature moves** (likely Normal STAB + Ghost STAB + defensive support + Dark coverage)
+- **Valkeerin's specific encounter chamber location** for the Mt. Silver sidequest setup
 - **Future-Red's specific movesets/items/abilities** for each of his six broken legendaries
 - **Future-Red's encounter retry behavior** (does the game allow retry, or is there a meaningful failure state?)
 - **Whether Future-Red retains Pikachu somehow** (deliberately absent from the six-legendary team — possibly the corrupted future Red lost or transcended his canonical bond)
 - **Jousteel line's full Pokemon data** (BST, abilities, learnsets, evolution method)
 - **Jousteel sprites and icon** for GBA-format remastering from asset library RPG Maker XP sources
-- **Keerin overworld following sprites** (not in the asset library; require new development)
+- **Valkeerin overworld following sprites** (not in the asset library; require new development)
 - **Book of the Moon chapter content** (10-11 chapters' worth of worldbuilding-text writing)
 - **Book of the Moon chapter physical locations** across Cormoria
 - **Madame Roma's full character design** (appearance, personality, dialogue voice)

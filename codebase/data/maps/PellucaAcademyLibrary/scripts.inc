@@ -116,6 +116,26 @@ DR_Lib_Charter::
 	end
 
 
+DR_Lib_RoadOfTrials::
+# 110 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	msgbox DR_Lib_RoadOfTrials_Text_0, MSGBOX_SIGN
+# 111 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	msgbox DR_Lib_RoadOfTrials_Text_1, MSGBOX_SIGN
+# 112 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	msgbox DR_Lib_RoadOfTrials_Text_2, MSGBOX_SIGN
+# 113 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	msgbox DR_Lib_RoadOfTrials_Text_3, MSGBOX_SIGN
+	end
+
+
+DR_Lib_Enchanters::
+# 119 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	msgbox DR_Lib_Enchanters_Text_0, MSGBOX_SIGN
+# 120 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	msgbox DR_Lib_Enchanters_Text_1, MSGBOX_SIGN
+	end
+
+
 DR_Lib_Founding_Text_0:
 # 11 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	.string "“The Founding of Cormoria.”\p"
@@ -123,7 +143,7 @@ DR_Lib_Founding_Text_0:
 	.string "tribes still wandered, a great darkness\l"
 	.string "fell upon the land. A tribesman named\l"
 	.string "Cormor went out against it with the\l"
-	.string "beast Keerin at his side, and the\l"
+	.string "beast Valkeerin at his side, and the\l"
 	.string "darkness was driven from the world.\p"
 	.string "From that deed he raised a kingdom, and\n"
 	.string "the kingdom took his name.\p"
@@ -358,3 +378,113 @@ DR_Lib_Charter_Text_0:
 	.string "Here trainers shall learn to know their\n"
 	.string "Pokémon before they learn to wield\l"
 	.string "them.”$"
+
+DR_Lib_RoadOfTrials_Text_0:
+# 110 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	.string "A book lies open on the table.\p"
+	.string "“The Road of Trials.”\p"
+	.string "The Road of Trials, legally designated\n"
+	.string "in recent years as the Champion\l"
+	.string "Initiative, is the way by which any\l"
+	.string "trainer of the Empire may rise to stand\l"
+	.string "before the Champion. It is made of nine\l"
+	.string "badges, held and administered by the\l"
+	.string "Trial Barons.\p"
+	.string "While most who hold this position\n"
+	.string "descend from Cormoria's formative\l"
+	.string "noble Houses, there have been\l"
+	.string "exceptional individuals throughout the\l"
+	.string "Empire's history who came from outside\l"
+	.string "those lines and won the position\l"
+	.string "through sheer cunning or prowess in\l"
+	.string "battle.$"
+
+DR_Lib_RoadOfTrials_Text_1:
+# 111 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	.string "Trial Barons tend to be comprehensive\n"
+	.string "masters of particular Pokémon types,\l"
+	.string "and their Pokémon are trained to a\l"
+	.string "strength no newcomer could hope to\l"
+	.string "meet. Many could challenge the Viziers\l"
+	.string "and the Champion themselves, if they so\l"
+	.string "wished. How, then, does a fledgling\l"
+	.string "trainer face one at all to earn a badge?\p"
+	.string "The answer lies in the badges\n"
+	.string "themselves, or more truly, in their\l"
+	.string "origins. Each is enchanted by the\l"
+	.string "finest mages of the Empire's high court,\l"
+	.string "and the Baron given authority over a\l"
+	.string "badge may, through its magic, lower the\l"
+	.string "levels of their own Pokémon for a time,\l"
+	.string "to the measure their Trial demands.\p"
+	.string "These measures, sometimes called level\n"
+	.string "caps, are set by the Cormorian League\l"
+	.string "Association and given the force of law\l"
+	.string "by the Concordance. Whenever the\l"
+	.string "measures change, the badges are\l"
+	.string "enchanted anew.$"
+
+DR_Lib_RoadOfTrials_Text_2:
+# 112 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	.string "Those who hold the seat of Trial Baron\n"
+	.string "cannot set aside the conditions under\l"
+	.string "which a badge's magic may be used. On\l"
+	.string "the Trial's own sanctioned ground, the\l"
+	.string "badge's magic holds their Pokémon to\l"
+	.string "its measure in every official challenge,\l"
+	.string "and a Trial fought anywhere else is no\l"
+	.string "Trial at all.\p"
+	.string "Let us use the Wraith Badge, first\n"
+	.string "milestone of the Road, as an example of\l"
+	.string "the enchanters' methodologies. It\l"
+	.string "binds Pokémon to the eighteenth level\l"
+	.string "or below, and holds them there in the\l"
+	.string "Summoning Chamber beyond the Lake of\l"
+	.string "Lament, in the Catacombs of Mirroh,\l"
+	.string "where the Langerins have dwelt for\l"
+	.string "generations in their ongoing dialogue\l"
+	.string "with the realms of the spirit.$"
+
+DR_Lib_RoadOfTrials_Text_3:
+# 113 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	.string "And so these “level caps” grow with\n"
+	.string "each badge obtained along the Champion\l"
+	.string "Initiative, each badge enchanted to a\l"
+	.string "higher measure, until the Upheaval\l"
+	.string "Badge of the Ninth Trial.\p"
+	.string "When a Trial's skirmish is settled in the\n"
+	.string "place where the badge's magic is bound,\l"
+	.string "the Barons' Pokémon return to their\l"
+	.string "full strength, none the worse.$"
+
+DR_Lib_Enchanters_Text_0:
+# 119 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	.string "A book lies open on the table.\p"
+	.string "“The Enchanters of the Empire.”\p"
+	.string "Whilst the spellcasters of Athanto are\n"
+	.string "the most famous in the world, and the\l"
+	.string "tools they enchant the most prized,\l"
+	.string "Cormoria has enchanters of its own, and\l"
+	.string "a good many of them will tell you they\l"
+	.string "are Athanto's equal, or near enough.\p"
+	.string "Their greatest labour these past few\n"
+	.string "centuries has been to untangle the\l"
+	.string "works of advanced civilisations long\l"
+	.string "forgotten, whose ruins still hold\l"
+	.string "mechanical arts and enginuities that no\l"
+	.string "living hand knows how to furnish.\p"
+	.string "From those ruins, which predate the era\n"
+	.string "of Cormor Dream-Weaver and his\l"
+	.string "founding of imperial rule, the\l"
+	.string "enchanters have learned much, and\l"
+	.string "their breakthroughs have made life\l"
+	.string "easier for everyone.$"
+
+DR_Lib_Enchanters_Text_1:
+# 120 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	.string "The fruits of their endless attempts to\n"
+	.string "recreate these lost miracles include\l"
+	.string "the Poké Spheres that fill every\l"
+	.string "trainer's pack, and the badges of the\l"
+	.string "Trials that form the foundation of the\l"
+	.string "Champion Initiative.$"

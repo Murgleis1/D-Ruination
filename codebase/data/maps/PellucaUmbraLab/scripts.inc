@@ -1657,7 +1657,7 @@ DR_Lab_AfterChoice_Text_5:
 	.string "but our enemies are closing in... I\l"
 	.string "believe her power will not be enough to\l"
 	.string "save Cormoria.\p"
-	.string "Keerin never chose her, my Prince.\p"
+	.string "Valkeerin never chose her, my Prince.\p"
 	.string "A man who beats the Champion in front\n"
 	.string "of the whole Empire can tell everyone\l"
 	.string "who he really is, and no one will dare\l"

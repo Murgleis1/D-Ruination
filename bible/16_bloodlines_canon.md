@@ -261,7 +261,7 @@ The **Celestica nomadic tribes** of Ruination's pre-Cormorian era are connected 
 - Their oral tradition gradually died out across centuries following Cormoria's founding
 - **Some Celestica continued to exist as a tribal culture across millennia** — appearing in canonical PLA as the ancient mountain-people of Hisui who built the Celestica Trail and statues and worshipped Arceus
 
-**The connection makes canonical Celestica more meaningful:** the Celestica's Arceus-worship in canonical PLA traces directly back to the original partnership-thesis tradition — *Keerin was Arceus's first companion, Cormor pact-bonded with Keerin, the Celestica preserved that tradition.* **Canonical PLA's Celestica Arceus-worship is, in this project's cosmology, the surviving fragment of the original cosmic-partnership tradition.**
+**The connection makes canonical Celestica more meaningful:** the Celestica's Arceus-worship in canonical PLA traces directly back to the original partnership-thesis tradition — *Valkeerin was Arceus's first companion, Cormor pact-bonded with Valkeerin, the Celestica preserved that tradition.* **Canonical PLA's Celestica Arceus-worship is, in this project's cosmology, the surviving fragment of the original cosmic-partnership tradition.**
 
 ### Missingno → Phancero `[LOCKED v0.9.4 — one of the project's deepest fan-canon connections]`
 
@@ -280,7 +280,7 @@ The **Celestica nomadic tribes** of Ruination's pre-Cormorian era are connected 
 
 ### The Four Lost Birds — Phancero in Early Kanto Pantheon `[LOCKED v0.9.4 — refined]`
 
-In Kanto's earliest historical era, humans worshipped **four** legendary birds: Articuno, Zapdos, Moltres, and **Phancero**. **Phancero is known in Kanto's history** as the fourth ancient worshipped bird — but his *name and identity* were suppressed and erased from Kanto's historical record following the events of Cormor + Keerin's pact.
+In Kanto's earliest historical era, humans worshipped **four** legendary birds: Articuno, Zapdos, Moltres, and **Phancero**. **Phancero is known in Kanto's history** as the fourth ancient worshipped bird — but his *name and identity* were suppressed and erased from Kanto's historical record following the events of Cormor + Valkeerin's pact.
 
 **The framing is precise:**
 
@@ -304,7 +304,7 @@ In Kanto's earliest historical era, humans worshipped **four** legendary birds: 
 **Per Section 7 — Madame Roma entry:**
 - Original miko who bargained with both Giratina and Marshadow in ancient times
 - Cormor's instrumental co-architect of the pact-era (forged the four objects with him through miko-consecration)
-- First person Cormor brought into the fledgling empire as "royal bloodline" with the first Arceus + Keerin doubly-blessed surname
+- First person Cormor brought into the fledgling empire as "royal bloodline" with the first Arceus + Valkeerin doubly-blessed surname
 - Founder of House Langerin via her coupling with Lethys (Section 7 — Hermit's Roma-Lethys romance subsection)
 
 **Implications for modern Pokemon canon's House Langerin lineage:**
@@ -320,14 +320,14 @@ The modern Langerin family does not know that Madame Roma is their progenitor. *
 
 ### Mt. Silver → Future-Red Cross-Canon Encounter `[LOCKED v0.9.4]`
 
-**The optional post-Champion Keerin sidequest transports the player to Mt. Silver in Kanto to face a multiverse-displaced future version of canonical Red** (Section 7 — Future-Red entry; Section 9 — Keerin entry).
+**The optional post-Champion Valkeerin sidequest transports the player to Mt. Silver in Kanto to face a multiverse-displaced future version of canonical Red** (Section 7 — Future-Red entry; Section 9 — Valkeerin entry).
 
 **Cross-canon elements:**
 
 - **Mt. Silver itself** — the canonical Gold/Silver/Crystal/HG/SS location at the top of Kanto where the strongest trainers test themselves. The Ruination map is visually identical to the canonical version.
 - **Future-Red** — an older young-adult version of canonical Red, vastly more powerful than his canonical Gold/Silver appearance, **covered in shadow** suggesting otherworldly corruption or temporal displacement. *Theoretically the strongest version of the character across the Pokemon multiverse.*
 - **The "..." dialogue** — Future-Red maintains canonical Red's iconic silence on first encounter, breaking it only after defeat
-- **The team of six broken legendaries** — Mewtwo (canonical Red signature), Urshifu Rapid Strike (Galar), Yveltal (Kalos, the Keerin-counter), Mega Rayquaza (Hoenn, ultimate Mega), Eternatus (Galar, galactic-scale threat), Miraidon (Future Paradox from Paldea)
+- **The team of six broken legendaries** — Mewtwo (canonical Red signature), Urshifu Rapid Strike (Galar), Yveltal (Kalos, the Valkeerin-counter), Mega Rayquaza (Hoenn, ultimate Mega), Eternatus (Galar, galactic-scale threat), Miraidon (Future Paradox from Paldea)
 
 **Why this is one of the project's deepest cross-canon engagements:**
 
@@ -338,11 +338,11 @@ The modern Langerin family does not know that Madame Roma is their progenitor. *
 
 **The temporal displacement mechanism:**
 
-Per Section 9 — Dreamstone (polarity + time-displacement framework): Dreamstones can be used to open paths through time. Keerin's pact-power transports the player across temporal-cosmological space via this mechanism. The Mt. Silver encounter happens in the *future* relative to Cormoria's present-day timeline (Mt. Silver as a canonical location exists ~2000 years after Cormoria).
+Per Section 9 — Dreamstone (polarity + time-displacement framework): Dreamstones can be used to open paths through time. Valkeerin's pact-power transports the player across temporal-cosmological space via this mechanism. The Mt. Silver encounter happens in the *future* relative to Cormoria's present-day timeline (Mt. Silver as a canonical location exists ~2000 years after Cormoria).
 
 **The cross-canon framing:**
 
-> "You must overcome the strongest Trainer of the future in order to have a future of your own." — Keerin to the player, pre-battle
+> "You must overcome the strongest Trainer of the future in order to have a future of your own." — Valkeerin to the player, pre-battle
 
 This explicitly invokes the temporal-cosmological gap as a *test*. The player must overcome the strongest expression of canonical Pokemon's future to *earn* their place in cosmological partnership. **Defeating future-Red is the highest mechanical achievement in the project, and it explicitly anchors that achievement to canonical Pokemon's most iconic ultimate-trainer-test.**
 

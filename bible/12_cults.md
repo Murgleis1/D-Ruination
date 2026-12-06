@@ -80,7 +80,7 @@ This subsection consolidates the cosmological constraints that dictate cult stra
 The four objects (wooden tablets, sword, vessel, beads) were originally:
 1. **Tribal artifacts** of the pre-Cormorian nomadic peoples — utilitarian items made of a unique stone material that could store memories and emotional energy (i.e., natural dreamstones in object form)
 2. **Forged by Cormor (the original blacksmith) with Roma's miko-consecration help** for the channeling ritual that would erase Phancero
-3. **Charged with Cormor + Keerin's combined cosmic-tier resonance** during the erasing ritual
+3. **Charged with Cormor + Valkeerin's combined cosmic-tier resonance** during the erasing ritual
 4. **Inverted over centuries** by their long exposure to Phancero's residual contamination — where natural dreamstones accumulate *positive* emotional/memory energy, the four objects began absorbing *negative* energy as their power source
 5. **Eventually manifested** as Dark-typed Pokemon (Wo-Chien, Chien-Pao, Ting-Lu, Chi-Yu) — *inverted dreamstones in Pokemon form*
 
@@ -104,7 +104,7 @@ The cults don't know this history. They believe they are pursuing naturally-aris
 
 **This is the crucial cosmological fact:** incarnating a Treasure *outside* its proper Leyline point, or *without* Dreamstone catalysis, would cause universe-shattering side effects that would inevitably draw **Arceus's direct intervention.**
 
-**Per v0.9.4 cosmology, Arceus's non-intervention is *active mercy*** — not absence, not indifference, but a *principled choice* (Section 9 — Arceus and Keerin):
+**Per v0.9.4 cosmology, Arceus's non-intervention is *active mercy*** — not absence, not indifference, but a *principled choice* (Section 9 — Arceus and Valkeerin):
 - Arceus believes in **free will** — the choices of created beings matter
 - Arceus *will not intervene* in matters that fall within free-will scope, even when those choices produce harm
 - Arceus *would intervene* in matters that exceed free-will scope — specifically, threats that pre-date or violate the foundational order of creation itself

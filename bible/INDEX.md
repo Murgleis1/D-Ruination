@@ -83,7 +83,7 @@ Section 8 (The Four Ruin Cults) — Origin (The Widening Eye), nature of Treasur
 
 ### `13_cosmology_mechanics.md` — ~22,733 tokens (L3766-4787)
 
-Section 9 (Key Artifacts and Mechanics) — Treasures of Ruin (Chien-Pao/Wo-Chien/Ting-Lu/Chi-Yu detailed), Dreamstone polarity, Justice combat profile, Domdaniel, Marshadow, Crowley the Spiritomb, Reid's Heatran, Cadmus's Jousteel line, Cogita, Keerin, Phancero/Missingno, Mega-Dreamstone Shard Quest, fossil revival system, Book of the Moon, Behemoth Bash custom move, Blood Moon Ground retyping, Lunacy ability, custom Crabominable mechanic, difficulty modes (Classic/Veteran/Paragon + Nuzlocke/Randomizer toggles).
+Section 9 (Key Artifacts and Mechanics) — Treasures of Ruin (Chien-Pao/Wo-Chien/Ting-Lu/Chi-Yu detailed), Dreamstone polarity, Justice combat profile, Domdaniel, Marshadow, Crowley the Spiritomb, Reid's Heatran, Cadmus's Jousteel line, Cogita, Valkeerin, Phancero/Missingno, Mega-Dreamstone Shard Quest, fossil revival system, Book of the Moon, Behemoth Bash custom move, Blood Moon Ground retyping, Lunacy ability, custom Crabominable mechanic, difficulty modes (Classic/Veteran/Paragon + Nuzlocke/Randomizer toggles).
 
 ### `14_story_spine.md` — ~11,201 tokens (L4788-5079)
 

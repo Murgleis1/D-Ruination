@@ -6,7 +6,7 @@ import numpy as np
 import classify
 from layout import LAYOUT
 SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'assets', 'region_map', 'cormorian_empire_illustrated.png')
-ISLANDS = ['Windrunner Island', 'Keerin Shrine']                 # own landmass, not the mainland
+ISLANDS = ['Windrunner Island', 'Valkeerin Shrine']                 # own landmass, not the mainland
 MAINLAND = ['Rivetshore City', 'Pelluca Valley', 'Mirroh', 'Victory Cape', 'Agustrei Heights', 'Fennilahl']
 def landmass(lab, name):
     for n, k, x, y, w, h in LAYOUT:

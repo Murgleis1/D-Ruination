@@ -333,7 +333,7 @@ It sought to **devour emotional energy, memories, and experiences** — the same
 
 It flew across the world. It eventually took up **temporary residence in an unnamed region mostly populated by early nomadic human tribes**. This region would, much later, become Cormoria — but at this point in history it was unnamed, inhabited by nomadic tribes that roamed the territory.
 
-#### Cormor Dream-Weaver's pact with Keerin `[LOCKED v0.9.4]`
+#### Cormor Dream-Weaver's pact with Valkeerin `[LOCKED v0.9.4]`
 
 **Cormor Dream-Weaver was a member of one of these nomadic tribes.** Not yet a brigand, not yet a king — a tribesman with his own life and journey. The full details of his pre-pact history are not explored in the game (`[OPEN]` for future design if needed).
 
@@ -343,16 +343,16 @@ It flew across the world. It eventually took up **temporary residence in an unna
 - Cormor's pre-dynastic journey is therefore *grounded, personal, and morally complex* — he sealed reality's greatest threat for his own grief and rage, not for cosmic-ideological reasons.
 - This makes the character internally consistent: vengeance-fueled erasing of Phancero → political-ambition-fueled founding of Cormoria. The man was always a *human* figure with both impressive achievements and questionable methods. **He was never a heroic figure in the abstract sense; he was a *grieved man* who saved reality for his own reasons and used the achievement to seize power.**
 
-**Cormor's quest for vengeance led him to forging a pact with Keerin.** Note the language carefully: a *pact*. Not capture. Not domination. **A partnership at the cosmological scale.** This is the foundational example of the project's partnership thesis (Section 11 — Design Principles).
+**Cormor's quest for vengeance led him to forging a pact with Valkeerin.** Note the language carefully: a *pact*. Not capture. Not domination. **A partnership at the cosmological scale.** This is the foundational example of the project's partnership thesis (Section 11 — Design Principles).
 
 **The pact gave Cormor specific powers:**
-- The ability to **fight alongside Keerin** (not control Keerin — *fight alongside* it)
+- The ability to **fight alongside Valkeerin** (not control Valkeerin — *fight alongside* it)
 - The ability to **channel their combined power into vessels** — into physical objects
 
 #### Dreamweaver — Cormor's blade and his title `[NEW canon — user 2026-12-05]`
 
-- **Dreamweaver** is **Cormor's sword, originally crafted with Valkeerin's blessing** (Keerin's full name, Section 9 —
-  Keerin). **Cormor took his title, "Dream-Weaver", from the blade after he became a hero.**
+- **Dreamweaver** is **Cormor's sword, originally crafted with Valkeerin's blessing** (Section 9 —
+  Valkeerin). **Cormor took his title, "Dream-Weaver", from the blade after he became a hero.**
 - **It matters at the end:** to **fully seal the Treasures of Ruin and break their resonance with the Dreamstones, the
   player needs Dreamweaver** (Section 9 — Dreamstone resonance, the three-stone seal).
 - **Not the tribal sword:** the four sealing vessels below include "a sword", an ordinary tribal object of dreamstone
@@ -361,16 +361,16 @@ It flew across the world. It eventually took up **temporary residence in an unna
 - **Obtained only in the post-game, after the player becomes Champion (user 2026-12-05)**, by **overcoming "the past and
   the future" in Valkeerin's test**: three battles in succession, against **Cormor himself**, then **Champion Mist**,
   the original protagonist of Dreamstone Mysteries (the future Champion of Cormoria), and lastly **Red**.
-  This builds on the Keerin sidequest, whose Red fight it now ends: see Section 14, *Valkeerin's Test — the Past and
+  This builds on the Valkeerin sidequest, whose Red fight it now ends: see Section 14, *Valkeerin's Test — the Past and
   the Future*, for the test in full.
 - `[OPEN]` who forged it; how it sits with the sidequest being Elite/Paragon only while the full seal needs it; and how
   it joins the climax (see Section 17).
 
-**The cosmic-scale partnership had specific cost considerations** `[OPEN]`. What Cormor sacrificed or pledged in exchange for Keerin's partnership is not yet locked. Likely his life-span, his post-mortem soul, or some specific lineage condition — pacts with cosmic Pokemon traditionally have such costs in canonical Pokemon lore.
+**The cosmic-scale partnership had specific cost considerations** `[OPEN]`. What Cormor sacrificed or pledged in exchange for Valkeerin's partnership is not yet locked. Likely his life-span, his post-mortem soul, or some specific lineage condition — pacts with cosmic Pokemon traditionally have such costs in canonical Pokemon lore.
 
 #### The four sealing vessels — the original Treasures of Ruin `[LOCKED v0.9.4]`
 
-To enable the channeling ritual, Cormor and Keerin used **four specific objects** that the nomadic tribes possessed:
+To enable the channeling ritual, Cormor and Valkeerin used **four specific objects** that the nomadic tribes possessed:
 
 1. **A set of wooden tablets**
 2. **A sword**
@@ -383,7 +383,7 @@ These objects were **NOT originally legendary or magical artifacts**. They were 
 
 **The erasing event `[LOCKED v0.9.4]`:**
 
-Cormor and Keerin channeled their combined power through the **three Dreamstones**, using the **four dreamstone-material objects** — crafted specifically as *resonance tools* to align with the stones — as the conduit. Stones and objects together, charged with cosmic-tier resonance, created **a resonance field that broke Phancero's *physical ties* to the material world**. *(Those same four tool-objects, later inverted to negative polarity, became the four Treasures of Ruin — which is why the Treasures resonate with dreamstone at all: they were built to. The game's climax re-enacts this exact configuration — three stones + four objects — to **seal** the Treasures rather than banish a distortion. See Section 9 — Dreamstone resonance, and the three Dreamstones.)*
+Cormor and Valkeerin channeled their combined power through the **three Dreamstones**, using the **four dreamstone-material objects** — crafted specifically as *resonance tools* to align with the stones — as the conduit. Stones and objects together, charged with cosmic-tier resonance, created **a resonance field that broke Phancero's *physical ties* to the material world**. *(Those same four tool-objects, later inverted to negative polarity, became the four Treasures of Ruin — which is why the Treasures resonate with dreamstone at all: they were built to. The game's climax re-enacts this exact configuration — three stones + four objects — to **seal** the Treasures rather than banish a distortion. See Section 9 — Dreamstone resonance, and the three Dreamstones.)*
 
 **Crucially: Phancero was *erased*, not sealed.** The incarnated fragment of Phancero was *removed* from material reality — *not bound, not imprisoned*. **There was no seal because the entire incarnated form was cleansed from the world.** Phancero's *true form* persists outside space and time in the void where its essence lies — but the material fragment that had walked the world as the glitch-bird was erased entirely.
 
@@ -445,7 +445,7 @@ This origin retroactively reframes the Cormorian state's moral standing:
 - The royal family's divine authority is a *self-mythologized post-hoc narrative* by the descendants of a vengeance-driven tribesman who became a king through cosmic accomplishment.
 - **However, this is *not* a debunking of Cormoria's legitimacy.** Cormor *did* save the material world. The empire he founded did inherit a real cosmic achievement. The mythologization was self-serving but the underlying achievement was genuine.
 
-**The partnership thesis is *baked into Cormoria's founding myth.*** Cormor saved reality not by *commanding* Keerin but by *partnering* with it. **Cormoria's existence is downstream of a real partnership between a man and a cosmic Pokemon.** Every other partnership-thesis demonstration in the project (Glaive opening his heart to Blackthorn, Osrid choosing Veddev, Silas's redemption, Eden recognizing Veddev by body language) *re-enacts the founding act of the empire itself*.
+**The partnership thesis is *baked into Cormoria's founding myth.*** Cormor saved reality not by *commanding* Valkeerin but by *partnering* with it. **Cormoria's existence is downstream of a real partnership between a man and a cosmic Pokemon.** Every other partnership-thesis demonstration in the project (Glaive opening his heart to Blackthorn, Osrid choosing Veddev, Silas's redemption, Eden recognizing Veddev by body language) *re-enacts the founding act of the empire itself*.
 
 **This silently deepens Osrid's eventual renunciation arc.** When Osrid chooses to discard the prince-identity and live as Veddev in Paldea, he is in some sense *returning to the family's truth* — that royal identity is contingent and earned-through-circumstance, not divine and inherited-by-blood. The dynasty was never as Arceus-blessed as it claims. **Osrid's renunciation is a quiet act of *historical honesty*** — and a quiet completion of his ancestor Cormor's *human* legacy.
 
@@ -453,8 +453,8 @@ This origin retroactively reframes the Cormorian state's moral standing:
 
 **A crucial framing point:** The Phancero origin and the true nature of the Treasures of Ruin are **deeply lost history**, NOT semi-known knowledge held by Cormorian scholars. In modern Cormoria:
 
-- **The public knows the Cormor + Keerin story as a fairy tale.** The standard narrative is that *Cormor Dream-Weaver fended off a great evil in the past alongside the legendary beast Keerin and founded the nation.* This is treated like other folkloric founding myths — *atmospheric national heritage*, not literal historical record.
-- **Academic skepticism exists.** Among Cormorian philosophers and historians, *some genuinely doubt that Cormor Dream-Weaver existed as a literal historical person, and some doubt that Keerin is a real Pokemon at all.* They are treated by some intellectuals as *abstract symbols of a contrived, cultivated national history* — convenient mythology designed to legitimize the dynasty. The empire's official insistence on Cormor and Keerin's literal existence is itself a *political position* that academics quietly question.
+- **The public knows the Cormor + Valkeerin story as a fairy tale.** The standard narrative is that *Cormor Dream-Weaver fended off a great evil in the past alongside the legendary beast Valkeerin and founded the nation.* This is treated like other folkloric founding myths — *atmospheric national heritage*, not literal historical record.
+- **Academic skepticism exists.** Among Cormorian philosophers and historians, *some genuinely doubt that Cormor Dream-Weaver existed as a literal historical person, and some doubt that Valkeerin is a real Pokemon at all.* They are treated by some intellectuals as *abstract symbols of a contrived, cultivated national history* — convenient mythology designed to legitimize the dynasty. The empire's official insistence on Cormor and Valkeerin's literal existence is itself a *political position* that academics quietly question.
 - **Almost no one in Cormoria knows the *deep* truth.** Phancero's existence, the Missingno connection, Arceus's shadow-self framing, the Treasures-as-inverted-dreamstones identity, Cormor's pact-cost — *none of this is part of Cormorian institutional knowledge.* Even Cadmus Umbra (Vizier of Education, the Pokemon Philosopher, the most learned scholar in Cormoria) **does not know these things**. He knows the fairy-tale level only.
 
 **Why the deep cosmology is lost:**
@@ -463,7 +463,7 @@ The deep cosmology was originally preserved by the nomadic tribes that lived in 
 
 **Where Cormor came from `[user 2026-12-03]`:** Cormor and the Blue Moon Hermit were of **the nomadic tribes depicted in Pokémon Legends: Arceus**. They **came to the nameless, untamed region that would become Cormoria in pursuit of Phancero**: they were not born there. (So Ambrose can say, of the Pelluca shrine, that Arceus was worshipped there "long before Cormor ever set foot in this region".)
 
-**The Blue Moon Hermit is essentially the last of his tribe** — the last living person who carries the full oral tradition of the pre-Cormorian nomadic peoples. His name "Blue Moon" itself is a tradition-marker carried from those tribes (the moon being the symbol of the deep cosmological truth, per the lunar motif running through Keerin, the Blue Moon Hermit, the Blue Moon Teddiursa line, and the Book of the Moon).
+**The Blue Moon Hermit is essentially the last of his tribe** — the last living person who carries the full oral tradition of the pre-Cormorian nomadic peoples. His name "Blue Moon" itself is a tradition-marker carried from those tribes (the moon being the symbol of the deep cosmological truth, per the lunar motif running through Valkeerin, the Blue Moon Hermit, the Blue Moon Teddiursa line, and the Book of the Moon).
 
 #### The deep cosmology surfaces through two mechanisms `[LOCKED v0.9.4]`
 
@@ -471,7 +471,7 @@ The deep cosmology was originally preserved by the nomadic tribes that lived in 
 
 A 10-11 chapter readable book scattered across Cormoria as collectible fragments. Each chapter is a piece of the lost histories from the pre-Cormor nomadic tribes' oral traditions, painstakingly preserved across generations.
 
-When the player has collected chapters and engages with the **Blue Moon Hermit** in post-game content, the Hermit **compiles the chapters into the full book with his own annotations and contextual notes**. This is the player's deepest cosmological reward — *the complete Phancero/Cormor/Keerin/Treasures origin from primary historical sources, annotated by the last surviving carrier of the lost oral tradition.*
+When the player has collected chapters and engages with the **Blue Moon Hermit** in post-game content, the Hermit **compiles the chapters into the full book with his own annotations and contextual notes**. This is the player's deepest cosmological reward — *the complete Phancero/Cormor/Valkeerin/Treasures origin from primary historical sources, annotated by the last surviving carrier of the lost oral tradition.*
 
 For Teddiursa-pickers, the compilation happens after the Ancient Peat Block quest resolves (the Hermit is already accompanying them through that quest). For Frigibax/Tinkatink-pickers, the compilation requires a separate post-game visit to the Hermit.
 
@@ -479,11 +479,11 @@ For Teddiursa-pickers, the compilation happens after the Ancient Peat Block ques
 
 **Mechanism 2: In-story narrative fragments — *fairy-tale level* only**
 
-Throughout the main story, characters reference the Cormor + Keerin founding myth in *fairy-tale terms*. The fragments do NOT reveal Phancero, Missingno, or the Treasures' true nature. They establish only the *publicly-known* cultural context:
+Throughout the main story, characters reference the Cormor + Valkeerin founding myth in *fairy-tale terms*. The fragments do NOT reveal Phancero, Missingno, or the Treasures' true nature. They establish only the *publicly-known* cultural context:
 
-- **Cadmus Umbra** speaks about Cormor Dream-Weaver as a historical figure in the fairy-tale sense — *"the brigand-founder who fended off a great evil with Keerin's help."* He treats the story as *probably-true but uncertain* (consistent with his philosophical character; an honest scholar acknowledges uncertainty about ancient history).
-- **Academic NPCs** the player may encounter in libraries, museums, or salon contexts express *active skepticism* — debating whether Cormor literally existed, whether Keerin is real, whether the founding myth is contrived state propaganda.
-- **The empire's official position** (encountered through museum exhibits, royal proclamations, ceremonial language) insists on the literal historical truth of Cormor and Keerin, but the public's *actual* belief varies.
+- **Cadmus Umbra** speaks about Cormor Dream-Weaver as a historical figure in the fairy-tale sense — *"the brigand-founder who fended off a great evil with Valkeerin's help."* He treats the story as *probably-true but uncertain* (consistent with his philosophical character; an honest scholar acknowledges uncertainty about ancient history).
+- **Academic NPCs** the player may encounter in libraries, museums, or salon contexts express *active skepticism* — debating whether Cormor literally existed, whether Valkeerin is real, whether the founding myth is contrived state propaganda.
+- **The empire's official position** (encountered through museum exhibits, royal proclamations, ceremonial language) insists on the literal historical truth of Cormor and Valkeerin, but the public's *actual* belief varies.
 
 **Within the main story, the player learns only the fairy-tale level.** The deep cosmology — Phancero, the inverted-dreamstones, the Arceus shadow — is *not* surfaced through normal story progression. Even the climactic Necropolis operation does not require the player to understand Phancero; the cult is simply *the cult* and the stakes are *the cult's resonance ritual must be stopped.* **Players who never engage with the Book of the Moon never learn the deep cosmology** — and the story still works completely for them.
 

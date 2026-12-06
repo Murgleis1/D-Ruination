@@ -48,7 +48,7 @@ This extends the project's "lost mother-region" framing (Section 12) in a profou
 
 Two beloved family figures left on a *cosmic-tier mission*. They *succeeded* — they saved reality from Phancero. **But they never came back to Cogita.** Cormor founded an empire; Lethys eventually retreated into hermitage; Cogita was the *waiting* family member who remained in the ancestral Celestica spaces while her loved ones reshaped the cosmos and disappeared from her life.
 
-**This is the *cosmic-narrative core* of the project's deepest emotional layer.** Cormor's pact with Keerin was *the most amazing bond that ever happened* — and it cost his closest family his presence. **Cogita is the surviving family member of a cosmic-tier founding event whose participants left her two thousand years ago.**
+**This is the *cosmic-narrative core* of the project's deepest emotional layer.** Cormor's pact with Valkeerin was *the most amazing bond that ever happened* — and it cost his closest family his presence. **Cogita is the surviving family member of a cosmic-tier founding event whose participants left her two thousand years ago.**
 
 **This reframes canonical Cogita's PLA portrayal:**
 
@@ -58,7 +58,7 @@ When the canonical PLA player encounters Cogita in her hidden grove, she is — 
 
 #### Cormor's later choice and Lethys's retreat `[LOCKED v0.9.4]`
 
-After Cormor founded Cormoria and ruled for *three centuries*, he became weary unto needing eternal sleep (Section 9 — Cormor's Avalon; the sleeping-founder mechanic). With Keerin, he found a particularly pure lesser dreamstone, opened a path to the distant past, and chose dreamless sleep in a place where he could rest until Keerin judged the world's need sufficient to awaken him.
+After Cormor founded Cormoria and ruled for *three centuries*, he became weary unto needing eternal sleep (Section 9 — Cormor's Avalon; the sleeping-founder mechanic). With Valkeerin, he found a particularly pure lesser dreamstone, opened a path to the distant past, and chose dreamless sleep in a place where he could rest until Valkeerin judged the world's need sufficient to awaken him.
 
 **Lethys learned of Cormor's choice and was *broken* by it.** His brother-friend, the most amazing bond-holder in cosmic history, was no longer in the world. Lethys — having lost the central relationship of his life — **retreated from world-affairs**. He withdrew to lunar-mystic hermitage. He continued to preserve the oral tradition, to write the chapters that would become the Book of the Moon, to *wait*.
 
@@ -72,7 +72,7 @@ Lethys is the *only* person alive who knows:
 - Phancero's true nature as Arceus's shadow-self
 - The Missingno connection
 - Cormor's vengeance-motive for the pact (his Celestica brethren killed by Phancero)
-- The pact's full terms with Keerin (he does NOT know Cormor is *literally immortal* — Cormor never told him; see Section 9 — Cormor's True Status)
+- The pact's full terms with Valkeerin (he does NOT know Cormor is *literally immortal* — Cormor never told him; see Section 9 — Cormor's True Status)
 - The four objects' identities as the original tribal artifacts forged with Roma's help
 - The inversion of the four objects into the Treasures of Ruin
 - The cosmic stakes of Treasure full incarnation (Phancero re-emergence pathway, Arceus-intervention threshold)
@@ -106,7 +106,7 @@ The Hermit is the sole figure in Cormoria who knows the **Blood Moon (Ground) te
 
 **Implication for the project's partnership-thesis lineage `[LOCKED v0.9.4]`:**
 
-Cormoria's Cormor + Keerin founding pact established the original partnership-thesis. **The Hermit's lineage is the *unbroken chain* of pact-knowledge from that original event.** Glaive's dragon-tradition (which eventually founds Blackthorn City and produces Lance's family) is downstream of the Hermit's teaching. **Modern Pokemon canon's Blackthorn dragon-tradition is therefore *traceable*, through Glaive, through the Hermit, all the way back to the nomadic-tribe oral-tradition that preserved Cormor's pact knowledge.**
+Cormoria's Cormor + Valkeerin founding pact established the original partnership-thesis. **The Hermit's lineage is the *unbroken chain* of pact-knowledge from that original event.** Glaive's dragon-tradition (which eventually founds Blackthorn City and produces Lance's family) is downstream of the Hermit's teaching. **Modern Pokemon canon's Blackthorn dragon-tradition is therefore *traceable*, through Glaive, through the Hermit, all the way back to the nomadic-tribe oral-tradition that preserved Cormor's pact knowledge.**
 
 This adds *another layer* to the "lost mother-region" framing in Section 12: not just bloodlines and corporations, but **the partnership-thesis itself in its purest preserved form descends from the Hermit's tradition into modern canon.**
 
@@ -239,7 +239,7 @@ Roma has a named ace Pokémon that accompanies her in overworld appearances. The
 - The fossil-revival aspect of her role suggests a Pokémon connected to *revival, age, ancient knowledge* — possibilities include Aerodactyl, Tyrunt/Tyrantrum (but the female Rock Vizier's ace is already Tyrantrum from Roma's revival, so duplication risk), Cryogonal, or a Past-Paradox Pokémon (parallel to Sable's Gouging Fire era).
 - Should resonate with Roma's *ancient*-coded character — she has lived centuries via the pact-extended-longevity framework (Section 7 — Madame Roma).
 
-**Roma and the Dreamstones `[LOCKED v0.9.14]`:** beyond fossil-revival, Roma holds a **blessing given to her by Keerin** (Section 9 — Keerin) that lets her **reconstruct the shattered Mt. Mirroh Dreamstone from its 9 recovered shards** — the in-fiction mechanism that turns Osrid's shard-hunt into a usable catalyst (Section 9 — Dreamstone resonance / Dreamstone Shard Quest). She is also **one of only three people who know the Necropolis Dreamstone exists** (with the Blue Moon Hermit and Kimaris Langerin) — fitting her role as keeper-of-secret-lore and Langerin progenitor.
+**Roma and the Dreamstones `[LOCKED v0.9.14]`:** beyond fossil-revival, Roma holds a **blessing given to her by Valkeerin** (Section 9 — Valkeerin) that lets her **reconstruct the shattered Mt. Mirroh Dreamstone from its 9 recovered shards** — the in-fiction mechanism that turns Osrid's shard-hunt into a usable catalyst (Section 9 — Dreamstone resonance / Dreamstone Shard Quest). She is also **one of only three people who know the Necropolis Dreamstone exists** (with the Blue Moon Hermit and Kimaris Langerin) — fitting her role as keeper-of-secret-lore and Langerin progenitor.
 - Interaction tone is *measured, oracular, with surprising flashes of warmth* — Roma is not cold, but her affection is *long-view affection*, the affection of someone who has loved many beings across centuries and knows what loss is.
 
 **Her ace — shiny Munkidori "Tiresias" `[LOCKED v0.9.9]`:** Roma's bonded ace is a **shiny Munkidori** named **Tiresias** — after the long-lived seer of myth consulted by kings across generations, a mirror of Roma's own role advising every ruler from Cormor to Rhydia. Munkidori's glowing third eye renders her farseer gift as a living creature. Per her ace-bond register (*measured, oracular, with flashes of warmth*), Tiresias is not a power-flex but her one constant companion: **Roma met him while astral-traveling as a child** — a thread tied directly to her miko (spirit-medium) origin — and across the centuries he has been her spiritual guide, partner, and anchor through all the loss she has outlived. `[OPEN]` the fuller backstory of the astral-plane meeting (deferred for later authoring).
@@ -266,7 +266,7 @@ Roma has a named ace Pokémon that accompanies her in overworld appearances. The
 
 ### Future-Red — The Multiverse-Displaced Strongest Trainer `[LOCKED v0.9.4]`
 
-A unique cross-canon character encountered *only* during the optional post-Champion Keerin capture sidequest (Section 9 — Keerin entry; Section 10 — post-Champion optional engagements). **Available only in Elite or Paragon difficulty modes** (Section 9 — Difficulty Modes).
+A unique cross-canon character encountered *only* during the optional post-Champion Valkeerin capture sidequest (Section 9 — Valkeerin entry; Section 10 — post-Champion optional engagements). **Available only in Elite or Paragon difficulty modes** (Section 9 — Difficulty Modes).
 
 #### Who he is
 
@@ -282,7 +282,7 @@ A unique cross-canon character encountered *only* during the optional post-Champ
 |---|---|---|---|
 | 1 | **Mewtwo** (likely Mega) | Psychic | Canonical Red's ancestral signature; BST 680, Mega forms reach 780 |
 | 2 | **Urshifu (Rapid Strike / Water Form)** | Fighting/Water | Unseen Fist ability; Surging Strikes (multi-hit, always crits); one of competitive Pokemon's most powerful Fighting-types |
-| 3 | **Yveltal** | Dark/Flying | Kalos cover legendary; embodies destruction; BST 680. **Critical: Dark-typed Yveltal is the team's "Keerin counter"** — Keerin's only weakness is Dark; Yveltal is the primary threat to the player's cosmic ally |
+| 3 | **Yveltal** | Dark/Flying | Kalos cover legendary; embodies destruction; BST 680. **Critical: Dark-typed Yveltal is the team's "Valkeerin counter"** — Valkeerin's only weakness is Dark; Yveltal is the primary threat to the player's cosmic ally |
 | 4 | **Mega Rayquaza** | Dragon/Flying | *The most powerful Mega Evolution in canonical Pokemon* — effective BST 780, Dragon Ascent signature (120 BP STAB physical Flying). Banned from canonical Anything Goes competitive tier. |
 | 5 | **Eternatus** | Poison/Dragon | Galar endgame legendary; BST 690 standard (~1125 Eternamax); galactic-scale-threat symbol |
 | 6 | **Miraidon** | Electric/Dragon | Future Paradox legendary from Scarlet/Violet. **The only Future Paradox on the team — symbolic of "the future itself".** |
@@ -291,24 +291,24 @@ A unique cross-canon character encountered *only* during the optional post-Champ
 
 #### The encounter structure `[LOCKED v0.9.4]`
 
-The player encounters Future-Red at the top of **Mt. Silver from Kanto** — a map identical to the canonical Mt. Silver summit. The player has been transported there by Keerin's pact-power across temporal-cosmological space (Section 9 — dreamstone time-displacement mechanism).
+The player encounters Future-Red at the top of **Mt. Silver from Kanto** — a map identical to the canonical Mt. Silver summit. The player has been transported there by Valkeerin's pact-power across temporal-cosmological space (Section 9 — dreamstone time-displacement mechanism).
 
-**Pre-battle dialogue** (Keerin to the player, before transport):
+**Pre-battle dialogue** (Valkeerin to the player, before transport):
 > *"You must overcome the strongest Trainer of the future in order to have a future of your own. Let us see if you are as worthy as Cormor was."*
 
-This explicitly invokes Cormor as the worthiness-benchmark. **The player is being measured against the only other human Keerin has ever bonded with.**
+This explicitly invokes Cormor as the worthiness-benchmark. **The player is being measured against the only other human Valkeerin has ever bonded with.**
 
 **The player's allowed combat loadout:**
-- **Keerin** (already with the player as a temporary battle ally)
+- **Valkeerin** (already with the player as a temporary battle ally)
 - **Two reserve Pokemon of the player's choice** (from the player's existing roster)
 - **Total: 3 Pokemon vs. Future-Red's 6 legendaries**
 
 The numerical disadvantage is severe. The fight is *winnable* but requires careful team composition and tactical play:
-- **Keerin (with Wonder Guard or Opportunist depending on mode) handles 5 opponents with near-impunity**
-- **Yveltal is the Dark-typed threat to Keerin** — the player's two reserves must specifically handle Yveltal before Keerin can finish the remaining team
-- Strategic shape: *Keerin handles 5; reserves handle the 1*
+- **Valkeerin (with Wonder Guard or Opportunist depending on mode) handles 5 opponents with near-impunity**
+- **Yveltal is the Dark-typed threat to Valkeerin** — the player's two reserves must specifically handle Yveltal before Valkeerin can finish the remaining team
+- Strategic shape: *Valkeerin handles 5; reserves handle the 1*
 
-**This is gold-standard difficulty design.** The fight has a clear strategic shape that the player must execute correctly. There is one obvious vulnerability point (Yveltal) and one obvious anchor (Keerin); the player's reserves must be chosen to bridge the gap.
+**This is gold-standard difficulty design.** The fight has a clear strategic shape that the player must execute correctly. There is one obvious vulnerability point (Yveltal) and one obvious anchor (Valkeerin); the player's reserves must be chosen to bridge the gap.
 
 #### Post-battle dialogue `[LOCKED v0.9.4]`
 
@@ -326,9 +326,9 @@ The phrasing is precise:
 
 #### The aftermath
 
-**The player blacks out and returns to their time, standing in the chamber with Keerin.** The journey was real but bounded — they were genuinely in the future, genuinely fought Red, genuinely won.
+**The player blacks out and returns to their time, standing in the chamber with Valkeerin.** The journey was real but bounded — they were genuinely in the future, genuinely fought Red, genuinely won.
 
-**Keerin then joins the player's party.** The pact-equivalent has been forged. The player has proven worthy *as Cormor was worthy* — by accepting cosmic stakes and winning against impossible opposition. **Keerin's love (lesser-than-Cormor, but real) extends to the player through their heritage as Cormor's bloodline carrier.** *Osrid carries Cormor's blood; the cosmic partner-Pokemon recognizes this through the pact's blood-relation extension.*
+**Valkeerin then joins the player's party.** The pact-equivalent has been forged. The player has proven worthy *as Cormor was worthy* — by accepting cosmic stakes and winning against impossible opposition. **Valkeerin's love (lesser-than-Cormor, but real) extends to the player through their heritage as Cormor's bloodline carrier.** *Osrid carries Cormor's blood; the cosmic partner-Pokemon recognizes this through the pact's blood-relation extension.*
 
 #### Open design questions
 
@@ -345,13 +345,13 @@ This is the most ambitious single-fight implementation in the project. Required 
 - **Mt. Silver map recreation** — likely based on HG/SS summit reference
 - **Future-Red NPC** — custom sprite (older Red, shadow-covered)
 - **Six custom-data legendary Pokemon** at level 100 with competitive kits
-- **3v6 battle constraint logic** — player allowed only Keerin + 2 reserves
-- **Pre-battle Keerin dialogue + worthiness-test framing**
+- **3v6 battle constraint logic** — player allowed only Valkeerin + 2 reserves
+- **Pre-battle Valkeerin dialogue + worthiness-test framing**
 - **Post-battle Future-Red dialogue + acknowledgment**
 - **Transportation effects** (player transported to Mt. Silver, then blacks out and returns)
-- **Conditional party-add logic** (Keerin joins post-victory)
-- **Mode-gating** (Keerin sidequest only available in Elite or Paragon)
-- **Difficulty-variant logic** (Keerin variant — Opportunist in Elite, Wonder Guard in Paragon)
+- **Conditional party-add logic** (Valkeerin joins post-victory)
+- **Mode-gating** (Valkeerin sidequest only available in Elite or Paragon)
+- **Difficulty-variant logic** (Valkeerin variant — Opportunist in Elite, Wonder Guard in Paragon)
 
 See Section 14 — Engineering Tasks for full production specifications.
 
@@ -375,21 +375,21 @@ A reclusive yet publicly active ancient figure who fulfills multiple roles in mo
 **Her origin:**
 - **Originally a miko** — a Japanese-tradition spiritual medium/priestess — in the pre-Cormorian era
 - **Bargained with both Giratina and Marshadow** in ancient times. These bargains established the supernatural powers that would later define House Langerin: the Distortion gate guardianship (from the Giratina bargain) and the Marshadow generational ace (from the Marshadow bargain).
-- **Played an instrumental role in the pact-era ritual.** When Cormor and Lethys returned from the pact-formation with Keerin, they needed to forge the four objects that would serve as resonance-catalysts for the erasing ritual. **Roma helped Cormor forge those instruments** — Cormor was originally a blacksmith (his pre-pact craft); Roma added her miko spiritual training to *consecrate* the objects while Cormor shaped them. **Without her, the four objects would not have been ritually-charged correctly. Phancero would not have been erased.** Roma is, in this cosmology, the *unsung co-architect* of reality's salvation.
+- **Played an instrumental role in the pact-era ritual.** When Cormor and Lethys returned from the pact-formation with Valkeerin, they needed to forge the four objects that would serve as resonance-catalysts for the erasing ritual. **Roma helped Cormor forge those instruments** — Cormor was originally a blacksmith (his pre-pact craft); Roma added her miko spiritual training to *consecrate* the objects while Cormor shaped them. **Without her, the four objects would not have been ritually-charged correctly. Phancero would not have been erased.** Roma is, in this cosmology, the *unsung co-architect* of reality's salvation.
 - **The first person Cormor brought into the fledgling empire as a "royal bloodline"** — she was the *original* aristocrat of Cormoria, before all other houses
 - **Cormor gave her an Arceus-blessed surname** — making her the founding case of the Cormorian surname-as-sacrament tradition (Section 2 — surnames-as-sacrament)
 - **Instrumental force in Cormor's early two centuries of building the empire** — alongside Cormor and Lethys, she helped design the foundational structures (laws, noble-house system, religious-philosophical framework, possibly the Mega Evolution policy)
 
 #### The doubly-blessed Langerin name `[LOCKED v0.9.4]`
 
-**Roma's surname-blessing is uniquely doubled.** When Cormor performed the Arceus-blessing surname-sacrament for the first time — granting Roma the "Langerin" name — **Keerin *also* blessed the name.** Two cosmic-tier blessings on a single human name.
+**Roma's surname-blessing is uniquely doubled.** When Cormor performed the Arceus-blessing surname-sacrament for the first time — granting Roma the "Langerin" name — **Valkeerin *also* blessed the name.** Two cosmic-tier blessings on a single human name.
 
 - **The Arceus-blessing** is the standard sacrament tradition: granted by Cormor (Arceus-conduit), confers vitality and Cormorian noble status. This blessing-tradition continued for all later noble houses (Moray, Ashland, Surge, Raptora, Alban, Jalviss).
-- **The Keerin-blessing** was *unique* to Roma. It was granted because Roma was Cormor's *partner in the original pact-mission* — she had been integral to the four-objects forging, to the erasing ritual, to the founding of everything. **Keerin recognized her as part of the cosmic-event partnership and granted her direct cosmic-blessing alongside Arceus's.**
+- **The Valkeerin-blessing** was *unique* to Roma. It was granted because Roma was Cormor's *partner in the original pact-mission* — she had been integral to the four-objects forging, to the erasing ritual, to the founding of everything. **Valkeerin recognized her as part of the cosmic-event partnership and granted her direct cosmic-blessing alongside Arceus's.**
 
-**The doubly-blessed name granted Roma extreme longevity.** This is *why* she is still alive in the modern story. Roma's longevity is *not* Celestica-baseline (she is not Celestica by birth) — it is *Keerin-pact-blessing-via-doubled-surname* longevity. **She is the *only* recipient of this specific blessing in Cormorian history.**
+**The doubly-blessed name granted Roma extreme longevity.** This is *why* she is still alive in the modern story. Roma's longevity is *not* Celestica-baseline (she is not Celestica by birth) — it is *Valkeerin-pact-blessing-via-doubled-surname* longevity. **She is the *only* recipient of this specific blessing in Cormorian history.**
 
-**The blessing's potency diminished across later surname-grantings.** As Cormor went on to bless other Cormorian noble surnames (founding House Moray, House Ashland, etc., over the centuries), the *Arceus-blessing component* persisted but the *Keerin-blessing component* became progressively weaker. **By the time the Cormorian noble system was fully established, surname-blessing granted strong vitality and benefits but *not* extreme longevity.** Roma uniquely retains the original double-blessing's full effect because she received it first and from Cormor's earliest empire-building act.
+**The blessing's potency diminished across later surname-grantings.** As Cormor went on to bless other Cormorian noble surnames (founding House Moray, House Ashland, etc., over the centuries), the *Arceus-blessing component* persisted but the *Valkeerin-blessing component* became progressively weaker. **By the time the Cormorian noble system was fully established, surname-blessing granted strong vitality and benefits but *not* extreme longevity.** Roma uniquely retains the original double-blessing's full effect because she received it first and from Cormor's earliest empire-building act.
 
 **This makes Roma's status structurally unique among Cormorian noble-house progenitors.** Every other noble house received an Arceus-blessed surname; only Roma received the doubly-blessed original. *She is the founding example, with corresponding extreme privileges (her longevity) that no other house inherits.*
 

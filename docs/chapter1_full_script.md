@@ -78,7 +78,7 @@ It... will be good to be home again.
 
 **Cadmus:** Good. Walk with me. We will talk somewhere quieter.
 
-*For Prince Osrid, Keerin's Chosen. Wherever you are, come home.*
+*For Prince Osrid, Valkeerin's Chosen. Wherever you are, come home.*
 
 **Cadmus:** Rainhawk.
 
@@ -134,7 +134,7 @@ A Rainhawk who clears every Trial has the right to challenge the Champion. She i
 
 She is one of the most talented Trainers we have seen in generations, but our enemies are closing in... I believe her power will not be enough to save Cormoria.
 
-Keerin never chose her, my Prince.
+Valkeerin never chose her, my Prince.
 
 A man who beats the Champion in front of the whole Empire can tell everyone who he really is, and no one will dare touch him.
 

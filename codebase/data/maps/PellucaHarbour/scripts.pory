@@ -52,7 +52,7 @@ script PellucaHarbour_Arrival {
     waitmovement(0)
     waitmovement(LOCALID_HB_CADMUS)
     delay(30)
-    msgbox(format("For Prince {PLAYER}, Keerin's Chosen. Wherever you are, come home."), MSGBOX_SIGN)
+    msgbox(format("For Prince {PLAYER}, Valkeerin's Chosen. Wherever you are, come home."), MSGBOX_SIGN)
     closemessage
     delay(40)
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)

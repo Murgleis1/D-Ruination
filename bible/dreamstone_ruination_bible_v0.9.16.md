@@ -403,7 +403,7 @@ It sought to **devour emotional energy, memories, and experiences** — the same
 
 It flew across the world. It eventually took up **temporary residence in an unnamed region mostly populated by early nomadic human tribes**. This region would, much later, become Cormoria — but at this point in history it was unnamed, inhabited by nomadic tribes that roamed the territory.
 
-#### Cormor Dream-Weaver's pact with Keerin `[LOCKED v0.9.4]`
+#### Cormor Dream-Weaver's pact with Valkeerin `[LOCKED v0.9.4]`
 
 **Cormor Dream-Weaver was a member of one of these nomadic tribes.** Not yet a brigand, not yet a king — a tribesman with his own life and journey. The full details of his pre-pact history are not explored in the game (`[OPEN]` for future design if needed).
 
@@ -413,16 +413,16 @@ It flew across the world. It eventually took up **temporary residence in an unna
 - Cormor's pre-dynastic journey is therefore *grounded, personal, and morally complex* — he sealed reality's greatest threat for his own grief and rage, not for cosmic-ideological reasons.
 - This makes the character internally consistent: vengeance-fueled erasing of Phancero → political-ambition-fueled founding of Cormoria. The man was always a *human* figure with both impressive achievements and questionable methods. **He was never a heroic figure in the abstract sense; he was a *grieved man* who saved reality for his own reasons and used the achievement to seize power.**
 
-**Cormor's quest for vengeance led him to forging a pact with Keerin.** Note the language carefully: a *pact*. Not capture. Not domination. **A partnership at the cosmological scale.** This is the foundational example of the project's partnership thesis (Section 11 — Design Principles).
+**Cormor's quest for vengeance led him to forging a pact with Valkeerin.** Note the language carefully: a *pact*. Not capture. Not domination. **A partnership at the cosmological scale.** This is the foundational example of the project's partnership thesis (Section 11 — Design Principles).
 
 **The pact gave Cormor specific powers:**
-- The ability to **fight alongside Keerin** (not control Keerin — *fight alongside* it)
+- The ability to **fight alongside Valkeerin** (not control Valkeerin — *fight alongside* it)
 - The ability to **channel their combined power into vessels** — into physical objects
 
 #### Dreamweaver — Cormor's blade and his title `[NEW canon — user 2026-12-05]`
 
-- **Dreamweaver** is **Cormor's sword, originally crafted with Valkeerin's blessing** (Keerin's full name, Section 9 —
-  Keerin). **Cormor took his title, "Dream-Weaver", from the blade after he became a hero.**
+- **Dreamweaver** is **Cormor's sword, originally crafted with Valkeerin's blessing** (Section 9 —
+  Valkeerin). **Cormor took his title, "Dream-Weaver", from the blade after he became a hero.**
 - **It matters at the end:** to **fully seal the Treasures of Ruin and break their resonance with the Dreamstones, the
   player needs Dreamweaver** (Section 9 — Dreamstone resonance, the three-stone seal).
 - **Not the tribal sword:** the four sealing vessels below include "a sword", an ordinary tribal object of dreamstone
@@ -431,16 +431,16 @@ It flew across the world. It eventually took up **temporary residence in an unna
 - **Obtained only in the post-game, after the player becomes Champion (user 2026-12-05)**, by **overcoming "the past and
   the future" in Valkeerin's test**: three battles in succession, against **Cormor himself**, then **Champion Mist**,
   the original protagonist of Dreamstone Mysteries (the future Champion of Cormoria), and lastly **Red**.
-  This builds on the Keerin sidequest, whose Red fight it now ends: see Section 14, *Valkeerin's Test — the Past and
+  This builds on the Valkeerin sidequest, whose Red fight it now ends: see Section 14, *Valkeerin's Test — the Past and
   the Future*, for the test in full.
 - `[OPEN]` who forged it; how it sits with the sidequest being Elite/Paragon only while the full seal needs it; and how
   it joins the climax (see Section 17).
 
-**The cosmic-scale partnership had specific cost considerations** `[OPEN]`. What Cormor sacrificed or pledged in exchange for Keerin's partnership is not yet locked. Likely his life-span, his post-mortem soul, or some specific lineage condition — pacts with cosmic Pokemon traditionally have such costs in canonical Pokemon lore.
+**The cosmic-scale partnership had specific cost considerations** `[OPEN]`. What Cormor sacrificed or pledged in exchange for Valkeerin's partnership is not yet locked. Likely his life-span, his post-mortem soul, or some specific lineage condition — pacts with cosmic Pokemon traditionally have such costs in canonical Pokemon lore.
 
 #### The four sealing vessels — the original Treasures of Ruin `[LOCKED v0.9.4]`
 
-To enable the channeling ritual, Cormor and Keerin used **four specific objects** that the nomadic tribes possessed:
+To enable the channeling ritual, Cormor and Valkeerin used **four specific objects** that the nomadic tribes possessed:
 
 1. **A set of wooden tablets**
 2. **A sword**
@@ -453,7 +453,7 @@ These objects were **NOT originally legendary or magical artifacts**. They were 
 
 **The erasing event `[LOCKED v0.9.4]`:**
 
-Cormor and Keerin channeled their combined power through the **three Dreamstones**, using the **four dreamstone-material objects** — crafted specifically as *resonance tools* to align with the stones — as the conduit. Stones and objects together, charged with cosmic-tier resonance, created **a resonance field that broke Phancero's *physical ties* to the material world**. *(Those same four tool-objects, later inverted to negative polarity, became the four Treasures of Ruin — which is why the Treasures resonate with dreamstone at all: they were built to. The game's climax re-enacts this exact configuration — three stones + four objects — to **seal** the Treasures rather than banish a distortion. See Section 9 — Dreamstone resonance, and the three Dreamstones.)*
+Cormor and Valkeerin channeled their combined power through the **three Dreamstones**, using the **four dreamstone-material objects** — crafted specifically as *resonance tools* to align with the stones — as the conduit. Stones and objects together, charged with cosmic-tier resonance, created **a resonance field that broke Phancero's *physical ties* to the material world**. *(Those same four tool-objects, later inverted to negative polarity, became the four Treasures of Ruin — which is why the Treasures resonate with dreamstone at all: they were built to. The game's climax re-enacts this exact configuration — three stones + four objects — to **seal** the Treasures rather than banish a distortion. See Section 9 — Dreamstone resonance, and the three Dreamstones.)*
 
 **Crucially: Phancero was *erased*, not sealed.** The incarnated fragment of Phancero was *removed* from material reality — *not bound, not imprisoned*. **There was no seal because the entire incarnated form was cleansed from the world.** Phancero's *true form* persists outside space and time in the void where its essence lies — but the material fragment that had walked the world as the glitch-bird was erased entirely.
 
@@ -515,7 +515,7 @@ This origin retroactively reframes the Cormorian state's moral standing:
 - The royal family's divine authority is a *self-mythologized post-hoc narrative* by the descendants of a vengeance-driven tribesman who became a king through cosmic accomplishment.
 - **However, this is *not* a debunking of Cormoria's legitimacy.** Cormor *did* save the material world. The empire he founded did inherit a real cosmic achievement. The mythologization was self-serving but the underlying achievement was genuine.
 
-**The partnership thesis is *baked into Cormoria's founding myth.*** Cormor saved reality not by *commanding* Keerin but by *partnering* with it. **Cormoria's existence is downstream of a real partnership between a man and a cosmic Pokemon.** Every other partnership-thesis demonstration in the project (Glaive opening his heart to Blackthorn, Osrid choosing Veddev, Silas's redemption, Eden recognizing Veddev by body language) *re-enacts the founding act of the empire itself*.
+**The partnership thesis is *baked into Cormoria's founding myth.*** Cormor saved reality not by *commanding* Valkeerin but by *partnering* with it. **Cormoria's existence is downstream of a real partnership between a man and a cosmic Pokemon.** Every other partnership-thesis demonstration in the project (Glaive opening his heart to Blackthorn, Osrid choosing Veddev, Silas's redemption, Eden recognizing Veddev by body language) *re-enacts the founding act of the empire itself*.
 
 **This silently deepens Osrid's eventual renunciation arc.** When Osrid chooses to discard the prince-identity and live as Veddev in Paldea, he is in some sense *returning to the family's truth* — that royal identity is contingent and earned-through-circumstance, not divine and inherited-by-blood. The dynasty was never as Arceus-blessed as it claims. **Osrid's renunciation is a quiet act of *historical honesty*** — and a quiet completion of his ancestor Cormor's *human* legacy.
 
@@ -523,8 +523,8 @@ This origin retroactively reframes the Cormorian state's moral standing:
 
 **A crucial framing point:** The Phancero origin and the true nature of the Treasures of Ruin are **deeply lost history**, NOT semi-known knowledge held by Cormorian scholars. In modern Cormoria:
 
-- **The public knows the Cormor + Keerin story as a fairy tale.** The standard narrative is that *Cormor Dream-Weaver fended off a great evil in the past alongside the legendary beast Keerin and founded the nation.* This is treated like other folkloric founding myths — *atmospheric national heritage*, not literal historical record.
-- **Academic skepticism exists.** Among Cormorian philosophers and historians, *some genuinely doubt that Cormor Dream-Weaver existed as a literal historical person, and some doubt that Keerin is a real Pokemon at all.* They are treated by some intellectuals as *abstract symbols of a contrived, cultivated national history* — convenient mythology designed to legitimize the dynasty. The empire's official insistence on Cormor and Keerin's literal existence is itself a *political position* that academics quietly question.
+- **The public knows the Cormor + Valkeerin story as a fairy tale.** The standard narrative is that *Cormor Dream-Weaver fended off a great evil in the past alongside the legendary beast Valkeerin and founded the nation.* This is treated like other folkloric founding myths — *atmospheric national heritage*, not literal historical record.
+- **Academic skepticism exists.** Among Cormorian philosophers and historians, *some genuinely doubt that Cormor Dream-Weaver existed as a literal historical person, and some doubt that Valkeerin is a real Pokemon at all.* They are treated by some intellectuals as *abstract symbols of a contrived, cultivated national history* — convenient mythology designed to legitimize the dynasty. The empire's official insistence on Cormor and Valkeerin's literal existence is itself a *political position* that academics quietly question.
 - **Almost no one in Cormoria knows the *deep* truth.** Phancero's existence, the Missingno connection, Arceus's shadow-self framing, the Treasures-as-inverted-dreamstones identity, Cormor's pact-cost — *none of this is part of Cormorian institutional knowledge.* Even Cadmus Umbra (Vizier of Education, the Pokemon Philosopher, the most learned scholar in Cormoria) **does not know these things**. He knows the fairy-tale level only.
 
 **Why the deep cosmology is lost:**
@@ -533,7 +533,7 @@ The deep cosmology was originally preserved by the nomadic tribes that lived in 
 
 **Where Cormor came from `[user 2026-12-03]`:** Cormor and the Blue Moon Hermit were of **the nomadic tribes depicted in Pokémon Legends: Arceus**. They **came to the nameless, untamed region that would become Cormoria in pursuit of Phancero**: they were not born there. (So Ambrose can say, of the Pelluca shrine, that Arceus was worshipped there "long before Cormor ever set foot in this region".)
 
-**The Blue Moon Hermit is essentially the last of his tribe** — the last living person who carries the full oral tradition of the pre-Cormorian nomadic peoples. His name "Blue Moon" itself is a tradition-marker carried from those tribes (the moon being the symbol of the deep cosmological truth, per the lunar motif running through Keerin, the Blue Moon Hermit, the Blue Moon Teddiursa line, and the Book of the Moon).
+**The Blue Moon Hermit is essentially the last of his tribe** — the last living person who carries the full oral tradition of the pre-Cormorian nomadic peoples. His name "Blue Moon" itself is a tradition-marker carried from those tribes (the moon being the symbol of the deep cosmological truth, per the lunar motif running through Valkeerin, the Blue Moon Hermit, the Blue Moon Teddiursa line, and the Book of the Moon).
 
 #### The deep cosmology surfaces through two mechanisms `[LOCKED v0.9.4]`
 
@@ -541,7 +541,7 @@ The deep cosmology was originally preserved by the nomadic tribes that lived in 
 
 A 10-11 chapter readable book scattered across Cormoria as collectible fragments. Each chapter is a piece of the lost histories from the pre-Cormor nomadic tribes' oral traditions, painstakingly preserved across generations.
 
-When the player has collected chapters and engages with the **Blue Moon Hermit** in post-game content, the Hermit **compiles the chapters into the full book with his own annotations and contextual notes**. This is the player's deepest cosmological reward — *the complete Phancero/Cormor/Keerin/Treasures origin from primary historical sources, annotated by the last surviving carrier of the lost oral tradition.*
+When the player has collected chapters and engages with the **Blue Moon Hermit** in post-game content, the Hermit **compiles the chapters into the full book with his own annotations and contextual notes**. This is the player's deepest cosmological reward — *the complete Phancero/Cormor/Valkeerin/Treasures origin from primary historical sources, annotated by the last surviving carrier of the lost oral tradition.*
 
 For Teddiursa-pickers, the compilation happens after the Ancient Peat Block quest resolves (the Hermit is already accompanying them through that quest). For Frigibax/Tinkatink-pickers, the compilation requires a separate post-game visit to the Hermit.
 
@@ -549,11 +549,11 @@ For Teddiursa-pickers, the compilation happens after the Ancient Peat Block ques
 
 **Mechanism 2: In-story narrative fragments — *fairy-tale level* only**
 
-Throughout the main story, characters reference the Cormor + Keerin founding myth in *fairy-tale terms*. The fragments do NOT reveal Phancero, Missingno, or the Treasures' true nature. They establish only the *publicly-known* cultural context:
+Throughout the main story, characters reference the Cormor + Valkeerin founding myth in *fairy-tale terms*. The fragments do NOT reveal Phancero, Missingno, or the Treasures' true nature. They establish only the *publicly-known* cultural context:
 
-- **Cadmus Umbra** speaks about Cormor Dream-Weaver as a historical figure in the fairy-tale sense — *"the brigand-founder who fended off a great evil with Keerin's help."* He treats the story as *probably-true but uncertain* (consistent with his philosophical character; an honest scholar acknowledges uncertainty about ancient history).
-- **Academic NPCs** the player may encounter in libraries, museums, or salon contexts express *active skepticism* — debating whether Cormor literally existed, whether Keerin is real, whether the founding myth is contrived state propaganda.
-- **The empire's official position** (encountered through museum exhibits, royal proclamations, ceremonial language) insists on the literal historical truth of Cormor and Keerin, but the public's *actual* belief varies.
+- **Cadmus Umbra** speaks about Cormor Dream-Weaver as a historical figure in the fairy-tale sense — *"the brigand-founder who fended off a great evil with Valkeerin's help."* He treats the story as *probably-true but uncertain* (consistent with his philosophical character; an honest scholar acknowledges uncertainty about ancient history).
+- **Academic NPCs** the player may encounter in libraries, museums, or salon contexts express *active skepticism* — debating whether Cormor literally existed, whether Valkeerin is real, whether the founding myth is contrived state propaganda.
+- **The empire's official position** (encountered through museum exhibits, royal proclamations, ceremonial language) insists on the literal historical truth of Cormor and Valkeerin, but the public's *actual* belief varies.
 
 **Within the main story, the player learns only the fairy-tale level.** The deep cosmology — Phancero, the inverted-dreamstones, the Arceus shadow — is *not* surfaced through normal story progression. Even the climactic Necropolis operation does not require the player to understand Phancero; the cult is simply *the cult* and the stakes are *the cult's resonance ritual must be stopped.* **Players who never engage with the Book of the Moon never learn the deep cosmology** — and the story still works completely for them.
 
@@ -908,15 +908,22 @@ provider, the Trial Baron, can temporarily reduce their team's levels** to battl
 **under the latest rules established by the Cormorian League Association and the Concordance.** The **Wraith Badge**
 and its Baron are recognised as the authority and **first major milestone on the Road of Trials**: the badge lets
 Kimaris reduce his team to **18 or lower**, and it **enforces the effect in official challenges** taken at the
-designated place, **the Room of Trials beyond the Lake of Lament**. Each badge up to the **Upheaval Badge** (Trial 9) is
+designated place, **the Summoning Chamber beyond the Lake of Lament** (user's first name for it, "the Room of Trials", superseded by the library text). Each badge up to the **Upheaval Badge** (Trial 9) is
 enchanted the same way for higher caps. This is the in-world face of Section 1's rule that the senior Houses are far
 more dangerous than their Trial battles suggest.
-- **Claude's refinements, drafted for the library book (pending the user's approval, 2026-12-05):** the League
-  Association keeps the Road and its attendants and sets the measures, and the Concordance gives them the force of law
-  (it holds the making of laws, Section 1); when the rules change the badges are re-enchanted; on the Trial's own ground
-  a Baron cannot set the binding aside, and a Trial fought anywhere else is no Trial and earns no badge (why each Trial
-  has a fixed place); the Pokémon return to full strength, unharmed, when the battle ends. `[OPEN]` whether anything
-  binds the Viziers and the Champion (cap 90).
+- **The library book, the user's own text (2026-12-05; "The Road of Trials", Pelluca Academy library, reading table by
+  the arms bank)** adds: the Road is **legally designated in recent years as the Champion Initiative**; most Barons
+  descend from the formative noble Houses, but **exceptional individuals from outside those lines have won the seat by
+  sheer cunning or prowess in battle** (Nemo Korolev is the living example); **many Barons could challenge the Viziers and
+  the Champion themselves** if they wished; the badges are enchanted by **the finest mages of the Empire's high court**;
+  the measures are **"sometimes called level caps"**, set by the League Association and given the force of law by the
+  Concordance, and **when they change the badges are enchanted anew**; a Baron **cannot set aside the conditions** of a
+  badge's magic, and **a Trial fought anywhere else is no Trial at all**; the Wraith Badge's place is **the Summoning
+  Chamber beyond the Lake of Lament, in the Catacombs of Mirroh**, where the Langerins dwell in their ongoing dialogue
+  with the realms of the spirit (**never "Lord Kimaris's" chamber: it predates him**, user); when the skirmish is settled
+  the Pokémon **return to full strength, none the worse**. The library's companion book, "The Enchanters of the Empire",
+  carries Section 9's enchanter canon (they recreate the lost works of forgotten civilisations older than Cormor:
+  Poké Spheres, and the badges). `[OPEN]` whether anything binds the Viziers and the Champion (cap 90).
 
 **The 4 Viziers `[UPDATED v0.9.7]`** serve as attendants to the Champion and to the Royal Family. They are the empire's most senior officials in their respective domains:
 - **Vizier of Education — Cadmus Umbra** (Water-type master; Pokémon Philosopher; proto-Professor figure)
@@ -1358,7 +1365,7 @@ Deep in the **far desert and surrounding mountains** of Cormoria lies an ancient
 **The Matriarch as a parallel to Cormor `[LOCKED v0.9.7]`:**
 
 The Tinkaton Matriarch occupies a *Pokemon-cosmological-tier longevity* slot that mirrors but does not duplicate Cormor's Avalon sleep (Section 9 — Cormor's True Status):
-- **Cormor sleeps** in a distant-past dreamstone-displaced location, awakening conditional on Keerin's judgment of cosmic need
+- **Cormor sleeps** in a distant-past dreamstone-displaced location, awakening conditional on Valkeerin's judgment of cosmic need
 - **The Matriarch sleeps** in an ancient cave in the deep desert, awakening conditional on a sufficient threat to her clan's territory
 
 **Both are ancient beings retreated into deep slumber. Both are still alive. Both can wake.** The Matriarch is *not* pact-blessed (she falls outside the Cormor-Lethys-Roma-Cogita Pact-Extended Longevity framework of Section 9); her longevity is *Pokemon-cosmological-tier ancient* — a different mechanism entirely.
@@ -1933,8 +1940,8 @@ Early in the game, **Eden** (Paldean thief, Beads Cult recruit) steals the start
 - **Umbra has been simultaneously preparing both royal children for their respective roles** — clandestine contact with Osrid overseas + daily tutorship of Rhydia at home. The empire's continued survival traces almost entirely to Umbra's two-decade architecture of royal preservation.
 - *Rhydia trusts Umbra more deeply than she trusts anyone else in her life.* When Umbra eventually reveals that he kept Osrid's return secret from her until ~50%, this creates a *real* tension between them — Rhydia may forgive him; she may have complicated feelings about it; either way, *Umbra weighed his loyalty to the empire's strategic safety against his love for Rhydia and chose the strategic calculus.* That is the kind of decision that haunts strategic geniuses — they make right decisions that injure the people they love.
 
-**Keerin's blessing on Osrid `[LOCKED user 2026-11-16]`:**
-- At the twins' birth, **Keerin (Valkeerin) blessed Osrid and not Rhydia**, marking him as the chosen heir of Cormoria. He is the first of the royal line blessed by Keerin in several generations. This, not royal blood alone (which his twin shares), is why he is special.
+**Valkeerin's blessing on Osrid `[LOCKED user 2026-11-16]`:**
+- At the twins' birth, **Valkeerin blessed Osrid and not Rhydia**, marking him as the chosen heir of Cormoria. He is the first of the royal line blessed by Valkeerin in several generations. This, not royal blood alone (which his twin shares), is why he is special.
 - **The blessing was public.** The realm knew the prince had been chosen.
 - **Why the cults killed Eldred first:** the fastest way to destabilise the region was to remove Eldred, the empire's most prominent and capable figure, whose brilliance Baradus genuinely feared (a man who normally does not acknowledge other people at all). The blessed prince was the obvious next target, which is why Umbra hid Osrid rather than Rhydia.
 - **What the family believes now:** Rhydia believes he is alive somewhere; Pierra no longer does (see Section 7, Umbra). `[OPEN]` Whether Silas's memory-influence on Pierra has deepened that despair.
@@ -2282,7 +2289,7 @@ During one of Osrid's return visits to the lab in the early-to-mid game, **condi
 **Cadmus Umbra's ace is Jousteel**, nicknamed **Neptune** `[LOCKED]` (Water/Steel; see Section 9 — The Jousteel Line for full Pokemon data). Jousteel is *the* Pokemon species most closely identified with House Umbra — and uniquely so:
 
 - **The Jousteel line is cultivated *exclusively* by the Umbra family.** No other Cormorian noble house, no commoner, no foreign trainer, no wild population has access to the Jousteel line. (Even Archbishop **Ambrose Caymen** once tried to coerce the family into surrendering a Joustroll egg — he coveted a Jousteel of his own; House Umbra refused. See Section 7 — Ambrose.)
-- **The Jousteel line is the only known Pokemon species that exists *only* in Cormoria** (besides Keerin in legends).
+- **The Jousteel line is the only known Pokemon species that exists *only* in Cormoria** (besides Valkeerin in legends).
 - The line is *not* a singular individual ace passed down generationally — it is a *bred lineage* the Umbra family maintains as a family project. Each Umbra raises their own Joustroll → Jousteel partnership.
 - Cadmus's specific Jousteel (nicknamed **Neptune**) is his lifelong partner, raised from his Joustroll days. Their bond is *long-term family-tradition deep.*
 
@@ -2315,11 +2322,11 @@ At the egg-discovery beat, the player chooses one of two responses to the line *
 
 **Cadmus Umbra does NOT know the deep cosmological truth of Cormoria's founding.** Despite being the most learned scholar in Cormoria, despite being the Pokemon Philosopher, despite tutoring Rhydia from infancy — he carries only the *fairy-tale-level* version of the founding myth:
 
-- He knows that *Cormor Dream-Weaver fended off a great evil in the past alongside the legendary beast Keerin, and founded the nation from that event.*
+- He knows that *Cormor Dream-Weaver fended off a great evil in the past alongside the legendary beast Valkeerin, and founded the nation from that event.*
 - He treats this as *probably-true-but-uncertain* historical record — consistent with his philosophical character. An honest scholar acknowledges uncertainty about ancient history.
 - **He does not know:**
   - That the "great evil" has a name (Phancero) or what it actually was (Arceus's shadow-self made manifest)
-  - That Keerin was a celestial partner rather than a tool Cormor used
+  - That Valkeerin was a celestial partner rather than a tool Cormor used
   - That Cormor was originally a vengeance-driven tribesman rather than a heroic brigand
   - That the Treasures of Ruin are inverted dreamstones / Cormor's original sealing implements
   - That Missingno is Phancero's first incursion
@@ -4296,7 +4303,7 @@ This extends the project's "lost mother-region" framing (Section 12) in a profou
 
 Two beloved family figures left on a *cosmic-tier mission*. They *succeeded* — they saved reality from Phancero. **But they never came back to Cogita.** Cormor founded an empire; Lethys eventually retreated into hermitage; Cogita was the *waiting* family member who remained in the ancestral Celestica spaces while her loved ones reshaped the cosmos and disappeared from her life.
 
-**This is the *cosmic-narrative core* of the project's deepest emotional layer.** Cormor's pact with Keerin was *the most amazing bond that ever happened* — and it cost his closest family his presence. **Cogita is the surviving family member of a cosmic-tier founding event whose participants left her two thousand years ago.**
+**This is the *cosmic-narrative core* of the project's deepest emotional layer.** Cormor's pact with Valkeerin was *the most amazing bond that ever happened* — and it cost his closest family his presence. **Cogita is the surviving family member of a cosmic-tier founding event whose participants left her two thousand years ago.**
 
 **This reframes canonical Cogita's PLA portrayal:**
 
@@ -4306,7 +4313,7 @@ When the canonical PLA player encounters Cogita in her hidden grove, she is — 
 
 #### Cormor's later choice and Lethys's retreat `[LOCKED v0.9.4]`
 
-After Cormor founded Cormoria and ruled for *three centuries*, he became weary unto needing eternal sleep (Section 9 — Cormor's Avalon; the sleeping-founder mechanic). With Keerin, he found a particularly pure lesser dreamstone, opened a path to the distant past, and chose dreamless sleep in a place where he could rest until Keerin judged the world's need sufficient to awaken him.
+After Cormor founded Cormoria and ruled for *three centuries*, he became weary unto needing eternal sleep (Section 9 — Cormor's Avalon; the sleeping-founder mechanic). With Valkeerin, he found a particularly pure lesser dreamstone, opened a path to the distant past, and chose dreamless sleep in a place where he could rest until Valkeerin judged the world's need sufficient to awaken him.
 
 **Lethys learned of Cormor's choice and was *broken* by it.** His brother-friend, the most amazing bond-holder in cosmic history, was no longer in the world. Lethys — having lost the central relationship of his life — **retreated from world-affairs**. He withdrew to lunar-mystic hermitage. He continued to preserve the oral tradition, to write the chapters that would become the Book of the Moon, to *wait*.
 
@@ -4320,7 +4327,7 @@ Lethys is the *only* person alive who knows:
 - Phancero's true nature as Arceus's shadow-self
 - The Missingno connection
 - Cormor's vengeance-motive for the pact (his Celestica brethren killed by Phancero)
-- The pact's full terms with Keerin (he does NOT know Cormor is *literally immortal* — Cormor never told him; see Section 9 — Cormor's True Status)
+- The pact's full terms with Valkeerin (he does NOT know Cormor is *literally immortal* — Cormor never told him; see Section 9 — Cormor's True Status)
 - The four objects' identities as the original tribal artifacts forged with Roma's help
 - The inversion of the four objects into the Treasures of Ruin
 - The cosmic stakes of Treasure full incarnation (Phancero re-emergence pathway, Arceus-intervention threshold)
@@ -4354,7 +4361,7 @@ The Hermit is the sole figure in Cormoria who knows the **Blood Moon (Ground) te
 
 **Implication for the project's partnership-thesis lineage `[LOCKED v0.9.4]`:**
 
-Cormoria's Cormor + Keerin founding pact established the original partnership-thesis. **The Hermit's lineage is the *unbroken chain* of pact-knowledge from that original event.** Glaive's dragon-tradition (which eventually founds Blackthorn City and produces Lance's family) is downstream of the Hermit's teaching. **Modern Pokemon canon's Blackthorn dragon-tradition is therefore *traceable*, through Glaive, through the Hermit, all the way back to the nomadic-tribe oral-tradition that preserved Cormor's pact knowledge.**
+Cormoria's Cormor + Valkeerin founding pact established the original partnership-thesis. **The Hermit's lineage is the *unbroken chain* of pact-knowledge from that original event.** Glaive's dragon-tradition (which eventually founds Blackthorn City and produces Lance's family) is downstream of the Hermit's teaching. **Modern Pokemon canon's Blackthorn dragon-tradition is therefore *traceable*, through Glaive, through the Hermit, all the way back to the nomadic-tribe oral-tradition that preserved Cormor's pact knowledge.**
 
 This adds *another layer* to the "lost mother-region" framing in Section 12: not just bloodlines and corporations, but **the partnership-thesis itself in its purest preserved form descends from the Hermit's tradition into modern canon.**
 
@@ -4487,7 +4494,7 @@ Roma has a named ace Pokémon that accompanies her in overworld appearances. The
 - The fossil-revival aspect of her role suggests a Pokémon connected to *revival, age, ancient knowledge* — possibilities include Aerodactyl, Tyrunt/Tyrantrum (but the female Rock Vizier's ace is already Tyrantrum from Roma's revival, so duplication risk), Cryogonal, or a Past-Paradox Pokémon (parallel to Sable's Gouging Fire era).
 - Should resonate with Roma's *ancient*-coded character — she has lived centuries via the pact-extended-longevity framework (Section 7 — Madame Roma).
 
-**Roma and the Dreamstones `[LOCKED v0.9.14]`:** beyond fossil-revival, Roma holds a **blessing given to her by Keerin** (Section 9 — Keerin) that lets her **reconstruct the shattered Mt. Mirroh Dreamstone from its 9 recovered shards** — the in-fiction mechanism that turns Osrid's shard-hunt into a usable catalyst (Section 9 — Dreamstone resonance / Dreamstone Shard Quest). She is also **one of only three people who know the Necropolis Dreamstone exists** (with the Blue Moon Hermit and Kimaris Langerin) — fitting her role as keeper-of-secret-lore and Langerin progenitor.
+**Roma and the Dreamstones `[LOCKED v0.9.14]`:** beyond fossil-revival, Roma holds a **blessing given to her by Valkeerin** (Section 9 — Valkeerin) that lets her **reconstruct the shattered Mt. Mirroh Dreamstone from its 9 recovered shards** — the in-fiction mechanism that turns Osrid's shard-hunt into a usable catalyst (Section 9 — Dreamstone resonance / Dreamstone Shard Quest). She is also **one of only three people who know the Necropolis Dreamstone exists** (with the Blue Moon Hermit and Kimaris Langerin) — fitting her role as keeper-of-secret-lore and Langerin progenitor.
 - Interaction tone is *measured, oracular, with surprising flashes of warmth* — Roma is not cold, but her affection is *long-view affection*, the affection of someone who has loved many beings across centuries and knows what loss is.
 
 **Her ace — shiny Munkidori "Tiresias" `[LOCKED v0.9.9]`:** Roma's bonded ace is a **shiny Munkidori** named **Tiresias** — after the long-lived seer of myth consulted by kings across generations, a mirror of Roma's own role advising every ruler from Cormor to Rhydia. Munkidori's glowing third eye renders her farseer gift as a living creature. Per her ace-bond register (*measured, oracular, with flashes of warmth*), Tiresias is not a power-flex but her one constant companion: **Roma met him while astral-traveling as a child** — a thread tied directly to her miko (spirit-medium) origin — and across the centuries he has been her spiritual guide, partner, and anchor through all the loss she has outlived. `[OPEN]` the fuller backstory of the astral-plane meeting (deferred for later authoring).
@@ -4514,7 +4521,7 @@ Roma has a named ace Pokémon that accompanies her in overworld appearances. The
 
 ### Future-Red — The Multiverse-Displaced Strongest Trainer `[LOCKED v0.9.4]`
 
-A unique cross-canon character encountered *only* during the optional post-Champion Keerin capture sidequest (Section 9 — Keerin entry; Section 10 — post-Champion optional engagements). **Available only in Elite or Paragon difficulty modes** (Section 9 — Difficulty Modes).
+A unique cross-canon character encountered *only* during the optional post-Champion Valkeerin capture sidequest (Section 9 — Valkeerin entry; Section 10 — post-Champion optional engagements). **Available only in Elite or Paragon difficulty modes** (Section 9 — Difficulty Modes).
 
 #### Who he is
 
@@ -4530,7 +4537,7 @@ A unique cross-canon character encountered *only* during the optional post-Champ
 |---|---|---|---|
 | 1 | **Mewtwo** (likely Mega) | Psychic | Canonical Red's ancestral signature; BST 680, Mega forms reach 780 |
 | 2 | **Urshifu (Rapid Strike / Water Form)** | Fighting/Water | Unseen Fist ability; Surging Strikes (multi-hit, always crits); one of competitive Pokemon's most powerful Fighting-types |
-| 3 | **Yveltal** | Dark/Flying | Kalos cover legendary; embodies destruction; BST 680. **Critical: Dark-typed Yveltal is the team's "Keerin counter"** — Keerin's only weakness is Dark; Yveltal is the primary threat to the player's cosmic ally |
+| 3 | **Yveltal** | Dark/Flying | Kalos cover legendary; embodies destruction; BST 680. **Critical: Dark-typed Yveltal is the team's "Valkeerin counter"** — Valkeerin's only weakness is Dark; Yveltal is the primary threat to the player's cosmic ally |
 | 4 | **Mega Rayquaza** | Dragon/Flying | *The most powerful Mega Evolution in canonical Pokemon* — effective BST 780, Dragon Ascent signature (120 BP STAB physical Flying). Banned from canonical Anything Goes competitive tier. |
 | 5 | **Eternatus** | Poison/Dragon | Galar endgame legendary; BST 690 standard (~1125 Eternamax); galactic-scale-threat symbol |
 | 6 | **Miraidon** | Electric/Dragon | Future Paradox legendary from Scarlet/Violet. **The only Future Paradox on the team — symbolic of "the future itself".** |
@@ -4539,24 +4546,24 @@ A unique cross-canon character encountered *only* during the optional post-Champ
 
 #### The encounter structure `[LOCKED v0.9.4]`
 
-The player encounters Future-Red at the top of **Mt. Silver from Kanto** — a map identical to the canonical Mt. Silver summit. The player has been transported there by Keerin's pact-power across temporal-cosmological space (Section 9 — dreamstone time-displacement mechanism).
+The player encounters Future-Red at the top of **Mt. Silver from Kanto** — a map identical to the canonical Mt. Silver summit. The player has been transported there by Valkeerin's pact-power across temporal-cosmological space (Section 9 — dreamstone time-displacement mechanism).
 
-**Pre-battle dialogue** (Keerin to the player, before transport):
+**Pre-battle dialogue** (Valkeerin to the player, before transport):
 > *"You must overcome the strongest Trainer of the future in order to have a future of your own. Let us see if you are as worthy as Cormor was."*
 
-This explicitly invokes Cormor as the worthiness-benchmark. **The player is being measured against the only other human Keerin has ever bonded with.**
+This explicitly invokes Cormor as the worthiness-benchmark. **The player is being measured against the only other human Valkeerin has ever bonded with.**
 
 **The player's allowed combat loadout:**
-- **Keerin** (already with the player as a temporary battle ally)
+- **Valkeerin** (already with the player as a temporary battle ally)
 - **Two reserve Pokemon of the player's choice** (from the player's existing roster)
 - **Total: 3 Pokemon vs. Future-Red's 6 legendaries**
 
 The numerical disadvantage is severe. The fight is *winnable* but requires careful team composition and tactical play:
-- **Keerin (with Wonder Guard or Opportunist depending on mode) handles 5 opponents with near-impunity**
-- **Yveltal is the Dark-typed threat to Keerin** — the player's two reserves must specifically handle Yveltal before Keerin can finish the remaining team
-- Strategic shape: *Keerin handles 5; reserves handle the 1*
+- **Valkeerin (with Wonder Guard or Opportunist depending on mode) handles 5 opponents with near-impunity**
+- **Yveltal is the Dark-typed threat to Valkeerin** — the player's two reserves must specifically handle Yveltal before Valkeerin can finish the remaining team
+- Strategic shape: *Valkeerin handles 5; reserves handle the 1*
 
-**This is gold-standard difficulty design.** The fight has a clear strategic shape that the player must execute correctly. There is one obvious vulnerability point (Yveltal) and one obvious anchor (Keerin); the player's reserves must be chosen to bridge the gap.
+**This is gold-standard difficulty design.** The fight has a clear strategic shape that the player must execute correctly. There is one obvious vulnerability point (Yveltal) and one obvious anchor (Valkeerin); the player's reserves must be chosen to bridge the gap.
 
 #### Post-battle dialogue `[LOCKED v0.9.4]`
 
@@ -4574,9 +4581,9 @@ The phrasing is precise:
 
 #### The aftermath
 
-**The player blacks out and returns to their time, standing in the chamber with Keerin.** The journey was real but bounded — they were genuinely in the future, genuinely fought Red, genuinely won.
+**The player blacks out and returns to their time, standing in the chamber with Valkeerin.** The journey was real but bounded — they were genuinely in the future, genuinely fought Red, genuinely won.
 
-**Keerin then joins the player's party.** The pact-equivalent has been forged. The player has proven worthy *as Cormor was worthy* — by accepting cosmic stakes and winning against impossible opposition. **Keerin's love (lesser-than-Cormor, but real) extends to the player through their heritage as Cormor's bloodline carrier.** *Osrid carries Cormor's blood; the cosmic partner-Pokemon recognizes this through the pact's blood-relation extension.*
+**Valkeerin then joins the player's party.** The pact-equivalent has been forged. The player has proven worthy *as Cormor was worthy* — by accepting cosmic stakes and winning against impossible opposition. **Valkeerin's love (lesser-than-Cormor, but real) extends to the player through their heritage as Cormor's bloodline carrier.** *Osrid carries Cormor's blood; the cosmic partner-Pokemon recognizes this through the pact's blood-relation extension.*
 
 #### Open design questions
 
@@ -4593,13 +4600,13 @@ This is the most ambitious single-fight implementation in the project. Required 
 - **Mt. Silver map recreation** — likely based on HG/SS summit reference
 - **Future-Red NPC** — custom sprite (older Red, shadow-covered)
 - **Six custom-data legendary Pokemon** at level 100 with competitive kits
-- **3v6 battle constraint logic** — player allowed only Keerin + 2 reserves
-- **Pre-battle Keerin dialogue + worthiness-test framing**
+- **3v6 battle constraint logic** — player allowed only Valkeerin + 2 reserves
+- **Pre-battle Valkeerin dialogue + worthiness-test framing**
 - **Post-battle Future-Red dialogue + acknowledgment**
 - **Transportation effects** (player transported to Mt. Silver, then blacks out and returns)
-- **Conditional party-add logic** (Keerin joins post-victory)
-- **Mode-gating** (Keerin sidequest only available in Elite or Paragon)
-- **Difficulty-variant logic** (Keerin variant — Opportunist in Elite, Wonder Guard in Paragon)
+- **Conditional party-add logic** (Valkeerin joins post-victory)
+- **Mode-gating** (Valkeerin sidequest only available in Elite or Paragon)
+- **Difficulty-variant logic** (Valkeerin variant — Opportunist in Elite, Wonder Guard in Paragon)
 
 See Section 14 — Engineering Tasks for full production specifications.
 
@@ -4623,21 +4630,21 @@ A reclusive yet publicly active ancient figure who fulfills multiple roles in mo
 **Her origin:**
 - **Originally a miko** — a Japanese-tradition spiritual medium/priestess — in the pre-Cormorian era
 - **Bargained with both Giratina and Marshadow** in ancient times. These bargains established the supernatural powers that would later define House Langerin: the Distortion gate guardianship (from the Giratina bargain) and the Marshadow generational ace (from the Marshadow bargain).
-- **Played an instrumental role in the pact-era ritual.** When Cormor and Lethys returned from the pact-formation with Keerin, they needed to forge the four objects that would serve as resonance-catalysts for the erasing ritual. **Roma helped Cormor forge those instruments** — Cormor was originally a blacksmith (his pre-pact craft); Roma added her miko spiritual training to *consecrate* the objects while Cormor shaped them. **Without her, the four objects would not have been ritually-charged correctly. Phancero would not have been erased.** Roma is, in this cosmology, the *unsung co-architect* of reality's salvation.
+- **Played an instrumental role in the pact-era ritual.** When Cormor and Lethys returned from the pact-formation with Valkeerin, they needed to forge the four objects that would serve as resonance-catalysts for the erasing ritual. **Roma helped Cormor forge those instruments** — Cormor was originally a blacksmith (his pre-pact craft); Roma added her miko spiritual training to *consecrate* the objects while Cormor shaped them. **Without her, the four objects would not have been ritually-charged correctly. Phancero would not have been erased.** Roma is, in this cosmology, the *unsung co-architect* of reality's salvation.
 - **The first person Cormor brought into the fledgling empire as a "royal bloodline"** — she was the *original* aristocrat of Cormoria, before all other houses
 - **Cormor gave her an Arceus-blessed surname** — making her the founding case of the Cormorian surname-as-sacrament tradition (Section 2 — surnames-as-sacrament)
 - **Instrumental force in Cormor's early two centuries of building the empire** — alongside Cormor and Lethys, she helped design the foundational structures (laws, noble-house system, religious-philosophical framework, possibly the Mega Evolution policy)
 
 #### The doubly-blessed Langerin name `[LOCKED v0.9.4]`
 
-**Roma's surname-blessing is uniquely doubled.** When Cormor performed the Arceus-blessing surname-sacrament for the first time — granting Roma the "Langerin" name — **Keerin *also* blessed the name.** Two cosmic-tier blessings on a single human name.
+**Roma's surname-blessing is uniquely doubled.** When Cormor performed the Arceus-blessing surname-sacrament for the first time — granting Roma the "Langerin" name — **Valkeerin *also* blessed the name.** Two cosmic-tier blessings on a single human name.
 
 - **The Arceus-blessing** is the standard sacrament tradition: granted by Cormor (Arceus-conduit), confers vitality and Cormorian noble status. This blessing-tradition continued for all later noble houses (Moray, Ashland, Surge, Raptora, Alban, Jalviss).
-- **The Keerin-blessing** was *unique* to Roma. It was granted because Roma was Cormor's *partner in the original pact-mission* — she had been integral to the four-objects forging, to the erasing ritual, to the founding of everything. **Keerin recognized her as part of the cosmic-event partnership and granted her direct cosmic-blessing alongside Arceus's.**
+- **The Valkeerin-blessing** was *unique* to Roma. It was granted because Roma was Cormor's *partner in the original pact-mission* — she had been integral to the four-objects forging, to the erasing ritual, to the founding of everything. **Valkeerin recognized her as part of the cosmic-event partnership and granted her direct cosmic-blessing alongside Arceus's.**
 
-**The doubly-blessed name granted Roma extreme longevity.** This is *why* she is still alive in the modern story. Roma's longevity is *not* Celestica-baseline (she is not Celestica by birth) — it is *Keerin-pact-blessing-via-doubled-surname* longevity. **She is the *only* recipient of this specific blessing in Cormorian history.**
+**The doubly-blessed name granted Roma extreme longevity.** This is *why* she is still alive in the modern story. Roma's longevity is *not* Celestica-baseline (she is not Celestica by birth) — it is *Valkeerin-pact-blessing-via-doubled-surname* longevity. **She is the *only* recipient of this specific blessing in Cormorian history.**
 
-**The blessing's potency diminished across later surname-grantings.** As Cormor went on to bless other Cormorian noble surnames (founding House Moray, House Ashland, etc., over the centuries), the *Arceus-blessing component* persisted but the *Keerin-blessing component* became progressively weaker. **By the time the Cormorian noble system was fully established, surname-blessing granted strong vitality and benefits but *not* extreme longevity.** Roma uniquely retains the original double-blessing's full effect because she received it first and from Cormor's earliest empire-building act.
+**The blessing's potency diminished across later surname-grantings.** As Cormor went on to bless other Cormorian noble surnames (founding House Moray, House Ashland, etc., over the centuries), the *Arceus-blessing component* persisted but the *Valkeerin-blessing component* became progressively weaker. **By the time the Cormorian noble system was fully established, surname-blessing granted strong vitality and benefits but *not* extreme longevity.** Roma uniquely retains the original double-blessing's full effect because she received it first and from Cormor's earliest empire-building act.
 
 **This makes Roma's status structurally unique among Cormorian noble-house progenitors.** Every other noble house received an Arceus-blessed surname; only Roma received the doubly-blessed original. *She is the founding example, with corresponding extreme privileges (her longevity) that no other house inherits.*
 
@@ -4776,7 +4783,7 @@ This subsection consolidates the cosmological constraints that dictate cult stra
 The four objects (wooden tablets, sword, vessel, beads) were originally:
 1. **Tribal artifacts** of the pre-Cormorian nomadic peoples — utilitarian items made of a unique stone material that could store memories and emotional energy (i.e., natural dreamstones in object form)
 2. **Forged by Cormor (the original blacksmith) with Roma's miko-consecration help** for the channeling ritual that would erase Phancero
-3. **Charged with Cormor + Keerin's combined cosmic-tier resonance** during the erasing ritual
+3. **Charged with Cormor + Valkeerin's combined cosmic-tier resonance** during the erasing ritual
 4. **Inverted over centuries** by their long exposure to Phancero's residual contamination — where natural dreamstones accumulate *positive* emotional/memory energy, the four objects began absorbing *negative* energy as their power source
 5. **Eventually manifested** as Dark-typed Pokemon (Wo-Chien, Chien-Pao, Ting-Lu, Chi-Yu) — *inverted dreamstones in Pokemon form*
 
@@ -4800,7 +4807,7 @@ The cults don't know this history. They believe they are pursuing naturally-aris
 
 **This is the crucial cosmological fact:** incarnating a Treasure *outside* its proper Leyline point, or *without* Dreamstone catalysis, would cause universe-shattering side effects that would inevitably draw **Arceus's direct intervention.**
 
-**Per v0.9.4 cosmology, Arceus's non-intervention is *active mercy*** — not absence, not indifference, but a *principled choice* (Section 9 — Arceus and Keerin):
+**Per v0.9.4 cosmology, Arceus's non-intervention is *active mercy*** — not absence, not indifference, but a *principled choice* (Section 9 — Arceus and Valkeerin):
 - Arceus believes in **free will** — the choices of created beings matter
 - Arceus *will not intervene* in matters that fall within free-will scope, even when those choices produce harm
 - Arceus *would intervene* in matters that exceed free-will scope — specifically, threats that pre-date or violate the foundational order of creation itself
@@ -5259,7 +5266,7 @@ A source of resonance power — but per v0.9.4 cosmology, dreamstone is now prec
 **Terminology `[LOCKED user 2026-11-18 — supersedes "Mega Dreamstone"]`:**
 
 - **dreamstone** (lowercase) — the *material*: stone that stores memories and emotional energy. The Treasures of Ruin are *inverted* dreamstone.
-- **the Dreamstones** (capitalized) — **exactly three**: the **Silversun Dreamstone** (palace), the **Mt. Mirroh Dreamstone** (shattered) and the **Necropolis Dreamstone** — the stones Cormor and Keerin used to seal Phancero; the old tales call them **the Legacy of Cormor**. Formerly "Mega Dreamstones": the "Mega" prefix is retired everywhere.
+- **the Dreamstones** (capitalized) — **exactly three**: the **Silversun Dreamstone** (palace), the **Mt. Mirroh Dreamstone** (shattered) and the **Necropolis Dreamstone** — the stones Cormor and Valkeerin used to seal Phancero; the old tales call them **the Legacy of Cormor**. Formerly "Mega Dreamstones": the "Mega" prefix is retired everywhere.
 - **Dreamstone Shards** — **only** the nine pieces of the shattered Mt. Mirroh Dreamstone (the parallel main quest). Never "fragments".
 - **lesser dreamstones** (lowercase) — every other natural stone, from small fossils to mid-sized formations: diluted, and of no story weight except as fuel (the Tablets Cult's brute-force ritual) and as doorways in time. **The dreamstone of *Dreamstone Mysteries* is a mid-sized lesser dreamstone**, not one of the three. Never called "shards" or "fragments".
 - **Mega Stones are not dreamstone.** They are separate catalysts for specific Pokémon: rare and very valuable in Cormoria, excavated over the centuries, often by people looking for something else (Section 2 — House Jalviss). They have no connection to the Dreamstones or the Shard hunt.
@@ -5274,7 +5281,7 @@ A source of resonance power — but per v0.9.4 cosmology, dreamstone is now prec
 
 | Polarity | Form | Energy Source | Examples |
 |---|---|---|---|
-| **Positive** | Natural dreamstone | Accumulated positive memories/emotions across millennia | The three Dreamstones (incl. the reassembled Mt. Mirroh Dreamstone and the Silversun palace stone); the Dreamstone Shards; lesser dreamstones; Slither Wing encounter site; Mt. Silver encounter (with Keerin) |
+| **Positive** | Natural dreamstone | Accumulated positive memories/emotions across millennia | The three Dreamstones (incl. the reassembled Mt. Mirroh Dreamstone and the Silversun palace stone); the Dreamstone Shards; lesser dreamstones; Slither Wing encounter site; Mt. Silver encounter (with Valkeerin) |
 | **Negative** | Inverted dreamstone | Accumulated negative memories/emotions / Phancero's residual contamination | The four Treasures of Ruin (Wo-Chien, Chien-Pao, Ting-Lu, Chi-Yu) — *same material*, *flipped polarity* |
 
 **This explains why dreamstone resonates with the Treasures and serves as an incarnation catalyst** — they are the same material at different polarities. The cults use positive dreamstone to *re-align* the negative-polarity Treasures' resonance frequency, enabling material incarnation without drawing Arceus's intervention (Section 8 — Cult Cosmological Framework).
@@ -5284,8 +5291,8 @@ A source of resonance power — but per v0.9.4 cosmology, dreamstone is now prec
 - **Resonance catalysis** — can resonate with the four inverted Treasures, enabling their material incarnation
 - **Time-displacement** — dreamstone can open paths through time; **a Dreamstone Shard or even a lesser dreamstone is enough** `[user 2026-11-18]` (the *Dreamstone Mysteries* time-travel runs on a mid-sized lesser dreamstone). **Confirmed in-project examples:**
   - The Slither Wing / Ancient Cormoria encounter (Section 9 — Ancient Cormoria flashback) — Reid + Sable + player are pulled into Ancient Cormoria via dreamstone resonance
-  - **Cormor's Avalon-rest** (Section 9 — Cormor's True Status) — Cormor and Keerin used **a particularly pure lesser dreamstone** `[user 2026-11-18]` to open a path to the distant past where Cormor sleeps in dreamless rest
-  - **The Mt. Silver / Future-Red encounter** (Section 7 — Future-Red; Section 9 — Keerin) — Keerin's pact-power transports the player across temporal-cosmological space to face Future-Red
+  - **Cormor's Avalon-rest** (Section 9 — Cormor's True Status) — Cormor and Valkeerin used **a particularly pure lesser dreamstone** `[user 2026-11-18]` to open a path to the distant past where Cormor sleeps in dreamless rest
+  - **The Mt. Silver / Future-Red encounter** (Section 7 — Future-Red; Section 9 — Valkeerin) — Valkeerin's pact-power transports the player across temporal-cosmological space to face Future-Red
 - **Bloodmoon Ursaluna side quest** — used as a catalyst in the Teddiursa-pick post-Champion content
 - **The protagonist's sealing ritual** — Osrid (with Ting-Lu) eventually uses the reassembled Mt. Mirroh Dreamstone's power to seal the Treasures back; the backlash costs him his memory (restored later in Paldea — Section 5 — Protagonist)
 
@@ -5309,7 +5316,7 @@ resonance with the Dreamstones**, the player needs **Dreamweaver**, Cormor's swo
 below (the seal holds only "to a degree" and costs Osrid his memory): whether Dreamweaver is in hand at the Necropolis,
 missing, or found only in part.
 
-**Roma's reconstruction `[LOCKED v0.9.14]`:** the 9 scattered shards are inert as a catalyst until reassembled. **Madame Roma** (Section 7 — Madame Roma) can **reconstruct the shattered Mt. Mirroh Dreamstone from its nine Shards**, drawing on a **blessing given to her by Keerin** (Keerin, below). This is the in-fiction mechanism behind the reassembled-Dreamstone catalyst — Osrid recovers the shards; Roma makes them whole.
+**Roma's reconstruction `[LOCKED v0.9.14]`:** the 9 scattered shards are inert as a catalyst until reassembled. **Madame Roma** (Section 7 — Madame Roma) can **reconstruct the shattered Mt. Mirroh Dreamstone from its nine Shards**, drawing on a **blessing given to her by Valkeerin** (Valkeerin, below). This is the in-fiction mechanism behind the reassembled-Dreamstone catalyst — Osrid recovers the shards; Roma makes them whole.
 
 **How the climax actually goes `[LOCKED v0.9.14]`:** despite Osrid and the empire's best efforts, the macroresonance seal at the Necropolis does **not** cleanly solve the problem. It seals the Treasures *to a degree*, but **releases far too much energy** — triggering a massive cascade of **earthquakes that permanently reshape the terrain of Cormoria** (the aged, altered land seen ~2,000 years later in *Dreamstone Mysteries*) — and the backlash **shocks Osrid**, wiping nearly all of his memory. His memory is restored only much later, in Paldea, when he reunites with Eden in a Pokémon battle (Section 5 — Protagonist).
 
@@ -5319,7 +5326,7 @@ missing, or found only in part.
 
 **The three Dreamstones `[LOCKED v0.9.14 — expanded from the v0.9.7 "two Dreamstones" framing; "Mega" dropped 2026-11-18]`:**
 
-Lesser dreamstones are common across the wider world — most are *small fossils* that have absorbed hundreds of thousands of years of Pokémon and human memory since prehistory (the same material as above, at natural/positive polarity). But Cormoria's official history and mythology speak of **three Dreamstones** — the three stones **Cormor Dream-Weaver, Keerin, and their companions used to seal away the calamity (Phancero)** before the empire was founded (Section 2 — Founding Myth). Only these three hold enough resonance to fully align with a Treasure of Ruin, which is exactly why the four Ruin Cults hunt them.
+Lesser dreamstones are common across the wider world — most are *small fossils* that have absorbed hundreds of thousands of years of Pokémon and human memory since prehistory (the same material as above, at natural/positive polarity). But Cormoria's official history and mythology speak of **three Dreamstones** — the three stones **Cormor Dream-Weaver, Valkeerin, and their companions used to seal away the calamity (Phancero)** before the empire was founded (Section 2 — Founding Myth). Only these three hold enough resonance to fully align with a Treasure of Ruin, which is exactly why the four Ruin Cults hunt them.
 
 **None of the three locations were publicly known.** It took the Widening Eye — and then the successor cults after it split — **years** of effort to even narrow down where the stones might be. The three:
 
@@ -5944,7 +5951,7 @@ This means:
 - Slipped a fragment of itself into the material world off the coast of Cinnabar Island — what modern Pokemon canon calls **Missingno** (the canonical glitch is Phancero's first material incursion)
 - Grew through worship into a glitchy ghostly fourth legendary bird alongside Articuno/Zapdos/Moltres in early Kanto
 - Fed on memories and emotional energy worldwide; eventually decimated the Celestica nomadic tribes that Cormor came from
-- **Erased from the material world** by Cormor + Keerin's pact through the four-objects channeling ritual
+- **Erased from the material world** by Cormor + Valkeerin's pact through the four-objects channeling ritual
 - **Persists in the void outside space and time** in true form
 
 **Current status (present-day story):**
@@ -5959,7 +5966,7 @@ This means:
 
 `[OPEN]` Whether Phancero exists in the game's Pokemon data tables as a placeholder. The simplest design is **yes** — Phancero should have a data entry (typing, BST, abilities, possibly Dark/Ghost or Normal/??? to reflect its cosmic-shadow nature) so that any future Phancero references in scripts/dialogue can fire correctly, even though the player never encounters or captures Phancero in the playable game.
 
-`[OPEN]` Phancero's specific typing if/when designed (most thematically resonant: **Dark/Ghost** — the shadow of the creator-god + the void-dweller; OR **Normal/Ghost-flipped** to mirror Keerin's Normal/Ghost as a cosmic-shadow inversion)
+`[OPEN]` Phancero's specific typing if/when designed (most thematically resonant: **Dark/Ghost** — the shadow of the creator-god + the void-dweller; OR **Normal/Ghost-flipped** to mirror Valkeerin's Normal/Ghost as a cosmic-shadow inversion)
 
 **The player's relationship to Phancero in-story:**
 
@@ -5970,29 +5977,29 @@ The player learns about Phancero only through:
 
 **Phancero does NOT appear as a battle opponent in Ruination.** The entity is too cosmic-scale to encounter as a single Pokemon battle. **The story's cosmological success means Phancero remains in the void; the player's victory is *preventing* Phancero's re-emergence, not defeating it directly.**
 
-### Keerin — The First Pokemon, Cosmic-Tier Companion `[LOCKED v0.9.4]`
+### Valkeerin — The First Pokemon, Cosmic-Tier Companion `[LOCKED v0.9.4]`
 
-**Cosmological scope:** Keerin is **the first Pokemon ever created by Arceus** — originally as Arceus's companion to alleviate the creator-god's loneliness, later reassigned as observer-and-extension of Arceus's will across creation.
+**Cosmological scope:** Valkeerin is **the first Pokemon ever created by Arceus** — originally as Arceus's companion to alleviate the creator-god's loneliness, later reassigned as observer-and-extension of Arceus's will across creation.
 
-**Per Section 2 — Cormorian founding myth and the new Keerin lore lock:**
+**Per Section 2 — Cormorian founding myth and the new Valkeerin lore lock:**
 
 - **Created by Arceus as her first creation** — predates Mew, predates the creation trio (Dialga/Palkia/Giratina), predates all other Pokemon
-- **Original purpose:** Arceus's companion. **Even the supreme creator-god experienced loneliness; Keerin was the answer.**
+- **Original purpose:** Arceus's companion. **Even the supreme creator-god experienced loneliness; Valkeerin was the answer.**
 - **Reassigned by Arceus** after humanity and Pokemon were created — Arceus wanted *the being he trusted most* to observe the world and serve as his extension when intervention was truly necessary
-- **Intervention authority constraint:** Keerin acts only when crises *exceed the scope of free will of created beings* (the free-will principle is Arceus's foundational ethical framework). Phancero qualified; ordinary mortal conflicts do not.
+- **Intervention authority constraint:** Valkeerin acts only when crises *exceed the scope of free will of created beings* (the free-will principle is Arceus's foundational ethical framework). Phancero qualified; ordinary mortal conflicts do not.
 - **Pact with Cormor** is the first authorized intervention. **Cosmologically extraordinary** — the firstborn of creation extending herself across the divine-mortal gap to a single chosen mortal.
 
-**Full name: Valkeerin**, called **Keerin** for short `[LOCKED user 2026-11-16]`.
+**Name: Valkeerin** `[LOCKED user 2026-11-16]`. **Always "Valkeerin", never shortened** (user 2026-12-05: the full legendary name in every reference, in the bible and in the game, and its name when the player fights and catches it; it was formerly called "Keerin" for short).
 
-**Keerin is female** (she/her).
+**Valkeerin is female** (she/her).
 
-**Keerin's relational hierarchy:**
+**Valkeerin's relational hierarchy:**
 
-Keerin only truly loves two beings in existence: **Arceus** (her creator, the being she was created for) and **Cormor** (the human she chose to make a pact with). **That is the entirety of her direct love across cosmic history.**
+Valkeerin only truly loves two beings in existence: **Arceus** (her creator, the being she was created for) and **Cormor** (the human she chose to make a pact with). **That is the entirety of her direct love across cosmic history.**
 
-**`[user 2026-11-16]` Keerin blessed Osrid at birth** (publicly; not his twin Rhydia), the first royal she has blessed in several generations. Her favour is therefore a personal choice, not bloodline alone; consistent with her intervention rule, her return after generations is itself an omen of a crisis beyond mortal scope. See Section 6, Keerin's blessing.
+**`[user 2026-11-16]` Valkeerin blessed Osrid at birth** (publicly; not his twin Rhydia), the first royal she has blessed in several generations. Her favour is therefore a personal choice, not bloodline alone; consistent with her intervention rule, her return after generations is itself an omen of a crisis beyond mortal scope. See Section 6, Valkeerin's blessing.
 
-She loves **Osrid to a lesser extent because of his heritage** — Osrid is Cormor's direct male-line descendant, the closest thing to Cormor still walking in the world. **Keerin's love for Cormor extends through bloodline as a distant echo** that reaches Osrid as a recognized-favor.
+She loves **Osrid to a lesser extent because of his heritage** — Osrid is Cormor's direct male-line descendant, the closest thing to Cormor still walking in the world. **Valkeerin's love for Cormor extends through bloodline as a distant echo** that reaches Osrid as a recognized-favor.
 
 **Pokemon data — full specification `[LOCKED v0.9.4]`:**
 
@@ -6005,7 +6012,7 @@ She loves **Osrid to a lesser extent because of his heritage** — Osrid is Corm
 | **Ability (Elite mode)** | **Opportunist** | Copies any stat boost the opponent gains. Strong competitive ability; not near-invincibility. |
 | **Type matchups** | Only weakness: Dark (×2 from Ghost). Immune to: Fighting, Ghost, Normal. | The single Dark vulnerability is *cosmologically calibrated* — Dark is precisely the typing of the four corrupted Treasures of Ruin |
 
-**The Wonder Guard mechanic is the project's mechanical apex.** Combined with Normal/Ghost typing, Keerin in Paragon mode is **immune to all attacks except Dark-type** — including Mega Rayquaza's Dragon Ascent, Mewtwo's most powerful psychic moves, Eternatus's signature attacks. The ONLY thing that can hurt her is Dark. This is *cosmologically resonant* — her vulnerability is precisely targeted to the cosmic threat she was reawakened to fight.
+**The Wonder Guard mechanic is the project's mechanical apex.** Combined with Normal/Ghost typing, Valkeerin in Paragon mode is **immune to all attacks except Dark-type** — including Mega Rayquaza's Dragon Ascent, Mewtwo's most powerful psychic moves, Eternatus's signature attacks. The ONLY thing that can hurt her is Dark. This is *cosmologically resonant* — her vulnerability is precisely targeted to the cosmic threat she was reawakened to fight.
 
 **Moveset `[OPEN]`** — likely includes:
 - A signature cosmic-tier Normal STAB (possibly Hyper Voice, Boomburst, or a custom move)
@@ -6014,42 +6021,42 @@ She loves **Osrid to a lesser extent because of his heritage** — Osrid is Corm
 - Coverage for Dark threats (possibly Foul Play or a custom Light-themed move)
 
 `[OPEN]` Full learnset, move pool, signature moves
-`[OPEN]` Whether Keerin has a special visual cue or sprite-variant when first encountered vs. after capture
+`[OPEN]` Whether Valkeerin has a special visual cue or sprite-variant when first encountered vs. after capture
 
 **Availability `[LOCKED v0.9.4]`:**
 
-- **Classic mode:** Keerin is NOT obtainable. The sidequest does not unlock.
-- **Elite mode:** Keerin obtainable through the Mt. Silver Future-Red sidequest with **Opportunist** ability
-- **Paragon mode:** Keerin obtainable through the Mt. Silver Future-Red sidequest with **Wonder Guard** ability + perfect IVs + perfect EV spread
+- **Classic mode:** Valkeerin is NOT obtainable. The sidequest does not unlock.
+- **Elite mode:** Valkeerin obtainable through the Mt. Silver Future-Red sidequest with **Opportunist** ability
+- **Paragon mode:** Valkeerin obtainable through the Mt. Silver Future-Red sidequest with **Wonder Guard** ability + perfect IVs + perfect EV spread
 
 **Usage restriction `[LOCKED v0.9.4]`:**
 
-**Once Keerin is captured, she can only be used during the post-Champion final act content** — the Necropolis Assault and the 7v9 final battle against Baradus. **Keerin cannot be used during pre-Champion content, nor during the post-Champion Ancient Cormoria starter-bonus quests.** This is enforced by quest-gate logic. Lore-wise: Keerin's mandate is *cosmic-tier crisis intervention only*; she does not battle for the player in ordinary contexts.
+**Once Valkeerin is captured, she can only be used during the post-Champion final act content** — the Necropolis Assault and the 7v9 final battle against Baradus. **Valkeerin cannot be used during pre-Champion content, nor during the post-Champion Ancient Cormoria starter-bonus quests.** This is enforced by quest-gate logic. Lore-wise: Valkeerin's mandate is *cosmic-tier crisis intervention only*; she does not battle for the player in ordinary contexts.
 
 **Capture mechanism — the Mt. Silver / Future-Red sidequest:**
 
 See Section 7 — Future-Red entry for the full sidequest specification. Summary:
-- Player reaches Keerin in a chamber `[OPEN]` (specific location)
-- Keerin tells the player they must prove worthy *as Cormor was* by defeating the strongest trainer of the future
+- Player reaches Valkeerin in a chamber `[OPEN]` (specific location)
+- Valkeerin tells the player they must prove worthy *as Cormor was* by defeating the strongest trainer of the future
 - Player is transported to Mt. Silver summit; faces Future-Red with six broken legendaries
-- Player allowed Keerin + 2 reserve Pokemon (3v6 disadvantage)
+- Player allowed Valkeerin + 2 reserve Pokemon (3v6 disadvantage)
 - Win condition: defeat all six legendaries
-- Post-victory: Future-Red speaks ("...so this is the power of the past. Interesting."); player blacks out; returns to original chamber; **Keerin joins the player's party**
+- Post-victory: Future-Red speaks ("...so this is the power of the past. Interesting."); player blacks out; returns to original chamber; **Valkeerin joins the player's party**
 
 **Sprite assets:**
 
-Keerin has been provided as user-generated sprite content in the asset library:
-- `KEERIN - Front.png` / `KEERIN - Back.png` / `KEERIN - Icon.png` (normal palette: moonlit blue + white)
-- `KEERIN - Shiny Front.png` / `KEERIN - Shiny Back.png` / `KEERIN - Shiny Icon.png` (shiny palette: pale pink + white)
+Valkeerin has been provided as user-generated sprite content in the asset library:
+- `VALKEERIN - Front.png` / `VALKEERIN - Back.png` / `VALKEERIN - Icon.png` (normal palette: moonlit blue + white)
+- `VALKEERIN - Shiny Front.png` / `VALKEERIN - Shiny Back.png` / `VALKEERIN - Shiny Icon.png` (shiny palette: pale pink + white)
 - See `/home/claude/assets/ASSET_LIBRARY_INVENTORY.md` for full sprite specifications
 
 **Missing sprite work:**
-- **Overworld following sprites** — not yet provided; will need to be developed for Keerin to walk behind the player in the late-game post-capture sequence
+- **Overworld following sprites** — not yet provided; will need to be developed for Valkeerin to walk behind the player in the late-game post-capture sequence
 - All sprites are RPG Maker XP / Pokemon Essentials format (96×96); will need GBA-format remastering to 64×64 with palette quantization for pokeemerald-expansion compatibility
 
 ### The Joustroll/Jousteel Line — Cormorian-Exclusive Custom Species `[LOCKED v0.9.8]`
 
-A two-stage Pokemon line cultivated *exclusively* by House Umbra — the **only known Pokemon species that exists *only* in Cormoria** (besides Keerin in legends). Implemented as new custom species in the codebase (SPECIES_JOUSTROLL = 1524, SPECIES_JOUSTEEL = 1525), with new National Dex slots (NATIONAL_DEX_JOUSTROLL, NATIONAL_DEX_JOUSTEEL).
+A two-stage Pokemon line cultivated *exclusively* by House Umbra — the **only known Pokemon species that exists *only* in Cormoria** (besides Valkeerin in legends). Implemented as new custom species in the codebase (SPECIES_JOUSTROLL = 1524, SPECIES_JOUSTEEL = 1525), with new National Dex slots (NATIONAL_DEX_JOUSTROLL, NATIONAL_DEX_JOUSTEEL).
 
 **Lore — the long-lived self-propagating bloodline `[LOCKED v0.9.8]`:**
 
@@ -6192,19 +6199,19 @@ A 10-11 chapter readable book that constitutes the project's deepest cosmologica
 
 **Origin and content:**
 
-The Book of the Moon is the Blue Moon Hermit's (Sage Lethys of the Celestica's) lifework — his centuries-long act of grief-preservation, recording the lost histories of the pre-Cormorian nomadic tribes (including Cormor + Keerin's pact, Phancero's nature, the four objects' inversion into the Treasures of Ruin, and the cosmological framework of the project's deepest layer).
+The Book of the Moon is the Blue Moon Hermit's (Sage Lethys of the Celestica's) lifework — his centuries-long act of grief-preservation, recording the lost histories of the pre-Cormorian nomadic tribes (including Cormor + Valkeerin's pact, Phancero's nature, the four objects' inversion into the Treasures of Ruin, and the cosmological framework of the project's deepest layer).
 
 **Per Section 7 — Blue Moon Hermit entry:** The Hermit *is* essentially the last carrier of the pre-Cormorian nomadic tradition. The Book is the *single most comprehensive lore-document* in the project's worldbuilding.
 
 **Chapter content distribution `[OPEN]`** — proposed 10-11 chapter structure:
 
-1. **Chapter 1:** Pre-Pokemon universe / Arceus and Keerin's creation
+1. **Chapter 1:** Pre-Pokemon universe / Arceus and Valkeerin's creation
 2. **Chapter 2:** Arceus's negative-emotion accumulation / Phancero's emergence in the void
 3. **Chapter 3:** Phancero's Missingno-incursion off Cinnabar Island; early Kanto worship; the Four-Birds-pantheon
 4. **Chapter 4:** Phancero's bird-form era; devouring memories worldwide; growing power
 5. **Chapter 5:** Phancero's arrival in the unnamed nomadic region (proto-Cormoria); the decimation of nomadic tribes
 6. **Chapter 6:** Cormor's tribe's destruction; Cormor's grief and quest for vengeance; Lethys's role as Sage and brother
-7. **Chapter 7:** Cormor meets Keerin; the formation of the pact; the nature of the partnership
+7. **Chapter 7:** Cormor meets Valkeerin; the formation of the pact; the nature of the partnership
 8. **Chapter 8:** The four objects (tablets, sword, vessel, beads) and the channeling ritual; Roma's miko-consecration role; Cormor's blacksmithing role
 9. **Chapter 9:** Phancero's erasing; the residual contamination; the four objects' inversion
 10. **Chapter 10:** Cormor's post-erasing exploration; the uncovering of Justice / Iron Valiant; the founding of Cormoria
@@ -6266,26 +6273,26 @@ The mechanical/cosmological framework that explains the multiple long-lived char
 
 **Tier 2 — Cormor's inner circle (cosmic-tier longevity):**
 
-- **Lethys / Blue Moon Hermit** — Celestica baseline (already long-lived as tribal heritage) + Keerin pact-blessing through blood-relation and proximity to Cormor. **Easily thousands of years.** Still alive in present-day game (~2000 years post-founding).
-- **Madame Roma / Roma Langerin** — Not Celestica by birth, but pact-blessed via *instrumental role in the erasing ritual* (miko consecration of the four objects) AND received the *original doubly-blessed Langerin name* (Arceus + Keerin double-blessing). **Centuries to potentially thousands of years.** Still alive in present-day game.
+- **Lethys / Blue Moon Hermit** — Celestica baseline (already long-lived as tribal heritage) + Valkeerin pact-blessing through blood-relation and proximity to Cormor. **Easily thousands of years.** Still alive in present-day game (~2000 years post-founding).
+- **Madame Roma / Roma Langerin** — Not Celestica by birth, but pact-blessed via *instrumental role in the erasing ritual* (miko consecration of the four objects) AND received the *original doubly-blessed Langerin name* (Arceus + Valkeerin double-blessing). **Centuries to potentially thousands of years.** Still alive in present-day game.
 - **Cogita** (canonical PLA character; Lethys's niece) — Celestica baseline + pact-blessing-by-blood-relation-to-Lethys (one degree removed from Cormor). Long-lived; still alive in canonical PLA era (~2500 years post-founding). See Section 12 — Cogita cross-canon connection.
 
 **Tier 3 — Later Cormorian noble houses (standard longevity):**
 
-- Founders of later noble houses (House Moray, House Ashland, House Surge, House Raptora, House Alban, House Jalviss): received *Arceus-blessing only* (the Keerin-component had diminished across centuries of surname-grantings)
+- Founders of later noble houses (House Moray, House Ashland, House Surge, House Raptora, House Alban, House Jalviss): received *Arceus-blessing only* (the Valkeerin-component had diminished across centuries of surname-grantings)
 - **Standard human lifespan with vitality blessings**
 - None of them are alive in present-day Cormoria
 - Their bloodlines continue but no longer carry pact-blessed longevity
 
 **The mechanism:**
 
-Cormor's pact with Keerin extended his lifespan substantially — but Keerin's blessing also *cascaded* outward to those who shared a deep bond with Cormor by proximity or blood:
+Cormor's pact with Valkeerin extended his lifespan substantially — but Valkeerin's blessing also *cascaded* outward to those who shared a deep bond with Cormor by proximity or blood:
 - Direct partnership-in-pact-mission proximity (Lethys, Roma) → cosmic-tier extension
 - Blood relation to Cormor through Lethys (Cogita) → cosmic-tier extension
 - First Arceus-blessed surname recipient (Roma) → additional doubly-blessed extension
-- Later surname recipients → progressively diminished extension (Keerin component fades over time)
+- Later surname recipients → progressively diminished extension (Valkeerin component fades over time)
 
-**This is internally consistent mechanism design.** One foundational mechanism (the Keerin pact's cascading blessing) with *layered amplifications* (Celestica heritage, blood-relation degree, first-recipient doubled-blessing) explains the precise distribution of long-lived characters across canonical Pokemon canon.
+**This is internally consistent mechanism design.** One foundational mechanism (the Valkeerin pact's cascading blessing) with *layered amplifications* (Celestica heritage, blood-relation degree, first-recipient doubled-blessing) explains the precise distribution of long-lived characters across canonical Pokemon canon.
 
 **Implications for Kimaris and modern House Langerin:**
 
@@ -6296,13 +6303,13 @@ Kimaris Langerin (Section 7 — Kimaris) has **standard mortal lifespan** despit
 
 ### Cormor's True Status — Immortality and the Avalon Sleep `[LOCKED v0.9.4]`
 
-The deepest character secret in Cormoria's cosmological history — known with certainty only to Keerin, suspected by Lethys and Roma, unknown to everyone else.
+The deepest character secret in Cormoria's cosmological history — known with certainty only to Valkeerin, suspected by Lethys and Roma, unknown to everyone else.
 
 #### Cormor's actual nature `[LOCKED v0.9.4]`
 
-**Cormor is *immortal*** — true, unbridled immortality with no drawbacks. Keerin granted this to Cormor as the pact's primary effect.
+**Cormor is *immortal*** — true, unbridled immortality with no drawbacks. Valkeerin granted this to Cormor as the pact's primary effect.
 
-**Critical detail: Cormor did NOT tell Lethys or Roma about his immortality.** Keerin told *Cormor* the full extent of the pact's effects; Cormor chose to keep this from his closest companions across the entire pact-era and the empire's two centuries of building.
+**Critical detail: Cormor did NOT tell Lethys or Roma about his immortality.** Valkeerin told *Cormor* the full extent of the pact's effects; Cormor chose to keep this from his closest companions across the entire pact-era and the empire's two centuries of building.
 
 **Why hide it?**
 - Possibly because Cormor knew Lethys and Roma would worry about him being condemned to outlive everyone he loved
@@ -6320,11 +6327,11 @@ The deepest character secret in Cormoria's cosmological history — known with c
 
 **The Dreamstone time-path resolution:**
 
-Cormor and Keerin found a particularly pure lesser dreamstone and used it to **open a path to the distant past.** This establishes dreamstone as a time-displacement tool (Section 9 — Dreamstone, updated above). Cormor found himself a place where he could **fall into a dreamless sleep** and rest his weary soul **until Keerin believes the time is ready to awaken him.**
+Cormor and Valkeerin found a particularly pure lesser dreamstone and used it to **open a path to the distant past.** This establishes dreamstone as a time-displacement tool (Section 9 — Dreamstone, updated above). Cormor found himself a place where he could **fall into a dreamless sleep** and rest his weary soul **until Valkeerin believes the time is ready to awaken him.**
 
 **Design elements:**
 - **Dreamless sleep** — not unconscious, not deathlike, but *true rest*. Cormor's consciousness is quieted entirely; he does not dream.
-- **Keerin is the awakener** — *not* a hero, *not* a crisis-detection mechanism, *not* Arceus's intervention. **Keerin alone decides when Cormor wakes.** This is the partnership-thesis at its most cosmologically pure — *the partner-Pokemon judges the trainer's readiness to act.*
+- **Valkeerin is the awakener** — *not* a hero, *not* a crisis-detection mechanism, *not* Arceus's intervention. **Valkeerin alone decides when Cormor wakes.** This is the partnership-thesis at its most cosmologically pure — *the partner-Pokemon judges the trainer's readiness to act.*
 - **Whether the time ever comes is *never known* by design** — the question is permanently open
 
 #### The Avalon / Schrödinger framing `[LOCKED v0.9.4]`
@@ -6345,7 +6352,7 @@ The cult crisis (the Treasures of Ruin / Sword Cult Necropolis Assault / 7v9 fin
 
 > "Since Osrid manages to resolve the catastrophe with the Treasures Of Ruin, a crisis that would require the greatest hero of all time to re-awaken has not materialized yet. It would have to be a crisis beyond all other crises to justify his awakening."
 
-This is the *gorgeous* generational-narrative completion: **Cormor doesn't need to wake because his descendant has proven worthy of his legacy.** The partnership-thesis re-enacts itself across generations — Cormor + Keerin saved the world from Phancero through partnership; Osrid + his starter + Ting-Lu save Cormoria from the Treasures of Ruin through partnership. **The grandson does not need the grandfather to wake because the grandson has inherited the grandfather's capacity for partnership-tier accomplishment.**
+This is the *gorgeous* generational-narrative completion: **Cormor doesn't need to wake because his descendant has proven worthy of his legacy.** The partnership-thesis re-enacts itself across generations — Cormor + Valkeerin saved the world from Phancero through partnership; Osrid + his starter + Ting-Lu save Cormoria from the Treasures of Ruin through partnership. **The grandson does not need the grandfather to wake because the grandson has inherited the grandfather's capacity for partnership-tier accomplishment.**
 
 #### Lethys's and Roma's late-game hints `[LOCKED v0.9.4]`
 
@@ -6431,12 +6438,12 @@ Three player-chosen difficulty modes plus toggleable Nuzlocke and Randomizer opt
 | **Battle items** | Full canonical Pokemon item economy; unlimited use during battle |
 | **Enemy difficulty** | Fixed difficulty curve — enemies do not scale with player |
 | **Enemy IV/EV spreads** | Competitive (trainers still tuned, but not max IVs) |
-| **Keerin sidequest** | **NOT available** — Classic players cannot do the Mt. Silver Future-Red quest |
+| **Valkeerin sidequest** | **NOT available** — Classic players cannot do the Mt. Silver Future-Red quest |
 | **Nuzlocke options** | NOT available |
 
 **Design intent:** Casual player. Wants to experience the story. Wants meaningful but not punishing combat. **The "experience the game" tier.**
 
-The exclusion of Keerin from Classic is intentional. Keerin is *not* a casual reward; she is the *cosmic-tier apex* and only players who choose meaningful difficulty earn the opportunity to face the Future-Red test.
+The exclusion of Valkeerin from Classic is intentional. Valkeerin is *not* a casual reward; she is the *cosmic-tier apex* and only players who choose meaningful difficulty earn the opportunity to face the Future-Red test.
 
 #### Elite Mode — The Standard Hardcore Tier
 
@@ -6447,13 +6454,13 @@ The exclusion of Keerin from Classic is intentional. Keerin is *not* a casual re
 | **Battle items** | **Only one item per battle** (or one item per round in multi-stage battles unless story specifies otherwise) |
 | **Enemy IV spreads** | **Maximum IVs (31 across all stats)** for every enemy trainer Pokemon |
 | **Enemy EV spreads** | **Scaling EVs** — gradually increasing as the player progresses; mid-game opponents have partial EVs, late-game opponents have full EVs |
-| **Keerin sidequest** | **Available** with **Opportunist** ability (not Wonder Guard) |
+| **Valkeerin sidequest** | **Available** with **Opportunist** ability (not Wonder Guard) |
 | **Nuzlocke options** | **Toggleable from in-game menu** |
 | **Starter Nuzlocke exemption** | **The starter cannot be permanently removed** even under Nuzlocke; KO'd starter does not "die" |
 
 **Design intent:** Players who want a meaningful challenge but don't need maximum-difficulty cosmic-tier ceiling. **The "play seriously" tier.** Most engaged players who want a real challenge will choose Elite.
 
-**The Keerin Opportunist mechanic:** Opportunist (canonical Pokemon ability from Scarlet/Violet) copies any stat boost the opponent gains. This is *thematically resonant* — Keerin observes and adapts. It's also *significantly less broken than Wonder Guard* — strong competitive ability but not near-invincibility.
+**The Valkeerin Opportunist mechanic:** Opportunist (canonical Pokemon ability from Scarlet/Violet) copies any stat boost the opponent gains. This is *thematically resonant* — Valkeerin observes and adapts. It's also *significantly less broken than Wonder Guard* — strong competitive ability but not near-invincibility.
 
 #### Paragon Mode — The Hardcore Competitive Tier
 
@@ -6467,12 +6474,12 @@ The exclusion of Keerin from Classic is intentional. Keerin is *not* a casual re
 | **Enemy movesets** | **Perfectly optimized** — no filler moves; every slot is competitive |
 | **Enemy AI** | **Especially ruthless** — possibly using maximum-difficulty AI patterns (predictive switching, optimal move selection, item-use timing) |
 | **Player starter IVs/EVs** | **Perfect IVs and EV spread from the very beginning** — no grinding required |
-| **Keerin sidequest** | **Available** with full **Wonder Guard** + perfect IVs + perfect EV spread |
+| **Valkeerin sidequest** | **Available** with full **Wonder Guard** + perfect IVs + perfect EV spread |
 | **Nuzlocke options** | Available (same toggleable system as Elite); starter exempt |
 
 **Design intent:** Hardcore competitive players. Extreme-difficulty enthusiasts. **The "test yourself against the project's maximum" tier.** Recommended only for players who specifically seek brutal challenge.
 
-**The Wonder Guard Keerin** is the *full* cosmic-tier reward — only obtainable through completing the Mt. Silver Future-Red test in Paragon mode. **Paragon players who beat Future-Red receive the most powerful Pokemon entity in any project.**
+**The Wonder Guard Valkeerin** is the *full* cosmic-tier reward — only obtainable through completing the Mt. Silver Future-Red test in Paragon mode. **Paragon players who beat Future-Red receive the most powerful Pokemon entity in any project.**
 
 #### The Nuzlocke Toggle System
 
@@ -6510,7 +6517,7 @@ This integrates with the unboxable-starter mechanic (Section 6) — the starter 
 | Post-Champion Ancient Cormoria starter-bonus quests | ✓ | ✓ | ✓ |
 | Book of the Moon chapter collection | ✓ | ✓ | ✓ |
 | Book of the Moon Hermit compilation | ✓ | ✓ | ✓ |
-| **Keerin sidequest (Mt. Silver Future-Red)** | ✗ | ✓ (Opportunist) | ✓ (Wonder Guard) |
+| **Valkeerin sidequest (Mt. Silver Future-Red)** | ✗ | ✓ (Opportunist) | ✓ (Wonder Guard) |
 | 7v9 final Necropolis battle | ✓ | ✓ | ✓ |
 
 #### Implementation
@@ -6519,10 +6526,10 @@ Substantial engineering work — see Section 14 for full task specifications. Ke
 - Mode selection UI at game start (before character creation)
 - Mode flag tracked in save data
 - Difficulty modifiers applied across the game based on mode flag (level cap enforcement, IV/EV settings, item-use restrictions, AI behavior)
-- Keerin Pokemon data variant — Wonder Guard version (Paragon) and Opportunist version (Elite)
+- Valkeerin Pokemon data variant — Wonder Guard version (Paragon) and Opportunist version (Elite)
 - Nuzlocke logic system — toggle menu, death-tracking, party-removal-on-faint, starter-exemption rule
 - Randomizer settings menu, randomization tables with starter-exclusion logic
-- Mode-locked content gates (Keerin sidequest gating based on mode flag)
+- Mode-locked content gates (Valkeerin sidequest gating based on mode flag)
 
 ---
 
@@ -6849,21 +6856,21 @@ Players can take *any combination* of three optional engagements before committi
   - **For Frigibax / Tinkatink-pickers:** requires a separate post-game visit to the Hermit's hermitage
   - Reward: the deepest cosmological lore in the project, with the Hermit's annotations contextualizing what the player is about to do at the Necropolis
 
-3. **The Mt. Silver / Future-Red Keerin Sidequest** `[LOCKED v0.9.4]` — **available only in Elite or Paragon difficulty modes** (Section 9 — Difficulty Modes; Section 7 — Future-Red entry; Section 9 — Keerin entry):
+3. **The Mt. Silver / Future-Red Valkeerin Sidequest** `[LOCKED v0.9.4]` — **available only in Elite or Paragon difficulty modes** (Section 9 — Difficulty Modes; Section 7 — Future-Red entry; Section 9 — Valkeerin entry):
   - **`[NEW canon — user 2026-12-05]` Valkeerin's test, "the past and the future", wins Dreamweaver.** Expanded below
     (*Valkeerin's Test — the Past and the Future*); the bullets that follow are the sidequest as locked in v0.9.4, and
     its Red fight is now the test's last battle.
-  - Player reaches Keerin in `[OPEN]` (specific chamber location)
-  - **`[user 2026-11-20]` Hollow Hill:** the trip to the distant future and the fight with Red happen **at Hollow Hill** (thinnest layer between dimensions, past and future), whose **summit unlocks only with Keerin in the party** (19_location_atlas.md). **`[OPEN]` reconcile:** with the Mt. Silver framing above (is Mt. Silver the future destination reached from Hollow Hill's summit, or replaced?) and with the order (Keerin joins *after* the fight here, but the summit needs Keerin in the party first).
-  - Keerin tests the player's worthiness by transporting them to the top of Mt. Silver from Kanto (via dreamstone temporal-cosmological displacement)
+  - Player reaches Valkeerin in `[OPEN]` (specific chamber location)
+  - **`[user 2026-11-20]` Hollow Hill:** the trip to the distant future and the fight with Red happen **at Hollow Hill** (thinnest layer between dimensions, past and future), whose **summit unlocks only with Valkeerin in the party** (19_location_atlas.md). **`[OPEN]` reconcile:** with the Mt. Silver framing above (is Mt. Silver the future destination reached from Hollow Hill's summit, or replaced?) and with the order (Valkeerin joins *after* the fight here, but the summit needs Valkeerin in the party first).
+  - Valkeerin tests the player's worthiness by transporting them to the top of Mt. Silver from Kanto (via dreamstone temporal-cosmological displacement)
   - Player faces **Future-Red** — multiverse-displaced older corrupted version of canonical Red — with **6 broken legendaries** (Mewtwo, Urshifu, Yveltal, Mega Rayquaza, Eternatus, Miraidon)
-  - Player allowed Keerin + 2 reserve Pokemon (3v6 disadvantage); fight is winnable through targeted Yveltal-counter strategy
-  - **Pre-battle dialogue from Keerin:** *"You must overcome the strongest Trainer of the future in order to have a future of your own. Let us see if you are as worthy as Cormor was."*
+  - Player allowed Valkeerin + 2 reserve Pokemon (3v6 disadvantage); fight is winnable through targeted Yveltal-counter strategy
+  - **Pre-battle dialogue from Valkeerin:** *"You must overcome the strongest Trainer of the future in order to have a future of your own. Let us see if you are as worthy as Cormor was."*
   - **Post-victory dialogue from Future-Red:** *"... so this is the power of the past. Interesting."*
-  - Player blacks out, returns to the original chamber, **Keerin joins the party**
-  - Keerin can ONLY be used during the post-Champion Necropolis operation — *not* during pre-Necropolis content
-  - **In Elite mode:** Keerin has Opportunist ability
-  - **In Paragon mode:** Keerin has Wonder Guard ability + perfect IVs + perfect EV spread
+  - Player blacks out, returns to the original chamber, **Valkeerin joins the party**
+  - Valkeerin can ONLY be used during the post-Champion Necropolis operation — *not* during pre-Necropolis content
+  - **In Elite mode:** Valkeerin has Opportunist ability
+  - **In Paragon mode:** Valkeerin has Wonder Guard ability + perfect IVs + perfect EV spread
 
   **Valkeerin's Test — the Past and the Future `[NEW canon — user 2026-12-05; fleshed out for later design]`**
 
@@ -6883,11 +6890,11 @@ Players can take *any combination* of three optional engagements before committi
   *What the bible already holds for each fight:*
   - **Red:** the Future-Red fight is designed (this sidequest's v0.9.4 bullets above; Section 16 — *Mt. Silver →
     Future-Red*): the shadowed older Red, silent until beaten, with Mewtwo, Urshifu (Rapid Strike), Yveltal, Mega
-    Rayquaza, Eternatus and Miraidon; Keerin plus two reserves (3v6); Keerin's line *"You must overcome the strongest
+    Rayquaza, Eternatus and Miraidon; Valkeerin plus two reserves (3v6); Valkeerin's line *"You must overcome the strongest
     Trainer of the future in order to have a future of your own. Let us see if you are as worthy as Cormor was."*; his
     line after defeat *"... so this is the power of the past. Interesting."*
   - **Cormor:** the man is fully written (Section 2 — founding myth and the pact; Section 9 — *Cormor's True Status*:
-    immortal, weary after three centuries, asleep in the distant past until Keerin wakes him). `[OPEN]` the battle
+    immortal, weary after three centuries, asleep in the distant past until Valkeerin wakes him). `[OPEN]` the battle
     itself (team, levels, setting, dialogue): no battle design for Cormor is in the bible as of 2026-12-05.
   - **Champion Mist (the Dreamstone Mysteries protagonist):** **his main team (user 2026-12-05)**, what the user takes
     to be his final canon team in Dreamstone Mysteries: **shiny ♂ Conkeldurr, Mega Aerodactyl, Hydrapple, Milotic,
@@ -6910,7 +6917,7 @@ Players can take *any combination* of three optional engagements before committi
 
   *Constraints any later design must keep:*
   - **Cormor's sleep stays an open question** (Section 9, Avalon / Schrödinger framing: "the story does NOT resolve
-    it", and only Keerin decides when he wakes). So the Cormor battle should not wake him in the present: e.g. Keerin
+    it", and only Valkeerin decides when he wakes). So the Cormor battle should not wake him in the present: e.g. Valkeerin
     takes the player down the same dreamstone path into the past, before the sleep, or Cormor is met as a memory held in
     a Dreamstone. `[OPEN]` which.
   - **The future must not be spoiled out of shape:** the DM protagonist is Professor Tenebris's old lab assistant, now
@@ -6933,15 +6940,15 @@ Players can take *any combination* of three optional engagements before committi
   - **His side of it:** he is the descendant-era Champion facing the Empire's Champion; Tenebris's letter is the thread
     (he is reading Cadmus's papers in his own time).
 
-  *Still open:* how the three battles run (healing between them, party rules beyond Red's 3v6, whether Keerin is in the
-  party for all three); whether Keerin joins *and* Dreamweaver is given, or one replaces the other; whether the test
+  *Still open:* how the three battles run (healing between them, party rules beyond Red's 3v6, whether Valkeerin is in the
+  party for all three); whether Valkeerin joins *and* Dreamweaver is given, or one replaces the other; whether the test
   stays Elite/Paragon-only now that the full seal needs the sword; and how Dreamweaver joins the Necropolis climax
   (Section 9, where the seal holds only "to a degree").
 
 **The maximal-engagement player path:** A player who completes all three optional engagements arrives at the Necropolis Assault with:
 - Their starter at coronation-tier bonus form (Mega Baxcalibur / Bloodmoon Ursaluna with Lunacy / Tinkaton with Divine Cuirass)
 - The full cosmological context from the Book of the Moon (knows what Phancero is, what the Treasures of Ruin actually are, what's truly at stake)
-- **Keerin in their party** (the cosmic-tier apex Pokemon — virtually invincible in Paragon mode)
+- **Valkeerin in their party** (the cosmic-tier apex Pokemon — virtually invincible in Paragon mode)
 
 **This is one of the most rewarding maximal-engagement player experiences in any Pokemon ROM hack.** Engaged players are *cosmologically equipped* for the climax.
 
@@ -6963,7 +6970,7 @@ Once the player commits to the Necropolis, the operation unfolds as a single con
 5. **The 7v9 final battle at the Distortion gate chamber** — **two consecutive double battles, no breaks, no healing between them:**
 
   **Battle 1: Player team + Ting-Lu vs Baradus's Stage 1 team (Section 8 — Baradus profile)**
-  - Player's main team (6 Pokemon, possibly including Keerin if the player completed her sidequest) + Ting-Lu (recently passed to Osrid) versus Baradus's 6: Shardik (shiny Beartic, Tough Claws), Abomasnow (Snow Warning), Aurorus (Refrigerate), Articuno (Snow Cloak), Froslass (Snow Cloak), Alolan Sandslash (Slush Rush)
+  - Player's main team (6 Pokemon, possibly including Valkeerin if the player completed her sidequest) + Ting-Lu (recently passed to Osrid) versus Baradus's 6: Shardik (shiny Beartic, Tough Claws), Abomasnow (Snow Warning), Aurorus (Refrigerate), Articuno (Snow Cloak), Froslass (Snow Cloak), Alolan Sandslash (Slush Rush)
   - Snow weather dominant. Whatever survives Battle 1 goes into Battle 2 with no recovery.
 
   **Battle 2 (immediately): Player team + Ting-Lu vs Baradus's Stage 2 team (Section 8 — Baradus profile)**
@@ -7033,7 +7040,7 @@ For implementation reference:
 - **~Act III:** 50-75% — Mt. Ceram beat (Sable's return, Koraidon destroys Chi-Yu's body), Reid's retirement, Beads Cult collapse
 - **~Act IV:** 75-85% — Trials 7-9, Nemo's reveal, Nemo's kidnapping, **Baradus's late-game discovery of the Necropolis Distortion gate** (`[OPEN]` exact mechanism)
 - **~Act V:** 85-95% — Paragon Gauntlet, 4 Viziers, Silas's identity-reveal moment, Rhydia Champion fight, **Hall of Fame unmasking sequence**, coronation as Regent-King + Champion, Baxcaliburite gift
-- **~Act VI:** 95-100% — **Three optional post-Champion engagements** (Ancient Cormoria starter bonus / Book of the Moon compilation / Mt. Silver Future-Red Keerin sidequest), then **the unified Necropolis Climactic Operation** (Necropolis Assault → Inner descent → Nemo's death → 7v9 final battle → Sealing ritual)
+- **~Act VI:** 95-100% — **Three optional post-Champion engagements** (Ancient Cormoria starter bonus / Book of the Moon compilation / Mt. Silver Future-Red Valkeerin sidequest), then **the unified Necropolis Climactic Operation** (Necropolis Assault → Inner descent → Nemo's death → 7v9 final battle → Sealing ritual)
 - **~Epilogue:** Variable — Veddev arc in Paldea, Eden recognition, marriage
 
 ---
@@ -7389,16 +7396,16 @@ If a feature fails any of these, we either revise it or consciously document the
 
 ### Principle: The partnership-thesis is baked into Cormoria's founding myth `[LOCKED v0.9.4]`
 
-**Cormoria's existence is downstream of the most amazing bond that ever happened in Pokemon history.** Per Section 2 — Cormorian founding myth and Section 9 — Keerin entry:
+**Cormoria's existence is downstream of the most amazing bond that ever happened in Pokemon history.** Per Section 2 — Cormorian founding myth and Section 9 — Valkeerin entry:
 
-- Cormor + Keerin's pact is *the* foundational partnership-thesis event of the project's cosmology
-- Cormor saved reality not by *commanding* Keerin but by *partnering* with her — the firstborn-of-creation chose to share herself with a single mortal across the divine-mortal gap
+- Cormor + Valkeerin's pact is *the* foundational partnership-thesis event of the project's cosmology
+- Cormor saved reality not by *commanding* Valkeerin but by *partnering* with her — the firstborn-of-creation chose to share herself with a single mortal across the divine-mortal gap
 - **Every Cormorian institution, every noble house, every cultural tradition descends from this original act of partnership**
 - The partnership-thesis is not a *theme* imposed on Cormoria; it is the *foundation* on which Cormoria was built
 
 **This principle has implications for every design choice:**
 
-- **Trainer-Pokemon relationships are *historically real* in Cormoria.** The Templar Arceus order venerates the partnership-tradition; the surname-sacrament tradition is descended from Cormor's first Arceus-blessing of Roma; Glaive's eventual founding of the Blackthorn dragon-tradition is downstream of the Hermit's partnership-teaching which is downstream of the Cormor + Keerin tradition. **The thesis is *ambient* in Cormorian culture, not a moral lesson the game has to teach.**
+- **Trainer-Pokemon relationships are *historically real* in Cormoria.** The Templar Arceus order venerates the partnership-tradition; the surname-sacrament tradition is descended from Cormor's first Arceus-blessing of Roma; Glaive's eventual founding of the Blackthorn dragon-tradition is downstream of the Hermit's partnership-teaching which is downstream of the Cormor + Valkeerin tradition. **The thesis is *ambient* in Cormorian culture, not a moral lesson the game has to teach.**
 - **The four cults represent the *inversion* of the partnership-thesis.** They treat Pokemon as cosmic-tools to be incarnated and wielded — not as partners. The cults' fundamental cosmological error is *not understanding what the Treasures of Ruin actually are* — Cormoria's own founding-myth artifacts gradually corrupted by Phancero's residue. **Defeating the cults is not just stopping a power-grab; it is *re-affirming Cormoria's founding partnership-thesis* against its inverted form.**
 - **Osrid's renunciation (Veddev epilogue) is *consistent with* the founding thesis** — Cormor was a tribesman who became a king through cosmic accomplishment, and Osrid is a king who becomes a free man through cosmic accomplishment. The dynasty's truth is that royal identity is *earned-through-circumstance*, not divine-inherited. Osrid's renunciation completes a cycle the founding myth initiated.
 - **Modern Pokemon canon's partnership-thesis (the canonical "friendship beats strength" trope) is downstream of Cormoria's lost founding.** Pokemon canon teaches partnership-as-power-multiplier; Cormoria's founding myth is *why* that lesson has cosmic weight. Players who engage with the Book of the Moon learn this; players who don't still benefit from the texture.
@@ -7413,7 +7420,7 @@ If a feature fails any of these, we either revise it or consciously document the
 |---|---|
 | Member of nomadic Celestica tribe; lost his people to Phancero | Cormorian prince in exile; lost his father to House Nightfall's destruction |
 | Pursued vengeance through cosmic-tier mission | Pursues the cult war through political-military mission |
-| Pacted with Keerin (cosmic-tier partner) | Bonds with starter + Ting-Lu (cosmic-tier partners) |
+| Pacted with Valkeerin (cosmic-tier partner) | Bonds with starter + Ting-Lu (cosmic-tier partners) |
 | Used four dreamstone-material objects in resonance ritual | Uses Dreamstone catalyst in sealing ritual |
 | Erased Phancero from material world | Seals the four inverted-dreamstone Treasures, preventing Phancero's re-emergence |
 | Founded a dynasty | Renounces dynasty, founds the Berlitz line through Vandras's compassion |
@@ -7421,7 +7428,7 @@ If a feature fails any of these, we either revise it or consciously document the
 
 **Mirroring details:**
 
-- **The player's Mt. Silver Future-Red test mirrors Cormor's worthiness-test.** Keerin explicitly invokes this — *"Let us see if you are as worthy as Cormor was."* The same partner-Pokemon tests both heroes; the same partnership-thesis is enacted across the millennia gap.
+- **The player's Mt. Silver Future-Red test mirrors Cormor's worthiness-test.** Valkeerin explicitly invokes this — *"Let us see if you are as worthy as Cormor was."* The same partner-Pokemon tests both heroes; the same partnership-thesis is enacted across the millennia gap.
 - **The Necropolis Climactic Operation mirrors the original erasing ritual.** Both involve resonance-channeling through dreamstone-material objects to address a cosmic-tier threat; both succeed through partnership rather than domination.
 - **Cormor's eventual renunciation-of-engagement (sleep) mirrors Osrid's renunciation-of-identity (Veddev).** Both founding-figures eventually *step back* from the world they shaped, leaving their work to descendants.
 - **The Hermit's centuries-long grief-preservation mirrors the player's late-game discovery of the lost cosmology.** Lethys preserved what Cormoria forgot; the engaged player rediscovers it through the Book of the Moon. **The chain of partnership-tradition closes when the player reads what the Hermit has been preserving for thousands of years.**
@@ -7434,7 +7441,7 @@ If a feature fails any of these, we either revise it or consciously document the
 
 **Implementation implications:**
 
-- **Late-game dialogue should explicitly invoke Cormor at key moments.** Examples already locked: Keerin's pre-battle dialogue ("as worthy as Cormor was") and possibly Madame Roma or the Blue Moon Hermit dropping similar hints during late-game encounters.
+- **Late-game dialogue should explicitly invoke Cormor at key moments.** Examples already locked: Valkeerin's pre-battle dialogue ("as worthy as Cormor was") and possibly Madame Roma or the Blue Moon Hermit dropping similar hints during late-game encounters.
 - **The 7v9 final battle should have visual/audio cues that mirror the original erasing ritual** — possibly resonance-themed environmental effects, possibly Dreamstone-glow visuals during the sealing
 - **The post-Necropolis epilogue should have a quiet moment of historical resonance** — possibly the Hermit (if present at the post-game Book of the Moon compilation) reflecting on how the player walked Cormor's path
 
@@ -8030,7 +8037,7 @@ The **Celestica nomadic tribes** of Ruination's pre-Cormorian era are connected 
 - Their oral tradition gradually died out across centuries following Cormoria's founding
 - **Some Celestica continued to exist as a tribal culture across millennia** — appearing in canonical PLA as the ancient mountain-people of Hisui who built the Celestica Trail and statues and worshipped Arceus
 
-**The connection makes canonical Celestica more meaningful:** the Celestica's Arceus-worship in canonical PLA traces directly back to the original partnership-thesis tradition — *Keerin was Arceus's first companion, Cormor pact-bonded with Keerin, the Celestica preserved that tradition.* **Canonical PLA's Celestica Arceus-worship is, in this project's cosmology, the surviving fragment of the original cosmic-partnership tradition.**
+**The connection makes canonical Celestica more meaningful:** the Celestica's Arceus-worship in canonical PLA traces directly back to the original partnership-thesis tradition — *Valkeerin was Arceus's first companion, Cormor pact-bonded with Valkeerin, the Celestica preserved that tradition.* **Canonical PLA's Celestica Arceus-worship is, in this project's cosmology, the surviving fragment of the original cosmic-partnership tradition.**
 
 ### Missingno → Phancero `[LOCKED v0.9.4 — one of the project's deepest fan-canon connections]`
 
@@ -8049,7 +8056,7 @@ The **Celestica nomadic tribes** of Ruination's pre-Cormorian era are connected 
 
 ### The Four Lost Birds — Phancero in Early Kanto Pantheon `[LOCKED v0.9.4 — refined]`
 
-In Kanto's earliest historical era, humans worshipped **four** legendary birds: Articuno, Zapdos, Moltres, and **Phancero**. **Phancero is known in Kanto's history** as the fourth ancient worshipped bird — but his *name and identity* were suppressed and erased from Kanto's historical record following the events of Cormor + Keerin's pact.
+In Kanto's earliest historical era, humans worshipped **four** legendary birds: Articuno, Zapdos, Moltres, and **Phancero**. **Phancero is known in Kanto's history** as the fourth ancient worshipped bird — but his *name and identity* were suppressed and erased from Kanto's historical record following the events of Cormor + Valkeerin's pact.
 
 **The framing is precise:**
 
@@ -8073,7 +8080,7 @@ In Kanto's earliest historical era, humans worshipped **four** legendary birds: 
 **Per Section 7 — Madame Roma entry:**
 - Original miko who bargained with both Giratina and Marshadow in ancient times
 - Cormor's instrumental co-architect of the pact-era (forged the four objects with him through miko-consecration)
-- First person Cormor brought into the fledgling empire as "royal bloodline" with the first Arceus + Keerin doubly-blessed surname
+- First person Cormor brought into the fledgling empire as "royal bloodline" with the first Arceus + Valkeerin doubly-blessed surname
 - Founder of House Langerin via her coupling with Lethys (Section 7 — Hermit's Roma-Lethys romance subsection)
 
 **Implications for modern Pokemon canon's House Langerin lineage:**
@@ -8089,14 +8096,14 @@ The modern Langerin family does not know that Madame Roma is their progenitor. *
 
 ### Mt. Silver → Future-Red Cross-Canon Encounter `[LOCKED v0.9.4]`
 
-**The optional post-Champion Keerin sidequest transports the player to Mt. Silver in Kanto to face a multiverse-displaced future version of canonical Red** (Section 7 — Future-Red entry; Section 9 — Keerin entry).
+**The optional post-Champion Valkeerin sidequest transports the player to Mt. Silver in Kanto to face a multiverse-displaced future version of canonical Red** (Section 7 — Future-Red entry; Section 9 — Valkeerin entry).
 
 **Cross-canon elements:**
 
 - **Mt. Silver itself** — the canonical Gold/Silver/Crystal/HG/SS location at the top of Kanto where the strongest trainers test themselves. The Ruination map is visually identical to the canonical version.
 - **Future-Red** — an older young-adult version of canonical Red, vastly more powerful than his canonical Gold/Silver appearance, **covered in shadow** suggesting otherworldly corruption or temporal displacement. *Theoretically the strongest version of the character across the Pokemon multiverse.*
 - **The "..." dialogue** — Future-Red maintains canonical Red's iconic silence on first encounter, breaking it only after defeat
-- **The team of six broken legendaries** — Mewtwo (canonical Red signature), Urshifu Rapid Strike (Galar), Yveltal (Kalos, the Keerin-counter), Mega Rayquaza (Hoenn, ultimate Mega), Eternatus (Galar, galactic-scale threat), Miraidon (Future Paradox from Paldea)
+- **The team of six broken legendaries** — Mewtwo (canonical Red signature), Urshifu Rapid Strike (Galar), Yveltal (Kalos, the Valkeerin-counter), Mega Rayquaza (Hoenn, ultimate Mega), Eternatus (Galar, galactic-scale threat), Miraidon (Future Paradox from Paldea)
 
 **Why this is one of the project's deepest cross-canon engagements:**
 
@@ -8107,11 +8114,11 @@ The modern Langerin family does not know that Madame Roma is their progenitor. *
 
 **The temporal displacement mechanism:**
 
-Per Section 9 — Dreamstone (polarity + time-displacement framework): Dreamstones can be used to open paths through time. Keerin's pact-power transports the player across temporal-cosmological space via this mechanism. The Mt. Silver encounter happens in the *future* relative to Cormoria's present-day timeline (Mt. Silver as a canonical location exists ~2000 years after Cormoria).
+Per Section 9 — Dreamstone (polarity + time-displacement framework): Dreamstones can be used to open paths through time. Valkeerin's pact-power transports the player across temporal-cosmological space via this mechanism. The Mt. Silver encounter happens in the *future* relative to Cormoria's present-day timeline (Mt. Silver as a canonical location exists ~2000 years after Cormoria).
 
 **The cross-canon framing:**
 
-> "You must overcome the strongest Trainer of the future in order to have a future of your own." — Keerin to the player, pre-battle
+> "You must overcome the strongest Trainer of the future in order to have a future of your own." — Valkeerin to the player, pre-battle
 
 This explicitly invokes the temporal-cosmological gap as a *test*. The player must overcome the strongest expression of canonical Pokemon's future to *earn* their place in cosmological partnership. **Defeating future-Red is the highest mechanical achievement in the project, and it explicitly anchors that achievement to canonical Pokemon's most iconic ultimate-trainer-test.**
 
@@ -8294,8 +8301,8 @@ The following major opens are now CLOSED in v0.9.7:
 ### v0.9.4 closures (major cosmology and character locks)
 
 The following major opens are now CLOSED:
-- ~~**Phancero's nature, history, current state**~~ — **RESOLVED in v0.9.4**: Phancero is Arceus's shadow-self made manifest; Missingno is his first incursion; he was a worshipped fourth bird in early Kanto; erased (not sealed) from material world by Cormor + Keerin's pact; persists in the void. See Section 2 — Cormorian founding myth; Section 9 — Phancero entry.
-- ~~**Keerin's identity and lore**~~ — **RESOLVED in v0.9.4**: Arceus's first companion; reassigned as observer-extension; cosmic-tier strength (BST ~720); Normal/Ghost typing; Wonder Guard (Paragon) / Opportunist (Elite); pact-partner with Cormor; loves only Arceus + Cormor + Osrid (lesser). See Section 9 — Keerin entry.
+- ~~**Phancero's nature, history, current state**~~ — **RESOLVED in v0.9.4**: Phancero is Arceus's shadow-self made manifest; Missingno is his first incursion; he was a worshipped fourth bird in early Kanto; erased (not sealed) from material world by Cormor + Valkeerin's pact; persists in the void. See Section 2 — Cormorian founding myth; Section 9 — Phancero entry.
+- ~~**Valkeerin's identity and lore**~~ — **RESOLVED in v0.9.4**: Arceus's first companion; reassigned as observer-extension; cosmic-tier strength (BST ~720); Normal/Ghost typing; Wonder Guard (Paragon) / Opportunist (Elite); pact-partner with Cormor; loves only Arceus + Cormor + Osrid (lesser). See Section 9 — Valkeerin entry.
 - ~~**Cormor's pre-dynastic motivation**~~ — **RESOLVED in v0.9.4**: Vengeance for his Celestica tribesmen killed by Phancero. Was originally a blacksmith of the Celestica before becoming a wandering benevolent brigand with Lethys. See Section 2 — Cormorian founding myth.
 - ~~**Treasures of Ruin origin mechanism**~~ — **RESOLVED in v0.9.4**: They are inverted dreamstones — Cormor's original tribal artifacts (forged with Roma's miko-consecration) gradually corrupted by Phancero's residual contamination across centuries. See Section 2; Section 8 — Cult Cosmological Framework; Section 9 — Dreamstone polarity update.
 - ~~**Why Dreamstones resonate with Treasures**~~ — **RESOLVED in v0.9.4**: Same material, opposite polarity. Positive Dreamstones used to re-align inverted Treasure resonance frequency for material incarnation. See Section 9 — Dreamstone.
@@ -8316,15 +8323,15 @@ The following major opens are now CLOSED:
 These items emerged from v0.9.4 lock work and are deferred for future design:
 
 - **Phancero's specific typing in data tables** (likely Dark/Ghost or Normal/Ghost-mirror; placeholder data for any in-game scripted reference)
-- **Keerin's specific stat distribution** (120/120/120/120/120/120 mirror-of-Arceus vs. 120/100/130/130/130/110 observer-defensive specialization)
-- **Keerin's full learnset and signature moves** (likely Normal STAB + Ghost STAB + defensive support + Dark coverage)
-- **Keerin's specific encounter chamber location** for the Mt. Silver sidequest setup
+- **Valkeerin's specific stat distribution** (120/120/120/120/120/120 mirror-of-Arceus vs. 120/100/130/130/130/110 observer-defensive specialization)
+- **Valkeerin's full learnset and signature moves** (likely Normal STAB + Ghost STAB + defensive support + Dark coverage)
+- **Valkeerin's specific encounter chamber location** for the Mt. Silver sidequest setup
 - **Future-Red's specific movesets/items/abilities** for each of his six broken legendaries
 - **Future-Red's encounter retry behavior** (does the game allow retry, or is there a meaningful failure state?)
 - **Whether Future-Red retains Pikachu somehow** (deliberately absent from the six-legendary team — possibly the corrupted future Red lost or transcended his canonical bond)
 - **Jousteel line's full Pokemon data** (BST, abilities, learnsets, evolution method)
 - **Jousteel sprites and icon** for GBA-format remastering from asset library RPG Maker XP sources
-- **Keerin overworld following sprites** (not in the asset library; require new development)
+- **Valkeerin overworld following sprites** (not in the asset library; require new development)
 - **Book of the Moon chapter content** (10-11 chapters' worth of worldbuilding-text writing)
 - **Book of the Moon chapter physical locations** across Cormoria
 - **Madame Roma's full character design** (appearance, personality, dialogue voice)
@@ -8889,7 +8896,7 @@ The v0.9.4 patch added substantial new mechanics, characters, and content. These
       - IV/EV settings for enemy trainer Pokemon (competitive for Classic; max IVs + scaling EVs for Elite; max IVs + optimized EVs for Paragon)
       - Item-use restrictions (unlimited for Classic; one per battle / one per round for Elite + Paragon)
       - AI behavior (standard for Classic; intensified for Elite; ruthless for Paragon)
-    - Mode-locked content gates (Keerin sidequest only available in Elite or Paragon)
+    - Mode-locked content gates (Valkeerin sidequest only available in Elite or Paragon)
     - Player starter IV/EV settings (perfect from start in Paragon)
     - **This is the most architecturally significant engineering task in v0.9.4** — touches every battle in the game
 
@@ -8916,14 +8923,14 @@ The v0.9.4 patch added substantial new mechanics, characters, and content. These
     - Save-data architecture for randomizer state and seed
     - Compatibility logic with difficulty modes + Nuzlocke (all independent toggles)
 
-25. **Keerin Pokemon data variants** — `[MEDIUM]`
-    - Custom species data for Keerin (typing Normal/Ghost; BST ~720; full learnset)
+25. **Valkeerin Pokemon data variants** — `[MEDIUM]`
+    - Custom species data for Valkeerin (typing Normal/Ghost; BST ~720; full learnset)
     - **Two ability variants based on mode:**
-      - Elite mode: **Opportunist** ability (Keerin variant data flagged "Elite")
-      - Paragon mode: **Wonder Guard** ability (Keerin variant data flagged "Paragon"; perfect IVs and EV spread auto-applied)
+      - Elite mode: **Opportunist** ability (Valkeerin variant data flagged "Elite")
+      - Paragon mode: **Wonder Guard** ability (Valkeerin variant data flagged "Paragon"; perfect IVs and EV spread auto-applied)
     - Signature move designs `[OPEN]` — possibly a custom Normal STAB and a custom Ghost STAB
     - Sprite GBA-remastering from asset library (front, back, icon — normal + shiny palettes)
-    - **Overworld following sprites for Keerin** — new development needed (not in asset library)
+    - **Overworld following sprites for Valkeerin** — new development needed (not in asset library)
 
 26. **Mt. Silver Future-Red sidequest scripted scene** — `[MASTER SCRIPTING TASK — major]`
     - Mt. Silver map recreation (visually identical to canonical HG/SS summit; environmental effects optional)
@@ -8931,17 +8938,17 @@ The v0.9.4 patch added substantial new mechanics, characters, and content. These
     - Six custom-data legendary Pokemon at level 100 with optimized competitive kits:
       - Mewtwo (possibly Mega Mewtwo X or Y)
       - Urshifu Rapid Strike Form
-      - Yveltal (the Keerin-counter)
+      - Yveltal (the Valkeerin-counter)
       - Mega Rayquaza
       - Eternatus
       - Miraidon
-    - **3v6 battle constraint logic** — player allowed only Keerin + 2 reserve Pokemon for this battle
-    - Pre-battle Keerin dialogue + worthiness-test framing
+    - **3v6 battle constraint logic** — player allowed only Valkeerin + 2 reserve Pokemon for this battle
+    - Pre-battle Valkeerin dialogue + worthiness-test framing
     - Post-battle Future-Red dialogue + acknowledgment (`"... so this is the power of the past. Interesting."`)
     - Transportation effects (player transported to Mt. Silver, then blacks out and returns)
-    - Conditional party-add logic (Keerin joins post-victory)
+    - Conditional party-add logic (Valkeerin joins post-victory)
     - **Mode-gating** — sidequest only available in Elite or Paragon
-    - **Difficulty-variant logic** — Keerin variant (Opportunist in Elite, Wonder Guard in Paragon)
+    - **Difficulty-variant logic** — Valkeerin variant (Opportunist in Elite, Wonder Guard in Paragon)
 
 27. **Book of the Moon implementation** — `[MAJOR]`
     - Custom Key Item: "Book of the Moon" (compiled, post-Hermit-compilation)
@@ -8978,7 +8985,7 @@ The v0.9.4 patch added substantial new mechanics, characters, and content. These
     - **31a: Outer Necropolis combat sequence** — multi-stage scripted battle sequence; multiple combat encounters with cult Acolytes, Bishops, and possibly named cult lieutenants; ally NPCs (Kimaris with Marshadow at level 100, possibly Brie Moray with Domdaniel, possibly other house representatives, Templar Arceus operatives) fighting alongside the player
     - **31b: Inner Necropolis descent** — player pushes deeper through the mortuary complex toward the Distortion gate chamber; combat continues; environmental atmosphere (lit lanterns, ghost-touched mossy stone, darkened crypts)
     - **31c: Nemo death scene scripting** — finding Nemo dying in the gate chamber's antechamber; final dialogue ("help the prince put an end to this"); Ting-Lu pass to Osrid; Nemo's death animation/cinematic
-    - **31d: The 7v9 final battle at the Distortion gate chamber** — two consecutive double battles, no breaks, no healing between them; Baradus Stage 1 + Stage 2 teams; Crabominable conditional dialogue logic if in player party; possibly Keerin in player party if sidequest completed
+    - **31d: The 7v9 final battle at the Distortion gate chamber** — two consecutive double battles, no breaks, no healing between them; Baradus Stage 1 + Stage 2 teams; Crabominable conditional dialogue logic if in player party; possibly Valkeerin in player party if sidequest completed
     - **31e: Silas's psychic-constraint death scene** — Silas's intervention to constrain Baradus; psychic backlash; Silas dies; Pierra is saved
     - **31f: The sealing ritual** — Ting-Lu initiates the sealing; all four Treasures sealed; the Distortion gate is NOT hijacked; Phancero's potential re-emergence pathway is closed
     - **31g: The post-sealing transition** — Osrid presumed dead by Cormoria; physical exhaustion / transient unconsciousness; setting up the Vandras-finds-Veddev epilogue
@@ -9002,9 +9009,9 @@ The v0.9.4 patch added substantial new mechanics, characters, and content. These
     - These are *fairy-tale level* fragments only — the deep Phancero lore stays in the Book of the Moon for post-game engaged players
 
 35. **Difficulty-mode-aware content gating across the game** — `[MEDIUM — ongoing]`
-    - All Keerin sidequest entry points must check the mode flag
+    - All Valkeerin sidequest entry points must check the mode flag
     - Optional difficulty-mode-specific dialogue from NPCs (e.g., Cadmus Umbra acknowledging the player's chosen challenge level)
-    - Possibly difficulty-mode-specific rewards (Paragon-only rewards beyond Wonder Guard Keerin?) — `[OPEN]` design
+    - Possibly difficulty-mode-specific rewards (Paragon-only rewards beyond Wonder Guard Valkeerin?) — `[OPEN]` design
 
 ### v0.9.7 new engineering tasks (post-character-expansion patch)
 
@@ -9729,7 +9736,7 @@ At the climax, a region-wide **tectonic cataclysm** (the "sealing cataclysm," Se
 Ground zero of the mythology: it *begins* (Hollow Hill), *threatens to re-erupt* (Necropolis Distortion gate), and *climaxes* (Mt. Mirroh Peak / Ting-Lu). Wants a consistent haunted/spectral aesthetic across the cluster.
 - **Mirroh** `[LOCKED v0.9.10]` — *(west)* — the haunted city on the Mirroh massif; House Langerin's seat-adjacent settlement. DM-fate: aged into the **Mirroh Base Camp** area.
 - **Mirroh Necropolis** `[LOCKED]` — *(west, on the massif)* — **Trial 1 venue** (Kimaris Langerin, Ghost, Wraith, cap 18); Langerin-family keepers. Adjacent **Necropolis Distortion gate** — canon's likeliest Phancero *re-entry* point, **and Chien-Pao's Leyline incarnation point**. **Hides the third Dreamstone** `[LOCKED v0.9.15]` — a secret known to almost no one (only Madame Roma, the Blue Moon Hermit, and Kimaris Langerin; Section 9). The climactic **three-stone macroresonance seal** is enacted here, and its energy backlash is the sealing **calamity** (15.3); **Baradus's post-game discovery of this stone** — and his realization the Necropolis is Chien-Pao's Leyline point — drives the final conflict (Sections 8, 9). DM-fate: **Mirroh Base Camp Graveyard**.
-- **Hollow Hill** `[LOCKED v0.9.10 — placement]` — *(west, SW of Mirroh; connects off the Mirroh cluster)* — a fog-bound, forested, spectral-energy hill that draws Ghost-types. **Forgotten significance:** the site where **Cormor Dream-Weaver erased Phancero** and where the four objects were corrupted into the **Treasures of Ruin** by Phancero's residual contamination (Section 1). *Consistency note:* Phancero was **erased, not sealed** — Hollow Hill is the battle/ritual *site*, not a prison; the deep lore is lost in the present, so no one connects the curse to the founding event. **`[user 2026-11-20]`** It is **the place where the layer between dimensions, and between past and future, is thinnest**: a haunted, strange area. **Its summit is late-game content, unlocked only with Valkeerin (Keerin) in the party; the trip to the distant future and the fight with (Future-)Red happen there.** Hollow Hill holds **more than a few secrets**, met in bits and pieces over the whole game, so the map is **revisited and added to** as the rest of the game is built: its layout must leave room for additional content (secret underground burrows, the summit area, and more). Chapter 1 build: 20_chapter1_build.md.
+- **Hollow Hill** `[LOCKED v0.9.10 — placement]` — *(west, SW of Mirroh; connects off the Mirroh cluster)* — a fog-bound, forested, spectral-energy hill that draws Ghost-types. **Forgotten significance:** the site where **Cormor Dream-Weaver erased Phancero** and where the four objects were corrupted into the **Treasures of Ruin** by Phancero's residual contamination (Section 1). *Consistency note:* Phancero was **erased, not sealed** — Hollow Hill is the battle/ritual *site*, not a prison; the deep lore is lost in the present, so no one connects the curse to the founding event. **`[user 2026-11-20]`** It is **the place where the layer between dimensions, and between past and future, is thinnest**: a haunted, strange area. **Its summit is late-game content, unlocked only with Valkeerin (Valkeerin) in the party; the trip to the distant future and the fight with (Future-)Red happen there.** Hollow Hill holds **more than a few secrets**, met in bits and pieces over the whole game, so the map is **revisited and added to** as the rest of the game is built: its layout must leave room for additional content (secret underground burrows, the summit area, and more). Chapter 1 build: 20_chapter1_build.md.
 - **Mt. Mirroh** `[LOCKED v0.9.10]` — *(west)* — the snow-capped massif: Templar HQ and the Necropolis on its slopes, the city of Mirroh + Hollow Hill at its base, the Peak above. **Its deep cave system is where Harbinger Alaric luck-found the Mt. Mirroh Dreamstone** and, ~2 years pre-game, botched the Ting-Lu incarnation on a misaligned Leyline point — **shattering that Dreamstone into the 9 scattered shards** that drive the parallel main quest (Section 9; Section 8 — Vessels Cult). `[LOCKED v0.9.15]` DM-fate: **Mt. Mirroh**.
 - **Mt. Mirroh Peak** `[LOCKED v0.9.10]` — *(far NW, isolated summit; connects back to the Mirroh cluster)* — carries two beats. **(a) Early-game:** **first Sword Cult contact** (hunting Dreamstone Shards), the **first Baradus encounter** (his Crabominable demolishes the player), the player's **first slip into Ancient Cormoria**, then **Kimaris pulls him back** to the present. **(b) End-game:** **Trial 9** (Nemo Korolev, Ground, Upheaval, cap 84), fought as a **secret quarry** — fitting Nemo's holding of Ting-Lu and the destroyed excavation-house Jalviss's seat. Candidate calamity epicenter (15.3). DM-fate: **Mt. Mirroh Peak**.
 - **Templar Headquarters** `[LOCKED v0.9.10 — placement]` — *(west, near Mirroh)* — HQ of the **Templar Arceus order** (Archbishop Ambrose Caymen); operates the Raptora-engineered Braviary mount system and the empire-era Taverns (Pokémon Centers).
@@ -9805,7 +9812,7 @@ Gated pacing: **Veddev is sealed** by a shadowy barrier until mid-game, forcing 
 - **Rivetshore City** `[PROPOSED — trial]` — *(SW coast)* — the empire's industrial-coastal engineering/port city (harbor, quarry, construction). **Candidate venue for Trial 3** (Manus Surge, Electric, Haywire, cap 34) — assistant proposal, unconfirmed. Gateway south to Windrunner via the Riptide Bridge. DM-fate: **Rivetshore City** (Ranger Institute + Day-Care).
 - **Riptide Bridge** `[LOCKED v0.9.10]` — *(south; Rivetshore → Windrunner)* — a long **water-crossing bridge-chain** (RBY Lavender-south feel) hard-gating the island.
 - **Windrunner Island** `[LOCKED v0.9.10]` — *(far south; its own island)* — hosts the **Raptora estate**; **Trial 5 venue** (Falco Raptora, Flying, Firmament, cap 47); unlocks the Z-Bracelet. DM-fate: replaced by a **Ranger HQ**.
-- **Keerin Shrine** `[LOCKED v0.9.10 — placement]` — *(south-central; small island)* — the **Mt.-Silver-equivalent**: a shrine to **Keerin** (Cormor's cosmic partner, Section 9) and the site of the post-Champion **Future-Red / Keerin** secret fight (Sections 7, 11).
+- **Valkeerin Shrine** `[LOCKED v0.9.10 — placement]` — *(south-central; small island)* — the **Mt.-Silver-equivalent**: a shrine to **Valkeerin** (Cormor's cosmic partner, Section 9) and the site of the post-Champion **Future-Red / Valkeerin** secret fight (Sections 7, 11).
 - **Paragon Gate → Paragon Road → Victory Cape** `[LOCKED v0.9.10 — placement]` — *(SE; Victory Cape is **part of the mainland**: a big cape and shoreline stretching south from the coast below Fennilahl — user 2026-11-18, superseding "its own island")* — the endgame approach. **Paragon Gate** gates the lead-in (near Fennilahl Suburbs); **Paragon Road** runs down the cape to **Victory Cape**, the **Championship / Hall of Fame** venue and host of the fixed **Paragon Gauntlet** (Jordan → Wakahisa → Eden; Sections 8, 11). DM-fate: **Victory Road Cormoria / Victory Cape** (DM's Championship).
 
 ### 15.5 Trial venue assignments
@@ -10191,7 +10198,7 @@ Chapter 1 is the template: once its foundations (mechanics, maps, buildings, NPC
       - **Walked** (`tools/playtest/ancient_cormoria_slip_walk.py`, on a test ROM whose Mt. Mirroh exterior door was pointed at the slip for the test, then restored and rebuilt; the shipped ROM byte-identical to the build before the test): lands at the south altar; under the ribs; by the skull; up the stairs in the step; the oasis; over the rope bridge; under the Tyrantrum; up the stairs in the north wall; up the neck; the north altar; both rims hold (no walking into the sky). All ok; the backdrop and its parallax draw as mocked (`assets/ancient_cormoria_reference/ingame_slip_walk_v1.png`). The Mt. Mirroh exterior, 1F and Peak walks still pass; save states regenerated. ROM 95.93%.
       - **The Tyrantrum moved to the mesa's east edge (user 2026-11-24: "make sure that tyrantrum skeleton is slightly closer to the cliff's edge where you are. I want the player to see it more clearly since it looks cool. Other than that, the map is perfect").** Its jaw now at the mesa's east lip over the plain (pixel x 102), its drift kept on the mesa (cut at the lip). Rebuilt (999 tiles), save states regenerated, the slip walk and the Mt. Mirroh walks all ok (`ingame_tyrantrum_edge.png`, `ingame_slip_walk_v2.png`). **The slip's map is approved** (stage 1 done for 8e).
       - **Nudged back (user 2026-11-24: "Tyrantrum is just 'slightly' too close to the edge now. Push him back a smidge"):** 12 px west of the lip (pixel x 90). Rebuilt (1008 tiles), states regenerated, all walks ok (`ingame_tyrantrum_edge_v2.png`). **The slip is finished for stage 1; next: Route 11's farmhouse interior** (user: "Route 11's farmhouse will need some kind of interior next").
-- **Route 11 and Hollow Hill: layouts approved (user 2026-11-20).** **Route 11** (45x30, west from Pelluca's west road): Pelluca's pines and cobble road carry on at the east end (the seam to Pelluca uses Pelluca's own Cormoria tiles), farmland in the middle (a thatched farmhouse with a fenced yard, cabbage rows, a sown field, hay; fenced flower rows and tall grass south of the road), tan cliffs stepping down along the north, a cliff-flanked little cove on the south coast, and at the west end the road becomes a dirt track into cooler dark woods running on into Hollow Hill (the Eiscue scene on that track). Art: Crown's seaside farm village (3.1) and dark woods (3.25), Odyssey's farm (0.232); Pisces' Brumist Cliffs / Zotpyre Village (snowy in the ROM) and Odyssey's terraced hill as layout ideas. **Hollow Hill** (about 50x50; **its theme (approved by the user 2026-11-20, "perfect"):** Ghost Grey's Route 1 theme re-arranged as `MUS_DR_HOLLOW_HILL` by `tools/music/arrange_hollow_hill.py`: slowed from 124 to 64 bpm, on the soft pedal piano, no percussion, with a ghostly far-off voice echoing the tune (a sine tone first, heard as beeps: replaced) (wind was tried and taken out: it came across as static) in the bars where the song falls quiet; credit Ghost Grey): woods rising in three rings, each a cliff step up, to a central rock knoll; the path in from Route 11 climbs the rings by stairs to **the sealed tunnel door** at the knoll's foot; the north exit to Mirroh leaves from the outer ring (Glaive there); the Eiscue and the 1v2 on the outer ring; **very foggy, with a generally spooky, unsettling feeling** (user 2026-11-20). **The summit is late-game** (unlocked only with Valkeerin/Keerin in the party; the trip to the distant future and the Red fight happen there; 19_location_atlas.md). **Hollow Hill will be revisited and added to over the whole game** (many secrets, met in pieces): its layout and its tileset keep room for more (hidden burrow mouths placed now as scenery that can later open, the summit area behind the sealed door, spare palette and tile room in its tileset). **Revision (user 2026-11-20, after the first mock):** Route 11 is **about twice as long (about 90x30)**; the **Ivy River's thin western branch** (as on the illustrated region map, coming down from the north past the Necropolis just west of Pelluca) **crosses Route 11 near its Pelluca end and runs down to the beach and the sea; the road crosses it on a bridge**; the **grass shifts gradually** from Pelluca's light mint to the darker temperate greens of Hollow Hill's woods (shades reaching into each other in patches, as MonoMyth's and Crown's route boundaries do; tree kinds mixing before they change). Design rule: no tree or object ever cut, stacked into another or bleeding into buildings, cliffs or water (docs/chapter1_workflow.md). **Mock v2 (2026-11-20):** the river drops through a chasm in three falls (the middle one under the bridge), over the coastal cliff into a rock pool, and a stream bends west over the sand to the sea; the beach is a cove between cliff walls, split by the stream. **Steps down to the west beach (user 2026-11-20)** are cut into the coastal cliff just west of the bridge (stone stairs, two wide: Pelluca's own stair tiles, as in its sea wall): the beach holds **at least one trainer**, and more may go there later. The east beach (between the stream and Pelluca's pines) has no way down yet: **revisit later (user 2026-11-20).** **Done (user 2026-11-25, "Stone stairs"; mock `assets/route11_reference/east_beach_stairs_mock.png`):** the west stairs' twin, two wide, cut into the coastal cliff at x 77-78, rows 25-27 (the same metatiles), reached from the road east of the bridge through the tall grass; patched into the committed `map.bin` by `tools/art/route11/east_beach_stairs.py` (route11_v2.py notes them as `EAST_STAIRS`). Walked (`tools/playtest/route11_east_beach_walk.py`, `assets/route11_reference/ingame_east_beach_walk.png`): through the grass, down onto the east beach, along it to the stream and the cove wall, back up to the road. **Built (2026-11-20):** `MAP_ROUTE11` (layout 90x40: five rows of woods, the chasm and the sea added above and below the approved picture, out of the player's reach, so the camera never shows past the edge), connected to Pelluca's west road (Route 11's road rows 19-21 = Pelluca's 28-30). Its own secondary tileset (`gTileset_Route11`, 7 palettes: grass, broadleaf woods, farm, cottage and hay, bridge, cliffs, river and pines on sage) under Pelluca's primary; Pelluca's own metatiles wherever a cell is one. Crowns of trees are walked behind; tall grass is tall grass (no encounter table yet: stage 5); the river in the chasm is solid, the stream and the sea need Surf. **Story gate (provisional):** stepping onto Pelluca's west edge is stopped with Osrid's line ("Cadmus told me to meet him at the church..." after the blast, a general line before it) until the shrine is awakened; stage 4 sets the real condition. **Music (user 2026-11-20):** MonoMyth's Route 15 theme (`MUS_DR_MM_ROUTE15`): a classic Pokémon route theme, reworked, a bright contrast before spooky Hollow Hill. Credit: MonoMyth (its music). **Pelluca Valley's main theme (user 2026-11-20):** Pokémon Crown's route theme (its song 292, `MUS_DR_CROWN_PELLUCA`), replacing Lilycove's, **in the piano version the user chose** (`MUS_DR_CROWN_PELLUCA_PIANO`: our pedal piano for its guitar, harp, clarinet and flute, standalone; the original as ported was removed, user: the remix is better). Credit: Pokémon Crown (its music). **Cold-open music (user 2026-11-20):** MonoMyth's "A Legend Unfolds" (`MUS_DR_LEGEND_UNFOLDS`; in MonoMyth it plays when Fabrizia's museum in North Edelweiss tells the legend of Athanto's Pokémon) plays from Tenebris's notes through Cadmus's letter until Osrid docks in Pelluca, replacing "Far Horizons". Credit: MonoMyth (its music). **Loops checked in the game (2026-11-20):** Pelluca's theme, Route 11's, the cold open's and Hollow Hill's each play through their loop point and come back in step with their loop start (every track loops at the same point). **Sound engine (2026-11-20):** 12 sampled voices instead of 5, as MonoMyth uses (the songs from MonoMyth and Crown play up to 10-12 notes at once; with 5 they cut each other off). **Hollow Hill mock v3 (user 2026-11-20: "quite good"):** `tools/art/hollowhill/hh_mock.py`, renders in `assets/hollowhill_reference/`. Art: Pokémon Odyssey's haunted forest (its maps 0.94/0.95/0.97: teal floor, dark pines, dead trees, stumps, logs, red mushrooms, dark tall grass, burrow hollows, grey stone terraces and stairs, the sealed blue door); credit Odyssey. Layout 66x64 (the hill about 40x37; the extra width is the east edge, where Route 11's olive ground and Crown woods darken and mix into the teal and the pines over about ten columns; Route 11's row = Hollow Hill's row - 24, its track on rows 43-45). Ring edges drawn by Odyssey's own terrace grammar, two bands per ring, three for the knoll. **The way through (user 2026-11-20):** the woods floor is closed into sections by trees running up to the cliffs (north-west corner, north, east, south), and ring 2 reaches out west and east to ring 1's edge, cutting ring 1 into a north and a south half, so **the player can never go round the hill: from Route 11 up ring 1, up ring 2 (the sealed door, or over), down the north side to the north woods and the exit to Mirroh.** Eight stairs, four per ring (south faces, and north edges with the steps drawn down-facing) link the sections: the clearing (Eiscue, the 1v2) is its own section with its own stairs; the north-east woods are a dead-end pocket (room for an item or a secret). The mock checks this each run: with ring 2's stairs closed the north is out of reach; with ring 1's closed the woods sections do not join. The void pits with red eyes were dropped (they read as ponds). **Later (user 2026-11-20):** Hollow Hill keeps being worked on through the game, e.g. **a cool ruined structure on the top**, since it truly is an ancient and arguably cursed place. **Colours (user 2026-11-20):** the woods and their floor an **off-white, creepy bone** (Odyssey's pines, floor and tall grass recoloured one for one), the cliffs a **sinister stone, dark and light mixed** (near-black violet shade, charcoal faces, bone-pale lit edges), so Hollow Hill stands out even in the fog; trunks, red mushrooms and the sealed door's cold blue kept. At the east edge Route 11's green woods pale toward bone over three columns of trees (`hh_mock.py` BONE, tint). **Built (2026-11-20):** `MAP_HOLLOW_HILL` (layout 66x64; `tools/art/hollowhill/build_hollowhill.py` from `hh_mock.py`, mock v8), connected to Route 11's west edge (Hollow Hill's row = Route 11's + 24; the track on rows 43-45). **The seam:** Hollow Hill's columns 58-65 are Route 11's own columns 1-8 (the same blocks; its woods' pattern carried up above Route 11's top), and its tileset (`gTileset_HollowHill`, under Pelluca's primary) keeps Route 11's 24 seam metatiles, their 69 tiles and its two palettes (grass, broadleaf woods: slots 6-7) at the same ids, numbers and slots, so each map draws the other's edge right. Its own: 208 metatiles, 437 tiles, 5 palettes (floor, pines and wood, stone and blood, Crown's woods paled, the door and mushrooms). **The tiles are nearly full** (4 of 512 spare): the webs and the blood are built as repeating pieces (a few drip and blot patterns, one garland per spacing of trees) to fit; later additions (the ruins on top, burrows that open) are best as their own maps behind the sealed door and the burrows, or by trimming the webs/the olive-to-bone shades. Cliffs solid, stairs walkable, tree crowns walked behind, webs drawn over the player, the dark tufts are tall grass (no encounter table yet: stage 5). Weather `WEATHER_FOG_HORIZONTAL`, **thinned for Hollow Hill** (src/field_weather_effect.c: 6/16 over 13/16 instead of 12/16 over 8/16, so the bone woods are not washed out; other foggy maps unchanged); music `MUS_DR_HOLLOW_HILL`; `MAPSEC_DR_HOLLOW_HILL`. The way north runs off the top edge (the Mirroh area is next; no connection yet). Walked in the emulator from Route 11 up both rings, to the door, down the north side to the way north, and to the clearing. **The Hollow Hill guardian (user 2026-11-20; a special quest later in the game):** the personification of the haunted energy that has gathered round Hollow Hill for many years, so strong it **reanimated the dead body of an Araquanid as its vessel**: a custom **undead Araquanid**, a blood bubble for its water bubble, a skull-like face, skeletal limbs and body. Still **Water/Bug**, ability **Water Bubble**; about **level 65**; exceptionally strong: starts the fight at **+1 Attack, Defense, Special Defense and Speed**. It holds the **Reaver's Fang**, which the player gets by defeating it. **Reaver's Fang (held item; user 2026-11-20):** (1) the holder heals **25% of the physical or special damage it deals**; (2) when an enemy's physical or special attack damages the holder, the holder **heals 25% of that damage and the same amount is dealt back to the attacker**; (3) recoil the holder inflicts on itself is lifestolen at 25% too (user, first description; no attacker to hit back). **One of the strongest held items in the game**, which is why it **cannot be had until after midgame** (the guardian's quest is post-midgame). The blood webs across Hollow Hill are signs of its power over the woods. **Not catchable** (user 2026-11-20): it is only cursed energy possessing and working the corpse of a dead Pokémon. **Art:** the user will help make the base art for the assistant to modify further, and may let the assistant try the design when the time comes. OPEN: a new form with its own stats or Araquanid with the boosts; the quest. **Unsettling throughout (user 2026-11-20):** the pines' bone shades go to a **sinister grey** in their depths; **blood-like stains** run down the cliffs from their tops and soak into the stone in blots (more round the sealed door); **Blood-red webbing in MonoMyth's Webbed Woods style, hung across the trees** (user 2026-11-20: a web on each tree looked strange; hang them across more of the trees, more naturally; webs on actual groups of trees, never in the open): sheets of web sag from tree to tree along the woods' edges (the north and south treelines, garlands from each crown to the next at about the same height, two or three threads deep, laced by MonoMyth's zig-zags, torn threads trailing), bulge out from tree to tree down the west woods' side and the trees closing the way east, link pines standing near each other or near a woods' edge (the pair on ring 1), MonoMyth's big sagging net across the narrow way north, small round webs only in the dead tree's branches and in the V between the trees closing the way south. Drawn a pixel at a time in the webbing's two colours (MonoMyth's, made old-blood red); the net is MonoMyth's (`web_net.png`, 0x886DD5C). Credit MonoMyth. **The blood webs mean something (user 2026-11-20):** they are signs of the **Hollow Hill guardian's** power over the woods (below).
+- **Route 11 and Hollow Hill: layouts approved (user 2026-11-20).** **Route 11** (45x30, west from Pelluca's west road): Pelluca's pines and cobble road carry on at the east end (the seam to Pelluca uses Pelluca's own Cormoria tiles), farmland in the middle (a thatched farmhouse with a fenced yard, cabbage rows, a sown field, hay; fenced flower rows and tall grass south of the road), tan cliffs stepping down along the north, a cliff-flanked little cove on the south coast, and at the west end the road becomes a dirt track into cooler dark woods running on into Hollow Hill (the Eiscue scene on that track). Art: Crown's seaside farm village (3.1) and dark woods (3.25), Odyssey's farm (0.232); Pisces' Brumist Cliffs / Zotpyre Village (snowy in the ROM) and Odyssey's terraced hill as layout ideas. **Hollow Hill** (about 50x50; **its theme (approved by the user 2026-11-20, "perfect"):** Ghost Grey's Route 1 theme re-arranged as `MUS_DR_HOLLOW_HILL` by `tools/music/arrange_hollow_hill.py`: slowed from 124 to 64 bpm, on the soft pedal piano, no percussion, with a ghostly far-off voice echoing the tune (a sine tone first, heard as beeps: replaced) (wind was tried and taken out: it came across as static) in the bars where the song falls quiet; credit Ghost Grey): woods rising in three rings, each a cliff step up, to a central rock knoll; the path in from Route 11 climbs the rings by stairs to **the sealed tunnel door** at the knoll's foot; the north exit to Mirroh leaves from the outer ring (Glaive there); the Eiscue and the 1v2 on the outer ring; **very foggy, with a generally spooky, unsettling feeling** (user 2026-11-20). **The summit is late-game** (unlocked only with Valkeerin/Valkeerin in the party; the trip to the distant future and the Red fight happen there; 19_location_atlas.md). **Hollow Hill will be revisited and added to over the whole game** (many secrets, met in pieces): its layout and its tileset keep room for more (hidden burrow mouths placed now as scenery that can later open, the summit area behind the sealed door, spare palette and tile room in its tileset). **Revision (user 2026-11-20, after the first mock):** Route 11 is **about twice as long (about 90x30)**; the **Ivy River's thin western branch** (as on the illustrated region map, coming down from the north past the Necropolis just west of Pelluca) **crosses Route 11 near its Pelluca end and runs down to the beach and the sea; the road crosses it on a bridge**; the **grass shifts gradually** from Pelluca's light mint to the darker temperate greens of Hollow Hill's woods (shades reaching into each other in patches, as MonoMyth's and Crown's route boundaries do; tree kinds mixing before they change). Design rule: no tree or object ever cut, stacked into another or bleeding into buildings, cliffs or water (docs/chapter1_workflow.md). **Mock v2 (2026-11-20):** the river drops through a chasm in three falls (the middle one under the bridge), over the coastal cliff into a rock pool, and a stream bends west over the sand to the sea; the beach is a cove between cliff walls, split by the stream. **Steps down to the west beach (user 2026-11-20)** are cut into the coastal cliff just west of the bridge (stone stairs, two wide: Pelluca's own stair tiles, as in its sea wall): the beach holds **at least one trainer**, and more may go there later. The east beach (between the stream and Pelluca's pines) has no way down yet: **revisit later (user 2026-11-20).** **Done (user 2026-11-25, "Stone stairs"; mock `assets/route11_reference/east_beach_stairs_mock.png`):** the west stairs' twin, two wide, cut into the coastal cliff at x 77-78, rows 25-27 (the same metatiles), reached from the road east of the bridge through the tall grass; patched into the committed `map.bin` by `tools/art/route11/east_beach_stairs.py` (route11_v2.py notes them as `EAST_STAIRS`). Walked (`tools/playtest/route11_east_beach_walk.py`, `assets/route11_reference/ingame_east_beach_walk.png`): through the grass, down onto the east beach, along it to the stream and the cove wall, back up to the road. **Built (2026-11-20):** `MAP_ROUTE11` (layout 90x40: five rows of woods, the chasm and the sea added above and below the approved picture, out of the player's reach, so the camera never shows past the edge), connected to Pelluca's west road (Route 11's road rows 19-21 = Pelluca's 28-30). Its own secondary tileset (`gTileset_Route11`, 7 palettes: grass, broadleaf woods, farm, cottage and hay, bridge, cliffs, river and pines on sage) under Pelluca's primary; Pelluca's own metatiles wherever a cell is one. Crowns of trees are walked behind; tall grass is tall grass (no encounter table yet: stage 5); the river in the chasm is solid, the stream and the sea need Surf. **Story gate (provisional):** stepping onto Pelluca's west edge is stopped with Osrid's line ("Cadmus told me to meet him at the church..." after the blast, a general line before it) until the shrine is awakened; stage 4 sets the real condition. **Music (user 2026-11-20):** MonoMyth's Route 15 theme (`MUS_DR_MM_ROUTE15`): a classic Pokémon route theme, reworked, a bright contrast before spooky Hollow Hill. Credit: MonoMyth (its music). **Pelluca Valley's main theme (user 2026-11-20):** Pokémon Crown's route theme (its song 292, `MUS_DR_CROWN_PELLUCA`), replacing Lilycove's, **in the piano version the user chose** (`MUS_DR_CROWN_PELLUCA_PIANO`: our pedal piano for its guitar, harp, clarinet and flute, standalone; the original as ported was removed, user: the remix is better). Credit: Pokémon Crown (its music). **Cold-open music (user 2026-11-20):** MonoMyth's "A Legend Unfolds" (`MUS_DR_LEGEND_UNFOLDS`; in MonoMyth it plays when Fabrizia's museum in North Edelweiss tells the legend of Athanto's Pokémon) plays from Tenebris's notes through Cadmus's letter until Osrid docks in Pelluca, replacing "Far Horizons". Credit: MonoMyth (its music). **Loops checked in the game (2026-11-20):** Pelluca's theme, Route 11's, the cold open's and Hollow Hill's each play through their loop point and come back in step with their loop start (every track loops at the same point). **Sound engine (2026-11-20):** 12 sampled voices instead of 5, as MonoMyth uses (the songs from MonoMyth and Crown play up to 10-12 notes at once; with 5 they cut each other off). **Hollow Hill mock v3 (user 2026-11-20: "quite good"):** `tools/art/hollowhill/hh_mock.py`, renders in `assets/hollowhill_reference/`. Art: Pokémon Odyssey's haunted forest (its maps 0.94/0.95/0.97: teal floor, dark pines, dead trees, stumps, logs, red mushrooms, dark tall grass, burrow hollows, grey stone terraces and stairs, the sealed blue door); credit Odyssey. Layout 66x64 (the hill about 40x37; the extra width is the east edge, where Route 11's olive ground and Crown woods darken and mix into the teal and the pines over about ten columns; Route 11's row = Hollow Hill's row - 24, its track on rows 43-45). Ring edges drawn by Odyssey's own terrace grammar, two bands per ring, three for the knoll. **The way through (user 2026-11-20):** the woods floor is closed into sections by trees running up to the cliffs (north-west corner, north, east, south), and ring 2 reaches out west and east to ring 1's edge, cutting ring 1 into a north and a south half, so **the player can never go round the hill: from Route 11 up ring 1, up ring 2 (the sealed door, or over), down the north side to the north woods and the exit to Mirroh.** Eight stairs, four per ring (south faces, and north edges with the steps drawn down-facing) link the sections: the clearing (Eiscue, the 1v2) is its own section with its own stairs; the north-east woods are a dead-end pocket (room for an item or a secret). The mock checks this each run: with ring 2's stairs closed the north is out of reach; with ring 1's closed the woods sections do not join. The void pits with red eyes were dropped (they read as ponds). **Later (user 2026-11-20):** Hollow Hill keeps being worked on through the game, e.g. **a cool ruined structure on the top**, since it truly is an ancient and arguably cursed place. **Colours (user 2026-11-20):** the woods and their floor an **off-white, creepy bone** (Odyssey's pines, floor and tall grass recoloured one for one), the cliffs a **sinister stone, dark and light mixed** (near-black violet shade, charcoal faces, bone-pale lit edges), so Hollow Hill stands out even in the fog; trunks, red mushrooms and the sealed door's cold blue kept. At the east edge Route 11's green woods pale toward bone over three columns of trees (`hh_mock.py` BONE, tint). **Built (2026-11-20):** `MAP_HOLLOW_HILL` (layout 66x64; `tools/art/hollowhill/build_hollowhill.py` from `hh_mock.py`, mock v8), connected to Route 11's west edge (Hollow Hill's row = Route 11's + 24; the track on rows 43-45). **The seam:** Hollow Hill's columns 58-65 are Route 11's own columns 1-8 (the same blocks; its woods' pattern carried up above Route 11's top), and its tileset (`gTileset_HollowHill`, under Pelluca's primary) keeps Route 11's 24 seam metatiles, their 69 tiles and its two palettes (grass, broadleaf woods: slots 6-7) at the same ids, numbers and slots, so each map draws the other's edge right. Its own: 208 metatiles, 437 tiles, 5 palettes (floor, pines and wood, stone and blood, Crown's woods paled, the door and mushrooms). **The tiles are nearly full** (4 of 512 spare): the webs and the blood are built as repeating pieces (a few drip and blot patterns, one garland per spacing of trees) to fit; later additions (the ruins on top, burrows that open) are best as their own maps behind the sealed door and the burrows, or by trimming the webs/the olive-to-bone shades. Cliffs solid, stairs walkable, tree crowns walked behind, webs drawn over the player, the dark tufts are tall grass (no encounter table yet: stage 5). Weather `WEATHER_FOG_HORIZONTAL`, **thinned for Hollow Hill** (src/field_weather_effect.c: 6/16 over 13/16 instead of 12/16 over 8/16, so the bone woods are not washed out; other foggy maps unchanged); music `MUS_DR_HOLLOW_HILL`; `MAPSEC_DR_HOLLOW_HILL`. The way north runs off the top edge (the Mirroh area is next; no connection yet). Walked in the emulator from Route 11 up both rings, to the door, down the north side to the way north, and to the clearing. **The Hollow Hill guardian (user 2026-11-20; a special quest later in the game):** the personification of the haunted energy that has gathered round Hollow Hill for many years, so strong it **reanimated the dead body of an Araquanid as its vessel**: a custom **undead Araquanid**, a blood bubble for its water bubble, a skull-like face, skeletal limbs and body. Still **Water/Bug**, ability **Water Bubble**; about **level 65**; exceptionally strong: starts the fight at **+1 Attack, Defense, Special Defense and Speed**. It holds the **Reaver's Fang**, which the player gets by defeating it. **Reaver's Fang (held item; user 2026-11-20):** (1) the holder heals **25% of the physical or special damage it deals**; (2) when an enemy's physical or special attack damages the holder, the holder **heals 25% of that damage and the same amount is dealt back to the attacker**; (3) recoil the holder inflicts on itself is lifestolen at 25% too (user, first description; no attacker to hit back). **One of the strongest held items in the game**, which is why it **cannot be had until after midgame** (the guardian's quest is post-midgame). The blood webs across Hollow Hill are signs of its power over the woods. **Not catchable** (user 2026-11-20): it is only cursed energy possessing and working the corpse of a dead Pokémon. **Art:** the user will help make the base art for the assistant to modify further, and may let the assistant try the design when the time comes. OPEN: a new form with its own stats or Araquanid with the boosts; the quest. **Unsettling throughout (user 2026-11-20):** the pines' bone shades go to a **sinister grey** in their depths; **blood-like stains** run down the cliffs from their tops and soak into the stone in blots (more round the sealed door); **Blood-red webbing in MonoMyth's Webbed Woods style, hung across the trees** (user 2026-11-20: a web on each tree looked strange; hang them across more of the trees, more naturally; webs on actual groups of trees, never in the open): sheets of web sag from tree to tree along the woods' edges (the north and south treelines, garlands from each crown to the next at about the same height, two or three threads deep, laced by MonoMyth's zig-zags, torn threads trailing), bulge out from tree to tree down the west woods' side and the trees closing the way east, link pines standing near each other or near a woods' edge (the pair on ring 1), MonoMyth's big sagging net across the narrow way north, small round webs only in the dead tree's branches and in the V between the trees closing the way south. Drawn a pixel at a time in the webbing's two colours (MonoMyth's, made old-blood red); the net is MonoMyth's (`web_net.png`, 0x886DD5C). Credit MonoMyth. **The blood webs mean something (user 2026-11-20):** they are signs of the **Hollow Hill guardian's** power over the woods (below).
     - **The farmhouse interior, mock v1 (user 2026-11-24: "Route 11's farmhouse will need some kind of interior next").** The farmhouse is Crown's thatched cottage (door at Route 11 (55, 14)); **Crown's own interior for that cottage** (its map 5.1, the room its door leads to; `assets/route11_reference/crown_cottage_interior_ref.png`) is the base: stone back wall, plank floor, pantry crates, dresser, bed, table and chairs, the round tub, the stone hearth. Made a farmhouse with **Pokemon Odyssey's barn** (its map 30.0: hay bales stacked in the corner by the door, loose straw on the boards, a barrel; `assets/odyssey_reference/pieces/barn_*.png`) and Route 11's pitchfork leant on the hay. Two variants (`assets/route11_reference/farmhouse_mock_v1.png`, `tools/art/route11/farmhouse_mock.py`): **A** with Crown's hearth (a farm kitchen); **B** without (Pelluca's houses had none, user 2026-11-19), a second bed for the family. 13x10, the mat at the bottom middle. Waiting on the user's choice.
     - **The farmhouse interior built (user 2026-11-24: "second one is better probably": variant B, no hearth, two beds).** `tools/art/route11/build_farmhouse.py` → **`Route11Farmhouse`** (`MAP_ROUTE11_FARMHOUSE`, 13x10, its own tilesets `route11_farmhouse(_tiles)`: 100 tiles, 35 metatiles), built as Pelluca's houses are (imgtiles; collision from the mock; the mat lifted onto the floor, its three cells south-arrow exits to Route 11 warp 0; the loose straw walked over). **Route 11:** the cottage's doorway (55, 14) is now a door (MB_NON_ANIMATED_DOOR, walkable; its metatile 0x281 is used by that cell alone) with warp 0 into the farmhouse; `build_route11.py` carries the door (`DOOR`) for any future rebuild. **Careful re-running `build_route11.py`:** its `write_map()` rewrites Pelluca's west-gate events and scripts and Route 11's connections from its own copy, which is older than later work (it dropped the Hollow Hill connection and Pelluca's road guards when tried); so this time only the door cell and the warp were patched into the committed Route 11 files. **Walked** (`tools/playtest/route11_farmhouse_walk.py`): up to the door, in onto the mat, by the table, at the foot of the beds, the hay corner, out by the mat back onto Route 11 (55, 15). All ok (`assets/route11_reference/ingame_farmhouse_walk.png`); save states regenerated; the Mt. Mirroh walks pass. ROM 95.95%. People (the farm family) come in stage 2.
     - **For the next Hollow Hill design sweep (user 2026-11-24, from a screenshot of another game's map: "I like these webbed rocks and the way the webs cover these trees, so you may want to study them"; `assets/hollowhill_reference/webbed_trees_and_rocks_user_ref.png`):** study its **webbed rocks** and **cobwebs draped over the tree canopies** for Hollow Hill's cursed, Ghost-drawing woods.
@@ -10344,7 +10351,7 @@ The cold-open letter was rewritten with the user (installed; text in `docs/chapt
 - New post: **"you will serve under me in the Ministry of Education."**
 - One subtle destiny hint: after the Trials right, "I suspect you will choose to."
 - Review method for every scene from here: first list what the scene must accomplish (bible beat + what later scenes rely on), then line-edit.
-- **Osrid's names on screen (user 2026-11-18):** when he speaks in public his label is **Nomad** (**without quotation marks since user 2026-11-28**: they read awkwardly in the text boxes; it was “Nomad”, quoted as a cover identity). In private (the cold-open reply, scenes alone with Cadmus) his label is **just the name the player signed with** — "Osrid" by default, "Aaaaa" if the player wrote that; no "Prince" prefix (user 2026-11-18). The shrine plaque also uses the signed name ("For Prince <name>, Keerin's Chosen"). The **Trainer Card** reads **Rainhawk Alban**, no quotation marks; a link partner's card keeps that player's own name. The name-entry field keeps the true name. The Start-menu entry that opens the card reads **ID Card** (user 2026-11-27; it read “Nomad” before), so no quotation marks are left anywhere on screen (user 2026-11-28). *(The card returns to the true name after the Act-V unmasking: TODO when that flag exists.)*
+- **Osrid's names on screen (user 2026-11-18):** when he speaks in public his label is **Nomad** (**without quotation marks since user 2026-11-28**: they read awkwardly in the text boxes; it was “Nomad”, quoted as a cover identity). In private (the cold-open reply, scenes alone with Cadmus) his label is **just the name the player signed with** — "Osrid" by default, "Aaaaa" if the player wrote that; no "Prince" prefix (user 2026-11-18). The shrine plaque also uses the signed name ("For Prince <name>, Valkeerin's Chosen"). The **Trainer Card** reads **Rainhawk Alban**, no quotation marks; a link partner's card keeps that player's own name. The name-entry field keeps the true name. The Start-menu entry that opens the card reads **ID Card** (user 2026-11-27; it read “Nomad” before), so no quotation marks are left anywhere on screen (user 2026-11-28). *(The card returns to the true name after the Act-V unmasking: TODO when that flag exists.)*
 - **Dock scene revised (user 2026-11-18):** the sailor now says "That's the one who held the beach at Sevii. Burned for it, they say." Cadmus asks "And the burns? Are they healing?" ("Does it still hurt?" was too offhand for a burned, scarred face); “Nomad” answers "Slowly. The mask helps."
 - **Lab briefing revised (user 2026-11-18), installed.** The public cover is now: **Nomad Alban, a Rainhawk and war hero of the Sevii campaign, and head of security for the Ministry of Education** (replaces "personal assistant" and the separate Academy head-of-security line). The post lets him travel freely, "few will interrogate you" (deliberately strong), and questioning his authority is questioning Cadmus's as Vizier of Education. He lives in the Academy dormitory "as the post requires". Cadmus explains the exile plan and his failure (see §5 / 04_protagonist_arc), says he now has a much clearer idea "of those I believe brought about Eldred's demise" (suspicion, not knowledge; he says "Eldred" because they were best friends), and ends "Your father would be proud." Osrid will not show his face: "...No. Not yet." Cadmus says "my Prince" throughout. The PokéLog is "given to every new Trainer".
 - **Starter note (user 2026-11-18):** the Teddiursa is the **Blue Moon Teddiursa** (the bible's name for the line → Bloodmoon Ursaluna); the note heading, its first line and the choice prompt say so.
@@ -10365,7 +10372,7 @@ The cold-open letter was rewritten with the user (installed; text in `docs/chapt
 
 ### 16.13 Dreamstone terminology `[user 2026-11-18]`
 - "Mega Dreamstone" is retired. **The Dreamstones** are exactly three (Silversun, Mt. Mirroh, Necropolis); the nine pieces of the Mt. Mirroh stone are **Dreamstone Shards** (never "fragments"); every other natural stone is a **lesser dreamstone** (lowercase); lowercase **dreamstone** is the material. Full definitions: Section 9 (13_cosmology_mechanics.md, "Terminology").
-- Time travel works with a Shard or even a lesser dreamstone; the dreamstone in *Dreamstone Mysteries* is a mid-sized lesser dreamstone, not one of the three. Cormor and Keerin reached his resting place in the distant past with **a particularly pure lesser dreamstone**.
+- Time travel works with a Shard or even a lesser dreamstone; the dreamstone in *Dreamstone Mysteries* is a mid-sized lesser dreamstone, not one of the three. Cormor and Valkeerin reached his resting place in the distant past with **a particularly pure lesser dreamstone**.
 - **Mega Stones are not dreamstone** and do not come from the Shard hunt (the v0.9.8 lines saying so are corrected in Sections 4/7 and the open questions): they are rare, valuable catalysts for specific Pokémon, excavated over the centuries, often by people looking for something else.
 - The rename also reconciled two pre-v0.9.14 passages (Section 8 and Section 9, "catalyst failure") that still said both the Tablets and Vessels cults burned "Dreamstone fragments" to dust; they now match the locked v0.9.14 canon (Tablets: hundreds of lesser dreamstones to dust; Vessels: the Mt. Mirroh Dreamstone shattered into the nine Shards).
 

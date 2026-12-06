@@ -4002,8 +4002,8 @@ PellucaCity_NPC10_Text_0:
 PellucaCity_NPC11_Text_0:
 # 1270 "data/maps/PellucaCity/scripts.pory"
 	.string "Worry is for tax collectors, friend.\p"
-	.string "“Three stones had Cormor, and Keerin at\n"
-	.string "his side...”\p"
+	.string "“Three stones had Cormor, and Valkeerin\n"
+	.string "at his side...”\p"
 	.string "There's a second verse, but it fell out\n"
 	.string "of the song long ago, and no one in all\l"
 	.string "Cormoria can give it back to me.$"
@@ -4126,8 +4126,8 @@ DR_PellucaCity_Arrival_Text_8:
 
 DR_PellucaCity_Arrival_Text_9:
 # 1475 "data/maps/PellucaCity/scripts.pory"
-	.string "For Prince {PLAYER}, Keerin's Chosen.\n"
-	.string "Wherever you are, come home.$"
+	.string "For Prince {PLAYER}, Valkeerin's\n"
+	.string "Chosen. Wherever you are, come home.$"
 
 DR_PellucaCity_Arrival_Text_10:
 # 1479 "data/maps/PellucaCity/scripts.pory"
@@ -4135,7 +4135,7 @@ DR_PellucaCity_Arrival_Text_10:
 
 DR_PellucaCity_ShrineKeeper_Text_0:
 # 1509 "data/maps/PellucaCity/scripts.pory"
-	.string "The night the twins were born, Keerin\n"
+	.string "The night the twins were born, Valkeerin\n"
 	.string "was seen over Silversun Palace. She\l"
 	.string "chose the boy, they said. First time in\l"
 	.string "generations.$"

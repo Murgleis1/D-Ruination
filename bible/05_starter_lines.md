@@ -183,7 +183,7 @@ Deep in the **far desert and surrounding mountains** of Cormoria lies an ancient
 **The Matriarch as a parallel to Cormor `[LOCKED v0.9.7]`:**
 
 The Tinkaton Matriarch occupies a *Pokemon-cosmological-tier longevity* slot that mirrors but does not duplicate Cormor's Avalon sleep (Section 9 — Cormor's True Status):
-- **Cormor sleeps** in a distant-past dreamstone-displaced location, awakening conditional on Keerin's judgment of cosmic need
+- **Cormor sleeps** in a distant-past dreamstone-displaced location, awakening conditional on Valkeerin's judgment of cosmic need
 - **The Matriarch sleeps** in an ancient cave in the deep desert, awakening conditional on a sufficient threat to her clan's territory
 
 **Both are ancient beings retreated into deep slumber. Both are still alive. Both can wake.** The Matriarch is *not* pact-blessed (she falls outside the Cormor-Lethys-Roma-Cogita Pact-Extended Longevity framework of Section 9); her longevity is *Pokemon-cosmological-tier ancient* — a different mechanism entirely.

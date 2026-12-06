@@ -286,21 +286,21 @@ Players can take *any combination* of three optional engagements before committi
   - **For Frigibax / Tinkatink-pickers:** requires a separate post-game visit to the Hermit's hermitage
   - Reward: the deepest cosmological lore in the project, with the Hermit's annotations contextualizing what the player is about to do at the Necropolis
 
-3. **The Mt. Silver / Future-Red Keerin Sidequest** `[LOCKED v0.9.4]` — **available only in Elite or Paragon difficulty modes** (Section 9 — Difficulty Modes; Section 7 — Future-Red entry; Section 9 — Keerin entry):
+3. **The Mt. Silver / Future-Red Valkeerin Sidequest** `[LOCKED v0.9.4]` — **available only in Elite or Paragon difficulty modes** (Section 9 — Difficulty Modes; Section 7 — Future-Red entry; Section 9 — Valkeerin entry):
   - **`[NEW canon — user 2026-12-05]` Valkeerin's test, "the past and the future", wins Dreamweaver.** Expanded below
     (*Valkeerin's Test — the Past and the Future*); the bullets that follow are the sidequest as locked in v0.9.4, and
     its Red fight is now the test's last battle.
-  - Player reaches Keerin in `[OPEN]` (specific chamber location)
-  - **`[user 2026-11-20]` Hollow Hill:** the trip to the distant future and the fight with Red happen **at Hollow Hill** (thinnest layer between dimensions, past and future), whose **summit unlocks only with Keerin in the party** (19_location_atlas.md). **`[OPEN]` reconcile:** with the Mt. Silver framing above (is Mt. Silver the future destination reached from Hollow Hill's summit, or replaced?) and with the order (Keerin joins *after* the fight here, but the summit needs Keerin in the party first).
-  - Keerin tests the player's worthiness by transporting them to the top of Mt. Silver from Kanto (via dreamstone temporal-cosmological displacement)
+  - Player reaches Valkeerin in `[OPEN]` (specific chamber location)
+  - **`[user 2026-11-20]` Hollow Hill:** the trip to the distant future and the fight with Red happen **at Hollow Hill** (thinnest layer between dimensions, past and future), whose **summit unlocks only with Valkeerin in the party** (19_location_atlas.md). **`[OPEN]` reconcile:** with the Mt. Silver framing above (is Mt. Silver the future destination reached from Hollow Hill's summit, or replaced?) and with the order (Valkeerin joins *after* the fight here, but the summit needs Valkeerin in the party first).
+  - Valkeerin tests the player's worthiness by transporting them to the top of Mt. Silver from Kanto (via dreamstone temporal-cosmological displacement)
   - Player faces **Future-Red** — multiverse-displaced older corrupted version of canonical Red — with **6 broken legendaries** (Mewtwo, Urshifu, Yveltal, Mega Rayquaza, Eternatus, Miraidon)
-  - Player allowed Keerin + 2 reserve Pokemon (3v6 disadvantage); fight is winnable through targeted Yveltal-counter strategy
-  - **Pre-battle dialogue from Keerin:** *"You must overcome the strongest Trainer of the future in order to have a future of your own. Let us see if you are as worthy as Cormor was."*
+  - Player allowed Valkeerin + 2 reserve Pokemon (3v6 disadvantage); fight is winnable through targeted Yveltal-counter strategy
+  - **Pre-battle dialogue from Valkeerin:** *"You must overcome the strongest Trainer of the future in order to have a future of your own. Let us see if you are as worthy as Cormor was."*
   - **Post-victory dialogue from Future-Red:** *"... so this is the power of the past. Interesting."*
-  - Player blacks out, returns to the original chamber, **Keerin joins the party**
-  - Keerin can ONLY be used during the post-Champion Necropolis operation — *not* during pre-Necropolis content
-  - **In Elite mode:** Keerin has Opportunist ability
-  - **In Paragon mode:** Keerin has Wonder Guard ability + perfect IVs + perfect EV spread
+  - Player blacks out, returns to the original chamber, **Valkeerin joins the party**
+  - Valkeerin can ONLY be used during the post-Champion Necropolis operation — *not* during pre-Necropolis content
+  - **In Elite mode:** Valkeerin has Opportunist ability
+  - **In Paragon mode:** Valkeerin has Wonder Guard ability + perfect IVs + perfect EV spread
 
   **Valkeerin's Test — the Past and the Future `[NEW canon — user 2026-12-05; fleshed out for later design]`**
 
@@ -320,11 +320,11 @@ Players can take *any combination* of three optional engagements before committi
   *What the bible already holds for each fight:*
   - **Red:** the Future-Red fight is designed (this sidequest's v0.9.4 bullets above; Section 16 — *Mt. Silver →
     Future-Red*): the shadowed older Red, silent until beaten, with Mewtwo, Urshifu (Rapid Strike), Yveltal, Mega
-    Rayquaza, Eternatus and Miraidon; Keerin plus two reserves (3v6); Keerin's line *"You must overcome the strongest
+    Rayquaza, Eternatus and Miraidon; Valkeerin plus two reserves (3v6); Valkeerin's line *"You must overcome the strongest
     Trainer of the future in order to have a future of your own. Let us see if you are as worthy as Cormor was."*; his
     line after defeat *"... so this is the power of the past. Interesting."*
   - **Cormor:** the man is fully written (Section 2 — founding myth and the pact; Section 9 — *Cormor's True Status*:
-    immortal, weary after three centuries, asleep in the distant past until Keerin wakes him). `[OPEN]` the battle
+    immortal, weary after three centuries, asleep in the distant past until Valkeerin wakes him). `[OPEN]` the battle
     itself (team, levels, setting, dialogue): no battle design for Cormor is in the bible as of 2026-12-05.
   - **Champion Mist (the Dreamstone Mysteries protagonist):** **his main team (user 2026-12-05)**, what the user takes
     to be his final canon team in Dreamstone Mysteries: **shiny ♂ Conkeldurr, Mega Aerodactyl, Hydrapple, Milotic,
@@ -347,7 +347,7 @@ Players can take *any combination* of three optional engagements before committi
 
   *Constraints any later design must keep:*
   - **Cormor's sleep stays an open question** (Section 9, Avalon / Schrödinger framing: "the story does NOT resolve
-    it", and only Keerin decides when he wakes). So the Cormor battle should not wake him in the present: e.g. Keerin
+    it", and only Valkeerin decides when he wakes). So the Cormor battle should not wake him in the present: e.g. Valkeerin
     takes the player down the same dreamstone path into the past, before the sleep, or Cormor is met as a memory held in
     a Dreamstone. `[OPEN]` which.
   - **The future must not be spoiled out of shape:** the DM protagonist is Professor Tenebris's old lab assistant, now
@@ -370,15 +370,15 @@ Players can take *any combination* of three optional engagements before committi
   - **His side of it:** he is the descendant-era Champion facing the Empire's Champion; Tenebris's letter is the thread
     (he is reading Cadmus's papers in his own time).
 
-  *Still open:* how the three battles run (healing between them, party rules beyond Red's 3v6, whether Keerin is in the
-  party for all three); whether Keerin joins *and* Dreamweaver is given, or one replaces the other; whether the test
+  *Still open:* how the three battles run (healing between them, party rules beyond Red's 3v6, whether Valkeerin is in the
+  party for all three); whether Valkeerin joins *and* Dreamweaver is given, or one replaces the other; whether the test
   stays Elite/Paragon-only now that the full seal needs the sword; and how Dreamweaver joins the Necropolis climax
   (Section 9, where the seal holds only "to a degree").
 
 **The maximal-engagement player path:** A player who completes all three optional engagements arrives at the Necropolis Assault with:
 - Their starter at coronation-tier bonus form (Mega Baxcalibur / Bloodmoon Ursaluna with Lunacy / Tinkaton with Divine Cuirass)
 - The full cosmological context from the Book of the Moon (knows what Phancero is, what the Treasures of Ruin actually are, what's truly at stake)
-- **Keerin in their party** (the cosmic-tier apex Pokemon — virtually invincible in Paragon mode)
+- **Valkeerin in their party** (the cosmic-tier apex Pokemon — virtually invincible in Paragon mode)
 
 **This is one of the most rewarding maximal-engagement player experiences in any Pokemon ROM hack.** Engaged players are *cosmologically equipped* for the climax.
 
@@ -400,7 +400,7 @@ Once the player commits to the Necropolis, the operation unfolds as a single con
 5. **The 7v9 final battle at the Distortion gate chamber** — **two consecutive double battles, no breaks, no healing between them:**
 
   **Battle 1: Player team + Ting-Lu vs Baradus's Stage 1 team (Section 8 — Baradus profile)**
-  - Player's main team (6 Pokemon, possibly including Keerin if the player completed her sidequest) + Ting-Lu (recently passed to Osrid) versus Baradus's 6: Shardik (shiny Beartic, Tough Claws), Abomasnow (Snow Warning), Aurorus (Refrigerate), Articuno (Snow Cloak), Froslass (Snow Cloak), Alolan Sandslash (Slush Rush)
+  - Player's main team (6 Pokemon, possibly including Valkeerin if the player completed her sidequest) + Ting-Lu (recently passed to Osrid) versus Baradus's 6: Shardik (shiny Beartic, Tough Claws), Abomasnow (Snow Warning), Aurorus (Refrigerate), Articuno (Snow Cloak), Froslass (Snow Cloak), Alolan Sandslash (Slush Rush)
   - Snow weather dominant. Whatever survives Battle 1 goes into Battle 2 with no recovery.
 
   **Battle 2 (immediately): Player team + Ting-Lu vs Baradus's Stage 2 team (Section 8 — Baradus profile)**
@@ -470,7 +470,7 @@ For implementation reference:
 - **~Act III:** 50-75% — Mt. Ceram beat (Sable's return, Koraidon destroys Chi-Yu's body), Reid's retirement, Beads Cult collapse
 - **~Act IV:** 75-85% — Trials 7-9, Nemo's reveal, Nemo's kidnapping, **Baradus's late-game discovery of the Necropolis Distortion gate** (`[OPEN]` exact mechanism)
 - **~Act V:** 85-95% — Paragon Gauntlet, 4 Viziers, Silas's identity-reveal moment, Rhydia Champion fight, **Hall of Fame unmasking sequence**, coronation as Regent-King + Champion, Baxcaliburite gift
-- **~Act VI:** 95-100% — **Three optional post-Champion engagements** (Ancient Cormoria starter bonus / Book of the Moon compilation / Mt. Silver Future-Red Keerin sidequest), then **the unified Necropolis Climactic Operation** (Necropolis Assault → Inner descent → Nemo's death → 7v9 final battle → Sealing ritual)
+- **~Act VI:** 95-100% — **Three optional post-Champion engagements** (Ancient Cormoria starter bonus / Book of the Moon compilation / Mt. Silver Future-Red Valkeerin sidequest), then **the unified Necropolis Climactic Operation** (Necropolis Assault → Inner descent → Nemo's death → 7v9 final battle → Sealing ritual)
 - **~Epilogue:** Variable — Veddev arc in Paldea, Eden recognition, marriage
 
 ---

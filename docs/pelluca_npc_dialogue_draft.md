@@ -6,7 +6,7 @@ sentences at most. *(flavour)* = a small detail the bible does not state, sittin
 ## Pelluca City
 - **Townswoman** (bridge): Masons out of Rivetshore raised this bridge, House Stone's men every one. Their guild has raised the toll on the coast road again, third time in two years. Where all that coin goes, none can say. *(flavour: the toll)*
 - **Adventurer:** I meant to cross the Hoya Delta and see the Ashland Labyrinth, but the Templars bar the east road and won't say why. Just as well, says my father. He's not trusted an Ashland since the Prince-Consort was murdered.
-- **Minstrel:** Worry is for tax collectors, friend. "Three stones had Cormor, and Keerin at his side..." There's a second verse, but it fell out of the song long ago, and no one in all Cormoria can give it back to me.
+- **Minstrel:** Worry is for tax collectors, friend. "Three stones had Cormor, and Valkeerin at his side..." There's a second verse, but it fell out of the song long ago, and no one in all Cormoria can give it back to me.
 - **Townswoman:** A new face! Have a care on the east road. There's a bend in the Hoya by the old altar where no boatman will tie up after dark, and none will say why.
 - **Townsman** (looking north): Templar riders, flying west for Mirroh. Third pair since morning. My cousin writes that the whole mountain groaned one night two winters past, and a strange light shone from the caves till dawn. *(flavour: the groan, the light)*
 - **Farmer** (Stantler): Easy, girl, leave the Academy's flowers be. Her dam came from the Vilethorn country, where two of the Albans' field hands walked into the woods last harvest and never walked out. The family raised no search. *(flavour: the field hands)*
@@ -45,7 +45,7 @@ the reading stand at (10, 3). Books may run longer than NPC lines (four to six s
 Empire's scholars know: the fairy-tale founding, never the hidden truth. Each bank keeps a subject.
 
 **Top left: the founding**
-1. *The Founding of Cormoria.* In the age before the Empire, when the tribes still wandered, a great darkness fell upon the land. A tribesman named Cormor went out against it with the beast Keerin at his side, and the darkness was driven from the world. From that deed he raised a kingdom, and the kingdom took his name. ¶ Someone has written in the margin, in a cramped hand: "Proof?"
+1. *The Founding of Cormoria.* In the age before the Empire, when the tribes still wandered, a great darkness fell upon the land. A tribesman named Cormor went out against it with the beast Valkeerin at his side, and the darkness was driven from the world. From that deed he raised a kingdom, and the kingdom took his name. ¶ Someone has written in the margin, in a cramped hand: "Proof?"
 2. *The Legacy of Cormor.* The old tales tell of three stones, the Legacy of Cormor, brought together in the hour of the darkness. What became of them after, no two tellers agree. Some say they were scattered to the corners of the realm, some that the House of Cormoria keeps them still.
 3. *Of the Concordance.* The great Houses of the old days bent the knee to Cormor on one condition: that the making of laws stay with them. So was the Nobility Concordance born. No ruler since has governed without its leave, and the scholars count this the true reason the Empire has stood so long.
 

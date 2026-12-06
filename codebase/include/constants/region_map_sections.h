@@ -227,7 +227,7 @@
 #define MAPSEC_DR_GLEAMDUSK_PRISON           0x68
 #define MAPSEC_DR_GRAYMOON_KEEP              0x69
 #define MAPSEC_DR_HOLLOW_HILL                0x6A
-#define MAPSEC_DR_KEERIN_SHRINE              0x6B
+#define MAPSEC_DR_VALKEERIN_SHRINE              0x6B
 #define MAPSEC_DR_MIRROH_NECROPOLIS          0x6C
 #define MAPSEC_DR_MORAY_ESTATE               0x6D
 #define MAPSEC_DR_NORTHPOINT_ACADEMY         0x6E

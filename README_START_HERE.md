@@ -36,7 +36,7 @@ dreamstone_ruination_handoff_v096/
 ### Scenario A: Starting a Fresh Claude Session
 
 1. Upload this entire handoff folder to the new Claude session (or extract the zip and upload pieces).
-2. Tell Claude: **"Read SESSION_HANDOFF.md first, then the bible, then DREAMSTONE_HANDOFF.md. Once you've read all three, we'll start [Phase 1: Tinkatink line / Phase 2: Joustroll-Jousteel-Keerin / etc.]."**
+2. Tell Claude: **"Read SESSION_HANDOFF.md first, then the bible, then DREAMSTONE_HANDOFF.md. Once you've read all three, we'll start [Phase 1: Tinkatink line / Phase 2: Joustroll-Jousteel-Valkeerin / etc.]."**
 3. Verify the new Claude can articulate:
    - What's locked vs open
    - The compile pipeline steps
@@ -59,7 +59,7 @@ The bible and DREAMSTONE_HANDOFF.md are the most important documents. They expla
 ### What's Been Built (Locked & Shipped)
 
 ✅ **Project bible v0.9.6** — ~5700 lines of locked design decisions covering:
-- Cosmology (Phancero, Cormor Dream-Weaver, Keerin, Treasures of Ruin)
+- Cosmology (Phancero, Cormor Dream-Weaver, Valkeerin, Treasures of Ruin)
 - Cormorian Empire worldbuilding (military ranks, noble houses, geography, recent history)
 - The three starter Pokemon lines (Frigibax, Teddiursa Blue Moon, Tinkatink) with stats, abilities, learnsets
 - Mega Evolution policy
@@ -78,7 +78,7 @@ The bible and DREAMSTONE_HANDOFF.md are the most important documents. They expla
 - Same pipeline as Teddiursa. Needs your design direction on color theme.
 - Bible currently has Tinkatink line as `[OPEN — awaiting user reference material]`.
 
-**Phase 2 — Joustroll / Jousteel / Keerin Integration** (significant engineering work)
+**Phase 2 — Joustroll / Jousteel / Valkeerin Integration** (significant engineering work)
 - Most sprite assets are in your asset library (`Possible_Assets_For_Dreamstone_Ruination.zip`).
 - Need: menu icons for Joustroll + Jousteel, overworld sprites for all three.
 - New species creation = species data, palettes, learnsets, INCBIN references, dex entries, cry sounds, evolution chains. Multi-file engineering work.

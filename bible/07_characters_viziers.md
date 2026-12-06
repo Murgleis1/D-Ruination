@@ -225,7 +225,7 @@ During one of Osrid's return visits to the lab in the early-to-mid game, **condi
 **Cadmus Umbra's ace is Jousteel**, nicknamed **Neptune** `[LOCKED]` (Water/Steel; see Section 9 — The Jousteel Line for full Pokemon data). Jousteel is *the* Pokemon species most closely identified with House Umbra — and uniquely so:
 
 - **The Jousteel line is cultivated *exclusively* by the Umbra family.** No other Cormorian noble house, no commoner, no foreign trainer, no wild population has access to the Jousteel line. (Even Archbishop **Ambrose Caymen** once tried to coerce the family into surrendering a Joustroll egg — he coveted a Jousteel of his own; House Umbra refused. See Section 7 — Ambrose.)
-- **The Jousteel line is the only known Pokemon species that exists *only* in Cormoria** (besides Keerin in legends).
+- **The Jousteel line is the only known Pokemon species that exists *only* in Cormoria** (besides Valkeerin in legends).
 - The line is *not* a singular individual ace passed down generationally — it is a *bred lineage* the Umbra family maintains as a family project. Each Umbra raises their own Joustroll → Jousteel partnership.
 - Cadmus's specific Jousteel (nicknamed **Neptune**) is his lifelong partner, raised from his Joustroll days. Their bond is *long-term family-tradition deep.*
 
@@ -258,11 +258,11 @@ At the egg-discovery beat, the player chooses one of two responses to the line *
 
 **Cadmus Umbra does NOT know the deep cosmological truth of Cormoria's founding.** Despite being the most learned scholar in Cormoria, despite being the Pokemon Philosopher, despite tutoring Rhydia from infancy — he carries only the *fairy-tale-level* version of the founding myth:
 
-- He knows that *Cormor Dream-Weaver fended off a great evil in the past alongside the legendary beast Keerin, and founded the nation from that event.*
+- He knows that *Cormor Dream-Weaver fended off a great evil in the past alongside the legendary beast Valkeerin, and founded the nation from that event.*
 - He treats this as *probably-true-but-uncertain* historical record — consistent with his philosophical character. An honest scholar acknowledges uncertainty about ancient history.
 - **He does not know:**
   - That the "great evil" has a name (Phancero) or what it actually was (Arceus's shadow-self made manifest)
-  - That Keerin was a celestial partner rather than a tool Cormor used
+  - That Valkeerin was a celestial partner rather than a tool Cormor used
   - That Cormor was originally a vengeance-driven tribesman rather than a heroic brigand
   - That the Treasures of Ruin are inverted dreamstones / Cormor's original sealing implements
   - That Missingno is Phancero's first incursion

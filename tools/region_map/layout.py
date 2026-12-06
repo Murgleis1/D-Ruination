@@ -27,7 +27,7 @@ LAYOUT = [
  ("Rivetshore City",        "city",   8, 11, 2, 1),
  ("Riptide Bridge",         "route",  8, 12, 1, 1),
  ("Windrunner Island",      "town",   8, 13, 2, 2),
- ("Keerin Shrine",          "town",  15, 11, 1, 1),
+ ("Valkeerin Shrine",          "town",  15, 11, 1, 1),
  # --- the capital and the north ---
  ("Silversun Palace",       "town",  13,  2, 1, 1),
  ("Silversun City",         "city",  12,  3, 2, 1),
