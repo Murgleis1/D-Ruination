@@ -334,8 +334,10 @@ Players can take *any combination* of three optional engagements before committi
       **Aerodactylite is a singular relic** (Section 9: "possibly the only Aerodactylite in the world", left in the
       Jalviss ruins; Section 16: "eventually circulated through other channels"). `[OPEN]` keep the overlap, or make it
       deliberate: the same stone, passed down two thousand years into Mist's hands.
-    - **Conkeldurr:** Wilhelm, the Attack stat-rival (Section 11, Principle 3, the six stat-rivals: Guts, Flame Orb). `[OPEN]`
-    - **Flutter Mane:** Madame Roma's locked team (Section 7; Booster Energy, Protosynthesis). `[OPEN]`
+    - **Conkeldurr:** was Wilhelm's, the Attack stat-rival; **resolved (user 2026-12-05): Wilhelm takes Machamp**, Mist
+      keeps Conkeldurr.
+    - **Flutter Mane:** Madame Roma's locked team (Section 7). **Resolved (user 2026-12-05): Mist keeps Flutter Mane and
+      Roma's is replaced** (her replacement `[OPEN]`, Section 7 — Roma's combat team).
     - **Hydrapple, Milotic, Zeraora:** no major Ruination character uses them. (Leftover Dreamstone Mysteries trainers
       still in the code do: DM's Champion Lynch and Gozliak have Hydrapple, DM's Eden has Milotic, Sherry has
       Aerodactyl, the Somber Admin Melea has Flutter Mane. They are DM-era characters, Mist's own world, not

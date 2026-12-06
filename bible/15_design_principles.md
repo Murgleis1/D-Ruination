@@ -139,16 +139,18 @@ The six recurring stat-rivals are **graduates of Cadmus Umbra's academy** — a 
 | Dondozo | Water | Unaware | Leftovers | Curse / Wave Crash / Body Press / Rest |
 | Copperajah | Steel | Sheer Force | Leftovers | Heavy Slam / Earthquake / Play Rough / Stealth Rock |
 
-**2 — Wilhelm, "One Blow" (Attack).** Every hit a kill shot — raw Attack behind Choice Band and Swords Dance, backed by priority (Bullet Punch, Mach Punch, Extreme Speed) so nothing outruns the hammer.
+**2 — Wilhelm, "One Blow" (Attack).** Every hit a kill shot — raw Attack behind Choice Band and Swords Dance, backed by priority (Bullet Punch, Extreme Speed) so nothing outruns the hammer.
 
 | Pokémon | Type | Ability | Item | Moves |
 |---|---|---|---|---|
 | **Rampardos** (ace) | Rock | Sheer Force | Choice Scarf | Head Smash / Earthquake / Zen Headbutt / Stone Edge |
 | Metagross | Steel/Psychic | Tough Claws | Choice Band | Meteor Mash / Bullet Punch / Earthquake / Ice Punch |
-| Conkeldurr | Fighting | Guts | Flame Orb | Mach Punch / Drain Punch / Knock Off / Facade |
+| Machamp | Fighting | Guts | Flame Orb | Bullet Punch / Drain Punch / Knock Off / Facade |
 | Galarian Darmanitan | Ice | Gorilla Tactics | Choice Band | Icicle Crash / Flare Blitz / U-turn / Earthquake |
 | Rhyperior | Ground/Rock | Solid Rock | Assault Vest | Earthquake / Stone Edge / Megahorn / Ice Punch |
 | Dragonite | Dragon/Flying | Multiscale | Heavy-Duty Boots | Dragon Dance / Extreme Speed / Outrage / Earthquake |
+
+*Changed (user 2026-12-05):* **Machamp replaces Conkeldurr**, which is Champion Mist's (Section 14, Valkeerin's Test). Same Guts / Flame Orb Facade role; Machamp has no Mach Punch, so **Bullet Punch** (a Machop-line egg move) is its priority, with Metagross's.
 
 **3 — Kubrec, "the Immovable" (Defense).** A physical wall you can neither break nor out-stall — Iron Defense and Cotton Guard converted into offense through Body Press, with Foul Play and Storm Drain punishing whatever you commit.
 

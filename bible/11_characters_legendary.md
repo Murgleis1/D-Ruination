@@ -253,7 +253,11 @@ Roma has a named ace Pokémon that accompanies her in overworld appearances. The
 | **Jirachi** | Steel/Psychic | Serene Grace | Leftovers | Doom Desire / Wish / U-turn / Protect |
 | **Spectrier** | Ghost | Grim Neigh | Heavy-Duty Boots | Shadow Ball / Will-O-Wisp / Parting Shot / Perish Song |
 | **Flutter Mane** | Ghost/Fairy | Protosynthesis | Booster Energy | Moonblast / Shadow Ball / Thunder Wave / Protect |
+
 | **Cradily** | Rock/Grass | Storm Drain | Leftovers | Stealth Rock / Giga Drain / Recover / Protect |
+
+
+`[TO REPLACE — user 2026-12-05]` **Flutter Mane goes to Champion Mist** (Section 14, Valkeerin's Test); Roma's sixth slot needs a new Pokémon that keeps its job (her one Fairy answer to Dark, a cosmic-tier piece, Thunder Wave support).
 
 - **Five clocks at once:** three delayed strikes (Future Sight from Munkidori + Sigilyph, Doom Desire from Jirachi); Yawn (Sigilyph) forcing a switch straight into the inbound Future Sight; and Perish Song (Spectrier) as a three-turn death sentence. Underneath: Protect on five of six, Magic Guard / Roost / Recover / Wish sustaining her, Thunder Wave + Will-O-Wisp slowing the player, Stealth Rock + Toxic Chain chipping. She does not out-damage the player — she runs out the clock on a future she set turns ago.
 - **Per-party overrides** (allowed; moves exist in-fork, assignment free): Sigilyph's **Future Sight** and **Yawn**; Spectrier's **Parting Shot** and **Perish Song**. Everything else is native (Munkidori's Future Sight is native).

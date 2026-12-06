@@ -4501,7 +4501,11 @@ Roma has a named ace Pokémon that accompanies her in overworld appearances. The
 | **Jirachi** | Steel/Psychic | Serene Grace | Leftovers | Doom Desire / Wish / U-turn / Protect |
 | **Spectrier** | Ghost | Grim Neigh | Heavy-Duty Boots | Shadow Ball / Will-O-Wisp / Parting Shot / Perish Song |
 | **Flutter Mane** | Ghost/Fairy | Protosynthesis | Booster Energy | Moonblast / Shadow Ball / Thunder Wave / Protect |
+
 | **Cradily** | Rock/Grass | Storm Drain | Leftovers | Stealth Rock / Giga Drain / Recover / Protect |
+
+
+`[TO REPLACE — user 2026-12-05]` **Flutter Mane goes to Champion Mist** (Section 14, Valkeerin's Test); Roma's sixth slot needs a new Pokémon that keeps its job (her one Fairy answer to Dark, a cosmic-tier piece, Thunder Wave support).
 
 - **Five clocks at once:** three delayed strikes (Future Sight from Munkidori + Sigilyph, Doom Desire from Jirachi); Yawn (Sigilyph) forcing a switch straight into the inbound Future Sight; and Perish Song (Spectrier) as a three-turn death sentence. Underneath: Protect on five of six, Magic Guard / Roost / Recover / Wish sustaining her, Thunder Wave + Will-O-Wisp slowing the player, Stealth Rock + Toxic Chain chipping. She does not out-damage the player — she runs out the clock on a future she set turns ago.
 - **Per-party overrides** (allowed; moves exist in-fork, assignment free): Sigilyph's **Future Sight** and **Yawn**; Spectrier's **Parting Shot** and **Perish Song**. Everything else is native (Munkidori's Future Sight is native).
@@ -6893,8 +6897,10 @@ Players can take *any combination* of three optional engagements before committi
       **Aerodactylite is a singular relic** (Section 9: "possibly the only Aerodactylite in the world", left in the
       Jalviss ruins; Section 16: "eventually circulated through other channels"). `[OPEN]` keep the overlap, or make it
       deliberate: the same stone, passed down two thousand years into Mist's hands.
-    - **Conkeldurr:** Wilhelm, the Attack stat-rival (Section 11, Principle 3, the six stat-rivals: Guts, Flame Orb). `[OPEN]`
-    - **Flutter Mane:** Madame Roma's locked team (Section 7; Booster Energy, Protosynthesis). `[OPEN]`
+    - **Conkeldurr:** was Wilhelm's, the Attack stat-rival; **resolved (user 2026-12-05): Wilhelm takes Machamp**, Mist
+      keeps Conkeldurr.
+    - **Flutter Mane:** Madame Roma's locked team (Section 7). **Resolved (user 2026-12-05): Mist keeps Flutter Mane and
+      Roma's is replaced** (her replacement `[OPEN]`, Section 7 — Roma's combat team).
     - **Hydrapple, Milotic, Zeraora:** no major Ruination character uses them. (Leftover Dreamstone Mysteries trainers
       still in the code do: DM's Champion Lynch and Gozliak have Hydrapple, DM's Eden has Milotic, Sherry has
       Aerodactyl, the Somber Admin Melea has Flutter Mane. They are DM-era characters, Mist's own world, not
@@ -7169,16 +7175,18 @@ The six recurring stat-rivals are **graduates of Cadmus Umbra's academy** — a 
 | Dondozo | Water | Unaware | Leftovers | Curse / Wave Crash / Body Press / Rest |
 | Copperajah | Steel | Sheer Force | Leftovers | Heavy Slam / Earthquake / Play Rough / Stealth Rock |
 
-**2 — Wilhelm, "One Blow" (Attack).** Every hit a kill shot — raw Attack behind Choice Band and Swords Dance, backed by priority (Bullet Punch, Mach Punch, Extreme Speed) so nothing outruns the hammer.
+**2 — Wilhelm, "One Blow" (Attack).** Every hit a kill shot — raw Attack behind Choice Band and Swords Dance, backed by priority (Bullet Punch, Extreme Speed) so nothing outruns the hammer.
 
 | Pokémon | Type | Ability | Item | Moves |
 |---|---|---|---|---|
 | **Rampardos** (ace) | Rock | Sheer Force | Choice Scarf | Head Smash / Earthquake / Zen Headbutt / Stone Edge |
 | Metagross | Steel/Psychic | Tough Claws | Choice Band | Meteor Mash / Bullet Punch / Earthquake / Ice Punch |
-| Conkeldurr | Fighting | Guts | Flame Orb | Mach Punch / Drain Punch / Knock Off / Facade |
+| Machamp | Fighting | Guts | Flame Orb | Bullet Punch / Drain Punch / Knock Off / Facade |
 | Galarian Darmanitan | Ice | Gorilla Tactics | Choice Band | Icicle Crash / Flare Blitz / U-turn / Earthquake |
 | Rhyperior | Ground/Rock | Solid Rock | Assault Vest | Earthquake / Stone Edge / Megahorn / Ice Punch |
 | Dragonite | Dragon/Flying | Multiscale | Heavy-Duty Boots | Dragon Dance / Extreme Speed / Outrage / Earthquake |
+
+*Changed (user 2026-12-05):* **Machamp replaces Conkeldurr**, which is Champion Mist's (Section 14, Valkeerin's Test). Same Guts / Flame Orb Facade role; Machamp has no Mach Punch, so **Bullet Punch** (a Machop-line egg move) is its priority, with Metagross's.
 
 **3 — Kubrec, "the Immovable" (Defense).** A physical wall you can neither break nor out-stall — Iron Defense and Cotton Guard converted into offense through Body Press, with Foul Play and Storm Drain punishing whatever you commit.
 
