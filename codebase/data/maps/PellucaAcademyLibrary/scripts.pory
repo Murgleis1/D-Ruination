@@ -83,7 +83,7 @@ script DR_Lib_Dragons {
 }
 
 script DR_Lib_Guilds {
-    msgbox(format("“The Merchant Guilds.”\pTwo guilds rule the Empire's trade. Sylphon & Stone deals in all a trainer needs, from balls and tonics to the hauling of Pokémon; Amber-Letz deals in bread, cloth and the goods of the household.\pA loose sheet of figures is tucked in the back. Someone has circled one sum in red ink and written beside it: “Where?”"), MSGBOX_SIGN)
+    msgbox(format("“The Merchant Guilds.”\pTwo guilds rule the Empire's trade. Sylphon & Stone deals in all a trainer needs, from spheres and tonics to the hauling of Pokémon; Amber-Letz deals in bread, cloth and the goods of the household.\pA loose sheet of figures is tucked in the back. Someone has circled one sum in red ink and written beside it: “Where?”"), MSGBOX_SIGN)
     end
 }
 

@@ -325,7 +325,7 @@ DR_Lib_Guilds_Text_0:
 	.string "“The Merchant Guilds.”\p"
 	.string "Two guilds rule the Empire's trade.\n"
 	.string "Sylphon & Stone deals in all a trainer\l"
-	.string "needs, from balls and tonics to the\l"
+	.string "needs, from spheres and tonics to the\l"
 	.string "hauling of Pokémon; Amber-Letz deals in\l"
 	.string "bread, cloth and the goods of the\l"
 	.string "household.\p"
