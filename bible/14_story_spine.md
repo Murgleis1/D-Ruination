@@ -326,8 +326,20 @@ Players can take *any combination* of three optional engagements before committi
   - **Cormor:** the man is fully written (Section 2 — founding myth and the pact; Section 9 — *Cormor's True Status*:
     immortal, weary after three centuries, asleep in the distant past until Keerin wakes him). `[OPEN]` the battle
     itself (team, levels, setting, dialogue): no battle design for Cormor is in the bible as of 2026-12-05.
-  - **Champion Mist (the Dreamstone Mysteries protagonist):** nothing yet beyond who he is and his name. **To be designed
-    later (user):** everything else.
+  - **Champion Mist (the Dreamstone Mysteries protagonist):** **his main team (user 2026-12-05)**, what the user takes
+    to be his final canon team in Dreamstone Mysteries: **shiny ♂ Conkeldurr, Mega Aerodactyl, Hydrapple, Milotic,
+    Zeraora, Flutter Mane.** Sets, levels, setting and dialogue are to be designed later.
+    *Overlap check (2026-12-05)* against every major team in the bible and every Ruination trainer:
+    - **Mega Aerodactyl:** Falco Raptora's Trial 5 Mega slot (Section 7; Aerodactylite, Lv 47). And the
+      **Aerodactylite is a singular relic** (Section 9: "possibly the only Aerodactylite in the world", left in the
+      Jalviss ruins; Section 16: "eventually circulated through other channels"). `[OPEN]` keep the overlap, or make it
+      deliberate: the same stone, passed down two thousand years into Mist's hands.
+    - **Conkeldurr:** Wilhelm, the Attack stat-rival (Section 11, Principle 3, the six stat-rivals: Guts, Flame Orb). `[OPEN]`
+    - **Flutter Mane:** Madame Roma's locked team (Section 7; Booster Energy, Protosynthesis). `[OPEN]`
+    - **Hydrapple, Milotic, Zeraora:** no major Ruination character uses them. (Leftover Dreamstone Mysteries trainers
+      still in the code do: DM's Champion Lynch and Gozliak have Hydrapple, DM's Eden has Milotic, Sherry has
+      Aerodactyl, the Somber Admin Melea has Flutter Mane. They are DM-era characters, Mist's own world, not
+      Ruination's cast.)
 
   *Constraints any later design must keep:*
   - **Cormor's sleep stays an open question** (Section 9, Avalon / Schrödinger framing: "the story does NOT resolve
