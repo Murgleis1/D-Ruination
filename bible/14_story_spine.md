@@ -339,7 +339,7 @@ Players can take *any combination* of three optional engagements before committi
     - **Conkeldurr:** was Wilhelm's, the Attack stat-rival; **resolved (user 2026-12-05): Wilhelm takes Machamp**, Mist
       keeps Conkeldurr.
     - **Flutter Mane:** Madame Roma's locked team (Section 7). **Resolved (user 2026-12-05): Mist keeps Flutter Mane and
-      Roma's is replaced** (her replacement `[OPEN]`, Section 7 — Roma's combat team).
+      Roma's is replaced by Tapu Lele** (Section 7 — Roma's combat team).
     - **Hydrapple, Milotic, Zeraora:** no major Ruination character uses them. (Leftover Dreamstone Mysteries trainers
       still in the code do: DM's Champion Lynch and Gozliak have Hydrapple, DM's Eden has Milotic, Sherry has
       Aerodactyl, the Somber Admin Melea has Flutter Mane. They are DM-era characters, Mist's own world, not

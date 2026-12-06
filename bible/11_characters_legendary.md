@@ -244,7 +244,7 @@ Roma has a named ace Pokémon that accompanies her in overworld appearances. The
 
 **Her ace — shiny Munkidori "Tiresias" `[LOCKED v0.9.9]`:** Roma's bonded ace is a **shiny Munkidori** named **Tiresias** — after the long-lived seer of myth consulted by kings across generations, a mirror of Roma's own role advising every ruler from Cormor to Rhydia. Munkidori's glowing third eye renders her farseer gift as a living creature. Per her ace-bond register (*measured, oracular, with flashes of warmth*), Tiresias is not a power-flex but her one constant companion: **Roma met him while astral-traveling as a child** — a thread tied directly to her miko (spirit-medium) origin — and across the centuries he has been her spiritual guide, partner, and anchor through all the loss she has outlived. `[OPEN]` the fuller backstory of the astral-plane meeting (deferred for later authoring).
 
-**Roma's combat team — "the future is already written" `[LOCKED v0.9.9]`:** A control/clock team that weaponizes time itself — the mechanical expression of an omniscient soothsayer. She stacks multiple independent timers, then stalls behind near-unkillable walls until they all come due at once. It blends her three threads: the omniscience/future engine, the Langerin Ghost lineage (Spectrier, Flutter Mane), and her fossil-reviver identity (Cradily a literal revival; Flutter Mane the Ancient Paradox). She is *not* locked into Ghost.
+**Roma's combat team — "the future is already written" `[LOCKED v0.9.9]`:** A control/clock team that weaponizes time itself — the mechanical expression of an omniscient soothsayer. She stacks multiple independent timers, then stalls behind near-unkillable walls until they all come due at once. It blends her three threads: the omniscience/future engine, the Langerin Ghost lineage (Spectrier), Tapu Lele's Psychic Terrain, and her fossil-reviver identity (Cradily a literal revival; Flutter Mane the Ancient Paradox). She is *not* locked into Ghost.
 
 | Pokémon | Type | Ability | Item | Moves |
 |---|---|---|---|---|
@@ -252,16 +252,16 @@ Roma has a named ace Pokémon that accompanies her in overworld appearances. The
 | **Sigilyph** | Psychic/Flying | Magic Guard | Leftovers | Future Sight / Yawn / Roost / Protect |
 | **Jirachi** | Steel/Psychic | Serene Grace | Leftovers | Doom Desire / Wish / U-turn / Protect |
 | **Spectrier** | Ghost | Grim Neigh | Heavy-Duty Boots | Shadow Ball / Will-O-Wisp / Parting Shot / Perish Song |
-| **Flutter Mane** | Ghost/Fairy | Protosynthesis | Booster Energy | Moonblast / Shadow Ball / Thunder Wave / Protect |
+| **Tapu Lele** | Psychic/Fairy | Psychic Surge | Terrain Extender | Moonblast / Psyshock / Thunder Wave / Protect |
 | **Cradily** | Rock/Grass | Storm Drain | Leftovers | Stealth Rock / Giga Drain / Recover / Protect |
 
 
-`[TO REPLACE — user 2026-12-05]` **Flutter Mane goes to Champion Mist** (Section 14, Valkeerin's Test); Roma's sixth slot needs a new Pokémon that keeps its job (her one Fairy answer to Dark, a cosmic-tier piece, Thunder Wave support).
+**Changed (user 2026-12-05): Tapu Lele replaces Flutter Mane**, which goes to Champion Mist (Section 14, Valkeerin's Test). It keeps the slot's job: her one Fairy answer to Dark and a cosmic-tier piece (an island guardian deity). Psychic Surge powers her team's Psychic attacks and blocks priority against her grounded Pokémon (the Dark player's Sucker Punch); Terrain Extender makes the terrain last eight turns, one more clock. Thunder Wave is a per-party override (Tapu Lele doesn't learn it).
 
 - **Five clocks at once:** three delayed strikes (Future Sight from Munkidori + Sigilyph, Doom Desire from Jirachi); Yawn (Sigilyph) forcing a switch straight into the inbound Future Sight; and Perish Song (Spectrier) as a three-turn death sentence. Underneath: Protect on five of six, Magic Guard / Roost / Recover / Wish sustaining her, Thunder Wave + Will-O-Wisp slowing the player, Stealth Rock + Toxic Chain chipping. She does not out-damage the player — she runs out the clock on a future she set turns ago.
-- **Per-party overrides** (allowed; moves exist in-fork, assignment free): Sigilyph's **Future Sight** and **Yawn**; Spectrier's **Parting Shot** and **Perish Song**. Everything else is native (Munkidori's Future Sight is native).
-- **Intentional weakness:** stacked Psychic/Ghost makes a strong **Dark**-type the way to disrupt the oracle — Flutter Mane (Fairy) is her only answer. You beat the prophet by being the one thing she would rather not foresee.
-- **Tier note:** half the team is cosmic-tier (Jirachi / Spectrier / Flutter Mane), fitting the woman who bargained with Giratina and Marshadow; her signature (Munkidori) and her fossil (Cradily) are deliberately non-legendary, keeping her true bond personal. `[OPEN]` exact levels (peer vs above-cap; recommend high given her cosmic status) and whether/when she is challengeable in combat.
+- **Per-party overrides** (allowed; moves exist in-fork, assignment free): Sigilyph's **Future Sight** and **Yawn**; Spectrier's **Parting Shot** and **Perish Song**; Tapu Lele's **Thunder Wave**. Everything else is native (Munkidori's Future Sight is native).
+- **Intentional weakness:** stacked Psychic/Ghost makes a strong **Dark**-type the way to disrupt the oracle — Tapu Lele (Fairy) is her only answer. You beat the prophet by being the one thing she would rather not foresee.
+- **Tier note:** half the team is cosmic-tier (Jirachi / Spectrier / Tapu Lele), fitting the woman who bargained with Giratina and Marshadow; her signature (Munkidori) and her fossil (Cradily) are deliberately non-legendary, keeping her true bond personal. `[OPEN]` exact levels (peer vs above-cap; recommend high given her cosmic status) and whether/when she is challengeable in combat.
 `[OPEN]` Interaction-dialog beats — likely tied to the royal court visits, the fossil-revival scenes, and the late-game Cormor-status hints
 
 ### Future-Red — The Multiverse-Displaced Strongest Trainer `[LOCKED v0.9.4]`
