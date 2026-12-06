@@ -6897,8 +6897,12 @@ Players can take *any combination* of three optional engagements before committi
   - **Red's fight is the hardest and comes last**; the DM protagonist's must sit between Cormor's and Red's in strength.
 
   *Design prompts for the Dreamstone Mysteries protagonist fight (suggestions only, not canon):*
-  - **Name:** DM lets the player name him; options are DM's default name if it has one, a title in place of a name
-    ("the Champion of Cormoria"), or a new canon name.
+  - **Name:** **Dreamstone Mysteries has no canon names for its protagonists** (checked in the DM source,
+    github.com/dsmyst/dreamstone-mysteries, 2026-12-05): the player signs Tenebris's employee form with a name of their
+    own, the preset name for both genders is just "Trainer" (Emerald's preset name lists are commented out), and the
+    "photograph" step offers five looks, **BOY, GIRL, PSYCHIC, BREEDER and LASS** (`src/main_menu.c`,
+    `sMenuActions_Gender`); the blue-haired player character is the DM author's own sprite. In game he is a "Research
+    Associate" of Tenebris's lab. Options: a new canon name, or a title in place of one ("the Champion of Cormoria").
   - **Team:** Pokémon of his own era (the DM region's species and his DM starter line), perhaps Future Paradoxes to
     carry "the future", answering Cormor's past with the age that follows.
   - **Setting:** a place DM players know, seen as it is in his day (Section 11's DM-nostalgia principle), such as the
