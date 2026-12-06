@@ -237,6 +237,7 @@ Full description in Section 2 (Mega Evolution policy in Cormoria). Brief mechani
 - Recovery is potentially a late-game side quest `[OPEN — specifics]`
 - A cursed artifact: it triggered the Mega Evolution that destroyed its discovering family
 - Politically sensitive: any wielder of Mega Aerodactyl would require state sanction (and a *good* reason given the Jalviss disaster context)
+- **Easter egg (user 2026-12-05):** two thousand years on, in Dreamstone Mysteries, Mist receives an Aerodactylite from an old woman of Mirroh who found it buried in the mountains: very possibly this same stone, which Falco holds in the Empire (Section 14, Valkeerin's Test — Champion Mist's team)
 
 ### Ravage — Guzzlord's Signature Custom Move `[LOCKED]`
 

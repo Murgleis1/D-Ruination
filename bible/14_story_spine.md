@@ -332,8 +332,10 @@ Players can take *any combination* of three optional engagements before committi
     *Overlap check (2026-12-05)* against every major team in the bible and every Ruination trainer:
     - **Mega Aerodactyl:** Falco Raptora's Trial 5 Mega slot (Section 7; Aerodactylite, Lv 47). And the
       **Aerodactylite is a singular relic** (Section 9: "possibly the only Aerodactylite in the world", left in the
-      Jalviss ruins; Section 16: "eventually circulated through other channels"). `[OPEN]` keep the overlap, or make it
-      deliberate: the same stone, passed down two thousand years into Mist's hands.
+      Jalviss ruins; Section 16: "eventually circulated through other channels"). **Kept, as an Easter egg (user
+      2026-12-05):** in Dreamstone Mysteries, Mist receives the Aerodactylite from **an old woman living in Mirroh who
+      found it buried in the mountains**. It may well be **the very same stone**, in two trainers' hands two thousand
+      years apart: Falco's in the Empire, Mist's in his day.
     - **Conkeldurr:** was Wilhelm's, the Attack stat-rival; **resolved (user 2026-12-05): Wilhelm takes Machamp**, Mist
       keeps Conkeldurr.
     - **Flutter Mane:** Madame Roma's locked team (Section 7). **Resolved (user 2026-12-05): Mist keeps Flutter Mane and
