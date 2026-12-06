@@ -240,444 +240,164 @@ static const u8 sText_ColorGreen[] = _("{COLOR}{GREEN}");
 static const u8 sText_AZ[] = _(" A-Z");
 
 ///////////////////////////////////////////////////////////////////////////////
-//////////////////////BEGIN SUBQUEST CUSTOMIZATION/////////////////////////////
-
-//Declaration of subquest structures. Edits to subquests are made here.
+// Dreamstone Ruination's quests (user 2026-12-06; text: docs/quest_log_text_draft.md, Osrid's own voice: the log is a
+// reflection of his own mind). A step whose name is NULL is not written yet (a later chapter): it reads "??????"
+// even when it is the current step. Steps run in order: the current step is the first one not completed.
 #define sub_quest(i, n, d, m, s, st, t) {.id = i, .name = n, .desc = d, .map = m, .sprite = s, .spritetype = st, .type = t}
-static const struct SubQuest sSubQuests1[QUEST_1_SUB_COUNT] =
+#define future_step(i) sub_quest(i, NULL, NULL, NULL, 0, 0, sText_Empty)
+
+static const u8 sMap_Necropolis[] = _("Mirroh Necropolis");
+static const u8 sMap_MtMirroh[] = _("Mt. Mirroh");
+static const u8 sMap_Harbour[] = _("Pelluca Harbour");
+static const u8 sMap_Valley[] = _("Pelluca Valley");
+static const u8 sMap_Route11[] = _("Route 11");
+static const u8 sMap_HollowHill[] = _("Hollow Hill");
+static const u8 sMap_Citadel[] = _("Templar Citadel");
+static const u8 sMap_Mirroh[] = _("Mirroh");
+static const u8 sMap_Academy[] = _("Pelluca Academy");
+
+static const u8 sName_Road[] = _("The Road of Trials");
+static const u8 sDesc_Road[] = _("As Nomad Alban, I must win all nine\nTrials of the Champion Initiative.");
+static const u8 sDone_Road[] = _("All nine badges are mine.");
+static const u8 sStep_RoadWraith[] = _("The Wraith Badge");
+static const u8 sStepD_RoadWraith[] = _("Lord Kimaris keeps the First Trial,\nbeyond the Lake of Lament.");
+
+static const u8 sName_Legacy[] = _("Cormor's Legacy");
+static const u8 sDesc_Legacy[] = _("The Vizier's true charge: find the nine\nDreamstone Shards before the cults do.");
+static const u8 sDone_Legacy[] = _("All nine Shards are found.");
+static const u8 sStep_LegacyFirst[] = _("The First Shard");
+static const u8 sStepD_LegacyFirst[] = _("The Sword Cult hunts a Shard on Mt.\nMirroh. I mean to find it first.");
+
+static const u8 sName_Burglar[] = _("Burglar in the Valley");
+static const u8 sDesc_Burglar[] = _("A burglar robbed an old man by the\nTavern and fled, dropping coins.");
+static const u8 sDone_Burglar[] = _("I caught the burglar, and the old man\ngave me an egg for my trouble.");
+static const u8 sStep_BurglarCoins[] = _("Follow the dropped coins");
+static const u8 sStepD_BurglarCoins[] = _("Coins glint in the sand where the\nburglar ran.");
+static const u8 sStep_BurglarCatch[] = _("Catch the burglar");
+static const u8 sStepD_BurglarCatch[] = _("The trail ends by House Umbra's sealed\ndoor in the cliff.");
+static const u8 sStep_BurglarReturn[] = _("Return to the old man");
+static const u8 sStepD_BurglarReturn[] = _("I have his purse and his key. He'll be by\nthe Tavern.");
+
+static const u8 sName_Catch[] = _("An Unexpected Catch");
+static const u8 sDesc_Catch[] = _("A fisherman hooked a rare Water-type,\nbut it broke free and fled into town.");
+static const u8 sDone_Catch[] = _("It was a Wimpod. The fisherman gave me\nhis Old Rod.");
+static const u8 sStep_CatchFountain[] = _("Search the fountain");
+static const u8 sStepD_CatchFountain[] = _("Something wet has been seen about the\nfountain.");
+static const u8 sStep_CatchWell[] = _("Search the well");
+static const u8 sStepD_CatchWell[] = _("It fled again. There are wet tracks by\nthe well.");
+static const u8 sStep_CatchPond[] = _("Search the pond");
+static const u8 sStepD_CatchPond[] = _("Once more it ran, this time toward the\npond.");
+
+static const u8 sName_Rufflet[] = _("Retrieving the Rufflet");
+static const u8 sDesc_Rufflet[] = _("Marauders stole the Emergent Rufflet\nthat Loulan was raising.");
+static const u8 sDone_Rufflet[] = _("The Rufflet chose me, and Loulan let it\nstay.");
+static const u8 sStep_RuffletChase[] = _("Chase the Marauders");
+static const u8 sStepD_RuffletChase[] = _("They ran for Hollow Hill with the chick.");
+static const u8 sStep_RuffletReturn[] = _("Return to Loulan");
+static const u8 sStepD_RuffletReturn[] = _("The Rufflet is safe. Loulan will be at\nthe Templar Citadel.");
+
+static const u8 sName_Altar[] = _("The Frozen Altar");
+static const u8 sDesc_Altar[] = _("A passage of ice runs beneath the\nruined church, down to an old altar.");
+static const u8 sDone_Altar[] = _("Archbishop Ambrose rewarded me from\nthe Templars' reliquary.");
+static const u8 sStep_AltarIce[] = _("Cross the cracking ice");
+static const u8 sStepD_AltarIce[] = _("The ice cracks wherever I tread. One\nwrong step, and I must begin again.");
+static const u8 sStep_AltarAwaken[] = _("Awaken the altar");
+static const u8 sStepD_AltarAwaken[] = _("An altar of Arceus lies sealed in the\nice.");
+static const u8 sStep_AltarOpal[] = _("Bring the Opal to Ambrose");
+static const u8 sStepD_AltarOpal[] = _("A Sparkling Opal fell from the ice.\nArchbishop Ambrose should see it.");
+
+static const u8 sName_Candle[] = _("The Midnight Candle");
+static const u8 sDesc_Candle[] = _("Every night the chapel candles in\nMirroh go out, with no draught to blame.");
+static const u8 sDone_Candle[] = _("A Litwick was the candle thief. The\nflames burn true now.");
+static const u8 sStep_CandleVigil[] = _("Keep vigil in the chapel");
+static const u8 sStepD_CandleVigil[] = _("The priest asked me to stay the night\nand see what comes for the flames.");
+static const u8 sStep_CandleFlame[] = _("Corner the violet flame");
+static const u8 sStepD_CandleFlame[] = _("One flame burns violet, and it flees\nwhenever I come near.");
+
+static const u8 sName_Claws[] = _("The Claws of Winter");
+static const u8 sDesc_Claws[] = _("Something stalks a woodsman's family,\nleering through their window at night.");
+static const u8 sDone_Claws[] = _("The thing that stalked the woodsman's\nfamily troubles them no more.");
+static const u8 sStep_ClawsBadge[] = _("Earn the Wraith Badge");
+static const u8 sStepD_ClawsBadge[] = _("He'll only trust a trainer who has won\nthe First Trial.");
+static const u8 sStep_ClawsWatch[] = _("Keep watch through the night");
+static const u8 sStepD_ClawsWatch[] = _("Stay the night with the family, then\nface whatever comes for them.");
+
+static const u8 sName_Logan[] = _("The Examinations of Logan Orphel");
+static const u8 sDesc_Logan[] = _("Logan tests what trainers have learned\nfrom the library, then battles them.");
+static const u8 sDone_Logan[] = _("I passed every one of Logan's\nexaminations.");
+static const u8 sStep_LoganFirst[] = _("The First Examination");
+static const u8 sStepD_LoganFirst[] = _("Three questions from the library, then\nhis team. A flawless win earns his prize.");
+
+static const struct SubQuest sSteps_Road[9] =
 {
-	sub_quest(
-	      0,
-	      gText_SubQuest1_Name1,
-	      gText_SubQuest1_Desc1,
-	      gText_SideQuestMap1,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Empty
-	),
-
-	sub_quest(
-	      1,
-	      gText_SubQuest1_Name2,
-	      gText_SubQuest1_Desc2,
-	      gText_SideQuestMap2,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Empty
-	),
-
-	sub_quest(
-	      2,
-	      gText_SubQuest1_Name3,
-	      gText_SubQuest1_Desc3,
-	      gText_SideQuestMap3,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Empty
-	),
+	sub_quest(0, sStep_RoadWraith, sStepD_RoadWraith, sMap_Necropolis, OBJ_EVENT_GFX_KIMARIS, OBJECT, sText_Empty),
+	future_step(1), future_step(2), future_step(3), future_step(4), future_step(5), future_step(6), future_step(7), future_step(8),
 };
-
-static const struct SubQuest sSubQuests2[QUEST_2_SUB_COUNT] =
+static const struct SubQuest sSteps_Legacy[9] =
 {
-	sub_quest(
-	      3,
-	      gText_SubQuest2_Name1,
-	      gText_SubQuest2_Desc1,
-	      gText_SideQuestMap1,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Empty
-	),
-
-	sub_quest(
-	      4,
-	      gText_SubQuest2_Name2,
-	      gText_SubQuest2_Desc2,
-	      gText_SideQuestMap2,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Empty
-	),
-
-	sub_quest(
-		5,
-		gText_SubQuest2_Name3,
-		gText_SubQuest2_Desc3,
-		gText_SideQuestMap3,
-		OBJ_EVENT_GFX_WALLY,
-		OBJECT,
-		sText_Empty
-	),
-
-	sub_quest(
-		6,
-		gText_SubQuest2_Name4,
-		gText_SubQuest2_Desc4,
-		gText_SideQuestMap4,
-		OBJ_EVENT_GFX_WALLY,
-		OBJECT,
-		sText_Empty
-  ),
-  
-
-	sub_quest(
-		7,
-		gText_SubQuest2_Name5,
-		gText_SubQuest2_Desc5,
-		gText_SideQuestMap5,
-		OBJ_EVENT_GFX_WALLY,
-		OBJECT,
-		sText_Empty
-  ),
-  
-
-	sub_quest(
-		8,
-		gText_SubQuest2_Name6,
-		gText_SubQuest2_Desc6,
-		gText_SideQuestMap6,
-		OBJ_EVENT_GFX_WALLY,
-		OBJECT,
-		sText_Empty
-  ),
-  
-
-	sub_quest(
-		9,
-		gText_SubQuest2_Name7,
-		gText_SubQuest2_Desc7,
-		gText_SideQuestMap3,
-		OBJ_EVENT_GFX_WALLY,
-		OBJECT,
-		sText_Empty
-  ),
-  
-
-	sub_quest(
-		10,
-		gText_SubQuest2_Name8,
-		gText_SubQuest2_Desc8,
-		gText_SideQuestMap3,
-		OBJ_EVENT_GFX_WALLY,
-		OBJECT,
-		sText_Empty
-  ),
-  
+	sub_quest(9, sStep_LegacyFirst, sStepD_LegacyFirst, sMap_MtMirroh, ITEM_DREAMSTONE_SHARD, ITEM, sText_Empty),
+	future_step(10), future_step(11), future_step(12), future_step(13), future_step(14), future_step(15), future_step(16), future_step(17),
 };
-
-static const struct SubQuest sSubQuests3[QUEST_3_SUB_COUNT] =
+static const struct SubQuest sSteps_Burglar[3] =
 {
-	sub_quest(
-		11,
-		gText_SubQuest3_Name1,
-		gText_SubQuest3_Desc1,
-		gText_SideQuestMap3,
-		OBJ_EVENT_GFX_WALLY,
-		OBJECT,
-		sText_Empty
-  	),
-	sub_quest(
-		12,
-		gText_SubQuest3_Name2,
-		gText_SubQuest3_Desc2,
-		gText_SideQuestMap1,
-		OBJ_EVENT_GFX_WALLY,
-		OBJECT,
-		sText_Empty
-	),
-
-	sub_quest(
-		13,
-		gText_SubQuest3_Name3,
-		gText_SubQuest3_Desc3,
-		gText_SideQuestMap2,
-		OBJ_EVENT_GFX_WALLY,
-		OBJECT,
-		sText_Empty
-	),
-
-	sub_quest(
-		14,
-		gText_SubQuest3_Name4,
-		gText_SubQuest3_Desc4,
-		gText_SideQuestMap3,
-		OBJ_EVENT_GFX_WALLY,
-		OBJECT,
-		sText_Empty
-	),
+	sub_quest(18, sStep_BurglarCoins, sStepD_BurglarCoins, sMap_Harbour, OBJ_EVENT_GFX_DR_COIN, OBJECT, sText_Empty),
+	sub_quest(19, sStep_BurglarCatch, sStepD_BurglarCatch, sMap_Harbour, OBJ_EVENT_GFX_DR_BURGLAR, OBJECT, sText_Empty),
+	sub_quest(20, sStep_BurglarReturn, sStepD_BurglarReturn, sMap_Harbour, OBJ_EVENT_GFX_DR_OLD_MAN, OBJECT, sText_Empty),
 };
-
-
-
-static const struct SubQuest sSubQuests4[QUEST_4_SUB_COUNT] =
+static const struct SubQuest sSteps_Catch[3] =
 {
-	sub_quest(
-		15,
-		gText_SubQuest4_Name1,
-		gText_SubQuest4_Desc1,
-		gText_SideQuestMap1,
-		OBJ_EVENT_GFX_WALLY,
-		OBJECT,
-		sText_Empty
-	),
-
-	sub_quest(
-		16,
-		gText_SubQuest4_Name2,
-		gText_SubQuest4_Desc2,
-		gText_SideQuestMap2,
-		OBJ_EVENT_GFX_WALLY,
-		OBJECT,
-		sText_Empty
-	),
-
-	sub_quest(
-		17,
-		gText_SubQuest4_Name3,
-		gText_SubQuest4_Desc3,
-		gText_SideQuestMap1,
-		OBJ_EVENT_GFX_WALLY,
-		OBJECT,
-		sText_Empty
-	),	
-
+	sub_quest(21, sStep_CatchFountain, sStepD_CatchFountain, sMap_Valley, OBJ_EVENT_GFX_DR_FISHER, OBJECT, sText_Empty),
+	sub_quest(22, sStep_CatchWell, sStepD_CatchWell, sMap_Valley, OBJ_EVENT_GFX_DR_FISHER, OBJECT, sText_Empty),
+	sub_quest(23, sStep_CatchPond, sStepD_CatchPond, sMap_Valley, OBJ_EVENT_GFX_DR_FISHER, OBJECT, sText_Empty),
 };
-
-static const struct SubQuest sSubQuests5[QUEST_5_SUB_COUNT] =
+static const struct SubQuest sSteps_Rufflet[2] =
 {
-	sub_quest(
-		18,
-		gText_SubQuest5_Name1,
-		gText_SubQuest5_Desc1,
-		gText_SideQuestMap2,
-		OBJ_EVENT_GFX_WALLY,
-		OBJECT,
-		sText_Empty
-	),
-
-	sub_quest(
-		19,
-		gText_SubQuest5_Name2,
-		gText_SubQuest5_Desc2,
-		gText_SideQuestMap3,
-		OBJ_EVENT_GFX_WALLY,
-		OBJECT,
-		sText_Empty
-	),
+	sub_quest(24, sStep_RuffletChase, sStepD_RuffletChase, sMap_HollowHill, OBJ_EVENT_GFX_DR_LOULAN, OBJECT, sText_Empty),
+	sub_quest(25, sStep_RuffletReturn, sStepD_RuffletReturn, sMap_Citadel, OBJ_EVENT_GFX_DR_LOULAN, OBJECT, sText_Empty),
 };
-
-
-////////////////////////END SUBQUEST CUSTOMIZATION/////////////////////////////
-///////////////////////////////////////////////////////////////////////////////
+static const struct SubQuest sSteps_Altar[3] =
+{
+	sub_quest(26, sStep_AltarIce, sStepD_AltarIce, sMap_Valley, ITEM_SPARKLING_OPAL, ITEM, sText_Empty),
+	sub_quest(27, sStep_AltarAwaken, sStepD_AltarAwaken, sMap_Valley, ITEM_SPARKLING_OPAL, ITEM, sText_Empty),
+	sub_quest(28, sStep_AltarOpal, sStepD_AltarOpal, sMap_Citadel, OBJ_EVENT_GFX_AMBROSE, OBJECT, sText_Empty),
+};
+static const struct SubQuest sSteps_Candle[2] =
+{
+	sub_quest(29, sStep_CandleVigil, sStepD_CandleVigil, sMap_Mirroh, OBJ_EVENT_GFX_DR_TEMPLAR_CLERIC, OBJECT, sText_Empty),
+	sub_quest(30, sStep_CandleFlame, sStepD_CandleFlame, sMap_Mirroh, OBJ_EVENT_GFX_DR_TEMPLAR_CLERIC, OBJECT, sText_Empty),
+};
+static const struct SubQuest sSteps_Claws[2] =
+{
+	sub_quest(31, sStep_ClawsBadge, sStepD_ClawsBadge, sMap_Mirroh, OBJ_EVENT_GFX_DR_WOODSMAN, OBJECT, sText_Empty),
+	sub_quest(32, sStep_ClawsWatch, sStepD_ClawsWatch, sMap_Mirroh, OBJ_EVENT_GFX_DR_WOODSMAN, OBJECT, sText_Empty),
+};
+static const struct SubQuest sSteps_Logan[3] =
+{
+	sub_quest(33, sStep_LoganFirst, sStepD_LoganFirst, sMap_Academy, OBJ_EVENT_GFX_DR_LOGAN, OBJECT, sText_Empty),
+	future_step(34), future_step(35),
+};
 
 ///////////////////////////////////////////////////////////////////////////////
-////////////////////////BEGIN QUEST CUSTOMIZATION//////////////////////////////
-
-//Declaration of side quest structures. Edits to quests are made here.
 #define side_quest(n, d, dd, m, s, st, sq, ns) {.name = n, .desc = d, .donedesc = dd, .map = m, .sprite = s, .spritetype = st, .subquests = sq, .numSubquests = ns}
+// spritetype QUEST_ICON_EMBLEM: the Cormorian Empire's banner (graphics/quest_log/emblem.png)
 static const struct SideQuest sSideQuests[QUEST_COUNT] =
 {
-	side_quest(
-	      gText_SideQuestName_1,
-	      gText_SideQuestDesc_1,
-	      gText_SideQuestDoneDesc_1,
-	      gText_SideQuestMap1,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sSubQuests1,
-	      QUEST_1_SUB_COUNT
-	),
-	side_quest(
-	      gText_SideQuestName_2,
-	      gText_SideQuestDesc_2,
-	      gText_SideQuestDoneDesc_2,
-	      gText_SideQuestMap2,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sSubQuests2,
-	      QUEST_2_SUB_COUNT
-	),
-	side_quest(
-	      gText_SideQuestName_3,
-	      gText_SideQuestDesc_3,
-	      gText_SideQuestDoneDesc_3,
-	      gText_SideQuestMap3,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sSubQuests3,
-	      QUEST_3_SUB_COUNT
-	),
-	side_quest(
-	      gText_SideQuestName_4,
-	      gText_SideQuestDesc_4,
-	      gText_SideQuestDoneDesc_4,
-	      gText_SideQuestMap4,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_5,
-	      gText_SideQuestDesc_5,
-	      gText_SideQuestDoneDesc_5,
-	      gText_SideQuestMap5,
-	      OBJ_EVENT_GFX_SKITTY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_6,
-	      gText_SideQuestDesc_6,
-	      gText_SideQuestDoneDesc_6,
-	      gText_SideQuestMap6,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_7,
-	      gText_SideQuestDesc_7,
-	      gText_SideQuestDoneDesc_7,
-	      gText_SideQuestMap7,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_8,
-	      gText_SideQuestDesc_8,
-	      gText_SideQuestDoneDesc_8,
-	      gText_SideQuestMap8,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_9,
-	      gText_SideQuestDesc_9,
-	      gText_SideQuestDoneDesc_9,
-	      gText_SideQuestMap9,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_10,
-	      gText_SideQuestDesc_10,
-	      gText_SideQuestDoneDesc_10,
-	      gText_SideQuestMap10,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_11,
-	      gText_SideQuestDesc_11,
-	      gText_SideQuestDoneDesc_11,
-	      gText_SideQuestMap11,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_12,
-	      gText_SideQuestDesc_12,
-	      gText_SideQuestDoneDesc_12,
-	      gText_SideQuestMap12,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_13,
-	      gText_SideQuestDesc_13,
-	      gText_SideQuestDoneDesc_13,
-	      gText_SideQuestMap13,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_14,
-	      gText_SideQuestDesc_14,
-	      gText_SideQuestDoneDesc_14,
-	      gText_SideQuestMap14,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_15,
-	      gText_SideQuestDesc_15,
-	      gText_SideQuestDoneDesc_15,
-	      gText_SideQuestMap15,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sSubQuests4,
-	      QUEST_4_SUB_COUNT
-	),
-	side_quest(
-	      gText_SideQuestName_16,
-	      gText_SideQuestDesc_16,
-	      gText_SideQuestDoneDesc_16,
-	      gText_SideQuestMap16,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sSubQuests5,
-	      QUEST_5_SUB_COUNT
-	),
-	side_quest(
-	      gText_SideQuestName_17,
-	      gText_SideQuestDesc_17,
-	      gText_SideQuestDoneDesc_17,
-	      gText_SideQuestMap17,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sSubQuests5,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_18,
-	      gText_SideQuestDesc_18,
-	      gText_SideQuestDoneDesc_18,
-	      gText_SideQuestMap18,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_19,
-	      gText_SideQuestDesc_19,
-	      gText_SideQuestDoneDesc_19,
-	      gText_SideQuestMap19,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_20,
-	      gText_SideQuestDesc_20,
-	      gText_SideQuestDoneDesc_20,
-	      gText_SideQuestMap20,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
+	[QUEST_ROAD_OF_TRIALS]         = side_quest(sName_Road, sDesc_Road, sDone_Road, sMap_Necropolis, 0, QUEST_ICON_EMBLEM, sSteps_Road, 9),
+	[QUEST_CORMORS_LEGACY]         = side_quest(sName_Legacy, sDesc_Legacy, sDone_Legacy, sMap_MtMirroh, ITEM_DREAMSTONE_SHARD, ITEM, sSteps_Legacy, 9),
+	[QUEST_BURGLAR_IN_THE_VALLEY]  = side_quest(sName_Burglar, sDesc_Burglar, sDone_Burglar, sMap_Harbour, OBJ_EVENT_GFX_DR_OLD_MAN, OBJECT, sSteps_Burglar, 3),
+	[QUEST_AN_UNEXPECTED_CATCH]    = side_quest(sName_Catch, sDesc_Catch, sDone_Catch, sMap_Valley, OBJ_EVENT_GFX_DR_FISHER, OBJECT, sSteps_Catch, 3),
+	[QUEST_RETRIEVING_THE_RUFFLET] = side_quest(sName_Rufflet, sDesc_Rufflet, sDone_Rufflet, sMap_Route11, OBJ_EVENT_GFX_DR_LOULAN, OBJECT, sSteps_Rufflet, 2),
+	[QUEST_THE_FROZEN_ALTAR]       = side_quest(sName_Altar, sDesc_Altar, sDone_Altar, sMap_Valley, ITEM_SPARKLING_OPAL, ITEM, sSteps_Altar, 3),
+	[QUEST_THE_MIDNIGHT_CANDLE]    = side_quest(sName_Candle, sDesc_Candle, sDone_Candle, sMap_Mirroh, OBJ_EVENT_GFX_DR_TEMPLAR_CLERIC, OBJECT, sSteps_Candle, 2),
+	[QUEST_THE_CLAWS_OF_WINTER]    = side_quest(sName_Claws, sDesc_Claws, sDone_Claws, sMap_Mirroh, OBJ_EVENT_GFX_DR_WOODSMAN, OBJECT, sSteps_Claws, 2),
+	[QUEST_LOGAN_ORPHEL]           = side_quest(sName_Logan, sDesc_Logan, sDone_Logan, sMap_Academy, OBJ_EVENT_GFX_DR_LOGAN, OBJECT, sSteps_Logan, 3),
 };
+
+// For the Quest Log screen (src/dr_quest_log.c).
+const struct SideQuest *QuestLog_GetQuest(u32 quest)
+{
+	return &sSideQuests[quest];
+}
 ////////////////////////END QUEST CUSTOMIZATION////////////////////////////////
 ///////////////////////////////////////////////////////////////////////////////
 
@@ -1345,7 +1065,9 @@ static u8 CountNumberListRows()
 
 u8 *DefineQuestOrder()
 {
-	static u8 sortedList[QUEST_COUNT];
+	// DR: kept at Dreamstone Mysteries' 20 quests: it lives in IWRAM, and shrinking it moves gSaveBlock1Ptr (the
+	// playtest harnesses and their save states read it at 0x03006A08). This old menu is no longer opened.
+	static u8 sortedList[20];
 	u8 a, c, d;
 	u8 placeholderVariable;
 

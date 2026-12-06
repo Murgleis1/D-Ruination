@@ -3180,12 +3180,21 @@ bool8 ScrCmd_questmenu(struct ScriptContext *ctx)
     u8 caseId = ScriptReadByte(ctx);
     u8 questId = VarGet(ScriptReadByte(ctx));
 
+    // DR: a leftover Dreamstone Mysteries script naming one of its quests (QUEST_LEGACY_NONE) does nothing
+    if (caseId != QUEST_MENU_OPEN && questId >= QUEST_COUNT)
+    {
+        gSpecialVar_Result = FALSE;
+        if (caseId == QUEST_MENU_BUFFER_QUEST_NAME)
+            gStringVar1[0] = EOS;
+        return FALSE;
+    }
+
     switch (caseId)
     {
     case QUEST_MENU_OPEN:
     default:
-        BeginNormalPaletteFade(0xFFFFFFFF, 2, 16, 0, 0);
-        QuestMenu_Init(0, CB2_ReturnToFieldContinueScriptPlayMapMusic);
+        // DR: the parchment Quest Log (src/dr_quest_log.c)
+        QuestLog_Open(CB2_ReturnToFieldContinueScriptPlayMapMusic);
         ScriptContext_Stop();
         break;
     case QUEST_MENU_UNLOCK_QUEST:
@@ -3242,6 +3251,8 @@ bool8 ScrCmd_returnqueststate(struct ScriptContext *ctx)
 {
     u8 questId = VarGet(ScriptReadByte(ctx));
 
+    if (questId >= QUEST_COUNT)     // DR: see ScrCmd_questmenu
+        return TRUE;
     if (QuestMenu_GetSetQuestState(questId, FLAG_GET_INACTIVE)){
         gSpecialVar_Result = FLAG_GET_INACTIVE;
         return FALSE;
@@ -3267,6 +3278,14 @@ bool8 ScrCmd_subquestmenu(struct ScriptContext *ctx)
     u8 caseId = ScriptReadByte(ctx);
     u8 parentId = VarGet(ScriptReadHalfword(ctx));
     u8 childId = VarGet(ScriptReadHalfword(ctx));
+
+    if (parentId >= QUEST_COUNT || childId >= QuestLog_GetQuest(parentId)->numSubquests)    // DR: see ScrCmd_questmenu
+    {
+        gSpecialVar_Result = FALSE;
+        if (caseId == QUEST_MENU_BUFFER_QUEST_NAME)
+            gStringVar1[0] = EOS;
+        return FALSE;
+    }
 
     switch (caseId)
     {

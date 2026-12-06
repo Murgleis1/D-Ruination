@@ -60,6 +60,7 @@ void InitTextBoxGfxAndPrinters(void);
 u16 RunTextPrintersAndIsPrinter0Active(void);
 void LoadMessageBoxAndBorderGfx(void);
 bool32 IsParchmentDialog(void);
+void DrawParchmentBoxFrame(u8 bg, u16 baseTile, u8 palNum);
 void DrawParchmentNameTab(const u8 *name);
 void DrawDialogueFrame(u8 windowId, bool8 copyToVram);
 void ClearStdWindowAndFrame(u8 windowId, bool8 copyToVram);

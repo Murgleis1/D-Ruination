@@ -14,91 +14,103 @@
 #define QUEST_MENU_CHECK_COMPLETE       9   //checks if questId has been completed. Returns result to gSpecialVar_Result
 #define QUEST_MENU_BUFFER_QUEST_NAME    10   //buffers a quest name to gStringVar1
 
-// const u8 gText_SideQuestName_1[] = _("Lab Assistant");
-// const u8 gText_SideQuestName_2[] = _("Dreamstone Mysteries");
-// const u8 gText_SideQuestName_3[] = _("Pokemon Ranger Badge");
-// const u8 gText_SideQuestName_4[] = _("Food Poisoning");
-// const u8 gText_SideQuestName_5[] = _("A Hiker's Treasure");
-// const u8 gText_SideQuestName_6[] = _("A Lost Skitty");
-// const u8 gText_SideQuestName_7[] = _("Modern Matcha");
-// const u8 gText_SideQuestName_8[] = _("Cyndaquil's Sunny Day");
-// const u8 gText_SideQuestName_9[] = _("Precious Pearls");
-// const u8 gText_SideQuestName_10[] = _("Malevolent Masterpiece");
-// const u8 gText_SideQuestName_11[] = _("I Can't Find My Wife!");
-// const u8 gText_SideQuestName_12[] = _("A Chef's Icy Troubles");
+// Dreamstone Ruination's quest log (user 2026-12-06; replaces Dreamstone Mysteries' twenty quests). Two main
+// questlines, never mixed: the Road of Trials (the nine Trials) and Cormor's Legacy (the nine Shards); then the side
+// quests, chapter by chapter. Text: docs/quest_log_text_draft.md. Later chapters append to the end of each list.
+#define QUEST_ROAD_OF_TRIALS        0   // main: nine steps, one per Trial
+#define QUEST_CORMORS_LEGACY        1   // main: nine steps, one per Shard
+#define QUEST_BURGLAR_IN_THE_VALLEY 2   // Chapter 1, Pelluca Harbour
+#define QUEST_AN_UNEXPECTED_CATCH   3   // Chapter 1, Pelluca Valley
+#define QUEST_RETRIEVING_THE_RUFFLET 4  // Chapter 1, Route 11
+#define QUEST_THE_FROZEN_ALTAR      5   // Chapter 1, Pelluca Valley (the ice path under the church)
+#define QUEST_THE_MIDNIGHT_CANDLE   6   // Chapter 1, Mirroh
+#define QUEST_THE_CLAWS_OF_WINTER   7   // Chapter 1, Mirroh
+#define QUEST_LOGAN_ORPHEL          8   // recurring: the Examinations of Logan Orphel
+#define QUEST_COUNT                 9
+#define QUEST_MAIN_COUNT            2   // the first QUEST_MAIN_COUNT quests are the Main tab
 
-// quest number defines
-#define QUEST_LAB_FIRST_DAY             0   //main (multistage)
-#define QUEST_DREAMSTONE_MYSTERIES      1   //main (multistage)
-#define QUEST_STOP_TEAM_SOMBER          2   //main (multistage)
-#define QUEST_ROUTE1_PECHA_BERRY        3
-#define QUEST_FENNILAHL_HIKER           4
-#define QUEST_GASTREE_SKITTY            5
-#define QUEST_ANCIENT_STATUES           6  //ongoing
-#define QUEST_GASTREE_TEA               7
-#define QUEST_CERAM_CYNDAQUIL           8
-#define QUEST_GALECREST_PEARLS          9
-#define QUEST_GALECREST_POORGUY         10 //remove and make it a normal thing
-#define QUEST_SILVERSUN_ARTIST          11
-#define QUEST_SILVERSUN_WIFE            12
-#define QUEST_ROUTE6_FISHERMAN          13
-#define QUEST_POKEMON_RANGER            14 //ongoing (multistage)
-#define QUEST_PELLUCA_CITY              15 // (multistage)
-#define QUEST_PELLUCA_RESTAURANT        16
-#define QUEST_MIRROH_NURSE_CHANSEY      17
-#define QUEST_RIVETSHORE_MIMIKYU        18
-#define QUEST_RIVETSHORE_POCKETBOY      19
-// #define QUEST_21        20
-// #define QUEST_22        21
-// #define QUEST_23        22
-// #define QUEST_24        23
-// #define QUEST_25        24
-// #define QUEST_26        25
-// #define QUEST_27        26
-// #define QUEST_28        27
-// #define QUEST_29        28
-// #define QUEST_30        29
-#define QUEST_COUNT     (QUEST_RIVETSHORE_POCKETBOY + 1)
+// Steps: each step has a save-wide unique id (its bit in gSaveBlock2Ptr->subQuests); scripts name a step by its index
+// within its quest (subquestmenu QUEST_MENU_COMPLETE_QUEST, quest, step).
+#define ROAD_STEP_WRAITH            0   // QUEST_ROAD_OF_TRIALS step 0 (steps 1-8: Trials 2-9, later chapters)
+#define LEGACY_STEP_FIRST_SHARD     0   // QUEST_CORMORS_LEGACY step 0 (steps 1-8: Shards 2-9)
+#define BURGLAR_STEP_COINS          0
+#define BURGLAR_STEP_CATCH          1
+#define BURGLAR_STEP_RETURN         2
+#define CATCH_STEP_FOUNTAIN         0
+#define CATCH_STEP_WELL             1
+#define CATCH_STEP_POND             2
+#define RUFFLET_STEP_CHASE          0
+#define RUFFLET_STEP_RETURN         1
+#define ALTAR_STEP_ICE              0
+#define ALTAR_STEP_AWAKEN           1
+#define ALTAR_STEP_OPAL             2
+#define CANDLE_STEP_VIGIL           0
+#define CANDLE_STEP_FLAME           1
+#define CLAWS_STEP_BADGE            0
+#define CLAWS_STEP_WATCH            1
+#define LOGAN_STEP_FIRST            0   // steps 1-2: his second and third examinations, later chapters
 
-#define SUB_QUEST_1          0  //QUEST_LAB_FIRST_DAY
-#define SUB_QUEST_2          1  //QUEST_LAB_FIRST_DAY
-#define SUB_QUEST_3          2  //QUEST_LAB_FIRST_DAY
-#define SUB_QUEST_4          3  //QUEST_DREAMSTONE_MYSTERIES
-#define SUB_QUEST_5          4  //QUEST_DREAMSTONE_MYSTERIES
-#define SUB_QUEST_6          5  //QUEST_DREAMSTONE_MYSTERIES
-#define SUB_QUEST_7          6  //QUEST_DREAMSTONE_MYSTERIES
-#define SUB_QUEST_8          7  //QUEST_DREAMSTONE_MYSTERIES
-#define SUB_QUEST_9          8  //QUEST_DREAMSTONE_MYSTERIES
-#define SUB_QUEST_10         9  //QUEST_DREAMSTONE_MYSTERIES
-#define SUB_QUEST_11        10  //QUEST_DREAMSTONE_MYSTERIES
-#define SUB_QUEST_12        11  //FINALE
-#define SUB_QUEST_13        12  //FINALE
-#define SUB_QUEST_14        13  //FINALE
-#define SUB_QUEST_15        14  //FINALE
-#define SUB_QUEST_16        15  //QUEST_POKEMON_RANGER
-#define SUB_QUEST_17        16  //QUEST_POKEMON_RANGER
-#define SUB_QUEST_18        17  //QUEST_POKEMON_RANGER
-#define SUB_QUEST_19        18  //QUEST_PELLUCA_EVENT 
-#define SUB_QUEST_20        19  //QUEST_PELLUCA_EVENT 
-#define SUB_QUEST_21        20  
-#define SUB_QUEST_22        21  
-#define SUB_QUEST_23        22  
-#define SUB_QUEST_24        23  
-#define SUB_QUEST_25        24  
-#define SUB_QUEST_26        25
-#define SUB_QUEST_27        26
-#define SUB_QUEST_28        27
-#define SUB_QUEST_29        28
-#define SUB_QUEST_30        29
+#define SUB_QUEST_COUNT             36  // 9 + 9 + 3 + 3 + 2 + 3 + 2 + 2 + 3
 
-//add pelluca quest
+// Save space is reserved beyond what Chapter 1 uses, so that later chapters' quests don't move the save layout.
+#define QUEST_SAVE_CAPACITY         64
+#define SUB_QUEST_SAVE_CAPACITY     256
 
-#define QUEST_1_SUB_COUNT 3
-#define QUEST_2_SUB_COUNT 8
-#define QUEST_3_SUB_COUNT 4
-#define QUEST_4_SUB_COUNT 3
-#define QUEST_5_SUB_COUNT 2
-#define SUB_QUEST_COUNT (QUEST_1_SUB_COUNT + QUEST_2_SUB_COUNT + QUEST_3_SUB_COUNT + QUEST_4_SUB_COUNT + QUEST_5_SUB_COUNT + 1)
+
+// Dreamstone Mysteries' quests, still named by its leftover scripts in maps outside Chapter 1 (Carabrue, Galecrest,
+// Silversun, Rivetshore...). They name no quest: the script commands ignore QUEST_LEGACY_NONE.
+#define QUEST_LEGACY_NONE           0xFF
+#define QUEST_LAB_FIRST_DAY         QUEST_LEGACY_NONE
+#define QUEST_DREAMSTONE_MYSTERIES  QUEST_LEGACY_NONE
+#define QUEST_STOP_TEAM_SOMBER      QUEST_LEGACY_NONE
+#define QUEST_ROUTE1_PECHA_BERRY    QUEST_LEGACY_NONE
+#define QUEST_FENNILAHL_HIKER       QUEST_LEGACY_NONE
+#define QUEST_GASTREE_SKITTY        QUEST_LEGACY_NONE
+#define QUEST_ANCIENT_STATUES       QUEST_LEGACY_NONE
+#define QUEST_GASTREE_TEA           QUEST_LEGACY_NONE
+#define QUEST_CERAM_CYNDAQUIL       QUEST_LEGACY_NONE
+#define QUEST_GALECREST_PEARLS      QUEST_LEGACY_NONE
+#define QUEST_GALECREST_POORGUY     QUEST_LEGACY_NONE
+#define QUEST_SILVERSUN_ARTIST      QUEST_LEGACY_NONE
+#define QUEST_SILVERSUN_WIFE        QUEST_LEGACY_NONE
+#define QUEST_ROUTE6_FISHERMAN      QUEST_LEGACY_NONE
+#define QUEST_POKEMON_RANGER        QUEST_LEGACY_NONE
+#define QUEST_PELLUCA_CITY          QUEST_LEGACY_NONE
+#define QUEST_PELLUCA_RESTAURANT    QUEST_LEGACY_NONE
+#define QUEST_MIRROH_NURSE_CHANSEY  QUEST_LEGACY_NONE
+#define QUEST_RIVETSHORE_MIMIKYU    QUEST_LEGACY_NONE
+#define QUEST_RIVETSHORE_POCKETBOY  QUEST_LEGACY_NONE
+#define SUB_QUEST_1                 0
+#define SUB_QUEST_2                 0
+#define SUB_QUEST_3                 0
+#define SUB_QUEST_4                 0
+#define SUB_QUEST_5                 0
+#define SUB_QUEST_6                 0
+#define SUB_QUEST_7                 0
+#define SUB_QUEST_8                 0
+#define SUB_QUEST_9                 0
+#define SUB_QUEST_10                0
+#define SUB_QUEST_11                0
+#define SUB_QUEST_12                0
+#define SUB_QUEST_13                0
+#define SUB_QUEST_14                0
+#define SUB_QUEST_15                0
+#define SUB_QUEST_16                0
+#define SUB_QUEST_17                0
+#define SUB_QUEST_18                0
+#define SUB_QUEST_19                0
+#define SUB_QUEST_20                0
+#define SUB_QUEST_21                0
+#define SUB_QUEST_22                0
+#define SUB_QUEST_23                0
+#define SUB_QUEST_24                0
+#define SUB_QUEST_25                0
+#define SUB_QUEST_26                0
+#define SUB_QUEST_27                0
+#define SUB_QUEST_28                0
+#define SUB_QUEST_29                0
+#define SUB_QUEST_30                0
 
 #define QUEST_ARRAY_COUNT (SUB_QUEST_COUNT > QUEST_COUNT ? SUB_QUEST_COUNT : QUEST_COUNT)
+
 #endif // GUARD_CONSTANTS_QUESTS_H

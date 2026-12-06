@@ -273,6 +273,19 @@ static void DrawParchmentFrame(u8 bg)
                 FillBgTilemapBufferRect(bg, PARCHMENT_FRAME_BASE_TILE + v, c, 14 + r, 1, 1, DLG_WINDOW_PALETTE_NUM);
 }
 
+// The parchment box alone (no tab, no portrait step) on another screen's BG: its tiles at baseTile, its palette in
+// palNum, drawn on rows 14-19 round a window at (2,15) 27x4. For the Quest Log (src/dr_quest_log.c).
+void DrawParchmentBoxFrame(u8 bg, u16 baseTile, u8 palNum)
+{
+    u32 r, c, v;
+    LoadBgTiles(bg, gParchmentFrame_Gfx, PARCHMENT_FRAME_NUM_TILES * TILE_SIZE_4BPP, baseTile);
+    LoadPalette(gParchmentDialog_Pal, BG_PLTT_ID(palNum), PLTT_SIZE_4BPP);
+    for (r = 0; r < 6; r++)
+        for (c = 0; c < 30; c++)
+            if ((v = sParchmentFrameMap[0][r][c]) != 0xFFFF)
+                FillBgTilemapBufferRect(bg, baseTile + v, c, 14 + r, 1, 1, palNum);
+}
+
 // The name tab (mock v5): its left edge is frame tiles in column 1; the rest is drawn into window 1 (x 16-111,
 // y 96-119): rim and gold round a white page joining the box's page, the name in red blackletter 2 px lower than
 // the tab's top line; right of the tab, the box's own top edge (rim y 115, gold 116, page 117-119).

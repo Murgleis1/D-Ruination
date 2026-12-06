@@ -359,8 +359,8 @@ static void BuildNormalStartMenu(void)
 
     AddStartMenuAction(MENU_ACTION_PLAYER);
     
-    if (FlagGet(FLAG_SYS_QUEST_MENU_GET))
-        AddStartMenuAction(MENU_ACTION_QUEST_MENU);
+    // DR (user 2026-12-06): the Quest Log is Osrid's own mind, always there, never handed to him
+    AddStartMenuAction(MENU_ACTION_QUEST_MENU);
     
     AddStartMenuAction(MENU_ACTION_SAVE);
     AddStartMenuAction(MENU_ACTION_OPTION);
@@ -1531,10 +1531,18 @@ void Script_ForceSaveGame(struct ScriptContext *ctx)
     sSaveDialogCallback = SaveSavingMessageCallback;
 }
 
+// DR: the parchment Quest Log (src/dr_quest_log.c), opened as the trainer card is
 static bool8 QuestMenuCallback(void)
 {
-    CreateTask(Task_QuestMenu_OpenFromStartMenu, 0);
-    return TRUE;
+    if (!gPaletteFade.active)
+    {
+        PlayRainStoppingSoundEffect();
+        RemoveExtraStartMenuWindows();
+        CleanupOverworldWindowsAndTilemaps();
+        QuestLog_Open(CB2_ReturnToFieldWithOpenMenu);
+        return TRUE;
+    }
+    return FALSE;
 }
 
 static bool8 StartMenuStatEditorCallback(void)

@@ -18,7 +18,7 @@ yet reached read "??????". The first person is Osrid's.
 | Retrieving the Rufflet | Side / Route 11 | Marauders stole the Emergent Rufflet that Loulan was raising. | The Rufflet chose me, and Loulan let it stay. |
 | The Frozen Altar | Side / Pelluca Valley | A passage of ice runs beneath the ruined church, down to an old altar. | Archbishop Ambrose rewarded me from the Templars' reliquary. |
 | The Midnight Candle | Side / Mirroh | Every night the chapel candles in Mirroh go out, with no draught to blame. | A Litwick was the candle thief. The flames burn true now. |
-| The Claws of Winter | Side / Mirroh | Something walks a woodsman's roof in Mirroh by night. His family is afraid. | The thing on the roof troubles the woodsman's family no more. |
+| The Claws of Winter | Side / Mirroh | Something stalks a woodsman's family, leering through their window at night. | The thing that stalked the woodsman's family troubles them no more. |
 | The Examinations of Logan Orphel | Side / Pelluca Academy | Logan tests what trainers have learned from the library, then battles them. | I passed every one of Logan's examinations. |
 
 ## Steps (when each appears and when it is ticked)
@@ -59,9 +59,9 @@ yet reached read "??????". The first person is Osrid's.
 2. *Corner the violet flame*: "One flame burns violet, and it flees whenever I come near." Done when the priest thanks
    the player at dawn.
 
-**The Claws of Winter** (starts when the woodsman tells of the roof)
+**The Claws of Winter** (starts when the woodsman tells of the thing watching his family)
 1. *Earn the Wraith Badge*: "He'll only trust a trainer who has won the First Trial." Ticked once the badge is held.
-2. *Keep watch through the night*: "Wait for dark, and see what comes down on the ice." Done after the fight (caught,
+2. *Keep watch through the night*: "Stay the night with the family, then face whatever comes for them." Done after the fight (caught,
    knocked out, or fled: each ending is its own done line? see the open question).
 
 **The Examinations of Logan Orphel** (starts at the first talk with Logan)

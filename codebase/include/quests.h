@@ -24,6 +24,7 @@
 #define OBJECT 1
 #define ITEM 2
 #define PKMN 3
+#define QUEST_ICON_EMBLEM 4     // DR: the Cormorian Empire's banner (the Road of Trials)
 
 struct SubQuest
 {
@@ -77,5 +78,10 @@ void Task_QuestMenu_OpenFromStartMenu(u8);
 void QuestMenu_CopyQuestName(u8 *dst, u8 questId);
 void QuestMenu_CopySubquestName(u8 *dst, u8 parentId, u8 childId);
 void QuestMenu_ResetMenuSaveData(void);
+
+// DR: the Quest Log screen (src/dr_quest_log.c)
+const struct SideQuest *QuestLog_GetQuest(u32 quest);
+void CB2_OpenDrQuestLog(void);
+void QuestLog_Open(MainCallback exitCallback);   // fades out of the field (or the start menu) into the log
 
 #endif // GUARD_QUESTS_H
