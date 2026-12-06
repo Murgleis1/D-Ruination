@@ -2419,8 +2419,9 @@ const struct Ability gAbilitiesInfo[ABILITIES_COUNT] =
         .breakable = TRUE,
     },
 
-    // Dreamstone Ruination (user 2026-12-05): Scholar Logan's Togedemaru, Squall. Parental Bond's effect under a name of
-    // its own (every attack strikes twice, the second for a quarter): the cute Pokemon with a devastating plan behind it.
+    // Dreamstone Ruination (user 2026-12-05): Togedemaru's hidden ability (in place of Sturdy), shown off by Scholar Logan's
+    // Squall. Parental Bond's effect under a name of its own (every attack strikes twice, the second for a quarter): the
+    // cute Pokemon with a devastating plan behind it.
     // Anything that checks for Parental Bond checks IsParentalBondAbility(), so the two behave alike everywhere.
     [ABILITY_TWIN_SPARK] =
     {

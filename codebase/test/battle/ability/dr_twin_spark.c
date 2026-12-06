@@ -1,8 +1,21 @@
 #include "global.h"
 #include "test/battle.h"
 
-// Dreamstone Ruination (user 2026-12-05): Twin Spark, Scholar Logan's Togedemaru "Squall", is Parental Bond under its
-// own name. These check that the engine treats it the same way.
+// Dreamstone Ruination (user 2026-12-05): Twin Spark, Togedemaru's hidden ability (Scholar Logan's Squall), is Parental
+// Bond under its own name. These check that the engine treats it the same way.
+
+SINGLE_BATTLE_TEST("Twin Spark is Togedemaru's hidden ability")
+{
+    GIVEN {
+        ASSUME(gSpeciesInfo[SPECIES_TOGEDEMARU].abilities[2] == ABILITY_TWIN_SPARK);
+        PLAYER(SPECIES_TOGEDEMARU) { Ability(ABILITY_TWIN_SPARK); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN {}
+    } THEN {
+        EXPECT_EQ(player->ability, ABILITY_TWIN_SPARK);
+    }
+}
 
 // The second strike's exact damage comes out of the engine's rounding (Zing Zap here: 144 then 34, not 36, and the same
 // for Parental Bond itself), so the test holds Twin Spark to Parental Bond's own numbers.

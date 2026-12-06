@@ -152,13 +152,17 @@ Opt-in per character (the Pokémon Empire model): **dialogue is portrait-less by
    for its colours. He uses Togedemaru to teach that **appearance deceives**: a cute Pokémon may have a blistering,
    devastating strategy behind it, or an ability that makes it far stronger than you'd think. Its ability is **Twin
    Spark** (user's name; Parental Bond's effect: every attack strikes twice, the second for a quarter), a custom
-   ability (`ABILITY_TWIN_SPARK`, test `test/battle/ability/dr_twin_spark.c`).
+   ability (`ABILITY_TWIN_SPARK`, test `test/battle/ability/dr_twin_spark.c`). **Twin Spark is every Togedemaru's
+   hidden ability** (user 2026-12-05), in place of Sturdy: Iron Barbs / Lightning Rod / Twin Spark.
+   **Fight 1 (user 2026-12-05): in Pelluca, Squall at Lv 8. The team is the look-alikes** (approved): Pokémon that look
+   like something they aren't (Paldean Wooper/Clodsire, Wiglett/Wugtrio, Toedscool/Toedscruel, Galarian
+   Corsola/Cursola, Galarian Stunfisk), and his questions are about the team he's about to use.
+   **The quiz can be retaken as many times as needed** (user): he's a teacher who believes in repetition for learning.
    **Who he is to Osrid (user 2026-12-05):** Logan cares only for a team in true strategic harmony, and for trust
    between a trainer and their Pokémon. He is **one of the first people Osrid meets in Chapter 1 who broadens Osrid's
    view of Pokémon and the bond they share with people** (the soldier's command-and-control mindset meeting the
    partnership thesis), and **one of the first people Osrid would consider a friend**.
-   `[OPEN]` whether Twin Spark is Squall's alone or every Togedemaru's; his questions (subject and count per meeting);
-   the rest of his teams; Squall's moves.
+   `[OPEN]` fight 1's exact sets, questions and dialogue (drafts with the user); fights 2 and 3 in their chapters.
    Battle front: MonoMyth's post-game Monty (front 114) with Logan's dark blue hair, **flipped**, his clothes **light grey
    with orange**, re-cut from MonoMyth's karate gi into a **tunic** (light grey, a dark leather belt with an orange
    buckle, trousers the same light grey) (user 2026-11-26). **Trainer class: Scholar** ("Scholar Logan").
