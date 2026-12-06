@@ -45,7 +45,7 @@ the reading stand at (10, 3). Books may run longer than NPC lines (four to six s
 Empire's scholars know: the fairy-tale founding, never the hidden truth. Each bank keeps a subject.
 
 **Top left: the founding**
-1. *The Founding of Cormoria.* In the age before the Empire, when the tribes still wandered, a great darkness fell upon the land. A tribesman named Cormor went out against it with the beast Valkeerin at his side, and the darkness was driven from the world. From that deed he raised a kingdom, and the kingdom took his name. ¶ Someone has written in the margin, in a cramped hand: "Proof?"
+1. *The Founding of Cormoria.* In the age before the Empire, when the tribes still wandered, a great darkness fell upon the land. A tribesman named Cormor went out against it with the beast Valkeerin at his side, and the darkness was driven from the world. From that deed he raised an empire, and the empire took his name. ¶ Someone has written in the margin, in a cramped hand: "Proof?"
 2. *The Legacy of Cormor.* The old tales tell of three stones, the Legacy of Cormor, brought together in the hour of the darkness. What became of them after, no two tellers agree. Some say they were scattered to the corners of the realm, some that the House of Cormoria keeps them still.
 3. *Of the Concordance.* The great Houses of the old days bent the knee to Cormor on one condition: that the making of laws stay with them. So was the Nobility Concordance born. No ruler since has governed without its leave, and the scholars count this the true reason the Empire has stood so long.
 
@@ -57,17 +57,17 @@ Empire's scholars know: the fairy-tale founding, never the hidden truth. Each ba
 **Middle left: the Houses**
 7. *The Great Houses and Their Arts.* Each of the old Houses keeps an art handed down the generations: Moray the mind, Nightfall the dark, Langerin the dead, Ashland the flame, Raptora the sky, Surge the storm, Alban the green. The Langerins keep the great Necropolis on Mt. Mirroh. The Ashlands came from a land far to the south and dwell inside Mt. Ceram itself.
 8. *The Fall of House Jalviss.* House Jalviss delved deeper than any other and found the first Mega Stones in Cormoria. Their last delving woke a beast that had slept since before the Empire, and in one night the House was no more. Since then the law permits Mega Evolution only to those the Crown sanctions. The Jalviss ruins stand empty still, and few will go near them.
-9. *The Solomonar.* The title of Solomonar is older than the Empire and is given only for true mastery of dragons. Cormor himself granted it once, in the third century of his reign. The name of that first Solomonar is lost; all that is remembered is that a Haxorus of rare colour fought at his side. None has held the title since.
+9. *The Solomonar.* The title of Solomonar is older than the Empire and is given only for true mastery of dragons. Cormor himself granted it once, in the third century of his reign. The name of the Solomonar he made is lost; all that is remembered is that a Haxorus of rare colour fought at his side. None has held the title since.
 
 **Middle right: arms**
 10. *Ranks of the Imperial Army.* Cadet, Lieutenant, Strategos, Windshear, Rainhawk, Tarasque, Dawnstar. Nine soldiers in ten never rise above Strategos. A Rainhawk is a soldier the Empire is watching, for from that rank come the Trial Barons, the guild masters and the founders of new Houses.
-11. *The Sinnoh Dispute.* Thirty years past, a quarrel over the border with Sinnoh came to blows, and many Sinnohian children were left without kin. The Empire took them into its military orphanages and raised them as its own. More than a few serve in the army today, and one rose higher than any soldier in living memory.
+11. *The Sinnoh Dispute.* Thirty years past, a quarrel over the border with Sinnoh came to blows, and many Sinnohian children were left without kin. The Empire took them into its military orphanages and raised them as its own. More than a few serve in the army today, and one rose faster than any soldier in living memory.
 12. *The Sevii Settlement.* Cormorian settlers tilled the Sevii Isles for generations, until Kanto came and took them. Johto and Hoenn joined Kanto against the Empire, envying its riches and fearing its strength. The fighting on the Sevii beaches was the bitterest of the war.
 
 **Bottom left: strange things**
 13. *Justice.* The guardian of the royal House is held to be a demigod, a form of the Ralts line found by Cormor in a chamber of strange metal. Philosophers have studied it for centuries. In all that time, no egg in the Empire has ever hatched its like.
 14. *Hauntings of the West.* Ghost Pokémon gather about Hollow Hill as moths about a lamp, and none can say why. The fog there never fully lifts, and woodsmen tell of voices in it. The Langerins of Mt. Mirroh are called on when the lesser priests cannot quiet the dead.
-15. *Of Dragons.* Dragons are scarce in Cormoria, and have been as long as records go back. Some blame the desert clans of Seregmorn, who are said to hunt them. Whatever the cause, a dragon-tamer in the Empire is a rarer thing than a Vizier.
+15. *Of Dragons.* Dragons are scarce in Cormoria, and have been as long as records go back. Some blame the Tinkatink clans of the Seregmorn Desert, who are said to hunt them. Whatever the cause, a dragon-tamer in the Empire is a rarer thing than a Vizier.
 
 **Bottom right: abroad and trade**
 16. *The Merchant Guilds.* Two guilds rule the Empire's trade. Sylphon & Stone deals in all a trainer needs, from spheres and tonics to the hauling of Pokémon; Amber-Letz deals in bread, cloth and the goods of the household. ¶ A loose sheet of figures is tucked in the back. Someone has circled one sum in red ink and written beside it: "Where?"

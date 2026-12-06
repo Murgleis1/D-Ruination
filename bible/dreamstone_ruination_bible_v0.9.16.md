@@ -259,7 +259,11 @@ The full Cormorian military rank structure, from lowest to highest:
 
 **Practical implications:**
 - Non-noble Cormorians do *not* carry House surnames. They are known by given name + descriptive epithet (trade-name, patronymic, etc.) in daily life.
-- The noble houses (Moray, Nightfall, Langerin, Ashland, Raptora, Jalviss, Surge, etc.) all originate from Arceus-blessed bestowals across history — some ancient, some more recent.
+- **No great House existed before Cormor founded the Empire `[NEW canon — user 2026-12-05]`.** **Every noble House except
+  the Ashlands was given its surname by Cormor and Valkeerin**; the **Ashlands** kept the name they brought when they
+  fled Naljo. (So the "Arceus-blessed" naming the Empire claims rests in truth on Valkeerin's: Section 2 — founding
+  myth.) Since then the royal line alone grants House surnames (the Rainhawk knighting below); the two names the Crown
+  did not give are **Ashland** and **Korolev** (Section 7 — Nemo).
 - **Knighting a Rainhawk into nobility = the royal line bestowing a new surname.** This is the moment a non-noble military hero becomes the founder of a new House.
 - **Knighthood is a sacrament, not a bureaucratic transaction.** It is one of the empire's most religiously charged ceremonies, conducted with Templar Arceus presence.
 
@@ -679,11 +683,14 @@ The **Nobility Concordance** is the Cormorian Empire's senate-equivalent legisla
 5. **The Templar Arceus order** — religious-civil infrastructure (Section 4)
 6. **The Cormorian Military** — rank hierarchy under various commands (Section 2 — Military rank hierarchy)
 
-**The constitutional origin of the Concordance `[LOCKED]`:**
+**The constitutional origin of the Concordance `[REVISED — user 2026-12-05; supersedes the earlier LOCKED origin]`:**
 
-The Concordance exists because Cormoria's founder, **Cormor Dream-Weaver**, was a *brigand* — not a divinely-blessed monarch (Section 2 — Cormorian founding myth). The noble houses of his era accepted his dynasty's legitimacy *on the condition* that they retain formal legislative authority through a senate-equivalent body. **The Concordance is the price Cormor paid to be a king.** The empire's self-limitation is built into its constitutional foundation precisely because its founder could not claim divine authority.
-
-**This silently explains Cormoria's enduring stability across centuries:** the brigand-founded dynasty produced one of the most institutionally robust monarchies in the Pokemon world, *because* its founder had to share power. Most monarchies built on claimed divine authority decay when divinity is questioned. Cormoria built questioning-power *into its constitution*.
+**The Concordance is a comparatively modern political body.** In the Empire's founding era and long after, **the Crown and
+the Viziers managed and decided everything**; the noble Houses, all of them created by Cormor and Valkeerin's naming
+(except the Ashlands), had no legislative body of their own. **The Houses did not exist before the Empire and never "bent
+the knee" on terms**: the earlier canon here (the Concordance as the price Cormor, a brigand, paid the Houses of his era
+to be king) is withdrawn. The Concordance today still passes laws and checks the Crown as described above.
+`[OPEN]` when and how the Concordance was founded, and what moved the Crown to share the making of laws.
 
 **How Rhydia governs through the Concordance:**
 

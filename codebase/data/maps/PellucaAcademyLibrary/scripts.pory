@@ -8,7 +8,7 @@
 mapscripts PellucaAcademyLibrary_MapScripts {}
 
 script DR_Lib_Founding {
-    msgbox(format("“The Founding of Cormoria.”\pIn the age before the Empire, when the tribes still wandered, a great darkness fell upon the land. A tribesman named Cormor went out against it with the beast Valkeerin at his side, and the darkness was driven from the world.\pFrom that deed he raised a kingdom, and the kingdom took his name.\pSomeone has written in the margin, in a cramped hand: “Proof?”"), MSGBOX_SIGN)
+    msgbox(format("“The Founding of Cormoria.”\pIn the age before the Empire, when the tribes still wandered, a great darkness fell upon the land. A tribesman named Cormor went out against it with the beast Valkeerin at his side, and the darkness was driven from the world.\pFrom that deed he raised an empire, and the empire took his name.\pSomeone has written in the margin, in a cramped hand: “Proof?”"), MSGBOX_SIGN)
     end
 }
 
@@ -48,7 +48,7 @@ script DR_Lib_Jalviss {
 }
 
 script DR_Lib_Solomonar {
-    msgbox(format("“The Solomonar.”\pThe title of Solomonar is older than the Empire and is given only for true mastery of dragons. Cormor himself granted it once, in the third century of his reign.\pThe name of that first Solomonar is lost; all that is remembered is that a Haxorus of rare colour fought at his side. None has held the title since."), MSGBOX_SIGN)
+    msgbox(format("“The Solomonar.”\pThe title of Solomonar is older than the Empire and is given only for true mastery of dragons. Cormor himself granted it once, in the third century of his reign.\pThe name of the Solomonar he made is lost; all that is remembered is that a Haxorus of rare colour fought at his side. None has held the title since."), MSGBOX_SIGN)
     end
 }
 
@@ -58,7 +58,7 @@ script DR_Lib_Ranks {
 }
 
 script DR_Lib_Sinnoh {
-    msgbox(format("“The Sinnoh Dispute.”\pThirty years past, a quarrel over the border with Sinnoh came to blows, and many Sinnohian children were left without kin. The Empire took them into its military orphanages and raised them as its own.\pMore than a few serve in the army today, and one rose higher than any soldier in living memory."), MSGBOX_SIGN)
+    msgbox(format("“The Sinnoh Dispute.”\pThirty years past, a quarrel over the border with Sinnoh came to blows, and many Sinnohian children were left without kin. The Empire took them into its military orphanages and raised them as its own.\pMore than a few serve in the army today, and one rose faster than any soldier in living memory."), MSGBOX_SIGN)
     end
 }
 
@@ -78,7 +78,7 @@ script DR_Lib_Hauntings {
 }
 
 script DR_Lib_Dragons {
-    msgbox(format("“Of Dragons.”\pDragons are scarce in Cormoria, and have been as long as records go back. Some blame the desert clans of Seregmorn, who are said to hunt them.\pWhatever the cause, a dragon-tamer in the Empire is a rarer thing than a Vizier."), MSGBOX_SIGN)
+    msgbox(format("“Of Dragons.”\pDragons are scarce in Cormoria, and have been as long as records go back. Some blame the Tinkatink clans of the Seregmorn Desert, who are said to hunt them.\pWhatever the cause, a dragon-tamer in the Empire is a rarer thing than a Vizier."), MSGBOX_SIGN)
     end
 }
 
