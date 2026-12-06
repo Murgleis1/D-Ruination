@@ -14,14 +14,14 @@ def head_mask(w, thr=0.42):
     small = np.asarray(Image.fromarray((m*255).astype(np.uint8)).resize((w, h), Image.BOX)) / 255.0
     return small > thr
 
-# head_mask(20, 0.45), hand-cleaned (a stray pixel under the brow removed); v2 (user 2026-12-06): the back feathers
-# curl over at their tips and the beak's hook is blunter: the crest's sweep, the two crown spikes,
+# head_mask(20, 0.45), hand-cleaned (a stray pixel under the brow removed). APPROVED as is (user 2026-12-06, after
+# trying a blunter beak and curled feathers: "I like this one after all"): the crest's sweep, the two crown spikes,
 # the brow band, the eye, the cheek wedge and the hooked beak.
 HEAD = """
-............##...##.
-...........#..#.#..#
-..........##.####.##
-.........#########..
+..................##
+............#...####
+...........########.
+.........##########.
 ........##########..
 ......######.....###
 .....####...#######.
@@ -34,8 +34,8 @@ HEAD = """
 .###############....
 ##############......
 #####......##.......
-####................
 .##.................
+..#.................
 """
 
 def hand_mask():
@@ -66,7 +66,6 @@ if __name__ == '__main__':
     out = Image.new('RGB', (200, 60), (248, 232, 208))
     src = Image.open(R + 'assets/quest_log/src/cormorian_emblem_user.png').convert('RGB').resize((40, 40))
     out.paste(src, (8, 8))
-    ic = emblem_icon(); out.paste(ic, (60, 8), ic)
-    big = Image.new('RGB', (ic.width + 4, ic.height + 4), (248, 232, 208)); big.paste(ic, (2, 2), ic)
-    out.paste(big.resize((big.width*2, big.height*2), Image.NEAREST), (110, 4))
+    for k, w in enumerate([None]):
+        ic = emblem_icon(w); out.paste(ic, (60 + k*46, 8), ic)
     out.resize((800, 240), Image.NEAREST).save(R + 'assets/quest_log/emblem_sizes.png')
