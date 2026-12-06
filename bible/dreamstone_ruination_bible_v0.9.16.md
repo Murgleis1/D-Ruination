@@ -964,7 +964,9 @@ A religious-civil order present in every Cormorian city. Templars serve Arceus d
   whether the Templars or House Langerin should be called for Ghost-types. In practice **the Templars try first**; if
   they cannot properly exorcise or deal with it (a Ghost-type, a true evil spirit, or even a devil from elsewhere), **they
   formally call upon the Langerins.** In the **worst case, both Archbishop Ambrose and Kimaris are called in with their
-  top bishops and sorcerers**, collaborating in a high-level, military-style operation against a spiritual threat. (The
+  top bishops and sorcerers**, collaborating in a high-level, military-style operation against a spiritual threat. **The
+  example: the aftermath of the massacre in Silversun's southern slums** (Section 15 — Silversun's southern slums),
+  where the two of them and two units of clergy and sorcerers sealed a flood of Ghost-types inside the slums. (The
   library's "Hauntings of the West": the Langerins are called "when the lesser priests cannot quiet the dead".)
 
 **Internal division:** The Templar Arceus order is **internally divided.** While the majority of Templars are doctrinally and personally opposed to the Ruin Cults (which they view as heretical anti-Arceus), **some Templars are secretly cult-aligned** — typically Silas-Moray-influenced or Baradus-bought. This creates an ongoing tension: the order *should* be a natural enemy of the cults, but its corruption limits its effectiveness.
@@ -8562,6 +8564,8 @@ These items emerged from the v0.9.7 character-expansion and parallel-quest patch
   test stays Elite/Paragon only when the full seal needs the sword; and how the sword fits the climax, where the
   macroresonance seal holds only "to a degree".
 - **The badges' binding** (Section 4): whether the Viziers and the Champion (cap 90) are bound by anything similar.
+- **Silversun's southern slums** (Section 15): who or what caused the massacre and when; the sidequests there; where
+  exactly the Blood Stocking lies (the Deliklaws quest's evolution item).
 
 ## 14. Production Discipline
 
@@ -9766,6 +9770,15 @@ The bible requires the Royal Secret Villa *near House Moray's estate, far from t
 
 #### The North — the capital and its approaches
 - **Silversun City** `[LOCKED v0.9.10]` — *(north)* — **the Imperial Capital of Cormoria.** Seat of the empire; the Nobility Concordance convenes here (chamber `[OPEN]`: palace vs. civic hall). Elevated and grand. DM-fate: **Silversun City** (aged — sewers, "Somber HQ," blind orphanage).
+- **Silversun's southern slums, sealed `[NEW canon — user 2026-12-05]`** — *(once the city's south quarter)* — a
+  **walled-city labyrinth, much like Kowloon**: rotting buildings, small liminal, claustrophobic alleys, underground
+  tunnels and misshapen architectural nightmares. **After the massacre there**, the whole maze was **inundated by legions
+  of Ghost-types**: it was as if someone had torn a hole to the netherworld, and **that wound is still open and
+  bleeding.** **Archbishop Ambrose and Kimaris, with two units of the best clergy and sorcerers**, worked together to
+  **contain and seal the fallout to the slums** so it would not sweep across the city and further south (the worst
+  case of the Templar-to-Langerin escalation, Section 4). **Home to several Silversun sidequests**, and **where the Blood
+  Stocking is hidden** (Deliklaws's item, Section 13 — Deliklaws). `[OPEN]` who or what caused the massacre, and when;
+  what the sidequests are.
 - **Silversun Palace** `[LOCKED v0.9.10]` — *(north; its own gated map adjacent to Silversun, large gate + guards)* — the **Royal Palace**. Holds **one of the three Dreamstones** `[LOCKED v0.9.15]` — sealed in the **same chamber where Justice the Iron Valiant was uncovered** (Section 9 — the three Dreamstones; Section 7 — Royal Family). **No cult knows the royals hold it**; the Beads and Sword Cults have only *hypothesized* that a Dreamstone lies in the capital. Also the site of Goma's **Royal Palace Assassination Plot** (Section 8) and a candidate **Chi-Yu** ritual site. Access gated until the story permits.
 - **Graymoon Keep** `[LOCKED v0.9.10]` — *(north, S of Silversun on Route 7)* — a **military outpost** guarding the capital's southern approach; also a popular **merchant waypoint** to Silversun (rare-goods trade to the garrison). *(Spelling: **Graymoon**.)*
 - **Sunset Tower** `[LOCKED v0.9.10 — placement]` — *(north-central, on Route 1)* — residence of **Madame Roma** (Roma Langerin — royal soothsayer, fossil-reviver, secret progenitor of House Langerin; Sections 7, 11). Fills the previously-`[OPEN]` "where Roma is based." A seer's tower, centrally placed so the player crosses her path, while her bloodline (Kimaris) holds Mirroh/T1 to the west.

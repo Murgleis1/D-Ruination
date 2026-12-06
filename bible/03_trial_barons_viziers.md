@@ -94,7 +94,9 @@ A religious-civil order present in every Cormorian city. Templars serve Arceus d
   whether the Templars or House Langerin should be called for Ghost-types. In practice **the Templars try first**; if
   they cannot properly exorcise or deal with it (a Ghost-type, a true evil spirit, or even a devil from elsewhere), **they
   formally call upon the Langerins.** In the **worst case, both Archbishop Ambrose and Kimaris are called in with their
-  top bishops and sorcerers**, collaborating in a high-level, military-style operation against a spiritual threat. (The
+  top bishops and sorcerers**, collaborating in a high-level, military-style operation against a spiritual threat. **The
+  example: the aftermath of the massacre in Silversun's southern slums** (Section 15 — Silversun's southern slums),
+  where the two of them and two units of clergy and sorcerers sealed a flood of Ghost-types inside the slums. (The
   library's "Hauntings of the West": the Langerins are called "when the lesser priests cannot quiet the dead".)
 
 **Internal division:** The Templar Arceus order is **internally divided.** While the majority of Templars are doctrinally and personally opposed to the Ruin Cults (which they view as heretical anti-Arceus), **some Templars are secretly cult-aligned** — typically Silas-Moray-influenced or Baradus-bought. This creates an ongoing tension: the order *should* be a natural enemy of the cults, but its corruption limits its effectiveness.

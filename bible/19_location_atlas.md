@@ -56,6 +56,15 @@ The bible requires the Royal Secret Villa *near House Moray's estate, far from t
 
 #### The North — the capital and its approaches
 - **Silversun City** `[LOCKED v0.9.10]` — *(north)* — **the Imperial Capital of Cormoria.** Seat of the empire; the Nobility Concordance convenes here (chamber `[OPEN]`: palace vs. civic hall). Elevated and grand. DM-fate: **Silversun City** (aged — sewers, "Somber HQ," blind orphanage).
+- **Silversun's southern slums, sealed `[NEW canon — user 2026-12-05]`** — *(once the city's south quarter)* — a
+  **walled-city labyrinth, much like Kowloon**: rotting buildings, small liminal, claustrophobic alleys, underground
+  tunnels and misshapen architectural nightmares. **After the massacre there**, the whole maze was **inundated by legions
+  of Ghost-types**: it was as if someone had torn a hole to the netherworld, and **that wound is still open and
+  bleeding.** **Archbishop Ambrose and Kimaris, with two units of the best clergy and sorcerers**, worked together to
+  **contain and seal the fallout to the slums** so it would not sweep across the city and further south (the worst
+  case of the Templar-to-Langerin escalation, Section 4). **Home to several Silversun sidequests**, and **where the Blood
+  Stocking is hidden** (Deliklaws's item, Section 13 — Deliklaws). `[OPEN]` who or what caused the massacre, and when;
+  what the sidequests are.
 - **Silversun Palace** `[LOCKED v0.9.10]` — *(north; its own gated map adjacent to Silversun, large gate + guards)* — the **Royal Palace**. Holds **one of the three Dreamstones** `[LOCKED v0.9.15]` — sealed in the **same chamber where Justice the Iron Valiant was uncovered** (Section 9 — the three Dreamstones; Section 7 — Royal Family). **No cult knows the royals hold it**; the Beads and Sword Cults have only *hypothesized* that a Dreamstone lies in the capital. Also the site of Goma's **Royal Palace Assassination Plot** (Section 8) and a candidate **Chi-Yu** ritual site. Access gated until the story permits.
 - **Graymoon Keep** `[LOCKED v0.9.10]` — *(north, S of Silversun on Route 7)* — a **military outpost** guarding the capital's southern approach; also a popular **merchant waypoint** to Silversun (rare-goods trade to the garrison). *(Spelling: **Graymoon**.)*
 - **Sunset Tower** `[LOCKED v0.9.10 — placement]` — *(north-central, on Route 1)* — residence of **Madame Roma** (Roma Langerin — royal soothsayer, fossil-reviver, secret progenitor of House Langerin; Sections 7, 11). Fills the previously-`[OPEN]` "where Roma is based." A seer's tower, centrally placed so the player crosses her path, while her bloodline (Kimaris) holds Mirroh/T1 to the west.
