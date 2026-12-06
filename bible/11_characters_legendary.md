@@ -253,7 +253,6 @@ Roma has a named ace Pokémon that accompanies her in overworld appearances. The
 | **Jirachi** | Steel/Psychic | Serene Grace | Leftovers | Doom Desire / Wish / U-turn / Protect |
 | **Spectrier** | Ghost | Grim Neigh | Heavy-Duty Boots | Shadow Ball / Will-O-Wisp / Parting Shot / Perish Song |
 | **Flutter Mane** | Ghost/Fairy | Protosynthesis | Booster Energy | Moonblast / Shadow Ball / Thunder Wave / Protect |
-
 | **Cradily** | Rock/Grass | Storm Drain | Leftovers | Stealth Rock / Giga Drain / Recover / Protect |
 
 
