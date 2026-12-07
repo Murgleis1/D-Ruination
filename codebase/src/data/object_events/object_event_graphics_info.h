@@ -1203,6 +1203,26 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrCampfire = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// The Academy's apple tree, Pelluca (user 2026-12-07; tools/art/academy/build_apple_tree.py): 3x3 tiles, bottom-centred
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrAppleTree = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DR_APPLE_TREE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 2048,
+    .width = 64,
+    .height = 64,
+    .paletteSlot = PALSLOT_NPC_SPECIAL,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = TRUE,
+    .compressed = FALSE,
+    .tracks = TRACKS_NONE,
+    .oam = &gObjectEventBaseOam_64x64,
+    .subspriteTables = sOamTables_64x64,
+    .anims = sAnimTable_Inanimate,
+    .images = sPicTable_DrAppleTree,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 // Burglar Fenwick: Ruination's commoner man B recoloured to his battle picture (blue-black hair, darker beige tunic)
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrBurglar = {
     .tileTag = TAG_NONE,

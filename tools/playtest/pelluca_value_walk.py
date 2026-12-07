@@ -204,6 +204,17 @@ if 'mons' in secs:
     at('PellucaHarbour', 39, 25, 'LEFT'); interact('Wingull')
     at('PellucaAcademyLibrary', 6, 12, 'LEFT'); interact('Hoothoot')
 
+if 'tree' in secs:
+    # the Academy's apple tree (user 2026-12-07: mock B; walk up to it, not into the garden)
+    at('PellucaCity', 33, 12, 'UP')
+    g.run(16, 'UP'); g.run(30)
+    check('the garden gate is shut', where(g)[0] == (33, 12), where(g))
+    seen = 16 in objs()                                    # Applin (local id 16) up in the crown
+    interact('the apple tree: Applin ducks')
+    g.run(120)
+    check('Applin is back among the apples', 16 in objs() and seen, objs())
+    shots.append(('the apple tree, after', g.frame().copy()))
+
 OUT = '/home/claude/repo/assets/pelluca_reference/ingame_pelluca_value_%s.png' % '_'.join(secs)
 sheet(OUT)
 print('ALL OK' if ok_all else 'PROBLEMS')

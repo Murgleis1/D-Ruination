@@ -207,6 +207,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrEdenSlump
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrEdenCollapsed;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrStrongbox;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrCampfire;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrAppleTree;
 // DR_SLIP_OW extern end
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Roxanne;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Brawly;
@@ -474,6 +475,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DR_EDEN_COLLAPSED] = &gObjectEventGraphicsInfo_DrEdenCollapsed,
     [OBJ_EVENT_GFX_DR_STRONGBOX] = &gObjectEventGraphicsInfo_DrStrongbox,
     [OBJ_EVENT_GFX_DR_CAMPFIRE] = &gObjectEventGraphicsInfo_DrCampfire,
+    [OBJ_EVENT_GFX_DR_APPLE_TREE] = &gObjectEventGraphicsInfo_DrAppleTree,
     // DR_SLIP_OW end
     [OBJ_EVENT_GFX_PALE_VELUZA] = &gObjectEventGraphicsInfo_PaleVeluza,
     [OBJ_EVENT_GFX_MERCHANTMAN] = &gObjectEventGraphicsInfo_Merchantman,

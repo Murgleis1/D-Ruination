@@ -1328,6 +1328,25 @@ script PellucaCity_NPC12 {
     end
 }
 
+// The Academy's apple tree (Cadmus: "You fell out of the Academy's apple tree in front of half the faculty"), in the
+// garden by the hall, gate closed (user 2026-12-07: walk up to the tree, not into the garden). The tree is an object
+// (tools/art/academy); Applin sits up in the crown behind the leaves, its head peeking over the top (the tree, lower
+// on the screen, draws in front of it), and ducks when you look.
+// Line: Pelluca's value plan (user-approved 2026-12-06).
+const LOCALID_DR_APPLIN = 16
+
+script DR_PellucaCity_AppleTree {
+    lockall
+    playmoncry(SPECIES_APPLIN, CRY_MODE_NORMAL)
+    hideobjectat(LOCALID_DR_APPLIN, MAP_PELLUCA_CITY)
+    msgbox(format("Something small and green is hiding among the apples. It ducks behind a leaf when you look."), MSGBOX_DEFAULT)
+    closemessage
+    delay(40)
+    showobjectat(LOCALID_DR_APPLIN, MAP_PELLUCA_CITY)
+    releaseall
+    end
+}
+
 script PellucaCity_Stantler {
     playmoncry(SPECIES_STANTLER, CRY_MODE_NORMAL)
     msgbox(format("The Stantler is calmly munching the flowers."), MSGBOX_NPC)
