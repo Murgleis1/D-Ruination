@@ -154,7 +154,7 @@ These names are *DM's* names. We are free to keep, rename, or expand them for th
 Our project may *expand* Cormoria significantly beyond DM's footprint:
 - Adding empire-era cities that no longer exist by DM's era
 - Adding embassies, military fortresses, the imperial capital itself (DM may not feature it as a wild-encounter location)
-- Adding satellite locations: Paldean diplomatic compound, Western Coalition border fortifications, Sevii Islands settlement (lost to Kanto in the war)
+- Adding satellite locations: Paldean diplomatic compound, Western Coalition border fortifications, Sevii Islands port town (built with the natives; lost to Kanto in the war; §2, user 2026-12-07)
 
 Scope is a real constraint — every added location is map work, encounter table work, NPC work, and scripting work. We will not enumerate the full expansion now; we will add as the story demands.
 
@@ -842,7 +842,7 @@ The Cormorian royal family's secluded retreat — **physically far from the impe
 - **Three despotic isolationist nations**, each dominated by a single major noble family (think Tokugawa-era Japan).
 - **Behind Cormoria in technology** but xenophobic and ambitious.
 - **They instigated violence first** — broke early trade agreements with Cormoria, started border conflicts.
-- **Kanto seized the Sevii Islands** from a Cormorian settlement there. This is one of the war's specific casus belli.
+- **The Sevii Islands** `[user 2026-12-07]`: Cormoria had a very positive **trade relationship with the Sevii natives**, and Cormorian settlers built a **port town there together with them**. The islands give valuable **minerals, other resources and rare spices**. **Kanto, Johto and Hoenn** all wanted to seize the islands and turn them into a colony, caring nothing for the native peoples who live there. Cormoria was forced to intervene, and **fought all three nations in Sevii**, because they threatened that trade. **The story Cormoria tells** is that it fights to help the Sevii natives keep their independence; **the truth is more about the money**. Cormoria is technically the "good guys" in this conflict, but it is not fighting for purely altruistic reasons. In the end **Kanto took the islands** (earlier canon): the Sevii beach Osrid held covered the evacuation of islanders and settlers alike. Its loss is one of the war's specific casus belli.
 - **They unite against Cormoria** out of envy of Cormorian wealth and fear of Cormorian military strength.
 - **The Kanto-Johto war** that Osrid fought in was Cormoria-defensive — defending against this coalition's aggression.
 - **Religion** `[user 2026-11-19]`: this is thousands of years before the main games, the **very early days of belief in Arceus**. **Only in Cormoria is the worship of Arceus the primary religion.** Kanto, Johto and many other regions do not believe Arceus exists; they hold their own beliefs and ideas. Part of other nations' opposition to Cormoria is that they **refuse to convert to belief in Arceus or Valkeerin**.
@@ -1023,7 +1023,7 @@ Part of the political intrigue of the game is **discovering which families are l
 The full Cormorian geographic inventory is documented in **Section 2 (Worldbuilding Foundations)** — it lists every confirmed Dreamstone Mysteries location and frames the geographic reuse principle (DM locations are temporally-aged versions of our empire-era versions).
 
 Cormoria-specific notes for empire-era worldbuilding:
-- **The Sevii Islands** were a Cormorian settlement, lost to Kanto when the Western Coalition war began. Their loss is a *casus belli* the player learns about.
+- **The Sevii Islands**: a Sevii-Cormorian port town built together by the natives and Cormorian settlers, on islands rich in minerals and rare spices; fought over with all three Coalition nations, lost to Kanto. Cormoria says it fought for the natives' independence; the truth is more about the money (§2, user 2026-12-07). Their loss is a *casus belli* the player learns about.
 - The **Cormorian capital** is `[OPEN]` — we have not yet chosen which DM location (or new location) is the imperial seat.
 - **The Ashland Labyrinth** — House Ashland's subterranean fortress inside Mt. Ceram. Decays into Mt. Ceram Caves in DM's era. The deepest part contains a lava pool room which factors into the mid-game Mt. Ceram Beads-Cult-raid plot beat (Section 10).
 - **The Mirroh Necropolis** — House Langerin's keep; the great mortuary structure of Cormoria. Decays into "Mirroh Base Camp Graveyard" in DM's era. **Contains a sealed gate to the Distortion World (Giratina's realm).** This is the canonical reason House Langerin specializes in Ghost-types and spiritual communion.

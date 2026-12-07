@@ -153,7 +153,7 @@ Part of the political intrigue of the game is **discovering which families are l
 The full Cormorian geographic inventory is documented in **Section 2 (Worldbuilding Foundations)** — it lists every confirmed Dreamstone Mysteries location and frames the geographic reuse principle (DM locations are temporally-aged versions of our empire-era versions).
 
 Cormoria-specific notes for empire-era worldbuilding:
-- **The Sevii Islands** were a Cormorian settlement, lost to Kanto when the Western Coalition war began. Their loss is a *casus belli* the player learns about.
+- **The Sevii Islands**: a Sevii-Cormorian port town built together by the natives and Cormorian settlers, on islands rich in minerals and rare spices; fought over with all three Coalition nations, lost to Kanto. Cormoria says it fought for the natives' independence; the truth is more about the money (§2, user 2026-12-07). Their loss is a *casus belli* the player learns about.
 - The **Cormorian capital** is `[OPEN]` — we have not yet chosen which DM location (or new location) is the imperial seat.
 - **The Ashland Labyrinth** — House Ashland's subterranean fortress inside Mt. Ceram. Decays into Mt. Ceram Caves in DM's era. The deepest part contains a lava pool room which factors into the mid-game Mt. Ceram Beads-Cult-raid plot beat (Section 10).
 - **The Mirroh Necropolis** — House Langerin's keep; the great mortuary structure of Cormoria. Decays into "Mirroh Base Camp Graveyard" in DM's era. **Contains a sealed gate to the Distortion World (Giratina's realm).** This is the canonical reason House Langerin specializes in Ghost-types and spiritual communion.

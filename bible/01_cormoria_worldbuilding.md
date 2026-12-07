@@ -84,7 +84,7 @@ These names are *DM's* names. We are free to keep, rename, or expand them for th
 Our project may *expand* Cormoria significantly beyond DM's footprint:
 - Adding empire-era cities that no longer exist by DM's era
 - Adding embassies, military fortresses, the imperial capital itself (DM may not feature it as a wild-encounter location)
-- Adding satellite locations: Paldean diplomatic compound, Western Coalition border fortifications, Sevii Islands settlement (lost to Kanto in the war)
+- Adding satellite locations: Paldean diplomatic compound, Western Coalition border fortifications, Sevii Islands port town (built with the natives; lost to Kanto in the war; §2, user 2026-12-07)
 
 Scope is a real constraint — every added location is map work, encounter table work, NPC work, and scripting work. We will not enumerate the full expansion now; we will add as the story demands.
 
