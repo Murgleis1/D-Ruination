@@ -563,6 +563,5 @@ DR_Lib_Enchanters_Text_1:
 
 DR_Lib_Hoothoot_Text_0:
 # 132 "data/maps/PellucaAcademyLibrary/scripts.pory"
-	.string "Hoothoot is perched on the back of a\n"
-	.string "chair by the reading table, one eye\l"
-	.string "open, keeping watch over the readers.$"
+	.string "Hoothoot is keeping watch over the\n"
+	.string "books from a nice perch.$"
