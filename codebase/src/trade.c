@@ -41,6 +41,7 @@
 #include "text_window.h"
 #include "trainer_card.h"
 #include "trade.h"
+#include "dr_trade_stars.h"
 #include "union_room.h"
 #include "util.h"
 #include "window.h"
@@ -256,6 +257,7 @@ static EWRAM_DATA struct {
     u8 wirelessWinTop;
     u8 wirelessWinRight;
     u8 wirelessWinBottom;
+    bool8 stars; // DR: an in-game trade, among the stars (src/dr_trade_stars.c)
 } *sTradeAnim = NULL;
 
 static bool32 IsWirelessTrade(void);
@@ -2724,8 +2726,8 @@ static void SetTradeGpuRegs(void)
     dispcnt = GetGpuReg(REG_OFFSET_DISPCNT);
     if ((dispcnt & 7) == DISPCNT_MODE_0)
     {
-        SetGpuReg(REG_OFFSET_BG2VOFS, sTradeAnim->bg2vofs);
-        SetGpuReg(REG_OFFSET_BG2HOFS, sTradeAnim->bg2hofs);
+        SetGpuReg(REG_OFFSET_BG2VOFS, sTradeAnim->bg2vofs + DrStars_SkyY());
+        SetGpuReg(REG_OFFSET_BG2HOFS, sTradeAnim->bg2hofs + DrStars_SkyX());
     }
     else
     {
@@ -2999,6 +3001,7 @@ static void CB2_InitInGameTrade(void)
         SetVBlankCallback(VBlankCB_TradeAnim);
         TradeAnimInit_LoadGfx();
         sTradeAnim->isLinkTrade = FALSE;
+        sTradeAnim->stars = TRUE;
         sTradeAnim->neverRead_8C = 0;
         sTradeAnim->state = 0;
         sTradeAnim->texX = 64;
@@ -3044,7 +3047,17 @@ static void CB2_InitInGameTrade(void)
         break;
     case 11:
         SetTradeSequenceBgGpuRegs(5);
-        SetTradeSequenceBgGpuRegs(0);
+        if (sTradeAnim->stars)
+        {
+            // the sky pans in with the Pokémon, as the platform did
+            DrStars_Init();
+            sTradeAnim->bg2vofs = 0;
+            sTradeAnim->bg2hofs = 180;
+        }
+        else
+        {
+            SetTradeSequenceBgGpuRegs(0);
+        }
         BufferTradeSceneStrings();
         gMain.state++;
         break;
@@ -3132,6 +3145,8 @@ static void HandleLinkDataSend(void)
 
 static void CB2_InGameTrade(void)
 {
+    if (sTradeAnim != NULL && sTradeAnim->stars)
+        DrStars_Tick();
     DoTradeAnim();
     RunTasks();
     RunTextPrinters();
@@ -3417,6 +3432,10 @@ enum {
     STATE_DELAY_FOR_MON_ANIM = 167,
     STATE_LINK_MON_TRAVEL_OFFSCREEN = 200,
     STATE_WAIT_FOR_MON_CRY = 267,
+    // DR: the in-game trade among the stars (src/dr_trade_stars.c) in place of the Game Boys
+    STATE_STAR_LAUNCH = 300,
+    STATE_STAR_CROSSING,
+    STATE_STAR_ARRIVE,
 };
 
 static bool8 DoTradeAnim_Cable(void)
@@ -3950,6 +3969,33 @@ static bool8 DoTradeAnim_Wireless(void)
     case STATE_POKEBALL_DEPART_WAIT:
         // The game waits here for the sprite to finish its animation sequence.
         break;
+    case STATE_STAR_LAUNCH:
+        if (DrStars_Launch())
+        {
+            // the open sky: the text box goes while the comets cross
+            FillWindowPixelBuffer(0, PIXEL_FILL(15));
+            CopyWindowToVram(0, COPYWIN_FULL);
+            SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_MODE_0 | DISPCNT_OBJ_1D_MAP | DISPCNT_BG1_ON | DISPCNT_BG2_ON | DISPCNT_OBJ_ON);
+            DrStars_StartCrossing(gMonSpritesGfxPtr->spritesGfx[B_POSITION_OPPONENT_LEFT],
+                                  gMonSpritesGfxPtr->spritesGfx[B_POSITION_OPPONENT_RIGHT],
+                                  &sSpriteTemplate_Pokeball);
+            sTradeAnim->state = STATE_STAR_CROSSING;
+        }
+        break;
+    case STATE_STAR_CROSSING:
+        if (DrStars_Crossing())
+        {
+            DrStars_StartArrive(&sSpriteTemplate_Pokeball);
+            sTradeAnim->state = STATE_STAR_ARRIVE;
+        }
+        break;
+    case STATE_STAR_ARRIVE:
+        if (DrStars_Arrive())
+        {
+            sTradeAnim->bouncingPokeballSpriteId = DrStars_ArrivedBall();
+            sTradeAnim->state = STATE_POKEBALL_ARRIVE_WAIT;
+        }
+        break;
     case STATE_FADE_OUT_TO_GBA_SEND:
         BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
         sTradeAnim->state = STATE_WAIT_FADE_OUT_TO_GBA_SEND;
@@ -4299,6 +4345,8 @@ static bool8 DoTradeAnim_Wireless(void)
         gSprites[sTradeAnim->monSpriteIds[TRADE_PARTNER]].y2 = 0;
         StartSpriteAnim(&gSprites[sTradeAnim->monSpriteIds[TRADE_PARTNER]], 0);
         CreatePokeballSpriteToReleaseMon(sTradeAnim->monSpriteIds[TRADE_PARTNER], gSprites[sTradeAnim->monSpriteIds[TRADE_PARTNER]].oam.paletteNum, 120, 84, 2, 1, 20, PALETTES_BG | (0xF << 16), sTradeAnim->monSpecies[TRADE_PARTNER]);
+        if (sTradeAnim->stars)
+            DrStars_Reveal();
         FreeSpriteOamMatrix(&gSprites[sTradeAnim->bouncingPokeballSpriteId]);
         DestroySprite(&gSprites[sTradeAnim->bouncingPokeballSpriteId]);
         sTradeAnim->state++;
@@ -4352,6 +4400,14 @@ static bool8 DoTradeAnim_Wireless(void)
             sTradeAnim->state++;
         break;
     case STATE_TRY_EVOLUTION: // Only if in-game trade, link trades use CB2_TryLinkTradeEvolution
+        if (sTradeAnim->stars)
+        {
+            // the sky stays where it drifted to; the evolution scene, if any, needs the blend registers
+            sTradeAnim->bg2hofs += DrStars_SkyX();
+            sTradeAnim->bg2vofs += DrStars_SkyY();
+            DrStars_Free();
+            sTradeAnim->stars = FALSE;
+        }
         TradeMons(gSpecialVar_0x8005, 0);
         gCB2_AfterEvolution = CB2_InGameTrade;
         evoTarget = GetEvolutionTargetSpecies(&gPlayerParty[gSelectedTradeMonPositions[TRADE_PLAYER]], EVO_MODE_TRADE, ITEM_NONE, &gPlayerParty[gSelectedTradeMonPositions[TRADE_PARTNER]]);
@@ -4373,6 +4429,7 @@ static bool8 DoTradeAnim_Wireless(void)
                 Free(GetBgTilemapBuffer(3));
                 Free(GetBgTilemapBuffer(1));
                 Free(GetBgTilemapBuffer(0));
+                DrStars_Free();
                 FreeMonSpritesGfx();
                 FREE_AND_SET_NULL(sTradeAnim);
             }
@@ -4464,7 +4521,15 @@ static void SpriteCB_BouncingPokeballDepart(struct Sprite *sprite)
     sprite->y2 += sTradeBallVerticalVelocityTable[sprite->data[0]];
     if (sprite->data[0] == 22)
         PlaySE(SE_BALL_BOUNCE_1);
-    if (++ sprite->data[0] == 44)
+    if (++ sprite->data[0] == 44 && sTradeAnim->stars)
+    {
+        PlaySE(SE_M_MEGA_KICK);
+        BeginNormalPaletteFade(1 << (16 + sprite->oam.paletteNum), -1, 0, 16, RGB_WHITEALPHA);
+        sprite->callback = SpriteCallbackDummy;
+        DrStars_StartLaunch(sprite - gSprites);
+        sTradeAnim->state = STATE_STAR_LAUNCH;
+    }
+    else if (sprite->data[0] == 44)
     {
         PlaySE(SE_M_MEGA_KICK);
         sprite->callback = SpriteCB_BouncingPokeballDepartEnd;
