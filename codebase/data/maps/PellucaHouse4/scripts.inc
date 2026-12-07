@@ -40,11 +40,11 @@ DR_H4_Bronzor::
 	faceplayer
 # 29 "data/maps/PellucaHouse4/scripts.pory"
 	playmoncry SPECIES_BRONZOR, CRY_MODE_NORMAL
-# 31 "data/maps/PellucaHouse4/scripts.pory"
+# 30 "data/maps/PellucaHouse4/scripts.pory"
 	msgbox DR_H4_Bronzor_Text_0
-# 32 "data/maps/PellucaHouse4/scripts.pory"
+# 31 "data/maps/PellucaHouse4/scripts.pory"
 	waitmoncry
-# 33 "data/maps/PellucaHouse4/scripts.pory"
+# 32 "data/maps/PellucaHouse4/scripts.pory"
 	release
 	end
 
@@ -61,7 +61,7 @@ DR_H4_Apprentice_Text_1:
 	.string "Come back when your spheres run low.$"
 
 DR_H4_Bronzor_Text_0:
-# 31 "data/maps/PellucaHouse4/scripts.pory"
+# 30 "data/maps/PellucaHouse4/scripts.pory"
 	.string "Bronzor hovers over the workbench,\n"
 	.string "humming softly. The apprentice's tools\l"
 	.string "gleam in its polished face.$"

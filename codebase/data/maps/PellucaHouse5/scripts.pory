@@ -3,7 +3,7 @@
 // Stage 2 (Pelluca's value plan, docs/pelluca_value_plan.md; user 2026-12-06): the Sevii refugees: the Rainhawk held their beach; their daughter trades Needles (a Hisuian Qwilfish) for a Wooper.
 // Revised (user 2026-12-07): they know him on sight (bible §20: his masked likeness is on notices across the Empire,
 // and these are islanders who sailed from that very beach); Needles is a fish, kept in a washtub, not a runner.
-// Lines: the user's approved plan; those marked [new] are Claude's drafts awaiting approval.
+// Lines: the user's approved plan, and Claude's drafts approved by the user (2026-12-07).
 
 mapscripts PellucaHouse5_MapScripts {}
 
@@ -19,7 +19,6 @@ script DR_H5_Daughter {
     lock
     faceplayer
     if (flag(FLAG_DR_NEEDLES_TRADED)) {
-        // [new]
         msgbox(format("My Wooper smiles all day long. I think it likes the cottage!"))
         release
         end
@@ -27,7 +26,6 @@ script DR_H5_Daughter {
     msgbox(format("You're the Rainhawk! Papa says you stood on the beach with fire all around you.\pThis is Needles. I scooped her out of the shallows the day we sailed. The washtub's far too small for her, and she pricks anyone who comes near."))
     msgbox(format("She'd be happier with a real trainer. Will you take her? I'd only want a Wooper in her place, so I'm not lonely."), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
-        // [new]
         msgbox(format("That's all right. She'll wait for you."))
         release
         end
@@ -47,7 +45,6 @@ script DR_H5_Daughter {
     copyvar(VAR_0x8005, VAR_0x800A)
     specialvar(VAR_RESULT, GetTradeSpecies)
     if (var(VAR_RESULT) != VAR_0x8009) {
-        // [new]
         msgbox(format("That isn't a Wooper, Rainhawk! Needles would only prick it."))
         release
         end
@@ -58,7 +55,6 @@ script DR_H5_Daughter {
     special(DoInGameTradeScene)
     waitstate
     setflag(FLAG_DR_NEEDLES_TRADED)
-    // [new]
     msgbox(format("Look after Needles. She bristles when she's frightened, but she's ever so gentle."))
     release
     end

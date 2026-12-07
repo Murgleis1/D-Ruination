@@ -3,7 +3,7 @@
 // Stage 2 (Pelluca's value plan, docs/pelluca_value_plan.md; user 2026-12-06): the old organist, his granddaughter
 // and their Kricketune; "The Lost Verse". The hymnbook's tune (E, G, A, G, E, D) played on the organ brings back the
 // words of the Minstrel's lost second verse (the user's: "Four humble vessels on the edge of dreams").
-// Lines: the user's approved plan; those marked [new] are Claude's drafts awaiting approval.
+// Lines: the user's approved plan, and Claude's drafts approved by the user (2026-12-07).
 
 mapscripts PellucaHouse1_MapScripts {}
 
@@ -13,10 +13,8 @@ script DR_H1_Organist {
     if (flag(FLAG_DR_VERSE_RECALLED)) {
         questmenu(QUEST_MENU_CHECK_COMPLETE, QUEST_THE_LOST_VERSE)
         if (var(VAR_RESULT) == TRUE) {
-            // [new]
-            msgbox(format("I heard him sing it in the square this morning. All of it. I wept like a child."))
+            msgbox(format("I heard him sing it in the square this morning, every verse of it. I wept like a child."))
         } else {
-            // [new]
             msgbox(format("Go on, now. The minstrel's waited a long time for those words."))
         }
         release
@@ -50,12 +48,10 @@ script DR_H1_Kricketune {
 script DR_H1_Organ {
     lockall
     if (flag(FLAG_DR_VERSE_RECALLED)) {
-        // [new]
         msgbox(format("The hymn's last note still seems to hang in the air."))
         releaseall
         end
     }
-    // [new]
     msgbox(format("The hymnbook lies open at its oldest page, the ink gone brown. Will you play the old tune?"), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         releaseall
@@ -64,7 +60,6 @@ script DR_H1_Organ {
     startquest(QUEST_THE_LOST_VERSE)
     setvar(VAR_TEMP_3, 0)
     setvar(VAR_TEMP_4, 0)
-    // [new]
     message(format("The notes read: E, G, A, G, E, D."))
     waitmessage
     while (var(VAR_TEMP_3) < 6) {
@@ -79,7 +74,6 @@ script DR_H1_Organ {
         dynmultistack(0, 0, FALSE, 5, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
         if (var(VAR_RESULT) > 7) {
             closemessage
-            // [new]
             msgbox(format("You take your hands from the keys."))
             releaseall
             end
@@ -126,7 +120,6 @@ script DR_H1_Organ {
     }
     closemessage
     if (var(VAR_TEMP_4) != 0) {
-        // [new]
         msgbox(format("No, no... that isn't it. Try again, from the beginning."))
         releaseall
         end
@@ -134,8 +127,7 @@ script DR_H1_Organ {
     delay(30)
     setflag(FLAG_DR_VERSE_RECALLED)
     completesubquest(QUEST_THE_LOST_VERSE, VERSE_STEP_PLAY)
-    // [new]
-    msgbox(format("That's it... that's the very tune! I haven't heard it in sixty years. And the words, I remember the words now: “Four humble vessels on the edge of dreams.”\pTake them to whoever has been singing the first half."))
+    msgbox(format("That's it... that's the very tune! I haven't heard it in sixty years. And the second verse, I remember how it began: “Four humble vessels on the edge of dreams.”\pThat's all that's come back to me, I'm afraid. But whoever's been singing the first half might find the rest, once he hears it."))
     releaseall
     end
 }

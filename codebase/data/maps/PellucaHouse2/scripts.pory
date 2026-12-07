@@ -1,7 +1,7 @@
 // ============ DREAMSTONE RUINATION - Pelluca: house H2 (door (54, 23)) ============
 // Built by tools/art/houses/build_houses.py from houses_mock.py (user design 2026-11-19).
 // Stage 2 (Pelluca's value plan, docs/pelluca_value_plan.md; user 2026-12-06): the hedge-healer and her Bounsweet: a remedy each day.
-// Lines: the user's approved plan; those marked [new] are Claude's drafts awaiting approval.
+// Lines: the user's approved plan, and Claude's drafts approved by the user (2026-12-07).
 
 mapscripts PellucaHouse2_MapScripts {}
 
@@ -9,7 +9,6 @@ script DR_H2_Herbalist {
     lock
     faceplayer
     if (flag(FLAG_DAILY_DR_HERBALIST)) {
-        // [new]
         msgbox(format("Come back tomorrow, dear. The cauldron needs its rest, and so do I."))
         release
         end

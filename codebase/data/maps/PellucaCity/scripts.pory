@@ -1288,7 +1288,8 @@ script PellucaCity_NPC10 {
 script PellucaCity_NPC11 {
     lock
     faceplayer
-    // The Lost Verse (user 2026-12-06; docs/pelluca_value_plan.md; these lines [new], Claude's drafts)
+    // The Lost Verse (user 2026-12-06; rewritten 2026-12-07: the player brings back only the second verse's first line,
+    // and it jogs the minstrel's memory of the rest). Lines approved by the user (2026-12-07).
     questmenu(QUEST_MENU_CHECK_COMPLETE, QUEST_THE_LOST_VERSE)
     if (var(VAR_RESULT) == TRUE) {
         msgbox(format("I sing it whole now, every night at the Tavern. They make me sing it twice."))
@@ -1296,10 +1297,8 @@ script PellucaCity_NPC11 {
         end
     }
     if (flag(FLAG_DR_VERSE_RECALLED)) {
-        msgbox(format("Four humble vessels...? That's it! That's the verse, I'd stake my lute on it!"))
-        msgbox(format("“Three stones had Cormor, and Valkeerin at his side...”"))
-        msgbox(format("“Four humble vessels on the edge of dreams.”"))
-        msgbox(format("The whole song, sung at last. Take this, friend, with a minstrel's thanks."))
+        msgbox(format("Four humble vessels on the edge of dreams... Wait. Wait! That's how it begins, the second verse!"))
+        msgbox(format("Yes... it's all coming back to me now, every word. I've had that verse on the tip of my tongue for years, friend, and you've given it back to me. Take this, with a minstrel's thanks."))
         giveitem(ITEM_SHELL_BELL)
         completesubquest(QUEST_THE_LOST_VERSE, VERSE_STEP_MINSTREL)
         completequest(QUEST_THE_LOST_VERSE)
@@ -1307,7 +1306,7 @@ script PellucaCity_NPC11 {
         end
     }
     startquest(QUEST_THE_LOST_VERSE)
-    msgbox(format("Worry is for tax collectors, friend.\p“Three stones had Cormor, and Valkeerin at his side...”\pThere's a second verse, but it fell out of the song long ago, and no one in all Cormoria can give it back to me."))
+    msgbox(format("Worry is for tax collectors, friend.\p“Three stones had Cormor, and Valkeerin at his side...”\pThere's a second verse, but it's slipped my memory, and no one in all Cormoria can give it back to me."))
     if (!flag(FLAG_PELLUCA_CITY_TM_GIVER)) {
         msgbox(format("A traveller paid me with this for a song. I've no use for it, so it's yours."))
         giveitem(ITEM_TM31)

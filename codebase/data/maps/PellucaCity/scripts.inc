@@ -1938,97 +1938,93 @@ PellucaCity_NPC11::
 	lock
 # 1290 "data/maps/PellucaCity/scripts.pory"
 	faceplayer
-# 1292 "data/maps/PellucaCity/scripts.pory"
-	questmenu QUEST_MENU_CHECK_COMPLETE, QUEST_THE_LOST_VERSE
 # 1293 "data/maps/PellucaCity/scripts.pory"
+	questmenu QUEST_MENU_CHECK_COMPLETE, QUEST_THE_LOST_VERSE
+# 1294 "data/maps/PellucaCity/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq PellucaCity_NPC11_2
-# 1298 "data/maps/PellucaCity/scripts.pory"
+# 1299 "data/maps/PellucaCity/scripts.pory"
 	goto_if_set FLAG_DR_VERSE_RECALLED, PellucaCity_NPC11_5
-# 1309 "data/maps/PellucaCity/scripts.pory"
+# 1308 "data/maps/PellucaCity/scripts.pory"
 	startquest QUEST_THE_LOST_VERSE
+# 1309 "data/maps/PellucaCity/scripts.pory"
+	msgbox PellucaCity_NPC11_Text_3
 # 1310 "data/maps/PellucaCity/scripts.pory"
-	msgbox PellucaCity_NPC11_Text_5
-# 1311 "data/maps/PellucaCity/scripts.pory"
 	goto_if_unset FLAG_PELLUCA_CITY_TM_GIVER, PellucaCity_NPC11_8
 PellucaCity_NPC11_7:
-# 1316 "data/maps/PellucaCity/scripts.pory"
+# 1315 "data/maps/PellucaCity/scripts.pory"
 	closemessage
-# 1317 "data/maps/PellucaCity/scripts.pory"
+# 1316 "data/maps/PellucaCity/scripts.pory"
 	release
 	end
 
 PellucaCity_NPC11_2:
-# 1294 "data/maps/PellucaCity/scripts.pory"
-	msgbox PellucaCity_NPC11_Text_0
 # 1295 "data/maps/PellucaCity/scripts.pory"
+	msgbox PellucaCity_NPC11_Text_0
+# 1296 "data/maps/PellucaCity/scripts.pory"
 	release
 	end
 
 PellucaCity_NPC11_5:
-# 1299 "data/maps/PellucaCity/scripts.pory"
-	msgbox PellucaCity_NPC11_Text_1
 # 1300 "data/maps/PellucaCity/scripts.pory"
-	msgbox PellucaCity_NPC11_Text_2
+	msgbox PellucaCity_NPC11_Text_1
 # 1301 "data/maps/PellucaCity/scripts.pory"
-	msgbox PellucaCity_NPC11_Text_3
+	msgbox PellucaCity_NPC11_Text_2
 # 1302 "data/maps/PellucaCity/scripts.pory"
-	msgbox PellucaCity_NPC11_Text_4
-# 1303 "data/maps/PellucaCity/scripts.pory"
 	giveitem ITEM_SHELL_BELL
-# 1304 "data/maps/PellucaCity/scripts.pory"
+# 1303 "data/maps/PellucaCity/scripts.pory"
 	completesubquest QUEST_THE_LOST_VERSE, VERSE_STEP_MINSTREL
-# 1305 "data/maps/PellucaCity/scripts.pory"
+# 1304 "data/maps/PellucaCity/scripts.pory"
 	completequest QUEST_THE_LOST_VERSE
-# 1306 "data/maps/PellucaCity/scripts.pory"
+# 1305 "data/maps/PellucaCity/scripts.pory"
 	release
 	end
 
 PellucaCity_NPC11_8:
+# 1311 "data/maps/PellucaCity/scripts.pory"
+	msgbox PellucaCity_NPC11_Text_4
 # 1312 "data/maps/PellucaCity/scripts.pory"
-	msgbox PellucaCity_NPC11_Text_6
-# 1313 "data/maps/PellucaCity/scripts.pory"
 	giveitem ITEM_TM31
-# 1314 "data/maps/PellucaCity/scripts.pory"
+# 1313 "data/maps/PellucaCity/scripts.pory"
 	setflag FLAG_PELLUCA_CITY_TM_GIVER
 	goto PellucaCity_NPC11_7
 
 
 PellucaCity_NPC12::
-# 1323 "data/maps/PellucaCity/scripts.pory"
+# 1322 "data/maps/PellucaCity/scripts.pory"
 	lock
-# 1324 "data/maps/PellucaCity/scripts.pory"
+# 1323 "data/maps/PellucaCity/scripts.pory"
 	faceplayer
-# 1325 "data/maps/PellucaCity/scripts.pory"
+# 1324 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_NPC12_Text_0
-# 1326 "data/maps/PellucaCity/scripts.pory"
+# 1325 "data/maps/PellucaCity/scripts.pory"
 	closemessage
-# 1327 "data/maps/PellucaCity/scripts.pory"
+# 1326 "data/maps/PellucaCity/scripts.pory"
 	release
 	end
 
 
 DR_PellucaCity_AppleTree::
-# 1340 "data/maps/PellucaCity/scripts.pory"
+# 1339 "data/maps/PellucaCity/scripts.pory"
 	goto_if_unset FLAG_DR_LOST_KEY_ASKED, DR_PellucaCity_AppleTree_2
-# 1343 "data/maps/PellucaCity/scripts.pory"
+# 1342 "data/maps/PellucaCity/scripts.pory"
 	lockall
-# 1344 "data/maps/PellucaCity/scripts.pory"
+# 1343 "data/maps/PellucaCity/scripts.pory"
 	playmoncry SPECIES_APPLIN, CRY_MODE_NORMAL
-# 1345 "data/maps/PellucaCity/scripts.pory"
+# 1344 "data/maps/PellucaCity/scripts.pory"
 	hideobjectat 16, MAP_PELLUCA_CITY
-# 1346 "data/maps/PellucaCity/scripts.pory"
+# 1345 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_AppleTree_Text_0, MSGBOX_DEFAULT
-# 1347 "data/maps/PellucaCity/scripts.pory"
+# 1346 "data/maps/PellucaCity/scripts.pory"
 	closemessage
-# 1348 "data/maps/PellucaCity/scripts.pory"
+# 1347 "data/maps/PellucaCity/scripts.pory"
 	delay 40
-# 1349 "data/maps/PellucaCity/scripts.pory"
+# 1348 "data/maps/PellucaCity/scripts.pory"
 	showobjectat 16, MAP_PELLUCA_CITY
-# 1350 "data/maps/PellucaCity/scripts.pory"
+# 1349 "data/maps/PellucaCity/scripts.pory"
 	goto_if_unset FLAG_DR_LOST_KEY_FOUND, DR_PellucaCity_AppleTree_5
 DR_PellucaCity_AppleTree_4:
-# 1365 "data/maps/PellucaCity/scripts.pory"
+# 1364 "data/maps/PellucaCity/scripts.pory"
 	releaseall
 	end
 
@@ -2036,45 +2032,45 @@ DR_PellucaCity_AppleTree_2:
 	end
 
 DR_PellucaCity_AppleTree_5:
-# 1351 "data/maps/PellucaCity/scripts.pory"
+# 1350 "data/maps/PellucaCity/scripts.pory"
 	delay 20
-# 1352 "data/maps/PellucaCity/scripts.pory"
+# 1351 "data/maps/PellucaCity/scripts.pory"
 	applymovement 16, PellucaCity_MayorFight_Trigger_Movement_7
-# 1353 "data/maps/PellucaCity/scripts.pory"
+# 1352 "data/maps/PellucaCity/scripts.pory"
 	waitmovement 0
-# 1354 "data/maps/PellucaCity/scripts.pory"
+# 1353 "data/maps/PellucaCity/scripts.pory"
 	playse SE_BALL_BOUNCE_1
-# 1356 "data/maps/PellucaCity/scripts.pory"
+# 1355 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_AppleTree_Text_1, MSGBOX_DEFAULT
-# 1357 "data/maps/PellucaCity/scripts.pory"
+# 1356 "data/maps/PellucaCity/scripts.pory"
 	playfanfare MUS_OBTAIN_ITEM
-# 1358 "data/maps/PellucaCity/scripts.pory"
+# 1357 "data/maps/PellucaCity/scripts.pory"
 	message DR_PellucaCity_AppleTree_Text_2
-# 1359 "data/maps/PellucaCity/scripts.pory"
+# 1358 "data/maps/PellucaCity/scripts.pory"
 	waitfanfare
-# 1360 "data/maps/PellucaCity/scripts.pory"
+# 1359 "data/maps/PellucaCity/scripts.pory"
 	waitmessage
-# 1361 "data/maps/PellucaCity/scripts.pory"
+# 1360 "data/maps/PellucaCity/scripts.pory"
 	waitbuttonpress
-# 1362 "data/maps/PellucaCity/scripts.pory"
+# 1361 "data/maps/PellucaCity/scripts.pory"
 	setflag FLAG_DR_LOST_KEY_FOUND
-# 1363 "data/maps/PellucaCity/scripts.pory"
+# 1362 "data/maps/PellucaCity/scripts.pory"
 	closemessage
 	goto DR_PellucaCity_AppleTree_4
 
 
 PellucaCity_Stantler::
-# 1370 "data/maps/PellucaCity/scripts.pory"
+# 1369 "data/maps/PellucaCity/scripts.pory"
 	playmoncry SPECIES_STANTLER, CRY_MODE_NORMAL
-# 1371 "data/maps/PellucaCity/scripts.pory"
+# 1370 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_Stantler_Text_0, MSGBOX_NPC
 	end
 
 
 PellucaCity_PostGymEvent_Trigger::
-# 1398 "data/maps/PellucaCity/scripts.pory"
+# 1397 "data/maps/PellucaCity/scripts.pory"
 	goto_if_set FLAG_PELLUCA_POSTGYM, PellucaCity_PostGymEvent_Trigger_2
-# 1400 "data/maps/PellucaCity/scripts.pory"
+# 1399 "data/maps/PellucaCity/scripts.pory"
 	goto_if_set FLAG_BADGE07_GET, PellucaCity_PostGymEvent_Trigger_5
 	end
 
@@ -2082,436 +2078,436 @@ PellucaCity_PostGymEvent_Trigger_2:
 	end
 
 PellucaCity_PostGymEvent_Trigger_5:
-# 1401 "data/maps/PellucaCity/scripts.pory"
+# 1400 "data/maps/PellucaCity/scripts.pory"
 	lockall
+# 1403 "data/maps/PellucaCity/scripts.pory"
+	opendoor 37, 8
 # 1404 "data/maps/PellucaCity/scripts.pory"
-	opendoor 37, 8
-# 1405 "data/maps/PellucaCity/scripts.pory"
 	waitdooranim
-# 1408 "data/maps/PellucaCity/scripts.pory"
+# 1407 "data/maps/PellucaCity/scripts.pory"
 	addobject LOCALID_FL_JANIA
-# 1409 "data/maps/PellucaCity/scripts.pory"
+# 1408 "data/maps/PellucaCity/scripts.pory"
 	setobjectxy LOCALID_FL_JANIA, 37, 8
-# 1411 "data/maps/PellucaCity/scripts.pory"
+# 1410 "data/maps/PellucaCity/scripts.pory"
 	applymovement LOCALID_FL_JANIA, PellucaCity_MayorFight_Trigger_Movement_10
-# 1412 "data/maps/PellucaCity/scripts.pory"
+# 1411 "data/maps/PellucaCity/scripts.pory"
 	waitmovement 0
-# 1415 "data/maps/PellucaCity/scripts.pory"
+# 1414 "data/maps/PellucaCity/scripts.pory"
 	closedoor 37, 8
+# 1416 "data/maps/PellucaCity/scripts.pory"
+	applymovement LOCALID_FL_JANIA, PellucaCityFlooded_Complete_Trigger_Movement_2
 # 1417 "data/maps/PellucaCity/scripts.pory"
-	applymovement LOCALID_FL_JANIA, PellucaCityFlooded_Complete_Trigger_Movement_2
-# 1418 "data/maps/PellucaCity/scripts.pory"
 	waitmovement 0
+# 1419 "data/maps/PellucaCity/scripts.pory"
+	speakername PellucaCityFlooded_MainEvent_Cutscene_Text_17
 # 1420 "data/maps/PellucaCity/scripts.pory"
-	speakername PellucaCityFlooded_MainEvent_Cutscene_Text_17
-# 1421 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_PostGymEvent_Trigger_Text_0
+# 1421 "data/maps/PellucaCity/scripts.pory"
+	release
 # 1422 "data/maps/PellucaCity/scripts.pory"
-	release
-# 1423 "data/maps/PellucaCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PellucaCity_PostGymEvent_Trigger_Movement_0
-# 1424 "data/maps/PellucaCity/scripts.pory"
+# 1423 "data/maps/PellucaCity/scripts.pory"
 	applymovement LOCALID_FL_JANIA, PellucaCityFlooded_Complete_Trigger_Movement_2
+# 1424 "data/maps/PellucaCity/scripts.pory"
+	waitmovement 0
 # 1425 "data/maps/PellucaCity/scripts.pory"
-	waitmovement 0
+	delay 16
 # 1426 "data/maps/PellucaCity/scripts.pory"
-	delay 16
-# 1427 "data/maps/PellucaCity/scripts.pory"
 	applymovement LOCALID_FL_JANIA, PellucaCity_MayorFight_Trigger_Movement_5
+# 1427 "data/maps/PellucaCity/scripts.pory"
+	waitmovement 0
 # 1428 "data/maps/PellucaCity/scripts.pory"
-	waitmovement 0
+	delay 16
 # 1429 "data/maps/PellucaCity/scripts.pory"
-	delay 16
-# 1430 "data/maps/PellucaCity/scripts.pory"
 	speakername PellucaCityFlooded_MainEvent_Cutscene_Text_17
-# 1431 "data/maps/PellucaCity/scripts.pory"
+# 1430 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_PostGymEvent_Trigger_Text_1
-# 1432 "data/maps/PellucaCity/scripts.pory"
+# 1431 "data/maps/PellucaCity/scripts.pory"
 	release
-# 1434 "data/maps/PellucaCity/scripts.pory"
+# 1433 "data/maps/PellucaCity/scripts.pory"
 	special SpawnCameraObject
-# 1435 "data/maps/PellucaCity/scripts.pory"
+# 1434 "data/maps/PellucaCity/scripts.pory"
 	applymovement LOCALID_FL_JANIA, PellucaCity_PostGymEvent_Trigger_Movement_1
-# 1436 "data/maps/PellucaCity/scripts.pory"
+# 1435 "data/maps/PellucaCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_CAMERA, PellucaCityFlooded_Complete_Trigger_Movement_0
-# 1437 "data/maps/PellucaCity/scripts.pory"
+# 1436 "data/maps/PellucaCity/scripts.pory"
 	waitmovement 0
-# 1439 "data/maps/PellucaCity/scripts.pory"
+# 1438 "data/maps/PellucaCity/scripts.pory"
 	opendoor 37, 8
-# 1440 "data/maps/PellucaCity/scripts.pory"
+# 1439 "data/maps/PellucaCity/scripts.pory"
 	waitdooranim
-# 1443 "data/maps/PellucaCity/scripts.pory"
+# 1442 "data/maps/PellucaCity/scripts.pory"
 	addobject LOCALID_GAB
-# 1444 "data/maps/PellucaCity/scripts.pory"
+# 1443 "data/maps/PellucaCity/scripts.pory"
 	setobjectxy LOCALID_GAB, 37, 8
-# 1445 "data/maps/PellucaCity/scripts.pory"
+# 1444 "data/maps/PellucaCity/scripts.pory"
 	applymovement LOCALID_GAB, PellucaCity_PostGymEvent_Trigger_Movement_2
+# 1445 "data/maps/PellucaCity/scripts.pory"
+	waitmovement 0
 # 1446 "data/maps/PellucaCity/scripts.pory"
-	waitmovement 0
-# 1447 "data/maps/PellucaCity/scripts.pory"
 	closedoor 37, 8
+# 1447 "data/maps/PellucaCity/scripts.pory"
+	delay 16
 # 1448 "data/maps/PellucaCity/scripts.pory"
-	delay 16
+	speakername PellucaCity_EventScripts_Gabrielle_Text_0
 # 1449 "data/maps/PellucaCity/scripts.pory"
-	speakername PellucaCity_EventScripts_Gabrielle_Text_0
-# 1450 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_PostGymEvent_Trigger_Text_2
-# 1451 "data/maps/PellucaCity/scripts.pory"
+# 1450 "data/maps/PellucaCity/scripts.pory"
 	release
-# 1453 "data/maps/PellucaCity/scripts.pory"
+# 1452 "data/maps/PellucaCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PellucaCity_PostGymEvent_Trigger_Movement_3
+# 1453 "data/maps/PellucaCity/scripts.pory"
+	waitmovement 0
 # 1454 "data/maps/PellucaCity/scripts.pory"
-	waitmovement 0
-# 1455 "data/maps/PellucaCity/scripts.pory"
 	applymovement LOCALID_GAB, PellucaCityFlooded_MainEvent_Cutscene_Movement_4
+# 1455 "data/maps/PellucaCity/scripts.pory"
+	waitmovement 0
 # 1456 "data/maps/PellucaCity/scripts.pory"
-	waitmovement 0
-# 1457 "data/maps/PellucaCity/scripts.pory"
 	delay 16
+# 1458 "data/maps/PellucaCity/scripts.pory"
+	speakername PellucaCity_EventScripts_Gabrielle_Text_0
 # 1459 "data/maps/PellucaCity/scripts.pory"
-	speakername PellucaCity_EventScripts_Gabrielle_Text_0
-# 1460 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_PostGymEvent_Trigger_Text_3
+# 1460 "data/maps/PellucaCity/scripts.pory"
+	release
 # 1461 "data/maps/PellucaCity/scripts.pory"
-	release
-# 1462 "data/maps/PellucaCity/scripts.pory"
 	applymovement LOCALID_GAB, PellucaCity_MayorFight_Trigger_Movement_7
+# 1462 "data/maps/PellucaCity/scripts.pory"
+	waitmovement 0
 # 1463 "data/maps/PellucaCity/scripts.pory"
-	waitmovement 0
+	delay 16
 # 1464 "data/maps/PellucaCity/scripts.pory"
-	delay 16
+	speakername PellucaCity_EventScripts_Gabrielle_Text_0
 # 1465 "data/maps/PellucaCity/scripts.pory"
-	speakername PellucaCity_EventScripts_Gabrielle_Text_0
-# 1466 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_PostGymEvent_Trigger_Text_4
+# 1466 "data/maps/PellucaCity/scripts.pory"
+	release
 # 1467 "data/maps/PellucaCity/scripts.pory"
-	release
+	delay 16
 # 1468 "data/maps/PellucaCity/scripts.pory"
-	delay 16
-# 1469 "data/maps/PellucaCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PellucaCity_MayorFight_Trigger_Movement_4
-# 1470 "data/maps/PellucaCity/scripts.pory"
+# 1469 "data/maps/PellucaCity/scripts.pory"
 	applymovement LOCALID_GAB, PellucaCity_PostGymEvent_Trigger_Movement_4
+# 1470 "data/maps/PellucaCity/scripts.pory"
+	waitmovement 0
 # 1471 "data/maps/PellucaCity/scripts.pory"
-	waitmovement 0
+	delay 16
 # 1472 "data/maps/PellucaCity/scripts.pory"
-	delay 16
-# 1473 "data/maps/PellucaCity/scripts.pory"
 	speakername PellucaCity_EventScripts_Gabrielle_Text_0
-# 1474 "data/maps/PellucaCity/scripts.pory"
+# 1473 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_PostGymEvent_Trigger_Text_5
-# 1475 "data/maps/PellucaCity/scripts.pory"
+# 1474 "data/maps/PellucaCity/scripts.pory"
 	release
-# 1476 "data/maps/PellucaCity/scripts.pory"
+# 1475 "data/maps/PellucaCity/scripts.pory"
 	applymovement LOCALID_GAB, PellucaCity_PostGymEvent_Trigger_Movement_5
-# 1477 "data/maps/PellucaCity/scripts.pory"
+# 1476 "data/maps/PellucaCity/scripts.pory"
 	waitmovement 0
-# 1478 "data/maps/PellucaCity/scripts.pory"
+# 1477 "data/maps/PellucaCity/scripts.pory"
 	delay 16
-# 1480 "data/maps/PellucaCity/scripts.pory"
+# 1479 "data/maps/PellucaCity/scripts.pory"
 	special RemoveCameraObject
-# 1483 "data/maps/PellucaCity/scripts.pory"
+# 1482 "data/maps/PellucaCity/scripts.pory"
 	removeobject LOCALID_FL_JANIA
-# 1484 "data/maps/PellucaCity/scripts.pory"
+# 1483 "data/maps/PellucaCity/scripts.pory"
 	removeobject LOCALID_GAB
-# 1487 "data/maps/PellucaCity/scripts.pory"
+# 1486 "data/maps/PellucaCity/scripts.pory"
 	setflag FLAG_PELLUCA_POSTGYM
 	end
 
 
 PellucaCity_Red_GymBlock::
-# 1504 "data/maps/PellucaCity/scripts.pory"
+# 1503 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_Red_GymBlock_Text_0, MSGBOX_NPC
 	end
 
 
 DR_PellucaCity_Arrival::
-# 1512 "data/maps/PellucaCity/scripts.pory"
+# 1511 "data/maps/PellucaCity/scripts.pory"
 	lockall
-# 1513 "data/maps/PellucaCity/scripts.pory"
+# 1512 "data/maps/PellucaCity/scripts.pory"
 	setvar VAR_UNUSED_0x404E, 2
-# 1514 "data/maps/PellucaCity/scripts.pory"
+# 1513 "data/maps/PellucaCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PellucaCity_MayorFight_Trigger_Movement_5
+# 1514 "data/maps/PellucaCity/scripts.pory"
+	waitmovement 0
 # 1515 "data/maps/PellucaCity/scripts.pory"
-	waitmovement 0
-# 1516 "data/maps/PellucaCity/scripts.pory"
 	delay 20
-# 1520 "data/maps/PellucaCity/scripts.pory"
+# 1519 "data/maps/PellucaCity/scripts.pory"
 	speakername DR_PellucaCity_Arrival_Text_0
-# 1521 "data/maps/PellucaCity/scripts.pory"
+# 1520 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_Arrival_Text_1
-# 1522 "data/maps/PellucaCity/scripts.pory"
+# 1521 "data/maps/PellucaCity/scripts.pory"
 	speakername DR_PellucaCity_Arrival_Text_2
-# 1523 "data/maps/PellucaCity/scripts.pory"
+# 1522 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_Arrival_Text_3
+# 1523 "data/maps/PellucaCity/scripts.pory"
+	closemessage
 # 1524 "data/maps/PellucaCity/scripts.pory"
-	closemessage
+	delay 30
 # 1525 "data/maps/PellucaCity/scripts.pory"
-	delay 30
-# 1526 "data/maps/PellucaCity/scripts.pory"
 	applymovement LOCALID_DR_CADMUS, DR_PellucaCity_Arrival_Movement_0
+# 1526 "data/maps/PellucaCity/scripts.pory"
+	waitmovement 0
 # 1527 "data/maps/PellucaCity/scripts.pory"
-	waitmovement 0
+	delay 12
 # 1528 "data/maps/PellucaCity/scripts.pory"
-	delay 12
-# 1529 "data/maps/PellucaCity/scripts.pory"
 	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
-# 1530 "data/maps/PellucaCity/scripts.pory"
+# 1529 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_Arrival_Text_4
+# 1530 "data/maps/PellucaCity/scripts.pory"
+	closemessage
 # 1531 "data/maps/PellucaCity/scripts.pory"
-	closemessage
+	delay 40
 # 1532 "data/maps/PellucaCity/scripts.pory"
-	delay 40
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
 # 1533 "data/maps/PellucaCity/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
-# 1534 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_Arrival_Text_5
-# 1535 "data/maps/PellucaCity/scripts.pory"
+# 1534 "data/maps/PellucaCity/scripts.pory"
 	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 1536 "data/maps/PellucaCity/scripts.pory"
+# 1535 "data/maps/PellucaCity/scripts.pory"
 	speakername PellucaCity_Sealeo_Text_1
-# 1537 "data/maps/PellucaCity/scripts.pory"
+# 1536 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_Arrival_Text_6
+# 1537 "data/maps/PellucaCity/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
 # 1538 "data/maps/PellucaCity/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
-# 1539 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_Arrival_Text_7
+# 1539 "data/maps/PellucaCity/scripts.pory"
+	hideportrait
 # 1540 "data/maps/PellucaCity/scripts.pory"
-	hideportrait
+	closemessage
 # 1541 "data/maps/PellucaCity/scripts.pory"
-	closemessage
-# 1542 "data/maps/PellucaCity/scripts.pory"
 	release
-# 1543 "data/maps/PellucaCity/scripts.pory"
+# 1542 "data/maps/PellucaCity/scripts.pory"
 	delay 12
-# 1546 "data/maps/PellucaCity/scripts.pory"
+# 1545 "data/maps/PellucaCity/scripts.pory"
 	applymovement LOCALID_DR_CADMUS, DR_PellucaCity_Arrival_Movement_1
-# 1547 "data/maps/PellucaCity/scripts.pory"
+# 1546 "data/maps/PellucaCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, DR_PellucaCity_Arrival_Movement_2
+# 1547 "data/maps/PellucaCity/scripts.pory"
+	waitmovement 0
 # 1548 "data/maps/PellucaCity/scripts.pory"
-	waitmovement 0
-# 1549 "data/maps/PellucaCity/scripts.pory"
 	waitmovement LOCALID_DR_CADMUS
-# 1550 "data/maps/PellucaCity/scripts.pory"
+# 1549 "data/maps/PellucaCity/scripts.pory"
 	delay 30
-# 1551 "data/maps/PellucaCity/scripts.pory"
+# 1550 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_Arrival_Text_8, MSGBOX_SIGN
+# 1551 "data/maps/PellucaCity/scripts.pory"
+	closemessage
 # 1552 "data/maps/PellucaCity/scripts.pory"
-	closemessage
-# 1553 "data/maps/PellucaCity/scripts.pory"
 	delay 40
-# 1554 "data/maps/PellucaCity/scripts.pory"
+# 1553 "data/maps/PellucaCity/scripts.pory"
 	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
-# 1555 "data/maps/PellucaCity/scripts.pory"
+# 1554 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_Arrival_Text_9
-# 1556 "data/maps/PellucaCity/scripts.pory"
+# 1555 "data/maps/PellucaCity/scripts.pory"
 	hideportrait
-# 1557 "data/maps/PellucaCity/scripts.pory"
+# 1556 "data/maps/PellucaCity/scripts.pory"
 	closemessage
-# 1558 "data/maps/PellucaCity/scripts.pory"
+# 1557 "data/maps/PellucaCity/scripts.pory"
 	applymovement LOCALID_DR_CADMUS, PellucaCity_MayorFight_Trigger_Movement_5
+# 1558 "data/maps/PellucaCity/scripts.pory"
+	waitmovement 0
 # 1559 "data/maps/PellucaCity/scripts.pory"
-	waitmovement 0
+	delay 12
 # 1560 "data/maps/PellucaCity/scripts.pory"
-	delay 12
-# 1561 "data/maps/PellucaCity/scripts.pory"
 	playse SE_EXIT
-# 1562 "data/maps/PellucaCity/scripts.pory"
+# 1561 "data/maps/PellucaCity/scripts.pory"
 	removeobject LOCALID_DR_CADMUS
-# 1563 "data/maps/PellucaCity/scripts.pory"
+# 1562 "data/maps/PellucaCity/scripts.pory"
 	delay 16
-# 1564 "data/maps/PellucaCity/scripts.pory"
+# 1563 "data/maps/PellucaCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, DR_PellucaCity_Arrival_Movement_3
-# 1565 "data/maps/PellucaCity/scripts.pory"
+# 1564 "data/maps/PellucaCity/scripts.pory"
 	waitmovement 0
-# 1566 "data/maps/PellucaCity/scripts.pory"
+# 1565 "data/maps/PellucaCity/scripts.pory"
 	delay 12
-# 1567 "data/maps/PellucaCity/scripts.pory"
+# 1566 "data/maps/PellucaCity/scripts.pory"
 	setflag FLAG_UNUSED_0x884
-# 1568 "data/maps/PellucaCity/scripts.pory"
+# 1567 "data/maps/PellucaCity/scripts.pory"
 	warp MAP_PELLUCA_UMBRA_LAB, 0
-# 1569 "data/maps/PellucaCity/scripts.pory"
+# 1568 "data/maps/PellucaCity/scripts.pory"
 	waitstate
 	end
 
 
 DR_PellucaCity_Shrine::
-# 1576 "data/maps/PellucaCity/scripts.pory"
+# 1575 "data/maps/PellucaCity/scripts.pory"
 	lock
-# 1577 "data/maps/PellucaCity/scripts.pory"
+# 1576 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_Arrival_Text_8, MSGBOX_SIGN
-# 1578 "data/maps/PellucaCity/scripts.pory"
+# 1577 "data/maps/PellucaCity/scripts.pory"
 	release
 	end
 
 
 DR_PellucaCity_ShrineKeeper::
-# 1583 "data/maps/PellucaCity/scripts.pory"
+# 1582 "data/maps/PellucaCity/scripts.pory"
 	lock
-# 1584 "data/maps/PellucaCity/scripts.pory"
+# 1583 "data/maps/PellucaCity/scripts.pory"
 	faceplayer
-# 1585 "data/maps/PellucaCity/scripts.pory"
+# 1584 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_ShrineKeeper_Text_0
-# 1586 "data/maps/PellucaCity/scripts.pory"
+# 1585 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_ShrineKeeper_Text_1
-# 1587 "data/maps/PellucaCity/scripts.pory"
+# 1586 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_ShrineKeeper_Text_2
-# 1588 "data/maps/PellucaCity/scripts.pory"
+# 1587 "data/maps/PellucaCity/scripts.pory"
 	closemessage
-# 1589 "data/maps/PellucaCity/scripts.pory"
+# 1588 "data/maps/PellucaCity/scripts.pory"
 	applymovement LOCALID_DR_SHRINE_KEEPER, PellucaCity_MayorFight_Trigger_Movement_5
-# 1590 "data/maps/PellucaCity/scripts.pory"
+# 1589 "data/maps/PellucaCity/scripts.pory"
 	waitmovement 0
-# 1591 "data/maps/PellucaCity/scripts.pory"
+# 1590 "data/maps/PellucaCity/scripts.pory"
 	release
 	end
 
 
 DR_PellucaCity_SignWest::
-# 1596 "data/maps/PellucaCity/scripts.pory"
+# 1595 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_SignWest_Text_0, MSGBOX_SIGN
 	end
 
 
 DR_PellucaCity_SignEast::
-# 1601 "data/maps/PellucaCity/scripts.pory"
+# 1600 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_SignEast_Text_0, MSGBOX_SIGN
 	end
 
 
 DR_PellucaCity_SignNorth::
-# 1606 "data/maps/PellucaCity/scripts.pory"
+# 1605 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_SignNorth_Text_0, MSGBOX_SIGN
 	end
 
 
 DR_PellucaCity_SignInn::
-# 1611 "data/maps/PellucaCity/scripts.pory"
+# 1610 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_SignInn_Text_0, MSGBOX_SIGN
 	end
 
 
 DR_PellucaCity_DoorCadmus::
-# 1616 "data/maps/PellucaCity/scripts.pory"
+# 1615 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_DoorCadmus_Text_0, MSGBOX_SIGN
 	end
 
 
 DR_PellucaCity_DoorLocked::
-# 1621 "data/maps/PellucaCity/scripts.pory"
+# 1620 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_DoorLocked_Text_0, MSGBOX_SIGN
 	end
 
 
 DR_PellucaCity_CaveSealed::
-# 1626 "data/maps/PellucaCity/scripts.pory"
+# 1625 "data/maps/PellucaCity/scripts.pory"
 	msgbox DR_PellucaCity_CaveSealed_Text_0, MSGBOX_SIGN
 	end
 
 
 PellucaCity_EventScript_DrWestGate::
-# 1636 "data/maps/PellucaCity/scripts.pory"
+# 1635 "data/maps/PellucaCity/scripts.pory"
 	goto_if_set FLAG_DR_STATUE_AWAKENED, PellucaCity_EventScript_DrWestGate_2
-# 1640 "data/maps/PellucaCity/scripts.pory"
+# 1639 "data/maps/PellucaCity/scripts.pory"
 	lockall
-# 1641 "data/maps/PellucaCity/scripts.pory"
+# 1640 "data/maps/PellucaCity/scripts.pory"
 	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 1642 "data/maps/PellucaCity/scripts.pory"
+# 1641 "data/maps/PellucaCity/scripts.pory"
 	special DrSetPrinceNameplate
-# 1643 "data/maps/PellucaCity/scripts.pory"
+# 1642 "data/maps/PellucaCity/scripts.pory"
 	goto_if_set FLAG_DR_CHURCH_BLASTED, PellucaCity_EventScript_DrWestGate_5
-# 1646 "data/maps/PellucaCity/scripts.pory"
+# 1645 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_EventScript_DrWestGate_Text_1
 PellucaCity_EventScript_DrWestGate_4:
-# 1648 "data/maps/PellucaCity/scripts.pory"
+# 1647 "data/maps/PellucaCity/scripts.pory"
 	hideportrait
-# 1649 "data/maps/PellucaCity/scripts.pory"
+# 1648 "data/maps/PellucaCity/scripts.pory"
 	closemessage
-# 1650 "data/maps/PellucaCity/scripts.pory"
+# 1649 "data/maps/PellucaCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PellucaCity_Movement_DrWestGateBack
-# 1651 "data/maps/PellucaCity/scripts.pory"
+# 1650 "data/maps/PellucaCity/scripts.pory"
 	waitmovement 0
-# 1652 "data/maps/PellucaCity/scripts.pory"
+# 1651 "data/maps/PellucaCity/scripts.pory"
 	releaseall
 	return
 
 PellucaCity_EventScript_DrWestGate_2:
-# 1637 "data/maps/PellucaCity/scripts.pory"
+# 1636 "data/maps/PellucaCity/scripts.pory"
 	setvar VAR_TEMP_1, 1
 	end
 
 PellucaCity_EventScript_DrWestGate_5:
-# 1644 "data/maps/PellucaCity/scripts.pory"
+# 1643 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_EventScript_DrWestGate_Text_0
 	goto PellucaCity_EventScript_DrWestGate_4
 
 
-# 1655 "data/maps/PellucaCity/scripts.pory"
+# 1654 "data/maps/PellucaCity/scripts.pory"
 PellucaCity_Movement_DrWestGateBack:
-# 1656 "data/maps/PellucaCity/scripts.pory"
+# 1655 "data/maps/PellucaCity/scripts.pory"
 	walk_right
 	step_end
 
 PellucaCity_EventScript_RoadGuardNorth::
-# 1666 "data/maps/PellucaCity/scripts.pory"
+# 1665 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_EventScript_RoadGuardNorth_Text_0, MSGBOX_NPC
 	end
 
 
 PellucaCity_EventScript_RoadClosedNorth::
-# 1671 "data/maps/PellucaCity/scripts.pory"
+# 1670 "data/maps/PellucaCity/scripts.pory"
 	lockall
-# 1672 "data/maps/PellucaCity/scripts.pory"
+# 1671 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_EventScript_RoadClosedNorth_Text_0
-# 1673 "data/maps/PellucaCity/scripts.pory"
+# 1672 "data/maps/PellucaCity/scripts.pory"
 	closemessage
-# 1674 "data/maps/PellucaCity/scripts.pory"
+# 1673 "data/maps/PellucaCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PellucaCity_MayorFight_Trigger_Movement_10
-# 1675 "data/maps/PellucaCity/scripts.pory"
+# 1674 "data/maps/PellucaCity/scripts.pory"
 	waitmovement 0
-# 1676 "data/maps/PellucaCity/scripts.pory"
+# 1675 "data/maps/PellucaCity/scripts.pory"
 	releaseall
 	return
 
 
 PellucaCity_EventScript_RoadGuardEast::
-# 1680 "data/maps/PellucaCity/scripts.pory"
+# 1679 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_EventScript_RoadGuardEast_Text_0, MSGBOX_NPC
 	end
 
 
 PellucaCity_EventScript_RoadClosedEast::
-# 1685 "data/maps/PellucaCity/scripts.pory"
+# 1684 "data/maps/PellucaCity/scripts.pory"
 	lockall
-# 1686 "data/maps/PellucaCity/scripts.pory"
+# 1685 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_EventScript_RoadClosedEast_Text_0
-# 1687 "data/maps/PellucaCity/scripts.pory"
+# 1686 "data/maps/PellucaCity/scripts.pory"
 	closemessage
-# 1688 "data/maps/PellucaCity/scripts.pory"
+# 1687 "data/maps/PellucaCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PellucaCity_MayorFight_Trigger_Movement_9
-# 1689 "data/maps/PellucaCity/scripts.pory"
+# 1688 "data/maps/PellucaCity/scripts.pory"
 	waitmovement 0
-# 1690 "data/maps/PellucaCity/scripts.pory"
+# 1689 "data/maps/PellucaCity/scripts.pory"
 	releaseall
 	return
 
 
 PellucaCity_EventScript_WimpodFlags::
-# 1706 "data/maps/PellucaCity/scripts.pory"
+# 1705 "data/maps/PellucaCity/scripts.pory"
 	setflag FLAG_DR_HIDE_WIMPOD_FOUNTAIN
-# 1707 "data/maps/PellucaCity/scripts.pory"
+# 1706 "data/maps/PellucaCity/scripts.pory"
 	setflag FLAG_DR_HIDE_WIMPOD_WELL
-# 1708 "data/maps/PellucaCity/scripts.pory"
+# 1707 "data/maps/PellucaCity/scripts.pory"
 	setflag FLAG_DR_HIDE_WIMPOD_POND
-# 1709 "data/maps/PellucaCity/scripts.pory"
+# 1708 "data/maps/PellucaCity/scripts.pory"
 	goto_if_set FLAG_DR_WIMPOD_DONE, PellucaCity_EventScript_WimpodFlags_2
-# 1709 "data/maps/PellucaCity/scripts.pory"
+# 1708 "data/maps/PellucaCity/scripts.pory"
 	goto_if_unset FLAG_DR_WIMPOD_QUEST_STARTED, PellucaCity_EventScript_WimpodFlags_2
-# 1712 "data/maps/PellucaCity/scripts.pory"
+# 1711 "data/maps/PellucaCity/scripts.pory"
 	goto_if_set FLAG_DR_WIMPOD_LEFT_WELL, PellucaCity_EventScript_WimpodFlags_7
-# 1714 "data/maps/PellucaCity/scripts.pory"
+# 1713 "data/maps/PellucaCity/scripts.pory"
 	goto_if_set FLAG_DR_WIMPOD_LEFT_FOUNTAIN, PellucaCity_EventScript_WimpodFlags_8
-# 1717 "data/maps/PellucaCity/scripts.pory"
+# 1716 "data/maps/PellucaCity/scripts.pory"
 	clearflag FLAG_DR_HIDE_WIMPOD_FOUNTAIN
 PellucaCity_EventScript_WimpodFlags_6:
 	return
@@ -2520,20 +2516,20 @@ PellucaCity_EventScript_WimpodFlags_2:
 	return
 
 PellucaCity_EventScript_WimpodFlags_7:
-# 1713 "data/maps/PellucaCity/scripts.pory"
+# 1712 "data/maps/PellucaCity/scripts.pory"
 	clearflag FLAG_DR_HIDE_WIMPOD_POND
 	goto PellucaCity_EventScript_WimpodFlags_6
 
 PellucaCity_EventScript_WimpodFlags_8:
-# 1715 "data/maps/PellucaCity/scripts.pory"
+# 1714 "data/maps/PellucaCity/scripts.pory"
 	clearflag FLAG_DR_HIDE_WIMPOD_WELL
 	goto PellucaCity_EventScript_WimpodFlags_6
 
 
 PellucaCity_EventScript_WimpodFountainRim::
-# 1724 "data/maps/PellucaCity/scripts.pory"
+# 1723 "data/maps/PellucaCity/scripts.pory"
 	goto_if_set FLAG_DR_HIDE_WIMPOD_FOUNTAIN, PellucaCity_EventScript_WimpodFountainRim_2
-# 1727 "data/maps/PellucaCity/scripts.pory"
+# 1726 "data/maps/PellucaCity/scripts.pory"
 	goto PellucaCity_EventScript_WimpodFountain
 	return
 
@@ -2542,132 +2538,132 @@ PellucaCity_EventScript_WimpodFountainRim_2:
 
 
 PellucaCity_EventScript_WimpodFountain::
-# 1731 "data/maps/PellucaCity/scripts.pory"
+# 1730 "data/maps/PellucaCity/scripts.pory"
 	lock
-# 1732 "data/maps/PellucaCity/scripts.pory"
+# 1731 "data/maps/PellucaCity/scripts.pory"
 	playmoncry SPECIES_WIMPOD, CRY_MODE_NORMAL
-# 1733 "data/maps/PellucaCity/scripts.pory"
+# 1732 "data/maps/PellucaCity/scripts.pory"
 	applymovement 12, PellucaCity_MayorFight_Trigger_Movement_7
+# 1733 "data/maps/PellucaCity/scripts.pory"
+	waitmovement 0
 # 1734 "data/maps/PellucaCity/scripts.pory"
-	waitmovement 0
-# 1735 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_EventScript_WimpodFountain_Text_0
-# 1736 "data/maps/PellucaCity/scripts.pory"
+# 1735 "data/maps/PellucaCity/scripts.pory"
 	closemessage
-# 1737 "data/maps/PellucaCity/scripts.pory"
+# 1736 "data/maps/PellucaCity/scripts.pory"
 	applymovement 12, PellucaCity_EventScript_WimpodFountain_Movement_0
-# 1738 "data/maps/PellucaCity/scripts.pory"
+# 1737 "data/maps/PellucaCity/scripts.pory"
 	waitmovement 0
-# 1739 "data/maps/PellucaCity/scripts.pory"
+# 1738 "data/maps/PellucaCity/scripts.pory"
 	removeobject 12
-# 1740 "data/maps/PellucaCity/scripts.pory"
+# 1739 "data/maps/PellucaCity/scripts.pory"
 	setflag FLAG_DR_HIDE_WIMPOD_FOUNTAIN
-# 1741 "data/maps/PellucaCity/scripts.pory"
+# 1740 "data/maps/PellucaCity/scripts.pory"
 	setflag FLAG_DR_WIMPOD_LEFT_FOUNTAIN
-# 1742 "data/maps/PellucaCity/scripts.pory"
+# 1741 "data/maps/PellucaCity/scripts.pory"
 	clearflag FLAG_DR_HIDE_WIMPOD_WELL
-# 1743 "data/maps/PellucaCity/scripts.pory"
+# 1742 "data/maps/PellucaCity/scripts.pory"
 	addobject 13
-# 1744 "data/maps/PellucaCity/scripts.pory"
+# 1743 "data/maps/PellucaCity/scripts.pory"
 	completesubquest QUEST_AN_UNEXPECTED_CATCH, CATCH_STEP_FOUNTAIN
-# 1745 "data/maps/PellucaCity/scripts.pory"
+# 1744 "data/maps/PellucaCity/scripts.pory"
 	release
 	end
 
 
 PellucaCity_EventScript_WimpodWell::
-# 1750 "data/maps/PellucaCity/scripts.pory"
+# 1749 "data/maps/PellucaCity/scripts.pory"
 	lock
-# 1751 "data/maps/PellucaCity/scripts.pory"
+# 1750 "data/maps/PellucaCity/scripts.pory"
 	playmoncry SPECIES_WIMPOD, CRY_MODE_NORMAL
-# 1752 "data/maps/PellucaCity/scripts.pory"
+# 1751 "data/maps/PellucaCity/scripts.pory"
 	applymovement 13, PellucaCity_MayorFight_Trigger_Movement_7
-# 1753 "data/maps/PellucaCity/scripts.pory"
+# 1752 "data/maps/PellucaCity/scripts.pory"
 	waitmovement 0
-# 1754 "data/maps/PellucaCity/scripts.pory"
+# 1753 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_EventScript_WimpodWell_Text_0
-# 1755 "data/maps/PellucaCity/scripts.pory"
+# 1754 "data/maps/PellucaCity/scripts.pory"
 	closemessage
-# 1757 "data/maps/PellucaCity/scripts.pory"
+# 1756 "data/maps/PellucaCity/scripts.pory"
 	specialvar VAR_RESULT, GetPlayerFacingDirection
-# 1758 "data/maps/PellucaCity/scripts.pory"
+# 1757 "data/maps/PellucaCity/scripts.pory"
 	compare VAR_RESULT, DIR_WEST
 	goto_if_eq PellucaCity_EventScript_WimpodWell_2
-# 1761 "data/maps/PellucaCity/scripts.pory"
+# 1760 "data/maps/PellucaCity/scripts.pory"
 	applymovement 13, PellucaCity_EventScript_WimpodWell_Movement_1
 PellucaCity_EventScript_WimpodWell_1:
-# 1763 "data/maps/PellucaCity/scripts.pory"
+# 1762 "data/maps/PellucaCity/scripts.pory"
 	waitmovement 0
-# 1764 "data/maps/PellucaCity/scripts.pory"
+# 1763 "data/maps/PellucaCity/scripts.pory"
 	removeobject 13
-# 1765 "data/maps/PellucaCity/scripts.pory"
+# 1764 "data/maps/PellucaCity/scripts.pory"
 	setflag FLAG_DR_HIDE_WIMPOD_WELL
-# 1766 "data/maps/PellucaCity/scripts.pory"
+# 1765 "data/maps/PellucaCity/scripts.pory"
 	setflag FLAG_DR_WIMPOD_LEFT_WELL
-# 1767 "data/maps/PellucaCity/scripts.pory"
+# 1766 "data/maps/PellucaCity/scripts.pory"
 	clearflag FLAG_DR_HIDE_WIMPOD_POND
-# 1768 "data/maps/PellucaCity/scripts.pory"
+# 1767 "data/maps/PellucaCity/scripts.pory"
 	addobject 14
-# 1769 "data/maps/PellucaCity/scripts.pory"
+# 1768 "data/maps/PellucaCity/scripts.pory"
 	completesubquest QUEST_AN_UNEXPECTED_CATCH, CATCH_STEP_FLOWERS
-# 1770 "data/maps/PellucaCity/scripts.pory"
+# 1769 "data/maps/PellucaCity/scripts.pory"
 	release
 	end
 
 PellucaCity_EventScript_WimpodWell_2:
-# 1759 "data/maps/PellucaCity/scripts.pory"
+# 1758 "data/maps/PellucaCity/scripts.pory"
 	applymovement 13, PellucaCity_EventScript_WimpodWell_Movement_0
 	goto PellucaCity_EventScript_WimpodWell_1
 
 
 PellucaCity_EventScript_WimpodPond::
-# 1775 "data/maps/PellucaCity/scripts.pory"
+# 1774 "data/maps/PellucaCity/scripts.pory"
 	lock
-# 1776 "data/maps/PellucaCity/scripts.pory"
+# 1775 "data/maps/PellucaCity/scripts.pory"
 	msgbox PellucaCity_EventScript_WimpodPond_Text_0
-# 1777 "data/maps/PellucaCity/scripts.pory"
+# 1776 "data/maps/PellucaCity/scripts.pory"
 	closemessage
-# 1778 "data/maps/PellucaCity/scripts.pory"
+# 1777 "data/maps/PellucaCity/scripts.pory"
 	playmoncry SPECIES_WIMPOD, CRY_MODE_ENCOUNTER
-# 1779 "data/maps/PellucaCity/scripts.pory"
+# 1778 "data/maps/PellucaCity/scripts.pory"
 	waitmoncry
-# 1780 "data/maps/PellucaCity/scripts.pory"
+# 1779 "data/maps/PellucaCity/scripts.pory"
 	call DrShinyTease_Ask
-# 1781 "data/maps/PellucaCity/scripts.pory"
+# 1780 "data/maps/PellucaCity/scripts.pory"
 	setwildbattle SPECIES_WIMPOD, 12
-# 1782 "data/maps/PellucaCity/scripts.pory"
+# 1781 "data/maps/PellucaCity/scripts.pory"
 	createmon 1, 0, SPECIES_WIMPOD, 12, abilityNum = 2, move1 = MOVE_AQUA_JET, move2 = MOVE_BUG_BITE, move3 = MOVE_TRAILBLAZE, move4 = MOVE_NONE
-# 1783 "data/maps/PellucaCity/scripts.pory"
+# 1782 "data/maps/PellucaCity/scripts.pory"
 	setvar VAR_0x8004, BATTLE_TERRAIN_POND
-# 1784 "data/maps/PellucaCity/scripts.pory"
+# 1783 "data/maps/PellucaCity/scripts.pory"
 	special DrSetBattleTerrain
-# 1785 "data/maps/PellucaCity/scripts.pory"
+# 1784 "data/maps/PellucaCity/scripts.pory"
 	dowildbattle
-# 1786 "data/maps/PellucaCity/scripts.pory"
+# 1785 "data/maps/PellucaCity/scripts.pory"
 	clearflag FLAG_FORCE_SHINY
-# 1787 "data/maps/PellucaCity/scripts.pory"
+# 1786 "data/maps/PellucaCity/scripts.pory"
 	specialvar VAR_RESULT, GetBattleOutcome
-# 1788 "data/maps/PellucaCity/scripts.pory"
+# 1787 "data/maps/PellucaCity/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_WON
 	goto_if_eq PellucaCity_EventScript_WimpodPond_2
-# 1788 "data/maps/PellucaCity/scripts.pory"
+# 1787 "data/maps/PellucaCity/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_CAUGHT
 	goto_if_eq PellucaCity_EventScript_WimpodPond_2
 PellucaCity_EventScript_WimpodPond_1:
-# 1795 "data/maps/PellucaCity/scripts.pory"
+# 1794 "data/maps/PellucaCity/scripts.pory"
 	release
 	end
 
 PellucaCity_EventScript_WimpodPond_2:
-# 1789 "data/maps/PellucaCity/scripts.pory"
+# 1788 "data/maps/PellucaCity/scripts.pory"
 	removeobject 14
-# 1790 "data/maps/PellucaCity/scripts.pory"
+# 1789 "data/maps/PellucaCity/scripts.pory"
 	setflag FLAG_DR_HIDE_WIMPOD_POND
-# 1791 "data/maps/PellucaCity/scripts.pory"
+# 1790 "data/maps/PellucaCity/scripts.pory"
 	setflag FLAG_DR_WIMPOD_DONE
-# 1792 "data/maps/PellucaCity/scripts.pory"
+# 1791 "data/maps/PellucaCity/scripts.pory"
 	completesubquest QUEST_AN_UNEXPECTED_CATCH, CATCH_STEP_POND
-# 1793 "data/maps/PellucaCity/scripts.pory"
+# 1792 "data/maps/PellucaCity/scripts.pory"
 	questmenu QUEST_MENU_SET_REWARD, QUEST_AN_UNEXPECTED_CATCH
 	goto PellucaCity_EventScript_WimpodPond_1
 
@@ -3288,183 +3284,183 @@ PellucaCity_Greta_GottaGo_Movement_0:
 	walk_up
 	step_end
 
-# 1423 "data/maps/PellucaCity/scripts.pory"
+# 1422 "data/maps/PellucaCity/scripts.pory"
 PellucaCity_PostGymEvent_Trigger_Movement_0:
-# 1423 "data/maps/PellucaCity/scripts.pory"
+# 1422 "data/maps/PellucaCity/scripts.pory"
 	walk_right
-# 1423 "data/maps/PellucaCity/scripts.pory"
+# 1422 "data/maps/PellucaCity/scripts.pory"
 	face_down
 	step_end
 
-# 1435 "data/maps/PellucaCity/scripts.pory"
+# 1434 "data/maps/PellucaCity/scripts.pory"
 PellucaCity_PostGymEvent_Trigger_Movement_1:
-# 1435 "data/maps/PellucaCity/scripts.pory"
+# 1434 "data/maps/PellucaCity/scripts.pory"
 	walk_down
-# 1435 "data/maps/PellucaCity/scripts.pory"
+# 1434 "data/maps/PellucaCity/scripts.pory"
 	walk_down
-# 1435 "data/maps/PellucaCity/scripts.pory"
+# 1434 "data/maps/PellucaCity/scripts.pory"
 	walk_left
-# 1435 "data/maps/PellucaCity/scripts.pory"
+# 1434 "data/maps/PellucaCity/scripts.pory"
 	walk_left
-# 1435 "data/maps/PellucaCity/scripts.pory"
+# 1434 "data/maps/PellucaCity/scripts.pory"
 	walk_left
 	step_end
 
-# 1445 "data/maps/PellucaCity/scripts.pory"
+# 1444 "data/maps/PellucaCity/scripts.pory"
 PellucaCity_PostGymEvent_Trigger_Movement_2:
-# 1445 "data/maps/PellucaCity/scripts.pory"
+# 1444 "data/maps/PellucaCity/scripts.pory"
 	walk_down
-# 1445 "data/maps/PellucaCity/scripts.pory"
+# 1444 "data/maps/PellucaCity/scripts.pory"
 	emote_exclamation_mark
 	step_end
 
-# 1453 "data/maps/PellucaCity/scripts.pory"
+# 1452 "data/maps/PellucaCity/scripts.pory"
 PellucaCity_PostGymEvent_Trigger_Movement_3:
-# 1453 "data/maps/PellucaCity/scripts.pory"
+# 1452 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1453 "data/maps/PellucaCity/scripts.pory"
+# 1452 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1453 "data/maps/PellucaCity/scripts.pory"
+# 1452 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1453 "data/maps/PellucaCity/scripts.pory"
+# 1452 "data/maps/PellucaCity/scripts.pory"
 	face_left
 	step_end
 
-# 1470 "data/maps/PellucaCity/scripts.pory"
+# 1469 "data/maps/PellucaCity/scripts.pory"
 PellucaCity_PostGymEvent_Trigger_Movement_4:
-# 1470 "data/maps/PellucaCity/scripts.pory"
+# 1469 "data/maps/PellucaCity/scripts.pory"
 	walk_down
-# 1470 "data/maps/PellucaCity/scripts.pory"
+# 1469 "data/maps/PellucaCity/scripts.pory"
 	walk_down
-# 1470 "data/maps/PellucaCity/scripts.pory"
+# 1469 "data/maps/PellucaCity/scripts.pory"
 	walk_down
-# 1470 "data/maps/PellucaCity/scripts.pory"
+# 1469 "data/maps/PellucaCity/scripts.pory"
 	face_up
 	step_end
 
-# 1476 "data/maps/PellucaCity/scripts.pory"
+# 1475 "data/maps/PellucaCity/scripts.pory"
 PellucaCity_PostGymEvent_Trigger_Movement_5:
-# 1476 "data/maps/PellucaCity/scripts.pory"
+# 1475 "data/maps/PellucaCity/scripts.pory"
 	walk_down
-# 1476 "data/maps/PellucaCity/scripts.pory"
+# 1475 "data/maps/PellucaCity/scripts.pory"
 	walk_down
-# 1476 "data/maps/PellucaCity/scripts.pory"
+# 1475 "data/maps/PellucaCity/scripts.pory"
 	walk_down
 	step_end
 
-# 1526 "data/maps/PellucaCity/scripts.pory"
+# 1525 "data/maps/PellucaCity/scripts.pory"
 DR_PellucaCity_Arrival_Movement_0:
-# 1526 "data/maps/PellucaCity/scripts.pory"
+# 1525 "data/maps/PellucaCity/scripts.pory"
 	walk_down
-# 1526 "data/maps/PellucaCity/scripts.pory"
+# 1525 "data/maps/PellucaCity/scripts.pory"
 	walk_down
-# 1526 "data/maps/PellucaCity/scripts.pory"
+# 1525 "data/maps/PellucaCity/scripts.pory"
 	walk_down
-# 1526 "data/maps/PellucaCity/scripts.pory"
+# 1525 "data/maps/PellucaCity/scripts.pory"
 	walk_down
-# 1526 "data/maps/PellucaCity/scripts.pory"
+# 1525 "data/maps/PellucaCity/scripts.pory"
 	walk_down
 	step_end
 
-# 1546 "data/maps/PellucaCity/scripts.pory"
+# 1545 "data/maps/PellucaCity/scripts.pory"
 DR_PellucaCity_Arrival_Movement_1:
-# 1546 "data/maps/PellucaCity/scripts.pory"
+# 1545 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1546 "data/maps/PellucaCity/scripts.pory"
+# 1545 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1546 "data/maps/PellucaCity/scripts.pory"
+# 1545 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1546 "data/maps/PellucaCity/scripts.pory"
+# 1545 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1546 "data/maps/PellucaCity/scripts.pory"
+# 1545 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1546 "data/maps/PellucaCity/scripts.pory"
+# 1545 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1546 "data/maps/PellucaCity/scripts.pory"
+# 1545 "data/maps/PellucaCity/scripts.pory"
 	walk_right
-# 1546 "data/maps/PellucaCity/scripts.pory"
+# 1545 "data/maps/PellucaCity/scripts.pory"
 	walk_right
-# 1546 "data/maps/PellucaCity/scripts.pory"
+# 1545 "data/maps/PellucaCity/scripts.pory"
 	walk_right
-# 1546 "data/maps/PellucaCity/scripts.pory"
+# 1545 "data/maps/PellucaCity/scripts.pory"
 	face_left
 	step_end
 
-# 1547 "data/maps/PellucaCity/scripts.pory"
+# 1546 "data/maps/PellucaCity/scripts.pory"
 DR_PellucaCity_Arrival_Movement_2:
-# 1547 "data/maps/PellucaCity/scripts.pory"
+# 1546 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1547 "data/maps/PellucaCity/scripts.pory"
+# 1546 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1547 "data/maps/PellucaCity/scripts.pory"
+# 1546 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1547 "data/maps/PellucaCity/scripts.pory"
+# 1546 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1547 "data/maps/PellucaCity/scripts.pory"
+# 1546 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1547 "data/maps/PellucaCity/scripts.pory"
+# 1546 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1547 "data/maps/PellucaCity/scripts.pory"
+# 1546 "data/maps/PellucaCity/scripts.pory"
 	walk_left
-# 1547 "data/maps/PellucaCity/scripts.pory"
+# 1546 "data/maps/PellucaCity/scripts.pory"
 	walk_up
-# 1547 "data/maps/PellucaCity/scripts.pory"
+# 1546 "data/maps/PellucaCity/scripts.pory"
 	face_up
 	step_end
 
-# 1564 "data/maps/PellucaCity/scripts.pory"
+# 1563 "data/maps/PellucaCity/scripts.pory"
 DR_PellucaCity_Arrival_Movement_3:
-# 1564 "data/maps/PellucaCity/scripts.pory"
+# 1563 "data/maps/PellucaCity/scripts.pory"
 	face_right
-# 1564 "data/maps/PellucaCity/scripts.pory"
+# 1563 "data/maps/PellucaCity/scripts.pory"
 	walk_right
-# 1564 "data/maps/PellucaCity/scripts.pory"
+# 1563 "data/maps/PellucaCity/scripts.pory"
 	walk_right
-# 1564 "data/maps/PellucaCity/scripts.pory"
+# 1563 "data/maps/PellucaCity/scripts.pory"
 	walk_right
-# 1564 "data/maps/PellucaCity/scripts.pory"
+# 1563 "data/maps/PellucaCity/scripts.pory"
 	walk_right
-# 1564 "data/maps/PellucaCity/scripts.pory"
+# 1563 "data/maps/PellucaCity/scripts.pory"
 	face_up
 	step_end
 
-# 1737 "data/maps/PellucaCity/scripts.pory"
+# 1736 "data/maps/PellucaCity/scripts.pory"
 PellucaCity_EventScript_WimpodFountain_Movement_0:
-# 1737 "data/maps/PellucaCity/scripts.pory"
+# 1736 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_left
-# 1737 "data/maps/PellucaCity/scripts.pory"
+# 1736 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_left
-# 1737 "data/maps/PellucaCity/scripts.pory"
+# 1736 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_left
-# 1737 "data/maps/PellucaCity/scripts.pory"
+# 1736 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_left
 	step_end
 
-# 1759 "data/maps/PellucaCity/scripts.pory"
+# 1758 "data/maps/PellucaCity/scripts.pory"
 PellucaCity_EventScript_WimpodWell_Movement_0:
-# 1759 "data/maps/PellucaCity/scripts.pory"
+# 1758 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_down
-# 1759 "data/maps/PellucaCity/scripts.pory"
+# 1758 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_right
-# 1759 "data/maps/PellucaCity/scripts.pory"
+# 1758 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_right
-# 1759 "data/maps/PellucaCity/scripts.pory"
+# 1758 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_right
 	step_end
 
-# 1761 "data/maps/PellucaCity/scripts.pory"
+# 1760 "data/maps/PellucaCity/scripts.pory"
 PellucaCity_EventScript_WimpodWell_Movement_1:
-# 1761 "data/maps/PellucaCity/scripts.pory"
+# 1760 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_right
-# 1761 "data/maps/PellucaCity/scripts.pory"
+# 1760 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_right
-# 1761 "data/maps/PellucaCity/scripts.pory"
+# 1760 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_down
-# 1761 "data/maps/PellucaCity/scripts.pory"
+# 1760 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_down
-# 1761 "data/maps/PellucaCity/scripts.pory"
+# 1760 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_right
-# 1761 "data/maps/PellucaCity/scripts.pory"
+# 1760 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_right
 	step_end
 
@@ -4152,46 +4148,40 @@ PellucaCity_NPC10_Text_0:
 	.string "man for you.$"
 
 PellucaCity_NPC11_Text_0:
-# 1294 "data/maps/PellucaCity/scripts.pory"
+# 1295 "data/maps/PellucaCity/scripts.pory"
 	.string "I sing it whole now, every night at the\n"
 	.string "Tavern. They make me sing it twice.$"
 
 PellucaCity_NPC11_Text_1:
-# 1299 "data/maps/PellucaCity/scripts.pory"
-	.string "Four humble vessels...? That's it! That's\n"
-	.string "the verse, I'd stake my lute on it!$"
+# 1300 "data/maps/PellucaCity/scripts.pory"
+	.string "Four humble vessels on the edge of\n"
+	.string "dreams... Wait. Wait! That's how it\l"
+	.string "begins, the second verse!$"
 
 PellucaCity_NPC11_Text_2:
-# 1300 "data/maps/PellucaCity/scripts.pory"
-	.string "“Three stones had Cormor, and Valkeerin\n"
-	.string "at his side...”$"
+# 1301 "data/maps/PellucaCity/scripts.pory"
+	.string "Yes... it's all coming back to me now,\n"
+	.string "every word. I've had that verse on the\l"
+	.string "tip of my tongue for years, friend, and\l"
+	.string "you've given it back to me. Take this,\l"
+	.string "with a minstrel's thanks.$"
 
 PellucaCity_NPC11_Text_3:
-# 1301 "data/maps/PellucaCity/scripts.pory"
-	.string "“Four humble vessels on the edge of\n"
-	.string "dreams.”$"
-
-PellucaCity_NPC11_Text_4:
-# 1302 "data/maps/PellucaCity/scripts.pory"
-	.string "The whole song, sung at last. Take this,\n"
-	.string "friend, with a minstrel's thanks.$"
-
-PellucaCity_NPC11_Text_5:
-# 1310 "data/maps/PellucaCity/scripts.pory"
+# 1309 "data/maps/PellucaCity/scripts.pory"
 	.string "Worry is for tax collectors, friend.\p"
 	.string "“Three stones had Cormor, and Valkeerin\n"
 	.string "at his side...”\p"
-	.string "There's a second verse, but it fell out\n"
-	.string "of the song long ago, and no one in all\l"
-	.string "Cormoria can give it back to me.$"
+	.string "There's a second verse, but it's slipped\n"
+	.string "my memory, and no one in all Cormoria can\l"
+	.string "give it back to me.$"
 
-PellucaCity_NPC11_Text_6:
-# 1312 "data/maps/PellucaCity/scripts.pory"
+PellucaCity_NPC11_Text_4:
+# 1311 "data/maps/PellucaCity/scripts.pory"
 	.string "A traveller paid me with this for a song.\n"
 	.string "I've no use for it, so it's yours.$"
 
 PellucaCity_NPC12_Text_0:
-# 1325 "data/maps/PellucaCity/scripts.pory"
+# 1324 "data/maps/PellucaCity/scripts.pory"
 	.string "Easy, girl, leave the Academy's flowers\n"
 	.string "be.\p"
 	.string "Her dam came from the Vilethorn\n"
@@ -4201,43 +4191,43 @@ PellucaCity_NPC12_Text_0:
 	.string "family raised no search.$"
 
 DR_PellucaCity_AppleTree_Text_0:
-# 1346 "data/maps/PellucaCity/scripts.pory"
+# 1345 "data/maps/PellucaCity/scripts.pory"
 	.string "Something small and green is hiding\n"
 	.string "among the apples. It ducks behind a\l"
 	.string "leaf when you look.$"
 
 DR_PellucaCity_AppleTree_Text_1:
-# 1356 "data/maps/PellucaCity/scripts.pory"
+# 1355 "data/maps/PellucaCity/scripts.pory"
 	.string "Something small and bright drops from\n"
 	.string "the branches, over the fence, and lands\l"
 	.string "at your feet.$"
 
 DR_PellucaCity_AppleTree_Text_2:
-# 1358 "data/maps/PellucaCity/scripts.pory"
+# 1357 "data/maps/PellucaCity/scripts.pory"
 	.string "{PLAYER} found a little brass key!$"
 
 PellucaCity_Stantler_Text_0:
-# 1371 "data/maps/PellucaCity/scripts.pory"
+# 1370 "data/maps/PellucaCity/scripts.pory"
 	.string "The Stantler is calmly munching the\n"
 	.string "flowers.$"
 
 PellucaCity_PostGymEvent_Trigger_Text_0:
-# 1421 "data/maps/PellucaCity/scripts.pory"
+# 1420 "data/maps/PellucaCity/scripts.pory"
 	.string "Excuse me.$"
 
 PellucaCity_PostGymEvent_Trigger_Text_1:
-# 1431 "data/maps/PellucaCity/scripts.pory"
+# 1430 "data/maps/PellucaCity/scripts.pory"
 	.string "Where am I going?\p"
 	.string "I'm going to Rivetshore City.\n"
 	.string "All the Gym Leaders have been called\l"
 	.string "there.$"
 
 PellucaCity_PostGymEvent_Trigger_Text_2:
-# 1450 "data/maps/PellucaCity/scripts.pory"
+# 1449 "data/maps/PellucaCity/scripts.pory"
 	.string "{PLAYER}! Over here!$"
 
 PellucaCity_PostGymEvent_Trigger_Text_3:
-# 1460 "data/maps/PellucaCity/scripts.pory"
+# 1459 "data/maps/PellucaCity/scripts.pory"
 	.string "I overheard Jania talking to someone!\p"
 	.string "...\p"
 	.string "What? I wasn't eavesdropping!\n"
@@ -4249,7 +4239,7 @@ PellucaCity_PostGymEvent_Trigger_Text_3:
 	.string "...$"
 
 PellucaCity_PostGymEvent_Trigger_Text_4:
-# 1466 "data/maps/PellucaCity/scripts.pory"
+# 1465 "data/maps/PellucaCity/scripts.pory"
 	.string "You're off the case?\p"
 	.string "...\p"
 	.string "So?\p"
@@ -4268,158 +4258,158 @@ PellucaCity_PostGymEvent_Trigger_Text_4:
 	.string "I'll be waiting for you!$"
 
 PellucaCity_PostGymEvent_Trigger_Text_5:
-# 1474 "data/maps/PellucaCity/scripts.pory"
+# 1473 "data/maps/PellucaCity/scripts.pory"
 	.string "You'd better be there, {PLAYER}!$"
 
 PellucaCity_Red_GymBlock_Text_0:
-# 1504 "data/maps/PellucaCity/scripts.pory"
+# 1503 "data/maps/PellucaCity/scripts.pory"
 	.string "Jania's gone to deal with the Mega\n"
 	.string "Sharpedo. You'll find her up in Ivy River\l"
 	.string "somewhere.$"
 
 DR_PellucaCity_Arrival_Text_0:
-# 1520 "data/maps/PellucaCity/scripts.pory"
+# 1519 "data/maps/PellucaCity/scripts.pory"
 	.string "Dockhand$"
 
 DR_PellucaCity_Arrival_Text_1:
-# 1521 "data/maps/PellucaCity/scripts.pory"
+# 1520 "data/maps/PellucaCity/scripts.pory"
 	.string "A Rainhawk, in a mask? Like something\n"
 	.string "out of the old stories.$"
 
 DR_PellucaCity_Arrival_Text_2:
-# 1522 "data/maps/PellucaCity/scripts.pory"
+# 1521 "data/maps/PellucaCity/scripts.pory"
 	.string "Sailor$"
 
 DR_PellucaCity_Arrival_Text_3:
-# 1523 "data/maps/PellucaCity/scripts.pory"
+# 1522 "data/maps/PellucaCity/scripts.pory"
 	.string "That's the one who held the beach at\n"
 	.string "Sevii. Burned for it, they say.$"
 
 DR_PellucaCity_Arrival_Text_4:
-# 1530 "data/maps/PellucaCity/scripts.pory"
+# 1529 "data/maps/PellucaCity/scripts.pory"
 	.string "Rainhawk Alban. Welcome to Pelluca\n"
 	.string "Valley.$"
 
 DR_PellucaCity_Arrival_Text_5:
-# 1534 "data/maps/PellucaCity/scripts.pory"
+# 1533 "data/maps/PellucaCity/scripts.pory"
 	.string "And the burns? Are they healing?$"
 
 DR_PellucaCity_Arrival_Text_6:
-# 1537 "data/maps/PellucaCity/scripts.pory"
+# 1536 "data/maps/PellucaCity/scripts.pory"
 	.string "Slowly. The mask helps.$"
 
 DR_PellucaCity_Arrival_Text_7:
-# 1539 "data/maps/PellucaCity/scripts.pory"
+# 1538 "data/maps/PellucaCity/scripts.pory"
 	.string "Good. Walk with me. We will talk\n"
 	.string "somewhere quieter.$"
 
 DR_PellucaCity_Arrival_Text_8:
-# 1551 "data/maps/PellucaCity/scripts.pory"
+# 1550 "data/maps/PellucaCity/scripts.pory"
 	.string "For Prince {PLAYER}, Valkeerin's\n"
 	.string "Chosen. Wherever you are, come home.$"
 
 DR_PellucaCity_Arrival_Text_9:
-# 1555 "data/maps/PellucaCity/scripts.pory"
+# 1554 "data/maps/PellucaCity/scripts.pory"
 	.string "Rainhawk.$"
 
 DR_PellucaCity_ShrineKeeper_Text_0:
-# 1585 "data/maps/PellucaCity/scripts.pory"
+# 1584 "data/maps/PellucaCity/scripts.pory"
 	.string "The night the twins were born, Valkeerin\n"
 	.string "was seen over Silversun Palace. She\l"
 	.string "chose the boy, they said. First time in\l"
 	.string "generations.$"
 
 DR_PellucaCity_ShrineKeeper_Text_1:
-# 1586 "data/maps/PellucaCity/scripts.pory"
+# 1585 "data/maps/PellucaCity/scripts.pory"
 	.string "Ten years now, and not one word of him.\n"
 	.string "Most folk have stopped coming.$"
 
 DR_PellucaCity_ShrineKeeper_Text_2:
-# 1587 "data/maps/PellucaCity/scripts.pory"
+# 1586 "data/maps/PellucaCity/scripts.pory"
 	.string "Not the Regent-Queen, though. Her\n"
 	.string "candles arrive every spring, right on\l"
 	.string "time.$"
 
 DR_PellucaCity_SignWest_Text_0:
-# 1596 "data/maps/PellucaCity/scripts.pory"
+# 1595 "data/maps/PellucaCity/scripts.pory"
 	.string "West: Route 11, on the road to Mirroh.$"
 
 DR_PellucaCity_SignEast_Text_0:
-# 1601 "data/maps/PellucaCity/scripts.pory"
+# 1600 "data/maps/PellucaCity/scripts.pory"
 	.string "East: Hoya Delta.$"
 
 DR_PellucaCity_SignNorth_Text_0:
-# 1606 "data/maps/PellucaCity/scripts.pory"
+# 1605 "data/maps/PellucaCity/scripts.pory"
 	.string "North: Ivy River.$"
 
 DR_PellucaCity_SignInn_Text_0:
-# 1611 "data/maps/PellucaCity/scripts.pory"
+# 1610 "data/maps/PellucaCity/scripts.pory"
 	.string "The Seaside Tavern. Hot meals, warm\n"
 	.string "beds, and rest for weary Pokémon.$"
 
 DR_PellucaCity_DoorCadmus_Text_0:
-# 1616 "data/maps/PellucaCity/scripts.pory"
+# 1615 "data/maps/PellucaCity/scripts.pory"
 	.string "Vizier Umbra's residence. The door is\n"
 	.string "locked.$"
 
 DR_PellucaCity_DoorLocked_Text_0:
-# 1621 "data/maps/PellucaCity/scripts.pory"
+# 1620 "data/maps/PellucaCity/scripts.pory"
 	.string "The door is locked.$"
 
 DR_PellucaCity_CaveSealed_Text_0:
-# 1626 "data/maps/PellucaCity/scripts.pory"
+# 1625 "data/maps/PellucaCity/scripts.pory"
 	.string "A heavy stone slab seals the cave\n"
 	.string "mouth. It bears the crest of House\l"
 	.string "Umbra.$"
 
 PellucaCity_EventScript_DrWestGate_Text_0:
-# 1644 "data/maps/PellucaCity/scripts.pory"
+# 1643 "data/maps/PellucaCity/scripts.pory"
 	.string "Cadmus told me to meet him at the\n"
 	.string "church.\p"
 	.string "I shouldn't leave the Valley yet.$"
 
 PellucaCity_EventScript_DrWestGate_Text_1:
-# 1646 "data/maps/PellucaCity/scripts.pory"
+# 1645 "data/maps/PellucaCity/scripts.pory"
 	.string "I still have things to take care of here\n"
 	.string "in the Valley.\p"
 	.string "I shouldn't leave just yet.$"
 
 PellucaCity_EventScript_RoadGuardNorth_Text_0:
-# 1666 "data/maps/PellucaCity/scripts.pory"
+# 1665 "data/maps/PellucaCity/scripts.pory"
 	.string "Halt. The road north to the Ivy River is\n"
 	.string "closed by order of the Templar Order.$"
 
 PellucaCity_EventScript_RoadClosedNorth_Text_0:
-# 1672 "data/maps/PellucaCity/scripts.pory"
+# 1671 "data/maps/PellucaCity/scripts.pory"
 	.string "Halt. The road north to the Ivy River is\n"
 	.string "closed by order of the Templar Order.\l"
 	.string "Turn back.$"
 
 PellucaCity_EventScript_RoadGuardEast_Text_0:
-# 1680 "data/maps/PellucaCity/scripts.pory"
+# 1679 "data/maps/PellucaCity/scripts.pory"
 	.string "Halt. The road east to Hoya Delta is\n"
 	.string "closed by order of the Templar Order.$"
 
 PellucaCity_EventScript_RoadClosedEast_Text_0:
-# 1686 "data/maps/PellucaCity/scripts.pory"
+# 1685 "data/maps/PellucaCity/scripts.pory"
 	.string "Halt. The road east to Hoya Delta is\n"
 	.string "closed by order of the Templar Order.\l"
 	.string "Turn back.$"
 
 PellucaCity_EventScript_WimpodFountain_Text_0:
-# 1735 "data/maps/PellucaCity/scripts.pory"
+# 1734 "data/maps/PellucaCity/scripts.pory"
 	.string "Something is splashing in the fountain!\n"
 	.string "A grey shell darts out and skitters\l"
 	.string "away west.$"
 
 PellucaCity_EventScript_WimpodWell_Text_0:
-# 1754 "data/maps/PellucaCity/scripts.pory"
+# 1753 "data/maps/PellucaCity/scripts.pory"
 	.string "Something rustles in the flowers by the\n"
 	.string "door! The creature scuttles out and\l"
 	.string "makes for the pond.$"
 
 PellucaCity_EventScript_WimpodPond_Text_0:
-# 1776 "data/maps/PellucaCity/scripts.pory"
+# 1775 "data/maps/PellucaCity/scripts.pory"
 	.string "The creature has its back to the water.\n"
 	.string "It turns to fight!$"
 

@@ -327,14 +327,14 @@ static const u8 sDesc_Logan[] = _("Logan tests what trainers have learned\nfrom 
 static const u8 sDone_Logan[] = _("I passed every one of Logan's\nexaminations.");
 static const u8 sStep_LoganFirst[] = _("The First Examination");
 static const u8 sStepD_LoganFirst[] = _("Three questions from the library, then\nhis team. A flawless win earns his prize.");
-// The Lost Verse (user 2026-12-06; docs/pelluca_value_plan.md; these lines Claude's drafts awaiting approval)
+// The Lost Verse (user 2026-12-06; rewritten and approved 2026-12-07: the player brings back the verse's first line)
 static const u8 sName_Verse[] = _("The Lost Verse");
-static const u8 sDesc_Verse[] = _("Pelluca's minstrel mourns the second\nverse of his song, lost long ago.");
-static const u8 sDone_Verse[] = _("The minstrel sings Cormor's song whole,\nfor the first time in an age.");
+static const u8 sDesc_Verse[] = _("Pelluca's minstrel can't recall the\nsecond verse of his song.");
+static const u8 sDone_Verse[] = _("The minstrel remembers his second verse,\nand sings Cormor's song whole again.");
 static const u8 sStep_VersePlay[] = _("Play the old hymn");
 static const u8 sStepD_VersePlay[] = _("An old organist's hymnbook holds a tune\nolder than the Empire.");
-static const u8 sStep_VerseMinstrel[] = _("Bring the verse home");
-static const u8 sStepD_VerseMinstrel[] = _("Carry the remembered verse to the\nminstrel in Pelluca.");
+static const u8 sStep_VerseMinstrel[] = _("Jog his memory");
+static const u8 sStepD_VerseMinstrel[] = _("Take the verse's first line to the\nminstrel in Pelluca.");
 
 static const struct SubQuest sSteps_Road[9] =
 {
