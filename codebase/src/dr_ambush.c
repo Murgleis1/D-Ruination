@@ -8,8 +8,10 @@
 //
 // The user's settings (2026-12-06): levels a bit below the cap; moderate frequency (no ambush within
 // AMBUSH_COOLDOWN_STEPS steps of the last, then 1 in AMBUSH_CHANCE a step, at most one per map visit); the toll a
-// tenth of the purse; bonus gold and one drop. Never before the Marauders on Route 11, never in a town, never in
-// Ancient Cormoria. The Warding Ring and Repels keep wild Pokémon away, not people.
+// tenth of the purse; bonus gold and one drop. **The bandits belong to Chapter 1's country only** (sAmbushAreas):
+// Chapter 2 gets robbers of its own, for the road up to Mt. Ceram, as another AMBUSH_SET. **Options: Ambush Fights**
+// turns them off and on at any time (FLAG_DR_AMBUSHES_OFF). Never before the Marauders on Route 11. The Warding Ring
+// and Repels keep wild Pokémon away, not people.
 //
 // The ten trainers are real entries (TRAINER_DR_AMBUSH_*, src/data/trainers.party), so their names, classes,
 // pictures and music come from data; only their parties are drawn here, and the trainer lookups (include/data.h)
@@ -32,7 +34,6 @@
 #include "constants/event_objects.h"
 #include "constants/event_object_movement.h"
 #include "constants/items.h"
-#include "constants/map_types.h"
 #include "constants/maps.h"
 #include "constants/opponents.h"
 #include "constants/species.h"
@@ -45,6 +46,13 @@
 
 extern const u8 DR_Ambush_EventScript[];
 
+// The kinds of ambusher, one per chapter's country: their pool and their trainers.
+enum
+{
+    AMBUSH_SET_CH1_BANDITS,     // Route 11 to Mt. Mirroh: the Goons and Bandits
+    AMBUSH_SET_COUNT,
+};
+
 static const u16 sBanditPool[] =
 {
     SPECIES_SALANDIT,
@@ -55,6 +63,37 @@ static const u16 sBanditPool[] =
     SPECIES_IMPIDIMP,
     SPECIES_MEOWTH_ALOLA,
     SPECIES_KOFFING,
+};
+
+struct AmbushSet
+{
+    const u16 *pool;
+    u8 poolSize;
+    u16 firstTrainer, lastTrainer;  // the men first, then the women (the first half use maleGfx)
+    u16 maleGfx, femaleGfx;         // their overworld sprites
+};
+
+static const struct AmbushSet sAmbushSets[AMBUSH_SET_COUNT] =
+{
+    [AMBUSH_SET_CH1_BANDITS] = {sBanditPool, ARRAY_COUNT(sBanditPool), TRAINER_DR_AMBUSH_FIRST, TRAINER_DR_AMBUSH_LAST,
+                                OBJ_EVENT_GFX_DR_GOON, OBJ_EVENT_GFX_DR_BANDIT},
+};
+
+// Where an ambush can happen, and by whom. Chapter 1: every map with wild Pokémon from Route 11 to the Peak (not
+// Ancient Cormoria).
+struct AmbushArea
+{
+    u8 mapGroup, mapNum, set;
+};
+
+static const struct AmbushArea sAmbushAreas[] =
+{
+    {MAP_GROUP(ROUTE11),            MAP_NUM(ROUTE11),            AMBUSH_SET_CH1_BANDITS},
+    {MAP_GROUP(HOLLOW_HILL),        MAP_NUM(HOLLOW_HILL),        AMBUSH_SET_CH1_BANDITS},
+    {MAP_GROUP(ROUTE13),            MAP_NUM(ROUTE13),            AMBUSH_SET_CH1_BANDITS},
+    {MAP_GROUP(MT_MIRROH_EXTERIOR), MAP_NUM(MT_MIRROH_EXTERIOR), AMBUSH_SET_CH1_BANDITS},
+    {MAP_GROUP(MIRROH_INTERIOR_1F), MAP_NUM(MIRROH_INTERIOR_1F), AMBUSH_SET_CH1_BANDITS},
+    {MAP_GROUP(MIRROH_PEAK),        MAP_NUM(MIRROH_PEAK),        AMBUSH_SET_CH1_BANDITS},
 };
 
 // Chapter 1's drops: {item, how many, weight}
@@ -73,7 +112,11 @@ static EWRAM_DATA u16 sAmbushToll = 0;
 
 bool32 DrAmbush_IsAmbushTrainer(u16 trainerId)
 {
-    return trainerId >= TRAINER_DR_AMBUSH_FIRST && trainerId <= TRAINER_DR_AMBUSH_LAST;
+    u32 s;
+    for (s = 0; s < AMBUSH_SET_COUNT; s++)
+        if (trainerId >= sAmbushSets[s].firstTrainer && trainerId <= sAmbushSets[s].lastTrainer)
+            return TRUE;
+    return FALSE;
 }
 
 // The trainer as data has it (name, class, picture, music), with the party drawn for this ambush.
@@ -86,19 +129,19 @@ const struct Trainer *DrAmbush_GetTrainer(u16 trainerId)
     return &sAmbushTrainer;
 }
 
-static void DrawParty(void)
+static void DrawParty(const struct AmbushSet *set)
 {
-    u32 i, cap = GetCurrentLevelCap(), first = Random() % ARRAY_COUNT(sBanditPool), second;
+    u32 i, cap = GetCurrentLevelCap(), first = Random() % set->poolSize, second;
 
     do {
-        second = Random() % ARRAY_COUNT(sBanditPool);
+        second = Random() % set->poolSize;
     } while (second == first);
 
     for (i = 0; i < AMBUSH_PARTY_SIZE; i++)
     {
         struct TrainerMon *mon = &sAmbushMons[i];
         memset(mon, 0, sizeof(*mon));
-        mon->species = sBanditPool[i == 0 ? first : second];
+        mon->species = set->pool[i == 0 ? first : second];
         mon->lvl = cap - 2 - (Random() % 2);            // two or three under the cap (user 2026-12-06)
         mon->iv = TRAINER_PARTY_IVS(AMBUSH_IV, AMBUSH_IV, AMBUSH_IV, AMBUSH_IV, AMBUSH_IV, AMBUSH_IV);
         mon->gender = TRAINER_MON_RANDOM_GENDER;
@@ -106,24 +149,24 @@ static void DrawParty(void)
     }
 }
 
-static bool32 IsAmbushCountry(u16 metatileBehavior)
+// The kind of ambusher on this map, or AMBUSH_SET_COUNT if none ambush here (or ambushes are off, or not yet).
+static u32 GetAmbushSet(u16 metatileBehavior)
 {
+    u32 i;
     u16 headerId;
 
-    if (!FlagGet(FLAG_DR_R11_THEFT_SEEN) || FlagGet(FLAG_DR_AMBUSHED_THIS_MAP))
-        return FALSE;
-    if (gMapHeader.mapType != MAP_TYPE_ROUTE && gMapHeader.mapType != MAP_TYPE_UNDERGROUND
-     && gMapHeader.mapType != MAP_TYPE_SNOW)
-        return FALSE;
-    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(ANCIENT_CORMORIA_SLIP)
-     && gSaveBlock1Ptr->location.mapNum == MAP_NUM(ANCIENT_CORMORIA_SLIP))
-        return FALSE;
+    if (FlagGet(FLAG_DR_AMBUSHES_OFF) || !FlagGet(FLAG_DR_R11_THEFT_SEEN) || FlagGet(FLAG_DR_AMBUSHED_THIS_MAP))
+        return AMBUSH_SET_COUNT;
     if (!MetatileBehavior_IsLandWildEncounter(metatileBehavior))
-        return FALSE;
+        return AMBUSH_SET_COUNT;
     headerId = GetCurrentMapWildMonHeaderId();
     if (headerId == 0xFFFF /* HEADER_NONE, private to wild_encounter.c */ || gWildMonHeaders[headerId].landMonsInfo == NULL)
-        return FALSE;
-    return TRUE;
+        return AMBUSH_SET_COUNT;
+    for (i = 0; i < ARRAY_COUNT(sAmbushAreas); i++)
+        if (sAmbushAreas[i].mapGroup == gSaveBlock1Ptr->location.mapGroup
+         && sAmbushAreas[i].mapNum == gSaveBlock1Ptr->location.mapNum)
+            return sAmbushAreas[i].set;
+    return AMBUSH_SET_COUNT;
 }
 
 // A free tile beside the player for the ambusher: ahead first, then either side, then behind.
@@ -174,11 +217,14 @@ bool32 DrAmbush_TryStart(u16 metatileBehavior)
 {
     u16 steps;
     s16 x, y;
-    u8 banditFacing, playerFacing, who;
+    u8 banditFacing, playerFacing;
+    u32 setId = GetAmbushSet(metatileBehavior), who, count;
+    const struct AmbushSet *set;
     struct ObjectEvent *player;
 
-    if (!IsAmbushCountry(metatileBehavior))
+    if (setId >= AMBUSH_SET_COUNT)
         return FALSE;
+    set = &sAmbushSets[setId];
     steps = VarGet(VAR_DR_AMBUSH_STEPS);
     if (steps < AMBUSH_COOLDOWN_STEPS)
     {
@@ -190,11 +236,12 @@ bool32 DrAmbush_TryStart(u16 metatileBehavior)
     if (!FindAmbushTile(&x, &y, &banditFacing, &playerFacing))
         return FALSE;
 
-    who = Random() % (TRAINER_DR_AMBUSH_LAST - TRAINER_DR_AMBUSH_FIRST + 1);
-    DrawParty();
-    gSpecialVar_0x8004 = who;
+    count = set->lastTrainer - set->firstTrainer + 1;
+    who = Random() % count;
+    DrawParty(set);
+    gSpecialVar_0x8004 = who;       // which of the set's trainers (DR_Ambush_EventScript)
     player = &gObjectEvents[gPlayerAvatar.objectEventId];
-    SpawnSpecialObjectEventParameterized(who < 5 ? OBJ_EVENT_GFX_DR_GOON : OBJ_EVENT_GFX_DR_BANDIT,
+    SpawnSpecialObjectEventParameterized(who < count / 2 ? set->maleGfx : set->femaleGfx,
                                          FacingMovementType(banditFacing), LOCALID_DR_AMBUSHER, x, y,
                                          player->currentElevation);
     ObjectEventTurn(player, playerFacing);
@@ -223,9 +270,10 @@ void DrAmbush_PayToll(void)
 // The ten trainers fight again and again: forget that any was beaten.
 void DrAmbush_ClearTrainerFlags(void)
 {
-    u32 t;
-    for (t = TRAINER_DR_AMBUSH_FIRST; t <= TRAINER_DR_AMBUSH_LAST; t++)
-        FlagClear(TRAINER_FLAGS_START + t);
+    u32 s, t;
+    for (s = 0; s < AMBUSH_SET_COUNT; s++)
+        for (t = sAmbushSets[s].firstTrainer; t <= sAmbushSets[s].lastTrainer; t++)
+            FlagClear(TRAINER_FLAGS_START + t);
 }
 
 // After a win: bonus gold (into STR_VAR_2) and a drop (VAR_0x8005 the item, VAR_0x8006 how many).

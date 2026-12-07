@@ -1,6 +1,7 @@
 // ============ DREAMSTONE RUINATION - bandit ambushes ============
 // src/dr_ambush.c starts this when a bandit leaps out (user 2026-12-06; docs/ch1_value_audit.md Part E). The ambusher
 // (LOCALID_DR_AMBUSHER) stands beside the player; VAR_0x8004 says which of the ten (0-4 the Goons, 5-9 the Bandits).
+// Chapter 1 only (AMBUSH_SET_CH1_BANDITS): Chapter 2's robbers will need their own trainerbattle branch here.
 // Lines: Claude's drafts for the user's approval.
 
 script DR_Ambush_EventScript {

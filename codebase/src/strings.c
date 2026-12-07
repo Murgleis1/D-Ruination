@@ -1078,6 +1078,7 @@ const u8 gText_BattleSpeed4X[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}4x");
 const u8 gText_MoveSpeed[] = _("Move Speed");
 const u8 gText_MoveSpeed8X[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}8x");
 const u8 gText_Autoheal[] = _("Autoheal");
+const u8 gText_AmbushFights[] = _("Ambush Fights");   // DR (user 2026-12-06)
 const u8 gText_AutohealOff[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Off");
 const u8 gText_AutohealOn[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}On");
 

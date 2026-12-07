@@ -40,6 +40,7 @@ enum
     MENUITEM_BUTTONMODE,
     MENUITEM_FRAMETYPE,
     MENUITEM_AUTORUN,
+    MENUITEM_AMBUSH,        // DR: Ambush Fights (user 2026-12-06; src/dr_ambush.c)
     MENUITEM_CANCEL,
     MENUITEM_COUNT,
 };
@@ -85,6 +86,7 @@ enum
 #define YPOS_FOLLOWER     (MENUITEM_FOLLOWER * 16)
 #define YPOS_BATTLESPEED  (MENUITEM_BATTLESPEED * 16)
 #define YPOS_AUTORUN      (MENUITEM_AUTORUN * 16)
+#define YPOS_AMBUSH       (MENUITEM_AMBUSH * 16)
 #define YPOS_QUICKRUN     (MENUITEM_QUICKRUN * 16)
 #define YPOS_OVERWORLD_SPEED (MENUITEM_OVERWORLD_SPEED * 16)
 #define YPOS_AUTOHEAL     (MENUITEM_AUTOHEAL * 16)
@@ -122,6 +124,11 @@ static u8   Autoheal_ProcessInput(u8 selection);
 static void Autoheal_DrawChoices(u8 selection);
 static u8   AutoRun_ProcessInput(u8 selection);
 static void AutoRun_DrawChoices(u8 selection);
+static u8   Ambush_ProcessInput(u8 selection);
+static void Ambush_DrawChoices(u8 selection);
+
+// DR: Ambush Fights on (1) or off (0). Kept here, not in the task, whose data is full; saved as FLAG_DR_AMBUSHES_OFF.
+static EWRAM_DATA u8 sAmbushOn = 0;
 static u8   QuickRun_ProcessInput(u8 selection);
 static void QuickRun_DrawChoices(u8 selection);
 static u8   BikeSurfMus_ProcessInput(u8 selection);
@@ -158,6 +165,7 @@ static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
     [MENUITEM_BUTTONMODE]  = gText_ButtonMode,
     [MENUITEM_FRAMETYPE]   = gText_Frame,
     [MENUITEM_AUTORUN]     = gText_AutoRun,
+    [MENUITEM_AMBUSH]      = gText_AmbushFights,
     [MENUITEM_CANCEL]      = gText_OptionMenuCancel,
 };
 
@@ -290,6 +298,7 @@ static void ReadAllCurrentSettings(u8 taskId)
     gTasks[taskId].tAutoscroll = FlagGet(FLAG_SYS_AUTOSCROLL);
     gTasks[taskId].tOverworldSpeed = VarGet(VAR_OVERWORLD_SPEEDUP);
     gTasks[taskId].tAutoheal = FlagGet(FLAG_SYS_AUTOHEAL); 
+    sAmbushOn = !FlagGet(FLAG_DR_AMBUSHES_OFF);
 }
 
 static void DrawOptionsPg1(u8 taskId)
@@ -300,6 +309,7 @@ static void DrawOptionsPg1(u8 taskId)
     ButtonMode_DrawChoices(gTasks[taskId].tButtonMode);
     FrameType_DrawChoices(gTasks[taskId].tWindowFrameType);
     AutoRun_DrawChoices(gTasks[taskId].tAutoRun);
+    Ambush_DrawChoices(sAmbushOn);
     HighlightOptionMenuItem(gTasks[taskId].tMenuSelection);
     CopyWindowToVram(WIN_OPTIONS, COPYWIN_FULL);
 }
@@ -476,6 +486,7 @@ static void Task_ChangePage(u8 taskId)
     gTasks[taskId].tAutoscroll == 0 ? FlagClear(FLAG_SYS_AUTOSCROLL) : FlagSet(FLAG_SYS_AUTOSCROLL);
     VarSet(VAR_OVERWORLD_SPEEDUP, gTasks[taskId].tOverworldSpeed);
     gTasks[taskId].tAutoheal == 0 ? FlagClear(FLAG_SYS_AUTOHEAL) : FlagSet(FLAG_SYS_AUTOHEAL);
+    sAmbushOn ? FlagClear(FLAG_DR_AMBUSHES_OFF) : FlagSet(FLAG_DR_AMBUSHES_OFF);
 
     //now do
     DrawHeaderText();
@@ -590,6 +601,13 @@ static void Task_OptionMenuProcessInput(u8 taskId)
 
             if (previousOption != gTasks[taskId].tAutoRun)
                 AutoRun_DrawChoices(gTasks[taskId].tAutoRun);
+            break;
+        case MENUITEM_AMBUSH:
+            previousOption = sAmbushOn;
+            sAmbushOn = Ambush_ProcessInput(sAmbushOn);
+
+            if (previousOption != sAmbushOn)
+                Ambush_DrawChoices(sAmbushOn);
             break;
         default:
             return;
@@ -837,6 +855,7 @@ static void Task_OptionMenuSave(u8 taskId)
     gTasks[taskId].tAutoscroll == 0 ? FlagClear(FLAG_SYS_AUTOSCROLL) : FlagSet(FLAG_SYS_AUTOSCROLL);
     VarSet(VAR_OVERWORLD_SPEEDUP, gTasks[taskId].tOverworldSpeed);
     gTasks[taskId].tAutoheal == 0 ? FlagClear(FLAG_SYS_AUTOHEAL) : FlagSet(FLAG_SYS_AUTOHEAL);
+    sAmbushOn ? FlagClear(FLAG_DR_AMBUSHES_OFF) : FlagSet(FLAG_DR_AMBUSHES_OFF);
 
     //call the difficulty changing script here?
 
@@ -1264,6 +1283,27 @@ static void OverworldSpeed_DrawChoices(u8 selection)
     DrawOptionMenuChoice(gText_BattleSpeed2X, 128, YPOS_OVERWORLD_SPEED, styles[1]);
     DrawOptionMenuChoice(gText_BattleSpeed4X, 152, YPOS_OVERWORLD_SPEED, styles[2]);
     DrawOptionMenuChoice(gText_MoveSpeed8X,   176, YPOS_OVERWORLD_SPEED, styles[3]);
+}
+
+static u8 Ambush_ProcessInput(u8 selection)
+{
+    if (JOY_NEW(DPAD_LEFT | DPAD_RIGHT))
+    {
+        PlayOptionChangeSE();
+        selection ^= 1;
+        sArrowPressed = TRUE;
+    }
+    return selection;
+}
+
+static void Ambush_DrawChoices(u8 selection)
+{
+    u8 styles[2];
+    styles[0] = 0;
+    styles[1] = 0;
+    styles[selection] = 1;
+    DrawOptionMenuChoice(gText_AutohealOff, 104, YPOS_AMBUSH, styles[0]);
+    DrawOptionMenuChoice(gText_AutohealOn,  162, YPOS_AMBUSH, styles[1]);
 }
 
 static u8 Autoheal_ProcessInput(u8 selection)

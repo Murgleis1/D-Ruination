@@ -280,6 +280,7 @@ extern const u8 gText_BattleSpeed4X[];
 extern const u8 gText_MoveSpeed[];
 extern const u8 gText_MoveSpeed8X[];
 extern const u8 gText_Autoheal[];
+extern const u8 gText_AmbushFights[];
 extern const u8 gText_AutohealOff[];
 extern const u8 gText_AutohealOn[];
 

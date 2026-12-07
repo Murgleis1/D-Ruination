@@ -1507,6 +1507,7 @@
 #define FLAG_DR_STATUE_AWAKENED                     FLAG_UNUSED_0x909   // the shrine awakened; the Sparkling Opal found
 #define FLAG_DR_SAGE_MASK_REMARK                    FLAG_UNUSED_0x911   // a Tavern Sage has remarked on the Athanto mask
 #define FLAG_DR_R11_THEFT_SEEN                      FLAG_UNUSED_0x912   // Route 11: the Marauders took the Emergent Rufflet (set by the theft scene, Beat 5)
+#define FLAG_DR_AMBUSHES_OFF                        FLAG_UNUSED_0x913   // Options: Ambush Fights off (user 2026-12-06; src/dr_ambush.c)
 
 #define FLAG_SYS_TV_HOME                            (SYSTEM_FLAGS + 0x30)
 #define FLAG_SYS_TV_WATCH                           (SYSTEM_FLAGS + 0x31)

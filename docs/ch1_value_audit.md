@@ -204,9 +204,12 @@ The user's decisions (2026-12-06):
 - **"Your purse or your life":** a tenth of the gold buys passage; with no gold, a fight.
 - **Reward:** the class's prize (Goon 12, Bandit 14, x 4 x the ace's level) plus bonus gold (the ace's level x 25)
   and one drop: Super Potion 30%, Full Heal 25%, 2 Poké Spheres 20%, 2 Oran Berries 15%, Revive 10%.
-- **Where (Claude's defaults, not yet confirmed):** routes, snowfields and caves with wild Pokémon underfoot; never in
-  towns, never in Ancient Cormoria, never before the Marauders on Route 11; Repels and the Warding Ring don't stop
-  people.
+- **Where (user 2026-12-06): Chapter 1's country only.** Route 11, Hollow Hill, Route 13, Mt. Mirroh's exterior, its
+  1F caves and the Peak, on grass or cave floor (`sAmbushAreas`). **Chapter 2 replaces the bandits with new random
+  robbers that fit the road up to Mt. Ceram** (another `AMBUSH_SET`, with its own pool, trainers and sprites). Not
+  before the Marauders on Route 11 (Claude's default); Repels and the Warding Ring don't stop people (Claude's default).
+- **Options (user 2026-12-06): "Ambush Fights" Off / On**, page 1 of the options menu, changeable at any time
+  (`FLAG_DR_AMBUSHES_OFF`; a new game has them on).
 - **Lines:** Claude's drafts, awaiting the user's approval (in the script).
 
 The original proposal follows.
