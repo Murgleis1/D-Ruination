@@ -1,0 +1,177 @@
+# Pelluca: every house, room and corner pays off (Claude's proposal for the user, 2026-12-06)
+
+Part of the Chapter 1 value audit (`docs/ch1_value_audit.md`): Pelluca first, because the starting town is where the
+player learns that every door and every face is worth the trouble. Built on what is already there: the five
+houses' own furniture (rendered from the built maps), Pelluca's canon (bible §15: a seaside fishing settlement, House
+Umbra's domain, Cadmus the Academy's resident headmaster, Osrid the dormitory's resident security, the dock shrine to
+the lost prince), and the people who already live here (the Minstrel and his lost verse, the apple-tart seller, the
+harbour child playing Champion, the farmer and her Stantler, Sealeo and Lycanroc).
+
+Nothing here is built. Every line is a draft for the user (medieval, British spelling, no em dashes, at most 3-4
+sentences a box; no nameplates, these are minor characters). Rewards stay inside the level cap and bible §11
+Principle 2 (scarcity), and avoid Chapter 1's existing TMs (Bitter Blade, Hydro Pump, Infernal Parade).
+
+---
+
+## 1. The five houses
+
+Each house gets a household, a Pokémon of their own (an overworld Pokémon inside, Principle 2), and a different kind
+of payoff, so no two doors give the same thing: a quest, a remedy each day, buried treasure, a shop, a trade.
+
+### H1, the two-winged timber townhouse (59, 8): the old organist (upright organ, stump table, bookcases)
+
+**Who:** a retired church organist, his fingers too stiff now to play, and his granddaughter. **Their Pokémon:** a
+Kricketune by the organ.
+
+**The payoff: a side quest, "The Lost Verse"** (a new Quest Log entry). Pelluca's Minstrel already sings "Three
+stones had Cormor, and Valkeerin at his side..." and laments that the second verse fell out of the song long ago and
+no one in Cormoria can give it back. **The organist's hymnbook has the old tune**, older than the Empire. The player
+plays it on the organ (a short melody puzzle: the hymnbook's notes, played in order with the D-pad), the old man hears
+it and remembers the words he sang as a boy, and the player carries the verse to the Minstrel. Reward from the
+Minstrel: a Shell Bell (held item), and the full song sung for the first time.
+
+> Organist: "I played the organ at Pelluca's church for forty winters, till my hands turned to roots. There's a hymn
+> in that book older than the Empire, so they say. I can't read the notes any more. Would you play them for me?"
+>
+> Kricketune scrapes out a tune of its own, a little off the organ's key.
+>
+> Granddaughter: "Grandpa hums when he thinks nobody's listening. It's always the same tune, and he never gets past
+> the first bit."
+
+**For the user:** the words of the second verse (lore: the three stones, Cormor and Valkeerin). The verse is yours to
+write.
+
+### H2, the cottage with the cauldron (54, 23): the hedge-healer
+
+**Who:** an old herbalist who brews remedies from the valley's plants. **Their Pokémon:** a Bounsweet by the cauldron.
+
+**The payoff: a remedy each day** (a daily flag): a Heal Powder, an Energy Powder, or now and then an Energy Root.
+Bitter, as remedies go (the friendship cost is the trade-off, true to the items).
+
+> Herbalist: "Mind the cauldron, dear, it bites. The valley's herbs mend what the Templars' tonics can't, if you can
+> stomach the taste. Here, today's brew."
+>
+> Bounsweet sniffs at the cauldron and wrinkles its nose. Whatever's brewing smells nothing like fruit.
+
+### H3, the cottage with the barrels (64, 23): the fisherman's wife and son
+
+**Who:** the wife and son of a fisherman away with the Rivetshore fleet. **Their Pokémon:** none of their own (the
+husband took his); the son keeps a jar of shells.
+
+**The payoff: buried treasure.** Their hints lead to three new hidden items in Pelluca (none exist today):
+the husband's "rainy-day purse" (a Nugget) buried within sight of the Umbra crest on the sealed cave's slab; a pearl
+under the harbour jetty (a Big Pearl); a Heart Scale among the rocks by the shrine.
+
+> Wife: "My husband's out with the Rivetshore fleet till spring. Before he sailed he buried a little something for a
+> rainy day, and never told me where. All he'd say was that he could see the Umbra crest from the spot."
+>
+> Son: "The tide leaves things under the jetty. I found a pearl there once! Mam made me sell it."
+
+### H4, the cottage with the alchemist's desk (54, 30): the sphere-maker's apprentice
+
+**Who:** a young apprentice of the enchanters who make the Empire's Poké Spheres (the library's "The Enchanters of the
+Empire" and its "spheres and tonics"). **Their Pokémon:** a Klefki, jangling among the tools.
+
+**The payoff: a small shop of enchanted spheres** the Tavern doesn't stock: Quick Spheres, Dusk Spheres, Net Spheres,
+Nest Spheres (at a price that keeps them special).
+
+> Apprentice: "Every sphere in the Empire began on a bench like this one. Mine aren't Imperial work yet, but they
+> catch, and that's what counts. Care to buy a few?"
+>
+> Klefki jangles through the apprentice's tools, looking for something shiny to add to its ring.
+
+### H5, the smallest cottage (64, 30): the Sevii refugees
+
+**Who:** a couple who farmed on the Sevii Isles until the Settlement fell, and their daughter. Their story is
+Osrid's war seen from the beach: **the Rainhawk held the shore while the last boats loaded**. They owe him their lives
+and never saw his face. A quiet scene that matters to Osrid, under his Nomad cover.
+
+**The payoff: an in-game trade.** The daughter brought one Pokémon off that beach and wants to give it a better life
+than a cramped cottage: hers, nicknamed, for one the player caught in the valley.
+
+> Husband: "We farmed on Sevii until the Settlement fell. A masked officer held the beach while the last boats loaded.
+> The Rainhawk, they called him. We owe him our lives, and we never even saw his face."
+>
+> Daughter: "She's never had room to run since we left the islands. Would you take her? I'd only want one of the
+> valley's Pokémon in her place, so I'm not lonely."
+
+**For the user:** the daughter's Pokémon and its nickname (a Sevii species: e.g. Corsola, Hoppip, Slowpoke), and
+what she asks for.
+
+---
+
+## 2. The rooms
+
+### Osrid's room (dormitory)
+
+- **The bed heals the party.** "Osrid rests a while. For once, no fire in his dreams." (a quiet touch of his war).
+- **The shelf, once: TM17 Protect**, tucked in a drill manual. "Tucked inside a drill manual is a TM. The first lesson
+  any soldier learns: guard yourself."
+
+### The Academy Office (Cadmus's)
+
+- **The desk, after the Shard briefing: a Soothe Bell** in a small box with a note (the partnership thesis, from the
+  man who sees Pokémon as partners). "A small box sits on the desk, a note tucked under its ribbon: For Nomad Alban.
+  A bell to keep your partner close. C.U."
+- Before the briefing, letters in Cadmus's hand ("too neat to read upside down").
+
+### The Academy Lounge (rusted shut)
+
+- **A small secret.** The dormitory cook lends an oil can: "If it's the old lounge door you're after, take the oil can.
+  Nobody's opened it since the Headmaster's first class graduated." The rust gives; inside, dust sheets and the first
+  class's trophy cabinet, **Logan Orphel's name at the top** (ties to his story), and an old chest: a **Scope Lens**.
+
+### Dormitory 2F (six locked doors)
+
+- **The student's lost key** (the one who forgets quiet hours): "I dropped my door key somewhere on the Academy grounds,
+  and the porter won't cut another till next week." It lies **under the Academy's apple tree**, where an Applin lives
+  (§3). Returned, he lets the player into his room: on his desk, a **Rare Candy** "for the trouble", and a letter home
+  (a line of lore).
+
+### The Academy library
+
+- **A Hoothoot on top of a bookshelf** (§3), and nothing else: the books are the payoff.
+
+---
+
+## 3. Pelluca's Pokémon (overworld, with character)
+
+| Where | Pokémon | Line |
+|---|---|---|
+| The Academy's apple tree | Applin | Something small and green is hiding among the apples. It ducks behind a leaf when you look. |
+| The apple-tart seller's stall | Lechonk | Lechonk is snuffling at the bottom of the tart basket. Its snout is dusted with sugar. |
+| The harbour's fish crates | Wingull | Wingull eyes the fish crates and waits for someone to look away. |
+| Pelluca's two Pidgey (today they say nothing) | Pidgey | The Pidgey are squabbling over a crust of bread. Neither will let go. |
+| The library | Hoothoot | Hoothoot is perched on top of a bookshelf, one eye open, keeping watch over the readers. |
+| H1 | Kricketune | (above) |
+| H2 | Bounsweet | (above) |
+| H4 | Klefki | (above) |
+
+**A Pelluca gift-giver (the Breech's Clefairy pattern): the harbour child's Sealeo.** "Sealeo wants to catch fish!"
+After An Unexpected Catch is done (the Wimpod caught or beaten, the fisherman's Old Rod in hand), Sealeo flops over
+with something in its mouth: a **Mystic Water**. "Sealeo drops something at your feet and barks proudly." / Osrid:
+"...For me? Thank you, Sealeo." (Osrid's thanks start stiff and warm over the game, a quiet measure of his arc.)
+
+---
+
+## 4. Things to do (Principle 3)
+
+1. **Hide and seek.** The harbour child playing "the Champion and the wicked dragon" dares the Rainhawk to find her two
+   friends hiding in Pelluca (behind the shrine; among the Academy's hedges). Found, they cheer; the child gives a
+   Poké Doll "for the dragon". Their lines change afterwards.
+2. **Knucklebones in the Tavern.** A sailor plays the old game of jacks for small stakes, once a day: a quick game of
+   chance, won or lost in a box or two.
+3. **The harbour weigh-in.** After the Old Rod, the fisherman holds a weigh-in with the fishing minigame already in
+   the build: the biggest catch in five casts wins a prize.
+
+---
+
+## 5. What the user decides
+
+1. Keep, change or drop each household and payoff (§1), each room (§2), each Pokémon (§3), each game (§4).
+2. The second verse of the Minstrel's song (§1, H1).
+3. The Sevii daughter's Pokémon, its nickname, and what she asks in return (§1, H5).
+4. The rewards: Shell Bell, Scope Lens, Rare Candy, Soothe Bell, Mystic Water, TM17 Protect, the sphere shop's stock.
+5. The lines: approve or rewrite.
+
+Then the build: the houses' people and Pokémon first, then the rooms, then the games, each walked in the emulator.
