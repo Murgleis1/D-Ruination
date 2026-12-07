@@ -33,6 +33,8 @@
 
 This is the *meta-design thesis* of the game's relationship to canon:
 
+- **After the Empire** `[user 2026-12-07]`: the Cormorian Empire comes to an end in the aftermath of the post-game. Cormoria **reforms under a more democratic system**, and its **massive international reach recedes greatly**. The Sevii Islands, taken by Kanto in Osrid's war, stay Kanto's. (The reformed Cormoria is the state that, over the centuries below, does not survive.)
+
 Across the next ~1,500–2,000 years:
 - Cormorian meritocratic values **culturally bleed into Kanto, Johto, and Hoenn**
 - The despotic dynasties are eventually replaced by the **early Pokémon League system**
