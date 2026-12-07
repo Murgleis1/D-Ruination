@@ -793,6 +793,7 @@
 
 // gTileset_PellucaDormitory (tools/monomyth/dormitory/build_dormitory.py checks this id)
 #define METATILE_PellucaDormitory_Door         0x232
+#define METATILE_PellucaDormitory_DoorLocked   0x26F   // the door, but no door warp: a locked room (the student's, until his key is back)
 #define METATILE_PellucaValley_UmbraLabDoor    0x3E8
 #define METATILE_Cormoria_TimberHouseDoor      0x05D
 // gTileset_PellucaIcePath (written by tools/art/icepath/build_icepath.py)

@@ -1335,7 +1335,11 @@ script PellucaCity_NPC12 {
 // Line: Pelluca's value plan (user-approved 2026-12-06).
 const LOCALID_DR_APPLIN = 16
 
+// The tree does nothing until the dormitory student has asked after his key (user 2026-12-07); then Applin drops it.
 script DR_PellucaCity_AppleTree {
+    if (!flag(FLAG_DR_LOST_KEY_ASKED)) {
+        end
+    }
     lockall
     playmoncry(SPECIES_APPLIN, CRY_MODE_NORMAL)
     hideobjectat(LOCALID_DR_APPLIN, MAP_PELLUCA_CITY)
@@ -1343,6 +1347,21 @@ script DR_PellucaCity_AppleTree {
     closemessage
     delay(40)
     showobjectat(LOCALID_DR_APPLIN, MAP_PELLUCA_CITY)
+    if (!flag(FLAG_DR_LOST_KEY_FOUND)) {
+        delay(20)
+        applymovement(LOCALID_DR_APPLIN, moves(emote_exclamation_mark))
+        waitmovement(0)
+        playse(SE_BALL_BOUNCE_1)
+        // [new]
+        msgbox(format("Something small and bright drops from the branches, over the fence, and lands at your feet."), MSGBOX_DEFAULT)
+        playfanfare(MUS_OBTAIN_ITEM)
+        message(format("{PLAYER} found a little brass key!"))
+        waitfanfare
+        waitmessage
+        waitbuttonpress
+        setflag(FLAG_DR_LOST_KEY_FOUND)
+        closemessage
+    }
     releaseall
     end
 }

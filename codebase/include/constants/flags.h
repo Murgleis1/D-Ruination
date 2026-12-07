@@ -1858,6 +1858,10 @@
 #define FLAG_DR_NEEDLES_TRADED                      (DR_FLAGS_START + 0x56)   // Pelluca H5: Needles traded for a Wooper
 #define FLAG_DR_VERSE_RECALLED                      (DR_FLAGS_START + 0x57)   // Pelluca H1: the hymn played, the old organist remembers the lost verse
 #define FLAG_DR_SEALEO_MYSTIC_WATER                 (DR_FLAGS_START + 0x58)   // Pelluca Harbour: Sealeo's gift after An Unexpected Catch
+#define FLAG_DR_LOST_KEY_ASKED                      (DR_FLAGS_START + 0x59)   // Dormitory 2F: the student has asked after his door key
+#define FLAG_DR_LOST_KEY_FOUND                      (DR_FLAGS_START + 0x5A)   // the Academy's apple tree: Applin dropped it
+#define FLAG_DR_LOST_KEY_RETURNED                   (DR_FLAGS_START + 0x5B)   // the student has it back; his door opens
+#define FLAG_DR_STUDENT_ROOM_CANDY                  (DR_FLAGS_START + 0x5C)   // his desk: the Rare Candy, once
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

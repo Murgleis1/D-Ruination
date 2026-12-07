@@ -2,13 +2,53 @@
 // Students' rooms (all locked for now). Locked-door script: PellucaDormitory1F.
 // NPC line is a placeholder for the dialogue pass.
 
-mapscripts PellucaDormitory2F_MapScripts {}
+// The lost key (Pelluca's value plan; user 2026-12-07: Applin gives it to you, and the apple tree does nothing until
+// this student has asked). His door (9, 2) is METATILE_PellucaDormitory_DoorLocked (no door warp) until the key is back.
+// Lines marked [new] are Claude's drafts awaiting the user's approval.
+mapscripts PellucaDormitory2F_MapScripts {
+    MAP_SCRIPT_ON_LOAD {
+        if (flag(FLAG_DR_LOST_KEY_RETURNED)) {
+            setmetatile(9, 2, METATILE_PellucaDormitory_Door, TRUE)
+        }
+    }
+}
 
 script DR_Dorm_StudentHall {
     lock
     faceplayer
-    msgbox(format("Quiet hours begin at dark, and of late I'm the one who forgets.\pI sat up reading of House Jalviss, who found Cormoria's first Mega Stones and died of them to the last. Their ruins are still out there, they say, and something still in them."))
+    if (flag(FLAG_DR_LOST_KEY_RETURNED)) {
+        msgbox(format("Quiet hours begin at dark, and of late I'm the one who forgets.\pI sat up reading of House Jalviss, who found Cormoria's first Mega Stones and died of them to the last. Their ruins are still out there, they say, and something still in them."))
+    } elif (flag(FLAG_DR_LOST_KEY_FOUND)) {
+        // [new]
+        msgbox(format("Is that my key? Where in the world did you find it?"))
+        closemessage
+        showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+        speakername("Nomad")
+        msgbox(format("An Applin dropped it out of the Academy's apple tree."))
+        closemessage
+        hideportrait
+        speakername(NULL)
+        msgbox(format("An Applin? The little thief must have watched me drop it.\pThank you! There's something on my desk for your trouble. Go on in and take it."))
+        setflag(FLAG_DR_LOST_KEY_RETURNED)
+        playse(SE_UNLOCK)
+        setmetatile(9, 2, METATILE_PellucaDormitory_Door, TRUE)
+        special(DrawWholeMapView)
+    } elif (flag(FLAG_DR_LOST_KEY_ASKED)) {
+        // [new]
+        msgbox(format("If you're passing the Academy garden, would you keep an eye out for my key? It's only a little brass one."))
+    } else {
+        // [new]
+        msgbox(format("Quiet hours begin at dark, and of late I'm the one who forgets. Tonight I'm locked out of my own room besides.\pI was reading on the bench in the Academy garden this afternoon. I may have lost my key out there, by the apple tree.\pThe porter keeps the garden gate locked, and he won't cut another key till next week."))
+        setflag(FLAG_DR_LOST_KEY_ASKED)
+    }
     closemessage
     release
+    end
+}
+
+script DR_Dorm_StudentDoor {
+    if (!flag(FLAG_DR_LOST_KEY_RETURNED)) {
+        msgbox(format("It's locked."))
+    }
     end
 }
