@@ -2,7 +2,7 @@
 // src/dr_ambush.c starts this when a bandit leaps out (user 2026-12-06; docs/ch1_value_audit.md Part E). The ambusher
 // (LOCALID_DR_AMBUSHER) stands beside the player; VAR_0x8004 says which of the ten (0-4 the Goons, 5-9 the Bandits).
 // Chapter 1 only (AMBUSH_SET_CH1_BANDITS): Chapter 2's robbers will need their own trainerbattle branch here.
-// Lines: the three openings are the user's (2026-12-06); the rest are Claude's drafts awaiting approval.
+// Lines: all approved or written by the user (2026-12-06).
 
 script DR_Ambush_EventScript {
     lockall
@@ -26,7 +26,7 @@ script DR_Ambush_EventScript {
             special(DrAmbush_PayToll)
             playse(SE_SHOP)
             msgbox(format("{PLAYER} handed over {STR_VAR_2} corms."))
-            msgbox(format("A pleasure doing business. Mind how you go."))
+            msgbox(format("A pleasure doing business, chum. Better watch your step from here on."))
             closemessage
             playse(SE_FLEE)
             special(DrAmbush_Remove)
@@ -34,7 +34,7 @@ script DR_Ambush_EventScript {
             releaseall
             end
         }
-        msgbox(format("Brave, or a fool. Let's find out which!"))
+        msgbox(format("You miserable wretch! I hope you have a taste for pain!"))
     }
     closemessage
     special(DrAmbush_ClearTrainerFlags)
@@ -59,7 +59,7 @@ script DR_Ambush_EventScript {
     }     elif (var(VAR_0x8004) == 9) {
         trainerbattle_no_intro(TRAINER_DR_AMBUSH_JOLEE, DR_Ambush_Text_Defeat)
     }
-    msgbox(format("Take it, take it! Just let me be!"))
+    msgbox(format("Grr, just take all this and let me be!"))
     closemessage
     playse(SE_FLEE)
     special(DrAmbush_Remove)
@@ -72,5 +72,5 @@ script DR_Ambush_EventScript {
 }
 
 text DR_Ambush_Text_Defeat {
-    format("Curse it all! I should have stayed in bed today.")
+    format("Blast you, cur! I should have brought a better team.")
 }

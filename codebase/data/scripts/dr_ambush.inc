@@ -215,16 +215,17 @@ DR_Ambush_EventScript_Text_5:
 
 DR_Ambush_EventScript_Text_6:
 # 29 "data/scripts/dr_ambush.pory"
-	.string "A pleasure doing business. Mind how you\n"
-	.string "go.$"
+	.string "A pleasure doing business, chum. Better\n"
+	.string "watch your step from here on.$"
 
 DR_Ambush_EventScript_Text_7:
 # 37 "data/scripts/dr_ambush.pory"
-	.string "Brave, or a fool. Let's find out which!$"
+	.string "You miserable wretch! I hope you have a\n"
+	.string "taste for pain!$"
 
 DR_Ambush_EventScript_Text_8:
 # 62 "data/scripts/dr_ambush.pory"
-	.string "Take it, take it! Just let me be!$"
+	.string "Grr, just take all this and let me be!$"
 
 DR_Ambush_EventScript_Text_9:
 # 68 "data/scripts/dr_ambush.pory"
@@ -233,5 +234,5 @@ DR_Ambush_EventScript_Text_9:
 
 DR_Ambush_Text_Defeat::
 # 74 "data/scripts/dr_ambush.pory"
-	.string "Curse it all! I should have stayed in\n"
-	.string "bed today.$"
+	.string "Blast you, cur! I should have brought a\n"
+	.string "better team.$"

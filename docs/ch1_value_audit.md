@@ -213,7 +213,12 @@ The user's decisions (2026-12-06):
 - **Lines:** the three openings are the user's (2026-12-06): "Well met, little ponce! If you want to pass along this
   road, you better pay the toll!" / "Not another step! You've the look of someone with a heavy purse who has no need
   for it!" / "Hello there, friendo! These roads are verryy dangerous. How 'bout you pay my fee for your own
-  protection?" The rest (the demand, paid, refused, no gold, defeat, after) are Claude's drafts awaiting approval.
+  protection?" The rest, as the user set them (2026-12-06): the demand "Your purse or
+  your life! Hand over {amount} corms and I'll let you pass." (Yes/No); paid "Osrid handed over {amount} corms." /
+  "A pleasure doing business, chum. Better watch your step from here on."; refused "You miserable wretch! I hope you
+  have a taste for pain!"; no gold "Not a corm to your name? Then your Pokémon will have to do!"; defeat "Blast you,
+  cur! I should have brought a better team."; after "Grr, just take all this and let me be!" / "Osrid found {amount}
+  corms dropped in the scramble!" and the item.
 
 The original proposal follows.
 
