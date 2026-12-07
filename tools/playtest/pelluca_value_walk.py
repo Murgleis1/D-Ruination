@@ -115,7 +115,7 @@ if 'houses' in secs:
     run_script(g, 'lockall\n givemon SPECIES_WOOPER, 10\n releaseall\n end'); g.run(40)
     at('PellucaHouse5', 8, 6, 'LEFT')
     g.run(2, 'A'); g.run(6)
-    for k in range(4):
+    for k in range(10):
         g.run(150); f = g.frame().copy(); shots.append(('H5 daughter %d' % (k + 1), f))
         if yesno(f): break
         g.run(2, 'A'); g.run(6)

@@ -19,9 +19,7 @@ entry: begun quietly at the Minstrel or the organist; the hymnbook's tune E, G, 
 note; the verse recalled; the Minstrel sings the whole song and gives the Shell Bell). Lines the flows needed beyond the plan, Claude's drafts awaiting approval (marked [new] in the
 scripts): the herbalist after today's brew ("Come back tomorrow, dear. The cauldron needs its rest, and so do I.");
 the apprentice after the shop ("Come back when your spheres run low."); Bronzor ("Bronzor hovers over the workbench,
-humming softly. The apprentice's tools gleam in its polished face."); the daughter's ask ("A Wooper, maybe? Will you
-trade me one for Needles?"), no ("That's all right. She'll wait for you."), the wrong Pokémon ("That isn't a Wooper.
-Needles would only be sad."), after ("Look after Needles. She bristles when she's frightened, but she's ever so
+humming softly. The apprentice's tools gleam in its polished face."); the daughter's ask (replaced 2026-12-07, above), no ("That's all right. She'll wait for you."), the wrong Pokémon (replaced 2026-12-07, above), after ("Look after Needles. She bristles when she's frightened, but she's ever so
 gentle.") and later ("My Wooper smiles all day long. I think it likes the cottage!"); Needles' original trainer is
 "Maren" (the girl's name, Claude's choice). **The Lost Verse, [new]:** the organ ("The hymnbook lies open at its oldest page, the ink gone brown. Will you
 play the old tune?" / "The notes read: E, G, A, G, E, D." / "You take your hands from the keys." / "The hymn's last
@@ -117,11 +115,18 @@ and never saw his face. A quiet scene that matters to Osrid, under his Nomad cov
 **The payoff: an in-game trade.** The daughter brought one Pokémon off that beach and wants to give it a better life
 than a cramped cottage: hers, nicknamed, for one the player caught in the valley.
 
-> Husband: "We farmed on Sevii until the Settlement fell. A masked officer held the beach while the last boats loaded.
-> The Rainhawk, they called him. We owe him our lives, and we never even saw his face."
+**Revised (user 2026-12-07): they know him on sight.** Osrid's masked likeness is on notices across the Empire
+(bible §20), and these are islanders who sailed from that very beach. **Needles is a fish**: kept in a washtub, not
+short of room to run.
+
+> Husband: "Gods above... that mask. You're the Rainhawk. You held the beach at Sevii while the last boats loaded."
+> / "We were on one of those boats, my wife and I, with our girl in my arms. Kanto took our islands in the end, but
+> not our lives. Whatever this house has is yours, Rainhawk."
 >
-> Daughter: "She's never had room to run since we left the islands. Would you take her? I'd only want one of the
-> valley's Pokémon in her place, so I'm not lonely."
+> Daughter: "You're the Rainhawk! Papa says you stood on the beach with fire all around you." / "This is Needles. I
+> scooped her out of the shallows the day we sailed. The washtub's far too small for her, and she pricks anyone who
+> comes near." / "She'd be happier with a real trainer. Will you take her? I'd only want a Wooper in her place, so
+> I'm not lonely." (Yes/No) Wrong Pokémon: "That isn't a Wooper, Rainhawk! Needles would only prick it."
 
 **For the user:** the daughter's Pokémon and its nickname (a Sevii species: e.g. Corsola, Hoppip, Slowpoke), and
 what she asks for.

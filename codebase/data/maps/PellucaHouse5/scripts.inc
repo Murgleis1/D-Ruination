@@ -3,138 +3,145 @@ PellucaHouse5_MapScripts::
 
 
 DR_H5_Husband::
-# 9 "data/maps/PellucaHouse5/scripts.pory"
-	lock
-# 10 "data/maps/PellucaHouse5/scripts.pory"
-	faceplayer
 # 11 "data/maps/PellucaHouse5/scripts.pory"
-	msgbox DR_H5_Husband_Text_0
+	lock
 # 12 "data/maps/PellucaHouse5/scripts.pory"
+	faceplayer
+# 13 "data/maps/PellucaHouse5/scripts.pory"
+	msgbox DR_H5_Husband_Text_0
+# 14 "data/maps/PellucaHouse5/scripts.pory"
 	release
 	end
 
 
 DR_H5_Daughter::
-# 17 "data/maps/PellucaHouse5/scripts.pory"
-	lock
-# 18 "data/maps/PellucaHouse5/scripts.pory"
-	faceplayer
 # 19 "data/maps/PellucaHouse5/scripts.pory"
+	lock
+# 20 "data/maps/PellucaHouse5/scripts.pory"
+	faceplayer
+# 21 "data/maps/PellucaHouse5/scripts.pory"
 	goto_if_set FLAG_DR_NEEDLES_TRADED, DR_H5_Daughter_2
-# 25 "data/maps/PellucaHouse5/scripts.pory"
-	msgbox DR_H5_Daughter_Text_1
 # 27 "data/maps/PellucaHouse5/scripts.pory"
-	msgbox DR_H5_Daughter_Text_2, MSGBOX_YESNO
+	msgbox DR_H5_Daughter_Text_1
 # 28 "data/maps/PellucaHouse5/scripts.pory"
+	msgbox DR_H5_Daughter_Text_2, MSGBOX_YESNO
+# 29 "data/maps/PellucaHouse5/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq DR_H5_Daughter_5
-# 34 "data/maps/PellucaHouse5/scripts.pory"
-	setvar VAR_0x8008, INGAME_TRADE_DR_NEEDLES
 # 35 "data/maps/PellucaHouse5/scripts.pory"
-	copyvar VAR_0x8004, VAR_0x8008
+	setvar VAR_0x8008, INGAME_TRADE_DR_NEEDLES
 # 36 "data/maps/PellucaHouse5/scripts.pory"
-	specialvar VAR_RESULT, GetInGameTradeSpeciesInfo
+	copyvar VAR_0x8004, VAR_0x8008
 # 37 "data/maps/PellucaHouse5/scripts.pory"
-	copyvar VAR_0x8009, VAR_RESULT
+	specialvar VAR_RESULT, GetInGameTradeSpeciesInfo
 # 38 "data/maps/PellucaHouse5/scripts.pory"
-	special ChoosePartyMon
+	copyvar VAR_0x8009, VAR_RESULT
 # 39 "data/maps/PellucaHouse5/scripts.pory"
-	waitstate
+	special ChoosePartyMon
 # 40 "data/maps/PellucaHouse5/scripts.pory"
-	copyvar VAR_0x800A, VAR_0x8004
+	waitstate
 # 41 "data/maps/PellucaHouse5/scripts.pory"
+	copyvar VAR_0x800A, VAR_0x8004
+# 42 "data/maps/PellucaHouse5/scripts.pory"
 	compare VAR_0x8004, PARTY_NOTHING_CHOSEN
 	goto_if_eq DR_H5_Daughter_8
-# 46 "data/maps/PellucaHouse5/scripts.pory"
-	copyvar VAR_0x8005, VAR_0x800A
 # 47 "data/maps/PellucaHouse5/scripts.pory"
-	specialvar VAR_RESULT, GetTradeSpecies
+	copyvar VAR_0x8005, VAR_0x800A
 # 48 "data/maps/PellucaHouse5/scripts.pory"
+	specialvar VAR_RESULT, GetTradeSpecies
+# 49 "data/maps/PellucaHouse5/scripts.pory"
 	compare VAR_RESULT, VAR_0x8009
 	goto_if_ne DR_H5_Daughter_11
-# 54 "data/maps/PellucaHouse5/scripts.pory"
-	copyvar VAR_0x8004, VAR_0x8008
 # 55 "data/maps/PellucaHouse5/scripts.pory"
-	copyvar VAR_0x8005, VAR_0x800A
+	copyvar VAR_0x8004, VAR_0x8008
 # 56 "data/maps/PellucaHouse5/scripts.pory"
-	special CreateInGameTradePokemon
+	copyvar VAR_0x8005, VAR_0x800A
 # 57 "data/maps/PellucaHouse5/scripts.pory"
-	special DoInGameTradeScene
+	special CreateInGameTradePokemon
 # 58 "data/maps/PellucaHouse5/scripts.pory"
-	waitstate
+	special DoInGameTradeScene
 # 59 "data/maps/PellucaHouse5/scripts.pory"
+	waitstate
+# 60 "data/maps/PellucaHouse5/scripts.pory"
 	setflag FLAG_DR_NEEDLES_TRADED
-# 61 "data/maps/PellucaHouse5/scripts.pory"
-	msgbox DR_H5_Daughter_Text_5
 # 62 "data/maps/PellucaHouse5/scripts.pory"
+	msgbox DR_H5_Daughter_Text_5
+# 63 "data/maps/PellucaHouse5/scripts.pory"
 	release
 	end
 
 DR_H5_Daughter_2:
-# 21 "data/maps/PellucaHouse5/scripts.pory"
+# 23 "data/maps/PellucaHouse5/scripts.pory"
 	msgbox DR_H5_Daughter_Text_0
-# 22 "data/maps/PellucaHouse5/scripts.pory"
+# 24 "data/maps/PellucaHouse5/scripts.pory"
 	release
 	end
 
 DR_H5_Daughter_5:
-# 30 "data/maps/PellucaHouse5/scripts.pory"
-	msgbox DR_H5_Daughter_Text_3
 # 31 "data/maps/PellucaHouse5/scripts.pory"
+	msgbox DR_H5_Daughter_Text_3
+# 32 "data/maps/PellucaHouse5/scripts.pory"
 	release
 	end
 
 DR_H5_Daughter_8:
-# 42 "data/maps/PellucaHouse5/scripts.pory"
-	msgbox DR_H5_Daughter_Text_3
 # 43 "data/maps/PellucaHouse5/scripts.pory"
+	msgbox DR_H5_Daughter_Text_3
+# 44 "data/maps/PellucaHouse5/scripts.pory"
 	release
 	end
 
 DR_H5_Daughter_11:
-# 50 "data/maps/PellucaHouse5/scripts.pory"
-	msgbox DR_H5_Daughter_Text_4
 # 51 "data/maps/PellucaHouse5/scripts.pory"
+	msgbox DR_H5_Daughter_Text_4
+# 52 "data/maps/PellucaHouse5/scripts.pory"
 	release
 	end
 
 
 DR_H5_Husband_Text_0:
-# 11 "data/maps/PellucaHouse5/scripts.pory"
-	.string "We farmed on Sevii until the Settlement\n"
-	.string "fell. A masked officer held the beach\l"
-	.string "while the last boats loaded. The\l"
-	.string "Rainhawk, they called him. We owe him our\l"
-	.string "lives, and we never even saw his face.$"
+# 13 "data/maps/PellucaHouse5/scripts.pory"
+	.string "Gods above... that mask. You're the\n"
+	.string "Rainhawk. You held the beach at Sevii\l"
+	.string "while the last boats loaded.\p"
+	.string "We were on one of those boats, my wife\n"
+	.string "and I, with our girl in my arms. Kanto\l"
+	.string "took our islands in the end, but not our\l"
+	.string "lives. Whatever this house has is yours,\l"
+	.string "Rainhawk.$"
 
 DR_H5_Daughter_Text_0:
-# 21 "data/maps/PellucaHouse5/scripts.pory"
+# 23 "data/maps/PellucaHouse5/scripts.pory"
 	.string "My Wooper smiles all day long. I think it\n"
 	.string "likes the cottage!$"
 
 DR_H5_Daughter_Text_1:
-# 25 "data/maps/PellucaHouse5/scripts.pory"
-	.string "She's never had room to run since we\n"
-	.string "left the islands. Would you take her?\l"
-	.string "I'd only want one of the valley's\l"
-	.string "Pokémon in her place, so I'm not lonely.$"
+# 27 "data/maps/PellucaHouse5/scripts.pory"
+	.string "You're the Rainhawk! Papa says you\n"
+	.string "stood on the beach with fire all around\l"
+	.string "you.\p"
+	.string "This is Needles. I scooped her out of\n"
+	.string "the shallows the day we sailed. The\l"
+	.string "washtub's far too small for her, and she\l"
+	.string "pricks anyone who comes near.$"
 
 DR_H5_Daughter_Text_2:
-# 27 "data/maps/PellucaHouse5/scripts.pory"
-	.string "A Wooper, maybe? Will you trade me one\n"
-	.string "for Needles?$"
+# 28 "data/maps/PellucaHouse5/scripts.pory"
+	.string "She'd be happier with a real trainer. Will\n"
+	.string "you take her? I'd only want a Wooper in\l"
+	.string "her place, so I'm not lonely.$"
 
 DR_H5_Daughter_Text_3:
-# 30 "data/maps/PellucaHouse5/scripts.pory"
+# 31 "data/maps/PellucaHouse5/scripts.pory"
 	.string "That's all right. She'll wait for you.$"
 
 DR_H5_Daughter_Text_4:
-# 50 "data/maps/PellucaHouse5/scripts.pory"
-	.string "That isn't a Wooper. Needles would only\n"
-	.string "be sad.$"
+# 51 "data/maps/PellucaHouse5/scripts.pory"
+	.string "That isn't a Wooper, Rainhawk! Needles\n"
+	.string "would only prick it.$"
 
 DR_H5_Daughter_Text_5:
-# 61 "data/maps/PellucaHouse5/scripts.pory"
+# 62 "data/maps/PellucaHouse5/scripts.pory"
 	.string "Look after Needles. She bristles when\n"
 	.string "she's frightened, but she's ever so\l"
 	.string "gentle.$"

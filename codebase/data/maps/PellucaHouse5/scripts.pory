@@ -1,6 +1,8 @@
 // ============ DREAMSTONE RUINATION - Pelluca: house H5 (door (64, 30)) ============
 // Built by tools/art/houses/build_houses.py from houses_mock.py (user design 2026-11-19).
 // Stage 2 (Pelluca's value plan, docs/pelluca_value_plan.md; user 2026-12-06): the Sevii refugees: the Rainhawk held their beach; their daughter trades Needles (a Hisuian Qwilfish) for a Wooper.
+// Revised (user 2026-12-07): they know him on sight (bible §20: his masked likeness is on notices across the Empire,
+// and these are islanders who sailed from that very beach); Needles is a fish, kept in a washtub, not a runner.
 // Lines: the user's approved plan; those marked [new] are Claude's drafts awaiting approval.
 
 mapscripts PellucaHouse5_MapScripts {}
@@ -8,7 +10,7 @@ mapscripts PellucaHouse5_MapScripts {}
 script DR_H5_Husband {
     lock
     faceplayer
-    msgbox(format("We farmed on Sevii until the Settlement fell. A masked officer held the beach while the last boats loaded. The Rainhawk, they called him. We owe him our lives, and we never even saw his face."))
+    msgbox(format("Gods above... that mask. You're the Rainhawk. You held the beach at Sevii while the last boats loaded.\pWe were on one of those boats, my wife and I, with our girl in my arms. Kanto took our islands in the end, but not our lives. Whatever this house has is yours, Rainhawk."))
     release
     end
 }
@@ -22,9 +24,8 @@ script DR_H5_Daughter {
         release
         end
     }
-    msgbox(format("She's never had room to run since we left the islands. Would you take her? I'd only want one of the valley's Pokémon in her place, so I'm not lonely."))
-    // [new]
-    msgbox(format("A Wooper, maybe? Will you trade me one for Needles?"), MSGBOX_YESNO)
+    msgbox(format("You're the Rainhawk! Papa says you stood on the beach with fire all around you.\pThis is Needles. I scooped her out of the shallows the day we sailed. The washtub's far too small for her, and she pricks anyone who comes near."))
+    msgbox(format("She'd be happier with a real trainer. Will you take her? I'd only want a Wooper in her place, so I'm not lonely."), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         // [new]
         msgbox(format("That's all right. She'll wait for you."))
@@ -47,7 +48,7 @@ script DR_H5_Daughter {
     specialvar(VAR_RESULT, GetTradeSpecies)
     if (var(VAR_RESULT) != VAR_0x8009) {
         // [new]
-        msgbox(format("That isn't a Wooper. Needles would only be sad."))
+        msgbox(format("That isn't a Wooper, Rainhawk! Needles would only prick it."))
         release
         end
     }
