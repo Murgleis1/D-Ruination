@@ -210,7 +210,10 @@ The user's decisions (2026-12-06):
   before the Marauders on Route 11 (Claude's default); Repels and the Warding Ring don't stop people (Claude's default).
 - **Options (user 2026-12-06): "Ambush Fights" Off / On**, page 1 of the options menu, changeable at any time
   (`FLAG_DR_AMBUSHES_OFF`; a new game has them on).
-- **Lines:** Claude's drafts, awaiting the user's approval (in the script).
+- **Lines:** the three openings are the user's (2026-12-06): "Well met, little ponce! If you want to pass along this
+  road, you better pay the toll!" / "Not another step! You've the look of someone with a heavy purse who has no need
+  for it!" / "Hello there, friendo! These roads are verryy dangerous. How 'bout you pay my fee for your own
+  protection?" The rest (the demand, paid, refused, no gold, defeat, after) are Claude's drafts awaiting approval.
 
 The original proposal follows.
 

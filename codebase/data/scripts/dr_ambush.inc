@@ -181,21 +181,21 @@ DR_Ambush_EventScript_Movement_0:
 
 DR_Ambush_EventScript_Text_0:
 # 14 "data/scripts/dr_ambush.pory"
-	.string "Hold there, traveller! This stretch of\n"
-	.string "road has a toll, and I'm the one who\l"
-	.string "collects it.$"
+	.string "Well met, little ponce! If you want to\n"
+	.string "pass along this road, you better pay\l"
+	.string "the toll!$"
 
 DR_Ambush_EventScript_Text_1:
 # 16 "data/scripts/dr_ambush.pory"
 	.string "Not another step! You've the look of\n"
-	.string "someone with a heavy purse and a light\l"
-	.string "guard.$"
+	.string "someone with a heavy purse who has no\l"
+	.string "need for it!$"
 
 DR_Ambush_EventScript_Text_2:
 # 18 "data/scripts/dr_ambush.pory"
-	.string "Well met, friend. These roads are\n"
-	.string "dangerous, you know. I'm what makes\l"
-	.string "them dangerous.$"
+	.string "Hello there, friendo! These roads are\n"
+	.string "verryy dangerous. How 'bout you pay my\l"
+	.string "fee for your own protection?$"
 
 DR_Ambush_EventScript_Text_3:
 # 22 "data/scripts/dr_ambush.pory"

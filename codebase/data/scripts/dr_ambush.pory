@@ -2,7 +2,7 @@
 // src/dr_ambush.c starts this when a bandit leaps out (user 2026-12-06; docs/ch1_value_audit.md Part E). The ambusher
 // (LOCALID_DR_AMBUSHER) stands beside the player; VAR_0x8004 says which of the ten (0-4 the Goons, 5-9 the Bandits).
 // Chapter 1 only (AMBUSH_SET_CH1_BANDITS): Chapter 2's robbers will need their own trainerbattle branch here.
-// Lines: Claude's drafts for the user's approval.
+// Lines: the three openings are the user's (2026-12-06); the rest are Claude's drafts awaiting approval.
 
 script DR_Ambush_EventScript {
     lockall
@@ -11,11 +11,11 @@ script DR_Ambush_EventScript {
     waitmovement(0)
     random(3)
     if (var(VAR_RESULT) == 0) {
-        msgbox(format("Hold there, traveller! This stretch of road has a toll, and I'm the one who collects it."))
+        msgbox(format("Well met, little ponce! If you want to pass along this road, you better pay the toll!"))
     } elif (var(VAR_RESULT) == 1) {
-        msgbox(format("Not another step! You've the look of someone with a heavy purse and a light guard."))
+        msgbox(format("Not another step! You've the look of someone with a heavy purse who has no need for it!"))
     } else {
-        msgbox(format("Well met, friend. These roads are dangerous, you know. I'm what makes them dangerous."))
+        msgbox(format("Hello there, friendo! These roads are verryy dangerous. How 'bout you pay my fee for your own protection?"))
     }
     special(DrAmbush_PrepareToll)
     if (var(VAR_RESULT) == FALSE) {
