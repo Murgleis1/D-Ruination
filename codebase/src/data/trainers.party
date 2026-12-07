@@ -12042,3 +12042,176 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
 - Earthquake
 - Ice Shard
+
+/* Dreamstone Ruination: the bandit ambushes (src/dr_ambush.c; user 2026-12-06). The parties below are placeholders:
+   the real one, two Pokémon from the bandit pool a little below the level cap, is drawn when the ambush starts. */
+
+=== TRAINER_DR_AMBUSH_JIMH ===
+Name: Jimh
+Class: Goon
+Pic: DR Goon
+Gender: Male
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Koffing
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_AMBUSH_JACKOE ===
+Name: Jackoe
+Class: Goon
+Pic: DR Goon
+Gender: Male
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Koffing
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_AMBUSH_MOCK ===
+Name: Mock
+Class: Goon
+Pic: DR Goon
+Gender: Male
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Koffing
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_AMBUSH_XAMOS ===
+Name: Xamos
+Class: Goon
+Pic: DR Goon
+Gender: Male
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Koffing
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_AMBUSH_LENNIS ===
+Name: Lennis
+Class: Goon
+Pic: DR Goon
+Gender: Male
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Koffing
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_AMBUSH_TREIA ===
+Name: Treia
+Class: Bandit
+Pic: DR Bandit
+Gender: Female
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Koffing
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_AMBUSH_MERLINI ===
+Name: Merlini
+Class: Bandit
+Pic: DR Bandit
+Gender: Female
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Koffing
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_AMBUSH_YSMA ===
+Name: Ysma
+Class: Bandit
+Pic: DR Bandit
+Gender: Female
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Koffing
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_AMBUSH_NEIF ===
+Name: Neif
+Class: Bandit
+Pic: DR Bandit
+Gender: Female
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Koffing
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_AMBUSH_JOLEE ===
+Name: Jolee
+Class: Bandit
+Pic: DR Bandit
+Gender: Female
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Koffing
+Level: 5
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe

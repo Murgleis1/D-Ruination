@@ -41,6 +41,7 @@
 #define FLAG_TEMP_1E     (TEMP_FLAGS_START + 0x1E)
 #define FLAG_TEMP_1F     (TEMP_FLAGS_START + 0x1F)
 #define TEMP_FLAGS_END   FLAG_TEMP_1F
+#define FLAG_DR_AMBUSHED_THIS_MAP   FLAG_TEMP_1F   // a bandit has ambushed the player on this map visit (src/dr_ambush.c)
 #define NUM_TEMP_FLAGS   (TEMP_FLAGS_END - TEMP_FLAGS_START + 1)
 
 //I AM GOING TO USE THESE FLAGS | STORY FLAGS

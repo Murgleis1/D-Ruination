@@ -232,7 +232,7 @@
 //MY VARS - I AM GOING TO USE THESE ONE BY ONE
 #define VAR_STARTGAME_TV                                 0x40F7 // The TV intro that plays at game start
 #define VAR_LAB_STATE                                    0x40F8 // Cycle between lab states
-#define VAR_LAB_EVIDENCE_GET                             0x40F9 // Get the evidence from the lab
+#define VAR_DR_AMBUSH_STEPS                              0x40F9 // steps since the last bandit ambush (src/dr_ambush.c; was VAR_LAB_EVIDENCE_GET, unused)
 #define VAR_FENNILAHL_MART_SUPPLIES                      0x40FA // Check for the supplies from the fennilahl mart
 #define VAR_GASTREE_TEASHOP_QUEST                        0x40FB // 0: quest not started, 1: quest underway, 2: quest completed
 #define VAR_GASTREE_SKITTY_QUEST                         0x40FC // Gastree skitty quest

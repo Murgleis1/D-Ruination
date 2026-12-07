@@ -195,6 +195,10 @@ extern const struct FollowerMsgInfo gFollowerCuriousMessages[];
 extern const struct FollowerMsgInfo gFollowerMusicMessages[];
 extern const struct FollowerMsgInfo gFollowerPoisonedMessages[];
 
+// DR: the bandit ambushes (src/dr_ambush.c): their ten trainers' parties are drawn when the ambush starts
+bool32 DrAmbush_IsAmbushTrainer(u16 trainerId);
+const struct Trainer *DrAmbush_GetTrainer(u16 trainerId);
+
 static inline u16 SanitizeTrainerId(u16 trainerId)
 {
     if (trainerId >= TRAINERS_COUNT)
@@ -204,6 +208,8 @@ static inline u16 SanitizeTrainerId(u16 trainerId)
 
 static inline const struct Trainer *GetTrainerStructFromId(u16 trainerId)
 {
+    if (DrAmbush_IsAmbushTrainer(trainerId))
+        return DrAmbush_GetTrainer(trainerId);
     u32 sanitizedTrainerId = SanitizeTrainerId(trainerId);
     enum DifficultyLevel difficulty = GetTrainerDifficultyLevel(sanitizedTrainerId);
 
@@ -289,6 +295,8 @@ static inline const u16 *GetTrainerItemsFromId(u16 trainerId)
 
 static inline const struct TrainerMon *GetTrainerPartyFromId(u16 trainerId)
 {
+    if (DrAmbush_IsAmbushTrainer(trainerId))
+        return DrAmbush_GetTrainer(trainerId)->party;
     u32 sanitizedTrainerId = SanitizeTrainerId(trainerId);
     enum DifficultyLevel difficulty = GetTrainerDifficultyLevel(sanitizedTrainerId);
 

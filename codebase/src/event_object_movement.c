@@ -1611,6 +1611,15 @@ void RemoveObjectEventByLocalIdAndMap(u8 localId, u8 mapNum, u8 mapGroup)
     }
 }
 
+// DR: removes an object spawned at runtime (SpawnSpecialObjectEvent*), which has no template and so no flag to set
+// (the bandit ambushes, src/dr_ambush.c)
+void RemoveSpawnedObjectEventByLocalIdAndMap(u8 localId, u8 mapNum, u8 mapGroup)
+{
+    u8 objectEventId;
+    if (!TryGetObjectEventIdByLocalIdAndMap(localId, mapNum, mapGroup, &objectEventId))
+        RemoveObjectEvent(&gObjectEvents[objectEventId]);
+}
+
 static void RemoveObjectEventInternal(struct ObjectEvent *objectEvent)
 {
     struct SpriteFrameImage image;

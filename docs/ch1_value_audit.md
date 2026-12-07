@@ -192,6 +192,26 @@ Proposals that mesh with Chapter 1's places and people, with how each would work
 
 ## Part E. Principle 4: the ambush mechanic
 
+**BUILT 2026-12-06 (`src/dr_ambush.c`, `data/scripts/dr_ambush.pory`; walk: `tools/playtest/ambush_walk.py`).**
+The user's decisions (2026-12-06):
+- **The pool:** Salandit, Gligar, Zubat, Mankey, Beedrill, Impidimp, Alolan Meowth, Koffing; **a team of two**
+  (two different species).
+- **The ambusher:** a man (Goon class and sprite: Jimh, Jackoe, Mock, Xamos or Lennis) or a woman (Bandit class and
+  sprite: Treia, Merlini, Ysma, Neif or Jolee), at random.
+- **Levels:** always a bit below the cap: two or three under it (Chapter 1: Lv 15-16).
+- **Frequency:** moderate: no ambush within 250 counted steps of the last (steps on grass or cave floor), then 1 in 40
+  a step; at most one per map visit. In play (wild battles reset the step grace) that is about one bandit a route.
+- **"Your purse or your life":** a tenth of the gold buys passage; with no gold, a fight.
+- **Reward:** the class's prize (Goon 12, Bandit 14, x 4 x the ace's level) plus bonus gold (the ace's level x 25)
+  and one drop: Super Potion 30%, Full Heal 25%, 2 Poké Spheres 20%, 2 Oran Berries 15%, Revive 10%.
+- **Where (Claude's defaults, not yet confirmed):** routes, snowfields and caves with wild Pokémon underfoot; never in
+  towns, never in Ancient Cormoria, never before the Marauders on Route 11; Repels and the Warding Ring don't stop
+  people.
+- **Lines:** Claude's drafts, awaiting the user's approval (in the script).
+
+The original proposal follows.
+
+
 **What I think: it's a strong idea, and it fits Cormoria better than most hacks' random features would.** The
 world already has Marauders, bandits, the Sword Cult and a Crown officer asking travellers to report Marauders; a
 road that can actually be dangerous makes all of that real. It also feeds Principle 4 of bible §11 (one-way routes

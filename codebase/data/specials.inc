@@ -601,3 +601,8 @@ gSpecials::
 	def_special DrChapter1End
 	def_special DrHorrorFlashBlack
 	def_special DrHorrorFlashClear
+	def_special DrAmbush_PrepareToll
+	def_special DrAmbush_PayToll
+	def_special DrAmbush_ClearTrainerFlags
+	def_special DrAmbush_Reward
+	def_special DrAmbush_Remove

@@ -58,6 +58,7 @@ static bool32 TrySetupDiveDownScript(void);
 static bool32 TrySetupDiveEmergeScript(void);
 static bool8 TryStartStepBasedScript(struct MapPosition *, u16, u16);
 static bool8 CheckStandardWildEncounter(u16);
+bool32 DrAmbush_TryStart(u16 metatileBehavior);
 static bool8 TryArrowWarp(struct MapPosition *, u16, u8);
 static bool8 IsWarpMetatileBehavior(u16);
 static bool8 IsArrowWarpMetatileBehavior(u16, u8);
@@ -811,6 +812,14 @@ static bool8 CheckStandardWildEncounter(u16 metatileBehavior)
         sWildEncounterImmunitySteps++;
         sPrevMetatileBehavior = metatileBehavior;
         return FALSE;
+    }
+
+    // DR: a bandit may ambush the player where a wild Pokémon could (src/dr_ambush.c; user 2026-12-06)
+    if (DrAmbush_TryStart(metatileBehavior))
+    {
+        sWildEncounterImmunitySteps = 0;
+        sPrevMetatileBehavior = metatileBehavior;
+        return TRUE;
     }
 
     if (StandardWildEncounter(metatileBehavior, sPrevMetatileBehavior) == TRUE)

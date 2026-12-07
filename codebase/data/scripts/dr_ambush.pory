@@ -1,0 +1,75 @@
+// ============ DREAMSTONE RUINATION - bandit ambushes ============
+// src/dr_ambush.c starts this when a bandit leaps out (user 2026-12-06; docs/ch1_value_audit.md Part E). The ambusher
+// (LOCALID_DR_AMBUSHER) stands beside the player; VAR_0x8004 says which of the ten (0-4 the Goons, 5-9 the Bandits).
+// Lines: Claude's drafts for the user's approval.
+
+script DR_Ambush_EventScript {
+    lockall
+    playbgm(MUS_ENCOUNTER_AQUA, FALSE)
+    applymovement(LOCALID_DR_AMBUSHER, moves(emote_exclamation_mark))
+    waitmovement(0)
+    random(3)
+    if (var(VAR_RESULT) == 0) {
+        msgbox(format("Hold there, traveller! This stretch of road has a toll, and I'm the one who collects it."))
+    } elif (var(VAR_RESULT) == 1) {
+        msgbox(format("Not another step! You've the look of someone with a heavy purse and a light guard."))
+    } else {
+        msgbox(format("Well met, friend. These roads are dangerous, you know. I'm what makes them dangerous."))
+    }
+    special(DrAmbush_PrepareToll)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Not a corm to your name? Then your Pokémon will have to do!"))
+    } else {
+        msgbox(format("Your purse or your life! Hand over {STR_VAR_2} corms and I'll let you pass."), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            special(DrAmbush_PayToll)
+            playse(SE_SHOP)
+            msgbox(format("{PLAYER} handed over {STR_VAR_2} corms."))
+            msgbox(format("A pleasure doing business. Mind how you go."))
+            closemessage
+            playse(SE_FLEE)
+            special(DrAmbush_Remove)
+            fadedefaultbgm
+            releaseall
+            end
+        }
+        msgbox(format("Brave, or a fool. Let's find out which!"))
+    }
+    closemessage
+    special(DrAmbush_ClearTrainerFlags)
+    if (var(VAR_0x8004) == 0) {
+        trainerbattle_no_intro(TRAINER_DR_AMBUSH_JIMH, DR_Ambush_Text_Defeat)
+    }     elif (var(VAR_0x8004) == 1) {
+        trainerbattle_no_intro(TRAINER_DR_AMBUSH_JACKOE, DR_Ambush_Text_Defeat)
+    }     elif (var(VAR_0x8004) == 2) {
+        trainerbattle_no_intro(TRAINER_DR_AMBUSH_MOCK, DR_Ambush_Text_Defeat)
+    }     elif (var(VAR_0x8004) == 3) {
+        trainerbattle_no_intro(TRAINER_DR_AMBUSH_XAMOS, DR_Ambush_Text_Defeat)
+    }     elif (var(VAR_0x8004) == 4) {
+        trainerbattle_no_intro(TRAINER_DR_AMBUSH_LENNIS, DR_Ambush_Text_Defeat)
+    }     elif (var(VAR_0x8004) == 5) {
+        trainerbattle_no_intro(TRAINER_DR_AMBUSH_TREIA, DR_Ambush_Text_Defeat)
+    }     elif (var(VAR_0x8004) == 6) {
+        trainerbattle_no_intro(TRAINER_DR_AMBUSH_MERLINI, DR_Ambush_Text_Defeat)
+    }     elif (var(VAR_0x8004) == 7) {
+        trainerbattle_no_intro(TRAINER_DR_AMBUSH_YSMA, DR_Ambush_Text_Defeat)
+    }     elif (var(VAR_0x8004) == 8) {
+        trainerbattle_no_intro(TRAINER_DR_AMBUSH_NEIF, DR_Ambush_Text_Defeat)
+    }     elif (var(VAR_0x8004) == 9) {
+        trainerbattle_no_intro(TRAINER_DR_AMBUSH_JOLEE, DR_Ambush_Text_Defeat)
+    }
+    msgbox(format("Take it, take it! Just let me be!"))
+    closemessage
+    playse(SE_FLEE)
+    special(DrAmbush_Remove)
+    delay(20)
+    special(DrAmbush_Reward)
+    msgbox(format("{PLAYER} found {STR_VAR_2} corms dropped in the scramble!"))
+    giveitem(VAR_0x8005, VAR_0x8006)
+    releaseall
+    end
+}
+
+text DR_Ambush_Text_Defeat {
+    format("Curse it all! I should have stayed in bed today.")
+}

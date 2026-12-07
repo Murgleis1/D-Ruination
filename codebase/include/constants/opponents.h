@@ -366,12 +366,24 @@
 #define TRAINER_DR_MIRROH_ACOLYTE_ROWENA    262 // the Peak, the foot of the summit stair (P2)
 #define TRAINER_DR_MIRROH_CARDINAL_URBANUS  263 // the summit: Chapter 1's strongest fight
 #define TRAINER_DR_MIRROH_BARADUS           264 // the summit: his shiny Crabominable; a story battle the player loses
+#define TRAINER_DR_AMBUSH_JIMH       265  // the bandit ambushes (src/dr_ambush.c; user 2026-12-06): the men, Goons
+#define TRAINER_DR_AMBUSH_JACKOE     266
+#define TRAINER_DR_AMBUSH_MOCK       267
+#define TRAINER_DR_AMBUSH_XAMOS      268
+#define TRAINER_DR_AMBUSH_LENNIS     269
+#define TRAINER_DR_AMBUSH_TREIA      270  // the women, Bandits
+#define TRAINER_DR_AMBUSH_MERLINI    271
+#define TRAINER_DR_AMBUSH_YSMA       272
+#define TRAINER_DR_AMBUSH_NEIF       273
+#define TRAINER_DR_AMBUSH_JOLEE      274
+#define TRAINER_DR_AMBUSH_FIRST             TRAINER_DR_AMBUSH_JIMH
+#define TRAINER_DR_AMBUSH_LAST              TRAINER_DR_AMBUSH_JOLEE
 
 // NOTE: each Trainer uses a flag to mark it defeated; MAX_TRAINERS_COUNT sets how many flags are reserved (raised to 1024, 2026-11-27)
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT                      265
+#define TRAINERS_COUNT                      275
 #define MAX_TRAINERS_COUNT                  1024 // Dreamstone Ruination (user 2026-11-27): raised from 864; old saves need not load
 #define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)
 
