@@ -26,7 +26,8 @@
 #define QUEST_THE_MIDNIGHT_CANDLE   6   // Chapter 1, Mirroh
 #define QUEST_THE_CLAWS_OF_WINTER   7   // Chapter 1, Mirroh
 #define QUEST_LOGAN_ORPHEL          8   // recurring: the Examinations of Logan Orphel
-#define QUEST_COUNT                 9
+#define QUEST_THE_LOST_VERSE        9   // Pelluca: the organist's hymn, the Minstrel's second verse (user 2026-12-06)
+#define QUEST_COUNT                 10
 #define QUEST_MAIN_COUNT            2   // the first QUEST_MAIN_COUNT quests are the Main tab
 
 // Steps: each step has a save-wide unique id (its bit in gSaveBlock2Ptr->subQuests); scripts name a step by its index
@@ -49,8 +50,10 @@
 #define CLAWS_STEP_BADGE            0
 #define CLAWS_STEP_WATCH            1
 #define LOGAN_STEP_FIRST            0   // steps 1-2: his second and third examinations, later chapters
+#define VERSE_STEP_PLAY             0   // play the old hymn on H1's organ
+#define VERSE_STEP_MINSTREL         1   // bring the verse to the Minstrel
 
-#define SUB_QUEST_COUNT             36  // 9 + 9 + 3 + 3 + 2 + 3 + 2 + 2 + 3
+#define SUB_QUEST_COUNT             38  // 9 + 9 + 3 + 3 + 2 + 3 + 2 + 2 + 3 + 2
 
 // Save space is reserved beyond what Chapter 1 uses, so that later chapters' quests don't move the save layout.
 #define QUEST_SAVE_CAPACITY         64

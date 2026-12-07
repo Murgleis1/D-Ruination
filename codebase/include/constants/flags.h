@@ -1856,6 +1856,7 @@
 #define FLAG_DR_ITEM_HARBOUR_BIG_PEARL              (DR_FLAGS_START + 0x54)   // Pelluca Harbour, hidden: the pearl by the pier (H3's son)
 #define FLAG_DR_ITEM_HARBOUR_HEART_SCALE            (DR_FLAGS_START + 0x55)   // Pelluca Harbour, hidden: beside the shrine
 #define FLAG_DR_NEEDLES_TRADED                      (DR_FLAGS_START + 0x56)   // Pelluca H5: Needles traded for a Wooper
+#define FLAG_DR_VERSE_RECALLED                      (DR_FLAGS_START + 0x57)   // Pelluca H1: the hymn played, the old organist remembers the lost verse
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

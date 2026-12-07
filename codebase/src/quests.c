@@ -327,6 +327,14 @@ static const u8 sDesc_Logan[] = _("Logan tests what trainers have learned\nfrom 
 static const u8 sDone_Logan[] = _("I passed every one of Logan's\nexaminations.");
 static const u8 sStep_LoganFirst[] = _("The First Examination");
 static const u8 sStepD_LoganFirst[] = _("Three questions from the library, then\nhis team. A flawless win earns his prize.");
+// The Lost Verse (user 2026-12-06; docs/pelluca_value_plan.md; these lines Claude's drafts awaiting approval)
+static const u8 sName_Verse[] = _("The Lost Verse");
+static const u8 sDesc_Verse[] = _("Pelluca's minstrel mourns the second\nverse of his song, lost long ago.");
+static const u8 sDone_Verse[] = _("The minstrel sings Cormor's song whole,\nfor the first time in an age.");
+static const u8 sStep_VersePlay[] = _("Play the old hymn");
+static const u8 sStepD_VersePlay[] = _("An old organist's hymnbook holds a tune\nolder than the Empire.");
+static const u8 sStep_VerseMinstrel[] = _("Bring the verse home");
+static const u8 sStepD_VerseMinstrel[] = _("Carry the remembered verse to the\nminstrel in Pelluca.");
 
 static const struct SubQuest sSteps_Road[9] =
 {
@@ -377,6 +385,12 @@ static const struct SubQuest sSteps_Logan[3] =
 	future_step(34), future_step(35),
 };
 
+static const struct SubQuest sSteps_Verse[2] =
+{
+	sub_quest(36, sStep_VersePlay, sStepD_VersePlay, sMap_Valley, OBJ_EVENT_GFX_DR_OLD_MAN, OBJECT, sText_Empty),
+	sub_quest(37, sStep_VerseMinstrel, sStepD_VerseMinstrel, sMap_Valley, OBJ_EVENT_GFX_DR_MINSTREL, OBJECT, sText_Empty),
+};
+
 ///////////////////////////////////////////////////////////////////////////////
 #define side_quest(n, d, dd, m, s, st, sq, ns) {.name = n, .desc = d, .donedesc = dd, .map = m, .sprite = s, .spritetype = st, .subquests = sq, .numSubquests = ns}
 // spritetype QUEST_ICON_EMBLEM: the Cormorian Empire's banner (graphics/quest_log/emblem.png)
@@ -391,6 +405,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	[QUEST_THE_MIDNIGHT_CANDLE]    = side_quest(sName_Candle, sDesc_Candle, sDone_Candle, sMap_Mirroh, OBJ_EVENT_GFX_DR_TEMPLAR_CLERIC, OBJECT, sSteps_Candle, 2),
 	[QUEST_THE_CLAWS_OF_WINTER]    = side_quest(sName_Claws, sDesc_Claws, sDone_Claws, sMap_Mirroh, OBJ_EVENT_GFX_DR_WOODSMAN, OBJECT, sSteps_Claws, 2),
 	[QUEST_LOGAN_ORPHEL]           = side_quest(sName_Logan, sDesc_Logan, sDone_Logan, sMap_Academy, OBJ_EVENT_GFX_DR_LOGAN, OBJECT, sSteps_Logan, 3),
+	[QUEST_THE_LOST_VERSE]         = side_quest(sName_Verse, sDesc_Verse, sDone_Verse, sMap_Valley, OBJ_EVENT_GFX_DR_MINSTREL, OBJECT, sSteps_Verse, 2),
 };
 
 // For the Quest Log screen (src/dr_quest_log.c).

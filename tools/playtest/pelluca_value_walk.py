@@ -107,7 +107,7 @@ if 'houses' in secs:
     g.run(2, 'A'); g.run(60); shots.append(('H4 buy', g.frame().copy()))
     for _ in range(6): g.run(2, 'B'); g.run(50)
     shots.append(('H4 after the shop', g.frame().copy())); g.run(2, 'A'); g.run(60)
-    at('PellucaHouse4', 8, 5, 'UP'); interact('H4 Bronzor')
+    at('PellucaHouse4', 5, 5, 'UP'); interact('H4 Bronzor')
     # H5: the husband; the daughter's trade (a Wooper given first)
     at('PellucaHouse5', 6, 5, 'UP'); interact('H5 husband')
     run_script(g, 'lockall\n getpartysize\n copyvar VAR_TEMP_1, VAR_RESULT\n releaseall\n end'); g.run(20)
@@ -133,6 +133,61 @@ if 'houses' in secs:
     run_script(g, 'lockall\n checkspecies SPECIES_QWILFISH_HISUI\n copyvar VAR_TEMP_1, VAR_RESULT\n releaseall\n end'); g.run(20)
     check('H5: Needles traded for the Wooper', flag('FLAG_DR_NEEDLES_TRADED') and var('VAR_TEMP_1') == 1, '(party was %d)' % n)
     at('PellucaHouse5', 8, 6, 'LEFT'); interact('H5 daughter, after')
+
+if 'verse' in secs:
+    import quest_check
+    q_off, s_off = quest_check.sb2_offsets()
+    def quest_bits(q, first, n, clear=False):
+        """quest q's five state bits and its steps' bits (first..first+n-1); clear=True zeroes them"""
+        base = sb(2)
+        st = bytearray(g.state()) if clear else None
+        out = []
+        for k in range(5):
+            b = q * 5 + k; a = base + q_off + b // 8
+            if clear: poke(a, bytes([ram(a, 1)[0] & ~(1 << (b % 8))]))
+            out.append(ram(a, 1)[0] >> (b % 8) & 1)
+        steps = []
+        for i in range(n):
+            b = first + i; a = base + s_off + b // 8
+            if clear: poke(a, bytes([ram(a, 1)[0] & ~(1 << (b % 8))]))
+            steps.append(ram(a, 1)[0] >> (b % 8) & 1)
+        return out, steps
+    quest_bits(9, 36, 2, clear=True)
+    run_script(g, 'lockall\n clearflag FLAG_DR_VERSE_RECALLED\n releaseall\n end'); g.run(20)
+    at('PellucaCity', 16, 13, 'UP'); interact('the Minstrel, before')
+    st, steps = quest_bits(9, 36, 2)
+    check('the Lost Verse begins (quietly) at the Minstrel', st[0] == 1 and st[3] == 0, (st, steps))
+    at('PellucaHouse1', 11, 5, 'UP'); interact('H1 organist')
+    at('PellucaHouse1', 7, 6, 'LEFT'); interact('H1 granddaughter')
+    at('PellucaHouse1', 7, 5, 'UP'); interact('H1 Kricketune')
+    def play(notes, label):
+        at('PellucaHouse1', 8, 4, 'UP')
+        g.run(2, 'A'); g.run(150); shots.append((label + ': the hymnbook', g.frame().copy()))
+        for _ in range(8):                       # A through to the YES/NO
+            if yesno(g.frame()): break
+            g.run(2, 'A'); g.run(120)
+        g.run(2, 'A'); g.run(160)                # YES
+        shots.append((label + ': the notes', g.frame().copy()))
+        for i, n in enumerate(notes):
+            for _ in range(n): g.run(2, 'DOWN'); g.run(10)
+            if i == 2: shots.append((label + ': note 3 chosen', g.frame().copy()))
+            g.run(2, 'A'); g.run(70)
+        for p in range(8):
+            g.run(140); f = g.frame().copy()
+            if not boxopen(f): break
+            shots.append(('%s: after %d' % (label, p + 1), f)); g.run(2, 'A'); g.run(6)
+        g.run(80)
+    play([0, 4, 5, 4, 2, 1], 'organ, wrong')     # C first: wrong
+    check('a wrong note: not yet recalled', not flag('FLAG_DR_VERSE_RECALLED'))
+    play([2, 4, 5, 4, 2, 1], 'organ, right')     # E, G, A, G, E, D
+    st, steps = quest_bits(9, 36, 2)
+    check('the tune played: the verse recalled, step 1 ticked', flag('FLAG_DR_VERSE_RECALLED') and steps[0] == 1, (st, steps))
+    at('PellucaHouse1', 11, 5, 'UP'); interact('H1 organist, after')
+    had = has_item('ITEM_SHELL_BELL')
+    at('PellucaCity', 16, 13, 'UP'); interact('the Minstrel, the verse', maxpages=14)
+    st, steps = quest_bits(9, 36, 2)
+    check('the Minstrel: the Shell Bell and the quest done', has_item('ITEM_SHELL_BELL') and st[3] == 1, (had, st, steps))
+    at('PellucaCity', 16, 13, 'UP'); interact('the Minstrel, after')
 
 OUT = '/home/claude/repo/assets/pelluca_reference/ingame_pelluca_value_%s.png' % '_'.join(secs)
 sheet(OUT)

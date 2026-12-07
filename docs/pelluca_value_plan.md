@@ -14,14 +14,28 @@ the Sevii girl's Pokémon is **a Hisuian Qwilfish nicknamed Needles, for a Woope
 
 **Built so far (2026-12-06; walked with `tools/playtest/pelluca_value_walk.py`):** the harbour's Net Sphere; Osrid's
 bed and shelf; Cadmus's desk; houses H2-H5 (the remedy, the hints and the harbour's three hidden items, the sphere
-shop, Needles' trade). Lines the flows needed beyond the plan, Claude's drafts awaiting approval (marked [new] in the
+shop, Needles' trade; Bronzor in front of the workbench, user 2026-12-06); **H1 and The Lost Verse** (a new Quest Log
+entry: begun quietly at the Minstrel or the organist; the hymnbook's tune E, G, A, G, E, D played on the organ, note by
+note; the verse recalled; the Minstrel sings the whole song and gives the Shell Bell). Lines the flows needed beyond the plan, Claude's drafts awaiting approval (marked [new] in the
 scripts): the herbalist after today's brew ("Come back tomorrow, dear. The cauldron needs its rest, and so do I.");
 the apprentice after the shop ("Come back when your spheres run low."); Bronzor ("Bronzor hovers over the workbench,
 humming softly. The apprentice's tools gleam in its polished face."); the daughter's ask ("A Wooper, maybe? Will you
 trade me one for Needles?"), no ("That's all right. She'll wait for you."), the wrong Pokémon ("That isn't a Wooper.
 Needles would only be sad."), after ("Look after Needles. She bristles when she's frightened, but she's ever so
 gentle.") and later ("My Wooper smiles all day long. I think it likes the cottage!"); Needles' original trainer is
-"Maren" (the girl's name, Claude's choice). Every line is a draft for the user (medieval, British spelling, no em dashes, at most 3-4
+"Maren" (the girl's name, Claude's choice). **The Lost Verse, [new]:** the organ ("The hymnbook lies open at its oldest page, the ink gone brown. Will you
+play the old tune?" / "The notes read: E, G, A, G, E, D." / "You take your hands from the keys." / "The hymn's last
+note still seems to hang in the air."); the organist on a wrong note ("No, no... that isn't it. Try again, from the
+beginning."), on the right one ("That's it... that's the very tune! I haven't heard it in sixty years. And the words,
+I remember the words now: “Four humble vessels on the edge of dreams.” / Take them to whoever has been singing the
+first half."), after ("Go on, now. The minstrel's waited a long time for those words.") and once it's done ("I heard
+him sing it in the square this morning. All of it. I wept like a child."); the Minstrel ("Four humble vessels...?
+That's it! That's the verse, I'd stake my lute on it!" / the two lines of the song, one box each / "The whole song,
+sung at last. Take this, friend, with a minstrel's thanks." / after: "I sing it whole now, every night at the Tavern.
+They make me sing it twice."); the Quest Log text ("Pelluca's minstrel mourns the second verse of his song, lost long
+ago." / done: "The minstrel sings Cormor's song whole, for the first time in an age." / "Play the old hymn": "An old
+organist's hymnbook holds a tune older than the Empire." / "Bring the verse home": "Carry the remembered verse to the
+minstrel in Pelluca."). Every line is a draft for the user (medieval, British spelling, no em dashes, at most 3-4
 sentences a box; no nameplates, these are minor characters). Rewards stay inside the level cap and bible §11
 Principle 2 (scarcity), and avoid Chapter 1's existing TMs (Bitter Blade, Hydro Pump, Infernal Parade).
 

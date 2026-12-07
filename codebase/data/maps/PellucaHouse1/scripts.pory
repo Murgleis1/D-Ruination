@@ -1,5 +1,141 @@
 // ============ DREAMSTONE RUINATION - Pelluca: house H1 (door (59, 8)) ============
 // Built by tools/art/houses/build_houses.py from houses_mock.py (user design 2026-11-19).
-// Stage 1 (the look). Who lives here, NPCs and dialogue come in stage 2.
+// Stage 2 (Pelluca's value plan, docs/pelluca_value_plan.md; user 2026-12-06): the old organist, his granddaughter
+// and their Kricketune; "The Lost Verse". The hymnbook's tune (E, G, A, G, E, D) played on the organ brings back the
+// words of the Minstrel's lost second verse (the user's: "Four humble vessels on the edge of dreams").
+// Lines: the user's approved plan; those marked [new] are Claude's drafts awaiting approval.
 
 mapscripts PellucaHouse1_MapScripts {}
+
+script DR_H1_Organist {
+    lock
+    faceplayer
+    if (flag(FLAG_DR_VERSE_RECALLED)) {
+        questmenu(QUEST_MENU_CHECK_COMPLETE, QUEST_THE_LOST_VERSE)
+        if (var(VAR_RESULT) == TRUE) {
+            // [new]
+            msgbox(format("I heard him sing it in the square this morning. All of it. I wept like a child."))
+        } else {
+            // [new]
+            msgbox(format("Go on, now. The minstrel's waited a long time for those words."))
+        }
+        release
+        end
+    }
+    msgbox(format("I played the organ at Pelluca's church for forty winters, till my hands turned to roots. There's a hymn in that book older than the Empire, so they say. I can't read the notes any more. Would you play them for me?"))
+    startquest(QUEST_THE_LOST_VERSE)
+    release
+    end
+}
+
+script DR_H1_Granddaughter {
+    lock
+    faceplayer
+    msgbox(format("Grandpa hums when he thinks nobody's listening. It's always the same tune, and he never gets past the first bit."))
+    release
+    end
+}
+
+script DR_H1_Kricketune {
+    lock
+    faceplayer
+    playmoncry(SPECIES_KRICKETUNE, CRY_MODE_NORMAL)
+    msgbox(format("Kricketune scrapes out a tune of its own, a little off the organ's key."))
+    waitmoncry
+    release
+    end
+}
+
+// The organ: the hymnbook's six notes, played one by one (each note sounds); one wrong and he asks for it again.
+script DR_H1_Organ {
+    lockall
+    if (flag(FLAG_DR_VERSE_RECALLED)) {
+        // [new]
+        msgbox(format("The hymn's last note still seems to hang in the air."))
+        releaseall
+        end
+    }
+    // [new]
+    msgbox(format("The hymnbook lies open at its oldest page, the ink gone brown. Will you play the old tune?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        releaseall
+        end
+    }
+    startquest(QUEST_THE_LOST_VERSE)
+    setvar(VAR_TEMP_3, 0)
+    setvar(VAR_TEMP_4, 0)
+    // [new]
+    message(format("The notes read: E, G, A, G, E, D."))
+    waitmessage
+    while (var(VAR_TEMP_3) < 6) {
+        dynmultipush("C", 0)
+        dynmultipush("D", 1)
+        dynmultipush("E", 2)
+        dynmultipush("F", 3)
+        dynmultipush("G", 4)
+        dynmultipush("A", 5)
+        dynmultipush("B", 6)
+        dynmultipush("High C", 7)
+        dynmultistack(0, 0, FALSE, 5, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+        if (var(VAR_RESULT) > 7) {
+            closemessage
+            // [new]
+            msgbox(format("You take your hands from the keys."))
+            releaseall
+            end
+        }
+        copyvar(VAR_TEMP_5, VAR_RESULT)
+        switch (var(VAR_TEMP_5)) {
+        case 0: playse(SE_NOTE_C)
+        case 1: playse(SE_NOTE_D)
+        case 2: playse(SE_NOTE_E)
+        case 3: playse(SE_NOTE_F)
+        case 4: playse(SE_NOTE_G)
+        case 5: playse(SE_NOTE_A)
+        case 6: playse(SE_NOTE_B)
+        case 7: playse(SE_NOTE_C_HIGH)
+        }
+        waitse
+        switch (var(VAR_TEMP_3)) {
+        case 0:
+            if (var(VAR_TEMP_5) != 2) {
+                setvar(VAR_TEMP_4, 1)
+            }
+        case 1:
+            if (var(VAR_TEMP_5) != 4) {
+                setvar(VAR_TEMP_4, 1)
+            }
+        case 2:
+            if (var(VAR_TEMP_5) != 5) {
+                setvar(VAR_TEMP_4, 1)
+            }
+        case 3:
+            if (var(VAR_TEMP_5) != 4) {
+                setvar(VAR_TEMP_4, 1)
+            }
+        case 4:
+            if (var(VAR_TEMP_5) != 2) {
+                setvar(VAR_TEMP_4, 1)
+            }
+        case 5:
+            if (var(VAR_TEMP_5) != 1) {
+                setvar(VAR_TEMP_4, 1)
+            }
+        }
+        addvar(VAR_TEMP_3, 1)
+    }
+    closemessage
+    if (var(VAR_TEMP_4) != 0) {
+        // [new]
+        msgbox(format("No, no... that isn't it. Try again, from the beginning."))
+        releaseall
+        end
+    }
+    delay(30)
+    setflag(FLAG_DR_VERSE_RECALLED)
+    completesubquest(QUEST_THE_LOST_VERSE, VERSE_STEP_PLAY)
+    // [new]
+    msgbox(format("That's it... that's the very tune! I haven't heard it in sixty years. And the words, I remember the words now: “Four humble vessels on the edge of dreams.”\pTake them to whoever has been singing the first half."))
+    releaseall
+    end
+}
