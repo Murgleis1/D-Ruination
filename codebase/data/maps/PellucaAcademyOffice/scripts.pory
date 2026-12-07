@@ -1,5 +1,21 @@
 // ============ DREAMSTONE RUINATION - Pelluca Valley: the Academy, office ============
 // Built by tools/art/academy/rooms/build_rooms.py from office_mock.py (user design 2026-11-19).
-// NPCs and dialogue come with the dialogue pass.
+// Pelluca's value plan (docs/pelluca_value_plan.md; user 2026-12-06): Cadmus's desk. After the Shard briefing (the
+// lab's stage, VAR_UNUSED_0x40A1, reaches 4) a Soothe Bell waits on it for "Nomad Alban".
 
 mapscripts PellucaAcademyOffice_MapScripts {}
+
+script DR_Office_Desk {
+    lockall
+    if (var(VAR_UNUSED_0x40A1) >= 4 && !flag(FLAG_DR_CADMUS_SOOTHE_BELL)) {
+        msgbox(format("A small box sits on the desk, a note tucked under its ribbon: For Nomad Alban. A bell to keep your partner close. C.U."))
+        giveitem(ITEM_SOOTHE_BELL)
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_CADMUS_SOOTHE_BELL)
+        }
+    } else {
+        msgbox(format("Letters in Cadmus's hand, too neat to read upside down."))
+    }
+    releaseall
+    end
+}

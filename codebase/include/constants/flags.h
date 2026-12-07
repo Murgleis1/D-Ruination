@@ -1849,6 +1849,9 @@
 #define FLAG_DR_HIDE_ESCAPE_TEMPLAR                 (DR_FLAGS_START + 0x4E)   // the chapel: the cell's Templar keeping watch (on-transition)
 #define FLAG_DR_ICE_FELL                            (DR_FLAGS_START + 0x4F)   // the ice path: the player just fell through; the line on the landing is next
 #define FLAG_DR_OSWIN_MET                           (DR_FLAGS_START + 0x50)   // Brother Oswin, Mt. Mirroh: his first words are spoken
+// Pelluca's value plan (docs/pelluca_value_plan.md; user 2026-12-06)
+#define FLAG_DR_OSRID_SHELF_TM                      (DR_FLAGS_START + 0x51)   // Osrid's room: TM17 Protect from the drill manual
+#define FLAG_DR_CADMUS_SOOTHE_BELL                  (DR_FLAGS_START + 0x52)   // the Academy office: Cadmus's Soothe Bell
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)
