@@ -388,3 +388,29 @@ script DR_Finale_Farewell {
     releaseall
 }
 // DR_FINALE end
+
+
+// Pelluca's value plan (user 2026-12-06): the harbour's Pokémon
+script DR_PellucaHarbour_Lechonk {
+    lock
+    faceplayer
+    playmoncry(SPECIES_LECHONK, CRY_MODE_NORMAL)
+    msgbox(format("Lechonk is snuffling at the bottom of the tart basket. Its snout is dusted with sugar."))
+    waitmoncry
+    applymovement(VAR_LAST_TALKED, moves(face_right))
+    waitmovement(0)
+    release
+    end
+}
+
+script DR_PellucaHarbour_Wingull {
+    lock
+    faceplayer
+    playmoncry(SPECIES_WINGULL, CRY_MODE_NORMAL)
+    msgbox(format("Wingull eyes the fish crates and waits for someone to look away."))
+    waitmoncry
+    applymovement(VAR_LAST_TALKED, moves(face_left))
+    waitmovement(0)
+    release
+    end
+}

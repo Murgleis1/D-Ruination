@@ -189,6 +189,21 @@ if 'verse' in secs:
     check('the Minstrel: the Shell Bell and the quest done', has_item('ITEM_SHELL_BELL') and st[3] == 1, (had, st, steps))
     at('PellucaCity', 16, 13, 'UP'); interact('the Minstrel, after')
 
+if 'mons' in secs:
+    # Pelluca's Pokémon (plan §3): Sealeo's gift after An Unexpected Catch, Lechonk, Wingull, the Pidgey, Hoothoot
+    run_script(g, 'lockall\n clearflag FLAG_DR_RECEIVED_OLD_ROD\n clearflag FLAG_DR_SEALEO_MYSTIC_WATER\n releaseall\n end'); g.run(20)
+    at('PellucaHarbour', 21, 18, 'RIGHT'); interact('Sealeo, before the rod')
+    check('Sealeo: nothing before the Old Rod', not flag('FLAG_DR_SEALEO_MYSTIC_WATER'))
+    run_script(g, 'lockall\n setflag FLAG_DR_RECEIVED_OLD_ROD\n releaseall\n end'); g.run(20)
+    at('PellucaHarbour', 21, 18, 'RIGHT'); interact('Sealeo, the gift')
+    check('Sealeo: a Mystic Water, once', has_item('ITEM_MYSTIC_WATER') and flag('FLAG_DR_SEALEO_MYSTIC_WATER'))
+    at('PellucaHarbour', 21, 18, 'RIGHT'); interact('Sealeo, after')
+    at('PellucaHarbour', 49, 13, 'RIGHT'); interact('Lechonk')
+    at('PellucaHarbour', 39, 25, 'LEFT'); interact('Wingull')
+    at('PellucaAcademyLibrary', 12, 5, 'DOWN'); interact('Hoothoot')
+    at('PellucaCity', 44, 11, 'UP'); g.run(60)
+    check('a Pidgey talked to', chase('PellucaCity', 10, 'Pidgey') or chase('PellucaCity', 11, 'Pidgey 2'))
+
 OUT = '/home/claude/repo/assets/pelluca_reference/ingame_pelluca_value_%s.png' % '_'.join(secs)
 sheet(OUT)
 print('ALL OK' if ok_all else 'PROBLEMS')

@@ -140,6 +140,20 @@ DR_Lib_Enchanters::
 	end
 
 
+DR_Lib_Hoothoot::
+# 129 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	lock
+# 130 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	playmoncry SPECIES_HOOTHOOT, CRY_MODE_NORMAL
+# 131 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	msgbox DR_Lib_Hoothoot_Text_0
+# 132 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	waitmoncry
+# 133 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	release
+	end
+
+
 DR_Lib_Founding_Text_0:
 # 11 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	.string "“The Founding of Cormoria.”\p"
@@ -546,3 +560,9 @@ DR_Lib_Enchanters_Text_1:
 	.string "trainer's pack, and the badges of the\l"
 	.string "Trials that form the foundation of the\l"
 	.string "Champion Initiative.$"
+
+DR_Lib_Hoothoot_Text_0:
+# 131 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	.string "Hoothoot is perched on top of a\n"
+	.string "bookshelf, one eye open, keeping watch\l"
+	.string "over the readers.$"

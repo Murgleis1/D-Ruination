@@ -1187,6 +1187,28 @@ script PellucaCity_Sealeo{
     lockall
     faceplayer
     playmoncry(SPECIES_SEALEO, CRY_MODE_NORMAL)
+    // Pelluca's value plan (user 2026-12-06): once the Wimpod is dealt with and the Old Rod given, a gift, once
+    if (flag(FLAG_DR_RECEIVED_OLD_ROD) && !flag(FLAG_DR_SEALEO_MYSTIC_WATER)) {
+        waitmoncry
+        msgbox(format("Sealeo drops something at your feet and barks proudly."), MSGBOX_DEFAULT)
+        closemessage
+        giveitem(ITEM_MYSTIC_WATER)
+        if (var(VAR_RESULT) == FALSE) {
+            releaseall
+            end
+        }
+        setflag(FLAG_DR_SEALEO_MYSTIC_WATER)
+        showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+        speakername("Nomad")
+        msgbox(format("...For me? Thank you, Sealeo."), MSGBOX_DEFAULT)
+        closemessage
+        hideportrait
+        speakername(NULL)
+        applymovement(VAR_LAST_TALKED, moves(face_down))
+        waitmovement(0)
+        releaseall
+        end
+    }
     msgbox(format("Sealeo wants to catch fish!"), MSGBOX_NPC)
     release
     applymovement(VAR_LAST_TALKED, moves(face_down))
@@ -1302,6 +1324,17 @@ script PellucaCity_NPC12 {
     faceplayer
     msgbox(format("Easy, girl, leave the Academy's flowers be.\pHer dam came from the Vilethorn country, where two of the Albans' field hands walked into the woods last harvest and never walked out. The family raised no search."))
     closemessage
+    release
+    end
+}
+
+// Pelluca's value plan (user 2026-12-06): the two Pidgey by the Academy road
+script DR_PellucaCity_Pidgey {
+    lock
+    faceplayer
+    playmoncry(SPECIES_PIDGEY, CRY_MODE_NORMAL)
+    msgbox(format("The Pidgey are squabbling over a crust of bread. Neither will let go."))
+    waitmoncry
     release
     end
 }

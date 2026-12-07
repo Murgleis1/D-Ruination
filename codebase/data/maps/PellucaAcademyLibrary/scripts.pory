@@ -123,3 +123,13 @@ script DR_Lib_Enchanters {
     msgbox(format("The fruits of their endless attempts to recreate these lost miracles include the Poké Spheres that fill every trainer's pack, and the badges of the Trials that form the foundation of the Champion Initiative."), MSGBOX_SIGN)
     end
 }
+
+// Pelluca's value plan (user 2026-12-06): the library's watchman
+script DR_Lib_Hoothoot {
+    lock
+    playmoncry(SPECIES_HOOTHOOT, CRY_MODE_NORMAL)
+    msgbox(format("Hoothoot is perched on top of a bookshelf, one eye open, keeping watch over the readers."))
+    waitmoncry
+    release
+    end
+}

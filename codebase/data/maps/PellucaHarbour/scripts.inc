@@ -695,6 +695,46 @@ DR_Finale_Farewell::
 	return
 
 
+DR_PellucaHarbour_Lechonk::
+# 395 "data/maps/PellucaHarbour/scripts.pory"
+	lock
+# 396 "data/maps/PellucaHarbour/scripts.pory"
+	faceplayer
+# 397 "data/maps/PellucaHarbour/scripts.pory"
+	playmoncry SPECIES_LECHONK, CRY_MODE_NORMAL
+# 398 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox DR_PellucaHarbour_Lechonk_Text_0
+# 399 "data/maps/PellucaHarbour/scripts.pory"
+	waitmoncry
+# 400 "data/maps/PellucaHarbour/scripts.pory"
+	applymovement VAR_LAST_TALKED, DR_Finale_Farewell_Movement_1
+# 401 "data/maps/PellucaHarbour/scripts.pory"
+	waitmovement 0
+# 402 "data/maps/PellucaHarbour/scripts.pory"
+	release
+	end
+
+
+DR_PellucaHarbour_Wingull::
+# 407 "data/maps/PellucaHarbour/scripts.pory"
+	lock
+# 408 "data/maps/PellucaHarbour/scripts.pory"
+	faceplayer
+# 409 "data/maps/PellucaHarbour/scripts.pory"
+	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
+# 410 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox DR_PellucaHarbour_Wingull_Text_0
+# 411 "data/maps/PellucaHarbour/scripts.pory"
+	waitmoncry
+# 412 "data/maps/PellucaHarbour/scripts.pory"
+	applymovement VAR_LAST_TALKED, DR_PellucaHarbour_Wingull_Movement_0
+# 413 "data/maps/PellucaHarbour/scripts.pory"
+	waitmovement 0
+# 414 "data/maps/PellucaHarbour/scripts.pory"
+	release
+	end
+
+
 # 23 "data/maps/PellucaHarbour/scripts.pory"
 PellucaHarbour_Arrival_Movement_0:
 # 23 "data/maps/PellucaHarbour/scripts.pory"
@@ -849,6 +889,12 @@ DR_Finale_Farewell_Movement_1:
 DR_Finale_Farewell_Movement_2:
 # 371 "data/maps/PellucaHarbour/scripts.pory"
 	jump_right
+	step_end
+
+# 412 "data/maps/PellucaHarbour/scripts.pory"
+DR_PellucaHarbour_Wingull_Movement_0:
+# 412 "data/maps/PellucaHarbour/scripts.pory"
+	face_left
 	step_end
 
 PellucaHarbour_Arrival_Text_0:
@@ -1103,3 +1149,14 @@ DR_Finale_Farewell_Text_9:
 	.string "Say no more. The day is far too early for\n"
 	.string "tears. Farewell, my boy, and Arceus keep\l"
 	.string "you until we meet again. Take flight!$"
+
+DR_PellucaHarbour_Lechonk_Text_0:
+# 398 "data/maps/PellucaHarbour/scripts.pory"
+	.string "Lechonk is snuffling at the bottom of\n"
+	.string "the tart basket. Its snout is dusted\l"
+	.string "with sugar.$"
+
+DR_PellucaHarbour_Wingull_Text_0:
+# 410 "data/maps/PellucaHarbour/scripts.pory"
+	.string "Wingull eyes the fish crates and waits\n"
+	.string "for someone to look away.$"
