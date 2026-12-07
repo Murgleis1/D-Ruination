@@ -1,34 +1,30 @@
 // ============ DREAMSTONE RUINATION - Pelluca Valley: the student's room in the dormitory (2F) ============
 // Opened once his lost key is back (Pelluca's value plan; user 2026-12-07: Applin gives it to you). Osrid's room's
-// layout. On the desk: a candy for the trouble (Exp. Candy S; see DR_Dorm_StudentDesk), once, and a letter home. Lines: Claude's drafts, [new].
+// layout. On the desk: a candy for the trouble (Exp. Candy S; see DR_Dorm_StudentDesk), once, and a letter home. Lines approved by the user (2026-12-07).
 
 mapscripts PellucaDormitoryStudentRoom_MapScripts {}
 
 script DR_Dorm_StudentDesk {
     lockall
     if (!flag(FLAG_DR_STUDENT_ROOM_CANDY)) {
-        // [new]
-        msgbox(format("A twist of paper sits on the desk. On it, in a careful hand: FOR THE KEY. THANK YOU!"))
-        giveitem(ITEM_EXP_CANDY_S)   // the plan said a Rare Candy; ITEM_RARE_CANDY is the Eternal Candy here (a reusable Key Item), so a single-use candy until the user decides
+            msgbox(format("A twist of paper sits on the desk. On it, in a careful hand: FOR THE KEY. THANK YOU!"))
+        giveitem(ITEM_EXP_CANDY_S)   // user 2026-12-07: Exp. Candy is fine (ITEM_RARE_CANDY is the Eternal Candy here, a reusable Key Item)
         if (var(VAR_RESULT) == TRUE) {
             setflag(FLAG_DR_STUDENT_ROOM_CANDY)
         }
         closemessage
     }
-    // [new]
     msgbox(format("Beside it lies a letter home, not yet sealed.\p“Dear Mam, the Academy is everything I hoped. Headmaster Cadmus knows every student's name, even mine.”\p“If you come for the harvest fair, mind the valley road. There are bandits about this season, and they've grown bold. Your loving son.”"))
     releaseall
     end
 }
 
 script DR_Dorm_StudentBed {
-    // [new]
     msgbox(format("The bed is unmade. A book about House Jalviss lies face down on the pillow, open near the end."))
     end
 }
 
 script DR_Dorm_StudentShelf {
-    // [new]
     msgbox(format("Schoolbooks, mostly, and a jar of pebbles from the Pelluca shore."))
     end
 }

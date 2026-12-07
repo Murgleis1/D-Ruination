@@ -1352,7 +1352,7 @@ script DR_PellucaCity_AppleTree {
         applymovement(LOCALID_DR_APPLIN, moves(emote_exclamation_mark))
         waitmovement(0)
         playse(SE_BALL_BOUNCE_1)
-        // [new]
+        // approved by the user (2026-12-07)
         msgbox(format("Something small and bright drops from the branches, over the fence, and lands at your feet."), MSGBOX_DEFAULT)
         playfanfare(MUS_OBTAIN_ITEM)
         message(format("{PLAYER} found a little brass key!"))
