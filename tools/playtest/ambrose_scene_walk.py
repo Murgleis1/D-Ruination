@@ -41,8 +41,9 @@ def scene_pages(tag):
             continue
         quiet = 0
         shots.append(('%s %d' % (tag, p), f))
-        menu = f[6:20, 156:228].astype(int); left = f[6:20, 4:60].astype(int)
-        if not picked and (menu.min(axis=2) > 200).mean() > 0.5 and (left.min(axis=2) > 200).mean() < 0.3:
+        # (2026-12-06) the menu now stands left of the portrait (its right edge capped at column 17, x 136)
+        menu = f[6:20, 80:132].astype(int); right = f[6:20, 140:150].astype(int)
+        if not picked and (menu.min(axis=2) > 200).mean() > 0.5 and (right.min(axis=2) > 200).mean() < 0.3:
             picked = True
             g.run(30)
             for _ in range(PICK): g.run(3, 'DOWN'); g.run(14)

@@ -56,6 +56,8 @@ script DR_Citadel_Loulan {
         }
         if (var(VAR_RESULT) == TRUE) {
             setflag(FLAG_DR_LOULAN_REWARD_GIVEN)   // (a full pocket keeps the choice open)
+            speakername(NULL)
+            completequest(QUEST_RETRIEVING_THE_RUFFLET)
         }
     } else {
         msgbox(format("Any sign of the Rufflet? Those Marauders can't have gone far."))

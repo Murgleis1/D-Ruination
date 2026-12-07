@@ -20,6 +20,8 @@ mapscripts PellucaIcePath_MapScripts {
                 setvar(VAR_TEMP_1, 1)
             }
         }
+        // the Quest Log: The Frozen Altar begins the first time the passage is entered
+        startquest(QUEST_THE_FROZEN_ALTAR)
     }
     MAP_SCRIPT_ON_RESUME {
         setstepcallback(STEP_CB_SOOTOPOLIS_ICE)
@@ -45,9 +47,11 @@ script PellucaIcePath_EventScript_Solved {
     call(PellucaIcePath_EventScript_SetSolved)
     special(DrawWholeMapView)
     setflag(FLAG_DR_ICE_PATH_SOLVED)
+    completesubquest(QUEST_THE_FROZEN_ALTAR, ALTAR_STEP_ICE)
     releaseall
     end
 }
+
 
 script PellucaIcePath_EventScript_FallThroughIce {
     lockall
@@ -158,6 +162,7 @@ script PellucaIcePath_EventScript_Statue {
     msgbox(gText_PutItemInPocket, MSGBOX_DEFAULT)
     hideitemdescription
     setflag(FLAG_DR_STATUE_AWAKENED)
+    completesubquest(QUEST_THE_FROZEN_ALTAR, ALTAR_STEP_AWAKEN)
     releaseall
     end
 }

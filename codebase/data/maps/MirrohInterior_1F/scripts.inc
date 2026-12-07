@@ -533,6 +533,8 @@ DR_MM_Rubble::
 # 407 "data/maps/MirrohInterior_1F/scripts.pory"
 	setflag FLAG_DR_MM_SHARD_FOUND
 # 408 "data/maps/MirrohInterior_1F/scripts.pory"
+	completesubquest QUEST_CORMORS_LEGACY, LEGACY_STEP_FIRST_SHARD
+# 409 "data/maps/MirrohInterior_1F/scripts.pory"
 	releaseall
 	end
 
@@ -545,31 +547,31 @@ DR_MM_Rubble_2:
 
 
 DR_MM_ExitGate::
-# 414 "data/maps/MirrohInterior_1F/scripts.pory"
+# 415 "data/maps/MirrohInterior_1F/scripts.pory"
 	goto_if_set FLAG_DR_MM_SHARD_FOUND, DR_MM_ExitGate_2
-# 417 "data/maps/MirrohInterior_1F/scripts.pory"
-	lockall
 # 418 "data/maps/MirrohInterior_1F/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, DR_MM_ExitGate_Movement_0
+	lockall
 # 419 "data/maps/MirrohInterior_1F/scripts.pory"
-	waitmovement 0
+	applymovement OBJ_EVENT_ID_PLAYER, DR_MM_ExitGate_Movement_0
 # 420 "data/maps/MirrohInterior_1F/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 421 "data/maps/MirrohInterior_1F/scripts.pory"
-	speakername DR_MM_Rubble_Text_2
-# 422 "data/maps/MirrohInterior_1F/scripts.pory"
-	msgbox DR_MM_ExitGate_Text_0
-# 423 "data/maps/MirrohInterior_1F/scripts.pory"
-	closemessage
-# 424 "data/maps/MirrohInterior_1F/scripts.pory"
-	hideportrait
-# 425 "data/maps/MirrohInterior_1F/scripts.pory"
-	speakername NULL
-# 426 "data/maps/MirrohInterior_1F/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, MirrohInterior_1F_SomberGrunts_Trigger_Movement_8
-# 427 "data/maps/MirrohInterior_1F/scripts.pory"
 	waitmovement 0
+# 421 "data/maps/MirrohInterior_1F/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 422 "data/maps/MirrohInterior_1F/scripts.pory"
+	speakername DR_MM_Rubble_Text_2
+# 423 "data/maps/MirrohInterior_1F/scripts.pory"
+	msgbox DR_MM_ExitGate_Text_0
+# 424 "data/maps/MirrohInterior_1F/scripts.pory"
+	closemessage
+# 425 "data/maps/MirrohInterior_1F/scripts.pory"
+	hideportrait
+# 426 "data/maps/MirrohInterior_1F/scripts.pory"
+	speakername NULL
+# 427 "data/maps/MirrohInterior_1F/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, MirrohInterior_1F_SomberGrunts_Trigger_Movement_8
 # 428 "data/maps/MirrohInterior_1F/scripts.pory"
+	waitmovement 0
+# 429 "data/maps/MirrohInterior_1F/scripts.pory"
 	releaseall
 	end
 
@@ -753,9 +755,9 @@ DR_MM_TortureTrigger_Movement_4:
 	walk_fast_up
 	step_end
 
-# 418 "data/maps/MirrohInterior_1F/scripts.pory"
+# 419 "data/maps/MirrohInterior_1F/scripts.pory"
 DR_MM_ExitGate_Movement_0:
-# 418 "data/maps/MirrohInterior_1F/scripts.pory"
+# 419 "data/maps/MirrohInterior_1F/scripts.pory"
 	face_up
 	step_end
 
@@ -1072,7 +1074,7 @@ DR_MM_Rubble_Text_3:
 	.string "my hand on it... there!$"
 
 DR_MM_ExitGate_Text_0:
-# 422 "data/maps/MirrohInterior_1F/scripts.pory"
+# 423 "data/maps/MirrohInterior_1F/scripts.pory"
 	.string "Wait... I think I just saw something\n"
 	.string "glinting in the rubble at the far end of\l"
 	.string "this passage. I should go investigate\l"

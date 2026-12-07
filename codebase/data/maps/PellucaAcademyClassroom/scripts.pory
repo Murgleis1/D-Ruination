@@ -12,6 +12,12 @@ script DR_Class_Logan {
     speakername("Logan")
     msgbox(format("You'll be the Rainhawk the Headmaster spoke of. Logan Orphel.\pThe Headmaster built this school so trainers would know their Pokémon before they learn to win with them. I ask questions, and I remember who answers them."))
     closemessage
+    speakername(NULL)
+    // the Quest Log: his examinations begin at the first talk (the first one ticks at the Leftovers, with his fight)
+    questmenu(QUEST_MENU_CHECK_UNLOCKED, QUEST_LOGAN_ORPHEL)
+    if (var(VAR_RESULT) == FALSE) {
+        startquest(QUEST_LOGAN_ORPHEL)
+    }
     release
     end
 }

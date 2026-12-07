@@ -93,6 +93,11 @@ script DR_MP_Priest {
     }
     msgbox(format("Bless you. I'll leave for the night and return for you at dawn."))
     closemessage
+    // the Quest Log (once: the vigil can be given up and taken up again)
+    questmenu(QUEST_MENU_CHECK_UNLOCKED, QUEST_THE_MIDNIGHT_CANDLE)
+    if (var(VAR_RESULT) == FALSE) {
+        startquest(QUEST_THE_MIDNIGHT_CANDLE)
+    }
     fadescreen(FADE_TO_BLACK)
     setvar(VAR_DR_CHAPEL_VIGIL, 1)
     warpsilent(MAP_MIRROH_CHAPEL, 8, 10)
@@ -149,6 +154,10 @@ script DR_MC_NightFalls {
     waitmovement(OBJ_EVENT_ID_CAMERA)
     special(RemoveCameraObject)
     setvar(VAR_DR_CHAPEL_VIGIL, 2)
+    subquestmenu(QUEST_MENU_CHECK_COMPLETE, QUEST_THE_MIDNIGHT_CANDLE, CANDLE_STEP_VIGIL)
+    if (var(VAR_RESULT) == FALSE) {
+        completesubquest(QUEST_THE_MIDNIGHT_CANDLE, CANDLE_STEP_VIGIL)
+    }
     releaseall
     end
 }
@@ -206,6 +215,7 @@ script DR_MC_Morning {
     delay(30)
     msgbox(format("So that Litwick was our candle thief. The flames will stay lit throughout the night from now on, Rainhawk. Bless you."))
     closemessage
+    completequest(QUEST_THE_MIDNIGHT_CANDLE)
     setvar(VAR_DR_CHAPEL_VIGIL, 7)
     releaseall
     end

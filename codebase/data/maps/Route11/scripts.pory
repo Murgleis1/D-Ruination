@@ -99,6 +99,7 @@ script DR_R11_Loulan {
     removeobject(LOCALID_R11_LOULAN)
     removeobject(LOCALID_R11_EISCUE)
     setflag(FLAG_DR_HIDE_R11_LOULAN)
+    startquest(QUEST_RETRIEVING_THE_RUFFLET)
     release
     end
 }

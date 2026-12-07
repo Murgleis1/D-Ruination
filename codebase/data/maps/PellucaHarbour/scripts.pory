@@ -85,6 +85,7 @@ script PellucaHarbour_EventScript_Fisherman {
         msgbox(format("A Wimpod, was it? The Sevii fishermen call them shore-scavengers, and a hungry one will strip a net bare before dawn. Here, take my old rod for your trouble. Cast it off any pier or riverbank and see what bites."))
         giveitem(ITEM_OLD_ROD)
         setflag(FLAG_DR_RECEIVED_OLD_ROD)
+        completequest(QUEST_AN_UNEXPECTED_CATCH)
     } elif (flag(FLAG_DR_WIMPOD_QUEST_STARTED)) {
         msgbox(format("It went up into town, I'm sure of it. Look wherever there's fresh water, the fountain first."))
     } elif (!flag(FLAG_DR_CHURCH_BLASTED)) {
@@ -94,6 +95,7 @@ script PellucaHarbour_EventScript_Fisherman {
         msgbox(format("Take these Poké Spheres along. It's quick and slippery, and you'll want a way to hold it."))
         giveitem(ITEM_POKE_BALL, 5)
         setflag(FLAG_DR_WIMPOD_QUEST_STARTED)
+        startquest(QUEST_AN_UNEXPECTED_CATCH)
     }
     closemessage
     applymovement(VAR_LAST_TALKED, moves(face_down))
@@ -156,6 +158,7 @@ script PellucaHarbour_EventScript_EggOldMan {
         setflag(FLAG_DR_BURGLAR_QUEST_STARTED)
         clearflag(FLAG_DR_HIDE_BURGLAR_COIN1)
         addobject(LOCALID_HB_BURGLAR_COIN1)
+        startquest(QUEST_BURGLAR_IN_THE_VALLEY)
     }
     closemessage
     applymovement(LOCALID_HB_EGG_OLD_MAN, moves(face_down))
@@ -198,6 +201,7 @@ script PellucaHarbour_EventScript_ChooseEgg {
     waitfanfare
     setflag(FLAG_DR_BURGLAR_EGG_RECEIVED)
     msgbox(format("Keep it warm and keep walking. An egg like that hatches faster with the road under it."))
+    completequest(QUEST_BURGLAR_IN_THE_VALLEY)
     return
 }
 
@@ -233,6 +237,7 @@ script PellucaHarbour_EventScript_BurglarKey {
     setflag(FLAG_DR_BURGLAR_KEY_FOUND)
     clearflag(FLAG_DR_HIDE_BURGLAR)
     addobject(LOCALID_HB_BURGLAR)
+    completesubquest(QUEST_BURGLAR_IN_THE_VALLEY, BURGLAR_STEP_COINS)
     release
     end
 }
@@ -252,6 +257,8 @@ script PellucaHarbour_EventScript_BurglarBeaten {
     setflag(FLAG_DR_HIDE_BURGLAR)
     setflag(FLAG_DR_BURGLAR_LOOT_RECOVERED)
     msgbox(format("{PLAYER} recovered the old man's purse and house key."))
+    completesubquest(QUEST_BURGLAR_IN_THE_VALLEY, BURGLAR_STEP_CATCH)
+    questmenu(QUEST_MENU_SET_REWARD, QUEST_BURGLAR_IN_THE_VALLEY)
     release
     end
 }

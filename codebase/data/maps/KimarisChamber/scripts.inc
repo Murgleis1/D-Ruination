@@ -62,6 +62,10 @@ DR_KC_Kimaris_4:
 # 64 "data/maps/KimarisChamber/scripts.pory"
 	msgbox DR_KC_Kimaris_Text_10
 # 65 "data/maps/KimarisChamber/scripts.pory"
+	completesubquest QUEST_ROAD_OF_TRIALS, ROAD_STEP_WRAITH
+# 66 "data/maps/KimarisChamber/scripts.pory"
+	call DR_KC_ClawsBadgeStep
+# 67 "data/maps/KimarisChamber/scripts.pory"
 	release
 	end
 
@@ -117,19 +121,34 @@ DR_KC_Kimaris_5:
 
 
 DR_KC_Crowley::
-# 70 "data/maps/KimarisChamber/scripts.pory"
-	lock
-# 71 "data/maps/KimarisChamber/scripts.pory"
-	playmoncry SPECIES_SPIRITOMB, CRY_MODE_NORMAL
 # 72 "data/maps/KimarisChamber/scripts.pory"
-	applymovement LOCALID_CROWLEY, DR_KC_Crowley_Movement_0
+	lock
 # 73 "data/maps/KimarisChamber/scripts.pory"
-	waitmovement 0
+	playmoncry SPECIES_SPIRITOMB, CRY_MODE_NORMAL
 # 74 "data/maps/KimarisChamber/scripts.pory"
-	waitmoncry
+	applymovement LOCALID_CROWLEY, DR_KC_Crowley_Movement_0
 # 75 "data/maps/KimarisChamber/scripts.pory"
+	waitmovement 0
+# 76 "data/maps/KimarisChamber/scripts.pory"
+	waitmoncry
+# 77 "data/maps/KimarisChamber/scripts.pory"
 	release
 	end
+
+
+DR_KC_ClawsBadgeStep::
+# 83 "data/maps/KimarisChamber/scripts.pory"
+	questmenu QUEST_MENU_CHECK_UNLOCKED, QUEST_THE_CLAWS_OF_WINTER
+# 84 "data/maps/KimarisChamber/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq DR_KC_ClawsBadgeStep_2
+DR_KC_ClawsBadgeStep_1:
+	return
+
+DR_KC_ClawsBadgeStep_2:
+# 85 "data/maps/KimarisChamber/scripts.pory"
+	subquestmenu QUEST_MENU_COMPLETE_QUEST, QUEST_THE_CLAWS_OF_WINTER, CLAWS_STEP_BADGE
+	goto DR_KC_ClawsBadgeStep_1
 
 
 # 26 "data/maps/KimarisChamber/scripts.pory"
@@ -186,9 +205,9 @@ DR_KC_Kimaris_Movement_3:
 	face_down
 	step_end
 
-# 72 "data/maps/KimarisChamber/scripts.pory"
+# 74 "data/maps/KimarisChamber/scripts.pory"
 DR_KC_Crowley_Movement_0:
-# 72 "data/maps/KimarisChamber/scripts.pory"
+# 74 "data/maps/KimarisChamber/scripts.pory"
 	jump_in_place_down
 	step_end
 

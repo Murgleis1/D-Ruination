@@ -68,12 +68,12 @@ DR_Citadel_Loulan::
 	goto_if_set FLAG_DR_LOULAN_REWARD_GIVEN, DR_Citadel_Loulan_2
 # 45 "data/maps/TemplarCitadel/scripts.pory"
 	goto_if_set FLAG_DR_RUFFLET_RESCUED, DR_Citadel_Loulan_3
-# 61 "data/maps/TemplarCitadel/scripts.pory"
+# 63 "data/maps/TemplarCitadel/scripts.pory"
 	msgbox DR_Citadel_Loulan_Text_6
 DR_Citadel_Loulan_1:
-# 63 "data/maps/TemplarCitadel/scripts.pory"
+# 65 "data/maps/TemplarCitadel/scripts.pory"
 	speakername NULL
-# 64 "data/maps/TemplarCitadel/scripts.pory"
+# 66 "data/maps/TemplarCitadel/scripts.pory"
 	release
 	end
 
@@ -114,135 +114,139 @@ DR_Citadel_Loulan_8:
 DR_Citadel_Loulan_11:
 # 58 "data/maps/TemplarCitadel/scripts.pory"
 	setflag FLAG_DR_LOULAN_REWARD_GIVEN
+# 59 "data/maps/TemplarCitadel/scripts.pory"
+	speakername NULL
+# 60 "data/maps/TemplarCitadel/scripts.pory"
+	completequest QUEST_RETRIEVING_THE_RUFFLET
 	goto DR_Citadel_Loulan_1
 
 
 DR_Citadel_Eiscue::
-# 69 "data/maps/TemplarCitadel/scripts.pory"
-	lock
-# 70 "data/maps/TemplarCitadel/scripts.pory"
-	faceplayer
 # 71 "data/maps/TemplarCitadel/scripts.pory"
-	playmoncry SPECIES_EISCUE, CRY_MODE_NORMAL
+	lock
 # 72 "data/maps/TemplarCitadel/scripts.pory"
-	waitmoncry
+	faceplayer
 # 73 "data/maps/TemplarCitadel/scripts.pory"
+	playmoncry SPECIES_EISCUE, CRY_MODE_NORMAL
+# 74 "data/maps/TemplarCitadel/scripts.pory"
+	waitmoncry
+# 75 "data/maps/TemplarCitadel/scripts.pory"
 	release
 	end
 
 
 DR_Citadel_Spar::
-# 79 "data/maps/TemplarCitadel/scripts.pory"
-	msgbox DR_Citadel_Spar_Text_0
-# 80 "data/maps/TemplarCitadel/scripts.pory"
-	closemessage
 # 81 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_Spar_Text_0
+# 82 "data/maps/TemplarCitadel/scripts.pory"
+	closemessage
+# 83 "data/maps/TemplarCitadel/scripts.pory"
 	trainerbattle_two_trainers TRAINER_DR_CITADEL_TEMPLAR_BRENNA, DR_Citadel_Spar_Text_1, TRAINER_DR_CITADEL_TEMPLAR_ALDOUS, DR_Citadel_Spar_Text_2
 	return
 
 
 DR_Citadel_Brenna::
-# 85 "data/maps/TemplarCitadel/scripts.pory"
-	lock
-# 86 "data/maps/TemplarCitadel/scripts.pory"
-	faceplayer
 # 87 "data/maps/TemplarCitadel/scripts.pory"
+	lock
+# 88 "data/maps/TemplarCitadel/scripts.pory"
+	faceplayer
+# 89 "data/maps/TemplarCitadel/scripts.pory"
 	checktrainerflag TRAINER_DR_CITADEL_TEMPLAR_BRENNA
 	goto_if 0, DR_Citadel_Brenna_2
 DR_Citadel_Brenna_1:
-# 90 "data/maps/TemplarCitadel/scripts.pory"
+# 92 "data/maps/TemplarCitadel/scripts.pory"
 	msgbox DR_Citadel_Brenna_Text_0
-# 91 "data/maps/TemplarCitadel/scripts.pory"
+# 93 "data/maps/TemplarCitadel/scripts.pory"
 	release
 	end
 
 DR_Citadel_Brenna_2:
-# 88 "data/maps/TemplarCitadel/scripts.pory"
+# 90 "data/maps/TemplarCitadel/scripts.pory"
 	call DR_Citadel_Spar
 	goto DR_Citadel_Brenna_1
 
 
 DR_Citadel_Aldous::
-# 96 "data/maps/TemplarCitadel/scripts.pory"
-	lock
-# 97 "data/maps/TemplarCitadel/scripts.pory"
-	faceplayer
 # 98 "data/maps/TemplarCitadel/scripts.pory"
+	lock
+# 99 "data/maps/TemplarCitadel/scripts.pory"
+	faceplayer
+# 100 "data/maps/TemplarCitadel/scripts.pory"
 	checktrainerflag TRAINER_DR_CITADEL_TEMPLAR_BRENNA
 	goto_if 0, DR_Citadel_Aldous_2
 DR_Citadel_Aldous_1:
-# 101 "data/maps/TemplarCitadel/scripts.pory"
+# 103 "data/maps/TemplarCitadel/scripts.pory"
 	msgbox DR_Citadel_Aldous_Text_0
-# 102 "data/maps/TemplarCitadel/scripts.pory"
+# 104 "data/maps/TemplarCitadel/scripts.pory"
 	release
 	end
 
 DR_Citadel_Aldous_2:
-# 99 "data/maps/TemplarCitadel/scripts.pory"
+# 101 "data/maps/TemplarCitadel/scripts.pory"
 	call DR_Citadel_Spar
 	goto DR_Citadel_Aldous_1
 
 
 DR_Citadel_ArchGuardW::
-# 108 "data/maps/TemplarCitadel/scripts.pory"
-	lock
-# 109 "data/maps/TemplarCitadel/scripts.pory"
-	faceplayer
 # 110 "data/maps/TemplarCitadel/scripts.pory"
-	msgbox DR_Citadel_ArchGuardW_Text_0
+	lock
 # 111 "data/maps/TemplarCitadel/scripts.pory"
+	faceplayer
+# 112 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_ArchGuardW_Text_0
+# 113 "data/maps/TemplarCitadel/scripts.pory"
 	release
 	end
 
 
 DR_Citadel_ArchGuardE::
-# 117 "data/maps/TemplarCitadel/scripts.pory"
-	lock
-# 118 "data/maps/TemplarCitadel/scripts.pory"
-	faceplayer
 # 119 "data/maps/TemplarCitadel/scripts.pory"
-	msgbox DR_Citadel_ArchGuardE_Text_0
+	lock
 # 120 "data/maps/TemplarCitadel/scripts.pory"
+	faceplayer
+# 121 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_ArchGuardE_Text_0
+# 122 "data/maps/TemplarCitadel/scripts.pory"
 	release
 	end
 
 
 DR_Citadel_Handler::
-# 126 "data/maps/TemplarCitadel/scripts.pory"
-	lock
-# 127 "data/maps/TemplarCitadel/scripts.pory"
-	faceplayer
 # 128 "data/maps/TemplarCitadel/scripts.pory"
-	msgbox DR_Citadel_Handler_Text_0
+	lock
 # 129 "data/maps/TemplarCitadel/scripts.pory"
+	faceplayer
+# 130 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_Handler_Text_0
+# 131 "data/maps/TemplarCitadel/scripts.pory"
 	release
 	end
 
 
 DR_Citadel_PadBraviary::
-# 135 "data/maps/TemplarCitadel/scripts.pory"
-	lock
-# 136 "data/maps/TemplarCitadel/scripts.pory"
-	faceplayer
 # 137 "data/maps/TemplarCitadel/scripts.pory"
-	playmoncry SPECIES_BRAVIARY, CRY_MODE_NORMAL
+	lock
 # 138 "data/maps/TemplarCitadel/scripts.pory"
-	msgbox DR_Citadel_PadBraviary_Text_0
+	faceplayer
 # 139 "data/maps/TemplarCitadel/scripts.pory"
-	waitmoncry
+	playmoncry SPECIES_BRAVIARY, CRY_MODE_NORMAL
 # 140 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_PadBraviary_Text_0
+# 141 "data/maps/TemplarCitadel/scripts.pory"
+	waitmoncry
+# 142 "data/maps/TemplarCitadel/scripts.pory"
 	release
 	end
 
 
 DR_Citadel_Pilgrim::
-# 146 "data/maps/TemplarCitadel/scripts.pory"
-	lock
-# 147 "data/maps/TemplarCitadel/scripts.pory"
-	faceplayer
 # 148 "data/maps/TemplarCitadel/scripts.pory"
-	msgbox DR_Citadel_Pilgrim_Text_0
+	lock
 # 149 "data/maps/TemplarCitadel/scripts.pory"
+	faceplayer
+# 150 "data/maps/TemplarCitadel/scripts.pory"
+	msgbox DR_Citadel_Pilgrim_Text_0
+# 151 "data/maps/TemplarCitadel/scripts.pory"
 	release
 	end
 
@@ -290,40 +294,40 @@ DR_Citadel_Loulan_Text_5:
 	.string "Quick Claw$"
 
 DR_Citadel_Loulan_Text_6:
-# 61 "data/maps/TemplarCitadel/scripts.pory"
+# 63 "data/maps/TemplarCitadel/scripts.pory"
 	.string "Any sign of the Rufflet? Those\n"
 	.string "Marauders can't have gone far.$"
 
 DR_Citadel_Spar_Text_0:
-# 79 "data/maps/TemplarCitadel/scripts.pory"
+# 81 "data/maps/TemplarCitadel/scripts.pory"
 	.string "A new face in the yard! This great\n"
 	.string "lubber and I have been trading blows\l"
 	.string "since matins. Stand there and we'll take\l"
 	.string "you on together.$"
 
 DR_Citadel_Spar_Text_1:
-# 81 "data/maps/TemplarCitadel/scripts.pory"
+# 83 "data/maps/TemplarCitadel/scripts.pory"
 	.string "Well fought, stranger.$"
 
 DR_Citadel_Spar_Text_2:
-# 81 "data/maps/TemplarCitadel/scripts.pory"
+# 83 "data/maps/TemplarCitadel/scripts.pory"
 	.string "My shield arm has gone numb.$"
 
 DR_Citadel_Brenna_Text_0:
-# 90 "data/maps/TemplarCitadel/scripts.pory"
+# 92 "data/maps/TemplarCitadel/scripts.pory"
 	.string "Every Templar trains for the field, the\n"
 	.string "priests too. Loulan bested the pair of\l"
 	.string "us last winter with only that Eiscue of\l"
 	.string "hers. Go and tell her we said so.$"
 
 DR_Citadel_Aldous_Text_0:
-# 101 "data/maps/TemplarCitadel/scripts.pory"
+# 103 "data/maps/TemplarCitadel/scripts.pory"
 	.string "Sister Brenna will have me running the\n"
 	.string "wall at dawn for that. Twice round, in\l"
 	.string "the snow. Arceus give me strength.$"
 
 DR_Citadel_ArchGuardW_Text_0:
-# 110 "data/maps/TemplarCitadel/scripts.pory"
+# 112 "data/maps/TemplarCitadel/scripts.pory"
 	.string "Welcome to the Citadel of the Arceus\n"
 	.string "Templar. The church stands at the top\l"
 	.string "of the stair, and the Tavern keeps a\l"
@@ -332,13 +336,13 @@ DR_Citadel_ArchGuardW_Text_0:
 	.string "wherever they please.$"
 
 DR_Citadel_ArchGuardE_Text_0:
-# 119 "data/maps/TemplarCitadel/scripts.pory"
+# 121 "data/maps/TemplarCitadel/scripts.pory"
 	.string "Hold there, knave, and let me look at\n"
 	.string "you. Hm. No grey robe, no dagger up the\l"
 	.string "sleeve. Pass, then, and Arceus keep you.$"
 
 DR_Citadel_Handler_Text_0:
-# 128 "data/maps/TemplarCitadel/scripts.pory"
+# 130 "data/maps/TemplarCitadel/scripts.pory"
 	.string "Easy, girl. This one flew letters to the\n"
 	.string "chapterhouse in Silversun and back in\l"
 	.string "three days. The Archbishop keeps a\l"
@@ -346,11 +350,11 @@ DR_Citadel_Handler_Text_0:
 	.string "are too slow to carry.$"
 
 DR_Citadel_PadBraviary_Text_0:
-# 138 "data/maps/TemplarCitadel/scripts.pory"
+# 140 "data/maps/TemplarCitadel/scripts.pory"
 	.string "Braviary: Kraaah!$"
 
 DR_Citadel_Pilgrim_Text_0:
-# 148 "data/maps/TemplarCitadel/scripts.pory"
+# 150 "data/maps/TemplarCitadel/scripts.pory"
 	.string "I walked up from Mirroh to pray at the\n"
 	.string "four statues. My knees will tell me\l"
 	.string "about it for a week. They say the\l"

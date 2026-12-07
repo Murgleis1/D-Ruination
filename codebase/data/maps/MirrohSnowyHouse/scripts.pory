@@ -23,17 +23,20 @@ script DR_MP_WoodFather {
     }
     if (!flag(FLAG_BADGE01_GET)) {
         msgbox(format("Fair tidings to you, Rainhawk. We moved out from Silversun for the timber trade three years back. It was fairly peaceful for a long time. But in just the past week... “something” murderous has been watching us from outside.\pTwice I've gone outside moments after my son claimed he saw it, and yet there were no tracks. My son has seen it, and his description of it is giving me nightmares. Evil is most certainly afoot, yet the Templars have uncovered no trace of it.\pMy wife and I feel powerless. If something doesn't change soon...\pNo matter what kind of devil or apparition it may be, I must protect my family. If you can show me that you have obtained a Wraith Badge, perhaps I will trust you and request your help with this."))
+        call(DR_MSH_ClawsBegin)
         release
         end
     }
     msgbox(format("Blessings, Rainhawk. You carry the Wraith Badge, I see. Lord Kimaris does not give that lightly, and you have my deepest respects.\pThat... “thing” that has crawled up from out of the woods of Hollow Hill... it still comes to my home after dark and walks the roof above my child's bed.\pWill you stay the night and face it? The Templars have seen no hide or hair of it... but I have a feeling it will not run from you."), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         msgbox(format("Very well. I'll bar the door again tonight. Come back before dark if you change your mind."))
+        call(DR_MSH_ClawsBegin)
         release
         end
     }
     msgbox(format("Many thanks, Rainhawk. Wait here awhile and it should appear outside. Break bread with us in the meantime."))
     closemessage
+    call(DR_MSH_ClawsBegin)
     fadescreen(FADE_TO_BLACK)
     setvar(VAR_DR_DELIKLAWS, 1)
     warpsilent(MAP_MIRROH_SNOWY_HOUSE, 7, 4)
@@ -86,8 +89,23 @@ script DR_MSH_Dawn {
     delay(30)
     call(DR_MSH_FatherAfter)
     addvar(VAR_DR_DELIKLAWS, 3)
+    // done however the night went: caught, exorcised, or fled into the pines (user 2026-12-06: proceed)
+    completequest(QUEST_THE_CLAWS_OF_WINTER)
     releaseall
     end
+}
+
+// The Quest Log (user 2026-12-06): The Claws of Winter begins when the woodsman tells of the thing watching his
+// family; its first step (the Wraith Badge) is ticked quietly if the badge is already held.
+script DR_MSH_ClawsBegin {
+    questmenu(QUEST_MENU_CHECK_UNLOCKED, QUEST_THE_CLAWS_OF_WINTER)
+    if (var(VAR_RESULT) == FALSE) {
+        startquest(QUEST_THE_CLAWS_OF_WINTER)
+    }
+    if (flag(FLAG_BADGE01_GET)) {
+        subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_THE_CLAWS_OF_WINTER, CLAWS_STEP_BADGE)
+    }
+    return
 }
 
 script DR_MSH_FatherAfter {

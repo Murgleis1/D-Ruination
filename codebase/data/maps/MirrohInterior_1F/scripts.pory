@@ -405,6 +405,7 @@ script DR_MM_Rubble {
     speakername(NULL)
     giveitem(ITEM_DREAMSTONE_SHARD)
     setflag(FLAG_DR_MM_SHARD_FOUND)
+    completesubquest(QUEST_CORMORS_LEGACY, LEGACY_STEP_FIRST_SHARD)
     releaseall
     end
 }

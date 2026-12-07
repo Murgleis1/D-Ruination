@@ -1909,28 +1909,22 @@
     .endm
 
     @ Starts the specified quest.
+	@ DR (user 2026-12-06): a quest begins quietly (it simply appears in the Quest Log); only its end is announced
 	.macro startquest quest:req
-	closemessage
-	delay 30
 	questmenu QUEST_MENU_SET_ACTIVE, \quest
-	questmenu QUEST_MENU_BUFFER_QUEST_NAME \quest
-    bufferstring 1 gText_QuestActive
-	playfanfare MUS_LEVEL_UP
-	msgbox gText_QuestAnnounce, MSGBOX_SIGN
-	waitfanfare
 	.endm
 
     @ Completes the specified quest.
 	.macro completequest quest:req
 	closemessage
+	speakername 0    @ DR: the quest lines are Osrid's own, in a plain box with no nameplate
 	delay 30
 	questmenu QUEST_MENU_COMPLETE_QUEST, \quest
 	questmenu QUEST_MENU_BUFFER_QUEST_NAME \quest
     bufferstring 1 gText_QuestComplete
 	playfanfare MUS_SLOTS_WIN
-	message gText_QuestAnnounce
+	msgbox gText_QuestAnnounce, MSGBOX_SIGN    @ DR: as startquest (DM's left its box open and released the player)
 	waitfanfare
-	release
 	.endm
 
 .macro goto_if_quest_inactive quest:req, dest:req
@@ -2013,14 +2007,9 @@
     call_if_eq VAR_RESULT, FALSE, \dest
     .endm
 
+	@ DR (user 2026-12-06): a step is ticked quietly; only a quest's beginning and end are announced
 	.macro completesubquest quest:req, subquest:req
-	closemessage
 	subquestmenu QUEST_MENU_COMPLETE_QUEST, \quest, \subquest
-	questmenu QUEST_MENU_BUFFER_QUEST_NAME \quest
-    bufferstring 1 gText_QuestUpdated
-	playfanfare MUS_LEVEL_UP
-	msgbox gText_QuestAnnounce, MSGBOX_SIGN
-	waitfanfare
 	.endm
 
     .macro goto_if_subquest_complete parent:req,child:req, dest:req

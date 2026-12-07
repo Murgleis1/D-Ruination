@@ -62,6 +62,8 @@ script DR_KC_Kimaris {
     giveitem(ITEM_TM18)
     speakername("Kimaris")
     msgbox(format("The guard at the fork on Route 13 will let you up the trail to Mt. Mirroh now. Call on Archbishop Ambrose at Templar Citadel before you climb. The dead have been more restless than usual, and I believe the trouble lies with that group in the grey robes. They are guided by a terrible power, though the true shape of it escapes my sight. You have my permission to ascend to Mt. Mirroh's peak and investigate. Report what you learn to me upon your return and we'll speak with Cadmus and Ambrose afterwards."))
+    completesubquest(QUEST_ROAD_OF_TRIALS, ROAD_STEP_WRAITH)
+    call(DR_KC_ClawsBadgeStep)
     release
     end
 }
@@ -74,4 +76,13 @@ script DR_KC_Crowley {
     waitmoncry
     release
     end
+}
+
+// The Quest Log: the Wraith Badge is also The Claws of Winter's first step, ticked quietly if that quest is begun
+script DR_KC_ClawsBadgeStep {
+    questmenu(QUEST_MENU_CHECK_UNLOCKED, QUEST_THE_CLAWS_OF_WINTER)
+    if (var(VAR_RESULT) == TRUE) {
+        subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_THE_CLAWS_OF_WINTER, CLAWS_STEP_BADGE)
+    }
+    return
 }

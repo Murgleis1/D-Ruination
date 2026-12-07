@@ -3201,6 +3201,10 @@ bool8 ScrCmd_questmenu(struct ScriptContext *ctx)
         QuestMenu_GetSetQuestState(questId, FLAG_SET_UNLOCKED);
         break;
     case QUEST_MENU_SET_ACTIVE:
+        // DR: startquest is silent and may run again (a map's load, a vigil taken up twice): a finished quest stays
+        // finished, and one waiting on its reward keeps waiting
+        if (QuestMenu_GetSetQuestState(questId, FLAG_GET_COMPLETED) || QuestMenu_GetSetQuestState(questId, FLAG_GET_REWARD))
+            break;
         QuestMenu_GetSetQuestState(questId, FLAG_SET_UNLOCKED);
         QuestMenu_GetSetQuestState(questId, FLAG_SET_ACTIVE);
         break;
@@ -3240,8 +3244,24 @@ bool8 ScrCmd_questmenu(struct ScriptContext *ctx)
             gSpecialVar_Result = FALSE;
         break;
     case QUEST_MENU_BUFFER_QUEST_NAME:
-            QuestMenu_CopyQuestName(gStringVar1, questId);
+    {
+        // DR: "The quest <name>" on the first line when it fits; else the name on its own line, and the box
+        // scrolls for the line after it (gText_QuestAnnounce)
+        static const u8 sNewLine[] = _("\n");
+        static const u8 sScroll[] = _("\l");
+        static const u8 sTheQuest[] = _("The quest ");
+        QuestMenu_CopyQuestName(gStringVar1, questId);
+        if (GetStringWidth(FONT_NORMAL, sTheQuest, 0) + GetStringWidth(FONT_NORMAL, gStringVar1, 0) <= 208)
+        {
+            StringCopy(gStringVar3, sNewLine);
+        }
+        else
+        {
+            StringCopy(gStringVar3, sScroll);
+            QuestMenu_CopyQuestName(StringCopy(gStringVar1, sNewLine), questId);
+        }
         break;
+    }
     }
     
     return TRUE;

@@ -2473,8 +2473,6 @@ extern const u8 gText_Beauty3[];
 //generic strings
 extern const u8 gText_QuestAnnounce[];
 extern const u8 gText_QuestComplete[];
-extern const u8 gText_QuestActive[];
-extern const u8 gText_QuestUpdated[];
 
 //names
 extern const u8 gText_SideQuestName_1[];

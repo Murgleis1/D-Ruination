@@ -151,6 +151,7 @@ def part_b():
         for _ in range(3): step(g, 'LEFT'); g.run(5)
         g.run(60); snap('through the west gate')
         check('the west gate lets him through to Route 11', where(g)[1] != (2, 5))
+        open(SD + '/end_b.state', 'wb').write(gzip.compress(bytes(g.state())))   # (2026-12-06: the Quest Log check)
     finally:
         sheet(shots, OUT + '/ingame_escape_B.png')
     print('ALL OK' if ok else 'PROBLEM')

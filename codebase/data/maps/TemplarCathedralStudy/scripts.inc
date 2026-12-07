@@ -217,6 +217,8 @@ DR_Study_AmbroseScene_1:
 # 117 "data/maps/TemplarCathedralStudy/scripts.pory"
 	waitmovement 0
 # 118 "data/maps/TemplarCathedralStudy/scripts.pory"
+	completequest QUEST_THE_FROZEN_ALTAR
+# 119 "data/maps/TemplarCathedralStudy/scripts.pory"
 	releaseall
 	end
 
@@ -232,33 +234,33 @@ DR_Study_AmbroseScene_4:
 
 
 DR_Study_Ambrose::
-# 124 "data/maps/TemplarCathedralStudy/scripts.pory"
-	lock
 # 125 "data/maps/TemplarCathedralStudy/scripts.pory"
-	speakername DR_Study_AmbroseScene_Text_0
+	lock
 # 126 "data/maps/TemplarCathedralStudy/scripts.pory"
-	showportrait PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL
+	speakername DR_Study_AmbroseScene_Text_0
 # 127 "data/maps/TemplarCathedralStudy/scripts.pory"
-	msgbox DR_Study_Ambrose_Text_0
+	showportrait PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL
 # 128 "data/maps/TemplarCathedralStudy/scripts.pory"
-	hideportrait
+	msgbox DR_Study_Ambrose_Text_0
 # 129 "data/maps/TemplarCathedralStudy/scripts.pory"
-	speakername NULL
+	hideportrait
 # 130 "data/maps/TemplarCathedralStudy/scripts.pory"
-	closemessage
+	speakername NULL
 # 131 "data/maps/TemplarCathedralStudy/scripts.pory"
+	closemessage
+# 132 "data/maps/TemplarCathedralStudy/scripts.pory"
 	release
 	end
 
 
 DR_Study_Clerk::
-# 139 "data/maps/TemplarCathedralStudy/scripts.pory"
-	lock
 # 140 "data/maps/TemplarCathedralStudy/scripts.pory"
-	faceplayer
+	lock
 # 141 "data/maps/TemplarCathedralStudy/scripts.pory"
-	msgbox DR_Study_Clerk_Text_0
+	faceplayer
 # 142 "data/maps/TemplarCathedralStudy/scripts.pory"
+	msgbox DR_Study_Clerk_Text_0
+# 143 "data/maps/TemplarCathedralStudy/scripts.pory"
 	release
 	end
 
@@ -468,7 +470,7 @@ DR_Study_AmbroseScene_Text_16:
 	.string "heretics.$"
 
 DR_Study_Ambrose_Text_0:
-# 127 "data/maps/TemplarCathedralStudy/scripts.pory"
+# 128 "data/maps/TemplarCathedralStudy/scripts.pory"
 	.string "The Opal sits in the Sanctum now, under\n"
 	.string "guard day and night. I've been up to\l"
 	.string "look at it four times since vespers.\l"
@@ -477,7 +479,7 @@ DR_Study_Ambrose_Text_0:
 	.string "the mountain may swallow up a man.$"
 
 DR_Study_Clerk_Text_0:
-# 141 "data/maps/TemplarCathedralStudy/scripts.pory"
+# 142 "data/maps/TemplarCathedralStudy/scripts.pory"
 	.string "His Grace is away from the Citadel and\n"
 	.string "left word that his letters must wait for\l"
 	.string "him. I can take a message. The pile on\l"

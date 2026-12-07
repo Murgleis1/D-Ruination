@@ -115,6 +115,7 @@ script DR_Study_AmbroseScene {
     removeobject(4)
     applymovement(OBJ_EVENT_ID_PLAYER, moves(set_visible walk_down face_up))
     waitmovement(0)
+    completequest(QUEST_THE_FROZEN_ALTAR)
     releaseall
     end
 }

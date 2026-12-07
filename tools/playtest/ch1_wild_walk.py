@@ -95,6 +95,11 @@ def go_wild(mapname, target, tries=200):
         for s in path:
             before = where(g)[0]; step(g, s)
             if cb2() != CB2_OVERWORLD: battle(mapname, 'land'); break
+            if where(g)[0] == before:            # (2026-12-06) a box may be waiting (a Quest Log line): B through it
+                for _b in range(4):
+                    g.tap('B'); g.run(30)
+                step(g, s)
+                if cb2() != CB2_OVERWORLD: battle(mapname, 'land'); break
             if where(g)[0] == before:            # a cell the grid can't tell is closed from this side (stairs' sides)
                 dx, dy = {'RIGHT': (1, 0), 'LEFT': (-1, 0), 'DOWN': (0, 1), 'UP': (0, -1)}[s]
                 blocked.add((before[0] + dx, before[1] + dy)); g.run(30); break

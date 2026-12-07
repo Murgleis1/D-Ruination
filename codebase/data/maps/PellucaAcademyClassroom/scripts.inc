@@ -14,42 +14,55 @@ DR_Class_Logan::
 # 14 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	closemessage
 # 15 "data/maps/PellucaAcademyClassroom/scripts.pory"
+	speakername NULL
+# 17 "data/maps/PellucaAcademyClassroom/scripts.pory"
+	questmenu QUEST_MENU_CHECK_UNLOCKED, QUEST_LOGAN_ORPHEL
+# 18 "data/maps/PellucaAcademyClassroom/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq DR_Class_Logan_2
+DR_Class_Logan_1:
+# 21 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	release
 	end
 
+DR_Class_Logan_2:
+# 19 "data/maps/PellucaAcademyClassroom/scripts.pory"
+	startquest QUEST_LOGAN_ORPHEL
+	goto DR_Class_Logan_1
+
 
 DR_Class_StudentA::
-# 20 "data/maps/PellucaAcademyClassroom/scripts.pory"
+# 26 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	lock
-# 21 "data/maps/PellucaAcademyClassroom/scripts.pory"
+# 27 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	msgbox DR_Class_StudentA_Text_0
-# 22 "data/maps/PellucaAcademyClassroom/scripts.pory"
+# 28 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	closemessage
-# 23 "data/maps/PellucaAcademyClassroom/scripts.pory"
+# 29 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	release
 	end
 
 
 DR_Class_StudentB::
-# 28 "data/maps/PellucaAcademyClassroom/scripts.pory"
+# 34 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	lock
-# 29 "data/maps/PellucaAcademyClassroom/scripts.pory"
+# 35 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	msgbox DR_Class_StudentB_Text_0
-# 30 "data/maps/PellucaAcademyClassroom/scripts.pory"
+# 36 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	closemessage
-# 31 "data/maps/PellucaAcademyClassroom/scripts.pory"
+# 37 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	release
 	end
 
 
 DR_Class_StudentC::
-# 36 "data/maps/PellucaAcademyClassroom/scripts.pory"
+# 42 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	lock
-# 37 "data/maps/PellucaAcademyClassroom/scripts.pory"
+# 43 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	msgbox DR_Class_StudentC_Text_0
-# 38 "data/maps/PellucaAcademyClassroom/scripts.pory"
+# 44 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	closemessage
-# 39 "data/maps/PellucaAcademyClassroom/scripts.pory"
+# 45 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	release
 	end
 
@@ -69,20 +82,20 @@ DR_Class_Logan_Text_1:
 	.string "answers them.$"
 
 DR_Class_StudentA_Text_0:
-# 21 "data/maps/PellucaAcademyClassroom/scripts.pory"
+# 27 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	.string "Master Orphel calls on whoever looks\n"
 	.string "least ready. I make a point of always\l"
 	.string "looking ready.$"
 
 DR_Class_StudentB_Text_0:
-# 29 "data/maps/PellucaAcademyClassroom/scripts.pory"
+# 35 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	.string "Master Orphel took top honours in the\n"
 	.string "Headmaster's first class. He's the last\l"
 	.string "of House Orphel, and all that old name\l"
 	.string "rests on him alone.$"
 
 DR_Class_StudentC_Text_0:
-# 37 "data/maps/PellucaAcademyClassroom/scripts.pory"
+# 43 "data/maps/PellucaAcademyClassroom/scripts.pory"
 	.string "I still can't see why a Ghost shrugs off\n"
 	.string "a Normal blow.\p"
 	.string "They say Baron Kimaris coos at his\n"

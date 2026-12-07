@@ -180,15 +180,21 @@ DR_MP_Priest_4:
 	msgbox DR_MP_Priest_Text_4
 # 95 "data/maps/MirrohChapel/scripts.pory"
 	closemessage
-# 96 "data/maps/MirrohChapel/scripts.pory"
-	fadescreen FADE_TO_BLACK
 # 97 "data/maps/MirrohChapel/scripts.pory"
-	setvar VAR_DR_CHAPEL_VIGIL, 1
+	questmenu QUEST_MENU_CHECK_UNLOCKED, QUEST_THE_MIDNIGHT_CANDLE
 # 98 "data/maps/MirrohChapel/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq DR_MP_Priest_11
+DR_MP_Priest_10:
+# 101 "data/maps/MirrohChapel/scripts.pory"
+	fadescreen FADE_TO_BLACK
+# 102 "data/maps/MirrohChapel/scripts.pory"
+	setvar VAR_DR_CHAPEL_VIGIL, 1
+# 103 "data/maps/MirrohChapel/scripts.pory"
 	warpsilent MAP_MIRROH_CHAPEL, 8, 10
-# 99 "data/maps/MirrohChapel/scripts.pory"
+# 104 "data/maps/MirrohChapel/scripts.pory"
 	waitstate
-# 100 "data/maps/MirrohChapel/scripts.pory"
+# 105 "data/maps/MirrohChapel/scripts.pory"
 	release
 	end
 
@@ -213,382 +219,400 @@ DR_MP_Priest_8:
 	release
 	end
 
+DR_MP_Priest_11:
+# 99 "data/maps/MirrohChapel/scripts.pory"
+	startquest QUEST_THE_MIDNIGHT_CANDLE
+	goto DR_MP_Priest_10
+
 
 DR_MC_NightFalls::
-# 106 "data/maps/MirrohChapel/scripts.pory"
-	lockall
-# 107 "data/maps/MirrohChapel/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, DR_MC_NightFalls_Movement_0
-# 108 "data/maps/MirrohChapel/scripts.pory"
-	waitmovement 0
-# 109 "data/maps/MirrohChapel/scripts.pory"
-	delay 40
-# 110 "data/maps/MirrohChapel/scripts.pory"
-	msgbox DR_MC_NightFalls_Text_0
 # 111 "data/maps/MirrohChapel/scripts.pory"
-	closemessage
+	lockall
 # 112 "data/maps/MirrohChapel/scripts.pory"
-	special SpawnCameraObject
+	applymovement OBJ_EVENT_ID_PLAYER, DR_MC_NightFalls_Movement_0
 # 113 "data/maps/MirrohChapel/scripts.pory"
-	applymovement OBJ_EVENT_ID_CAMERA, DR_MC_NightFalls_Movement_1
+	waitmovement 0
 # 114 "data/maps/MirrohChapel/scripts.pory"
-	waitmovement OBJ_EVENT_ID_CAMERA
+	delay 40
 # 115 "data/maps/MirrohChapel/scripts.pory"
-	delay 30
+	msgbox DR_MC_NightFalls_Text_0
 # 116 "data/maps/MirrohChapel/scripts.pory"
-	playse SE_M_MIST
+	closemessage
 # 117 "data/maps/MirrohChapel/scripts.pory"
-	setmetatile 4, 1, 0x268, TRUE
+	special SpawnCameraObject
 # 118 "data/maps/MirrohChapel/scripts.pory"
-	special DrawWholeMapView
+	applymovement OBJ_EVENT_ID_CAMERA, DR_MC_NightFalls_Movement_1
 # 119 "data/maps/MirrohChapel/scripts.pory"
-	delay 45
+	waitmovement OBJ_EVENT_ID_CAMERA
 # 120 "data/maps/MirrohChapel/scripts.pory"
-	playse SE_M_MIST
+	delay 30
 # 121 "data/maps/MirrohChapel/scripts.pory"
-	setmetatile 12, 1, 0x268, TRUE
+	playse SE_M_MIST
 # 122 "data/maps/MirrohChapel/scripts.pory"
-	special DrawWholeMapView
+	setmetatile 4, 1, 0x268, TRUE
 # 123 "data/maps/MirrohChapel/scripts.pory"
-	delay 45
-# 124 "data/maps/MirrohChapel/scripts.pory"
-	playse SE_M_MIST
-# 125 "data/maps/MirrohChapel/scripts.pory"
-	setmetatile 4, 5, 0x269, FALSE
-# 126 "data/maps/MirrohChapel/scripts.pory"
 	special DrawWholeMapView
-# 127 "data/maps/MirrohChapel/scripts.pory"
-	delay 35
-# 128 "data/maps/MirrohChapel/scripts.pory"
+# 124 "data/maps/MirrohChapel/scripts.pory"
+	delay 45
+# 125 "data/maps/MirrohChapel/scripts.pory"
 	playse SE_M_MIST
+# 126 "data/maps/MirrohChapel/scripts.pory"
+	setmetatile 12, 1, 0x268, TRUE
+# 127 "data/maps/MirrohChapel/scripts.pory"
+	special DrawWholeMapView
+# 128 "data/maps/MirrohChapel/scripts.pory"
+	delay 45
 # 129 "data/maps/MirrohChapel/scripts.pory"
-	setmetatile 6, 5, 0x26B, FALSE
+	playse SE_M_MIST
 # 130 "data/maps/MirrohChapel/scripts.pory"
-	setmetatile 6, 6, 0x26D, TRUE
+	setmetatile 4, 5, 0x269, FALSE
 # 131 "data/maps/MirrohChapel/scripts.pory"
 	special DrawWholeMapView
 # 132 "data/maps/MirrohChapel/scripts.pory"
-	delay 30
+	delay 35
 # 133 "data/maps/MirrohChapel/scripts.pory"
 	playse SE_M_MIST
 # 134 "data/maps/MirrohChapel/scripts.pory"
-	setmetatile 10, 5, 0x26C, FALSE
+	setmetatile 6, 5, 0x26B, FALSE
 # 135 "data/maps/MirrohChapel/scripts.pory"
-	setmetatile 9, 6, 0x26E, TRUE
+	setmetatile 6, 6, 0x26D, TRUE
 # 136 "data/maps/MirrohChapel/scripts.pory"
 	special DrawWholeMapView
 # 137 "data/maps/MirrohChapel/scripts.pory"
-	delay 60
+	delay 30
 # 138 "data/maps/MirrohChapel/scripts.pory"
 	playse SE_M_MIST
 # 139 "data/maps/MirrohChapel/scripts.pory"
-	setmetatile 12, 5, 0x26A, FALSE
+	setmetatile 10, 5, 0x26C, FALSE
 # 140 "data/maps/MirrohChapel/scripts.pory"
-	clearflag FLAG_TEMP_12
+	setmetatile 9, 6, 0x26E, TRUE
 # 141 "data/maps/MirrohChapel/scripts.pory"
-	addobject 4
-# 142 "data/maps/MirrohChapel/scripts.pory"
 	special DrawWholeMapView
+# 142 "data/maps/MirrohChapel/scripts.pory"
+	delay 60
 # 143 "data/maps/MirrohChapel/scripts.pory"
-	waitse
+	playse SE_M_MIST
 # 144 "data/maps/MirrohChapel/scripts.pory"
-	playse SE_M_CONFUSE_RAY
+	setmetatile 12, 5, 0x26A, FALSE
 # 145 "data/maps/MirrohChapel/scripts.pory"
-	delay 50
+	clearflag FLAG_TEMP_12
 # 146 "data/maps/MirrohChapel/scripts.pory"
-	msgbox DR_MC_NightFalls_Text_1
+	addobject 4
 # 147 "data/maps/MirrohChapel/scripts.pory"
-	closemessage
+	special DrawWholeMapView
 # 148 "data/maps/MirrohChapel/scripts.pory"
-	applymovement OBJ_EVENT_ID_CAMERA, DR_MC_NightFalls_Movement_2
+	waitse
 # 149 "data/maps/MirrohChapel/scripts.pory"
-	waitmovement OBJ_EVENT_ID_CAMERA
+	playse SE_M_CONFUSE_RAY
 # 150 "data/maps/MirrohChapel/scripts.pory"
-	special RemoveCameraObject
+	delay 50
 # 151 "data/maps/MirrohChapel/scripts.pory"
-	setvar VAR_DR_CHAPEL_VIGIL, 2
+	msgbox DR_MC_NightFalls_Text_1
 # 152 "data/maps/MirrohChapel/scripts.pory"
+	closemessage
+# 153 "data/maps/MirrohChapel/scripts.pory"
+	applymovement OBJ_EVENT_ID_CAMERA, DR_MC_NightFalls_Movement_2
+# 154 "data/maps/MirrohChapel/scripts.pory"
+	waitmovement OBJ_EVENT_ID_CAMERA
+# 155 "data/maps/MirrohChapel/scripts.pory"
+	special RemoveCameraObject
+# 156 "data/maps/MirrohChapel/scripts.pory"
+	setvar VAR_DR_CHAPEL_VIGIL, 2
+# 157 "data/maps/MirrohChapel/scripts.pory"
+	subquestmenu QUEST_MENU_CHECK_COMPLETE, QUEST_THE_MIDNIGHT_CANDLE, CANDLE_STEP_VIGIL
+# 158 "data/maps/MirrohChapel/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq DR_MC_NightFalls_2
+DR_MC_NightFalls_1:
+# 161 "data/maps/MirrohChapel/scripts.pory"
 	releaseall
 	end
 
+DR_MC_NightFalls_2:
+# 159 "data/maps/MirrohChapel/scripts.pory"
+	completesubquest QUEST_THE_MIDNIGHT_CANDLE, CANDLE_STEP_VIGIL
+	goto DR_MC_NightFalls_1
+
 
 DR_MC_Flame::
-# 158 "data/maps/MirrohChapel/scripts.pory"
+# 167 "data/maps/MirrohChapel/scripts.pory"
 	lock
-# 159 "data/maps/MirrohChapel/scripts.pory"
+# 168 "data/maps/MirrohChapel/scripts.pory"
 	compare VAR_DR_CHAPEL_VIGIL, 5
 	goto_if_eq DR_MC_Flame_2
-# 179 "data/maps/MirrohChapel/scripts.pory"
+# 188 "data/maps/MirrohChapel/scripts.pory"
 	msgbox DR_MC_Flame_Text_1
-# 180 "data/maps/MirrohChapel/scripts.pory"
+# 189 "data/maps/MirrohChapel/scripts.pory"
 	closemessage
-# 181 "data/maps/MirrohChapel/scripts.pory"
+# 190 "data/maps/MirrohChapel/scripts.pory"
 	playse SE_M_FAINT_ATTACK
-# 182 "data/maps/MirrohChapel/scripts.pory"
-	switch VAR_DR_CHAPEL_VIGIL
-# 183 "data/maps/MirrohChapel/scripts.pory"
-	case 2, DR_MC_Flame_6
-# 187 "data/maps/MirrohChapel/scripts.pory"
-	case 3, DR_MC_Flame_7
 # 191 "data/maps/MirrohChapel/scripts.pory"
+	switch VAR_DR_CHAPEL_VIGIL
+# 192 "data/maps/MirrohChapel/scripts.pory"
+	case 2, DR_MC_Flame_6
+# 196 "data/maps/MirrohChapel/scripts.pory"
+	case 3, DR_MC_Flame_7
+# 200 "data/maps/MirrohChapel/scripts.pory"
 	case 4, DR_MC_Flame_8
 DR_MC_Flame_4:
-# 196 "data/maps/MirrohChapel/scripts.pory"
+# 205 "data/maps/MirrohChapel/scripts.pory"
 	addvar VAR_DR_CHAPEL_VIGIL, 1
-# 197 "data/maps/MirrohChapel/scripts.pory"
+# 206 "data/maps/MirrohChapel/scripts.pory"
 	release
 	end
 
 DR_MC_Flame_2:
-# 160 "data/maps/MirrohChapel/scripts.pory"
+# 169 "data/maps/MirrohChapel/scripts.pory"
 	msgbox DR_MC_Flame_Text_0
-# 161 "data/maps/MirrohChapel/scripts.pory"
+# 170 "data/maps/MirrohChapel/scripts.pory"
 	closemessage
-# 162 "data/maps/MirrohChapel/scripts.pory"
+# 171 "data/maps/MirrohChapel/scripts.pory"
 	playmoncry SPECIES_LITWICK, CRY_MODE_ENCOUNTER
-# 163 "data/maps/MirrohChapel/scripts.pory"
+# 172 "data/maps/MirrohChapel/scripts.pory"
 	waitmoncry
-# 164 "data/maps/MirrohChapel/scripts.pory"
+# 173 "data/maps/MirrohChapel/scripts.pory"
 	setwildbattle SPECIES_LITWICK, 15
-# 165 "data/maps/MirrohChapel/scripts.pory"
+# 174 "data/maps/MirrohChapel/scripts.pory"
 	dowildbattle
-# 166 "data/maps/MirrohChapel/scripts.pory"
+# 175 "data/maps/MirrohChapel/scripts.pory"
 	specialvar VAR_RESULT, GetBattleOutcome
-# 167 "data/maps/MirrohChapel/scripts.pory"
+# 176 "data/maps/MirrohChapel/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_WON
 	goto_if_eq DR_MC_Flame_10
-# 167 "data/maps/MirrohChapel/scripts.pory"
+# 176 "data/maps/MirrohChapel/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_CAUGHT
 	goto_if_eq DR_MC_Flame_10
 DR_MC_Flame_9:
-# 176 "data/maps/MirrohChapel/scripts.pory"
+# 185 "data/maps/MirrohChapel/scripts.pory"
 	release
 	end
 
 DR_MC_Flame_6:
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	applymovement 4, DR_MC_Flame_Movement_0
-# 185 "data/maps/MirrohChapel/scripts.pory"
+# 194 "data/maps/MirrohChapel/scripts.pory"
 	waitmovement 4
-# 186 "data/maps/MirrohChapel/scripts.pory"
+# 195 "data/maps/MirrohChapel/scripts.pory"
 	setobjectxyperm 4, 1, 12
 	goto DR_MC_Flame_4
 
 DR_MC_Flame_7:
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	applymovement 4, DR_MC_Flame_Movement_1
-# 189 "data/maps/MirrohChapel/scripts.pory"
+# 198 "data/maps/MirrohChapel/scripts.pory"
 	waitmovement 4
-# 190 "data/maps/MirrohChapel/scripts.pory"
+# 199 "data/maps/MirrohChapel/scripts.pory"
 	setobjectxyperm 4, 15, 17
 	goto DR_MC_Flame_4
 
 DR_MC_Flame_8:
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	applymovement 4, DR_MC_Flame_Movement_2
-# 193 "data/maps/MirrohChapel/scripts.pory"
+# 202 "data/maps/MirrohChapel/scripts.pory"
 	waitmovement 4
-# 194 "data/maps/MirrohChapel/scripts.pory"
+# 203 "data/maps/MirrohChapel/scripts.pory"
 	setobjectxyperm 4, 16, 3
 	goto DR_MC_Flame_4
 
 DR_MC_Flame_10:
-# 168 "data/maps/MirrohChapel/scripts.pory"
+# 177 "data/maps/MirrohChapel/scripts.pory"
 	setflag FLAG_TEMP_12
-# 169 "data/maps/MirrohChapel/scripts.pory"
+# 178 "data/maps/MirrohChapel/scripts.pory"
 	removeobject 4
-# 170 "data/maps/MirrohChapel/scripts.pory"
+# 179 "data/maps/MirrohChapel/scripts.pory"
 	setvar VAR_DR_CHAPEL_VIGIL, 6
-# 171 "data/maps/MirrohChapel/scripts.pory"
+# 180 "data/maps/MirrohChapel/scripts.pory"
 	fadescreen FADE_TO_BLACK
-# 172 "data/maps/MirrohChapel/scripts.pory"
+# 181 "data/maps/MirrohChapel/scripts.pory"
 	delay 60
-# 173 "data/maps/MirrohChapel/scripts.pory"
+# 182 "data/maps/MirrohChapel/scripts.pory"
 	warpsilent MAP_MIRROH_CHAPEL, 9, 9
-# 174 "data/maps/MirrohChapel/scripts.pory"
+# 183 "data/maps/MirrohChapel/scripts.pory"
 	waitstate
 	goto DR_MC_Flame_9
 
 
 DR_MC_Morning::
-# 203 "data/maps/MirrohChapel/scripts.pory"
+# 212 "data/maps/MirrohChapel/scripts.pory"
 	lockall
-# 204 "data/maps/MirrohChapel/scripts.pory"
+# 213 "data/maps/MirrohChapel/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, DR_MC_NightFalls_Movement_0
-# 205 "data/maps/MirrohChapel/scripts.pory"
+# 214 "data/maps/MirrohChapel/scripts.pory"
 	waitmovement 0
-# 206 "data/maps/MirrohChapel/scripts.pory"
+# 215 "data/maps/MirrohChapel/scripts.pory"
 	delay 30
-# 207 "data/maps/MirrohChapel/scripts.pory"
+# 216 "data/maps/MirrohChapel/scripts.pory"
 	msgbox DR_MC_Morning_Text_0
-# 208 "data/maps/MirrohChapel/scripts.pory"
+# 217 "data/maps/MirrohChapel/scripts.pory"
 	closemessage
-# 209 "data/maps/MirrohChapel/scripts.pory"
+# 218 "data/maps/MirrohChapel/scripts.pory"
+	completequest QUEST_THE_MIDNIGHT_CANDLE
+# 219 "data/maps/MirrohChapel/scripts.pory"
 	setvar VAR_DR_CHAPEL_VIGIL, 7
-# 210 "data/maps/MirrohChapel/scripts.pory"
+# 220 "data/maps/MirrohChapel/scripts.pory"
 	releaseall
 	end
 
 
 DR_MP_TemplarSister::
-# 218 "data/maps/MirrohChapel/scripts.pory"
+# 228 "data/maps/MirrohChapel/scripts.pory"
 	msgbox DR_MP_TemplarSister_Text_0, MSGBOX_NPC
 	end
 
 
 DR_MP_Mourner::
-# 223 "data/maps/MirrohChapel/scripts.pory"
+# 233 "data/maps/MirrohChapel/scripts.pory"
 	msgbox DR_MP_Mourner_Text_0, MSGBOX_NPC
 	end
 
 
-# 107 "data/maps/MirrohChapel/scripts.pory"
+# 112 "data/maps/MirrohChapel/scripts.pory"
 DR_MC_NightFalls_Movement_0:
-# 107 "data/maps/MirrohChapel/scripts.pory"
+# 112 "data/maps/MirrohChapel/scripts.pory"
 	face_up
 	step_end
 
-# 113 "data/maps/MirrohChapel/scripts.pory"
+# 118 "data/maps/MirrohChapel/scripts.pory"
 DR_MC_NightFalls_Movement_1:
-# 113 "data/maps/MirrohChapel/scripts.pory"
+# 118 "data/maps/MirrohChapel/scripts.pory"
 	walk_slow_up
-# 113 "data/maps/MirrohChapel/scripts.pory"
+# 118 "data/maps/MirrohChapel/scripts.pory"
 	walk_slow_up
-# 113 "data/maps/MirrohChapel/scripts.pory"
+# 118 "data/maps/MirrohChapel/scripts.pory"
 	walk_slow_up
-# 113 "data/maps/MirrohChapel/scripts.pory"
+# 118 "data/maps/MirrohChapel/scripts.pory"
 	walk_slow_up
-# 113 "data/maps/MirrohChapel/scripts.pory"
+# 118 "data/maps/MirrohChapel/scripts.pory"
 	walk_slow_up
 	step_end
 
-# 148 "data/maps/MirrohChapel/scripts.pory"
+# 153 "data/maps/MirrohChapel/scripts.pory"
 DR_MC_NightFalls_Movement_2:
-# 148 "data/maps/MirrohChapel/scripts.pory"
+# 153 "data/maps/MirrohChapel/scripts.pory"
 	walk_slow_down
-# 148 "data/maps/MirrohChapel/scripts.pory"
+# 153 "data/maps/MirrohChapel/scripts.pory"
 	walk_slow_down
-# 148 "data/maps/MirrohChapel/scripts.pory"
+# 153 "data/maps/MirrohChapel/scripts.pory"
 	walk_slow_down
-# 148 "data/maps/MirrohChapel/scripts.pory"
+# 153 "data/maps/MirrohChapel/scripts.pory"
 	walk_slow_down
-# 148 "data/maps/MirrohChapel/scripts.pory"
+# 153 "data/maps/MirrohChapel/scripts.pory"
 	walk_slow_down
 	step_end
 
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 DR_MC_Flame_Movement_0:
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_left
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_left
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_left
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_down
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_down
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_left
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_left
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_left
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_left
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_down
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_down
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_down
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_left
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_left
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_left
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_left
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_down
-# 184 "data/maps/MirrohChapel/scripts.pory"
+# 193 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_down
 	step_end
 
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 DR_MC_Flame_Movement_1:
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_down
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_down
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_right
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_right
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_right
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_right
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_right
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_down
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_right
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_right
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_right
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_right
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_right
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_down
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_down
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_right
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_right
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_right
-# 188 "data/maps/MirrohChapel/scripts.pory"
+# 197 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_right
 	step_end
 
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 DR_MC_Flame_Movement_2:
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_up
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_up
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_up
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_up
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_up
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_right
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_up
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_up
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_up
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_up
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_up
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_up
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_up
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_up
-# 192 "data/maps/MirrohChapel/scripts.pory"
+# 201 "data/maps/MirrohChapel/scripts.pory"
 	walk_faster_up
 	step_end
 
@@ -632,32 +656,32 @@ DR_MP_Priest_Text_4:
 	.string "return for you at dawn.$"
 
 DR_MC_NightFalls_Text_0:
-# 110 "data/maps/MirrohChapel/scripts.pory"
+# 115 "data/maps/MirrohChapel/scripts.pory"
 	.string "A black night falls over Mirroh. The\n"
 	.string "chapel grows still.$"
 
 DR_MC_NightFalls_Text_1:
-# 146 "data/maps/MirrohChapel/scripts.pory"
+# 151 "data/maps/MirrohChapel/scripts.pory"
 	.string "Every flame is extinguished but one...\n"
 	.string "and it flickers an unnatural violet!$"
 
 DR_MC_Flame_Text_0:
-# 160 "data/maps/MirrohChapel/scripts.pory"
+# 169 "data/maps/MirrohChapel/scripts.pory"
 	.string "The purple flame has nowhere left to\n"
 	.string "go!$"
 
 DR_MC_Flame_Text_1:
-# 179 "data/maps/MirrohChapel/scripts.pory"
+# 188 "data/maps/MirrohChapel/scripts.pory"
 	.string "The purple flame darts away from you!$"
 
 DR_MC_Morning_Text_0:
-# 207 "data/maps/MirrohChapel/scripts.pory"
+# 216 "data/maps/MirrohChapel/scripts.pory"
 	.string "So that Litwick was our candle thief.\n"
 	.string "The flames will stay lit throughout the\l"
 	.string "night from now on, Rainhawk. Bless you.$"
 
 DR_MP_TemplarSister_Text_0:
-# 218 "data/maps/MirrohChapel/scripts.pory"
+# 228 "data/maps/MirrohChapel/scripts.pory"
 	.string "Archbishop Ambrose sends two of us to\n"
 	.string "Mirroh every winter to help Lord Kimaris\l"
 	.string "with the dead. He holds Lord Kimaris in\l"
@@ -665,7 +689,7 @@ DR_MP_TemplarSister_Text_0:
 	.string "empire. I'm grateful to be chosen.$"
 
 DR_MP_Mourner_Text_0:
-# 223 "data/maps/MirrohChapel/scripts.pory"
+# 233 "data/maps/MirrohChapel/scripts.pory"
 	.string "Every winter the Langerins read out the\n"
 	.string "names of the dead. My father's epitaph\l"
 	.string "will be at the end of the reading this\l"

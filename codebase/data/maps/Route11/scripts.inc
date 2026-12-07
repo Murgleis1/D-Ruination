@@ -158,6 +158,8 @@ DR_R11_Loulan_1:
 # 101 "data/maps/Route11/scripts.pory"
 	setflag FLAG_DR_HIDE_R11_LOULAN
 # 102 "data/maps/Route11/scripts.pory"
+	startquest QUEST_RETRIEVING_THE_RUFFLET
+# 103 "data/maps/Route11/scripts.pory"
 	release
 	end
 
@@ -170,40 +172,40 @@ DR_R11_Loulan_2:
 
 
 DR_R11_Eiscue::
-# 107 "data/maps/Route11/scripts.pory"
-	lock
 # 108 "data/maps/Route11/scripts.pory"
-	faceplayer
+	lock
 # 109 "data/maps/Route11/scripts.pory"
-	playmoncry SPECIES_EISCUE, CRY_MODE_NORMAL
+	faceplayer
 # 110 "data/maps/Route11/scripts.pory"
-	waitmoncry
+	playmoncry SPECIES_EISCUE, CRY_MODE_NORMAL
 # 111 "data/maps/Route11/scripts.pory"
+	waitmoncry
+# 112 "data/maps/Route11/scripts.pory"
 	release
 	end
 
 
 DR_R11_Farmer::
-# 116 "data/maps/Route11/scripts.pory"
+# 117 "data/maps/Route11/scripts.pory"
 	msgbox DR_R11_Farmer_Text_0, MSGBOX_NPC
 	end
 
 
 DR_R11_FisherTam::
-# 121 "data/maps/Route11/scripts.pory"
+# 122 "data/maps/Route11/scripts.pory"
 	checktrainerflag TRAINER_DR_R11_FISHER_TAM
 	goto_if 0, DR_R11_FisherTam_2
 DR_R11_FisherTam_1:
-# 125 "data/maps/Route11/scripts.pory"
-	trainerbattle_single TRAINER_DR_R11_FISHER_TAM, DR_R11_FisherTam_Text_0, DR_R11_FisherTam_Text_1
 # 126 "data/maps/Route11/scripts.pory"
+	trainerbattle_single TRAINER_DR_R11_FISHER_TAM, DR_R11_FisherTam_Text_0, DR_R11_FisherTam_Text_1
+# 127 "data/maps/Route11/scripts.pory"
 	msgbox DR_R11_FisherTam_Text_2, MSGBOX_AUTOCLOSE
 	end
 
 DR_R11_FisherTam_2:
-# 122 "data/maps/Route11/scripts.pory"
-	setvar VAR_0x8004, BATTLE_TERRAIN_DR_TROPICAL
 # 123 "data/maps/Route11/scripts.pory"
+	setvar VAR_0x8004, BATTLE_TERRAIN_DR_TROPICAL
+# 124 "data/maps/Route11/scripts.pory"
 	special DrSetBattleTerrain
 	goto DR_R11_FisherTam_1
 
@@ -424,23 +426,23 @@ DR_R11_Loulan_Text_1:
 	.string "Citadel, north of Mirroh.$"
 
 DR_R11_Farmer_Text_0:
-# 116 "data/maps/Route11/scripts.pory"
+# 117 "data/maps/Route11/scripts.pory"
 	.string "Marauders took two of my Mareep last\n"
 	.string "moon. The drovers say their chief is a\l"
 	.string "rogue called Rougehand.$"
 
 DR_R11_FisherTam_Text_0:
-# 125 "data/maps/Route11/scripts.pory"
+# 126 "data/maps/Route11/scripts.pory"
 	.string "The tide's out and the fish won't bite,\n"
 	.string "so you'll have to do.$"
 
 DR_R11_FisherTam_Text_1:
-# 125 "data/maps/Route11/scripts.pory"
+# 126 "data/maps/Route11/scripts.pory"
 	.string "Bested by a man in a mask. My wife will\n"
 	.string "never believe it.$"
 
 DR_R11_FisherTam_Text_2:
-# 126 "data/maps/Route11/scripts.pory"
+# 127 "data/maps/Route11/scripts.pory"
 	.string "Fishing's poor along this coast of late.\n"
 	.string "Something big moves past the cove at\l"
 	.string "night, and every fish with sense has\l"

@@ -184,6 +184,10 @@ script DR_HH_Gauntlet {
         msgbox(gText_NoMoreRoomForPokemon)    // every box full: not reachable in Chapter 1 (14 boxes)
     }
     setflag(FLAG_DR_HIDE_HH_MARAUDERS)
+    // the Quest Log: opened quietly if Loulan was never spoken to, so the step still shows
+    questmenu(QUEST_MENU_SET_ACTIVE, QUEST_RETRIEVING_THE_RUFFLET)
+    completesubquest(QUEST_RETRIEVING_THE_RUFFLET, RUFFLET_STEP_CHASE)
+    questmenu(QUEST_MENU_SET_REWARD, QUEST_RETRIEVING_THE_RUFFLET)
     releaseall
     end
 }

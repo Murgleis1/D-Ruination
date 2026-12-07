@@ -1378,10 +1378,10 @@ const u8 gText_CannotSendMonToBoxHM[] = _("Cannot send that mon to the box,\nbec
 
 //// side quest data
 //generic strings
-const u8 gText_QuestAnnounce[] = _("The quest {STR_VAR_1}\n{STR_VAR_2}");
-const u8 gText_QuestComplete[] =_("is now complete! Well done!");
-const u8 gText_QuestActive[] =_("is now active! Gotta get going!");
-const u8 gText_QuestUpdated[] =_("has been updated! Keep it up!");
+// DR (user 2026-12-06): the quest fanfare lines. STR_VAR_3 is the break the quest's name leaves (questmenu
+// QUEST_MENU_BUFFER_QUEST_NAME): a new line, or, when the name won't fit after "The quest", a scroll.
+const u8 gText_QuestAnnounce[] = _("The quest {STR_VAR_1}{STR_VAR_3}{STR_VAR_2}");
+const u8 gText_QuestComplete[] =_("is complete.");
 
 //names
 const u8 gText_SideQuestName_1[] = _("Lab Assistant");

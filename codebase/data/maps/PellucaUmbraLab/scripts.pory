@@ -234,6 +234,8 @@ script DR_Lab_AfterChoice{
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
     msgbox(format("When the time is right, they will know. You have my word."))
     closemessage
+    // the Quest Log (user 2026-12-06): the first mission, the one the whole Empire will see
+    startquest(QUEST_ROAD_OF_TRIALS)
     delay(40)
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
     msgbox(format("One more thing, and it matters more than the rest.\pMy Prince... what are Pokémon to you?"))
@@ -505,6 +507,8 @@ script DR_Lab_ShardBriefing{
     msgbox(format("But first, take a day to settle in. See the valley, and get to know your new partner. Learn its habits before someone else tests them for you."))
     hideportrait
     closemessage
+    // the Quest Log (user 2026-12-06): the second mission, the nine Shards
+    startquest(QUEST_CORMORS_LEGACY)
     goto(DR_Lab_Blast)
 }
 

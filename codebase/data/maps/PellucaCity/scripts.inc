@@ -2432,98 +2432,106 @@ PellucaCity_EventScript_WimpodFountain::
 # 1664 "data/maps/PellucaCity/scripts.pory"
 	addobject 15
 # 1665 "data/maps/PellucaCity/scripts.pory"
+	completesubquest QUEST_AN_UNEXPECTED_CATCH, CATCH_STEP_FOUNTAIN
+# 1666 "data/maps/PellucaCity/scripts.pory"
 	release
 	end
 
 
 PellucaCity_EventScript_WimpodWell::
-# 1670 "data/maps/PellucaCity/scripts.pory"
-	lock
 # 1671 "data/maps/PellucaCity/scripts.pory"
-	playmoncry SPECIES_WIMPOD, CRY_MODE_NORMAL
+	lock
 # 1672 "data/maps/PellucaCity/scripts.pory"
-	applymovement 15, PellucaCity_MayorFight_Trigger_Movement_7
+	playmoncry SPECIES_WIMPOD, CRY_MODE_NORMAL
 # 1673 "data/maps/PellucaCity/scripts.pory"
-	waitmovement 0
+	applymovement 15, PellucaCity_MayorFight_Trigger_Movement_7
 # 1674 "data/maps/PellucaCity/scripts.pory"
-	msgbox PellucaCity_EventScript_WimpodWell_Text_0
+	waitmovement 0
 # 1675 "data/maps/PellucaCity/scripts.pory"
+	msgbox PellucaCity_EventScript_WimpodWell_Text_0
+# 1676 "data/maps/PellucaCity/scripts.pory"
 	closemessage
-# 1677 "data/maps/PellucaCity/scripts.pory"
-	specialvar VAR_RESULT, GetPlayerFacingDirection
 # 1678 "data/maps/PellucaCity/scripts.pory"
+	specialvar VAR_RESULT, GetPlayerFacingDirection
+# 1679 "data/maps/PellucaCity/scripts.pory"
 	compare VAR_RESULT, DIR_WEST
 	goto_if_eq PellucaCity_EventScript_WimpodWell_2
-# 1681 "data/maps/PellucaCity/scripts.pory"
+# 1682 "data/maps/PellucaCity/scripts.pory"
 	applymovement 15, PellucaCity_EventScript_WimpodWell_Movement_1
 PellucaCity_EventScript_WimpodWell_1:
-# 1683 "data/maps/PellucaCity/scripts.pory"
-	waitmovement 0
 # 1684 "data/maps/PellucaCity/scripts.pory"
-	removeobject 15
+	waitmovement 0
 # 1685 "data/maps/PellucaCity/scripts.pory"
-	setflag FLAG_DR_HIDE_WIMPOD_WELL
+	removeobject 15
 # 1686 "data/maps/PellucaCity/scripts.pory"
-	setflag FLAG_DR_WIMPOD_LEFT_WELL
+	setflag FLAG_DR_HIDE_WIMPOD_WELL
 # 1687 "data/maps/PellucaCity/scripts.pory"
-	clearflag FLAG_DR_HIDE_WIMPOD_POND
+	setflag FLAG_DR_WIMPOD_LEFT_WELL
 # 1688 "data/maps/PellucaCity/scripts.pory"
-	addobject 16
+	clearflag FLAG_DR_HIDE_WIMPOD_POND
 # 1689 "data/maps/PellucaCity/scripts.pory"
+	addobject 16
+# 1690 "data/maps/PellucaCity/scripts.pory"
+	completesubquest QUEST_AN_UNEXPECTED_CATCH, CATCH_STEP_WELL
+# 1691 "data/maps/PellucaCity/scripts.pory"
 	release
 	end
 
 PellucaCity_EventScript_WimpodWell_2:
-# 1679 "data/maps/PellucaCity/scripts.pory"
+# 1680 "data/maps/PellucaCity/scripts.pory"
 	applymovement 15, PellucaCity_EventScript_WimpodWell_Movement_0
 	goto PellucaCity_EventScript_WimpodWell_1
 
 
 PellucaCity_EventScript_WimpodPond::
-# 1694 "data/maps/PellucaCity/scripts.pory"
-	lock
-# 1695 "data/maps/PellucaCity/scripts.pory"
-	msgbox PellucaCity_EventScript_WimpodPond_Text_0
 # 1696 "data/maps/PellucaCity/scripts.pory"
-	closemessage
+	lock
 # 1697 "data/maps/PellucaCity/scripts.pory"
-	playmoncry SPECIES_WIMPOD, CRY_MODE_ENCOUNTER
+	msgbox PellucaCity_EventScript_WimpodPond_Text_0
 # 1698 "data/maps/PellucaCity/scripts.pory"
-	waitmoncry
+	closemessage
 # 1699 "data/maps/PellucaCity/scripts.pory"
-	call DrShinyTease_Ask
+	playmoncry SPECIES_WIMPOD, CRY_MODE_ENCOUNTER
 # 1700 "data/maps/PellucaCity/scripts.pory"
-	setwildbattle SPECIES_WIMPOD, 12
+	waitmoncry
 # 1701 "data/maps/PellucaCity/scripts.pory"
-	createmon 1, 0, SPECIES_WIMPOD, 12, abilityNum = 2, move1 = MOVE_AQUA_JET, move2 = MOVE_BUG_BITE, move3 = MOVE_TRAILBLAZE, move4 = MOVE_NONE
+	call DrShinyTease_Ask
 # 1702 "data/maps/PellucaCity/scripts.pory"
-	setvar VAR_0x8004, BATTLE_TERRAIN_POND
+	setwildbattle SPECIES_WIMPOD, 12
 # 1703 "data/maps/PellucaCity/scripts.pory"
-	special DrSetBattleTerrain
+	createmon 1, 0, SPECIES_WIMPOD, 12, abilityNum = 2, move1 = MOVE_AQUA_JET, move2 = MOVE_BUG_BITE, move3 = MOVE_TRAILBLAZE, move4 = MOVE_NONE
 # 1704 "data/maps/PellucaCity/scripts.pory"
-	dowildbattle
+	setvar VAR_0x8004, BATTLE_TERRAIN_POND
 # 1705 "data/maps/PellucaCity/scripts.pory"
-	clearflag FLAG_FORCE_SHINY
+	special DrSetBattleTerrain
 # 1706 "data/maps/PellucaCity/scripts.pory"
-	specialvar VAR_RESULT, GetBattleOutcome
+	dowildbattle
 # 1707 "data/maps/PellucaCity/scripts.pory"
+	clearflag FLAG_FORCE_SHINY
+# 1708 "data/maps/PellucaCity/scripts.pory"
+	specialvar VAR_RESULT, GetBattleOutcome
+# 1709 "data/maps/PellucaCity/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_WON
 	goto_if_eq PellucaCity_EventScript_WimpodPond_2
-# 1707 "data/maps/PellucaCity/scripts.pory"
+# 1709 "data/maps/PellucaCity/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_CAUGHT
 	goto_if_eq PellucaCity_EventScript_WimpodPond_2
 PellucaCity_EventScript_WimpodPond_1:
-# 1712 "data/maps/PellucaCity/scripts.pory"
+# 1716 "data/maps/PellucaCity/scripts.pory"
 	release
 	end
 
 PellucaCity_EventScript_WimpodPond_2:
-# 1708 "data/maps/PellucaCity/scripts.pory"
-	removeobject 16
-# 1709 "data/maps/PellucaCity/scripts.pory"
-	setflag FLAG_DR_HIDE_WIMPOD_POND
 # 1710 "data/maps/PellucaCity/scripts.pory"
+	removeobject 16
+# 1711 "data/maps/PellucaCity/scripts.pory"
+	setflag FLAG_DR_HIDE_WIMPOD_POND
+# 1712 "data/maps/PellucaCity/scripts.pory"
 	setflag FLAG_DR_WIMPOD_DONE
+# 1713 "data/maps/PellucaCity/scripts.pory"
+	completesubquest QUEST_AN_UNEXPECTED_CATCH, CATCH_STEP_POND
+# 1714 "data/maps/PellucaCity/scripts.pory"
+	questmenu QUEST_MENU_SET_REWARD, QUEST_AN_UNEXPECTED_CATCH
 	goto PellucaCity_EventScript_WimpodPond_1
 
 
@@ -3295,31 +3303,31 @@ PellucaCity_EventScript_WimpodFountain_Movement_0:
 	walk_fast_left
 	step_end
 
-# 1679 "data/maps/PellucaCity/scripts.pory"
+# 1680 "data/maps/PellucaCity/scripts.pory"
 PellucaCity_EventScript_WimpodWell_Movement_0:
-# 1679 "data/maps/PellucaCity/scripts.pory"
+# 1680 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_down
-# 1679 "data/maps/PellucaCity/scripts.pory"
+# 1680 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_right
-# 1679 "data/maps/PellucaCity/scripts.pory"
+# 1680 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_right
-# 1679 "data/maps/PellucaCity/scripts.pory"
+# 1680 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_right
 	step_end
 
-# 1681 "data/maps/PellucaCity/scripts.pory"
+# 1682 "data/maps/PellucaCity/scripts.pory"
 PellucaCity_EventScript_WimpodWell_Movement_1:
-# 1681 "data/maps/PellucaCity/scripts.pory"
+# 1682 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_right
-# 1681 "data/maps/PellucaCity/scripts.pory"
+# 1682 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_right
-# 1681 "data/maps/PellucaCity/scripts.pory"
+# 1682 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_down
-# 1681 "data/maps/PellucaCity/scripts.pory"
+# 1682 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_down
-# 1681 "data/maps/PellucaCity/scripts.pory"
+# 1682 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_right
-# 1681 "data/maps/PellucaCity/scripts.pory"
+# 1682 "data/maps/PellucaCity/scripts.pory"
 	walk_fast_right
 	step_end
 
@@ -4218,13 +4226,13 @@ PellucaCity_EventScript_WimpodFountain_Text_0:
 	.string "away west.$"
 
 PellucaCity_EventScript_WimpodWell_Text_0:
-# 1674 "data/maps/PellucaCity/scripts.pory"
+# 1675 "data/maps/PellucaCity/scripts.pory"
 	.string "Something rustles in the flowers by the\n"
 	.string "door! The creature scuttles out and\l"
 	.string "makes for the pond.$"
 
 PellucaCity_EventScript_WimpodPond_Text_0:
-# 1695 "data/maps/PellucaCity/scripts.pory"
+# 1697 "data/maps/PellucaCity/scripts.pory"
 	.string "The creature has its back to the water.\n"
 	.string "It turns to fight!$"
 

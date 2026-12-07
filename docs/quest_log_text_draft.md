@@ -1,10 +1,15 @@
-# Quest Log, Chapter 1: every line (Claude's draft for the user, 2026-12-06)
+# Quest Log, Chapter 1: every line (approved by the user 2026-12-06: "Proceed")
 
 Decisions (user 2026-12-06): the log is its own **Quests** entry on the start menu; the look is mock v2
 (`assets/quest_log/mock_v2.png`: vellum and leather, red blackletter header, Main / Side / Done tabs, wax seals, the
 Empire's banner for the Road of Trials); **Osrid has it from the start, with no dialogue: it is a reflection of his own
 mind**; Logan's quest goes in now. Two main questlines, never mixed: **The Road of Trials** (the nine Trials) and
 **Cormor's Legacy** (the nine Shards). Side-quest names are the user's.
+
+**Announcements (user 2026-12-06):** a quest **begins quietly** and its **steps tick quietly** ("Players aren't stupid.
+If a quest starts, it'll show up in your Quests log"); **only a quest's completion is announced**, in a plain parchment
+box with no nameplate: "The quest <name> is complete." (with Dreamstone Mysteries' fanfare). A name too long to fit
+after "The quest" (The Examinations of Logan Orphel) takes its own line and the box scrolls once.
 
 Every description and step line fits two lines of the parchment box (208 px, checked with the game's font). Steps not
 yet reached read "??????". The first person is Osrid's.
@@ -68,5 +73,11 @@ yet reached read "??????". The first person is Osrid's.
 1. *The First Examination* (Pelluca Academy): "Three questions from the library, then his team. A flawless win earns
    his prize." Ticked at the Leftovers. The second and third examinations are added in their chapters.
 
-## Open
-- The Claws of Winter if the creature escapes (D15: it runs off into the pines): done anyway, or left open?
+## Decided
+- The Claws of Winter is done however the night ends, the creature caught, exorcised or fled into the pines (the done
+  line fits all three).
+
+## Flagged for the user
+- An Unexpected Catch, step 2 reads "Search the well" / "It fled again. There are wet tracks by the well.", but the
+  Wimpod's second hiding place in the game is the flowers by the north-west house's door (user 2026-11-27); there is
+  no well. The line is as approved until the user rewords it.
