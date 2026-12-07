@@ -696,41 +696,43 @@ DR_Finale_Farewell::
 
 
 DR_PellucaHarbour_Lechonk::
-# 395 "data/maps/PellucaHarbour/scripts.pory"
-	lock
-# 396 "data/maps/PellucaHarbour/scripts.pory"
-	faceplayer
-# 397 "data/maps/PellucaHarbour/scripts.pory"
-	playmoncry SPECIES_LECHONK, CRY_MODE_NORMAL
 # 398 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_PellucaHarbour_Lechonk_Text_0
+	lock
 # 399 "data/maps/PellucaHarbour/scripts.pory"
-	waitmoncry
+	playmoncry SPECIES_LECHONK, CRY_MODE_NORMAL
 # 400 "data/maps/PellucaHarbour/scripts.pory"
-	applymovement VAR_LAST_TALKED, DR_Finale_Farewell_Movement_1
+	msgbox DR_PellucaHarbour_Lechonk_Text_0
 # 401 "data/maps/PellucaHarbour/scripts.pory"
-	waitmovement 0
+	waitmoncry
 # 402 "data/maps/PellucaHarbour/scripts.pory"
 	release
 	end
 
 
-DR_PellucaHarbour_Wingull::
+DR_PellucaHarbour_Pidgey::
 # 407 "data/maps/PellucaHarbour/scripts.pory"
 	lock
 # 408 "data/maps/PellucaHarbour/scripts.pory"
-	faceplayer
+	playmoncry SPECIES_PIDGEY, CRY_MODE_NORMAL
 # 409 "data/maps/PellucaHarbour/scripts.pory"
-	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
+	msgbox DR_PellucaHarbour_Pidgey_Text_0
 # 410 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_PellucaHarbour_Wingull_Text_0
-# 411 "data/maps/PellucaHarbour/scripts.pory"
 	waitmoncry
-# 412 "data/maps/PellucaHarbour/scripts.pory"
-	applymovement VAR_LAST_TALKED, DR_PellucaHarbour_Wingull_Movement_0
-# 413 "data/maps/PellucaHarbour/scripts.pory"
-	waitmovement 0
-# 414 "data/maps/PellucaHarbour/scripts.pory"
+# 411 "data/maps/PellucaHarbour/scripts.pory"
+	release
+	end
+
+
+DR_PellucaHarbour_Wingull::
+# 416 "data/maps/PellucaHarbour/scripts.pory"
+	lock
+# 417 "data/maps/PellucaHarbour/scripts.pory"
+	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
+# 418 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox DR_PellucaHarbour_Wingull_Text_0
+# 419 "data/maps/PellucaHarbour/scripts.pory"
+	waitmoncry
+# 420 "data/maps/PellucaHarbour/scripts.pory"
 	release
 	end
 
@@ -889,12 +891,6 @@ DR_Finale_Farewell_Movement_1:
 DR_Finale_Farewell_Movement_2:
 # 371 "data/maps/PellucaHarbour/scripts.pory"
 	jump_right
-	step_end
-
-# 412 "data/maps/PellucaHarbour/scripts.pory"
-DR_PellucaHarbour_Wingull_Movement_0:
-# 412 "data/maps/PellucaHarbour/scripts.pory"
-	face_left
 	step_end
 
 PellucaHarbour_Arrival_Text_0:
@@ -1151,12 +1147,17 @@ DR_Finale_Farewell_Text_9:
 	.string "you until we meet again. Take flight!$"
 
 DR_PellucaHarbour_Lechonk_Text_0:
-# 398 "data/maps/PellucaHarbour/scripts.pory"
+# 400 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Lechonk is snuffling at the bottom of\n"
 	.string "the tart basket. Its snout is dusted\l"
 	.string "with sugar.$"
 
+DR_PellucaHarbour_Pidgey_Text_0:
+# 409 "data/maps/PellucaHarbour/scripts.pory"
+	.string "The Pidgey are squabbling over a crust\n"
+	.string "of bread. Neither will let go.$"
+
 DR_PellucaHarbour_Wingull_Text_0:
-# 410 "data/maps/PellucaHarbour/scripts.pory"
+# 418 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Wingull eyes the fish crates and waits\n"
 	.string "for someone to look away.$"

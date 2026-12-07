@@ -124,11 +124,12 @@ script DR_Lib_Enchanters {
     end
 }
 
-// Pelluca's value plan (user 2026-12-06): the library's watchman
+// Pelluca's value plan (user 2026-12-06): the library's watchman, on the back of a chair by the reading table (moved off
+// the shelf, user 2026-12-07: you couldn't reach it up there). [new] the line's first half, to match
 script DR_Lib_Hoothoot {
     lock
     playmoncry(SPECIES_HOOTHOOT, CRY_MODE_NORMAL)
-    msgbox(format("Hoothoot is perched on top of a bookshelf, one eye open, keeping watch over the readers."))
+    msgbox(format("Hoothoot is perched on the back of a chair by the reading table, one eye open, keeping watch over the readers."))
     waitmoncry
     release
     end

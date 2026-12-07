@@ -141,15 +141,15 @@ DR_Lib_Enchanters::
 
 
 DR_Lib_Hoothoot::
-# 129 "data/maps/PellucaAcademyLibrary/scripts.pory"
-	lock
 # 130 "data/maps/PellucaAcademyLibrary/scripts.pory"
-	playmoncry SPECIES_HOOTHOOT, CRY_MODE_NORMAL
+	lock
 # 131 "data/maps/PellucaAcademyLibrary/scripts.pory"
-	msgbox DR_Lib_Hoothoot_Text_0
+	playmoncry SPECIES_HOOTHOOT, CRY_MODE_NORMAL
 # 132 "data/maps/PellucaAcademyLibrary/scripts.pory"
-	waitmoncry
+	msgbox DR_Lib_Hoothoot_Text_0
 # 133 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	waitmoncry
+# 134 "data/maps/PellucaAcademyLibrary/scripts.pory"
 	release
 	end
 
@@ -562,7 +562,7 @@ DR_Lib_Enchanters_Text_1:
 	.string "Champion Initiative.$"
 
 DR_Lib_Hoothoot_Text_0:
-# 131 "data/maps/PellucaAcademyLibrary/scripts.pory"
-	.string "Hoothoot is perched on top of a\n"
-	.string "bookshelf, one eye open, keeping watch\l"
-	.string "over the readers.$"
+# 132 "data/maps/PellucaAcademyLibrary/scripts.pory"
+	.string "Hoothoot is perched on the back of a\n"
+	.string "chair by the reading table, one eye\l"
+	.string "open, keeping watch over the readers.$"

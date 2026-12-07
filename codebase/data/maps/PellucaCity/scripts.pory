@@ -1328,17 +1328,6 @@ script PellucaCity_NPC12 {
     end
 }
 
-// Pelluca's value plan (user 2026-12-06): the two Pidgey by the Academy road
-script DR_PellucaCity_Pidgey {
-    lock
-    faceplayer
-    playmoncry(SPECIES_PIDGEY, CRY_MODE_NORMAL)
-    msgbox(format("The Pidgey are squabbling over a crust of bread. Neither will let go."))
-    waitmoncry
-    release
-    end
-}
-
 script PellucaCity_Stantler {
     playmoncry(SPECIES_STANTLER, CRY_MODE_NORMAL)
     msgbox(format("The Stantler is calmly munching the flowers."), MSGBOX_NPC)
@@ -1670,9 +1659,9 @@ script PellucaCity_EventScript_RoadClosedEast {
 // user 2026-11-27), then on the pond's south bank, where it
 // turns to fight: the shiny-tease question, then a Lv.12 Wimpod (Aqua Jet / Bug Bite / Trailblaze; its hidden-ability
 // slot, so its Golisopod has Tough Claws). Caught or defeated, the fisherman gives the Old Rod.
-const LOCALID_DR_WIMPOD_FOUNTAIN = 14
-const LOCALID_DR_WIMPOD_WELL = 15
-const LOCALID_DR_WIMPOD_POND = 16
+const LOCALID_DR_WIMPOD_FOUNTAIN = 12
+const LOCALID_DR_WIMPOD_WELL = 13
+const LOCALID_DR_WIMPOD_POND = 14
 
 // each Wimpod shows only at its own step of the quest
 script PellucaCity_EventScript_WimpodFlags {
