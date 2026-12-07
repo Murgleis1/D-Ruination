@@ -10,6 +10,7 @@
 #define INGAME_TRADE_HORSEA 2
 #define INGAME_TRADE_MEOWTH 3
 #define INGAME_TRADE_WIMPOD 4
+#define INGAME_TRADE_DR_NEEDLES 5   // Pelluca H5: the Sevii girl's Hisuian Qwilfish, for a Wooper (user 2026-12-06)
 
 // Return values for CanTradeSelectedMon and CanSpinTradeMon
 #define CAN_TRADE_MON              0

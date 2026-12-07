@@ -7,7 +7,21 @@ Umbra's domain, Cadmus the Academy's resident headmaster, Osrid the dormitory's 
 the lost prince), and the people who already live here (the Minstrel and his lost verse, the apple-tart seller, the
 harbour child playing Champion, the farmer and her Stantler, Sealeo and Lycanroc).
 
-Nothing here is built. Every line is a draft for the user (medieval, British spelling, no em dashes, at most 3-4
+**Decided (user 2026-12-06):** every suggestion kept, with these changes: H4's Pokémon is **Bronzor** (Klefki is
+already fought in the Burglar quest); **Osrid's bed: "A blissful, dreamless sleep for once. Back to the adventure!"**;
+the Sevii girl's Pokémon is **a Hisuian Qwilfish nicknamed Needles, for a Wooper**; the Minstrel's lost verse is
+**"Four humble vessels on the edge of dreams"**; and **the harbour's Hydro Pump TM is removed** (a Net Sphere lies there).
+
+**Built so far (2026-12-06; walked with `tools/playtest/pelluca_value_walk.py`):** the harbour's Net Sphere; Osrid's
+bed and shelf; Cadmus's desk; houses H2-H5 (the remedy, the hints and the harbour's three hidden items, the sphere
+shop, Needles' trade). Lines the flows needed beyond the plan, Claude's drafts awaiting approval (marked [new] in the
+scripts): the herbalist after today's brew ("Come back tomorrow, dear. The cauldron needs its rest, and so do I.");
+the apprentice after the shop ("Come back when your spheres run low."); Bronzor ("Bronzor hovers over the workbench,
+humming softly. The apprentice's tools gleam in its polished face."); the daughter's ask ("A Wooper, maybe? Will you
+trade me one for Needles?"), no ("That's all right. She'll wait for you."), the wrong Pokémon ("That isn't a Wooper.
+Needles would only be sad."), after ("Look after Needles. She bristles when she's frightened, but she's ever so
+gentle.") and later ("My Wooper smiles all day long. I think it likes the cottage!"); Needles' original trainer is
+"Maren" (the girl's name, Claude's choice). Every line is a draft for the user (medieval, British spelling, no em dashes, at most 3-4
 sentences a box; no nameplates, these are minor characters). Rewards stay inside the level cap and bible §11
 Principle 2 (scarcity), and avoid Chapter 1's existing TMs (Bitter Blade, Hydro Pump, Infernal Parade).
 

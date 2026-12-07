@@ -1687,7 +1687,7 @@
 // These flags are cleared once per day
 // The start and end are byte-aligned because the flags are cleared in byte increments
 #define DAILY_FLAGS_START                           (FLAG_UNUSED_0x91F + (8 - FLAG_UNUSED_0x91F % 8))
-#define FLAG_UNUSED_0x920                           (DAILY_FLAGS_START + 0x0)  // Unused Flag
+#define FLAG_DAILY_DR_HERBALIST                     (DAILY_FLAGS_START + 0x0)  // Pelluca H2: the hedge-healer's remedy, once a day (was FLAG_UNUSED_0x920)
 #define FLAG_DAILY_CONTEST_LOBBY_RECEIVED_BERRY     (DAILY_FLAGS_START + 0x1)
 #define FLAG_DAILY_SECRET_BASE                      (DAILY_FLAGS_START + 0x2)
 #define FLAG_UNUSED_0x923                           (DAILY_FLAGS_START + 0x3)  // Unused Flag
@@ -1852,6 +1852,10 @@
 // Pelluca's value plan (docs/pelluca_value_plan.md; user 2026-12-06)
 #define FLAG_DR_OSRID_SHELF_TM                      (DR_FLAGS_START + 0x51)   // Osrid's room: TM17 Protect from the drill manual
 #define FLAG_DR_CADMUS_SOOTHE_BELL                  (DR_FLAGS_START + 0x52)   // the Academy office: Cadmus's Soothe Bell
+#define FLAG_DR_ITEM_HARBOUR_NUGGET                 (DR_FLAGS_START + 0x53)   // Pelluca Harbour, hidden: the fisherman's buried purse (H3's hint)
+#define FLAG_DR_ITEM_HARBOUR_BIG_PEARL              (DR_FLAGS_START + 0x54)   // Pelluca Harbour, hidden: the pearl by the pier (H3's son)
+#define FLAG_DR_ITEM_HARBOUR_HEART_SCALE            (DR_FLAGS_START + 0x55)   // Pelluca Harbour, hidden: beside the shrine
+#define FLAG_DR_NEEDLES_TRADED                      (DR_FLAGS_START + 0x56)   // Pelluca H5: Needles traded for a Wooper
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

@@ -1,5 +1,22 @@
 // ============ DREAMSTONE RUINATION - Pelluca: house H3 (door (64, 23)) ============
 // Built by tools/art/houses/build_houses.py from houses_mock.py (user design 2026-11-19).
-// Stage 1 (the look). Who lives here, NPCs and dialogue come in stage 2.
+// Stage 2 (Pelluca's value plan, docs/pelluca_value_plan.md; user 2026-12-06): the fisherman's wife and son: hints to the harbour's hidden purse and pearl.
+// Lines: the user's approved plan; those marked [new] are Claude's drafts awaiting approval.
 
 mapscripts PellucaHouse3_MapScripts {}
+
+script DR_H3_Wife {
+    lock
+    faceplayer
+    msgbox(format("My husband's out with the Rivetshore fleet till spring. Before he sailed he buried a little something for a rainy day, and never told me where. All he'd say was that he could see the Umbra crest from the spot."))
+    release
+    end
+}
+
+script DR_H3_Son {
+    lock
+    faceplayer
+    msgbox(format("The tide leaves things under the jetty. I found a pearl there once! Mam made me sell it."))
+    release
+    end
+}

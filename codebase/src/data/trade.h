@@ -1063,7 +1063,25 @@ static const struct InGameTrade sIngameTrades[] =
         .otGender = FEMALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_PETILIL
-    }    
+    },
+    // DR: Pelluca H5 (docs/pelluca_value_plan.md; user 2026-12-06): the Sevii girl's Hisuian Qwilfish, "Needles",
+    // brought off the beach when the Settlement fell, for one of the valley's Pokémon: a Wooper.
+    [INGAME_TRADE_DR_NEEDLES] =
+    {
+        .nickname = _("Needles"),
+        .species = SPECIES_QWILFISH_HISUI,
+        .ivs = {20, 24, 18, 22, 14, 16},
+        .abilityNum = 0,
+        .otId = 31217,
+        .conditions = {0, 0, 0, 0, 0},
+        .personality = 0x40,            // female
+        .heldItem = ITEM_NONE,
+        .mailNum = 0,
+        .otName = _("Maren"),
+        .otGender = FEMALE,
+        .sheen = 0,
+        .requestedSpecies = SPECIES_WOOPER
+    }
 };
 
 static const u16 sIngameTradeMail[][MAIL_WORDS_COUNT + 1] =

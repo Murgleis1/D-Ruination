@@ -368,6 +368,30 @@
   "coord_events": [],
   "bg_events": [
     {
+      "type": "hidden_item",
+      "x": 13,
+      "y": 13,
+      "elevation": 0,
+      "item": "ITEM_NUGGET",
+      "flag": "FLAG_DR_ITEM_HARBOUR_NUGGET"
+    },
+    {
+      "type": "hidden_item",
+      "x": 34,
+      "y": 17,
+      "elevation": 0,
+      "item": "ITEM_BIG_PEARL",
+      "flag": "FLAG_DR_ITEM_HARBOUR_BIG_PEARL"
+    },
+    {
+      "type": "hidden_item",
+      "x": 38,
+      "y": 11,
+      "elevation": 0,
+      "item": "ITEM_HEART_SCALE",
+      "flag": "FLAG_DR_ITEM_HARBOUR_HEART_SCALE"
+    },
+    {
       "type": "sign",
       "x": 23,
       "y": 17,

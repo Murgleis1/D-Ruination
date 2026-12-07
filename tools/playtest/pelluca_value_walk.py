@@ -72,6 +72,68 @@ if 'rooms' in secs:
           '(lab stage %d)' % var('VAR_UNUSED_0x40A1'))
     interact('Cadmus\'s desk, again')
 
+if 'houses' in secs:
+    run_script(g, '''lockall
+ clearflag FLAG_DAILY_DR_HERBALIST
+ clearflag FLAG_DR_NEEDLES_TRADED
+ clearflag FLAG_DR_ITEM_HARBOUR_NUGGET
+ clearflag FLAG_DR_ITEM_HARBOUR_BIG_PEARL
+ clearflag FLAG_DR_ITEM_HARBOUR_HEART_SCALE
+ releaseall
+ end'''); g.run(20)
+    # H2: the hedge-healer's remedy, once a day; Bounsweet
+    before = [has_item(i) for i in ('ITEM_HEAL_POWDER', 'ITEM_ENERGY_POWDER', 'ITEM_ENERGY_ROOT')]
+    at('PellucaHouse2', 6, 5, 'UP'); interact('H2 herbalist, first')
+    after = [has_item(i) for i in ('ITEM_HEAL_POWDER', 'ITEM_ENERGY_POWDER', 'ITEM_ENERGY_ROOT')]
+    check('H2: a remedy, and the day\'s flag', any(after) and flag('FLAG_DAILY_DR_HERBALIST'), (before, after))
+    interact('H2 herbalist, again')
+    at('PellucaHouse2', 4, 4, 'UP'); interact('H2 Bounsweet')
+    # H3: the wife and son
+    at('PellucaHouse3', 8, 5, 'UP'); interact('H3 wife')
+    at('PellucaHouse3', 4, 6, 'LEFT'); interact('H3 son')
+    # the hidden items the hints lead to (and the one by the shrine)
+    for (x, y, d, item, fl) in [(13, 14, 'UP', 'ITEM_NUGGET', 'FLAG_DR_ITEM_HARBOUR_NUGGET'),
+                                (33, 17, 'RIGHT', 'ITEM_BIG_PEARL', 'FLAG_DR_ITEM_HARBOUR_BIG_PEARL'),
+                                (38, 12, 'UP', 'ITEM_HEART_SCALE', 'FLAG_DR_ITEM_HARBOUR_HEART_SCALE')]:
+        at('PellucaHarbour', x, y, d); interact('hidden ' + item[5:])
+        check('harbour hidden: ' + item[5:], flag(fl) and has_item(item))
+    # H4: the apprentice's shop; Bronzor
+    at('PellucaHouse4', 6, 5, 'UP'); g.run(2, 'A'); g.run(6)
+    for k in range(6):
+        g.run(120); shots.append(('H4 apprentice %d' % (k + 1), g.frame().copy()))
+        if not boxopen(g.frame()): break
+        g.run(2, 'A'); g.run(6)
+    g.run(60); shots.append(('H4 the shop', g.frame().copy()))
+    g.run(2, 'A'); g.run(60); shots.append(('H4 buy', g.frame().copy()))
+    for _ in range(6): g.run(2, 'B'); g.run(50)
+    shots.append(('H4 after the shop', g.frame().copy())); g.run(2, 'A'); g.run(60)
+    at('PellucaHouse4', 8, 5, 'UP'); interact('H4 Bronzor')
+    # H5: the husband; the daughter's trade (a Wooper given first)
+    at('PellucaHouse5', 6, 5, 'UP'); interact('H5 husband')
+    run_script(g, 'lockall\n getpartysize\n copyvar VAR_TEMP_1, VAR_RESULT\n releaseall\n end'); g.run(20)
+    n = var('VAR_TEMP_1')
+    run_script(g, 'lockall\n givemon SPECIES_WOOPER, 10\n releaseall\n end'); g.run(40)
+    at('PellucaHouse5', 8, 6, 'LEFT')
+    g.run(2, 'A'); g.run(6)
+    for k in range(4):
+        g.run(150); f = g.frame().copy(); shots.append(('H5 daughter %d' % (k + 1), f))
+        if yesno(f): break
+        g.run(2, 'A'); g.run(6)
+    g.run(2, 'A'); g.run(200)                              # YES: the party screen
+    shots.append(('H5 the party', g.frame().copy()))
+    for _ in range(n): g.run(2, 'DOWN'); g.run(12)         # the Wooper, last
+    g.run(2, 'A'); g.run(80); shots.append(('H5 chosen', g.frame().copy()))
+    for k in range(60):                                     # the trade scene
+        g.run(60)
+        if k % 10 == 5: shots.append(('H5 trade %d' % k, g.frame().copy()))
+        if cb2() == CB2_OVERWORLD and boxopen(g.frame()): break
+        if cb2() != CB2_OVERWORLD: g.run(2, 'A')
+    shots.append(('H5 after the trade', g.frame().copy()))
+    for _ in range(4): g.run(2, 'A'); g.run(40)
+    run_script(g, 'lockall\n checkspecies SPECIES_QWILFISH_HISUI\n copyvar VAR_TEMP_1, VAR_RESULT\n releaseall\n end'); g.run(20)
+    check('H5: Needles traded for the Wooper', flag('FLAG_DR_NEEDLES_TRADED') and var('VAR_TEMP_1') == 1, '(party was %d)' % n)
+    at('PellucaHouse5', 8, 6, 'LEFT'); interact('H5 daughter, after')
+
 OUT = '/home/claude/repo/assets/pelluca_reference/ingame_pelluca_value_%s.png' % '_'.join(secs)
 sheet(OUT)
 print('ALL OK' if ok_all else 'PROBLEMS')
