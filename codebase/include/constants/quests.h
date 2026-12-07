@@ -37,7 +37,7 @@
 #define BURGLAR_STEP_CATCH          1
 #define BURGLAR_STEP_RETURN         2
 #define CATCH_STEP_FOUNTAIN         0
-#define CATCH_STEP_WELL             1
+#define CATCH_STEP_FLOWERS             1
 #define CATCH_STEP_POND             2
 #define RUFFLET_STEP_CHASE          0
 #define RUFFLET_STEP_RETURN         1

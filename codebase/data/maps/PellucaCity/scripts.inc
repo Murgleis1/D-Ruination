@@ -2472,7 +2472,7 @@ PellucaCity_EventScript_WimpodWell_1:
 # 1689 "data/maps/PellucaCity/scripts.pory"
 	addobject 16
 # 1690 "data/maps/PellucaCity/scripts.pory"
-	completesubquest QUEST_AN_UNEXPECTED_CATCH, CATCH_STEP_WELL
+	completesubquest QUEST_AN_UNEXPECTED_CATCH, CATCH_STEP_FLOWERS
 # 1691 "data/maps/PellucaCity/scripts.pory"
 	release
 	end

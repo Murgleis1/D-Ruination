@@ -1687,7 +1687,7 @@ script PellucaCity_EventScript_WimpodWell {
     setflag(FLAG_DR_WIMPOD_LEFT_WELL)
     clearflag(FLAG_DR_HIDE_WIMPOD_POND)
     addobject(LOCALID_DR_WIMPOD_POND)
-    completesubquest(QUEST_AN_UNEXPECTED_CATCH, CATCH_STEP_WELL)
+    completesubquest(QUEST_AN_UNEXPECTED_CATCH, CATCH_STEP_FLOWERS)
     release
     end
 }

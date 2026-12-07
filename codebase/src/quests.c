@@ -283,8 +283,8 @@ static const u8 sDesc_Catch[] = _("A fisherman hooked a rare Water-type,\nbut it
 static const u8 sDone_Catch[] = _("It was a Wimpod. The fisherman gave me\nhis Old Rod.");
 static const u8 sStep_CatchFountain[] = _("Search the fountain");
 static const u8 sStepD_CatchFountain[] = _("Something wet has been seen about the\nfountain.");
-static const u8 sStep_CatchWell[] = _("Search the well");
-static const u8 sStepD_CatchWell[] = _("It fled again. There are wet tracks by\nthe well.");
+static const u8 sStep_CatchFlowers[] = _("Search the flowers");
+static const u8 sStepD_CatchFlowers[] = _("It fled the fountain. A wet trail runs\ninto the flowers by a house's door.");
 static const u8 sStep_CatchPond[] = _("Search the pond");
 static const u8 sStepD_CatchPond[] = _("Once more it ran, this time toward the\npond.");
 
@@ -347,7 +347,7 @@ static const struct SubQuest sSteps_Burglar[3] =
 static const struct SubQuest sSteps_Catch[3] =
 {
 	sub_quest(21, sStep_CatchFountain, sStepD_CatchFountain, sMap_Valley, OBJ_EVENT_GFX_DR_FISHER, OBJECT, sText_Empty),
-	sub_quest(22, sStep_CatchWell, sStepD_CatchWell, sMap_Valley, OBJ_EVENT_GFX_DR_FISHER, OBJECT, sText_Empty),
+	sub_quest(22, sStep_CatchFlowers, sStepD_CatchFlowers, sMap_Valley, OBJ_EVENT_GFX_DR_FISHER, OBJECT, sText_Empty),
 	sub_quest(23, sStep_CatchPond, sStepD_CatchPond, sMap_Valley, OBJ_EVENT_GFX_DR_FISHER, OBJECT, sText_Empty),
 };
 static const struct SubQuest sSteps_Rufflet[2] =

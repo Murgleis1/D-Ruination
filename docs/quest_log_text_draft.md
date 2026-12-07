@@ -44,7 +44,8 @@ yet reached read "??????". The first person is Osrid's.
 
 **An Unexpected Catch** (starts when the fisherman tells his tale)
 1. *Search the fountain*: "Something wet has been seen about the fountain."
-2. *Search the well*: "It fled again. There are wet tracks by the well."
+2. *Search the flowers*: "It fled the fountain. A wet trail runs into the flowers by a house's door." (Claude's
+   rewrite 2026-12-06, at the user's word: the Wimpod's second hiding place is the flowerbed, not a well)
 3. *Search the pond*: "Once more it ran, this time toward the pond." Ticked when the Wimpod is caught or beaten (ready
    for its reward); done when the fisherman gives the Old Rod.
 
@@ -76,8 +77,3 @@ yet reached read "??????". The first person is Osrid's.
 ## Decided
 - The Claws of Winter is done however the night ends, the creature caught, exorcised or fled into the pines (the done
   line fits all three).
-
-## Flagged for the user
-- An Unexpected Catch, step 2 reads "Search the well" / "It fled again. There are wet tracks by the well.", but the
-  Wimpod's second hiding place in the game is the flowers by the north-west house's door (user 2026-11-27); there is
-  no well. The line is as approved until the user rewords it.
