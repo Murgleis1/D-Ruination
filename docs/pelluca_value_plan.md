@@ -128,6 +128,11 @@ short of room to run.
 > comes near." / "She'd be happier with a real trainer. Will you take her? I'd only want a Wooper in her place, so
 > I'm not lonely." (Yes/No) Wrong Pokémon: "That isn't a Wooper, Rainhawk! Needles would only prick it."
 
+**The trade scene (built 2026-12-07, mock v2 approved):** every in-game trade now plays among the stars instead of
+the stock Game Boys and cable (src/dr_trade_stars.c): a drifting, twinkling sky; the ball rises as a blue comet; a
+blue and a gold comet cross, the two Pokémon glimmering as constellations, a starburst as they pass; the gold comet
+settles and opens. Walked with `tools/playtest/trade_stars_walk.py`; film: assets/trade_scene/ingame_trade_stars.gif.
+
 **For the user:** the daughter's Pokémon and its nickname (a Sevii species: e.g. Corsola, Hoppip, Slowpoke), and
 what she asks for.
 
