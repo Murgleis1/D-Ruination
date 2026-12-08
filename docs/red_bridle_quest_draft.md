@@ -1,4 +1,4 @@
-# The Red Bridle: Route 11 quest, draft v2 (2026-12-08)
+# The Red Bridle: Route 11 quest, draft v3 (2026-12-08)
 
 The user's design so far (2026-12-07): the Red Bridle is a key item obtained in a prominent Chapter 1 quest and showcased
 early; **a Route 11 quest**, and the farmer, after giving it, also gives **the Bridle Guide tab**, a new tab in the
@@ -16,8 +16,9 @@ little cave in Hollow Hill. ... You'll fight them in a boss double battle where 
 each other in combat. Once you beat them, one of mareep is fine and the other has been injured. So they follow you back
 to Route 11 and the farmer thanks you at that point."* (v1's Marauder camp and its two guards are dropped.)
 
-- **The farmer believes it was the Marauders.** His line stays: *"Marauders took two of my Mareep last moon. The
-  drovers say their chief is a rogue called Rougehand."* He followed the tracks to Hollow Hill and no further. The
+- **The farmer believes it was the Marauders** (taken "this past night"; his old line, "last moon", is replaced by the
+  user's lines in section 2). He followed boot tracks to Hollow Hill and dares not go in at night, nor leave Bluebell,
+  his shiny Miltank. The
   truth comes out at the den, so the quest has a small turn: the Marauders get the blame for a theft they never did.
 - **The den.** A small cave of its own (Hollow Hill's tiles are full; the bible already plans its secrets as their own
   maps behind its burrows). **Proposed: the burrow hollow on the east terrace (about (44, 24)),** which today is
@@ -30,31 +31,43 @@ to Route 11 and the farmer thanks you at that point."* (v1's Marauder camp and i
   - **Galarian Linoone** (Gluttony, an Oran Berry): Baby-Doll Eyes (always first, cutting a foe's Attack to shield its
     partner), Headbutt, Hone Claws, Snarl.
   - Lv 16 is above Rip's ace (15), so this is a real spike before Trial 1; see question 3.
-- **After.** The two flee deeper into the hollow (or are caught: question 4). Bluebell trots up unhurt; Thistle limps,
+- **After.** The two flee deeper into the hollow (or are caught: question 4). Wooly trots up unhurt; Thistle limps,
   one foreleg held off the ground. Both follow Osrid back to Route 11 (how: question 5).
 - **Home.** On Route 11 the farmer thanks him with both Mareep there, and gives **the Red Bridle** and **the Bridle
-  Guide**. Afterwards Bluebell is back in the field and Thistle is by the farmhouse fire with her leg bound.
+  Guide**. Afterwards Wooly is back in the field beside Bluebell the shiny Miltank, and Thistle is by the farmhouse fire with her leg bound.
 - **A mount close at hand.** Route 11's grass already has **Miltank** and **Paldean Tauros (Aqua)**, both well over
   the size cut-off; Route 13 adds **Stantler**, **Absol** and **Snover**; the Mt. Mirroh side **Cetoddle**,
   **Bergmite** and **Piloswine**.
 
-**Quest name** (the user names quests): suggestions **The Red Bridle**, **Bluebell and Thistle**, **Wool and Teeth**.
+**Quest name** (the user names quests): suggestions **The Red Bridle**, **Wooly and Thistle**, **Wool and Teeth**.
 
-## 2. Draft lines
+## 2. Draft lines (v3: the user's own lines, 2026-12-08)
 
-Medieval manner, British spelling, no em dashes, at most three or four sentences a box. No nameplates (the farmer
-and his family are not important characters).
+Medieval manner, British spelling, no em dashes, at most three or four sentences a box. No nameplates for the farmer
+and his family; **Osrid speaks with his public nameplate, "Nomad"**. The farmer calls him "Rainhawk", which fits his
+cover (an honourably discharged Rainhawk, head of security for the Ministry of Education, living in the valley as its
+security). Only spelling slips were corrected (noted at the end of this section).
+
+**Bluebell, the farmer's shiny Miltank** (user 2026-12-08: "I want a shiny blue miltank in the overworld with the
+farmer"): she stands beside him in the rows (`OBJ_EVENT_GFX_SPECIES_SHINY(MILTANK)`), the reason he won't leave the
+farm. Her line (draft): *Bluebell lows softly and won't stray more than a step from the farmer.*
 
 **Farmer, first talk** (the quest begins quietly, as all quests do):
-1. Marauders took two of my Mareep last moon. The drovers say their chief is a rogue called Rougehand.
-2. I followed the tracks as far as Hollow Hill and no further. That wood puts a chill in a man's bones, and my knees aren't what they were.
-3. If you're going that way, keep an eye out for my girls, Bluebell and Thistle. They've blue ribbons on their tails.
+1. Good timing, Rainhawk. You were hired for security around here, no? Well, some Marauders took two of my Mareep this past night.
+2. Nomad: Did you confirm that these men were the ones who took the Mareep?
+3. I mean, what else could it be? I followed some boot tracks as far as Hollow Hill, but I dare not go in there at night. I can't stand the ghosts, ya know.
+4. Who would watch over Bluebell? She's a shiny Miltank... if I left 'er alone, she'd get stolen too right under muh' nose!
+5. Please, Rainhawk. If you're going that way, keep an eye out for my girls, Wooly and Thistle. They've blue ribbons on their tails. Bring them back to me if ya run across them. I pray they are in one piece.
+6. Nomad: Thank you, I'll watch for them in my travels ahead. *(speaker to confirm)*
+
+(The user's line 3 is split into 3 and 4 to keep to four sentences a box; line 5 is five short sentences and may
+need splitting the same way once it is on screen.)
 
 **Farmer, waiting:**
-- No sign of Bluebell and Thistle? Mareep don't sleep well away from the flock, poor lambs.
+- No sign of Wooly and Thistle? Mareep don't sleep well away from their home... woe to the bastards that took 'em!
 
 **The burrow on the east terrace** (A on it, before the quest is done):
-- Paw prints of two kinds lead down into the hollow, and something heavy has been dragged through the dirt. Tufts of yellow wool are caught on the roots.
+- Paw prints of two kinds lead down into the hollow, and something heavy has been dragged through the dirt. Tufts of yellow wool are caught on the roots. You see no boot prints anywhere.
 
 **The den** (stepping into the nest):
 1. Two Mareep huddle at the back of the den, blue ribbons on their tails. A Mightyena and a Linoone rise from the straw before them.
@@ -62,28 +75,37 @@ and his family are not important characters).
 
 **After the battle:**
 1. The Mightyena and the Linoone flee into the dark of the hollow!
-2. Bluebell trots straight up to Osrid. Thistle limps after her, one foreleg held off the ground.
+2. Wooly trots straight up to Osrid. Thistle limps after her, one foreleg held off the ground.
 3. So it was never the Marauders at all. Osrid sets an easy pace, and the two Mareep follow him out of the den.
 
-**Farmer, the reward** (both Mareep with him):
-1. Bluebell! Thistle! Oh, look at you both, home at last.
-2. A Mightyena and a Linoone, you say? Not Rougehand's lot at all? Well, I've been cursing the wrong man all month, then.
-3. Thistle's leg will mend. My wife has a poultice for everything, and she'll fuss over this one like a newborn.
-4. This was my father's, and his father's before him. A drover's bridle, dyed red so you can see it across a misty field.
-5. Any beast of good size will take it, so long as it trusts the hand that holds it. I'm too old to ride now, so it's yours.
-6. {PLAYER} received the Red Bridle! *(fanfare)*
-7. And take these too. My grandfather's notes on which beasts will bear a rider and which won't. Tuck them in that book of yours.
-8. The Bridle Guide was added to the PokéLog! *(fanfare)*
+**Farmer, the reward** (both Mareep with him, Bluebell beside him):
+1. Wooly! Thistle! Oh, the two of yous' are a sight for these old eyes! Blessings from Arceus above!
+2. Nomad: As I suspected, it wasn't men who stole your flock. It was a pair of Dark-types, a full grown Mightyena and its mate, a Galarian-bred Linoone. *(see the note on "Galarian")*
+3. A pair like that you say? Not the Rougehand lot? Well, I've been cursing the wrong thing all along then!
+4. Thistle's leg will mend. My wife has a poultice for everything, and she'll fuss over this one like a newborn.
+5. I can't honestly thank you enough, master Rainhawk. You deserve something special for this trouble, and perhaps it would serve you well. This was my father's, and his father's before him. A drover's bridle, dyed red so you can see it across a misty field.
+6. Any Pokémon of good size will respond to it and let you ride, so long as it trusts the hand that holds it. I'm too old to ride now, so it's yours.
+7. {PLAYER} received the Red Bridle! *(fanfare)*
+8. And take these too. My father's notes on which beasts will bear a rider and which won't. Keep them well within that Log of yours.
+9. The Bridle Guide was added to the PokéLog! *(fanfare)*
 
-**Afterwards:**
+**Afterwards** (drafts, not yet the user's):
 - Farmer: Put the bridle on from your pack. There's Tauros out in the grass here, if you want a mount with some spirit.
-- Bluebell (in the field): Bluebell bleats and pushes her nose into Osrid's hand.
+- Wooly (in the field): Wooly bleats and pushes her nose into Osrid's hand.
 - Thistle (by the farmhouse fire): Thistle's foreleg is bound in a poultice. She thumps her tail when Osrid comes near.
 - The farmer's wife: Thistle sleeps by the fire until that leg's healed, whatever my husband says. The poor lamb's earned it.
 
+**Spelling slips corrected from the user's text:** "Routehand" to Rougehand; "whole stole" to who stole; "it's mate"
+to its mate; "MIghtyena", "LInoone" to Mightyena, Linoone. **After the battle, line 2** said Bluebell (v2's name for a
+Mareep); it is Wooly now, Bluebell being the Miltank.
+
+**Note on "Galarian-bred":** the bible makes Galar a far-future region (05_starter_lines: Galarian Moltres is "from a
+far-future region (Galar) summoned across time and space"), so a Linoone "bred" there would be out of time for
+Cormoria. For the user to decide: keep the line, or say it another way (a black-and-white Linoone, a Dark-type Linoone).
+
 **Quest Log:**
-- Description: A farmer on Route 11 lost two Mareep last moon. He blames the Marauders, and the tracks led into Hollow Hill.
-- Done: It was never the Marauders. Bluebell and Thistle are home, and the farmer's old drover's bridle is Osrid's to keep.
+- Description: A farmer on Route 11 lost two Mareep in the night. He blames the Marauders, and the tracks led into Hollow Hill.
+- Done: It was never the Marauders. Wooly and Thistle are home, and the farmer's old drover's bridle is Osrid's to keep.
 - Steps: Follow the tracks into Hollow Hill / Win back the Mareep / Bring them home.
 
 ## 3. The Bridle Guide tab (how it would work)
