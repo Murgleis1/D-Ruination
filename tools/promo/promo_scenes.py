@@ -26,12 +26,17 @@ def save(name):
 def setvar(v, val): poke(sb(1) + VARS_OFF + (v - 0x4000) * 2, struct.pack('<H', val))
 def clearflag(flag):
     a = sb(1) + FLAGS_OFF + flag // 8; poke(a, bytes([ram(a, 1)[0] & ~(1 << (flag % 8)) & 0xFF]))
+def boxup(f):
+    """a message box is up: its white band, whatever its text (boxopen() wants some dark text, and so misses a
+    short line such as Osrid's "I will.")"""
+    r = f[126:152, 24:216].astype(int)
+    return (r.min(axis=2) > 235).mean() > 0.55
 def through(maxk, wait=70):
     """A on each box once it has printed"""
     for k in range(maxk):
         run(wait)
-        if not boxopen(g.frame()): run(30)
-        if not boxopen(g.frame()): return
+        if not boxup(g.frame()): run(30)
+        if not boxup(g.frame()): return
         tap('A')
 
 for _ in range(6): g.tap('A'); g.run(30)
@@ -46,22 +51,30 @@ if 'lab' in SC:
     # the base save is after the church blast and before the Opal is shown: the lab's on-transition would send
     # Cadmus to the church (FLAG_DR_HIDE_LAB_CADMUS), so the Opal is marked shown for the briefing as played
     setvar(0x40A1, 0); setflag(const('FLAG_DR_OPAL_SHOWN')); clearflag(const('FLAG_DR_HIDE_LAB_CADMUS'))
-    dr_warp.warp(g, 'PellucaUmbraLab', 4, 9, settle=10)
-    for _ in range(4):
-        through(16, wait=90); run(150)
-    for x in (8, 9, 10):
-        for _ in range(3):
-            if go_wild('PellucaUmbraLab', (x, 7)): break
-            p0 = where(g)[0]
-            if p0[1] == 8: run(17, 'LEFT' if p0[0] > x else 'RIGHT'); run(10)
-            run(17, 'UP'); run(10)
-            if where(g)[0] == (x, 7): break
+    # in through the harbour door (47,12), as played: dr_warp straight into the lab leaves the camera's saved position
+    # out of step with the player, and he cannot then walk anywhere but down
+    for _ in range(4):                          # (the saved position must agree with the player's, or retry)
+        dr_warp.warp(g, 'PellucaHarbour', 47, 13, settle=30)
+        if where(g)[0] == (47, 13) and objs()[255][:2] == (47, 13): break
+    print('outside the lab', where(g), objs()[255])
+    setvar(0x40A1, 0); setflag(const('FLAG_DR_OPAL_SHOWN'))
+    run(20, 'UP')
+    for _ in range(5):                         # (the briefing, the PokeLog handed over, the last lines)
+        through(40, wait=90); run(150)
+    # from (9,8), where the briefing leaves him, to the front of each ball in turn: (8,7), (9,7), (10,7)
+    for x, moves in ((8, ('LEFT', 'UP')), (9, ('RIGHT',)), (10, ('RIGHT',))):
+        for d in moves:
+            p0 = objs()[255][:2]; run(10, d); run(14)
+            if objs()[255][:2] == p0: run(10, d); run(14)        # it only turned: once more
         print('at ball', x, where(g))
         run(3, 'UP'); run(20)
         tap('A'); run(150)                      # the Pokemon shown, its first box
         run(120)
-        for _ in range(8):                      # B through the rest and NO at the prompt
+        for _ in range(30):                     # B through the rest and NO at the prompt, until the box is gone
             tap('B'); run(30)
+            if not boxup(g.frame()):
+                run(40)
+                if not boxup(g.frame()): break
         run(40)
     save('lab')
 

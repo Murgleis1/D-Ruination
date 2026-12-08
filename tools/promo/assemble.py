@@ -18,11 +18,11 @@ XF = max(2, FPS * 2 // 5)                     # crossfade: 0.4 s
 
 CUTS = [
     ('title',     100,   230,   1.0),   # the title screen fading in from white
-    ('lab',      2485,  2545,   1.0),   # the starters: Heraldic Frigibax
-    ('lab',      2840,  2900,   1.0),   #               Blue Moon Teddiursa
-    ('lab',      3198,  3258,   1.0),   #               Dragonmaul Tinkatink
-    ('lab',        78,   168,   1.0),   # Cadmus: "Welcome home, my Prince."
-    ('lab',       282,   342,   1.0),   # Osrid: "...No. Not yet."
+    ('lab',      3312,  3372,   1.0),   # the starters: Heraldic Frigibax
+    ('lab',      3792,  3852,   1.0),   #               Blue Moon Teddiursa
+    ('lab',      4272,  4332,   1.0),   #               Dragonmaul Tinkatink
+    ('lab',        80,   195,   1.0),   # Cadmus by the table: "Welcome home, my Prince."
+    ('lab',       298,   362,   1.0),   # Osrid: "...No. Not yet."
     ('statue',     20,   215,   1.5),   # the Arceus statue's ice melting
     ('deliklaws', 8340, 8545,   1.0),   # night in Lower Mirroh: the Delibird's lunge, the blood
     ('dkintro',    10,   160,   1.0),   # THERE. IS. NO. ESCAPE.
