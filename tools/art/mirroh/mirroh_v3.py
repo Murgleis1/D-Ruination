@@ -718,7 +718,7 @@ def compose():
     # (all four under the terrace, their doors on row 43 opening onto the street; user 2026-11-21)
     mm.c33_house(M, 'long', 27, 38)                                  # top centre, on the gate's axis
     mm.c33_house(M, 'small', 19, 38); mm.c33_house(M, 'shop', 37, 39)   # flanking it, inside the stairs
-    mm.ef_house(M, 6, 39)                                            # the far west (the pond the far east)
+    mm.ef_house(M, 7, 39)                                            # the far west (the pond the far east)
     mm.barrels(M, 42, 41); mm.barrels(M, 42, 42); bench(M, 22, 48)
     for x, y in ((4, 33), (55, 34), (8, 47), (19, 47), (41, 47), (52, 47)): mm.pine(M, x, y, False)
     for x, y in ((4, 2), (54, 6), (4, 19), (54, 23)): mm.pine(M, x, y, True)
@@ -741,7 +741,7 @@ def compose():
     # --- lamps: at every stair's foot, the gates, the Tavern's and Langerin's doors, along the street
     stone_pass(M)
     for x, y in ((13, 37), (17, 37), (42, 37), (46, 37), (35, 12), (39, 12), (25, 42), (35, 42), (27, 57), (34, 57),
-                 (11, 11), (17, 11), (49, 11), (19, 28), (47, 27), (12, 42), (46, 42)):
+                 (11, 11), (17, 11), (49, 11), (19, 28), (47, 27), (13, 42), (46, 42)):
         if M.free(x, y, 1, 2, ground=('snow', 'pave', 'cobble')): mm.lamp(M, x, y)
         else: print('no room for a lamp at', x, y)
     seam_fade(M)

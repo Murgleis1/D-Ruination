@@ -2,12 +2,14 @@
 the Mirroh maps (it rewrites their people), as it does chapel_vigil.install().
   MirrohLower: the five townsfolk hide at night (FLAG_TEMP_11); object 6 the Delibird by the snowy house's west
   wall (5,14), its back to the lane (FLAG_TEMP_12); object 7 Deliklaws on the same spot, hidden until it shows
-  itself (FLAG_TEMP_14); nine coord events, every walkable cell within two steps of it, on VAR_DR_DELIKLAWS 2.
+  itself (FLAG_TEMP_14); fourteen coord events, every walkable cell within two steps of it (columns 4-6 since the
+  house moved a tile east, user 2026-12-08), on VAR_DR_DELIKLAWS 2.
 Usage: python3 tools/art/deliklaws/install_quest.py"""
 import os, json
 C = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'codebase')
 SPOT = (5, 14)
-ZONE = [(4, 12), (5, 12), (4, 13), (5, 13), (4, 14), (4, 15), (5, 15), (4, 16), (5, 16)]
+ZONE = [(4, 12), (5, 12), (4, 13), (5, 13), (4, 14), (4, 15), (5, 15), (4, 16), (5, 16),
+        (6, 12), (6, 13), (6, 14), (6, 15), (6, 16)]
 PEOPLE = ['DR_MP_IceWidow', 'DR_MP_Skater', 'DR_MP_Gardener', 'DR_MP_Woodsman', 'DR_MP_Townsman']
 
 

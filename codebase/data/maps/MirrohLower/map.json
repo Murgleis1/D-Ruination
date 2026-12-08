@@ -164,7 +164,7 @@
       "dest_warp_id": "7"
     },
     {
-      "x": 9,
+      "x": 10,
       "y": 16,
       "elevation": 3,
       "dest_map": "MAP_MIRROH_SNOWY_HOUSE",
@@ -268,6 +268,51 @@
     {
       "type": "trigger",
       "x": 5,
+      "y": 16,
+      "elevation": 3,
+      "var": "VAR_DR_DELIKLAWS",
+      "var_value": "2",
+      "script": "DR_ML_Lunge"
+    },
+    {
+      "type": "trigger",
+      "x": 6,
+      "y": 12,
+      "elevation": 3,
+      "var": "VAR_DR_DELIKLAWS",
+      "var_value": "2",
+      "script": "DR_ML_Lunge"
+    },
+    {
+      "type": "trigger",
+      "x": 6,
+      "y": 13,
+      "elevation": 3,
+      "var": "VAR_DR_DELIKLAWS",
+      "var_value": "2",
+      "script": "DR_ML_Lunge"
+    },
+    {
+      "type": "trigger",
+      "x": 6,
+      "y": 14,
+      "elevation": 3,
+      "var": "VAR_DR_DELIKLAWS",
+      "var_value": "2",
+      "script": "DR_ML_Lunge"
+    },
+    {
+      "type": "trigger",
+      "x": 6,
+      "y": 15,
+      "elevation": 3,
+      "var": "VAR_DR_DELIKLAWS",
+      "var_value": "2",
+      "script": "DR_ML_Lunge"
+    },
+    {
+      "type": "trigger",
+      "x": 6,
       "y": 16,
       "elevation": 3,
       "var": "VAR_DR_DELIKLAWS",

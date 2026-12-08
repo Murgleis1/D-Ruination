@@ -32,7 +32,7 @@ def pal(): return ram(G_PAL, 64)                                  # BG palettes 
 day_lower = pal()
 o = objs()
 check('day: no Delibird', 6 not in o and 7 not in o, o)
-go_wild('MirrohLower', (9, 17)); press('UP')
+go_wild('MirrohLower', (10, 17)); press('UP')
 check('into the snowy house', on('MirrohSnowyHouse'), where(g))
 g.run(30); day_house = pal()
 

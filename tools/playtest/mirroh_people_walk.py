@@ -107,7 +107,7 @@ go_wild('MirrohSouthGatehouse', (4, 2)); press('UP'); check('Lower Mirroh', on('
 for xy, lab in (((48, 13), 'Old woman at the ice'), ((51, 13), 'Child skating'), ((25, 14), 'Gardener'),
                 ((35, 17), 'Townsman'), ((5, 18), 'Woodsman')):
     meet('MirrohLower', xy, lab)
-enter('MirrohLower', (9, 16), 'MirrohSnowyHouse')
+enter('MirrohLower', (10, 16), 'MirrohSnowyHouse')
 meet('MirrohSnowyHouse', (7, 3), 'Woodsman father'); meet('MirrohSnowyHouse', (3, 6), 'Woodsman child')
 leave('MirrohSnowyHouse', (5, 9), 'MirrohLower')
 enter('MirrohLower', (21, 16), 'MirrohCottage'); meet('MirrohCottage', (8, 3), 'Widow'); leave('MirrohCottage', (5, 6), 'MirrohLower')

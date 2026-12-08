@@ -30,7 +30,7 @@ DR_ML_OnTransition_2:
 
 DR_ML_OnTransition_3:
 # 14 "data/maps/MirrohLower/scripts.pory"
-	compare VAR_0x8004, 9
+	compare VAR_0x8004, 10
 	goto_if_ne DR_ML_OnTransition_2
 # 14 "data/maps/MirrohLower/scripts.pory"
 	compare VAR_0x8005, 16
@@ -168,67 +168,70 @@ DR_ML_Lunge::
 # 98 "data/maps/MirrohLower/scripts.pory"
 	compare VAR_0x8005, 14
 	goto_if_lt DR_ML_Lunge_3
-# 101 "data/maps/MirrohLower/scripts.pory"
-	applymovement 7, DR_ML_Lunge_Movement_3
-DR_ML_Lunge_1:
+# 100 "data/maps/MirrohLower/scripts.pory"
+	compare VAR_0x8004, 5
+	goto_if_gt DR_ML_Lunge_4
 # 103 "data/maps/MirrohLower/scripts.pory"
-	setvar VAR_0x8004, 4
-# 104 "data/maps/MirrohLower/scripts.pory"
-	setvar VAR_0x8005, 4
+	applymovement 7, DR_ML_Lunge_Movement_4
+DR_ML_Lunge_1:
 # 105 "data/maps/MirrohLower/scripts.pory"
-	setvar VAR_0x8006, 10
+	setvar VAR_0x8004, 4
 # 106 "data/maps/MirrohLower/scripts.pory"
-	setvar VAR_0x8007, 2
+	setvar VAR_0x8005, 4
 # 107 "data/maps/MirrohLower/scripts.pory"
-	special ShakeCamera
+	setvar VAR_0x8006, 10
 # 108 "data/maps/MirrohLower/scripts.pory"
-	waitstate
+	setvar VAR_0x8007, 2
 # 109 "data/maps/MirrohLower/scripts.pory"
-	waitmovement 7
+	special ShakeCamera
 # 110 "data/maps/MirrohLower/scripts.pory"
-	setvar VAR_DR_DELIKLAWS, 5
+	waitstate
 # 111 "data/maps/MirrohLower/scripts.pory"
-	setflag FLAG_TEMP_13
+	waitmovement 7
 # 112 "data/maps/MirrohLower/scripts.pory"
-	random 8
+	setvar VAR_DR_DELIKLAWS, 5
 # 113 "data/maps/MirrohLower/scripts.pory"
+	setflag FLAG_TEMP_13
+# 114 "data/maps/MirrohLower/scripts.pory"
+	random 8
+# 115 "data/maps/MirrohLower/scripts.pory"
 	compare VAR_RESULT, 0
-	goto_if_eq DR_ML_Lunge_8
-DR_ML_Lunge_7:
-# 116 "data/maps/MirrohLower/scripts.pory"
-	setwildbattle SPECIES_DELIBIRD_EMERGENT, 25
-# 117 "data/maps/MirrohLower/scripts.pory"
-	setvar VAR_0x8004, BATTLE_TERRAIN_DR_TUNDRA_NIGHT
+	goto_if_eq DR_ML_Lunge_10
+DR_ML_Lunge_9:
 # 118 "data/maps/MirrohLower/scripts.pory"
-	special DrSetBattleTerrain
+	setwildbattle SPECIES_DELIBIRD_EMERGENT, 25
 # 119 "data/maps/MirrohLower/scripts.pory"
-	clearflag FLAG_FORCE_SHINY
+	setvar VAR_0x8004, BATTLE_TERRAIN_DR_TUNDRA_NIGHT
 # 120 "data/maps/MirrohLower/scripts.pory"
-	special BattleSetup_StartLegendaryBattle
+	special DrSetBattleTerrain
 # 121 "data/maps/MirrohLower/scripts.pory"
-	waitstate
+	clearflag FLAG_FORCE_SHINY
 # 122 "data/maps/MirrohLower/scripts.pory"
-	specialvar VAR_RESULT, GetBattleOutcome
+	special BattleSetup_StartLegendaryBattle
 # 123 "data/maps/MirrohLower/scripts.pory"
-	compare VAR_RESULT, B_OUTCOME_CAUGHT
-	goto_if_eq DR_ML_Lunge_11
-# 125 "data/maps/MirrohLower/scripts.pory"
-	compare VAR_RESULT, B_OUTCOME_WON
-	goto_if_eq DR_ML_Lunge_12
-DR_ML_Lunge_10:
-# 128 "data/maps/MirrohLower/scripts.pory"
-	setflag FLAG_TEMP_14
-# 129 "data/maps/MirrohLower/scripts.pory"
-	removeobject 7
-# 130 "data/maps/MirrohLower/scripts.pory"
-	fadescreen FADE_TO_BLACK
-# 131 "data/maps/MirrohLower/scripts.pory"
-	delay 60
-# 132 "data/maps/MirrohLower/scripts.pory"
-	warpsilent MAP_MIRROH_SNOWY_HOUSE, 7, 4
-# 133 "data/maps/MirrohLower/scripts.pory"
 	waitstate
+# 124 "data/maps/MirrohLower/scripts.pory"
+	specialvar VAR_RESULT, GetBattleOutcome
+# 125 "data/maps/MirrohLower/scripts.pory"
+	compare VAR_RESULT, B_OUTCOME_CAUGHT
+	goto_if_eq DR_ML_Lunge_13
+# 127 "data/maps/MirrohLower/scripts.pory"
+	compare VAR_RESULT, B_OUTCOME_WON
+	goto_if_eq DR_ML_Lunge_14
+DR_ML_Lunge_12:
+# 130 "data/maps/MirrohLower/scripts.pory"
+	setflag FLAG_TEMP_14
+# 131 "data/maps/MirrohLower/scripts.pory"
+	removeobject 7
+# 132 "data/maps/MirrohLower/scripts.pory"
+	fadescreen FADE_TO_BLACK
+# 133 "data/maps/MirrohLower/scripts.pory"
+	delay 60
 # 134 "data/maps/MirrohLower/scripts.pory"
+	warpsilent MAP_MIRROH_SNOWY_HOUSE, 7, 4
+# 135 "data/maps/MirrohLower/scripts.pory"
+	waitstate
+# 136 "data/maps/MirrohLower/scripts.pory"
 	releaseall
 	end
 
@@ -242,48 +245,53 @@ DR_ML_Lunge_3:
 	applymovement 7, DR_ML_Lunge_Movement_2
 	goto DR_ML_Lunge_1
 
-DR_ML_Lunge_8:
-# 114 "data/maps/MirrohLower/scripts.pory"
+DR_ML_Lunge_4:
+# 101 "data/maps/MirrohLower/scripts.pory"
+	applymovement 7, DR_ML_Lunge_Movement_3
+	goto DR_ML_Lunge_1
+
+DR_ML_Lunge_10:
+# 116 "data/maps/MirrohLower/scripts.pory"
 	setflag FLAG_FORCE_SHINY
-	goto DR_ML_Lunge_7
+	goto DR_ML_Lunge_9
 
-DR_ML_Lunge_11:
-# 124 "data/maps/MirrohLower/scripts.pory"
-	setvar VAR_DR_DELIKLAWS, 3
-	goto DR_ML_Lunge_10
-
-DR_ML_Lunge_12:
+DR_ML_Lunge_13:
 # 126 "data/maps/MirrohLower/scripts.pory"
+	setvar VAR_DR_DELIKLAWS, 3
+	goto DR_ML_Lunge_12
+
+DR_ML_Lunge_14:
+# 128 "data/maps/MirrohLower/scripts.pory"
 	setvar VAR_DR_DELIKLAWS, 4
-	goto DR_ML_Lunge_10
+	goto DR_ML_Lunge_12
 
 
 DR_MP_IceWidow::
-# 142 "data/maps/MirrohLower/scripts.pory"
+# 144 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_IceWidow_Text_0, MSGBOX_NPC
 	end
 
 
 DR_MP_Skater::
-# 147 "data/maps/MirrohLower/scripts.pory"
+# 149 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_Skater_Text_0, MSGBOX_NPC
 	end
 
 
 DR_MP_Gardener::
-# 152 "data/maps/MirrohLower/scripts.pory"
+# 154 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_Gardener_Text_0, MSGBOX_NPC
 	end
 
 
 DR_MP_Woodsman::
-# 157 "data/maps/MirrohLower/scripts.pory"
+# 159 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_Woodsman_Text_0, MSGBOX_NPC
 	end
 
 
 DR_MP_Townsman::
-# 162 "data/maps/MirrohLower/scripts.pory"
+# 164 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_Townsman_Text_0, MSGBOX_NPC
 	end
 
@@ -309,11 +317,17 @@ DR_ML_Lunge_Movement_2:
 # 101 "data/maps/MirrohLower/scripts.pory"
 DR_ML_Lunge_Movement_3:
 # 101 "data/maps/MirrohLower/scripts.pory"
+	jump_in_place_right
+	step_end
+
+# 103 "data/maps/MirrohLower/scripts.pory"
+DR_ML_Lunge_Movement_4:
+# 103 "data/maps/MirrohLower/scripts.pory"
 	jump_in_place_left
 	step_end
 
 DR_MP_IceWidow_Text_0:
-# 142 "data/maps/MirrohLower/scripts.pory"
+# 144 "data/maps/MirrohLower/scripts.pory"
 	.string "I come down to the ice every morning.\n"
 	.string "Some days I see my boy's face in it... he\l"
 	.string "perished in Kanto and his body was laid\l"
@@ -322,14 +336,14 @@ DR_MP_IceWidow_Text_0:
 	.string "dead runs thin in Mirroh. I believe it.$"
 
 DR_MP_Skater_Text_0:
-# 147 "data/maps/MirrohLower/scripts.pory"
+# 149 "data/maps/MirrohLower/scripts.pory"
 	.string "Watch me spin! Mama won't let me skate\n"
 	.string "on the ice by the graves. She's 'fraid\l"
 	.string "something might reach out and grab me,\l"
 	.string "she said. She worries too much!$"
 
 DR_MP_Gardener_Text_0:
-# 152 "data/maps/MirrohLower/scripts.pory"
+# 154 "data/maps/MirrohLower/scripts.pory"
 	.string "Frost took every cabbage in the row\n"
 	.string "overnight. My grandfather kept a\l"
 	.string "garden here for fifty winters and never\l"
@@ -339,7 +353,7 @@ DR_MP_Gardener_Text_0:
 	.string "lead the Concordance, hah!$"
 
 DR_MP_Woodsman_Text_0:
-# 157 "data/maps/MirrohLower/scripts.pory"
+# 159 "data/maps/MirrohLower/scripts.pory"
 	.string "Nobody cuts timber on the north slope\n"
 	.string "anymore. Strangers in grey robes have\l"
 	.string "pitched camp among the pines and slink\l"
@@ -347,7 +361,7 @@ DR_MP_Woodsman_Text_0:
 	.string "My wife calls them godless heretics.$"
 
 DR_MP_Townsman_Text_0:
-# 162 "data/maps/MirrohLower/scripts.pory"
+# 164 "data/maps/MirrohLower/scripts.pory"
 	.string "You'll see violet and black hung from\n"
 	.string "every window this month. The Langerins\l"
 	.string "mourn their dead all winter, and the\l"

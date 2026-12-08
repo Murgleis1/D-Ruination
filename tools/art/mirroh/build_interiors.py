@@ -23,7 +23,7 @@ DOORS = {
     'tavern':    ('MirrohTavern', 'MAP_MIRROH_TAVERN', 'MAP_MIRROH_UPPER', [(12, 29), (13, 29)], [0, 1]),
     'langerin':  ('MirrohLangerinHall', 'MAP_MIRROH_LANGERIN_HALL', 'MAP_MIRROH_UPPER', [(44, 26)], [1]),
     'chapel':    ('MirrohChapel', 'MAP_MIRROH_CHAPEL', 'MAP_MIRROH_UPPER', [(30, 13), (31, 13)], [1, 2]),
-    'snowy':     ('MirrohSnowyHouse', 'MAP_MIRROH_SNOWY_HOUSE', 'MAP_MIRROH_LOWER', [(9, 16)], [0]),
+    'snowy':     ('MirrohSnowyHouse', 'MAP_MIRROH_SNOWY_HOUSE', 'MAP_MIRROH_LOWER', [(10, 16)], [0]),
     'cottage':   ('MirrohCottage', 'MAP_MIRROH_COTTAGE', 'MAP_MIRROH_LOWER', [(21, 16)], [0]),
     'townhouse': ('MirrohTownhouse', 'MAP_MIRROH_TOWNHOUSE', 'MAP_MIRROH_LOWER', [(28, 16)], [0]),
     'shop':      ('MirrohSpecialtyShop', 'MAP_MIRROH_SPECIALTY_SHOP', 'MAP_MIRROH_LOWER', [(39, 16)], [0]),

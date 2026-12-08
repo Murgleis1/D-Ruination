@@ -1,6 +1,6 @@
 // Lower Mirroh at night, the Deliklaws night (user 2026-11-29/30). The townsfolk are indoors (objects 1-5 on
 // FLAG_TEMP_11); a Delibird stands by the snowy house's west wall (object 6) with its back to the lane. Come within
-// two steps (nine coord triggers, tools/art/deliklaws/install_quest.py) and it lunges: the music dies, it turns, its
+// two steps (fourteen coord triggers, tools/art/deliklaws/install_quest.py) and it lunges: the music dies, it turns, its
 // cry plays backwards, and it sheds its illusion in front of the player: flickering between the Delibird and
 // Deliklaws (object 7), faster and faster under red and black flashes, until only Deliklaws is left; it leaps. One battle, Lv 25,
 // with Ghost Grey's legendary theme (MUS_DR_DELIKLAWS); however it ends, the night ends with it.
@@ -11,7 +11,7 @@ mapscripts MirrohLower_MapScripts {
 
 script DR_ML_OnTransition {
     getplayerxy(VAR_0x8004, VAR_0x8005)
-    if (var(VAR_DR_DELIKLAWS) == 2 && (var(VAR_0x8004) != 9 || var(VAR_0x8005) != 16)) {
+    if (var(VAR_DR_DELIKLAWS) == 2 && (var(VAR_0x8004) != 10 || var(VAR_0x8005) != 16)) {
         setvar(VAR_DR_DELIKLAWS, 0)     // back into Lower Mirroh by any way but the house's door: the night given up
     }
     setflag(FLAG_TEMP_14)
@@ -97,6 +97,8 @@ script DR_ML_Lunge {
         applymovement(7, moves(jump_in_place_down))
     } elif (var(VAR_0x8005) < 14) {
         applymovement(7, moves(jump_in_place_up))
+    } elif (var(VAR_0x8004) > 5) {
+        applymovement(7, moves(jump_in_place_right))     // from the house's side (column 6, user 2026-12-08)
     } else {
         applymovement(7, moves(jump_in_place_left))
     }
