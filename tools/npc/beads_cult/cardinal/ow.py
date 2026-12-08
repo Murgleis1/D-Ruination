@@ -31,20 +31,23 @@ def palette(v):
     return p
 
 def blindfold(n, a, facing, top, style):
-    """The blindfold (user 2026-12-08) at walker size: the glasses' row and the one above become the band across
-    the face (S, W), the knot and a tail at the back of the head (N, and behind her for W)."""
-    mid, lo = {'red': (6, 5), 'black': (9, 3)}[style]
+    """The blindfold (user 2026-12-08) at walker size: dark cloth across the eyes (the glasses' row), and its tails
+    flicking out behind the head (S: past the right of the head; W: behind; N: the knot and both tails down the back)."""
+    CL, ED = 9, 3
+    def put(y, x, c, only_empty=False):
+        if 0 <= y < 32 and 0 <= x < 16 and (not only_empty or n[y, x] == 0): n[y, x] = c
     if facing == 'S':
         for x in range(3, 13):
-            if a[top + 9, x] not in (0, 3): n[top + 9, x] = mid
-            if a[top + 8, x] in (10, 7, 13, 12): n[top + 8, x] = lo
+            if a[top + 9, x] not in (0, 3): n[top + 9, x] = CL
+        for (y, x) in ((top + 8, 13), (top + 8, 14), (top + 7, 15), (top + 9, 14), (top + 10, 15)): put(y, x, CL, True)
     elif facing == 'W':
         for x in range(2, 9):
-            if a[top + 9, x] not in (0,): n[top + 9, x] = mid
-        for (y, x) in ((top + 9, 10), (top + 9, 11), (top + 10, 11), (top + 11, 12)): n[y, x] = lo
+            if a[top + 9, x] != 0: n[top + 9, x] = CL
+        for (y, x) in ((top + 9, 9), (top + 9, 10), (top + 8, 11), (top + 8, 12), (top + 7, 13), (top + 10, 12), (top + 10, 13), (top + 11, 14)):
+            put(y, x, CL)
     else:
-        for x in range(5, 11): n[top + 9, x] = mid
-        for (y, x) in ((top + 10, 7), (top + 11, 7), (top + 10, 8), (top + 11, 8), (top + 12, 8)): n[y, x] = lo
+        for x in range(4, 12): n[top + 9, x] = CL
+        for (y, x) in ((top + 10, 7), (top + 11, 7), (top + 12, 6), (top + 10, 8), (top + 11, 9), (top + 12, 9)): n[y, x] = CL
 
 def frame(a, facing, v, fold=None):
     n = a.copy(); top = int(np.nonzero(a.any(1))[0][0]); cf = top + COAT_FROM[facing]
@@ -87,7 +90,7 @@ if __name__ == '__main__':
         sheet = np.concatenate([frame(A0[:, k * 16:k * 16 + 16], FACING[k], v) for k in range(9)], 1)
         im = Image.fromarray(sheet.astype(np.uint8), 'P'); im.putpalette([c for p in palette(v) for c in p])
         im.save(os.path.join(H, 'out', 'ow_%s.png' % v), transparency=0); out.append(im)
-    for style in ('red', 'black'):
+    for style in ('black',):
         sheet = np.concatenate([frame(A0[:, k * 16:k * 16 + 16], FACING[k], 'A', style) for k in range(9)], 1)
         im = Image.fromarray(sheet.astype(np.uint8), 'P'); im.putpalette([c for p in palette('A') for c in p])
         im.save(os.path.join(H, 'out', 'ow_A_%s.png' % style), transparency=0)

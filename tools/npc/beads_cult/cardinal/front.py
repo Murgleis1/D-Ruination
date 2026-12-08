@@ -18,7 +18,7 @@ PAL = [(160, 232, 248),      # 0 transparent
        (248, 172, 80),       # 6 coat light
        (226, 122, 50),       # 7 coat
        (164, 74, 36),        # 8 coat shadow
-       (250, 238, 198),      # 9 beige light
+       (112, 104, 124),      # 9 the blindfold's light (was a beige light, merged into white: 10)
        (248, 244, 232),      # 10 white
        (208, 152, 120),      # 11 skin shadow
        (240, 200, 168),      # 12 skin
@@ -39,24 +39,40 @@ def dilate4(m):
 def blindfold(n, style):
     """The Beads Cardinals' blindfold (user 2026-12-08: "part of their training, to see into the essence of fire
     without being distracted by light and to hone their battle senses. Think demon hunters from Warcraft III"), in
-    place of the glasses: a cloth band across the eyes, rows 8-11 (an outline above and below two rows of cloth), from
-    the hair at the left edge of the face to a knot behind the right ear, its two tails hanging down over her hair."""
-    hi, mid, lo = {'red': (7, 5, 8), 'black': (4, 4, 1)}[style]
-    # the band hugs the face (x 26-37): it runs into her hair at the left, where it goes round the back of her head
-    for x in range(26, 38):
-        n[8, x] = 1; n[11, x] = 1
-        n[9, x] = mid; n[10, x] = lo if x in (26, 27, 33, 34) else mid   # (plain cloth, shadowed where it creases)
-    n[9, 29] = hi; n[9, 30] = hi                         # (one catch of light)
-    # the knot, just behind the right side of her face, and its two tails falling down behind her hair
-    KNOT = {(8, 38): 1, (9, 38): mid, (10, 38): lo, (11, 38): 1, (8, 39): 1, (9, 39): hi, (10, 39): mid, (11, 39): 1,
-            (9, 40): 1, (10, 40): 1}
-    TAILS = [(12, 39), (13, 39), (14, 40), (15, 40), (16, 41), (17, 41)], [(12, 40), (13, 41), (14, 41), (15, 42), (16, 42)]
-    for (y, x), c in KNOT.items(): n[y, x] = c
-    for t, tail in enumerate(TAILS):
-        for i, (y, x) in enumerate(tail):
-            n[y, x] = mid if t == 0 else lo
-            if n[y, x + 1] not in (5, 7, 8): n[y, x + 1] = 1 if t == 1 else n[y, x + 1]
-        y, x = tail[-1]; n[y + 1, x] = 1
+    place of the glasses. v2, after studying eye coverings in MonoMyth (its masked #23: a dark band that hugs the face
+    from hair to hair, tucked under the hair at the sides, a soft highlight along its top, shaped round the nose; its
+    ninja #62 and Ghost Grey's #84: cloth tails streaming out behind the head against the sky): dark cloth over the
+    eyes (rows 9-10), its top edge under the bangs, its lower edge dipping round the bridge of the nose, a light catch
+    where it rounds the near cheek and the nose, the far side in shadow; knotted behind the right ear, two tails
+    streaming back and out past her hair."""
+    CL, HL, SH = 4, 9, 1                                   # cloth, its light, its shadow / edge
+    # the top edge over the forehead, with two strands of her bangs falling over it
+    for x in range(28, 37): n[8, x] = 1
+    for x in (29, 33): n[8, x] = 2
+    n[8, 27] = 2
+    # the cloth
+    for x in range(27, 39):
+        n[9, x] = CL; n[10, x] = CL
+    for x in (28, 29, 31, 32): n[9, x] = HL                 # (light on the near cheek and over the nose)
+    for x in (35, 36, 37, 38): n[10, x] = SH                # (the far side turning away)
+    n[9, 26] = 2; n[10, 26] = 2                             # (tucked under her hair on the left)
+    # the lower edge, dipping round the nose
+    for x in (27, 28, 29, 33, 34, 35, 36): n[11, x] = 1
+    n[11, 30] = 1; n[11, 32] = 1
+    # the knot behind the right ear
+    for (y, x, c) in ((8, 39, 1), (8, 40, 1), (9, 39, CL), (9, 40, HL), (9, 41, 1), (10, 39, CL), (10, 40, CL), (10, 41, 1),
+                      (11, 39, 1), (11, 40, 1)):
+        n[y, x] = c
+    # two tails streaming back and out, past her hair into the air
+    def tail(path, thick_hl):
+        for i, (y, x) in enumerate(path):
+            n[y, x] = HL if (thick_hl and i % 3 == 0) else CL
+            for (dy, dx) in ((-1, 0), (1, 0), (0, 1)):
+                yy, xx = y + dy, x + dx
+                if (yy, xx) not in path and n[yy, xx] in (0, 2, 3): n[yy, xx] = 1
+        y, x = path[-1]; n[y, x + 1] = 1
+    tail([(9, 42), (9, 43), (8, 44), (8, 45), (8, 46), (7, 47), (7, 48), (7, 49), (6, 50)], True)
+    tail([(10, 42), (11, 43), (11, 44), (12, 45), (12, 46), (13, 47), (13, 48), (14, 49)], False)
 
 def build(variant, fold=None):
     a = A0.copy(); n = np.zeros_like(a); Y, X = np.mgrid[0:64, 0:64]
@@ -81,14 +97,14 @@ def build(variant, fold=None):
     box = (Y >= 24) & (Y <= 38) & (X <= 16) & ~flap & ~(np.isin(a, (4,)) & dilate(flap, 1))
     box |= (Y >= 17) & (Y <= 23) & (X <= 15) & (a == 10)           # (its handle's white, in the hand)
     # base mapping
-    for old, new in {1: 1, 4: 4, 10: 10, 11: 11, 12: 12, 15: 15, 3: 13, 7: 14, 14: 9}.items(): n[a == old] = new
+    for old, new in {1: 1, 4: 4, 10: 10, 11: 11, 12: 12, 15: 15, 3: 13, 7: 14, 14: 10}.items(): n[a == old] = new
     n[hair & (a == 2)] = 2; n[hair & (a == 8)] = 3
     coat = (coat_core | (greens_dark & ~hair))
     n[coat & (a == 6)] = 6; n[coat & (a == 9)] = 7; n[coat & (a == 8)] = 8; n[coat & (a == 2)] = 15
     if variant == 'A':
         n[flap & (a == 5)] = 5; n[flap & (a == 13)] = 6
     else:
-        n[flap & (a == 13)] = 9; n[flap & (a == 5)] = 13
+        n[flap & (a == 13)] = 10; n[flap & (a == 5)] = 13
         edge = flap & dilate(~flap & np.isin(a, (0, 1, 4)), 1)
         n[edge] = 5
     # red trim: the coat's edge against the shirt and the hands
@@ -152,7 +168,7 @@ if __name__ == '__main__':
     for v in 'AB':
         n = build(v)
         im = Image.fromarray(n.astype(np.uint8), 'P'); im.putpalette([c for p in PAL for c in p]); im.save(os.path.join(H, 'out', 'front_%s.png' % v), transparency=0)
-    for style in ('red', 'black'):                  # (the blindfold options, on flaps A, the user's pick)
+    for style in ('black',):                        # (the blindfold, on flaps A, the user's pick)
         n = build('A', style)
         im = Image.fromarray(n.astype(np.uint8), 'P'); im.putpalette([c for p in PAL for c in p]); im.save(os.path.join(H, 'out', 'front_A_%s.png' % style), transparency=0)
     sheet = Image.new('RGB', (64 * 6 * 3 + 40, 64 * 6), (60, 60, 70))
