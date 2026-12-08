@@ -13,6 +13,10 @@ files in place and is idempotent; the map builders call the one for their map la
   route13_bridge    Route13: the footbridge over the frozen river (19-21, 73-74), a lattice of crossed poles, is
                     a plank bridge (tools/art/route13/footbridge.py) laid on the ice as a middle layer in its own
                     palette (9, empty before), its end beams resting on both banks (rows 72 and 75).
+  route13_arch      Route13: the lone rock arch in the high meadow (16-18, 68-70; MonoMyth Route 23's, odd standing
+                    alone on open snow, user 2026-12-08: "kinda weird"; the plan's second arch at (29, 66) was never
+                    placed) becomes one of the meadow's own snow-capped boulders (user: boulders) at (16-17, 68-69),
+                    the rest snow, the arch's feet on the bank (row 70) walkable.
 Usage: python3 tools/audit/ch1_env_fixes.py [fix ...]   (then make; touch data/maps.s if only map.bin changed)"""
 import os, sys, json
 import numpy as np
@@ -136,7 +140,19 @@ def route13_bridge():
     g.astype('<u2').tofile(p)
     return '%d metatiles, %d tiles' % (len(rows), len(tl) - first)
 
-FIXES = {'route13_bridge': route13_bridge, 'route11_ghost': route11_ghost, 'mt_mirroh_notch': mt_mirroh_notch, 'necropolis_strips': necropolis_strips, 'hollowhill_faded': hollowhill_faded}
+def route13_arch():
+    p, g = grid(layout('LAYOUT_ROUTE13'))
+    if int(g[68, 18] & 0x3FF) != 0x21A: return 'already'
+    snow = g[67, 17] & 0xF000                                              # (the meadow's level)
+    for y in (68, 69):
+        for x in (16, 17, 18): g[y, x] = snow | 0x203
+    for (dx, dy), m in zip(((0, 0), (1, 0), (0, 1), (1, 1)), (0x216, 0x217, 0x219, 0x215)):   # (the boulder at (22, 67))
+        g[68 + dy, 16 + dx] = snow | (1 << 10) | m
+    g[70, 16] &= 0xF3FF; g[70, 18] = (g[70, 18] & 0xF000) | 0x203       # (the feet: open; the right one's shadow gone)
+    g.astype('<u2').tofile(p)
+    return 'ok'
+
+FIXES = {'route13_arch': route13_arch, 'route13_bridge': route13_bridge, 'route11_ghost': route11_ghost, 'mt_mirroh_notch': mt_mirroh_notch, 'necropolis_strips': necropolis_strips, 'hollowhill_faded': hollowhill_faded}
 if __name__ == '__main__':
     for k in (sys.argv[1:] or FIXES):
         print(k, FIXES[k]() or 'ok')

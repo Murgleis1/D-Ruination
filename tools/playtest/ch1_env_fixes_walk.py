@@ -1,6 +1,6 @@
 """The Chapter 1 environment audit's fixes (2026-12-07), walked and photographed: the Mt. Mirroh river above the
 falls (the snow pocket now river), Necropolis Grounds' path (the west trees whole and solid, the east strip now path),
-Route 13's footbridge crossed both ways, Hollow Hill's east edge and Route 11's pines (photographs).
+Route 13's footbridge crossed both ways, the boulder in place of its rock arch (solid), Hollow Hill's east edge and Route 11's pines (photographs).
 Needs the r11_entry state (r11/walk1.py). Writes assets/env_audit/ingame_ch1_fixes.png."""
 import os, sys
 os.environ.setdefault('ST', '/home/claude/scratch/r11/r11_entry.state')
@@ -32,6 +32,9 @@ arrive('Route13', 20, 71); p = pos(); shot('Route 13: the footbridge')
 step('DOWN', 5); a = pos(); check('Route 13: across the footbridge southward', a[1] == p[1] + 5, (p, a))
 step('UP', 3); shot('Route 13: on the footbridge'); step('UP', 2); b = pos()
 check('Route 13: and back north', b == p, (p, b))
+arrive('Route13', 17, 66); p = pos(); step('DOWN', 2); a = pos()
+check('Route 13: the boulder (was the arch) is solid', a == (17, 67), (p, a))
+shot('Route 13: the boulder where the arch stood')
 arrive('HollowHill', 51, 38); shot('Hollow Hill: the east edge')
 arrive('Route11', 47, 10); shot('Route 11: under the pines')
 w, h = shots[0][1].size
