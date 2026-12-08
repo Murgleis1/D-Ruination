@@ -149,6 +149,8 @@ These names are *DM's* names. We are free to keep, rename, or expand them for th
 - "Carabrue Town" → may or may not be founded yet; if it exists, its character will be very different
 - "Winterlily Hollow" — name has fairytale resonance, may have deeper history
 
+**Lands beyond Cormoria `[user 2026-12-08]`:** **Galar exists in the Cormorian Empire era: a known, distant land.** Galarian forms of Pokémon (a Galarian Linoone, say) can be spoken of as "Galarian-bred" without anachronism. (The Galarian Moltres among the final summons in 05_starter_lines is described there as "from a far-future region (Galar)": Galar is not itself of the future; that summons stands as a Moltres of Galar's far future, unless the user revises it.)
+
 ### Project scope ambition `[LOCKED]`
 
 Our project may *expand* Cormoria significantly beyond DM's footprint:
@@ -1813,7 +1815,7 @@ The most mechanically intensive of the three quests — a multi-floor temple puz
 - **Combat gauntlet: 5 stages, all level 100, played as a continuous sequence against a single 6-Pokemon player team:**
 
   1. **Blacephalon** (Ultra Beast — Fire/Ghost). Mind Blown self-destruction kit, Shadow Ball, Flamethrower, often Choice-Specs-equipped for one-turn-kill potential. *Dimensional outsider from Ultra Space.*
-  2. **Galarian Moltres** (Galar regional variant — Dark/Flying). Berserk ability, Nasty Plot setup option, Fiery Wrath signature move, Hurricane coverage. *Pokemon from a far-future region (Galar) summoned across time and space.*
+  2. **Galarian Moltres** (Galar regional variant — Dark/Flying). Berserk ability, Nasty Plot setup option, Fiery Wrath signature move, Hurricane coverage. *Pokemon from a far-future region (Galar) summoned across time and space.* (Galar itself exists in the Empire era as a known distant land, user 2026-12-08: this summons is a Moltres of its far future.)
   3. **Iron Moth** (Future Paradox — Fire/Poison). Quark Drive ability + Booster Energy item makes it a fearsome Speed-boosted Special Attacker; Fiery Dance for self-buff, Sludge Wave, Discharge coverage. *Pokemon from a future timeline.*
   4. **Hoopa Unbound** (the guardian itself — Psychic/Dark). Magician ability, Hyperspace Fury signature move (ignores Protect, hits hard physically), incredible mixed offensive output. Possibly Choice Scarf or Life Orb-equipped. *The dimensional-pull mechanism turning its summoning power on the player.*
   5. **Koraidon** (Past Paradox — Fighting/Dragon, the sleeping terror awakened for the final fight). Orichalcum Pulse ability (sets sun + Atk boost on switch-in), Collision Course (Fighting STAB at devastating BP), Flare Blitz, Outrage. One of the strongest Pokemon in canonical Pokemon, here at level 100. *The original sleeping guardian, awakened only after Hoopa is defeated.*

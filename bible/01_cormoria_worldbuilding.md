@@ -79,6 +79,8 @@ These names are *DM's* names. We are free to keep, rename, or expand them for th
 - "Carabrue Town" → may or may not be founded yet; if it exists, its character will be very different
 - "Winterlily Hollow" — name has fairytale resonance, may have deeper history
 
+**Lands beyond Cormoria `[user 2026-12-08]`:** **Galar exists in the Cormorian Empire era: a known, distant land.** Galarian forms of Pokémon (a Galarian Linoone, say) can be spoken of as "Galarian-bred" without anachronism. (The Galarian Moltres among the final summons in 05_starter_lines is described there as "from a far-future region (Galar)": Galar is not itself of the future; that summons stands as a Moltres of Galar's far future, unless the user revises it.)
+
 ### Project scope ambition `[LOCKED]`
 
 Our project may *expand* Cormoria significantly beyond DM's footprint:

@@ -84,7 +84,7 @@ need splitting the same way once it is on screen.)
 
 **Farmer, the reward** (both Mareep with him, Bluebell beside him):
 1. Wooly! Thistle! Oh, the two of yous' are a sight for these old eyes! Blessings from Arceus above!
-2. Nomad: As I suspected, it wasn't men who stole your flock. It was a pair of Dark-types, a full grown Mightyena and its mate, a Galarian-bred Linoone. *(see the note on "Galarian")*
+2. Nomad: As I suspected, it wasn't men who stole your flock. It was a pair of Dark-types, a full grown Mightyena and its mate, a Galarian-bred Linoone.
 3. A pair like that you say? Not the Rougehand lot? Well, I've been cursing the wrong thing all along then!
 4. Thistle's leg will mend. My wife has a poultice for everything, and she'll fuss over this one like a newborn.
 5. I can't honestly thank you enough, master Rainhawk. You deserve something special for this trouble, and perhaps it would serve you well. This was my father's, and his father's before him. A drover's bridle, dyed red so you can see it across a misty field.
@@ -103,9 +103,7 @@ need splitting the same way once it is on screen.)
 to its mate; "MIghtyena", "LInoone" to Mightyena, Linoone. **After the battle, line 2** said Bluebell (v2's name for a
 Mareep); it is Wooly now, Bluebell being the Miltank.
 
-**Note on "Galarian-bred":** the bible makes Galar a far-future region (05_starter_lines: Galarian Moltres is "from a
-far-future region (Galar) summoned across time and space"), so a Linoone "bred" there would be out of time for
-Cormoria. For the user to decide: keep the line, or say it another way (a black-and-white Linoone, a Dark-type Linoone).
+**"Galarian-bred" stands** (user 2026-12-08: Galar exists in the Cormorian Empire era, a known distant land).
 
 **Quest Log:**
 - Description: A farmer on Route 11 lost two Mareep in the night. He blames the Marauders, and the tracks led into Hollow Hill.
