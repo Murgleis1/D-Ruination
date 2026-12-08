@@ -52,6 +52,8 @@ security). Only spelling slips were corrected (noted at the end of this section)
 farmer"): she stands beside him in the rows (`OBJ_EVENT_GFX_SPECIES_SHINY(MILTANK)`), the reason he won't leave the
 farm. Her line (draft): *Bluebell lows softly and won't stray more than a step from the farmer.*
 
+**The farmer's beasts, all he owns** (user 2026-12-08): **Bluebell** the shiny blue Miltank, **a male Tauros**, and **his Mareep herd** (Wooly and Thistle are two of it). All three kinds stand on the farm in the overworld; Wooly and Thistle rejoin the herd when they come home (Thistle by the farmhouse fire until her leg heals).
+
 **Farmer, first talk** (the quest begins quietly, as all quests do):
 1. Good timing, Rainhawk. You were hired for security around here, no? Well, some Marauders took two of my Mareep this past night.
 2. Nomad: Did you confirm that these men were the ones who took the Mareep?
