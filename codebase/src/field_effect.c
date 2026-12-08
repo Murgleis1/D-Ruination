@@ -3088,7 +3088,9 @@ static void SurfFieldEffect_Init(struct Task *task)
     SetPlayerAvatarStateMask(PLAYER_AVATAR_FLAG_SURFING);
     PlayerGetDestCoords(&task->tDestX, &task->tDestY);
     MoveCoords(gObjectEvents[gPlayerAvatar.objectEventId].movementDirection, &task->tDestX, &task->tDestY);
-    task->tState++;
+    // The Wavetreader (user 2026-12-07): no Pokémon and no field-move pose; Osrid steps straight onto the disk
+    PlaySE(SE_M_TELEPORT);
+    task->tState = 3;   // SurfFieldEffect_JumpOnSurfBlob
 }
 
 static void SurfFieldEffect_FieldMovePose(struct Task *task)

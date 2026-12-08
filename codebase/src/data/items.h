@@ -14725,6 +14725,22 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_WardingRing,
     },
 
+    [ITEM_WAVETREADER] =         // Dreamstone Ruination: the hack's Surf (user 2026-12-07); description: Claude's draft
+    {
+        .name = _("Wavetreader"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "An enchanted disk\n"
+            "of bronze that\n"
+            "floats over water."),
+        .importance = 1,
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_FIELD,
+        .fieldUseFunc = ItemUseOutOfBattle_Wavetreader,
+        .iconPic = gItemIcon_Wavetreader,
+        .iconPalette = gItemIconPalette_Wavetreader,
+    },
+
     [ITEM_EELEKTROSSITE] =       // Dreamstone Ruination: Mega Eelektross (icon: Manectite's until it gets its own)
     {
         .name = _("Eelektrossite"),

@@ -177,7 +177,6 @@ script WinterlilyHollowGym_LeaderBattle {
         call(Common_EventScript_PlayGymBadgeFanfare)
 
         setflag(FLAG_BADGE06_GET)
-        setflag(FLAG_SYS_SURF_ENABLED)
 
         speakername("Viniel")
         msgbox(format("And I'd also like you to have this."))

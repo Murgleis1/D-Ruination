@@ -63,6 +63,16 @@ $(OBJEVENTGFXDIR)/custom/munucu/underwater.4bpp: %.4bpp: %.png
 # --- Dreamstone Ruination Chapter 1 cast (overworld) ---
 $(OBJEVENTGFXDIR)/people/osrid.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# The Wavetreader (user 2026-12-07): 32x32 frames
+$(OBJEVENTGFXDIR)/people/osrid_wavetreader.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+
+$(FLDEFFGFXDIR)/dr_wavetreader_disk.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+
+$(FLDEFFGFXDIR)/dr_wavetreader_shadow.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
 $(OBJEVENTGFXDIR)/people/cadmus.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 $(OBJEVENTGFXDIR)/people/eden.4bpp: %.4bpp: %.png

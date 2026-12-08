@@ -326,7 +326,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Osrid = {
     .tileTag = TAG_NONE,
     .paletteTag = OBJ_EVENT_PAL_TAG_OSRID,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
-    .size = 256,
+    .size = 512,   // as the stock player's: room for his 32x32 states (the Wavetreader), else their lower half is overwritten
     .width = 16,
     .height = 32,
     .paletteSlot = PALSLOT_NPC_1,
@@ -1220,6 +1220,26 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrAppleTree = {
     .subspriteTables = sOamTables_64x64,
     .anims = sAnimTable_Inanimate,
     .images = sPicTable_DrAppleTree,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
+// Osrid on the Wavetreader (user 2026-12-07): the surfing avatar, his palette
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_OsridWavetreader = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_OSRID,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 512,
+    .width = 32,
+    .height = 32,
+    .paletteSlot = PALSLOT_PLAYER,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .compressed = FALSE,
+    .tracks = TRACKS_NONE,
+    .oam = &gObjectEventBaseOam_32x32,
+    .subspriteTables = sOamTables_32x32,
+    .anims = sAnimTable_Surfing,
+    .images = sPicTable_OsridWavetreader,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 

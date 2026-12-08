@@ -277,6 +277,27 @@ void ItemUseOutOfBattle_WardingRing(u8 taskId)
         DisplayItemMessage(taskId, FONT_NORMAL, gStringVar4, CloseItemMessage);
 }
 
+// The Wavetreader (user 2026-12-07): from the Bag (or Select), facing water, Osrid steps onto the disk
+static void ItemUseOnFieldCB_Wavetreader(u8 taskId)
+{
+    LockPlayerFieldControls();
+    ScriptContext_SetupScript(EventScript_StepOntoWavetreader);
+    DestroyTask(taskId);
+}
+
+void ItemUseOutOfBattle_Wavetreader(u8 taskId)
+{
+    if (!TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING) && IsPlayerFacingSurfableFishableWater() == TRUE)
+    {
+        sItemUseOnFieldCB = ItemUseOnFieldCB_Wavetreader;
+        SetUpItemUseOnFieldCallback(taskId);
+    }
+    else
+    {
+        DisplayDadsAdviceCannotUseItemMessage(taskId, gTasks[taskId].tUsingRegisteredKeyItem);
+    }
+}
+
 void ItemUseOutOfBattle_Bike(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;

@@ -1173,6 +1173,54 @@ static void UpdateAshFieldEffect_End(struct Sprite *sprite)
 #define sPrevX        data[6]
 #define sPrevY        data[7]
 
+// The Wavetreader (user 2026-12-07): the surf blob is its bronze disk (own palette), and a shadow sprite stays on the
+// water under it while it bobs, a size smaller for each pixel it rises.
+extern const u32 gFieldEffectObjectPic_WavetreaderShadow[];
+extern const u16 gFieldEffectPal_WavetreaderDisk[];
+extern const u16 gFieldEffectPal_WavetreaderShadow[];
+static const struct SpritePalette sSpritePalette_WavetreaderDisk = {gFieldEffectPal_WavetreaderDisk, FLDEFF_PAL_TAG_WAVETREADER_DISK};
+static const struct SpritePalette sSpritePalette_WavetreaderShadow = {gFieldEffectPal_WavetreaderShadow, FLDEFF_PAL_TAG_WAVETREADER_SHADOW};
+static const struct SpriteFrameImage sPicTable_WavetreaderShadow[] = {
+    overworld_frame(gFieldEffectObjectPic_WavetreaderShadow, 4, 4, 0),
+    overworld_frame(gFieldEffectObjectPic_WavetreaderShadow, 4, 4, 1),
+    overworld_frame(gFieldEffectObjectPic_WavetreaderShadow, 4, 4, 2),
+};
+static const union AnimCmd sAnim_WavetreaderShadowLow[] = { ANIMCMD_FRAME(0, 1), ANIMCMD_JUMP(0) };
+static const union AnimCmd sAnim_WavetreaderShadowMid[] = { ANIMCMD_FRAME(1, 1), ANIMCMD_JUMP(0) };
+static const union AnimCmd sAnim_WavetreaderShadowHigh[] = { ANIMCMD_FRAME(2, 1), ANIMCMD_JUMP(0) };
+static const union AnimCmd *const sAnimTable_WavetreaderShadow[] = {
+    sAnim_WavetreaderShadowLow, sAnim_WavetreaderShadowMid, sAnim_WavetreaderShadowHigh,
+};
+static void SpriteCB_WavetreaderShadow(struct Sprite *sprite);
+static const struct SpriteTemplate sSpriteTemplate_WavetreaderShadow = {
+    .tileTag = TAG_NONE,
+    .paletteTag = TAG_NONE,
+    .oam = &gObjectEventBaseOam_32x32,
+    .anims = sAnimTable_WavetreaderShadow,
+    .images = sPicTable_WavetreaderShadow,
+    .affineAnims = gDummySpriteAffineAnimTable,
+    .callback = SpriteCB_WavetreaderShadow,
+};
+
+// data[0]: the disk's sprite id. Follows the disk but not its bob; gone when the disk is.
+static void SpriteCB_WavetreaderShadow(struct Sprite *sprite)
+{
+    struct Sprite *disk = &gSprites[sprite->data[0]];
+    s16 rise;
+    if (!disk->inUse || disk->callback != UpdateSurfBlobFieldEffect)
+    {
+        DestroySprite(sprite);
+        return;
+    }
+    sprite->x = disk->x;
+    sprite->y = disk->y;
+    sprite->x2 = disk->x2;
+    sprite->invisible = disk->invisible;
+    sprite->oam.priority = disk->oam.priority;
+    rise = -disk->y2;
+    StartSpriteAnimIfDifferent(sprite, rise <= 0 ? 0 : rise == 1 ? 1 : 2);
+}
+
 u32 FldEff_SurfBlob(void)
 {
     u8 spriteId;
@@ -1184,11 +1232,19 @@ u32 FldEff_SurfBlob(void)
         struct Sprite *sprite = &gSprites[spriteId];
         sprite->coordOffsetEnabled = TRUE;
         sprite->sPlayerObjId = gFieldEffectArguments[2];
-        // Can use either gender's palette, so try to use the one that should be loaded
-        sprite->oam.paletteNum = LoadPlayerObjectEventPalette(gSaveBlock2Ptr->playerGender);
+        sprite->oam.paletteNum = LoadSpritePalette(&sSpritePalette_WavetreaderDisk);
         sprite->sVelocity = -1;
         sprite->sPrevX = -1;
         sprite->sPrevY = -1;
+        {
+            u8 shadowId = CreateSprite(&sSpriteTemplate_WavetreaderShadow, sprite->x, sprite->y, 151);
+            if (shadowId != MAX_SPRITES)
+            {
+                gSprites[shadowId].coordOffsetEnabled = TRUE;
+                gSprites[shadowId].oam.paletteNum = LoadSpritePalette(&sSpritePalette_WavetreaderShadow);
+                gSprites[shadowId].data[0] = spriteId;
+            }
+        }
     }
     FieldEffectActiveListRemove(FLDEFF_SURF_BLOB);
     return spriteId;
@@ -1285,8 +1341,8 @@ void SynchroniseSurfPosition(struct ObjectEvent *playerObj, struct Sprite *sprit
 static void UpdateBobbingEffect(struct ObjectEvent *playerObj, struct Sprite *playerSprite, struct Sprite *sprite)
 {
     // The frame interval at which to update the blob's y movement.
-    // Normally every 4th frame, but every 8th frame while dismounting.
-    u16 intervals[] = {0x3, 0x7};
+    // The Wavetreader (user 2026-12-07) hovers gently, 2 px: every 8th frame, every 16th while dismounting.
+    u16 intervals[] = {0x7, 0xF};
 
     u8 bobState = GetSurfBlob_BobState(sprite);
     if (bobState != BOB_NONE)

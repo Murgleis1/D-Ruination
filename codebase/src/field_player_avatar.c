@@ -1411,6 +1411,9 @@ u16 GetPlayerAvatarGraphicsIdByStateIdAndGender(u8 state, u8 gender)
     // graphics; those are unused in Chapter 1.
     if (state == PLAYER_AVATAR_STATE_NORMAL)
         return OBJ_EVENT_GFX_OSRID;
+    // The Wavetreader (user 2026-12-07): surfing is Osrid standing on the bronze disk
+    if (state == PLAYER_AVATAR_STATE_SURFING)
+        return OBJ_EVENT_GFX_OSRID_WAVETREADER;
     return sPlayerAvatarGfxIds[state][gender];
 }
 

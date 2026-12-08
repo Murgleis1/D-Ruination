@@ -1038,7 +1038,9 @@
 
 #define ITEM_EELEKTROSSITE 862      // Dreamstone Ruination: Mega Eelektross's stone (not found until Mega Stones are; user 2026-12-04)
 
-#define ITEMS_COUNT 863
+#define ITEM_WAVETREADER 863        // Dreamstone Ruination: the enchanted bronze disk that carries Osrid over water, the hack's Surf (key item; user 2026-12-07)
+
+#define ITEMS_COUNT 864
 #define ITEM_FIELD_ARROW ITEMS_COUNT
 
 

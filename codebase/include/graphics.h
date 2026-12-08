@@ -1670,6 +1670,8 @@ extern const u32 gItemIcon_DreamstoneShard[];          // Dreamstone Ruination
 extern const u32 gItemIconPalette_DreamstoneShard[];
 extern const u32 gItemIcon_WardingRing[];               // Dreamstone Ruination
 extern const u32 gItemIconPalette_WardingRing[];
+extern const u32 gItemIcon_Wavetreader[];               // Dreamstone Ruination (user 2026-12-07)
+extern const u32 gItemIconPalette_Wavetreader[];
 extern const u32 gItemIcon_BraviaryPass[];               // Dreamstone Ruination
 extern const u32 gItemIconPalette_BraviaryPass[];
 extern const u32 gItemIcon_KeyToRoom1[];

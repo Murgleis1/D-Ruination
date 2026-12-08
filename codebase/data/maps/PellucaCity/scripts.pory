@@ -648,14 +648,7 @@ script PellucaCityFlooded_MainEvent_Cutscene{
     speakername("Jania")
     msgbox(format("And who might you be?\p...\p{PLAYER}?\p...\pI see - so that's how you got involved with these two.\pHere, take this."))
     release     
-    setflag(FLAG_SYS_SURF_ENABLED)
-
-    checkitem(ITEM_HM03)
-    if (var(VAR_RESULT) == TRUE){
-        removeitem(ITEM_HM03)
-    }
-
-    giveitem(ITEM_HM03)
+    // (Dreamstone Mysteries' Surf HM and flag retired: the Wavetreader is the hack's Surf, user 2026-12-07)
     delay(16)
     applymovement(LOCALID_FL_JANIA, moves(face_down))   
     delay(16)

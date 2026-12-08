@@ -3,6 +3,8 @@
 #include "bike.h"
 #include "coord_event_weather.h"
 #include "daycare.h"
+#include "item.h"
+#include "constants/items.h"
 #include "debug.h"
 #include "dexnav.h"
 #include "faraway_island.h"
@@ -561,7 +563,8 @@ static const u8 *GetInteractedMetatileScript(struct MapPosition *position, u8 me
 static const u8 *GetInteractedWaterScript(struct MapPosition *unused1, u8 metatileBehavior, u8 direction)
 {
     //if (IsPlayerFacingSurfableFishableWater() == TRUE)
-    if (FlagGet(FLAG_SYS_SURF_ENABLED) == TRUE && IsPlayerFacingSurfableFishableWater() == TRUE)
+    // The Wavetreader (user 2026-12-07) replaces Surf: having it is all it takes
+    if (CheckBagHasItem(ITEM_WAVETREADER, 1) && IsPlayerFacingSurfableFishableWater() == TRUE)
     //if (FlagGet(FLAG_BADGE05_GET) == TRUE && IsPlayerFacingSurfableFishableWater() == TRUE) 
     //&& PartyHasMonWithSurf() == TRUE 
         return EventScript_UseSurf;

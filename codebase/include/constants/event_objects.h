@@ -378,8 +378,9 @@
 #define OBJ_EVENT_GFX_DR_STRONGBOX                    355   // Eden's strongbox outside the holding cell (tools/art/strongbox, user 2026-12-04)
 #define OBJ_EVENT_GFX_DR_CAMPFIRE                     356   // Brother Oswin's small fire, Mt. Mirroh (tools/art/campfire, user 2026-12-04)
 #define OBJ_EVENT_GFX_DR_APPLE_TREE                   357   // the Academy's apple tree, Pelluca (tools/art/academy, user 2026-12-07)
+#define OBJ_EVENT_GFX_OSRID_WAVETREADER               358   // Osrid standing on the Wavetreader, the hack's Surf (tools/art/wavetreader, user 2026-12-07)
 // DR_SLIP_OW gfx end
-#define NUM_OBJ_EVENT_GFX                          358
+#define NUM_OBJ_EVENT_GFX                          359
 
 
 // These are dynamic object gfx ids.

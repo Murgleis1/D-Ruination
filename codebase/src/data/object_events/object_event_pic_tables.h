@@ -1373,6 +1373,21 @@ static const struct SpriteFrameImage sPicTable_RubySapphireMay[] = {
 
 // --- Dreamstone Ruination Chapter 1 cast (overworld) ---
 static const struct SpriteFrameImage sPicTable_Osrid[] = { overworld_ascending_frames(gObjectEventPic_Osrid, 2, 4), };
+// Osrid on the Wavetreader: the surf layout (0-2 south, north, west; 3-8 the same, he does not walk; 9-11 the hop on and off)
+static const struct SpriteFrameImage sPicTable_OsridWavetreader[] = {
+    overworld_frame(gObjectEventPic_OsridWavetreader, 4, 4, 0),
+    overworld_frame(gObjectEventPic_OsridWavetreader, 4, 4, 2),
+    overworld_frame(gObjectEventPic_OsridWavetreader, 4, 4, 4),
+    overworld_frame(gObjectEventPic_OsridWavetreader, 4, 4, 0),
+    overworld_frame(gObjectEventPic_OsridWavetreader, 4, 4, 0),
+    overworld_frame(gObjectEventPic_OsridWavetreader, 4, 4, 2),
+    overworld_frame(gObjectEventPic_OsridWavetreader, 4, 4, 2),
+    overworld_frame(gObjectEventPic_OsridWavetreader, 4, 4, 4),
+    overworld_frame(gObjectEventPic_OsridWavetreader, 4, 4, 4),
+    overworld_frame(gObjectEventPic_OsridWavetreader, 4, 4, 1),
+    overworld_frame(gObjectEventPic_OsridWavetreader, 4, 4, 3),
+    overworld_frame(gObjectEventPic_OsridWavetreader, 4, 4, 5),
+};
 static const struct SpriteFrameImage sPicTable_Cadmus[] = { overworld_ascending_frames(gObjectEventPic_Cadmus, 2, 4), };
 static const struct SpriteFrameImage sPicTable_Eden[] = { overworld_ascending_frames(gObjectEventPic_Eden, 2, 4), };
 static const struct SpriteFrameImage sPicTable_Glaive[] = { overworld_ascending_frames(gObjectEventPic_Glaive, 2, 4), };

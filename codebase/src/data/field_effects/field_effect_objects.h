@@ -177,41 +177,26 @@ static const struct SpriteFrameImage sPicTable_SurfBlob[] = {
     overworld_frame(gFieldEffectObjectPic_SurfBlob, 4, 4, 2),
 };
 
-static const union AnimCmd sSurfBlobAnim_FaceSouth[] =
+// The Wavetreader's disk: the same shimmer whichever way it faces (its runes lit in turn, a glint along the rim)
+static const union AnimCmd sSurfBlobAnim_Shimmer[] =
 {
-    ANIMCMD_FRAME(0, 1),
-    ANIMCMD_JUMP(0),
-};
-
-static const union AnimCmd sSurfBlobAnim_FaceNorth[] =
-{
-    ANIMCMD_FRAME(1, 1),
-    ANIMCMD_JUMP(0),
-};
-
-static const union AnimCmd sSurfBlobAnim_FaceWest[] =
-{
-    ANIMCMD_FRAME(2, 1),
-    ANIMCMD_JUMP(0),
-};
-
-static const union AnimCmd sSurfBlobAnim_FaceEast[] =
-{
-    ANIMCMD_FRAME(2, 1, .hFlip = TRUE),
+    ANIMCMD_FRAME(0, 20),
+    ANIMCMD_FRAME(1, 20),
+    ANIMCMD_FRAME(2, 20),
     ANIMCMD_JUMP(0),
 };
 
 static const union AnimCmd *const sAnimTable_SurfBlob[] =
 {
-    sSurfBlobAnim_FaceSouth,
-    sSurfBlobAnim_FaceNorth,
-    sSurfBlobAnim_FaceWest,
-    sSurfBlobAnim_FaceEast,
+    sSurfBlobAnim_Shimmer,
+    sSurfBlobAnim_Shimmer,
+    sSurfBlobAnim_Shimmer,
+    sSurfBlobAnim_Shimmer,
 };
 
 const struct SpriteTemplate gFieldEffectObjectTemplate_SurfBlob = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_MAY,
+    .paletteTag = TAG_NONE,   // the Wavetreader's own palette, set in FldEff_SurfBlob
     .oam = &gObjectEventBaseOam_32x32,
     .anims = sAnimTable_SurfBlob,
     .images = sPicTable_SurfBlob,

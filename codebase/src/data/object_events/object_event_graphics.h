@@ -285,7 +285,11 @@ const u32 gObjectEventPic_MicleBerryTree[] = INCBIN_U32("graphics/object_events/
 const u32 gObjectEventPic_CustapBerryTree[] = INCBIN_U32("graphics/object_events/pics/berry_trees/custap.4bpp");
 const u32 gObjectEventPic_JabocaBerryTree[] = INCBIN_U32("graphics/object_events/pics/berry_trees/jaboca.4bpp");
 const u32 gObjectEventPic_RowapBerryTree[] = INCBIN_U32("graphics/object_events/pics/berry_trees/rowap.4bpp");
-const u32 gFieldEffectObjectPic_SurfBlob[] = INCBIN_U32("graphics/field_effects/pics/surf_blob.4bpp");
+// The Wavetreader (user 2026-12-07): the surf blob is its bronze disk, with its own palette, and a shadow on the water
+const u32 gFieldEffectObjectPic_SurfBlob[] = INCBIN_U32("graphics/field_effects/pics/dr_wavetreader_disk.4bpp");
+const u16 gFieldEffectPal_WavetreaderDisk[] = INCBIN_U16("graphics/field_effects/pics/dr_wavetreader_disk.gbapal");
+const u32 gFieldEffectObjectPic_WavetreaderShadow[] = INCBIN_U32("graphics/field_effects/pics/dr_wavetreader_shadow.4bpp");
+const u16 gFieldEffectPal_WavetreaderShadow[] = INCBIN_U16("graphics/field_effects/pics/dr_wavetreader_shadow.gbapal");
 const u32 gObjectEventPic_QuintyPlump[] = INCBIN_U32("graphics/object_events/pics/people/quinty_plump.4bpp");
 const u16 gObjectEventPal_QuintyPlump[] = INCBIN_U16("graphics/object_events/palettes/quinty_plump.gbapal");
 const u16 gObjectEventPal_QuintyPlumpReflection[] = INCBIN_U16("graphics/object_events/palettes/quinty_plump_reflection.gbapal");
@@ -477,6 +481,7 @@ const u32 gObjectEventPic_MunucuUnderwater[] = INCBIN_U32("graphics/object_event
 
 // --- Dreamstone Ruination Chapter 1 cast (overworld) ---
 const u32 gObjectEventPic_Osrid[] = INCBIN_U32("graphics/object_events/pics/people/osrid.4bpp");
+const u32 gObjectEventPic_OsridWavetreader[] = INCBIN_U32("graphics/object_events/pics/people/osrid_wavetreader.4bpp");
 const u16 gObjectEventPal_Osrid[] = INCBIN_U16("graphics/object_events/pics/people/osrid.gbapal");
 const u32 gObjectEventPic_Cadmus[] = INCBIN_U32("graphics/object_events/pics/people/cadmus.4bpp");
 const u16 gObjectEventPal_Cadmus[] = INCBIN_U16("graphics/object_events/pics/people/cadmus.gbapal");
