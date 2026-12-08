@@ -39,10 +39,24 @@ LEG = """
 ..11111.........
 """
 
+# Facing up (his back), astride: his own frame to the coat's hem, then his thighs out over both flanks and his
+# boots hanging (rows 26-30)
+UP_LEGS = """
+..114444444411..
+..122444444221..
+.1272111111 2721
+.1271.......1721
+.1111.......1111
+"""
+
 def rider_frame(direction):
     of = dict(down=0, up=1, left=2, right=2)[direction]
     f = OSR[:, of * 16:of * 16 + 16].copy()
     f[WAIST + 1:] = 0                                            # no legs: hidden in the mount (down/up)
+    if direction == 'up':
+        for i, r in enumerate(UP_LEGS.strip('\n').split('\n')):
+            for x, c in enumerate(r):
+                f[WAIST + 1 + i, x] = rider.CH.index(c.replace(" ", "."))
     if direction in ('left', 'right'):
         rows = [r for r in LEG.strip('\n').split('\n')]
         for i, r in enumerate(rows):
@@ -61,6 +75,13 @@ def rider_frame(direction):
 # Per-mount overrides where the default is wrong, as a rule on the frame's own pixel rows/columns:
 FRONT = {
     'tauros/paldea_aqua': {'down': lambda x, y: y >= 13},     # its three tails (rows 4-12) curl up behind its back
+    'tauros/paldea_combat': {'down': lambda x, y: y >= 13},   # the same
+    'tauros/paldea_blaze': {'down': lambda x, y: y >= 12},    # the same (rows 3-11)
+    'tauros': {'down': lambda x, y: y >= 12},                 # the same (rows 3-11)
+    'persian': {'down': lambda x, y: y >= 13},                # its tail curls up behind (rows 4-12)
+    'persian/alola': {'down': lambda x, y: y >= 13},
+    'liepard': {'down': lambda x, y: y >= 14},                # the same (rows 6-13)
+    'skuntank': {'down': lambda x, y: y >= 14},               # its great tail arches over its back (rows 7-13)
 }
 
 def front_mask(d, direction, m, waist_y):
@@ -69,7 +90,7 @@ def front_mask(d, direction, m, waist_y):
     H, W = m.shape[:2]; op = m[..., 3] > 0
     if rule: return np.array([[rule(x if direction != 'right' else W - 1 - x, y) for x in range(W)] for y in range(H)]) & op
     if direction == 'down': return op
-    if direction == 'up': return op & (np.arange(H)[:, None] > waist_y)
+    if direction == 'up': return op & (np.arange(H)[:, None] > waist_y)  # (narrowed in compose: his legs stay over its flanks)
     return np.zeros_like(op)
 
 def compose(d, direction, step, show_mask=False):
@@ -85,14 +106,27 @@ def compose(d, direction, step, show_mask=False):
     if flip: r = r[:, ::-1]
     op = m0[..., 3] > 0; ys, xs = np.where(op); top, bot, l, rr = ys.min(), ys.max(), xs.min(), xs.max()
     cx, h = (l + rr + 1) // 2, bot - top
-    if direction == 'down': rx, ry = cx - 8, top + 3 - CHIN
-    elif direction == 'up': rx, ry = cx - 8, top + 7 - CHIN
+    if direction == 'down':
+        # behind its head, his face partly hidden by it (user 2026-12-08): his chin 4 rows below the top of the head,
+        # the head being the top of what is drawn in front of him (Paldean Tauros: below its tails)
+        fm0 = front_mask(d, direction, m0, 99)
+        head_top = np.where(fm0.any(1))[0].min()
+        rx, ry = cx - 8, head_top + 4 - CHIN
+    elif direction == 'up':
+        # astride its back: his waist 45% of the way down (its head and horns above him, its rump below)
+        rx, ry = cx - 8, top + int(h * 0.45) - WAIST
     else:
+        # as on Absol side-on (user 2026-12-08: "looks good"): a third of the way back, his waist 2 rows below the
+        # top of its back at his seat
         w = rr - l
         rx = l + int(w * 0.38) - 1 if direction == 'left' else rr - int(w * 0.38) + 1 - 15
-        ry = top + int(h * 0.55) - WAIST
+        seatcols = range(max(rx + 5, 0), min(rx + 11, 32))
+        back = min(np.where(op[:, c])[0].min() for c in seatcols if op[:, c].any())
+        ry = back + 2 - WAIST
     ry += step
     fm = front_mask(d, direction, m, ry + WAIST)
+    if direction == 'up':                                        # his legs hang over its flanks: only the rump between them
+        cols = np.zeros(32, bool); cols[max(rx + 4, 0):min(rx + 12, 32)] = True; fm &= cols[None, :]
     front = m.copy(); front[~fm] = 0
     canvas = np.zeros((48, 32, 4), np.uint8)
     over(canvas, m, 0, 16); over(canvas, r, rx, 16 + ry); over(canvas, front, 0, 16)
@@ -130,5 +164,5 @@ if __name__ == '__main__':
     S.paste(Image.fromarray(sc).resize((480, 320), 0), (220, 3 * 210 + 40 - 4)) if False else None
     S2 = Image.new('RGB', (S.width, S.height + 340), (36, 36, 44)); S2.paste(S, (0, 0))
     S2.paste(Image.fromarray(sc).resize((480, 320), 0), (220, S.height + 10)); ImageDraw.Draw(S2).text((8, S.height + 150), 'in scene (2x), Route 11', fill=(255, 230, 140))
-    S2.save('/home/claude/repo/assets/riding/mock_v4.png')
+    S2.save('/home/claude/repo/assets/riding/mock_v5.png')
     print('ok')
