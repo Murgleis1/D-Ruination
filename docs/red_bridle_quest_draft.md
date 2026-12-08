@@ -48,6 +48,8 @@ and his family; **Osrid speaks with his public nameplate, "Nomad"**. The farmer 
 cover (an honourably discharged Rainhawk, head of security for the Ministry of Education, living in the valley as its
 security). Only spelling slips were corrected (noted at the end of this section).
 
+**The farmer's beasts, all of them** (user 2026-12-08: "a shiny blue Miltank named Bluebell, a male normal Tauros, and then the mareep herd. That's his total population he owns"): **Bluebell**, his shiny blue Miltank; **a male Tauros** (the ordinary kind, not the Paldean ones in Route 11's grass); and **his herd of Mareep**, Wooly and Thistle among them. In the overworld: Bluebell and the Tauros with the farmer in his rows, the rest of the herd in the field (Wooly and Thistle missing from it until they come home).
+
 **Bluebell, the farmer's shiny Miltank** (user 2026-12-08: "I want a shiny blue miltank in the overworld with the
 farmer"): she stands beside him in the rows (`OBJ_EVENT_GFX_SPECIES_SHINY(MILTANK)`), the reason he won't leave the
 farm. Her line (draft): *Bluebell lows softly and won't stray more than a step from the farmer.*
