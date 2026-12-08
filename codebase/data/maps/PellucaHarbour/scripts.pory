@@ -79,7 +79,18 @@ script PellucaHarbour_Arrival {
 script PellucaHarbour_EventScript_Fisherman {
     lock
     faceplayer
-    if (flag(FLAG_DR_RECEIVED_OLD_ROD)) {
+    // Supper's Catch (user 2026-12-07; the user's lines): the dormitory cook's basket
+    if (flag(FLAG_DR_SUPPER_ASKED) && !flag(FLAG_DR_SUPPER_FISH)) {
+        msgbox(format("Ah, are you here from the dormitory kitchen? She's had my word on it all week, that lass. Here, the best of the morning's catch as promised."))
+        playfanfare(MUS_OBTAIN_ITEM)
+        message(format("{PLAYER} received a basket of fish!"))
+        waitfanfare
+        waitmessage
+        waitbuttonpress
+        setflag(FLAG_DR_SUPPER_FISH)
+    } elif (flag(FLAG_DR_SUPPER_FISH) && !flag(FLAG_DR_SUPPER_DONE)) {
+        msgbox(format("Off with you, before it spoils. That woman's stews are the best thing in Pelluca Valley for a cold night!"))
+    } elif (flag(FLAG_DR_RECEIVED_OLD_ROD)) {
         msgbox(format("The tide's turning, and the fish turn with it. Try the river up Mt. Mirroh one day. They say the Basculin there fight like wolves."))
     } elif (flag(FLAG_DR_WIMPOD_DONE)) {
         msgbox(format("A Wimpod, was it? The Sevii fishermen call them shore-scavengers, and a hungry one will strip a net bare before dawn. Here, take my old rod for your trouble. Cast it off any pier or riverbank and see what bites."))
@@ -415,7 +426,11 @@ script DR_PellucaHarbour_Pidgey {
 script DR_PellucaHarbour_Wingull {
     lock
     playmoncry(SPECIES_WINGULL, CRY_MODE_NORMAL)
-    msgbox(format("Wingull eyes the fish crates and waits for someone to look away."))
+    if (flag(FLAG_DR_SUPPER_FISH) && !flag(FLAG_DR_SUPPER_DONE)) {
+        msgbox(format("Wingull eyes your basket of fish and waits for you to look away."))   // Supper's Catch (Claude's line, proposed with the errand)
+    } else {
+        msgbox(format("Wingull eyes the fish crates and waits for someone to look away."))
+    }
     waitmoncry
     release
     end

@@ -15,41 +15,86 @@ DR_Dorm_OsridPlate::
 
 
 DR_Dorm_Cook::
-# 23 "data/maps/PellucaDormitory1F/scripts.pory"
-	lock
-# 24 "data/maps/PellucaDormitory1F/scripts.pory"
-	msgbox DR_Dorm_Cook_Text_0
-# 25 "data/maps/PellucaDormitory1F/scripts.pory"
-	closemessage
 # 26 "data/maps/PellucaDormitory1F/scripts.pory"
+	lock
+# 27 "data/maps/PellucaDormitory1F/scripts.pory"
+	goto_if_set FLAG_DR_SUPPER_DONE, DR_Dorm_Cook_2
+# 29 "data/maps/PellucaDormitory1F/scripts.pory"
+	goto_if_set FLAG_DR_SUPPER_FISH, DR_Dorm_Cook_3
+# 36 "data/maps/PellucaDormitory1F/scripts.pory"
+	goto_if_set FLAG_DR_SUPPER_ASKED, DR_Dorm_Cook_4
+# 38 "data/maps/PellucaDormitory1F/scripts.pory"
+	goto_if_set FLAG_DR_RECEIVED_OLD_ROD, DR_Dorm_Cook_5
+# 43 "data/maps/PellucaDormitory1F/scripts.pory"
+	msgbox DR_Dorm_Cook_Text_6
+DR_Dorm_Cook_1:
+# 45 "data/maps/PellucaDormitory1F/scripts.pory"
+	closemessage
+# 46 "data/maps/PellucaDormitory1F/scripts.pory"
 	release
 	end
 
+DR_Dorm_Cook_2:
+# 28 "data/maps/PellucaDormitory1F/scripts.pory"
+	msgbox DR_Dorm_Cook_Text_0
+	goto DR_Dorm_Cook_1
+
+DR_Dorm_Cook_3:
+# 30 "data/maps/PellucaDormitory1F/scripts.pory"
+	msgbox DR_Dorm_Cook_Text_1
+# 31 "data/maps/PellucaDormitory1F/scripts.pory"
+	msgbox DR_Dorm_Cook_Text_2
+# 32 "data/maps/PellucaDormitory1F/scripts.pory"
+	giveitem ITEM_SCOPE_LENS
+# 33 "data/maps/PellucaDormitory1F/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq DR_Dorm_Cook_11
+	goto DR_Dorm_Cook_1
+
+DR_Dorm_Cook_4:
+# 37 "data/maps/PellucaDormitory1F/scripts.pory"
+	msgbox DR_Dorm_Cook_Text_3
+	goto DR_Dorm_Cook_1
+
+DR_Dorm_Cook_5:
+# 39 "data/maps/PellucaDormitory1F/scripts.pory"
+	msgbox DR_Dorm_Cook_Text_4
+# 40 "data/maps/PellucaDormitory1F/scripts.pory"
+	msgbox DR_Dorm_Cook_Text_5
+# 41 "data/maps/PellucaDormitory1F/scripts.pory"
+	setflag FLAG_DR_SUPPER_ASKED
+	goto DR_Dorm_Cook_1
+
+DR_Dorm_Cook_11:
+# 34 "data/maps/PellucaDormitory1F/scripts.pory"
+	setflag FLAG_DR_SUPPER_DONE
+	goto DR_Dorm_Cook_1
+
 
 DR_Dorm_StudentTables::
-# 31 "data/maps/PellucaDormitory1F/scripts.pory"
+# 51 "data/maps/PellucaDormitory1F/scripts.pory"
 	lock
-# 32 "data/maps/PellucaDormitory1F/scripts.pory"
+# 52 "data/maps/PellucaDormitory1F/scripts.pory"
 	faceplayer
-# 33 "data/maps/PellucaDormitory1F/scripts.pory"
+# 53 "data/maps/PellucaDormitory1F/scripts.pory"
 	msgbox DR_Dorm_StudentTables_Text_0
-# 34 "data/maps/PellucaDormitory1F/scripts.pory"
+# 54 "data/maps/PellucaDormitory1F/scripts.pory"
 	closemessage
-# 35 "data/maps/PellucaDormitory1F/scripts.pory"
+# 55 "data/maps/PellucaDormitory1F/scripts.pory"
 	release
 	end
 
 
 DR_Dorm_StudentStage::
-# 40 "data/maps/PellucaDormitory1F/scripts.pory"
+# 60 "data/maps/PellucaDormitory1F/scripts.pory"
 	lock
-# 41 "data/maps/PellucaDormitory1F/scripts.pory"
+# 61 "data/maps/PellucaDormitory1F/scripts.pory"
 	faceplayer
-# 42 "data/maps/PellucaDormitory1F/scripts.pory"
+# 62 "data/maps/PellucaDormitory1F/scripts.pory"
 	msgbox DR_Dorm_StudentStage_Text_0
-# 43 "data/maps/PellucaDormitory1F/scripts.pory"
+# 63 "data/maps/PellucaDormitory1F/scripts.pory"
 	closemessage
-# 44 "data/maps/PellucaDormitory1F/scripts.pory"
+# 64 "data/maps/PellucaDormitory1F/scripts.pory"
 	release
 	end
 
@@ -64,7 +109,46 @@ DR_Dorm_OsridPlate_Text_0:
 	.string "NOMAD ALBAN.$"
 
 DR_Dorm_Cook_Text_0:
-# 24 "data/maps/PellucaDormitory1F/scripts.pory"
+# 28 "data/maps/PellucaDormitory1F/scripts.pory"
+	.string "Supper's at sundown. Stew tonight, and\n"
+	.string "you'll have the first bowl.$"
+
+DR_Dorm_Cook_Text_1:
+# 30 "data/maps/PellucaDormitory1F/scripts.pory"
+	.string "Bless you! Fresh as the morning... or at\n"
+	.string "least as fresh as fish could be. There'll\l"
+	.string "be stew enough for the whole dormitory.$"
+
+DR_Dorm_Cook_Text_2:
+# 31 "data/maps/PellucaDormitory1F/scripts.pory"
+	.string "Here, take this. It was a Tellian lad's, a\n"
+	.string "hunter's lens. He swore it showed him a\l"
+	.string "creature's weak spot before it ever\l"
+	.string "moved. It's sat in my drawer since he\l"
+	.string "left, and he'd sooner it was used.$"
+
+DR_Dorm_Cook_Text_3:
+# 37 "data/maps/PellucaDormitory1F/scripts.pory"
+	.string "He's at the end of the great pier. Mind\n"
+	.string "you don't let the Wingulls at it on the\l"
+	.string "way back.$"
+
+DR_Dorm_Cook_Text_4:
+# 39 "data/maps/PellucaDormitory1F/scripts.pory"
+	.string "We always serve supper at sundown\n"
+	.string "around here, and tonight it's fish\l"
+	.string "stew...or at least it was supposed to be.\l"
+	.string "The ol' blighter out there on the wharf\l"
+	.string "promised me his catch.$"
+
+DR_Dorm_Cook_Text_5:
+# 40 "data/maps/PellucaDormitory1F/scripts.pory"
+	.string "Would you be a dear and fetch it for me?\n"
+	.string "My knees won't take that long walk down\l"
+	.string "to the pier.$"
+
+DR_Dorm_Cook_Text_6:
+# 43 "data/maps/PellucaDormitory1F/scripts.pory"
 	.string "Supper's at sundown.\p"
 	.string "We had a Tellian lad in this kitchen till\n"
 	.string "word came his tribes were taking up\l"
@@ -72,7 +156,7 @@ DR_Dorm_Cook_Text_0:
 	.string "and never again.$"
 
 DR_Dorm_StudentTables_Text_0:
-# 33 "data/maps/PellucaDormitory1F/scripts.pory"
+# 53 "data/maps/PellucaDormitory1F/scripts.pory"
 	.string "On debate nights a body can't hear\n"
 	.string "himself think in here.\p"
 	.string "Last week we argued whether Cormor\n"
@@ -81,7 +165,7 @@ DR_Dorm_StudentTables_Text_0:
 	.string "favoured.$"
 
 DR_Dorm_StudentStage_Text_0:
-# 42 "data/maps/PellucaDormitory1F/scripts.pory"
+# 62 "data/maps/PellucaDormitory1F/scripts.pory"
 	.string "A second-year argued at the lectern\n"
 	.string "that the Empress-mother ought to\l"
 	.string "leave her villa and sit her own throne.\p"

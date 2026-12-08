@@ -136,11 +136,25 @@ what she asks for.
   A bell to keep your partner close. C.U."
 - Before the briefing, letters in Cadmus's hand ("too neat to read upside down").
 
-### The Academy Lounge (rusted shut)
+### The Academy Lounge: left alone (user 2026-12-07)
 
-- **A small secret.** The dormitory cook lends an oil can: "If it's the old lounge door you're after, take the oil can.
-  Nobody's opened it since the Headmaster's first class graduated." The rust gives; inside, dust sheets and the first
-  class's trophy cabinet, **Logan Orphel's name at the top** (ties to his story), and an old chest: a **Scope Lens**.
+The oil-can idea is dropped: the lounge is the haunted teachers' lounge of the user's Academy design (bible §20), opened
+by Cadmus's rusted key after the second badge. In its place, **Supper's Catch** (below, §2a).
+
+### Supper's Catch (user 2026-12-07; built; the lines are the user's)
+
+The dormitory cook, once the fisherman has his catch back (An Unexpected Catch done, the Old Rod given): "We always serve
+supper at sundown around here, and tonight it's fish stew...or at least it was supposed to be. The ol' blighter out there
+on the wharf promised me his catch." / "Would you be a dear and fetch it for me? My knees won't take that long walk down
+to the pier." Waiting: "He's at the end of the great pier. Mind you don't let the Wingulls at it on the way back." The
+fisherman: "Ah, are you here from the dormitory kitchen? She's had my word on it all week, that lass. Here, the best of
+the morning's catch as promised." / "{PLAYER} received a basket of fish!"; again: "Off with you, before it spoils. That
+woman's stews are the best thing in Pelluca Valley for a cold night!" Wingull, while you carry it (Claude's line): "Wingull
+eyes your basket of fish and waits for you to look away." Delivered: "Bless you! Fresh as the morning... or at least as
+fresh as fish could be. There'll be stew enough for the whole dormitory." / "Here, take this. It was a Tellian lad's, a
+hunter's lens. He swore it showed him a creature's weak spot before it ever moved. It's sat in my drawer since he left,
+and he'd sooner it was used." (the Scope Lens). After: "Supper's at sundown. Stew tonight, and you'll have the first
+bowl." Not a Quest Log entry. Flags FLAG_DR_SUPPER_ASKED / _FISH / _DONE (DR+0x5D-0x5F).
 
 ### Dormitory 2F (six locked doors)
 

@@ -137,93 +137,131 @@ PellucaHarbour_EventScript_Fisherman::
 	lock
 # 81 "data/maps/PellucaHarbour/scripts.pory"
 	faceplayer
-# 82 "data/maps/PellucaHarbour/scripts.pory"
-	goto_if_set FLAG_DR_RECEIVED_OLD_ROD, PellucaHarbour_EventScript_Fisherman_2
-# 84 "data/maps/PellucaHarbour/scripts.pory"
-	goto_if_set FLAG_DR_WIMPOD_DONE, PellucaHarbour_EventScript_Fisherman_3
-# 89 "data/maps/PellucaHarbour/scripts.pory"
-	goto_if_set FLAG_DR_WIMPOD_QUEST_STARTED, PellucaHarbour_EventScript_Fisherman_4
+# 83 "data/maps/PellucaHarbour/scripts.pory"
+	goto_if_set FLAG_DR_SUPPER_ASKED, PellucaHarbour_EventScript_Fisherman_16
+PellucaHarbour_EventScript_Fisherman_14:
 # 91 "data/maps/PellucaHarbour/scripts.pory"
-	goto_if_unset FLAG_DR_CHURCH_BLASTED, PellucaHarbour_EventScript_Fisherman_5
-# 94 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox PellucaHarbour_EventScript_Fisherman_Text_4
+	goto_if_set FLAG_DR_SUPPER_FISH, PellucaHarbour_EventScript_Fisherman_13
+PellucaHarbour_EventScript_Fisherman_12:
+# 93 "data/maps/PellucaHarbour/scripts.pory"
+	goto_if_set FLAG_DR_RECEIVED_OLD_ROD, PellucaHarbour_EventScript_Fisherman_4
 # 95 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox PellucaHarbour_EventScript_Fisherman_Text_5
-# 96 "data/maps/PellucaHarbour/scripts.pory"
+	goto_if_set FLAG_DR_WIMPOD_DONE, PellucaHarbour_EventScript_Fisherman_5
+# 100 "data/maps/PellucaHarbour/scripts.pory"
+	goto_if_set FLAG_DR_WIMPOD_QUEST_STARTED, PellucaHarbour_EventScript_Fisherman_6
+# 102 "data/maps/PellucaHarbour/scripts.pory"
+	goto_if_unset FLAG_DR_CHURCH_BLASTED, PellucaHarbour_EventScript_Fisherman_7
+# 105 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox PellucaHarbour_EventScript_Fisherman_Text_7
+# 106 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox PellucaHarbour_EventScript_Fisherman_Text_8
+# 107 "data/maps/PellucaHarbour/scripts.pory"
 	giveitem ITEM_POKE_BALL, 5
-# 97 "data/maps/PellucaHarbour/scripts.pory"
+# 108 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_DR_WIMPOD_QUEST_STARTED
-# 98 "data/maps/PellucaHarbour/scripts.pory"
+# 109 "data/maps/PellucaHarbour/scripts.pory"
 	startquest QUEST_AN_UNEXPECTED_CATCH
 PellucaHarbour_EventScript_Fisherman_1:
-# 100 "data/maps/PellucaHarbour/scripts.pory"
+# 111 "data/maps/PellucaHarbour/scripts.pory"
 	closemessage
-# 101 "data/maps/PellucaHarbour/scripts.pory"
+# 112 "data/maps/PellucaHarbour/scripts.pory"
 	applymovement VAR_LAST_TALKED, PellucaHarbour_EventScript_Fisherman_Movement_0
-# 102 "data/maps/PellucaHarbour/scripts.pory"
+# 113 "data/maps/PellucaHarbour/scripts.pory"
 	waitmovement 0
-# 103 "data/maps/PellucaHarbour/scripts.pory"
+# 114 "data/maps/PellucaHarbour/scripts.pory"
 	release
 	end
 
 PellucaHarbour_EventScript_Fisherman_2:
-# 83 "data/maps/PellucaHarbour/scripts.pory"
+# 84 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox PellucaHarbour_EventScript_Fisherman_Text_0
+# 85 "data/maps/PellucaHarbour/scripts.pory"
+	playfanfare MUS_OBTAIN_ITEM
+# 86 "data/maps/PellucaHarbour/scripts.pory"
+	message PellucaHarbour_EventScript_Fisherman_Text_1
+# 87 "data/maps/PellucaHarbour/scripts.pory"
+	waitfanfare
+# 88 "data/maps/PellucaHarbour/scripts.pory"
+	waitmessage
+# 89 "data/maps/PellucaHarbour/scripts.pory"
+	waitbuttonpress
+# 90 "data/maps/PellucaHarbour/scripts.pory"
+	setflag FLAG_DR_SUPPER_FISH
 	goto PellucaHarbour_EventScript_Fisherman_1
 
 PellucaHarbour_EventScript_Fisherman_3:
-# 85 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox PellucaHarbour_EventScript_Fisherman_Text_1
-# 86 "data/maps/PellucaHarbour/scripts.pory"
-	giveitem ITEM_OLD_ROD
-# 87 "data/maps/PellucaHarbour/scripts.pory"
-	setflag FLAG_DR_RECEIVED_OLD_ROD
-# 88 "data/maps/PellucaHarbour/scripts.pory"
-	completequest QUEST_AN_UNEXPECTED_CATCH
-	goto PellucaHarbour_EventScript_Fisherman_1
-
-PellucaHarbour_EventScript_Fisherman_4:
-# 90 "data/maps/PellucaHarbour/scripts.pory"
+# 92 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox PellucaHarbour_EventScript_Fisherman_Text_2
 	goto PellucaHarbour_EventScript_Fisherman_1
 
-PellucaHarbour_EventScript_Fisherman_5:
-# 92 "data/maps/PellucaHarbour/scripts.pory"
+PellucaHarbour_EventScript_Fisherman_4:
+# 94 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox PellucaHarbour_EventScript_Fisherman_Text_3
 	goto PellucaHarbour_EventScript_Fisherman_1
 
+PellucaHarbour_EventScript_Fisherman_5:
+# 96 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox PellucaHarbour_EventScript_Fisherman_Text_4
+# 97 "data/maps/PellucaHarbour/scripts.pory"
+	giveitem ITEM_OLD_ROD
+# 98 "data/maps/PellucaHarbour/scripts.pory"
+	setflag FLAG_DR_RECEIVED_OLD_ROD
+# 99 "data/maps/PellucaHarbour/scripts.pory"
+	completequest QUEST_AN_UNEXPECTED_CATCH
+	goto PellucaHarbour_EventScript_Fisherman_1
+
+PellucaHarbour_EventScript_Fisherman_6:
+# 101 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox PellucaHarbour_EventScript_Fisherman_Text_5
+	goto PellucaHarbour_EventScript_Fisherman_1
+
+PellucaHarbour_EventScript_Fisherman_7:
+# 103 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox PellucaHarbour_EventScript_Fisherman_Text_6
+	goto PellucaHarbour_EventScript_Fisherman_1
+
+PellucaHarbour_EventScript_Fisherman_13:
+# 91 "data/maps/PellucaHarbour/scripts.pory"
+	goto_if_unset FLAG_DR_SUPPER_DONE, PellucaHarbour_EventScript_Fisherman_3
+	goto PellucaHarbour_EventScript_Fisherman_12
+
+PellucaHarbour_EventScript_Fisherman_16:
+# 83 "data/maps/PellucaHarbour/scripts.pory"
+	goto_if_unset FLAG_DR_SUPPER_FISH, PellucaHarbour_EventScript_Fisherman_2
+	goto PellucaHarbour_EventScript_Fisherman_14
+
 
 PellucaHarbour_EventScript_BurglarFlags::
-# 123 "data/maps/PellucaHarbour/scripts.pory"
+# 134 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_DR_HIDE_BURGLAR_COIN1
-# 124 "data/maps/PellucaHarbour/scripts.pory"
+# 135 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_DR_HIDE_BURGLAR_COIN2
-# 125 "data/maps/PellucaHarbour/scripts.pory"
+# 136 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_DR_HIDE_BURGLAR_KEY
-# 126 "data/maps/PellucaHarbour/scripts.pory"
+# 137 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_DR_HIDE_BURGLAR
-# 127 "data/maps/PellucaHarbour/scripts.pory"
+# 138 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_DR_HIDE_EGG_OLD_MAN
-# 128 "data/maps/PellucaHarbour/scripts.pory"
+# 139 "data/maps/PellucaHarbour/scripts.pory"
 	goto_if_set FLAG_DR_CHURCH_BLASTED, PellucaHarbour_EventScript_BurglarFlags_2
 PellucaHarbour_EventScript_BurglarFlags_1:
-# 131 "data/maps/PellucaHarbour/scripts.pory"
+# 142 "data/maps/PellucaHarbour/scripts.pory"
 	goto_if_unset FLAG_DR_BURGLAR_QUEST_STARTED, PellucaHarbour_EventScript_BurglarFlags_5
-# 131 "data/maps/PellucaHarbour/scripts.pory"
+# 142 "data/maps/PellucaHarbour/scripts.pory"
 	goto_if_set FLAG_DR_BURGLAR_LOOT_RECOVERED, PellucaHarbour_EventScript_BurglarFlags_5
-# 134 "data/maps/PellucaHarbour/scripts.pory"
+# 145 "data/maps/PellucaHarbour/scripts.pory"
 	goto_if_set FLAG_DR_BURGLAR_KEY_FOUND, PellucaHarbour_EventScript_BurglarFlags_10
-# 136 "data/maps/PellucaHarbour/scripts.pory"
+# 147 "data/maps/PellucaHarbour/scripts.pory"
 	goto_if_set FLAG_DR_BURGLAR_COIN2_FOUND, PellucaHarbour_EventScript_BurglarFlags_11
-# 138 "data/maps/PellucaHarbour/scripts.pory"
+# 149 "data/maps/PellucaHarbour/scripts.pory"
 	goto_if_set FLAG_DR_BURGLAR_COIN1_FOUND, PellucaHarbour_EventScript_BurglarFlags_12
-# 141 "data/maps/PellucaHarbour/scripts.pory"
+# 152 "data/maps/PellucaHarbour/scripts.pory"
 	clearflag FLAG_DR_HIDE_BURGLAR_COIN1
 PellucaHarbour_EventScript_BurglarFlags_9:
 	return
 
 PellucaHarbour_EventScript_BurglarFlags_2:
-# 129 "data/maps/PellucaHarbour/scripts.pory"
+# 140 "data/maps/PellucaHarbour/scripts.pory"
 	clearflag FLAG_DR_HIDE_EGG_OLD_MAN
 	goto PellucaHarbour_EventScript_BurglarFlags_1
 
@@ -231,262 +269,262 @@ PellucaHarbour_EventScript_BurglarFlags_5:
 	return
 
 PellucaHarbour_EventScript_BurglarFlags_10:
-# 135 "data/maps/PellucaHarbour/scripts.pory"
+# 146 "data/maps/PellucaHarbour/scripts.pory"
 	clearflag FLAG_DR_HIDE_BURGLAR
 	goto PellucaHarbour_EventScript_BurglarFlags_9
 
 PellucaHarbour_EventScript_BurglarFlags_11:
-# 137 "data/maps/PellucaHarbour/scripts.pory"
+# 148 "data/maps/PellucaHarbour/scripts.pory"
 	clearflag FLAG_DR_HIDE_BURGLAR_KEY
 	goto PellucaHarbour_EventScript_BurglarFlags_9
 
 PellucaHarbour_EventScript_BurglarFlags_12:
-# 139 "data/maps/PellucaHarbour/scripts.pory"
+# 150 "data/maps/PellucaHarbour/scripts.pory"
 	clearflag FLAG_DR_HIDE_BURGLAR_COIN2
 	goto PellucaHarbour_EventScript_BurglarFlags_9
 
 
 PellucaHarbour_EventScript_EggOldMan::
-# 147 "data/maps/PellucaHarbour/scripts.pory"
-	lock
-# 148 "data/maps/PellucaHarbour/scripts.pory"
-	faceplayer
-# 149 "data/maps/PellucaHarbour/scripts.pory"
-	goto_if_set FLAG_DR_BURGLAR_EGG_RECEIVED, PellucaHarbour_EventScript_EggOldMan_2
-# 151 "data/maps/PellucaHarbour/scripts.pory"
-	goto_if_set FLAG_DR_BURGLAR_LOOT_RECOVERED, PellucaHarbour_EventScript_EggOldMan_3
-# 154 "data/maps/PellucaHarbour/scripts.pory"
-	goto_if_set FLAG_DR_BURGLAR_QUEST_STARTED, PellucaHarbour_EventScript_EggOldMan_4
-# 157 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox PellucaHarbour_EventScript_EggOldMan_Text_3
 # 158 "data/maps/PellucaHarbour/scripts.pory"
-	setflag FLAG_DR_BURGLAR_QUEST_STARTED
+	lock
 # 159 "data/maps/PellucaHarbour/scripts.pory"
-	clearflag FLAG_DR_HIDE_BURGLAR_COIN1
+	faceplayer
 # 160 "data/maps/PellucaHarbour/scripts.pory"
+	goto_if_set FLAG_DR_BURGLAR_EGG_RECEIVED, PellucaHarbour_EventScript_EggOldMan_2
+# 162 "data/maps/PellucaHarbour/scripts.pory"
+	goto_if_set FLAG_DR_BURGLAR_LOOT_RECOVERED, PellucaHarbour_EventScript_EggOldMan_3
+# 165 "data/maps/PellucaHarbour/scripts.pory"
+	goto_if_set FLAG_DR_BURGLAR_QUEST_STARTED, PellucaHarbour_EventScript_EggOldMan_4
+# 168 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox PellucaHarbour_EventScript_EggOldMan_Text_3
+# 169 "data/maps/PellucaHarbour/scripts.pory"
+	setflag FLAG_DR_BURGLAR_QUEST_STARTED
+# 170 "data/maps/PellucaHarbour/scripts.pory"
+	clearflag FLAG_DR_HIDE_BURGLAR_COIN1
+# 171 "data/maps/PellucaHarbour/scripts.pory"
 	addobject 17
-# 161 "data/maps/PellucaHarbour/scripts.pory"
+# 172 "data/maps/PellucaHarbour/scripts.pory"
 	startquest QUEST_BURGLAR_IN_THE_VALLEY
 PellucaHarbour_EventScript_EggOldMan_1:
-# 163 "data/maps/PellucaHarbour/scripts.pory"
+# 174 "data/maps/PellucaHarbour/scripts.pory"
 	closemessage
-# 164 "data/maps/PellucaHarbour/scripts.pory"
+# 175 "data/maps/PellucaHarbour/scripts.pory"
 	applymovement 16, PellucaHarbour_EventScript_Fisherman_Movement_0
-# 165 "data/maps/PellucaHarbour/scripts.pory"
+# 176 "data/maps/PellucaHarbour/scripts.pory"
 	waitmovement 0
-# 166 "data/maps/PellucaHarbour/scripts.pory"
+# 177 "data/maps/PellucaHarbour/scripts.pory"
 	release
 	end
 
 PellucaHarbour_EventScript_EggOldMan_2:
-# 150 "data/maps/PellucaHarbour/scripts.pory"
+# 161 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox PellucaHarbour_EventScript_EggOldMan_Text_0
 	goto PellucaHarbour_EventScript_EggOldMan_1
 
 PellucaHarbour_EventScript_EggOldMan_3:
-# 152 "data/maps/PellucaHarbour/scripts.pory"
+# 163 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox PellucaHarbour_EventScript_EggOldMan_Text_1
-# 153 "data/maps/PellucaHarbour/scripts.pory"
+# 164 "data/maps/PellucaHarbour/scripts.pory"
 	call PellucaHarbour_EventScript_ChooseEgg
 	goto PellucaHarbour_EventScript_EggOldMan_1
 
 PellucaHarbour_EventScript_EggOldMan_4:
-# 155 "data/maps/PellucaHarbour/scripts.pory"
+# 166 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox PellucaHarbour_EventScript_EggOldMan_Text_2
 	goto PellucaHarbour_EventScript_EggOldMan_1
 
 
 PellucaHarbour_EventScript_ChooseEgg::
-# 172 "data/maps/PellucaHarbour/scripts.pory"
+# 183 "data/maps/PellucaHarbour/scripts.pory"
 	setvar VAR_0x8004, SPECIES_NONE
 PellucaHarbour_EventScript_ChooseEgg_2:
-# 173 "data/maps/PellucaHarbour/scripts.pory"
+# 184 "data/maps/PellucaHarbour/scripts.pory"
 	compare VAR_0x8004, SPECIES_NONE
 	goto_if_eq PellucaHarbour_EventScript_ChooseEgg_3
 PellucaHarbour_EventScript_ChooseEgg_1:
-# 190 "data/maps/PellucaHarbour/scripts.pory"
+# 201 "data/maps/PellucaHarbour/scripts.pory"
 	call DrShinyTease_Ask
-# 191 "data/maps/PellucaHarbour/scripts.pory"
+# 202 "data/maps/PellucaHarbour/scripts.pory"
 	giveegg VAR_0x8004
-# 192 "data/maps/PellucaHarbour/scripts.pory"
+# 203 "data/maps/PellucaHarbour/scripts.pory"
 	clearflag FLAG_FORCE_SHINY
-# 193 "data/maps/PellucaHarbour/scripts.pory"
+# 204 "data/maps/PellucaHarbour/scripts.pory"
 	compare VAR_RESULT, MON_CANT_GIVE
 	goto_if_eq PellucaHarbour_EventScript_ChooseEgg_6
-# 197 "data/maps/PellucaHarbour/scripts.pory"
+# 208 "data/maps/PellucaHarbour/scripts.pory"
 	setvar VAR_0x8005, 6
-# 198 "data/maps/PellucaHarbour/scripts.pory"
+# 209 "data/maps/PellucaHarbour/scripts.pory"
 	special DrSetLastEggCycles
-# 199 "data/maps/PellucaHarbour/scripts.pory"
+# 210 "data/maps/PellucaHarbour/scripts.pory"
 	playfanfare MUS_OBTAIN_ITEM
-# 200 "data/maps/PellucaHarbour/scripts.pory"
+# 211 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox PellucaHarbour_EventScript_ChooseEgg_Text_4
-# 201 "data/maps/PellucaHarbour/scripts.pory"
+# 212 "data/maps/PellucaHarbour/scripts.pory"
 	waitfanfare
-# 202 "data/maps/PellucaHarbour/scripts.pory"
+# 213 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_DR_BURGLAR_EGG_RECEIVED
-# 203 "data/maps/PellucaHarbour/scripts.pory"
+# 214 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox PellucaHarbour_EventScript_EggOldMan_Text_0
-# 204 "data/maps/PellucaHarbour/scripts.pory"
+# 215 "data/maps/PellucaHarbour/scripts.pory"
 	completequest QUEST_BURGLAR_IN_THE_VALLEY
 	return
 
 PellucaHarbour_EventScript_ChooseEgg_3:
-# 174 "data/maps/PellucaHarbour/scripts.pory"
+# 185 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox PellucaHarbour_EventScript_ChooseEgg_Text_0, MSGBOX_YESNO
-# 175 "data/maps/PellucaHarbour/scripts.pory"
+# 186 "data/maps/PellucaHarbour/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq PellucaHarbour_EventScript_ChooseEgg_9
-# 179 "data/maps/PellucaHarbour/scripts.pory"
+# 190 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox PellucaHarbour_EventScript_ChooseEgg_Text_1, MSGBOX_YESNO
-# 180 "data/maps/PellucaHarbour/scripts.pory"
+# 191 "data/maps/PellucaHarbour/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq PellucaHarbour_EventScript_ChooseEgg_12
-# 184 "data/maps/PellucaHarbour/scripts.pory"
+# 195 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox PellucaHarbour_EventScript_ChooseEgg_Text_2, MSGBOX_YESNO
-# 185 "data/maps/PellucaHarbour/scripts.pory"
+# 196 "data/maps/PellucaHarbour/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq PellucaHarbour_EventScript_ChooseEgg_14
 	goto PellucaHarbour_EventScript_ChooseEgg_2
 
 PellucaHarbour_EventScript_ChooseEgg_6:
-# 194 "data/maps/PellucaHarbour/scripts.pory"
+# 205 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox PellucaHarbour_EventScript_ChooseEgg_Text_3
 	return
 
 PellucaHarbour_EventScript_ChooseEgg_9:
-# 176 "data/maps/PellucaHarbour/scripts.pory"
+# 187 "data/maps/PellucaHarbour/scripts.pory"
 	setvar VAR_0x8004, SPECIES_PIKACHU
 	goto PellucaHarbour_EventScript_ChooseEgg_1
 
 PellucaHarbour_EventScript_ChooseEgg_12:
-# 181 "data/maps/PellucaHarbour/scripts.pory"
+# 192 "data/maps/PellucaHarbour/scripts.pory"
 	setvar VAR_0x8004, SPECIES_ELEKID
 	goto PellucaHarbour_EventScript_ChooseEgg_1
 
 PellucaHarbour_EventScript_ChooseEgg_14:
-# 186 "data/maps/PellucaHarbour/scripts.pory"
+# 197 "data/maps/PellucaHarbour/scripts.pory"
 	setvar VAR_0x8004, SPECIES_TYNAMO
 	goto PellucaHarbour_EventScript_ChooseEgg_1
 
 
 PellucaHarbour_EventScript_BurglarCoin1::
-# 209 "data/maps/PellucaHarbour/scripts.pory"
+# 220 "data/maps/PellucaHarbour/scripts.pory"
 	lock
-# 210 "data/maps/PellucaHarbour/scripts.pory"
+# 221 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox PellucaHarbour_EventScript_BurglarCoin1_Text_0
-# 211 "data/maps/PellucaHarbour/scripts.pory"
+# 222 "data/maps/PellucaHarbour/scripts.pory"
 	removeobject 17
-# 212 "data/maps/PellucaHarbour/scripts.pory"
+# 223 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_DR_HIDE_BURGLAR_COIN1
-# 213 "data/maps/PellucaHarbour/scripts.pory"
+# 224 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_DR_BURGLAR_COIN1_FOUND
-# 214 "data/maps/PellucaHarbour/scripts.pory"
+# 225 "data/maps/PellucaHarbour/scripts.pory"
 	clearflag FLAG_DR_HIDE_BURGLAR_COIN2
-# 215 "data/maps/PellucaHarbour/scripts.pory"
+# 226 "data/maps/PellucaHarbour/scripts.pory"
 	addobject 18
-# 216 "data/maps/PellucaHarbour/scripts.pory"
+# 227 "data/maps/PellucaHarbour/scripts.pory"
 	release
 	end
 
 
 PellucaHarbour_EventScript_BurglarCoin2::
-# 221 "data/maps/PellucaHarbour/scripts.pory"
+# 232 "data/maps/PellucaHarbour/scripts.pory"
 	lock
-# 222 "data/maps/PellucaHarbour/scripts.pory"
+# 233 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox PellucaHarbour_EventScript_BurglarCoin2_Text_0
-# 223 "data/maps/PellucaHarbour/scripts.pory"
+# 234 "data/maps/PellucaHarbour/scripts.pory"
 	removeobject 18
-# 224 "data/maps/PellucaHarbour/scripts.pory"
+# 235 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_DR_HIDE_BURGLAR_COIN2
-# 225 "data/maps/PellucaHarbour/scripts.pory"
+# 236 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_DR_BURGLAR_COIN2_FOUND
-# 226 "data/maps/PellucaHarbour/scripts.pory"
+# 237 "data/maps/PellucaHarbour/scripts.pory"
 	clearflag FLAG_DR_HIDE_BURGLAR_KEY
-# 227 "data/maps/PellucaHarbour/scripts.pory"
+# 238 "data/maps/PellucaHarbour/scripts.pory"
 	addobject 19
-# 228 "data/maps/PellucaHarbour/scripts.pory"
+# 239 "data/maps/PellucaHarbour/scripts.pory"
 	release
 	end
 
 
 PellucaHarbour_EventScript_BurglarKey::
-# 233 "data/maps/PellucaHarbour/scripts.pory"
+# 244 "data/maps/PellucaHarbour/scripts.pory"
 	lock
-# 234 "data/maps/PellucaHarbour/scripts.pory"
+# 245 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox PellucaHarbour_EventScript_BurglarKey_Text_0
-# 235 "data/maps/PellucaHarbour/scripts.pory"
+# 246 "data/maps/PellucaHarbour/scripts.pory"
 	removeobject 19
-# 236 "data/maps/PellucaHarbour/scripts.pory"
+# 247 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_DR_HIDE_BURGLAR_KEY
-# 237 "data/maps/PellucaHarbour/scripts.pory"
+# 248 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_DR_BURGLAR_KEY_FOUND
-# 238 "data/maps/PellucaHarbour/scripts.pory"
+# 249 "data/maps/PellucaHarbour/scripts.pory"
 	clearflag FLAG_DR_HIDE_BURGLAR
-# 239 "data/maps/PellucaHarbour/scripts.pory"
+# 250 "data/maps/PellucaHarbour/scripts.pory"
 	addobject 20
-# 240 "data/maps/PellucaHarbour/scripts.pory"
+# 251 "data/maps/PellucaHarbour/scripts.pory"
 	completesubquest QUEST_BURGLAR_IN_THE_VALLEY, BURGLAR_STEP_COINS
-# 241 "data/maps/PellucaHarbour/scripts.pory"
+# 252 "data/maps/PellucaHarbour/scripts.pory"
 	release
 	end
 
 
 PellucaHarbour_EventScript_Burglar::
-# 246 "data/maps/PellucaHarbour/scripts.pory"
+# 257 "data/maps/PellucaHarbour/scripts.pory"
 	trainerbattle_single TRAINER_DR_PELLUCA_BURGLAR, PellucaHarbour_EventScript_Burglar_Text_0, PellucaHarbour_EventScript_Burglar_Text_1, PellucaHarbour_EventScript_BurglarBeaten
 	end
 
 
 PellucaHarbour_EventScript_BurglarBeaten::
-# 251 "data/maps/PellucaHarbour/scripts.pory"
-	lock
-# 252 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox PellucaHarbour_EventScript_BurglarBeaten_Text_0
-# 253 "data/maps/PellucaHarbour/scripts.pory"
-	closemessage
-# 254 "data/maps/PellucaHarbour/scripts.pory"
-	applymovement 20, PellucaHarbour_EventScript_BurglarBeaten_Movement_0
-# 255 "data/maps/PellucaHarbour/scripts.pory"
-	waitmovement 0
-# 256 "data/maps/PellucaHarbour/scripts.pory"
-	removeobject 20
-# 257 "data/maps/PellucaHarbour/scripts.pory"
-	setflag FLAG_DR_HIDE_BURGLAR
-# 258 "data/maps/PellucaHarbour/scripts.pory"
-	setflag FLAG_DR_BURGLAR_LOOT_RECOVERED
-# 259 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox PellucaHarbour_EventScript_BurglarBeaten_Text_1
-# 260 "data/maps/PellucaHarbour/scripts.pory"
-	completesubquest QUEST_BURGLAR_IN_THE_VALLEY, BURGLAR_STEP_CATCH
-# 261 "data/maps/PellucaHarbour/scripts.pory"
-	questmenu QUEST_MENU_SET_REWARD, QUEST_BURGLAR_IN_THE_VALLEY
 # 262 "data/maps/PellucaHarbour/scripts.pory"
+	lock
+# 263 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox PellucaHarbour_EventScript_BurglarBeaten_Text_0
+# 264 "data/maps/PellucaHarbour/scripts.pory"
+	closemessage
+# 265 "data/maps/PellucaHarbour/scripts.pory"
+	applymovement 20, PellucaHarbour_EventScript_BurglarBeaten_Movement_0
+# 266 "data/maps/PellucaHarbour/scripts.pory"
+	waitmovement 0
+# 267 "data/maps/PellucaHarbour/scripts.pory"
+	removeobject 20
+# 268 "data/maps/PellucaHarbour/scripts.pory"
+	setflag FLAG_DR_HIDE_BURGLAR
+# 269 "data/maps/PellucaHarbour/scripts.pory"
+	setflag FLAG_DR_BURGLAR_LOOT_RECOVERED
+# 270 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox PellucaHarbour_EventScript_BurglarBeaten_Text_1
+# 271 "data/maps/PellucaHarbour/scripts.pory"
+	completesubquest QUEST_BURGLAR_IN_THE_VALLEY, BURGLAR_STEP_CATCH
+# 272 "data/maps/PellucaHarbour/scripts.pory"
+	questmenu QUEST_MENU_SET_REWARD, QUEST_BURGLAR_IN_THE_VALLEY
+# 273 "data/maps/PellucaHarbour/scripts.pory"
 	release
 	end
 
 
 DR_Finale_HarbourFlags::
-# 271 "data/maps/PellucaHarbour/scripts.pory"
+# 282 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_TEMP_11
-# 273 "data/maps/PellucaHarbour/scripts.pory"
+# 284 "data/maps/PellucaHarbour/scripts.pory"
 	goto_if_set FLAG_DR_CHAPEL_FINALE_DONE, DR_Finale_HarbourFlags_2
-# 276 "data/maps/PellucaHarbour/scripts.pory"
+# 287 "data/maps/PellucaHarbour/scripts.pory"
 	setflag FLAG_DR_HIDE_HARBOUR_BRAVIARY
 DR_Finale_HarbourFlags_1:
-# 278 "data/maps/PellucaHarbour/scripts.pory"
+# 289 "data/maps/PellucaHarbour/scripts.pory"
 	goto_if_set FLAG_DR_FAREWELL_PENDING, DR_Finale_HarbourFlags_5
 	return
 
 DR_Finale_HarbourFlags_2:
-# 274 "data/maps/PellucaHarbour/scripts.pory"
+# 285 "data/maps/PellucaHarbour/scripts.pory"
 	clearflag FLAG_DR_HIDE_HARBOUR_BRAVIARY
 	goto DR_Finale_HarbourFlags_1
 
 DR_Finale_HarbourFlags_5:
-# 279 "data/maps/PellucaHarbour/scripts.pory"
+# 290 "data/maps/PellucaHarbour/scripts.pory"
 	clearflag FLAG_TEMP_11
-# 280 "data/maps/PellucaHarbour/scripts.pory"
+# 291 "data/maps/PellucaHarbour/scripts.pory"
 	setvar VAR_TEMP_9, 1
 	return
 
@@ -496,245 +534,259 @@ DR_Finale_HarbourPerson::
 
 
 DR_Finale_BraviaryTemplar::
-# 289 "data/maps/PellucaHarbour/scripts.pory"
+# 300 "data/maps/PellucaHarbour/scripts.pory"
 	lock
-# 290 "data/maps/PellucaHarbour/scripts.pory"
+# 301 "data/maps/PellucaHarbour/scripts.pory"
 	faceplayer
-# 291 "data/maps/PellucaHarbour/scripts.pory"
+# 302 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox DR_Finale_BraviaryTemplar_Text_0
-# 292 "data/maps/PellucaHarbour/scripts.pory"
+# 303 "data/maps/PellucaHarbour/scripts.pory"
 	release
 	return
 
 
 DR_Finale_Braviary::
-# 296 "data/maps/PellucaHarbour/scripts.pory"
+# 307 "data/maps/PellucaHarbour/scripts.pory"
 	lock
-# 297 "data/maps/PellucaHarbour/scripts.pory"
+# 308 "data/maps/PellucaHarbour/scripts.pory"
 	faceplayer
-# 298 "data/maps/PellucaHarbour/scripts.pory"
+# 309 "data/maps/PellucaHarbour/scripts.pory"
 	playmoncry SPECIES_BRAVIARY, CRY_MODE_NORMAL
-# 299 "data/maps/PellucaHarbour/scripts.pory"
+# 310 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox DR_Finale_Braviary_Text_0
-# 300 "data/maps/PellucaHarbour/scripts.pory"
+# 311 "data/maps/PellucaHarbour/scripts.pory"
 	waitmoncry
-# 301 "data/maps/PellucaHarbour/scripts.pory"
+# 312 "data/maps/PellucaHarbour/scripts.pory"
 	release
 	return
 
 
 DR_Finale_Farewell::
-# 305 "data/maps/PellucaHarbour/scripts.pory"
-	lockall
-# 306 "data/maps/PellucaHarbour/scripts.pory"
-	setvar VAR_TEMP_9, 2
-# 307 "data/maps/PellucaHarbour/scripts.pory"
-	clearflag FLAG_DR_FAREWELL_PENDING
-# 308 "data/maps/PellucaHarbour/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, PellucaHarbour_EventScript_Fisherman_Movement_0
-# 309 "data/maps/PellucaHarbour/scripts.pory"
-	waitmovement OBJ_EVENT_ID_PLAYER
-# 310 "data/maps/PellucaHarbour/scripts.pory"
-	delay 30
-# 311 "data/maps/PellucaHarbour/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
-# 312 "data/maps/PellucaHarbour/scripts.pory"
-	speakername DR_Finale_Farewell_Text_0
-# 313 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_1
-# 314 "data/maps/PellucaHarbour/scripts.pory"
-	closemessage
-# 315 "data/maps/PellucaHarbour/scripts.pory"
-	hideportrait
 # 316 "data/maps/PellucaHarbour/scripts.pory"
-	speakername NULL
+	lockall
 # 317 "data/maps/PellucaHarbour/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+	setvar VAR_TEMP_9, 2
 # 318 "data/maps/PellucaHarbour/scripts.pory"
-	speakername DR_Finale_Farewell_Text_0
+	clearflag FLAG_DR_FAREWELL_PENDING
 # 319 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_2
+	applymovement OBJ_EVENT_ID_PLAYER, PellucaHarbour_EventScript_Fisherman_Movement_0
 # 320 "data/maps/PellucaHarbour/scripts.pory"
-	closemessage
+	waitmovement OBJ_EVENT_ID_PLAYER
 # 321 "data/maps/PellucaHarbour/scripts.pory"
-	hideportrait
+	delay 30
 # 322 "data/maps/PellucaHarbour/scripts.pory"
-	speakername NULL
-# 323 "data/maps/PellucaHarbour/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 324 "data/maps/PellucaHarbour/scripts.pory"
-	speakername PellucaHarbour_Arrival_Text_6
-# 325 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_3
-# 326 "data/maps/PellucaHarbour/scripts.pory"
-	closemessage
-# 327 "data/maps/PellucaHarbour/scripts.pory"
-	hideportrait
-# 328 "data/maps/PellucaHarbour/scripts.pory"
-	speakername NULL
-# 329 "data/maps/PellucaHarbour/scripts.pory"
 	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+# 323 "data/maps/PellucaHarbour/scripts.pory"
+	speakername DR_Finale_Farewell_Text_0
+# 324 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox DR_Finale_Farewell_Text_1
+# 325 "data/maps/PellucaHarbour/scripts.pory"
+	closemessage
+# 326 "data/maps/PellucaHarbour/scripts.pory"
+	hideportrait
+# 327 "data/maps/PellucaHarbour/scripts.pory"
+	speakername NULL
+# 328 "data/maps/PellucaHarbour/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+# 329 "data/maps/PellucaHarbour/scripts.pory"
+	speakername DR_Finale_Farewell_Text_0
 # 330 "data/maps/PellucaHarbour/scripts.pory"
-	speakername DR_Finale_Farewell_Text_0
+	msgbox DR_Finale_Farewell_Text_2
 # 331 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_4
+	closemessage
 # 332 "data/maps/PellucaHarbour/scripts.pory"
-	closemessage
+	hideportrait
 # 333 "data/maps/PellucaHarbour/scripts.pory"
-	hideportrait
+	speakername NULL
 # 334 "data/maps/PellucaHarbour/scripts.pory"
-	speakername NULL
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
 # 335 "data/maps/PellucaHarbour/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+	speakername PellucaHarbour_Arrival_Text_6
 # 336 "data/maps/PellucaHarbour/scripts.pory"
-	speakername PellucaHarbour_Arrival_Text_6
+	msgbox DR_Finale_Farewell_Text_3
 # 337 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_5
+	closemessage
 # 338 "data/maps/PellucaHarbour/scripts.pory"
-	closemessage
+	hideportrait
 # 339 "data/maps/PellucaHarbour/scripts.pory"
-	hideportrait
+	speakername NULL
 # 340 "data/maps/PellucaHarbour/scripts.pory"
-	speakername NULL
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
 # 341 "data/maps/PellucaHarbour/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
+	speakername DR_Finale_Farewell_Text_0
 # 342 "data/maps/PellucaHarbour/scripts.pory"
-	speakername DR_Finale_Farewell_Text_0
+	msgbox DR_Finale_Farewell_Text_4
 # 343 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_6
+	closemessage
 # 344 "data/maps/PellucaHarbour/scripts.pory"
-	closemessage
+	hideportrait
 # 345 "data/maps/PellucaHarbour/scripts.pory"
-	hideportrait
+	speakername NULL
 # 346 "data/maps/PellucaHarbour/scripts.pory"
-	speakername NULL
-# 347 "data/maps/PellucaHarbour/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
-# 348 "data/maps/PellucaHarbour/scripts.pory"
-	speakername DR_Finale_Farewell_Text_0
-# 349 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_7
-# 350 "data/maps/PellucaHarbour/scripts.pory"
-	closemessage
-# 351 "data/maps/PellucaHarbour/scripts.pory"
-	hideportrait
-# 352 "data/maps/PellucaHarbour/scripts.pory"
-	speakername NULL
-# 353 "data/maps/PellucaHarbour/scripts.pory"
 	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 354 "data/maps/PellucaHarbour/scripts.pory"
+# 347 "data/maps/PellucaHarbour/scripts.pory"
 	speakername PellucaHarbour_Arrival_Text_6
-# 355 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_8
-# 356 "data/maps/PellucaHarbour/scripts.pory"
+# 348 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox DR_Finale_Farewell_Text_5
+# 349 "data/maps/PellucaHarbour/scripts.pory"
 	closemessage
-# 357 "data/maps/PellucaHarbour/scripts.pory"
+# 350 "data/maps/PellucaHarbour/scripts.pory"
 	hideportrait
-# 358 "data/maps/PellucaHarbour/scripts.pory"
+# 351 "data/maps/PellucaHarbour/scripts.pory"
 	speakername NULL
-# 359 "data/maps/PellucaHarbour/scripts.pory"
+# 352 "data/maps/PellucaHarbour/scripts.pory"
 	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
-# 360 "data/maps/PellucaHarbour/scripts.pory"
+# 353 "data/maps/PellucaHarbour/scripts.pory"
 	speakername DR_Finale_Farewell_Text_0
-# 361 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_Finale_Farewell_Text_9
-# 362 "data/maps/PellucaHarbour/scripts.pory"
+# 354 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox DR_Finale_Farewell_Text_6
+# 355 "data/maps/PellucaHarbour/scripts.pory"
 	closemessage
-# 363 "data/maps/PellucaHarbour/scripts.pory"
+# 356 "data/maps/PellucaHarbour/scripts.pory"
 	hideportrait
-# 364 "data/maps/PellucaHarbour/scripts.pory"
+# 357 "data/maps/PellucaHarbour/scripts.pory"
 	speakername NULL
+# 358 "data/maps/PellucaHarbour/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
+# 359 "data/maps/PellucaHarbour/scripts.pory"
+	speakername DR_Finale_Farewell_Text_0
+# 360 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox DR_Finale_Farewell_Text_7
+# 361 "data/maps/PellucaHarbour/scripts.pory"
+	closemessage
+# 362 "data/maps/PellucaHarbour/scripts.pory"
+	hideportrait
+# 363 "data/maps/PellucaHarbour/scripts.pory"
+	speakername NULL
+# 364 "data/maps/PellucaHarbour/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
 # 365 "data/maps/PellucaHarbour/scripts.pory"
-	playmoncry SPECIES_BRAVIARY, CRY_MODE_NORMAL
+	speakername PellucaHarbour_Arrival_Text_6
 # 366 "data/maps/PellucaHarbour/scripts.pory"
-	applymovement 23, DR_Finale_Farewell_Movement_0
+	msgbox DR_Finale_Farewell_Text_8
 # 367 "data/maps/PellucaHarbour/scripts.pory"
-	waitmovement 23
+	closemessage
 # 368 "data/maps/PellucaHarbour/scripts.pory"
-	waitmoncry
+	hideportrait
 # 369 "data/maps/PellucaHarbour/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, DR_Finale_Farewell_Movement_1
+	speakername NULL
 # 370 "data/maps/PellucaHarbour/scripts.pory"
-	waitmovement OBJ_EVENT_ID_PLAYER
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
 # 371 "data/maps/PellucaHarbour/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, DR_Finale_Farewell_Movement_2
+	speakername DR_Finale_Farewell_Text_0
 # 372 "data/maps/PellucaHarbour/scripts.pory"
-	waitmovement OBJ_EVENT_ID_PLAYER
+	msgbox DR_Finale_Farewell_Text_9
 # 373 "data/maps/PellucaHarbour/scripts.pory"
-	setvar VAR_0x8004, 23
+	closemessage
 # 374 "data/maps/PellucaHarbour/scripts.pory"
-	special DrBraviaryFlyOff
+	hideportrait
 # 375 "data/maps/PellucaHarbour/scripts.pory"
-	waitstate
+	speakername NULL
 # 376 "data/maps/PellucaHarbour/scripts.pory"
-	delay 40
+	playmoncry SPECIES_BRAVIARY, CRY_MODE_NORMAL
 # 377 "data/maps/PellucaHarbour/scripts.pory"
-	applymovement 21, DR_Finale_Farewell_Movement_1
+	applymovement 23, DR_Finale_Farewell_Movement_0
 # 378 "data/maps/PellucaHarbour/scripts.pory"
-	waitmovement 21
+	waitmovement 23
 # 379 "data/maps/PellucaHarbour/scripts.pory"
-	delay 30
+	waitmoncry
 # 380 "data/maps/PellucaHarbour/scripts.pory"
-	applymovement 21, PellucaHarbour_Arrival_Movement_0
+	applymovement OBJ_EVENT_ID_PLAYER, DR_Finale_Farewell_Movement_1
 # 381 "data/maps/PellucaHarbour/scripts.pory"
-	waitmovement 21
+	waitmovement OBJ_EVENT_ID_PLAYER
 # 382 "data/maps/PellucaHarbour/scripts.pory"
-	delay 90
+	applymovement OBJ_EVENT_ID_PLAYER, DR_Finale_Farewell_Movement_2
 # 383 "data/maps/PellucaHarbour/scripts.pory"
-	setflag FLAG_DR_CHAPTER1_DONE
+	waitmovement OBJ_EVENT_ID_PLAYER
 # 384 "data/maps/PellucaHarbour/scripts.pory"
-	fadescreenspeed FADE_TO_WHITE, 6
+	setvar VAR_0x8004, 23
 # 385 "data/maps/PellucaHarbour/scripts.pory"
-	delay 30
+	special DrBraviaryFlyOff
 # 386 "data/maps/PellucaHarbour/scripts.pory"
-	special DrChapter1End
-# 387 "data/maps/PellucaHarbour/scripts.pory"
 	waitstate
+# 387 "data/maps/PellucaHarbour/scripts.pory"
+	delay 40
 # 388 "data/maps/PellucaHarbour/scripts.pory"
+	applymovement 21, DR_Finale_Farewell_Movement_1
+# 389 "data/maps/PellucaHarbour/scripts.pory"
+	waitmovement 21
+# 390 "data/maps/PellucaHarbour/scripts.pory"
+	delay 30
+# 391 "data/maps/PellucaHarbour/scripts.pory"
+	applymovement 21, PellucaHarbour_Arrival_Movement_0
+# 392 "data/maps/PellucaHarbour/scripts.pory"
+	waitmovement 21
+# 393 "data/maps/PellucaHarbour/scripts.pory"
+	delay 90
+# 394 "data/maps/PellucaHarbour/scripts.pory"
+	setflag FLAG_DR_CHAPTER1_DONE
+# 395 "data/maps/PellucaHarbour/scripts.pory"
+	fadescreenspeed FADE_TO_WHITE, 6
+# 396 "data/maps/PellucaHarbour/scripts.pory"
+	delay 30
+# 397 "data/maps/PellucaHarbour/scripts.pory"
+	special DrChapter1End
+# 398 "data/maps/PellucaHarbour/scripts.pory"
+	waitstate
+# 399 "data/maps/PellucaHarbour/scripts.pory"
 	releaseall
 	return
 
 
 DR_PellucaHarbour_Lechonk::
-# 398 "data/maps/PellucaHarbour/scripts.pory"
+# 409 "data/maps/PellucaHarbour/scripts.pory"
 	lock
-# 399 "data/maps/PellucaHarbour/scripts.pory"
+# 410 "data/maps/PellucaHarbour/scripts.pory"
 	playmoncry SPECIES_LECHONK, CRY_MODE_NORMAL
-# 400 "data/maps/PellucaHarbour/scripts.pory"
+# 411 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox DR_PellucaHarbour_Lechonk_Text_0
-# 401 "data/maps/PellucaHarbour/scripts.pory"
+# 412 "data/maps/PellucaHarbour/scripts.pory"
 	waitmoncry
-# 402 "data/maps/PellucaHarbour/scripts.pory"
+# 413 "data/maps/PellucaHarbour/scripts.pory"
 	release
 	end
 
 
 DR_PellucaHarbour_Pidgey::
-# 407 "data/maps/PellucaHarbour/scripts.pory"
+# 418 "data/maps/PellucaHarbour/scripts.pory"
 	lock
-# 408 "data/maps/PellucaHarbour/scripts.pory"
+# 419 "data/maps/PellucaHarbour/scripts.pory"
 	playmoncry SPECIES_PIDGEY, CRY_MODE_NORMAL
-# 409 "data/maps/PellucaHarbour/scripts.pory"
+# 420 "data/maps/PellucaHarbour/scripts.pory"
 	msgbox DR_PellucaHarbour_Pidgey_Text_0
-# 410 "data/maps/PellucaHarbour/scripts.pory"
+# 421 "data/maps/PellucaHarbour/scripts.pory"
 	waitmoncry
-# 411 "data/maps/PellucaHarbour/scripts.pory"
+# 422 "data/maps/PellucaHarbour/scripts.pory"
 	release
 	end
 
 
 DR_PellucaHarbour_Wingull::
-# 416 "data/maps/PellucaHarbour/scripts.pory"
+# 427 "data/maps/PellucaHarbour/scripts.pory"
 	lock
-# 417 "data/maps/PellucaHarbour/scripts.pory"
+# 428 "data/maps/PellucaHarbour/scripts.pory"
 	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
-# 418 "data/maps/PellucaHarbour/scripts.pory"
-	msgbox DR_PellucaHarbour_Wingull_Text_0
-# 419 "data/maps/PellucaHarbour/scripts.pory"
+# 429 "data/maps/PellucaHarbour/scripts.pory"
+	goto_if_set FLAG_DR_SUPPER_FISH, DR_PellucaHarbour_Wingull_4
+DR_PellucaHarbour_Wingull_3:
+# 432 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox DR_PellucaHarbour_Wingull_Text_1
+DR_PellucaHarbour_Wingull_1:
+# 434 "data/maps/PellucaHarbour/scripts.pory"
 	waitmoncry
-# 420 "data/maps/PellucaHarbour/scripts.pory"
+# 435 "data/maps/PellucaHarbour/scripts.pory"
 	release
 	end
+
+DR_PellucaHarbour_Wingull_2:
+# 430 "data/maps/PellucaHarbour/scripts.pory"
+	msgbox DR_PellucaHarbour_Wingull_Text_0
+	goto DR_PellucaHarbour_Wingull_1
+
+DR_PellucaHarbour_Wingull_4:
+# 429 "data/maps/PellucaHarbour/scripts.pory"
+	goto_if_unset FLAG_DR_SUPPER_DONE, DR_PellucaHarbour_Wingull_2
+	goto DR_PellucaHarbour_Wingull_3
 
 
 # 23 "data/maps/PellucaHarbour/scripts.pory"
@@ -851,45 +903,45 @@ PellucaHarbour_Arrival_Movement_5:
 	face_up
 	step_end
 
-# 101 "data/maps/PellucaHarbour/scripts.pory"
+# 112 "data/maps/PellucaHarbour/scripts.pory"
 PellucaHarbour_EventScript_Fisherman_Movement_0:
-# 101 "data/maps/PellucaHarbour/scripts.pory"
+# 112 "data/maps/PellucaHarbour/scripts.pory"
 	face_down
 	step_end
 
-# 254 "data/maps/PellucaHarbour/scripts.pory"
+# 265 "data/maps/PellucaHarbour/scripts.pory"
 PellucaHarbour_EventScript_BurglarBeaten_Movement_0:
-# 254 "data/maps/PellucaHarbour/scripts.pory"
+# 265 "data/maps/PellucaHarbour/scripts.pory"
 	walk_fast_right
-# 254 "data/maps/PellucaHarbour/scripts.pory"
+# 265 "data/maps/PellucaHarbour/scripts.pory"
 	walk_fast_right
-# 254 "data/maps/PellucaHarbour/scripts.pory"
+# 265 "data/maps/PellucaHarbour/scripts.pory"
 	walk_fast_right
-# 254 "data/maps/PellucaHarbour/scripts.pory"
+# 265 "data/maps/PellucaHarbour/scripts.pory"
 	walk_fast_right
-# 254 "data/maps/PellucaHarbour/scripts.pory"
+# 265 "data/maps/PellucaHarbour/scripts.pory"
 	walk_fast_right
-# 254 "data/maps/PellucaHarbour/scripts.pory"
+# 265 "data/maps/PellucaHarbour/scripts.pory"
 	walk_fast_right
 	step_end
 
-# 366 "data/maps/PellucaHarbour/scripts.pory"
+# 377 "data/maps/PellucaHarbour/scripts.pory"
 DR_Finale_Farewell_Movement_0:
-# 366 "data/maps/PellucaHarbour/scripts.pory"
+# 377 "data/maps/PellucaHarbour/scripts.pory"
 	walk_left
-# 366 "data/maps/PellucaHarbour/scripts.pory"
+# 377 "data/maps/PellucaHarbour/scripts.pory"
 	walk_left
 	step_end
 
-# 369 "data/maps/PellucaHarbour/scripts.pory"
+# 380 "data/maps/PellucaHarbour/scripts.pory"
 DR_Finale_Farewell_Movement_1:
-# 369 "data/maps/PellucaHarbour/scripts.pory"
+# 380 "data/maps/PellucaHarbour/scripts.pory"
 	face_right
 	step_end
 
-# 371 "data/maps/PellucaHarbour/scripts.pory"
+# 382 "data/maps/PellucaHarbour/scripts.pory"
 DR_Finale_Farewell_Movement_2:
-# 371 "data/maps/PellucaHarbour/scripts.pory"
+# 382 "data/maps/PellucaHarbour/scripts.pory"
 	jump_right
 	step_end
 
@@ -943,14 +995,31 @@ PellucaHarbour_Arrival_Text_10:
 	.string "Rainhawk.$"
 
 PellucaHarbour_EventScript_Fisherman_Text_0:
-# 83 "data/maps/PellucaHarbour/scripts.pory"
+# 84 "data/maps/PellucaHarbour/scripts.pory"
+	.string "Ah, are you here from the dormitory\n"
+	.string "kitchen? She's had my word on it all\l"
+	.string "week, that lass. Here, the best of the\l"
+	.string "morning's catch as promised.$"
+
+PellucaHarbour_EventScript_Fisherman_Text_1:
+# 86 "data/maps/PellucaHarbour/scripts.pory"
+	.string "{PLAYER} received a basket of fish!$"
+
+PellucaHarbour_EventScript_Fisherman_Text_2:
+# 92 "data/maps/PellucaHarbour/scripts.pory"
+	.string "Off with you, before it spoils. That\n"
+	.string "woman's stews are the best thing in\l"
+	.string "Pelluca Valley for a cold night!$"
+
+PellucaHarbour_EventScript_Fisherman_Text_3:
+# 94 "data/maps/PellucaHarbour/scripts.pory"
 	.string "The tide's turning, and the fish turn\n"
 	.string "with it. Try the river up Mt. Mirroh one\l"
 	.string "day. They say the Basculin there fight\l"
 	.string "like wolves.$"
 
-PellucaHarbour_EventScript_Fisherman_Text_1:
-# 85 "data/maps/PellucaHarbour/scripts.pory"
+PellucaHarbour_EventScript_Fisherman_Text_4:
+# 96 "data/maps/PellucaHarbour/scripts.pory"
 	.string "A Wimpod, was it? The Sevii fishermen\n"
 	.string "call them shore-scavengers, and a\l"
 	.string "hungry one will strip a net bare before\l"
@@ -958,19 +1027,19 @@ PellucaHarbour_EventScript_Fisherman_Text_1:
 	.string "trouble. Cast it off any pier or\l"
 	.string "riverbank and see what bites.$"
 
-PellucaHarbour_EventScript_Fisherman_Text_2:
-# 90 "data/maps/PellucaHarbour/scripts.pory"
+PellucaHarbour_EventScript_Fisherman_Text_5:
+# 101 "data/maps/PellucaHarbour/scripts.pory"
 	.string "It went up into town, I'm sure of it.\n"
 	.string "Look wherever there's fresh water, the\l"
 	.string "fountain first.$"
 
-PellucaHarbour_EventScript_Fisherman_Text_3:
-# 92 "data/maps/PellucaHarbour/scripts.pory"
+PellucaHarbour_EventScript_Fisherman_Text_6:
+# 103 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Quiet waters today. Even the gulls have\n"
 	.string "gone looking for better luck.$"
 
-PellucaHarbour_EventScript_Fisherman_Text_4:
-# 94 "data/maps/PellucaHarbour/scripts.pory"
+PellucaHarbour_EventScript_Fisherman_Text_7:
+# 105 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Curse the tide! Something took hold of\n"
 	.string "my line off this pier, all grey shell and\l"
 	.string "claws, and dragged half my catch up\l"
@@ -979,32 +1048,32 @@ PellucaHarbour_EventScript_Fisherman_Text_4:
 	.string "Catch that thief for me and you'll not\l"
 	.string "leave empty-handed.$"
 
-PellucaHarbour_EventScript_Fisherman_Text_5:
-# 95 "data/maps/PellucaHarbour/scripts.pory"
+PellucaHarbour_EventScript_Fisherman_Text_8:
+# 106 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Take these Poké Spheres along. It's\n"
 	.string "quick and slippery, and you'll want a way\l"
 	.string "to hold it.$"
 
 PellucaHarbour_EventScript_EggOldMan_Text_0:
-# 150 "data/maps/PellucaHarbour/scripts.pory"
+# 161 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Keep it warm and keep walking. An egg\n"
 	.string "like that hatches faster with the road\l"
 	.string "under it.$"
 
 PellucaHarbour_EventScript_EggOldMan_Text_1:
-# 152 "data/maps/PellucaHarbour/scripts.pory"
+# 163 "data/maps/PellucaHarbour/scripts.pory"
 	.string "My purse and my key! Bless you, child.\n"
 	.string "These eggs came from distant lands, and\l"
 	.string "Vizier Umbra would want one in good\l"
 	.string "hands. Choose, and choose well.$"
 
 PellucaHarbour_EventScript_EggOldMan_Text_2:
-# 155 "data/maps/PellucaHarbour/scripts.pory"
+# 166 "data/maps/PellucaHarbour/scripts.pory"
 	.string "He fled along the beach toward the\n"
 	.string "cliffs. Follow the glint of my coins.$"
 
 PellucaHarbour_EventScript_EggOldMan_Text_3:
-# 157 "data/maps/PellucaHarbour/scripts.pory"
+# 168 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Thieves in Pelluca, in broad daylight! A\n"
 	.string "burglar broke into my cottage and made\l"
 	.string "off with my purse and my house key. He\l"
@@ -1014,94 +1083,94 @@ PellucaHarbour_EventScript_EggOldMan_Text_3:
 	.string "beach, dropping coins as he ran.$"
 
 PellucaHarbour_EventScript_ChooseEgg_Text_0:
-# 174 "data/maps/PellucaHarbour/scripts.pory"
+# 185 "data/maps/PellucaHarbour/scripts.pory"
 	.string "The yellow egg, warm to the touch, and\n"
 	.string "it tingles in your hand. Will you take\l"
 	.string "this one?$"
 
 PellucaHarbour_EventScript_ChooseEgg_Text_1:
-# 179 "data/maps/PellucaHarbour/scripts.pory"
+# 190 "data/maps/PellucaHarbour/scripts.pory"
 	.string "The egg banded black and gold, that\n"
 	.string "snaps with sparks when you touch it.\l"
 	.string "Will you take this one?$"
 
 PellucaHarbour_EventScript_ChooseEgg_Text_2:
-# 184 "data/maps/PellucaHarbour/scripts.pory"
+# 195 "data/maps/PellucaHarbour/scripts.pory"
 	.string "The pale egg, smooth and cool, with\n"
 	.string "faint lights drifting under its shell.\l"
 	.string "Will you take this one?$"
 
 PellucaHarbour_EventScript_ChooseEgg_Text_3:
-# 194 "data/maps/PellucaHarbour/scripts.pory"
+# 205 "data/maps/PellucaHarbour/scripts.pory"
 	.string "You've no room to carry it, child. Come\n"
 	.string "back when you do.$"
 
 PellucaHarbour_EventScript_ChooseEgg_Text_4:
-# 200 "data/maps/PellucaHarbour/scripts.pory"
+# 211 "data/maps/PellucaHarbour/scripts.pory"
 	.string "{PLAYER} received the Egg!$"
 
 PellucaHarbour_EventScript_BurglarCoin1_Text_0:
-# 210 "data/maps/PellucaHarbour/scripts.pory"
+# 221 "data/maps/PellucaHarbour/scripts.pory"
 	.string "A silver coin lies in the sand, stamped\n"
 	.string "with the Regent-Queen's face. Another\l"
 	.string "glints further along the beach.$"
 
 PellucaHarbour_EventScript_BurglarCoin2_Text_0:
-# 222 "data/maps/PellucaHarbour/scripts.pory"
+# 233 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Another coin, half-buried, beside a\n"
 	.string "boot print heading west.$"
 
 PellucaHarbour_EventScript_BurglarKey_Text_0:
-# 234 "data/maps/PellucaHarbour/scripts.pory"
+# 245 "data/maps/PellucaHarbour/scripts.pory"
 	.string "A brass key on a red cord, dropped in\n"
 	.string "haste. The boot prints end at the cliff.$"
 
 PellucaHarbour_EventScript_Burglar_Text_0:
-# 246 "data/maps/PellucaHarbour/scripts.pory"
+# 257 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Wha? How did you find me? I covered my\n"
 	.string "tracks perfect, I did. Wait, are those\l"
 	.string "my coins in your hand?$"
 
 PellucaHarbour_EventScript_Burglar_Text_1:
-# 246 "data/maps/PellucaHarbour/scripts.pory"
+# 257 "data/maps/PellucaHarbour/scripts.pory"
 	.string "All right, all right! Take the old fool's\n"
 	.string "trinkets.$"
 
 PellucaHarbour_EventScript_BurglarBeaten_Text_0:
-# 252 "data/maps/PellucaHarbour/scripts.pory"
+# 263 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Not a word to the Templars. I've mouths\n"
 	.string "to feed, even if one of them is a\l"
 	.string "Skwovet.$"
 
 PellucaHarbour_EventScript_BurglarBeaten_Text_1:
-# 259 "data/maps/PellucaHarbour/scripts.pory"
+# 270 "data/maps/PellucaHarbour/scripts.pory"
 	.string "{PLAYER} recovered the old man's\n"
 	.string "purse and house key.$"
 
 DR_Finale_BraviaryTemplar_Text_0:
-# 291 "data/maps/PellucaHarbour/scripts.pory"
+# 302 "data/maps/PellucaHarbour/scripts.pory"
 	.string "For a small offering of fifty corms to\n"
 	.string "the Order, my Braviary will carry the\l"
 	.string "bearer of a Braviary Pass to any town\l"
 	.string "they have visited.$"
 
 DR_Finale_Braviary_Text_0:
-# 299 "data/maps/PellucaHarbour/scripts.pory"
+# 310 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Braviary: Kreeah!$"
 
 DR_Finale_Farewell_Text_0:
-# 312 "data/maps/PellucaHarbour/scripts.pory"
+# 323 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Cadmus$"
 
 DR_Finale_Farewell_Text_1:
-# 313 "data/maps/PellucaHarbour/scripts.pory"
+# 324 "data/maps/PellucaHarbour/scripts.pory"
 	.string "This Braviary will carry you to your\n"
 	.string "next destination, Agustrei Heights. It\l"
 	.string "is a fine place to build ties, and to\l"
 	.string "prepare for your second Trial.$"
 
 DR_Finale_Farewell_Text_2:
-# 319 "data/maps/PellucaHarbour/scripts.pory"
+# 330 "data/maps/PellucaHarbour/scripts.pory"
 	.string "There is something else. I did not wish\n"
 	.string "Ambrose or Kimaris to hear it, so I tell\l"
 	.string "you now. I have heard rumblings that a\l"
@@ -1110,54 +1179,59 @@ DR_Finale_Farewell_Text_2:
 	.string "truth of it for me... quietly.$"
 
 DR_Finale_Farewell_Text_3:
-# 325 "data/maps/PellucaHarbour/scripts.pory"
+# 336 "data/maps/PellucaHarbour/scripts.pory"
 	.string "It will be done.$"
 
 DR_Finale_Farewell_Text_4:
-# 331 "data/maps/PellucaHarbour/scripts.pory"
+# 342 "data/maps/PellucaHarbour/scripts.pory"
 	.string "And do not trouble yourself over Eden.\n"
 	.string "I will speak with her myself.$"
 
 DR_Finale_Farewell_Text_5:
-# 337 "data/maps/PellucaHarbour/scripts.pory"
+# 348 "data/maps/PellucaHarbour/scripts.pory"
 	.string "I hope she agrees to help.$"
 
 DR_Finale_Farewell_Text_6:
-# 343 "data/maps/PellucaHarbour/scripts.pory"
+# 354 "data/maps/PellucaHarbour/scripts.pory"
 	.string "{PLAYER}... I am so very proud of all\n"
 	.string "you have done. You will grow far\l"
 	.string "stronger than you are now. This is only\l"
 	.string "the beginning.$"
 
 DR_Finale_Farewell_Text_7:
-# 349 "data/maps/PellucaHarbour/scripts.pory"
+# 360 "data/maps/PellucaHarbour/scripts.pory"
 	.string "One day you will wear your true name\n"
 	.string "proudly, without a mask, for all to see\l"
 	.string "and all to know. And no one will be\l"
 	.string "happier to see that day come than I.$"
 
 DR_Finale_Farewell_Text_8:
-# 355 "data/maps/PellucaHarbour/scripts.pory"
+# 366 "data/maps/PellucaHarbour/scripts.pory"
 	.string "...Me too. I...$"
 
 DR_Finale_Farewell_Text_9:
-# 361 "data/maps/PellucaHarbour/scripts.pory"
+# 372 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Say no more. The day is far too early for\n"
 	.string "tears. Farewell, my boy, and Arceus keep\l"
 	.string "you until we meet again. Take flight!$"
 
 DR_PellucaHarbour_Lechonk_Text_0:
-# 400 "data/maps/PellucaHarbour/scripts.pory"
+# 411 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Lechonk is snuffling at the bottom of\n"
 	.string "the tart basket. Its snout is dusted\l"
 	.string "with sugar.$"
 
 DR_PellucaHarbour_Pidgey_Text_0:
-# 409 "data/maps/PellucaHarbour/scripts.pory"
+# 420 "data/maps/PellucaHarbour/scripts.pory"
 	.string "The Pidgey are squabbling over a crust\n"
 	.string "of bread. Neither will let go.$"
 
 DR_PellucaHarbour_Wingull_Text_0:
-# 418 "data/maps/PellucaHarbour/scripts.pory"
+# 430 "data/maps/PellucaHarbour/scripts.pory"
+	.string "Wingull eyes your basket of fish and\n"
+	.string "waits for you to look away.$"
+
+DR_PellucaHarbour_Wingull_Text_1:
+# 432 "data/maps/PellucaHarbour/scripts.pory"
 	.string "Wingull eyes the fish crates and waits\n"
 	.string "for someone to look away.$"

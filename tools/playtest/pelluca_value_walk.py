@@ -246,6 +246,27 @@ if 'key' in secs:
     at('PellucaDormitoryStudentRoom', 6, 3, 'UP'); interact('his shelf')
     at('PellucaDormitory2F', 11, 6, 'UP'); interact('the student, after')
 
+if 'supper' in secs:
+    # Supper's Catch (user 2026-12-07; the user's lines): the cook asks once the fisherman has his catch back (the Old
+    # Rod given); the basket from the end of the great pier; Wingull eyes it; delivered, the Scope Lens
+    run_script(g, 'lockall\n clearflag FLAG_DR_RECEIVED_OLD_ROD\n clearflag FLAG_DR_SUPPER_ASKED\n clearflag FLAG_DR_SUPPER_FISH\n clearflag FLAG_DR_SUPPER_DONE\n releaseall\n end'); g.run(20)
+    at('PellucaDormitory1F', 8, 6, 'UP'); interact('the cook, before the Old Rod')
+    check('the cook: no errand before the Old Rod', not flag('FLAG_DR_SUPPER_ASKED'))
+    run_script(g, 'lockall\n setflag FLAG_DR_RECEIVED_OLD_ROD\n releaseall\n end'); g.run(20)
+    at('PellucaDormitory1F', 8, 6, 'UP'); interact('the cook asks', maxpages=8)
+    check('the cook has asked', flag('FLAG_DR_SUPPER_ASKED'))
+    at('PellucaDormitory1F', 8, 6, 'UP'); interact('the cook, waiting')
+    at('PellucaHarbour', 39, 25, 'LEFT'); interact('Wingull, before the basket')
+    at('PellucaHarbour', 39, 25, 'DOWN'); interact('the fisherman: the basket', maxpages=6)
+    check('the basket of fish', flag('FLAG_DR_SUPPER_FISH'))
+    at('PellucaHarbour', 39, 25, 'DOWN'); interact('the fisherman, again')
+    at('PellucaHarbour', 39, 25, 'LEFT'); interact('Wingull eyes the basket')
+    at('PellucaDormitory1F', 8, 6, 'UP'); interact('the cook: delivered', maxpages=10)
+    check('the Scope Lens, once', has_item('ITEM_SCOPE_LENS') and flag('FLAG_DR_SUPPER_DONE'))
+    at('PellucaDormitory1F', 8, 6, 'UP'); interact('the cook, after')
+    at('PellucaHarbour', 39, 25, 'DOWN'); interact('the fisherman, after')
+    at('PellucaHarbour', 39, 25, 'LEFT'); interact('Wingull, after')
+
 OUT = '/home/claude/repo/assets/pelluca_reference/ingame_pelluca_value_%s.png' % '_'.join(secs)
 sheet(OUT)
 print('ALL OK' if ok_all else 'PROBLEMS')

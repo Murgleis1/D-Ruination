@@ -19,9 +19,29 @@ script DR_Dorm_OsridPlate {
 }
 
 // the counter is two tiles deep, so talking to its front reaches the cook
+// Supper's Catch (user 2026-12-07; the lines are the user's): once the fisherman has his catch back (An Unexpected
+// Catch done, the Old Rod given), she sends the player down the great pier for it; delivered, she gives the Tellian
+// lad's Scope Lens. Not a Quest Log entry.
 script DR_Dorm_Cook {
     lock
-    msgbox(format("Supper's at sundown.\pWe had a Tellian lad in this kitchen till word came his tribes were taking up arms against each other. He wrote once, and never again."))
+    if (flag(FLAG_DR_SUPPER_DONE)) {
+        msgbox(format("Supper's at sundown. Stew tonight, and you'll have the first bowl."))
+    } elif (flag(FLAG_DR_SUPPER_FISH)) {
+        msgbox(format("Bless you! Fresh as the morning... or at least as fresh as fish could be. There'll be stew enough for the whole dormitory."))
+        msgbox(format("Here, take this. It was a Tellian lad's, a hunter's lens. He swore it showed him a creature's weak spot before it ever moved. It's sat in my drawer since he left, and he'd sooner it was used."))
+        giveitem(ITEM_SCOPE_LENS)
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_SUPPER_DONE)
+        }
+    } elif (flag(FLAG_DR_SUPPER_ASKED)) {
+        msgbox(format("He's at the end of the great pier. Mind you don't let the Wingulls at it on the way back."))
+    } elif (flag(FLAG_DR_RECEIVED_OLD_ROD)) {
+        msgbox(format("We always serve supper at sundown around here, and tonight it's fish stew...or at least it was supposed to be. The ol' blighter out there on the wharf promised me his catch."))
+        msgbox(format("Would you be a dear and fetch it for me? My knees won't take that long walk down to the pier."))
+        setflag(FLAG_DR_SUPPER_ASKED)
+    } else {
+        msgbox(format("Supper's at sundown.\pWe had a Tellian lad in this kitchen till word came his tribes were taking up arms against each other. He wrote once, and never again."))
+    }
     closemessage
     release
     end
