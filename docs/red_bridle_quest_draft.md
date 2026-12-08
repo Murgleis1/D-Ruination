@@ -1,4 +1,4 @@
-# The Red Bridle: Route 11 quest, draft v1 (2026-12-08)
+# The Red Bridle: Route 11 quest, draft v2 (2026-12-08)
 
 The user's design so far (2026-12-07): the Red Bridle is a key item obtained in a prominent Chapter 1 quest and showcased
 early; **a Route 11 quest**, and the farmer, after giving it, also gives **the Bridle Guide tab**, a new tab in the
@@ -9,34 +9,41 @@ entering a building or going onto water dismounts; faster than running; heals a 
 
 Everything below is a draft for the user's approval. Lines are drafts too.
 
-## 1. The story
+## 1. The story (v2, the user's revision 2026-12-08)
 
-The farmer in the rows on Route 11 (45, 12) already says: *"Marauders took two of my Mareep last moon. The drovers say
-their chief is a rogue called Rougehand."* The quest grows out of that line.
+The user: *"It turns out a Galarian Linoone and a Mightyena teamed up to take the mareep and haul them back to their
+little cave in Hollow Hill. ... You'll fight them in a boss double battle where they are both level 16 and support
+each other in combat. Once you beat them, one of mareep is fine and the other has been injured. So they follow you back
+to Route 11 and the farmer thanks you at that point."* (v1's Marauder camp and its two guards are dropped.)
 
-- **The theft.** Two of his Mareep were driven off a month ago by Rougehand's Marauders. Their tracks led into Hollow
-  Hill, where the gang keeps **a camp on the empty terrace on the hill's east side** (about x 40-47, rows 15-26: the
-  open ground above the east cliff ring, beside the corridor to the north exit; it has nothing on it now). Tents, a
-  dead fire, crates of stolen goods, and a rope pen with the two Mareep in it.
-- **Who guards it.** Two Marauders left behind to mind the loot (new trainers, a Goon and a Bandit, one or two Pokémon
-  each, about Lv 11-12, from the Marauders' Dark / Poison pool). **Two single battles**, not a double: the player's
-  first double stays Bend and Dover at the north clearing (Beat 6). Rougehand himself is not here; the bible keeps him
-  for "a few more side quests and once more in the main story", and this camp can be one he comes back to later.
-- **When.** From the first time the player speaks to the farmer, so it can be done on the first trip through Hollow
-  Hill (before or after the Rufflet chase), which is what "showcased early" asks for. The camp is there either way.
-- **The rescue.** Beat both guards, then untie the pen: the two Mareep bolt for home. Back on Route 11 they are in
-  the farmer's field (two Mareep objects appear by him), and he gives the reward.
-- **The reward.** **The Red Bridle** (his family's drover's bridle, red so it shows across a misty field) and **the
-  Bridle Guide** (his grandfather's notes on which beasts will bear a rider, tucked into the PokéLog as a new tab).
+- **The farmer believes it was the Marauders.** His line stays: *"Marauders took two of my Mareep last moon. The
+  drovers say their chief is a rogue called Rougehand."* He followed the tracks to Hollow Hill and no further. The
+  truth comes out at the den, so the quest has a small turn: the Marauders get the blame for a theft they never did.
+- **The den.** A small cave of its own (Hollow Hill's tiles are full; the bible already plans its secrets as their own
+  maps behind its burrows). **Proposed: the burrow hollow on the east terrace (about (44, 24)),** which today is
+  scenery with a hidden Ether in it. Outside: paw prints of two kinds, drag marks, tufts of wool on the roots.
+  Inside: a short low tunnel opening into a nest of bones, straw and stolen scraps, the two Mareep at the back, the
+  Mightyena and the Linoone before them.
+- **The boss double.** A wild double battle, both **Lv 16**, played smart (the double-battle AI that helps its partner):
+  - **Mightyena** (Intimidate): Howl (raises its own Attack and its partner's), Bite, Snarl (hits both of the player's
+    Pokémon, lowering their Sp. Atk), Sand Attack.
+  - **Galarian Linoone** (Gluttony, an Oran Berry): Baby-Doll Eyes (always first, cutting a foe's Attack to shield its
+    partner), Headbutt, Hone Claws, Snarl.
+  - Lv 16 is above Rip's ace (15), so this is a real spike before Trial 1; see question 3.
+- **After.** The two flee deeper into the hollow (or are caught: question 4). Bluebell trots up unhurt; Thistle limps,
+  one foreleg held off the ground. Both follow Osrid back to Route 11 (how: question 5).
+- **Home.** On Route 11 the farmer thanks him with both Mareep there, and gives **the Red Bridle** and **the Bridle
+  Guide**. Afterwards Bluebell is back in the field and Thistle is by the farmhouse fire with her leg bound.
 - **A mount close at hand.** Route 11's grass already has **Miltank** and **Paldean Tauros (Aqua)**, both well over
-  the size cut-off, so the player can catch a mount right there and ride it at once. Route 13 adds **Stantler**,
-  **Absol** and **Snover**; the Mt. Mirroh side **Cetoddle**, **Bergmite** and **Piloswine**.
+  the size cut-off; Route 13 adds **Stantler**, **Absol** and **Snover**; the Mt. Mirroh side **Cetoddle**,
+  **Bergmite** and **Piloswine**.
 
-**Quest name** (the user names quests): suggestions **The Red Bridle**, **Bluebell and Thistle**, or **Wool and Rope**.
+**Quest name** (the user names quests): suggestions **The Red Bridle**, **Bluebell and Thistle**, **Wool and Teeth**.
 
 ## 2. Draft lines
 
-Medieval manner, British spelling, no em dashes, at most three or four sentences a box.
+Medieval manner, British spelling, no em dashes, at most three or four sentences a box. No nameplates (the farmer
+and his family are not important characters).
 
 **Farmer, first talk** (the quest begins quietly, as all quests do):
 1. Marauders took two of my Mareep last moon. The drovers say their chief is a rogue called Rougehand.
@@ -46,35 +53,38 @@ Medieval manner, British spelling, no em dashes, at most three or four sentences
 **Farmer, waiting:**
 - No sign of Bluebell and Thistle? Mareep don't sleep well away from the flock, poor lambs.
 
-**The camp, the Goon** (intro / defeat / after):
-- Oi! This camp's off limits. The boss said nobody touches the loot till he's back.
-- Bah! Nobody said anything about a fight.
-- Go on, then. I never liked minding sheep.
+**The burrow on the east terrace** (A on it, before the quest is done):
+- Paw prints of two kinds lead down into the hollow, and something heavy has been dragged through the dirt. Tufts of yellow wool are caught on the roots.
 
-**The camp, the Bandit** (intro / defeat / after):
-- Those woolly beasts will fetch a fine price at Mirroh's back gate. You're not walking off with them.
-- Rotten luck. Rip won't like this one bit.
-- Take the bleating things. I'll tell the boss they ran off.
+**The den** (stepping into the nest):
+1. Two Mareep huddle at the back of the den, blue ribbons on their tails. A Mightyena and a Linoone rise from the straw before them.
+2. The Mightyena and the Linoone bare their teeth! *(the boss double)*
 
-**The pen** (before the guards are beaten / after):
-- Two Mareep huddle together behind the rope. Blue ribbons are tied to their tails.
-- The rope's knotted tight, but Osrid works it loose. / Bluebell and Thistle bolt out of the pen and away toward home!
+**After the battle:**
+1. The Mightyena and the Linoone flee into the dark of the hollow!
+2. Bluebell trots straight up to Osrid. Thistle limps after her, one foreleg held off the ground.
+3. So it was never the Marauders at all. Osrid sets an easy pace, and the two Mareep follow him out of the den.
 
-**Farmer, the reward** (the two Mareep beside him):
-1. Bluebell! Thistle! They came trotting down the lane at dawn, bold as you like, and I knew someone had done me a kindness.
-2. This was my father's, and his father's before him. A drover's bridle, dyed red so you can see it across a misty field.
-3. Any beast of good size will take it, so long as it trusts the hand that holds it. I'm too old to ride now, so it's yours.
-4. {PLAYER} received the Red Bridle! *(fanfare)*
-5. And take these too. My grandfather's notes on which beasts will bear a rider and which won't. Tuck them in that book of yours.
-6. The Bridle Guide was added to the PokéLog! *(fanfare)*
+**Farmer, the reward** (both Mareep with him):
+1. Bluebell! Thistle! Oh, look at you both, home at last.
+2. A Mightyena and a Linoone, you say? Not Rougehand's lot at all? Well, I've been cursing the wrong man all month, then.
+3. Thistle's leg will mend. My wife has a poultice for everything, and she'll fuss over this one like a newborn.
+4. This was my father's, and his father's before him. A drover's bridle, dyed red so you can see it across a misty field.
+5. Any beast of good size will take it, so long as it trusts the hand that holds it. I'm too old to ride now, so it's yours.
+6. {PLAYER} received the Red Bridle! *(fanfare)*
+7. And take these too. My grandfather's notes on which beasts will bear a rider and which won't. Tuck them in that book of yours.
+8. The Bridle Guide was added to the PokéLog! *(fanfare)*
 
-**Farmer, after:**
-- Put the bridle on from your pack. There's Tauros out in the grass here, if you want a mount with some spirit.
+**Afterwards:**
+- Farmer: Put the bridle on from your pack. There's Tauros out in the grass here, if you want a mount with some spirit.
+- Bluebell (in the field): Bluebell bleats and pushes her nose into Osrid's hand.
+- Thistle (by the farmhouse fire): Thistle's foreleg is bound in a poultice. She thumps her tail when Osrid comes near.
+- The farmer's wife: Thistle sleeps by the fire until that leg's healed, whatever my husband says. The poor lamb's earned it.
 
-**Quest Log** (the user's style: description, done line, steps):
-- Description: A farmer on Route 11 lost two Mareep to the Marauders. Their tracks led into Hollow Hill.
-- Done: Bluebell and Thistle are home, and the farmer's old drover's bridle is Osrid's to keep.
-- Steps: Find the Marauders' camp / Free the Mareep / Return to the farmer.
+**Quest Log:**
+- Description: A farmer on Route 11 lost two Mareep last moon. He blames the Marauders, and the tracks led into Hollow Hill.
+- Done: It was never the Marauders. Bluebell and Thistle are home, and the farmer's old drover's bridle is Osrid's to keep.
+- Steps: Follow the tracks into Hollow Hill / Win back the Mareep / Bring them home.
 
 ## 3. The Bridle Guide tab (how it would work)
 
@@ -93,10 +103,10 @@ A new tab in the PokéLog, after the index, in the same vellum style.
 
 ## 4. Build order (after approval)
 
-1. The camp: a mock of the terrace with tents, fire, crates and the pen, for the user's approval, then built into
-   Hollow Hill.
-2. The quest: the farmer's states, the two guards, the pen, the Mareep at the farm, the items, the Quest Log entry;
-   walked in the emulator.
+1. The den: a mock of the small cave and of the burrow mouth opened on Hollow Hill's east terrace, for the user's
+   approval, then built (its own map and tiles).
+2. The quest: the farmer's states, the burrow, the den scene, the boss double (both Lv 16, their moves, the partner AI),
+   the Mareep's way home, the farm afterwards, the two items, the Quest Log entry; walked in the emulator.
 3. The Red Bridle as a key item (icon mock for approval), registerable.
 4. Riding: the party menu's Bridle On / Off; the rider (Osrid hunched on the Pokémon's own overworld sprite, mocked
    for approval with two or three mounts first); speed above running; a little HP back every couple of steps;
@@ -107,8 +117,12 @@ A new tab in the PokéLog, after the index, in the same vellum style.
 ## 5. Questions for the user
 
 1. The quest's name.
-2. The camp on Hollow Hill's east terrace, or somewhere else (a burrow opened into a small cave den, for instance)?
-3. Open from the first talk with the farmer, or only after the Rufflet chase (Beat 6), when the player has met the
-   Marauders properly?
-4. Two single battles at the camp, as drafted, or one?
-5. The size rule above, or a different cut-off?
+2. The den behind the burrow on Hollow Hill's east terrace, or somewhere else in the hill?
+3. Open from the first talk with the farmer, or only after the Rufflet chase (Beat 6)? Two Lv 16s are a step above
+   Rip (Lv 15 ace); after Beat 6 the player also has the Rufflet and has fought a double once.
+4. When they lose, do the Mightyena and the Linoone flee, or can the player catch one (the last one standing)?
+5. "They follow you back": **(a)** a short scene, the Mareep follow Osrid out of the den, a fade, and he arrives on
+   Route 11 with them; or **(b)** they really walk behind him all the way through Hollow Hill to the farm (an escort:
+   two extra followers that trail him across both maps, Thistle a step slower). (b) is real engine work but feels
+   like the user's description; (a) is quick.
+6. The size rule in section 3, or a different cut-off?
