@@ -25,6 +25,7 @@
 #include "field_effect.h"
 #include "script.h"
 #include "dr_riding.h"
+#include "decompress.h"
 #include "constants/event_objects.h"
 #include "constants/species.h"
 
@@ -60,6 +61,9 @@ EWRAM_DATA static u8 sRiderId1 = 0;
 EWRAM_DATA static u8 sFrontId1 = 0;
 EWRAM_DATA static u16 sMountSpecies = SPECIES_NONE;
 EWRAM_DATA static u8 sStepCount = 0;
+// the mount's front frames, unpacked when he gets on (six frames: 3 KiB for a 32x32 mount, 12 KiB for a 64x64 one)
+EWRAM_DATA static u8 sFrontBuf[6 * 64 * 64 / 2] = {0};
+EWRAM_DATA static struct SpriteFrameImage sFrontImage = {0};
 #define sMountSpriteId (sMountId1 - 1)
 #define sRiderSpriteId (sRiderId1 - 1)
 #define sFrontSpriteId (sFrontId1 - 1)
@@ -176,10 +180,14 @@ static void CreateRidingSprites(struct Pokemon *mon)
     t.callback = SpriteCallbackDummy;
     r = CreateSprite(&t, 0, 0, 0);
 
+    LZ77UnCompWram(info->frontLz, sFrontBuf);
+    sFrontImage.data = sFrontBuf;
+    sFrontImage.size = info->size * info->size / 2;
+    sFrontImage.relativeFrames = TRUE;
     t.tileTag = TAG_NONE;
     t.oam = gfx->oam;
     t.anims = sAnims_Mount;
-    t.images = info->front;
+    t.images = &sFrontImage;
     f = CreateSprite(&t, 0, 0, 0);
 
     if (m == MAX_SPRITES || r == MAX_SPRITES || f == MAX_SPRITES)

@@ -9,8 +9,9 @@ struct SpriteFrameImage;
 struct DrRidingMount
 {
     u16 species;
-    s8 at[3][2];                               // south, north, west: Osrid's seated frame's top-left in the mount frame
-    const struct SpriteFrameImage *front;      // its six follower frames cut to what is drawn over him
+    u8 size;                                   // its follower frames: 32 or 64 pixels square
+    s8 at[3][2];                               // south, north, west: Osrid's frame centre from the mount frame centre
+    const u32 *frontLz;                        // its six follower frames cut to what is drawn over him (LZ77)
 };
 
 bool32 DrRiding_IsRideableSpecies(u16 species);
