@@ -27,36 +27,41 @@ def over(dst, src, x, y):
             if src[yy, xx, 3] and 0 <= X < dst.shape[1] and 0 <= Y < dst.shape[0]: dst[Y, X, :3] = src[yy, xx, :3]; dst[Y, X, 3] = 255
 
 DIRS = [('down', 0, False), ('up', 2, False), ('left', 4, False), ('right', 4, True)]
-SEAT_ROW = {'up': 13 + 11, 'left': 13 + 12, 'right': 13 + 12}      # the rider frame's row that sits on the mount's back
+OSR = np.array(Image.open(rider.OSRID))
+HIP = 26                                      # Osrid's frame row where his trousers start (his seat)
+BACK = 2                                      # how far toward the mount's rear he sits ("slightly back")
 
 def seat(m, direction):
-    """the mount's saddle point from its own frame: down/up: the middle column; left: a little behind the middle
-    (its back), right mirrored. y: down: the top of the sprite (the rider's head shows above the mount's head);
-    up: 40% down its height (behind the head); left/right: the top of the back at that column."""
+    """the middle of the mount's back, from its own standing frame. left/right: the body's middle column moved BACK
+    toward its rear, y the top of the back there; up: the middle, 40% down (behind the head); down: the middle, 30%
+    down (he is behind its head)"""
     op = m[..., 3] > 0; ys, xs = np.where(op); top, bot, l, r = ys.min(), ys.max(), xs.min(), xs.max()
-    cx = (l + r) // 2
-    if direction == 'down': return cx, top
-    if direction == 'up': return cx, top + int((bot - top) * 0.4)
-    sx = cx + (3 if direction == 'left' else -3)
+    cx = (l + r + 1) // 2
+    if direction == 'down': return cx, top + int((bot - top) * 0.3)
+    if direction == 'up': return cx, top + int((bot - top) * 0.45)
+    sx = cx + (BACK if direction == 'left' else -BACK)
     col = np.where(op[:, sx])[0]
     return sx, (col.min() if len(col) else top)
 
 def compose(d, direction, step):
+    """user 2026-12-08: "place his normal sprite slightly leaned up and back on the direct center/back of four
+    legged Pokemon": Osrid's own standing frame, unchanged, his seat on the middle of the back, a little to the rear;
+    facing down he is behind the mount (its head in front of him); he bobs a pixel with its step"""
     a, pal = mon(d); fi = dict(down=0, up=2, left=4, right=4)[direction] + step
     m = rgba(a[:, fi * 32:fi * 32 + 32], pal)
+    m0 = rgba(a[:, (fi - step) * 32:(fi - step) * 32 + 32], pal)
     flip = direction == 'right'
-    if flip: m = m[:, ::-1]
-    rf = rider.frames()['left' if direction in ('left', 'right') else direction][step]
-    r = rgba(rf, RP)
+    if flip: m, m0 = m[:, ::-1], m0[:, ::-1]
+    of = dict(down=0, up=1, left=2, right=2)[direction]
+    r = rgba(OSR[:, of * 16:of * 16 + 16], RP)
     if flip: r = r[:, ::-1]
-    m0 = rgba(a[:, (fi - step) * 32:(fi - step) * 32 + 32], pal)       # the seat from the standing frame
-    sx, sy = seat(m0[:, ::-1] if flip else m0, direction)
+    sx, sy = seat(m0, direction)
     canvas = np.zeros((48, 32, 4), np.uint8)
+    rx, ry = sx - 8, 16 + sy - HIP + step
     if direction == 'down':
-        over(canvas, r, sx - 8, 16 + sy - 13 - 6); over(canvas, m, 0, 16)
+        over(canvas, r, rx, ry); over(canvas, m, 0, 16)
     else:
-        rx = sx - (8 if direction == 'up' else (9 if direction == 'left' else 6))
-        over(canvas, m, 0, 16); over(canvas, r, rx, 16 + sy - SEAT_ROW[direction] + 1)
+        over(canvas, m, 0, 16); over(canvas, r, rx, ry)
     return canvas
 
 def flat(c, bg=(152, 200, 120)):
@@ -87,5 +92,5 @@ if __name__ == '__main__':
     S.paste(Image.fromarray(sc).resize((480, 320), 0), (220, 3 * 210 + 40 - 4)) if False else None
     S2 = Image.new('RGB', (S.width, S.height + 340), (36, 36, 44)); S2.paste(S, (0, 0))
     S2.paste(Image.fromarray(sc).resize((480, 320), 0), (220, S.height + 10)); ImageDraw.Draw(S2).text((8, S.height + 150), 'in scene (2x), Route 11', fill=(255, 230, 140))
-    S2.save('/home/claude/repo/assets/riding/mock_v1.png')
+    S2.save('/home/claude/repo/assets/riding/mock_v2.png')
     print('ok')
