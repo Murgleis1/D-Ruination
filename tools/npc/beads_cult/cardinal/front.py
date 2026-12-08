@@ -1,5 +1,5 @@
-"""The Beads Cult's Cardinal, battle front (user 2026-12-08): MonoMyth's Bug Punk (trainer pic 136, Bug Punk Abdo)
-reworked: a loop of fiery beads hanging from his hand in place of the bug box (user, superseding a torch), dark purple hair, thinner glasses, and the clothes in the
+"""The Beads Cult's Cardinal, battle front (user 2026-12-08; a woman, as MonoMyth's female Bug Punks Elytra and Thorax who share this pic): MonoMyth's Bug Punk (trainer pic 136, Bug Punk Abdo)
+reworked: a loop of fiery beads hanging from her hand in place of the bug box (user, superseding a torch), dark purple hair, thinner glasses, and the clothes in the
 higher ranks' colours, orange with light yellow / beige and a little red trim. The coat's two hanging flaps are drawn
 two ways for the user to pick: A as flame tails (red and orange), B as beige lining edged in red.
 Writes out/front_A.png, out/front_B.png (64x64, indexed, 15 colours + the transparent corner)."""
@@ -76,7 +76,7 @@ def build(variant):
     n[box] = 0
     n[(Y >= 17) & (Y <= 23) & (X <= 15) & (a == 10)] = 12            # (the hand closed where the handle was)
     # the fiery beads (user 2026-12-08: "have him hold a ring of fiery beads instead of a torch"): a loop of beads
-    # hanging from his fist, the way MonoMyth's trainers hang a thing from the hand (its #16 holds a lantern by the
+    # hanging from her fist, the way MonoMyth's trainers hang a thing from the hand (its #16 holds a lantern by the
     # handle, the fingers over it): a dark cord, each bead an ember (red rim, orange, a gold core) and a few licking
     # flames, the heaviest bead at the bottom
     import math
