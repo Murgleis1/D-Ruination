@@ -1,4 +1,4 @@
-# The Red Bridle: Route 11 quest, draft v3 (2026-12-08)
+# The Lost Sheep (the Red Bridle quest, Route 11): draft v4 (2026-12-08)
 
 The user's design so far (2026-12-07): the Red Bridle is a key item obtained in a prominent Chapter 1 quest and showcased
 early; **a Route 11 quest**, and the farmer, after giving it, also gives **the Bridle Guide tab**, a new tab in the
@@ -8,6 +8,20 @@ only Pokémon above a size cut-off; mount and dismount only with the bridle from
 entering a building or going onto water dismounts; faster than running; heals a little HP every couple of steps.
 
 Everything below is a draft for the user's approval. Lines are drafts too.
+
+## Decisions (user 2026-12-08)
+
+- **Name: The Lost Sheep.**
+- **Open from the first talk with the farmer, whether or not the Rufflet chase is done:** the two quests are unrelated
+  except that both take the player into Hollow Hill.
+- **Beaten, the Mightyena and the Linoone flee and abandon the den.** Besides the Mareep, the player **finds a Nugget
+  and a Full Restore** the pair had hauled into the den from their earlier hoarding.
+- **The way home:** the scene shows Osrid leaving the den with both Mareep following, then a flash, and **he is inside
+  the farmhouse facing the farmer** (user: it saves the player walking all the way back). The reward scene is there.
+- **The size rule** in section 3, for now.
+- **"Thank you, I'll watch for them in my travels ahead." is Nomad's** line.
+- **The herd:** four or five Mareep in the field, Wooly and Thistle joining them when they are home.
+- The den behind the burrow on the east terrace (proposed; no objection).
 
 ## 1. The story (v2, the user's revision 2026-12-08)
 
@@ -62,7 +76,7 @@ farm. Her line (draft): *Bluebell lows softly and won't stray more than a step f
 3. I mean, what else could it be? I followed some boot tracks as far as Hollow Hill, but I dare not go in there at night. I can't stand the ghosts, ya know.
 4. Who would watch over Bluebell? She's a shiny Miltank... if I left 'er alone, she'd get stolen too right under muh' nose!
 5. Please, Rainhawk. If you're going that way, keep an eye out for my girls, Wooly and Thistle. They've blue ribbons on their tails. Bring them back to me if ya run across them. I pray they are in one piece.
-6. Nomad: Thank you, I'll watch for them in my travels ahead. *(speaker to confirm)*
+6. Nomad: Thank you, I'll watch for them in my travels ahead.
 
 (The user's line 3 is split into 3 and 4 to keep to four sentences a box; line 5 is five short sentences and may
 need splitting the same way once it is on screen.)
