@@ -2094,6 +2094,13 @@ static const struct ObjectEventGraphicsInfo *SpeciesToGraphicsInfo(u32 species, 
     return graphicsInfo;
 }
 
+static u32 LoadDynamicFollowerPalette(u32 species, bool32 shiny, bool32 female);
+// Dreamstone Ruination: riding (src/dr_riding.c) draws the mount with its follower palette
+u32 DrLoadMonOverworldPalette(u32 species, bool32 shiny)
+{
+    return LoadDynamicFollowerPalette(species, shiny, FALSE);
+}
+
 // Find, or load, the palette for the specified pokemon info
 static u32 LoadDynamicFollowerPalette(u32 species, bool32 shiny, bool32 female)
 {

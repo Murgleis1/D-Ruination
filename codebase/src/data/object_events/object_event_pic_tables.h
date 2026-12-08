@@ -1374,6 +1374,14 @@ static const struct SpriteFrameImage sPicTable_RubySapphireMay[] = {
 // --- Dreamstone Ruination Chapter 1 cast (overworld) ---
 static const struct SpriteFrameImage sPicTable_Osrid[] = { overworld_ascending_frames(gObjectEventPic_Osrid, 2, 4), };
 // Osrid on the Wavetreader: the surf layout (0-2 south, north, west; 3-8 the same, he does not walk; 9-11 the hop on and off)
+// Riding (user 2026-12-08): the player object's graphics while riding are empty, all nine frames (src/dr_riding.c)
+static const struct SpriteFrameImage sPicTable_OsridRiding[] = {
+    overworld_frame(gObjectEventPic_OsridRidingBlank, 2, 4, 0), overworld_frame(gObjectEventPic_OsridRidingBlank, 2, 4, 0),
+    overworld_frame(gObjectEventPic_OsridRidingBlank, 2, 4, 0), overworld_frame(gObjectEventPic_OsridRidingBlank, 2, 4, 0),
+    overworld_frame(gObjectEventPic_OsridRidingBlank, 2, 4, 0), overworld_frame(gObjectEventPic_OsridRidingBlank, 2, 4, 0),
+    overworld_frame(gObjectEventPic_OsridRidingBlank, 2, 4, 0), overworld_frame(gObjectEventPic_OsridRidingBlank, 2, 4, 0),
+    overworld_frame(gObjectEventPic_OsridRidingBlank, 2, 4, 0),
+};
 static const struct SpriteFrameImage sPicTable_OsridWavetreader[] = {
     overworld_frame(gObjectEventPic_OsridWavetreader, 4, 4, 0),
     overworld_frame(gObjectEventPic_OsridWavetreader, 4, 4, 2),

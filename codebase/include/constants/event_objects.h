@@ -381,7 +381,8 @@
 #define OBJ_EVENT_GFX_OSRID_WAVETREADER               358   // Osrid standing on the Wavetreader, the hack's Surf (tools/art/wavetreader, user 2026-12-07)
 // DR_SLIP_OW gfx end
 #define OBJ_EVENT_GFX_DR_BEADS_CARDINAL              359   // Beads Cult Cardinal, a woman (user 2026-12-08; MonoMyth's Bug Punk reworked, flaps A)
-#define NUM_OBJ_EVENT_GFX                          360
+#define OBJ_EVENT_GFX_OSRID_RIDING                    360   // the player object while riding (empty: src/dr_riding.c draws the mount and the rider; user 2026-12-08)
+#define NUM_OBJ_EVENT_GFX                          361
 
 
 // These are dynamic object gfx ids.

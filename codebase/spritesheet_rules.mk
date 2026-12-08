@@ -5308,3 +5308,22 @@ $(PORTRAITGFXDIR)/%.gbapal: $(PORTRAITGFXDIR)/%.png
 
 $(PORTRAITGFXDIR)/%.4bpp.lz: $(PORTRAITGFXDIR)/%.4bpp
 	$(GFX) $< $@
+
+# Riding (the Red Bridle, user 2026-12-08; tools/art/riding/build_riding.py)
+$(OBJEVENTGFXDIR)/people/osrid_rider.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+$(OBJEVENTGFXDIR)/people/osrid_riding_blank.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+$(OBJEVENTGFXDIR)/riding/tauros_paldea_aqua_front.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+$(OBJEVENTGFXDIR)/riding/stantler_front.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+$(OBJEVENTGFXDIR)/riding/absol_front.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+$(OBJEVENTGFXDIR)/riding/mightyena_front.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+$(OBJEVENTGFXDIR)/riding/piloswine_front.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+$(OBJEVENTGFXDIR)/riding/bergmite_front.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+# Riding end

@@ -868,6 +868,8 @@ struct
     [MENU_CATALOG_MOWER] = {COMPOUND_STRING("Lawn mower"), CursorCb_CatalogMower},
     [MENU_CHANGE_FORM] = {COMPOUND_STRING("Change form"), CursorCb_ChangeForm},
     [MENU_CHANGE_ABILITY] = {COMPOUND_STRING("Change Ability"), CursorCb_ChangeAbility},
+    [MENU_BRIDLE_ON] = {COMPOUND_STRING("BRIDLE ON"), CursorCb_BridleOn},     // the Red Bridle (user 2026-12-08)
+    [MENU_BRIDLE_OFF] = {COMPOUND_STRING("BRIDLE OFF"), CursorCb_BridleOff},
 };
 
 static const u8 sPartyMenuAction_SummarySwitchCancel[] = {MENU_SUMMARY, MENU_SWITCH, MENU_CANCEL1};

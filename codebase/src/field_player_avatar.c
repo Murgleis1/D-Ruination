@@ -1414,6 +1414,10 @@ u16 GetPlayerAvatarGraphicsIdByStateIdAndGender(u8 state, u8 gender)
     // The Wavetreader (user 2026-12-07): surfing is Osrid standing on the bronze disk
     if (state == PLAYER_AVATAR_STATE_SURFING)
         return OBJ_EVENT_GFX_OSRID_WAVETREADER;
+    // Riding with the Red Bridle (user 2026-12-08) is the Mach Bike state: the player object is empty, src/dr_riding.c
+    // draws the mount and Osrid on it
+    if (state == PLAYER_AVATAR_STATE_MACH_BIKE)
+        return OBJ_EVENT_GFX_OSRID_RIDING;
     return sPlayerAvatarGfxIds[state][gender];
 }
 

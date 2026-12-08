@@ -33,6 +33,7 @@
 #include "item.h"
 #include "item_menu.h"
 #include "item_use.h"
+#include "dr_riding.h"
 #include "caps.h"
 #include "link.h"
 #include "link_rfu.h"
@@ -107,6 +108,8 @@ enum {
     MENU_CATALOG_MOWER,
     MENU_CHANGE_FORM,
     MENU_CHANGE_ABILITY,
+    MENU_BRIDLE_ON,        // Dreamstone Ruination: the Red Bridle (user 2026-12-08)
+    MENU_BRIDLE_OFF,
     MENU_FIELD_MOVES
 };
 
@@ -509,6 +512,8 @@ static void CursorCb_CatalogFan(u8);
 static void CursorCb_CatalogMower(u8);
 static void CursorCb_ChangeForm(u8);
 static void CursorCb_ChangeAbility(u8);
+static void CursorCb_BridleOn(u8);
+static void CursorCb_BridleOff(u8);
 static bool8 SetUpFieldMove_Surf(void);
 static bool8 SetUpFieldMove_Fly(void);
 static bool8 SetUpFieldMove_Waterfall(void);
@@ -2982,6 +2987,11 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
             }
         }
     }
+
+    // The Red Bridle (user 2026-12-08): on or off any Pokémon that can carry a rider
+    if (CheckBagHasItem(ITEM_RED_BRIDLE, 1) && DrRiding_IsRideableSpecies(GetMonData(&mons[slotId], MON_DATA_SPECIES)))
+        AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions,
+                     DrRiding_MonWearsBridle(&mons[slotId]) ? MENU_BRIDLE_OFF : MENU_BRIDLE_ON);
 
     if (!InBattlePike())
     {
@@ -6865,6 +6875,53 @@ static void CursorCb_ChangeForm(u8 taskId)
 {
     gSpecialVar_Result = 0;
     TryMultichoiceFormChange(taskId);
+}
+
+// The Red Bridle (user 2026-12-08). Lines: Claude's drafts.
+static const u8 sText_BridleOn[] = _("{STR_VAR_1} now wears the Red Bridle.");
+static const u8 sText_BridleOff[] = _("The bridle is off {STR_VAR_1}.");
+static const u8 sText_BridleOffRiding[] = _("Get down before taking the bridle off.");
+
+static void CursorCb_BridleOn(u8 taskId)
+{
+    struct Pokemon *mon = &gPlayerParty[gPartyMenu.slotId];
+    PlaySE(SE_SELECT);
+    PartyMenuRemoveWindow(&sPartyMenuInternal->windowId[0]);
+    PartyMenuRemoveWindow(&sPartyMenuInternal->windowId[1]);
+    if (DrRiding_IsRiding())
+    {
+        DisplayPartyMenuMessage(sText_BridleOffRiding, TRUE);
+    }
+    else
+    {
+        DrRiding_SetBridle(mon, TRUE);
+        GetMonNickname(mon, gStringVar1);
+        StringExpandPlaceholders(gStringVar4, sText_BridleOn);
+        DisplayPartyMenuMessage(gStringVar4, TRUE);
+    }
+    ScheduleBgCopyTilemapToVram(2);
+    gTasks[taskId].func = Task_ReturnToChooseMonAfterText;
+}
+
+static void CursorCb_BridleOff(u8 taskId)
+{
+    struct Pokemon *mon = &gPlayerParty[gPartyMenu.slotId];
+    PlaySE(SE_SELECT);
+    PartyMenuRemoveWindow(&sPartyMenuInternal->windowId[0]);
+    PartyMenuRemoveWindow(&sPartyMenuInternal->windowId[1]);
+    if (DrRiding_IsRiding())
+    {
+        DisplayPartyMenuMessage(sText_BridleOffRiding, TRUE);
+    }
+    else
+    {
+        DrRiding_SetBridle(mon, FALSE);
+        GetMonNickname(mon, gStringVar1);
+        StringExpandPlaceholders(gStringVar4, sText_BridleOff);
+        DisplayPartyMenuMessage(gStringVar4, TRUE);
+    }
+    ScheduleBgCopyTilemapToVram(2);
+    gTasks[taskId].func = Task_ReturnToChooseMonAfterText;
 }
 
 static void CursorCb_ChangeAbility(u8 taskId)

@@ -482,6 +482,7 @@ const u32 gObjectEventPic_MunucuUnderwater[] = INCBIN_U32("graphics/object_event
 // --- Dreamstone Ruination Chapter 1 cast (overworld) ---
 const u32 gObjectEventPic_Osrid[] = INCBIN_U32("graphics/object_events/pics/people/osrid.4bpp");
 const u32 gObjectEventPic_OsridWavetreader[] = INCBIN_U32("graphics/object_events/pics/people/osrid_wavetreader.4bpp");
+const u32 gObjectEventPic_OsridRidingBlank[] = INCBIN_U32("graphics/object_events/pics/people/osrid_riding_blank.4bpp");
 const u16 gObjectEventPal_Osrid[] = INCBIN_U16("graphics/object_events/pics/people/osrid.gbapal");
 const u32 gObjectEventPic_Cadmus[] = INCBIN_U32("graphics/object_events/pics/people/cadmus.4bpp");
 const u16 gObjectEventPal_Cadmus[] = INCBIN_U16("graphics/object_events/pics/people/cadmus.gbapal");

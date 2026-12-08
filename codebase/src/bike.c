@@ -251,6 +251,8 @@ static void MachBikeTransition_TrySpeedUp(u8 direction)
             if (ObjectMovingOnRockStairs(playerObjEvent, direction) && gPlayerAvatar.bikeFrameCounter > 1)
                 gPlayerAvatar.bikeFrameCounter--;
 
+            // Dreamstone Ruination: riding (the Mach Bike state, user 2026-12-08) goes at the Mach Bike's top speed at once
+            gPlayerAvatar.bikeFrameCounter = 2;
             sMachBikeSpeedCallbacks[gPlayerAvatar.bikeFrameCounter](direction);
             gPlayerAvatar.bikeSpeed = gPlayerAvatar.bikeFrameCounter + (gPlayerAvatar.bikeFrameCounter >> 1); // same as dividing by 2, but compiler is insistent on >> 1
             if (gPlayerAvatar.bikeFrameCounter < 2) // do not go faster than the last element in the mach bike array
@@ -262,6 +264,13 @@ static void MachBikeTransition_TrySpeedUp(u8 direction)
 static void MachBikeTransition_TrySlowDown(u8 direction)
 {
     u8 collision;
+
+    // Dreamstone Ruination: riding (user 2026-12-08): no coasting; when the pad is let go he stops on the next tile
+    {
+        Bike_SetBikeStill();
+        PlayerFaceDirection(gObjectEvents[gPlayerAvatar.objectEventId].facingDirection);
+        return;
+    }
 
     if (gPlayerAvatar.bikeSpeed != PLAYER_SPEED_STANDING)
         gPlayerAvatar.bikeFrameCounter = --gPlayerAvatar.bikeSpeed;

@@ -12295,7 +12295,7 @@ const struct Item gItemsInfo[] =
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
-        .fieldUseFunc = ItemUseOutOfBattle_Bike,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,   // Dreamstone Ruination: retired (riding with the Red Bridle is the Mach Bike state)
         .secondaryId = MACH_BIKE,
         .iconPic = gItemIcon_MachBike,
         .iconPalette = gItemIconPalette_MachBike,
@@ -14742,7 +14742,7 @@ const struct Item gItemsInfo[] =
     },
 
     [ITEM_RED_BRIDLE] =          // Dreamstone Ruination: The Lost Sheep's reward (user 2026-12-08); description: Claude's draft;
-                                 // icon: side-on, as worn (user 2026-12-08: option 3); field use when riding is built
+                                 // icon: side-on, as worn (user 2026-12-08: option 3); used: riding (src/dr_riding.c)
     {
         .name = _("Red Bridle"),
         .price = 0,
@@ -14752,8 +14752,8 @@ const struct Item gItemsInfo[] =
             "It lets you ride."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
-        .type = ITEM_USE_BAG_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .type = ITEM_USE_FIELD,
+        .fieldUseFunc = ItemUseOutOfBattle_RedBridle,
         .iconPic = gItemIcon_RedBridle,
         .iconPalette = gItemIconPalette_RedBridle,
     },

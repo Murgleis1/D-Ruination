@@ -486,7 +486,7 @@ script RangerInstitute_2F_EventScript_Welcome{
     delay(16)
     msgbox_delay("Ravine", format("Ah yes! As part of your welcome package, the Ranger Institute is pleased to provide you with these!"))
     release
-    giveitem(ITEM_MACH_BIKE)
+    // the Ranger Bike retired (user 2026-12-07/08: riding with the Red Bridle replaces it; Ravine's lines to revise)
     giveitem(ITEM_RANGER_CARD)
     msgbox_delay("Ravine", format("The Ranger Bike and Ranger Card - the two emblems of a Pokémon Ranger in Cormoria! The Ranger Bike will allow you to speedily traverse all of Cormoria, and the Ranger Card lets everyone know you're a proper Pokémon Ranger!\pYou can access the other Ranger Institutes with this.\pWe have a branch up north by the Ivy River, and down south by the sea near Rivetshore City."))
     release

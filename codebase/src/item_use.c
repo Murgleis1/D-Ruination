@@ -1,5 +1,6 @@
 #include "global.h"
 #include "item_use.h"
+#include "dr_riding.h"
 #include "battle.h"
 #include "battle_anim.h"
 #include "battle_pyramid.h"
@@ -82,6 +83,10 @@ static void ItemUseOnFieldCB_Honey(u8 taskId);
 static bool32 IsValidLocationForVsSeeker(void);
 
 static const u8 sText_CantDismountBike[] = _("You can't dismount your BIKE here.{PAUSE_UNTIL_PRESS}");
+// The Red Bridle (user 2026-12-08); lines: Claude's drafts
+static const u8 sText_RideNotHere[] = _("There's no room to ride here.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_NoneBridled[] = _("None of your Pokémon wears the bridle.\nPut it on one from the party menu.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_MountTooWeak[] = _("{STR_VAR_1} is too weak to bear a rider.{PAUSE_UNTIL_PRESS}");
 static const u8 sText_ItemFinderNearby[] = _("Huh?\nThe ITEMFINDER's responding!\pThere's an item buried around here!{PAUSE_UNTIL_PRESS}");
 static const u8 sText_ItemFinderOnTop[] = _("Oh!\nThe ITEMFINDER's shaking wildly!{PAUSE_UNTIL_PRESS}");
 static const u8 sText_ItemFinderNothing[] = _("… … … …Nope!\nThere's no response.{PAUSE_UNTIL_PRESS}");
@@ -296,6 +301,47 @@ void ItemUseOutOfBattle_Wavetreader(u8 taskId)
     {
         DisplayDadsAdviceCannotUseItemMessage(taskId, gTasks[taskId].tUsingRegisteredKeyItem);
     }
+}
+
+// The Red Bridle (user 2026-12-08): from the Bag or Select, on the bridled Pokémon's back, or off it again. Riding is
+// the Mach Bike state (src/dr_riding.c), so only where a map allows cycling.
+static void ItemUseOnFieldCB_RedBridle(u8 taskId)
+{
+    GetOnOffBike(PLAYER_AVATAR_FLAG_MACH_BIKE);
+    ScriptUnfreezeObjectEvents();
+    UnlockPlayerFieldControls();
+    DestroyTask(taskId);
+}
+
+void ItemUseOutOfBattle_RedBridle(u8 taskId)
+{
+    struct Pokemon *mon;
+
+    if (DrRiding_IsRiding())
+    {
+        sItemUseOnFieldCB = ItemUseOnFieldCB_RedBridle;
+        SetUpItemUseOnFieldCallback(taskId);
+        return;
+    }
+    if (Overworld_IsBikingAllowed() != TRUE || IsBikingDisallowedByPlayer() || TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING))
+    {
+        DisplayCannotUseItemMessage(taskId, gTasks[taskId].tUsingRegisteredKeyItem, sText_RideNotHere);
+        return;
+    }
+    mon = DrRiding_GetBridledMon();
+    if (mon == NULL)
+    {
+        DisplayCannotUseItemMessage(taskId, gTasks[taskId].tUsingRegisteredKeyItem, sText_NoneBridled);
+        return;
+    }
+    if (GetMonData(mon, MON_DATA_HP) == 0)
+    {
+        GetMonNickname(mon, gStringVar1);
+        DisplayCannotUseItemMessage(taskId, gTasks[taskId].tUsingRegisteredKeyItem, sText_MountTooWeak);
+        return;
+    }
+    sItemUseOnFieldCB = ItemUseOnFieldCB_RedBridle;
+    SetUpItemUseOnFieldCallback(taskId);
 }
 
 void ItemUseOutOfBattle_Bike(u8 taskId)
