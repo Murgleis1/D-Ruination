@@ -10,21 +10,27 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 PT = os.path.join(HERE, '..', 'playtest'); sys.path.insert(0, PT)
 OUT = '/home/claude/scratch/promo'; os.makedirs(OUT, exist_ok=True)
-import gba_harness
-NAME, WALK = sys.argv[1], sys.argv[2]
-EVERY = int(sys.argv[3]) if len(sys.argv) > 3 else 3
-REC = []; _n = [0]
-_run = gba_harness.GBA.run
-def run(self, frames, *buttons):
-    for _ in range(frames):
-        _run(self, 1, *buttons); _n[0] += 1
-        if _n[0] % EVERY == 0:
-            REC.append((_n[0], zlib.compress(np.ascontiguousarray(self.frame()).tobytes(), 3)))
-    return self
-gba_harness.GBA.run = run
+REC = []; _n = [0]; NAME = None; EVERY = 3
 
-def frames(name):
-    return [(n, np.frombuffer(zlib.decompress(b), np.uint8).reshape(160, 240, 3)) for n, b in pickle.load(open(os.path.join(OUT, name + '.rec'), 'rb'))]
+def install(name, every=3):
+    """patch the harness: every Nth emulated frame kept, saved at exit as NAME.rec"""
+    global NAME, EVERY
+    import gba_harness
+    NAME, EVERY = name, every
+    _run = gba_harness.GBA.run
+    def run(self, frames, *buttons):
+        for _ in range(frames):
+            _run(self, 1, *buttons); _n[0] += 1
+            if _n[0] % EVERY == 0:
+                REC.append((_n[0], zlib.compress(np.ascontiguousarray(self.frame()).tobytes(), 3)))
+        return self
+    gba_harness.GBA.run = run
+    atexit.register(_save)
+
+def frames(name, lo=0, hi=None, step=1):
+    """the recording's frames [lo:hi:step], decompressed (only those: a long walk's whole recording does not fit)"""
+    raw = pickle.load(open(os.path.join(OUT, name + '.rec'), 'rb'))
+    return [(n, np.frombuffer(zlib.decompress(b), np.uint8).reshape(160, 240, 3)) for n, b in raw[lo:hi:step]]
 
 def contact(name, recs=None, step=20, cols=12, out=None):
     from PIL import Image, ImageDraw
@@ -36,13 +42,13 @@ def contact(name, recs=None, step=20, cols=12, out=None):
         S.paste(Image.fromarray(recs[i][1]).resize((120, 80)), (x + 1, y + 11)); d.text((x + 2, y), str(i), fill=(255, 220, 90))
     S.save(out or os.path.join(OUT, name + '_sheet.png'))
 
-@atexit.register
 def _save():
     pickle.dump(REC, open(os.path.join(OUT, NAME + '.rec'), 'wb'))
     print('[rec] %s: %d frames kept (every %d of %d)' % (NAME, len(REC), EVERY, _n[0]))
     if REC: contact(NAME)
 
 if __name__ == '__main__':
+    WALK = sys.argv[2]; install(sys.argv[1], int(sys.argv[3]) if len(sys.argv) > 3 else 3)
     sys.argv = [WALK] + sys.argv[4:]
     os.chdir(os.path.dirname(os.path.abspath(WALK)))
     src = open(WALK).read()
