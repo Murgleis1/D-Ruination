@@ -1228,6 +1228,28 @@ const struct Tileset gTileset_AcademyHall =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_HollowHillDen =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HollowHillDen,
+    .palettes = gTilesetPalettes_HollowHillDen,
+    .metatiles = gMetatiles_HollowHillDen,
+    .metatileAttributes = gMetatileAttributes_HollowHillDen,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HollowHillDenTiles =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_HollowHillDenTiles,
+    .palettes = gTilesetPalettes_HollowHillDenTiles,
+    .metatiles = gMetatiles_HollowHillDenTiles,
+    .metatileAttributes = gMetatileAttributes_HollowHillDenTiles,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_HollowHillSummit =
 {
     .isCompressed = TRUE,

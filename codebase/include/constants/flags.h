@@ -1865,6 +1865,15 @@
 #define FLAG_DR_SUPPER_ASKED                        (DR_FLAGS_START + 0x5D)   // Supper's Catch: the dormitory cook has asked for the fisherman's catch
 #define FLAG_DR_SUPPER_FISH                         (DR_FLAGS_START + 0x5E)   // the fisherman has handed over the basket
 #define FLAG_DR_SUPPER_DONE                         (DR_FLAGS_START + 0x5F)   // delivered; the cook gave the Scope Lens
+#define FLAG_DR_LOST_SHEEP_ASKED                    (DR_FLAGS_START + 0x60)   // The Lost Sheep: the Route 11 farmer has asked after Wooly and Thistle
+#define FLAG_DR_LOST_SHEEP_DEN_WON                  (DR_FLAGS_START + 0x61)   // the den's pair beaten and fled (also hides the den's four objects)
+#define FLAG_DR_LOST_SHEEP_DONE                     (DR_FLAGS_START + 0x62)   // the farmer's thanks: the Red Bridle and the Bridle Guide given
+#define FLAG_DR_HIDE_LS_HOUSE_FARMER                (DR_FLAGS_START + 0x63)   // the farmer in the farmhouse (shown only for the reward scene; set on transition)
+#define FLAG_DR_HIDE_LS_HOUSE_WOOLY                 (DR_FLAGS_START + 0x64)   // Wooly in the farmhouse (the reward scene only)
+#define FLAG_DR_HIDE_LS_HOUSE_THISTLE               (DR_FLAGS_START + 0x65)   // Thistle in the farmhouse (from the reward scene on, by the hay)
+#define FLAG_DR_HIDE_LS_R11_WOOLY                   (DR_FLAGS_START + 0x66)   // Wooly back in Route 11's field with the herd (after the quest)
+#define FLAG_DR_BRIDLE_GUIDE                        (DR_FLAGS_START + 0x67)   // the PokéLog's Bridle Guide tab unlocked (the farmer's father's notes)
+#define FLAG_DR_WILD_BOSS_AI                        (DR_FLAGS_START + 0x68)   // B_SMART_WILD_AI_FLAG: a scripted wild boss plays like a trainer (set before, cleared after; whiteout clears it too)
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

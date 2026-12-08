@@ -3,12 +3,99 @@
 // Stage 2 (people and dialogue, 2026-11-27): the farmer's wife and daughter (the farmer works the rows outside).
 // Lines: docs/route11_hollowhill_draft.md §2. The wife's line changes once the Marauders have taken the Rufflet.
 
-mapscripts Route11Farmhouse_MapScripts {}
+mapscripts Route11Farmhouse_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        call(DR_R11House_LostSheepFlags)
+    }
+    MAP_SCRIPT_ON_FRAME_TABLE [
+        VAR_TEMP_1, 1: DR_R11House_Reward
+    ]
+}
+
+const LOCALID_HOUSE_FARMER = 3
+const LOCALID_HOUSE_WOOLY = 4
+const LOCALID_HOUSE_THISTLE = 5
+
+// ---- The Lost Sheep (user 2026-12-08; docs/red_bridle_quest_draft.md v4). The den's flash brings Osrid here, to (8, 6)
+// facing the farmer (8, 5), Wooly (7, 6) and Thistle (9, 6) beside him. The farmer and Wooly are here only for the
+// scene; Thistle stays by the hay bales until her leg mends (the draft said "by the fire": the farmhouse has no hearth).
+script DR_R11House_LostSheepFlags {
+    if (flag(FLAG_DR_LOST_SHEEP_DEN_WON) && !flag(FLAG_DR_LOST_SHEEP_DONE)) {
+        clearflag(FLAG_DR_HIDE_LS_HOUSE_FARMER)
+        clearflag(FLAG_DR_HIDE_LS_HOUSE_WOOLY)
+        setvar(VAR_TEMP_1, 1)
+    } else {
+        setflag(FLAG_DR_HIDE_LS_HOUSE_FARMER)
+        setflag(FLAG_DR_HIDE_LS_HOUSE_WOOLY)
+    }
+    if (flag(FLAG_DR_LOST_SHEEP_DEN_WON)) {
+        clearflag(FLAG_DR_HIDE_LS_HOUSE_THISTLE)
+    } else {
+        setflag(FLAG_DR_HIDE_LS_HOUSE_THISTLE)
+    }
+}
+
+// The reward: the user's lines (2026-12-08).
+script DR_R11House_Reward {
+    lockall
+    setvar(VAR_TEMP_1, 0)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
+    waitmovement(0)
+    delay(30)
+    applymovement(LOCALID_HOUSE_FARMER, moves(emote_exclamation_mark))
+    waitmovement(0)
+    msgbox(format("Wooly! Thistle! Oh, the two of yous' are a sight for these old eyes! Blessings from Arceus above!"))
+    speakername("Nomad")
+    msgbox(format("As I suspected, it wasn't men who stole your flock. It was a pair of Dark-types, a full grown Mightyena and its mate, a Galarian-bred Linoone."))
+    speakername(NULL)
+    msgbox(format("A pair like that you say? Not the Rougehand lot? Well, I've been cursing the wrong thing all along then!"))
+    msgbox(format("Thistle's leg will mend. My wife has a poultice for everything, and she'll fuss over this one like a newborn."))
+    msgbox(format("I can't honestly thank you enough, master Rainhawk. You deserve something special for this trouble, and perhaps it would serve you well.\pThis was my father's, and his father's before him. A drover's bridle, dyed red so you can see it across a misty field."))
+    msgbox(format("Any Pokémon of good size will respond to it and let you ride, so long as it trusts the hand that holds it. I'm too old to ride now, so it's yours."))
+    additem(ITEM_RED_BRIDLE)
+    playfanfare(MUS_OBTAIN_ITEM)
+    message(format("{PLAYER} received the Red Bridle!"))
+    waitmessage
+    waitfanfare
+    msgbox(format("And take these too. My father's notes on which beasts will bear a rider and which won't. Keep them well within that Log of yours."))
+    setflag(FLAG_DR_BRIDLE_GUIDE)
+    playfanfare(MUS_OBTAIN_ITEM)
+    message(format("The Bridle Guide was added to the PokéLog!"))
+    waitmessage
+    waitfanfare
+    waitbuttonpress
+    closemessage
+    completesubquest(QUEST_THE_LOST_SHEEP, SHEEP_STEP_HOME)
+    completequest(QUEST_THE_LOST_SHEEP)
+    setflag(FLAG_DR_LOST_SHEEP_DONE)
+    setflag(FLAG_DR_HIDE_LS_HOUSE_FARMER)
+    setflag(FLAG_DR_HIDE_LS_HOUSE_WOOLY)
+    clearflag(FLAG_DR_HIDE_LS_R11_WOOLY)
+    // Wooly trots out to the field; Thistle settles by the hay
+    applymovement(LOCALID_HOUSE_WOOLY, moves(walk_down * 2))
+    applymovement(LOCALID_HOUSE_THISTLE, moves(face_right))
+    waitmovement(LOCALID_HOUSE_WOOLY)
+    removeobject(LOCALID_HOUSE_WOOLY)
+    releaseall
+    end
+}
+
+script DR_R11_Thistle {
+    lock
+    faceplayer
+    playmoncry(SPECIES_MAREEP, CRY_MODE_NORMAL)
+    msgbox(format("Thistle's foreleg is bound in a poultice. She thumps her tail when Osrid comes near."))
+    waitmoncry
+    release
+    end
+}
 
 script DR_R11_FarmWife {
     lock
     faceplayer
-    if (flag(FLAG_DR_R11_THEFT_SEEN)) {
+    if (flag(FLAG_DR_LOST_SHEEP_DONE)) {
+        msgbox(format("Thistle stays in the house until that leg's healed, whatever my husband says. The poor lamb's earned it."))
+    } elif (flag(FLAG_DR_R11_THEFT_SEEN)) {
         msgbox(format("We bar the shutters when the fog comes off Hollow Hill. Some nights you can hear marching in it."))
     } else {
         msgbox(format("A Templar lass stopped for water at dawn. She carried a little bird, black on one side and white on the other."))

@@ -26,6 +26,11 @@ script DR_R11_TheftFlags {
     if (flag(FLAG_DR_RUFFLET_RESCUED)) {
         setflag(FLAG_DR_HIDE_R11_LOULAN)   // she has gone back to Templar HQ, spoken to or not
     }
+    if (flag(FLAG_DR_LOST_SHEEP_DONE)) {
+        clearflag(FLAG_DR_HIDE_LS_R11_WOOLY)   // The Lost Sheep: Wooly back in the field with the herd
+    } else {
+        setflag(FLAG_DR_HIDE_LS_R11_WOOLY)
+    }
 }
 
 script DR_R11_Theft {
@@ -113,8 +118,69 @@ script DR_R11_Eiscue {
     end
 }
 
+// ---- The Lost Sheep (user 2026-12-08; docs/red_bridle_quest_draft.md v4). The farmer (no nameplate) and everything he
+// owns: Bluebell, his shiny blue Miltank, beside him; his Tauros; his Mareep herd in the field north of the house, Wooly
+// back among them once she is home (Thistle stays in the farmhouse). The same script serves the farmer in the farmhouse
+// (Route11Farmhouse). First talk and waiting: the user's lines; afterwards and the beasts' lines: Claude's drafts.
 script DR_R11_Farmer {
-    msgbox(format("Marauders took two of my Mareep last moon. The drovers say their chief is a rogue called Rougehand."), MSGBOX_NPC)
+    lock
+    faceplayer
+    if (flag(FLAG_DR_LOST_SHEEP_DONE)) {
+        msgbox(format("Put the bridle on from your pack. There's Tauros out in the grass here, if you want a mount with some spirit."))
+    } elif (flag(FLAG_DR_LOST_SHEEP_ASKED)) {
+        msgbox(format("No sign of Wooly and Thistle? Mareep don't sleep well away from their home... woe to the bastards that took 'em!"))
+    } else {
+        msgbox(format("Good timing, Rainhawk. You were hired for security around here, no? Well, some Marauders took two of my Mareep this past night."))
+        speakername("Nomad")
+        msgbox(format("Did you confirm that these men were the ones who took the Mareep?"))
+        speakername(NULL)
+        msgbox(format("I mean, what else could it be? I followed some boot tracks as far as Hollow Hill, but I dare not go in there at night. I can't stand the ghosts, ya know."))
+        msgbox(format("Who would watch over Bluebell? She's a shiny Miltank... if I left 'er alone, she'd get stolen too right under muh' nose!"))
+        msgbox(format("Please, Rainhawk. If you're going that way, keep an eye out for my girls, Wooly and Thistle.\pThey've blue ribbons on their tails. Bring them back to me if ya run across them. I pray they are in one piece."))
+        speakername("Nomad")
+        msgbox(format("Thank you, I'll watch for them in my travels ahead."))
+        speakername(NULL)
+        setflag(FLAG_DR_LOST_SHEEP_ASKED)
+        startquest(QUEST_THE_LOST_SHEEP)
+    }
+    release
+    end
+}
+
+script DR_R11_Bluebell {
+    lock
+    playmoncry(SPECIES_MILTANK, CRY_MODE_NORMAL)
+    msgbox(format("Bluebell lows softly and won't stray more than a step from the farmer."))
+    waitmoncry
+    release
+    end
+}
+
+script DR_R11_Tauros {
+    lock
+    playmoncry(SPECIES_TAUROS, CRY_MODE_NORMAL)
+    msgbox(format("The Tauros snorts and paws at the earth. He is the farmer's bull, and he knows it."))
+    waitmoncry
+    release
+    end
+}
+
+script DR_R11_Mareep {
+    lock
+    playmoncry(SPECIES_MAREEP, CRY_MODE_NORMAL)
+    msgbox(format("The Mareep bleats. Its wool crackles with static."))
+    waitmoncry
+    release
+    end
+}
+
+script DR_R11_Wooly {
+    lock
+    faceplayer
+    playmoncry(SPECIES_MAREEP, CRY_MODE_NORMAL)
+    msgbox(format("Wooly bleats and pushes her nose into Osrid's hand."))
+    waitmoncry
+    release
     end
 }
 

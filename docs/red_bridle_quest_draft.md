@@ -1,4 +1,20 @@
-# The Lost Sheep (the Red Bridle quest, Route 11): draft v4 (2026-12-08)
+# The Lost Sheep (the Red Bridle quest, Route 11): draft v4 (2026-12-08), built 2026-12-08
+
+**Built** (walk: tools/playtest/lost_sheep_walk.py, ALL OK; frames: assets/hollowhill_reference/ingame_lost_sheep.png):
+the den (MAP_HOLLOW_HILL_DEN, tools/art/hollowhill/den/build_den.py), the burrow (44, 24-25; the hidden Ether moved
+to the boulder at (46, 25)), the farmer's three states, Bluebell (44, 12), the Tauros (42, 11), four Mareep in the field
+north of the house, the den scene and boss double (smart wild AI: FLAG_DR_WILD_BOSS_AI as B_SMART_WILD_AI_FLAG, which
+adds CHECK_BAD_MOVE, TRY_TO_FAINT and CHECK_VIABILITY; the double-battle partner flag comes with any double), the hoard,
+the walk out and the white flash into the farmhouse, the reward, Wooly back in the field and Thistle by the hay bales,
+QUEST_THE_LOST_SHEEP (3 steps), ITEM_RED_BRIDLE (key item; the Reins of Unity's icon until its own is approved; no
+field use until riding), FLAG_DR_BRIDLE_GUIDE (the tab itself is still to build).
+**Claude's drafts in the build, awaiting the user:** the burrow's line before the quest ("A dark burrow runs down under
+the roots. A rank smell drifts up out of it."), its prompt ("Crawl down into the burrow?"), its line after ("The burrow
+is empty now. Only the smell of the beasts lingers."); the hoard line ("Something glints in the straw. The beasts had
+hauled in a hoard of their own from their earlier raids."); the Tauros ("The Tauros snorts and paws at the earth. He is
+the farmer's bull, and he knows it."); the herd ("The Mareep bleats. Its wool crackles with static."); the Red Bridle's
+description; the Quest Log texts; the afterwards lines below, with "by the fire" changed (the farmhouse has no hearth:
+Thistle stays by the hay bales; the wife: "Thistle stays in the house until that leg's healed...").
 
 The user's design so far (2026-12-07): the Red Bridle is a key item obtained in a prominent Chapter 1 quest and showcased
 early; **a Route 11 quest**, and the farmer, after giving it, also gives **the Bridle Guide tab**, a new tab in the

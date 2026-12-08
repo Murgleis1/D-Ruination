@@ -306,3 +306,27 @@ script DR_HH_Glaive {
     releaseall
     end
 }
+
+// ---- The Lost Sheep (user 2026-12-08; docs/red_bridle_quest_draft.md): the burrow on the east terrace (44, 24-25)
+// leads down to the den (MAP_HOLLOW_HILL_DEN, built by tools/art/hollowhill/den/build_den.py). The line while the quest
+// is on is the user's; the other two and the prompt are Claude's drafts.
+script HollowHill_Burrow {
+    lockall
+    if (flag(FLAG_DR_LOST_SHEEP_DEN_WON)) {
+        msgbox(format("The burrow is empty now. Only the smell of the beasts lingers."))
+    } elif (!flag(FLAG_DR_LOST_SHEEP_ASKED)) {
+        msgbox(format("A dark burrow runs down under the roots. A rank smell drifts up out of it."))
+    } else {
+        msgbox(format("Paw prints of two kinds lead down into the hollow, and something heavy has been dragged through the dirt. Tufts of yellow wool are caught on the roots. You see no boot prints anywhere."))
+        msgbox(format("Crawl down into the burrow?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            closemessage
+            completesubquest(QUEST_THE_LOST_SHEEP, SHEEP_STEP_TRACKS)
+            playse(SE_EXIT)
+            warp(MAP_HOLLOW_HILL_DEN, 3, 13)
+            waitstate
+        }
+    }
+    releaseall
+    end
+}

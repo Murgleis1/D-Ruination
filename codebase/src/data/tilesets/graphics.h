@@ -2349,6 +2349,50 @@ const u16 gTilesetPalettes_AcademyHall[][16] =
 
 const u32 gTilesetTiles_AcademyHall[] = INCBIN_U32("data/tilesets/secondary/academy_hall/tiles.4bpp.lz");
 
+const u16 gTilesetPalettes_HollowHillDen[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/15.gbapal"),
+};
+
+const u32 gTilesetTiles_HollowHillDen[] = INCBIN_U32("data/tilesets/secondary/hollow_hill_den/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_HollowHillDenTiles[][16] =
+{
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hollow_hill_den_tiles/palettes/15.gbapal"),
+};
+
+const u32 gTilesetTiles_HollowHillDenTiles[] = INCBIN_U32("data/tilesets/primary/hollow_hill_den_tiles/tiles.4bpp.lz");
+
 const u16 gTilesetPalettes_HollowHillSummit[][16] =
 {
     INCBIN_U16("data/tilesets/secondary/hollow_hill_summit/palettes/00.gbapal"),

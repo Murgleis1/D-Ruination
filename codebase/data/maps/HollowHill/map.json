@@ -275,6 +275,13 @@
       "elevation": 3,
       "dest_map": "MAP_HOLLOW_HILL_SUMMIT",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 44,
+      "y": 26,
+      "elevation": 3,
+      "dest_map": "MAP_HOLLOW_HILL_DEN",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [
@@ -380,11 +387,27 @@
     },
     {
       "type": "hidden_item",
-      "x": 44,
+      "x": 46,
       "y": 25,
       "elevation": 0,
       "item": "ITEM_ETHER",
       "flag": "FLAG_DR_ITEM_HH_ETHER"
+    },
+    {
+      "type": "sign",
+      "x": 44,
+      "y": 24,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "HollowHill_Burrow"
+    },
+    {
+      "type": "sign",
+      "x": 44,
+      "y": 25,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "HollowHill_Burrow"
     }
   ]
 }

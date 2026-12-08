@@ -143,6 +143,11 @@ static u32 GetWildAiFlags(void)
     if (B_VAR_WILD_AI_FLAGS != 0 && VarGet(B_VAR_WILD_AI_FLAGS) != 0)
         flags |= VarGet(B_VAR_WILD_AI_FLAGS);
 
+    // DR: a scripted wild boss (B_SMART_WILD_AI_FLAG set by its script, e.g. The Lost Sheep's den pair) picks its moves
+    // like a trainer whatever its level; in a double battle GetAiFlags adds AI_FLAG_DOUBLE_BATTLE (helping its partner).
+    if (IsWildMonSmart())
+        flags |= AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY;
+
     return flags;
 }
 

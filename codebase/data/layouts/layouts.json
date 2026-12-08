@@ -6012,6 +6012,16 @@
       "blockdata_filepath": "data/layouts/PellucaAcademyHall/map.bin"
     },
     {
+      "id": "LAYOUT_HOLLOW_HILL_DEN",
+      "name": "HollowHillDen_Layout",
+      "width": 22,
+      "height": 15,
+      "primary_tileset": "gTileset_HollowHillDenTiles",
+      "secondary_tileset": "gTileset_HollowHillDen",
+      "border_filepath": "data/layouts/HollowHillDen/border.bin",
+      "blockdata_filepath": "data/layouts/HollowHillDen/map.bin"
+    },
+    {
       "id": "LAYOUT_ANCIENT_CORMORIA_SLIP",
       "name": "AncientCormoriaSlip_Layout",
       "width": 50,

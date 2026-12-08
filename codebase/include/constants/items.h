@@ -1040,7 +1040,9 @@
 
 #define ITEM_WAVETREADER 863        // Dreamstone Ruination: the enchanted bronze disk that carries Osrid over water, the hack's Surf (key item; user 2026-12-07)
 
-#define ITEMS_COUNT 864
+#define ITEM_RED_BRIDLE 864         // Dreamstone Ruination: the Route 11 farmer's drover's bridle, The Lost Sheep's reward (key item; riding to come; user 2026-12-08)
+
+#define ITEMS_COUNT 865
 #define ITEM_FIELD_ARROW ITEMS_COUNT
 
 

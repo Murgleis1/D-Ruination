@@ -1,0 +1,96 @@
+// ============ DREAMSTONE RUINATION - Hollow Hill: the den (The Lost Sheep) ============
+// Built by tools/art/hollowhill/den/build_den.py from compose_den.py's mock v1 (user 2026-12-08: "looks generally right").
+// The quest: docs/red_bridle_quest_draft.md (v4). A Mightyena and a Galarian Linoone took the farmer's Mareep, Wooly and
+// Thistle, and hauled them here. Crossing x 6 (rows 9-12, the only way to the nest) sets off the scene; the boss double
+// (both Lv 16, smart wild AI: FLAG_DR_WILD_BOSS_AI); beaten, the pair flee; the Nugget and the Full Restore from their
+// hoard; Osrid leads both Mareep out, a flash, and he is in the farmhouse facing the farmer (Route11Farmhouse's scene).
+// Lines: the user's (2026-12-08), but the hoard line (Claude's draft).
+
+mapscripts HollowHillDen_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        if (!flag(FLAG_DR_LOST_SHEEP_DEN_WON)) {
+            setvar(VAR_TEMP_1, 1)      // arms the trigger at x 6
+        }
+    }
+}
+
+const LOCALID_DEN_WOOLY = 1
+const LOCALID_DEN_THISTLE = 2
+const LOCALID_DEN_MIGHTYENA = 3
+const LOCALID_DEN_LINOONE = 4
+
+script HollowHillDen_Scene {
+    lockall
+    setvar(VAR_TEMP_1, 0)
+    hidefollower
+    // level the player with row 10, facing the nest
+    getplayerxy(VAR_0x8004, VAR_0x8005)
+    while (var(VAR_0x8005) < 10) {
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down))
+        waitmovement(0)
+        addvar(VAR_0x8005, 1)
+    }
+    while (var(VAR_0x8005) > 10) {
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_up))
+        waitmovement(0)
+        subvar(VAR_0x8005, 1)
+    }
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_right))
+    waitmovement(0)
+    msgbox(format("Two Mareep huddle at the back of the den, blue ribbons on their tails. A Mightyena and a Linoone rise from the straw before them."))
+    closemessage
+    applymovement(LOCALID_DEN_MIGHTYENA, moves(emote_exclamation_mark))
+    applymovement(LOCALID_DEN_LINOONE, moves(emote_exclamation_mark))
+    waitmovement(LOCALID_DEN_LINOONE)
+    playmoncry(SPECIES_MIGHTYENA, CRY_MODE_ENCOUNTER)
+    waitmoncry
+    msgbox(format("The Mightyena and the Linoone bare their teeth!"))
+    closemessage
+    // the boss double: both Lv 16, playing as a pair (the double-battle AI helps its partner); no running, no catching
+    setflag(FLAG_BATTLE_NO_RUNNING_CATCHING)
+    setflag(FLAG_DR_WILD_BOSS_AI)
+    setwildbattle(SPECIES_MIGHTYENA, 16, ITEM_NONE, SPECIES_LINOONE_GALAR, 16, ITEM_ORAN_BERRY)
+    createmon(1, 0, SPECIES_MIGHTYENA, 16, abilityNum=0, gender=MON_MALE, move1=MOVE_HOWL, move2=MOVE_BITE, move3=MOVE_SNARL, move4=MOVE_SAND_ATTACK)
+    createmon(1, 1, SPECIES_LINOONE_GALAR, 16, item=ITEM_ORAN_BERRY, abilityNum=1, gender=MON_FEMALE, move1=MOVE_BABY_DOLL_EYES, move2=MOVE_HEADBUTT, move3=MOVE_HONE_CLAWS, move4=MOVE_SNARL)
+    dowildbattle
+    clearflag(FLAG_DR_WILD_BOSS_AI)
+    clearflag(FLAG_BATTLE_NO_RUNNING_CATCHING)
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) != B_OUTCOME_WON) {
+        releaseall
+        end
+    }
+    setflag(FLAG_DR_LOST_SHEEP_DEN_WON)
+    completesubquest(QUEST_THE_LOST_SHEEP, SHEEP_STEP_WIN)
+    // they flee east into the dark end of the hollow
+    msgbox(format("The Mightyena and the Linoone flee into the dark of the hollow!"))
+    closemessage
+    applymovement(LOCALID_DEN_LINOONE, moves(walk_fast_up * 2 walk_fast_right * 7))
+    applymovement(LOCALID_DEN_MIGHTYENA, moves(walk_fast_right * 3 walk_fast_up * 2 walk_fast_right * 6))
+    waitmovement(LOCALID_DEN_MIGHTYENA)
+    removeobject(LOCALID_DEN_LINOONE)
+    removeobject(LOCALID_DEN_MIGHTYENA)
+    // Wooly trots up to Osrid; Thistle limps after her
+    applymovement(LOCALID_DEN_WOOLY, moves(walk_down walk_left * 2))
+    applymovement(LOCALID_DEN_THISTLE, moves(walk_slow_down delay_8 walk_slow_left delay_8 walk_slow_left delay_8 walk_slow_left))
+    waitmovement(LOCALID_DEN_THISTLE)
+    playmoncry(SPECIES_MAREEP, CRY_MODE_NORMAL)
+    msgbox(format("Wooly trots straight up to Osrid. Thistle limps after her, one foreleg held off the ground."))
+    waitmoncry
+    // the pair's hoard
+    msgbox(format("Something glints in the straw. The beasts had hauled in a hoard of their own from their earlier raids."))
+    giveitem(ITEM_NUGGET)
+    giveitem(ITEM_FULL_RESTORE)
+    msgbox(format("So it was never the Marauders at all. Osrid sets an easy pace, and the two Mareep follow him out of the den."))
+    closemessage
+    // out to the mouth, Wooly behind him, Thistle limping last
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_left * 3 walk_down * 3))
+    applymovement(LOCALID_DEN_WOOLY, moves(walk_left * 4 walk_down * 2))
+    applymovement(LOCALID_DEN_THISTLE, moves(walk_slow_left * 5 walk_slow_down))
+    waitmovement(LOCALID_DEN_THISTLE)
+    delay(20)
+    warpwhitefade(MAP_ROUTE11_FARMHOUSE, 8, 6)
+    waitstate
+    releaseall
+    end
+}

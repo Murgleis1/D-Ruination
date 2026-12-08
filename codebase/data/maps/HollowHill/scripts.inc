@@ -535,6 +535,49 @@ DR_HH_Glaive_7:
 	goto DR_HH_Glaive_5
 
 
+HollowHill_Burrow::
+# 314 "data/maps/HollowHill/scripts.pory"
+	lockall
+# 315 "data/maps/HollowHill/scripts.pory"
+	goto_if_set FLAG_DR_LOST_SHEEP_DEN_WON, HollowHill_Burrow_2
+# 317 "data/maps/HollowHill/scripts.pory"
+	goto_if_unset FLAG_DR_LOST_SHEEP_ASKED, HollowHill_Burrow_3
+# 320 "data/maps/HollowHill/scripts.pory"
+	msgbox HollowHill_Burrow_Text_2
+# 321 "data/maps/HollowHill/scripts.pory"
+	msgbox HollowHill_Burrow_Text_3, MSGBOX_YESNO
+# 322 "data/maps/HollowHill/scripts.pory"
+	compare VAR_RESULT, YES
+	goto_if_eq HollowHill_Burrow_7
+HollowHill_Burrow_1:
+# 330 "data/maps/HollowHill/scripts.pory"
+	releaseall
+	end
+
+HollowHill_Burrow_2:
+# 316 "data/maps/HollowHill/scripts.pory"
+	msgbox HollowHill_Burrow_Text_0
+	goto HollowHill_Burrow_1
+
+HollowHill_Burrow_3:
+# 318 "data/maps/HollowHill/scripts.pory"
+	msgbox HollowHill_Burrow_Text_1
+	goto HollowHill_Burrow_1
+
+HollowHill_Burrow_7:
+# 323 "data/maps/HollowHill/scripts.pory"
+	closemessage
+# 324 "data/maps/HollowHill/scripts.pory"
+	completesubquest QUEST_THE_LOST_SHEEP, SHEEP_STEP_TRACKS
+# 325 "data/maps/HollowHill/scripts.pory"
+	playse SE_EXIT
+# 326 "data/maps/HollowHill/scripts.pory"
+	warp MAP_HOLLOW_HILL_DEN, 3, 13
+# 327 "data/maps/HollowHill/scripts.pory"
+	waitstate
+	goto HollowHill_Burrow_1
+
+
 # 92 "data/maps/HollowHill/scripts.pory"
 DR_HH_Gauntlet_Movement_0:
 # 92 "data/maps/HollowHill/scripts.pory"
@@ -998,3 +1041,25 @@ DR_HH_Glaive_Text_18:
 	.string "dragons in a land that has hardly any of\l"
 	.string "them... I'm a little envious. I hope to\l"
 	.string "fight you again soon, old friend.$"
+
+HollowHill_Burrow_Text_0:
+# 316 "data/maps/HollowHill/scripts.pory"
+	.string "The burrow is empty now. Only the smell\n"
+	.string "of the beasts lingers.$"
+
+HollowHill_Burrow_Text_1:
+# 318 "data/maps/HollowHill/scripts.pory"
+	.string "A dark burrow runs down under the\n"
+	.string "roots. A rank smell drifts up out of it.$"
+
+HollowHill_Burrow_Text_2:
+# 320 "data/maps/HollowHill/scripts.pory"
+	.string "Paw prints of two kinds lead down into\n"
+	.string "the hollow, and something heavy has\l"
+	.string "been dragged through the dirt. Tufts of\l"
+	.string "yellow wool are caught on the roots. You\l"
+	.string "see no boot prints anywhere.$"
+
+HollowHill_Burrow_Text_3:
+# 321 "data/maps/HollowHill/scripts.pory"
+	.string "Crawl down into the burrow?$"

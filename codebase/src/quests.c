@@ -336,6 +336,17 @@ static const u8 sStepD_VersePlay[] = _("An old organist's hymnbook holds a tune\
 static const u8 sStep_VerseMinstrel[] = _("Jog his memory");
 static const u8 sStepD_VerseMinstrel[] = _("Take the verse's first line to the\nminstrel in Pelluca.");
 
+// The Lost Sheep (user 2026-12-08; descriptions: Claude's drafts from docs/red_bridle_quest_draft.md)
+static const u8 sName_Sheep[] = _("The Lost Sheep");
+static const u8 sDesc_Sheep[] = _("A Route 11 farmer lost two Mareep in\nthe night. He blames the Marauders.");
+static const u8 sDone_Sheep[] = _("It was never the Marauders. Wooly and\nThistle are home, and the bridle is mine.");
+static const u8 sStep_SheepTracks[] = _("Follow the tracks");
+static const u8 sStepD_SheepTracks[] = _("The farmer followed the tracks as far\nas Hollow Hill, but dared go no further.");
+static const u8 sStep_SheepWin[] = _("Win back the Mareep");
+static const u8 sStepD_SheepWin[] = _("Wooly and Thistle wear blue ribbons on\ntheir tails.");
+static const u8 sStep_SheepHome[] = _("Bring them home");
+static const u8 sStepD_SheepHome[] = _("Wooly and Thistle belong on the farm on\nRoute 11.");
+
 static const struct SubQuest sSteps_Road[9] =
 {
 	sub_quest(0, sStep_RoadWraith, sStepD_RoadWraith, sMap_Necropolis, OBJ_EVENT_GFX_KIMARIS, OBJECT, sText_Empty),
@@ -391,6 +402,13 @@ static const struct SubQuest sSteps_Verse[2] =
 	sub_quest(37, sStep_VerseMinstrel, sStepD_VerseMinstrel, sMap_Valley, OBJ_EVENT_GFX_DR_MINSTREL, OBJECT, sText_Empty),
 };
 
+static const struct SubQuest sSteps_Sheep[3] =
+{
+	sub_quest(38, sStep_SheepTracks, sStepD_SheepTracks, sMap_HollowHill, OBJ_EVENT_GFX_DR_FARMER, OBJECT, sText_Empty),
+	sub_quest(39, sStep_SheepWin, sStepD_SheepWin, sMap_HollowHill, OBJ_EVENT_GFX_DR_FARMER, OBJECT, sText_Empty),
+	sub_quest(40, sStep_SheepHome, sStepD_SheepHome, sMap_Route11, OBJ_EVENT_GFX_DR_FARMER, OBJECT, sText_Empty),
+};
+
 ///////////////////////////////////////////////////////////////////////////////
 #define side_quest(n, d, dd, m, s, st, sq, ns) {.name = n, .desc = d, .donedesc = dd, .map = m, .sprite = s, .spritetype = st, .subquests = sq, .numSubquests = ns}
 // spritetype QUEST_ICON_EMBLEM: the Cormorian Empire's banner (graphics/quest_log/emblem.png)
@@ -406,6 +424,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	[QUEST_THE_CLAWS_OF_WINTER]    = side_quest(sName_Claws, sDesc_Claws, sDone_Claws, sMap_Mirroh, OBJ_EVENT_GFX_DR_WOODSMAN, OBJECT, sSteps_Claws, 2),
 	[QUEST_LOGAN_ORPHEL]           = side_quest(sName_Logan, sDesc_Logan, sDone_Logan, sMap_Academy, OBJ_EVENT_GFX_DR_LOGAN, OBJECT, sSteps_Logan, 3),
 	[QUEST_THE_LOST_VERSE]         = side_quest(sName_Verse, sDesc_Verse, sDone_Verse, sMap_Valley, OBJ_EVENT_GFX_DR_MINSTREL, OBJECT, sSteps_Verse, 2),
+	[QUEST_THE_LOST_SHEEP]         = side_quest(sName_Sheep, sDesc_Sheep, sDone_Sheep, sMap_Route11, OBJ_EVENT_GFX_DR_FARMER, OBJECT, sSteps_Sheep, 3),
 };
 
 // For the Quest Log screen (src/dr_quest_log.c).
