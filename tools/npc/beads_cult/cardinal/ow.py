@@ -24,30 +24,39 @@ def palette(v):
          (240, 192, 152),   # 10 skin
          (226, 202, 146),   # 11 trousers, beige
          (248, 248, 248),   # 12 white
-         (250, 238, 198),   # 13 beige light
+         (250, 238, 198),   # 13 beige light (the blindfold's grey when it is worn: blindfold())
          (248, 172, 80),    # 14 coat light
          (226, 122, 50)]    # 15 coat
     p[5], p[6] = ((128, 26, 24), (200, 46, 40)) if v == 'A' else ((200, 46, 40), (250, 238, 198))
     return p
 
 def blindfold(n, a, facing, top, style):
-    """The blindfold (user 2026-12-08) at walker size: dark cloth across the eyes (the glasses' row), and its tails
-    flicking out behind the head (S: past the right of the head; W: behind; N: the knot and both tails down the back)."""
-    CL, ED = 9, 3
-    def put(y, x, c, only_empty=False):
-        if 0 <= y < 32 and 0 <= x < 16 and (not only_empty or n[y, x] == 0): n[y, x] = c
+    """The blindfold (user 2026-12-08) at walker size. v2 (user: v1 "looks like you just gave them dark sunglasses"):
+    what tells a blindfold from sunglasses at 16 px is that it goes round the head. So the band runs right across the
+    head, over her hair at both sides to its outline, as two rows of cloth (a grey top catching the light over a dark
+    lower row), and it is knotted at the back: tails flowing out behind (W), the knot and tails down her back (N),
+    a flick past the side of her head (S). Its grey takes palette index 13 (her waistband's light beige merges into
+    white)."""
+    LT, DK, OL = 13, 9, 3
+    def put(y, x, c):
+        if 0 <= y < 32 and 0 <= x < 16: n[y, x] = c
+    r1, r2 = top + 8, top + 9
     if facing == 'S':
-        for x in range(3, 13):
-            if a[top + 9, x] not in (0, 3): n[top + 9, x] = CL
-        for (y, x) in ((top + 8, 13), (top + 8, 14), (top + 7, 15), (top + 9, 14), (top + 10, 15)): put(y, x, CL, True)
+        xs = [x for x in range(16) if a[r1, x] != 0 or a[r2, x] != 0]
+        for x in range(min(xs) + 1, max(xs)): put(r1, x, LT); put(r2, x, DK)
+        for (y, x, c) in ((r1 - 1, 15, LT), (r1, 15, DK), (r2 + 1, 15, DK)): put(y, x, c)
     elif facing == 'W':
-        for x in range(2, 9):
-            if a[top + 9, x] != 0: n[top + 9, x] = CL
-        for (y, x) in ((top + 9, 9), (top + 9, 10), (top + 8, 11), (top + 8, 12), (top + 7, 13), (top + 10, 12), (top + 10, 13), (top + 11, 14)):
-            put(y, x, CL)
+        xs = [x for x in range(16) if a[r1, x] != 0 or a[r2, x] != 0]
+        for x in range(min(xs) + 1, max(xs) + 1): put(r1, x, LT); put(r2, x, DK)
+        for (y, x, c) in ((r1, 13, OL), (r2, 13, DK), (r1 - 1, 14, LT), (r1, 14, DK), (r1, 15, LT), (r2, 15, DK),
+                          (r2 + 1, 14, DK), (r2 + 2, 15, DK), (r2 + 1, 15, OL)):
+            put(y, x, c)
     else:
-        for x in range(4, 12): n[top + 9, x] = CL
-        for (y, x) in ((top + 10, 7), (top + 11, 7), (top + 12, 6), (top + 10, 8), (top + 11, 9), (top + 12, 9)): n[y, x] = CL
+        xs = [x for x in range(16) if a[r1, x] != 0 or a[r2, x] != 0]
+        for x in range(min(xs) + 1, max(xs)): put(r1, x, LT); put(r2, x, DK)
+        for (y, x, c) in ((r1, 7, OL), (r1, 8, OL), (r2, 7, LT), (r2, 8, LT), (r2 + 1, 6, DK), (r2 + 2, 6, LT), (r2 + 3, 5, DK),
+                          (r2 + 1, 9, DK), (r2 + 2, 9, LT), (r2 + 3, 10, DK)):
+            put(y, x, c)
 
 def frame(a, facing, v, fold=None):
     n = a.copy(); top = int(np.nonzero(a.any(1))[0][0]); cf = top + COAT_FROM[facing]
@@ -72,7 +81,8 @@ def frame(a, facing, v, fold=None):
     # the torch
     def put(y, x, c, over=False):
         if 0 <= y < 32 and 0 <= x < 16 and (over or n[y, x] == 0): n[y, x] = c
-    if fold: blindfold(n, a, facing, top, fold)
+    if fold:
+        n[a == 13] = 12; blindfold(n, a, facing, top, fold)
     # the fiery beads (user 2026-12-08): a small loop hanging from her hand, embers with a white-hot glint
     LOOP = [".EF.", "F..5", "5..F", ".F5.", "..5."]
     code = {'E': 14, 'F': 15, '5': 5}
@@ -92,7 +102,8 @@ if __name__ == '__main__':
         im.save(os.path.join(H, 'out', 'ow_%s.png' % v), transparency=0); out.append(im)
     for style in ('black',):
         sheet = np.concatenate([frame(A0[:, k * 16:k * 16 + 16], FACING[k], 'A', style) for k in range(9)], 1)
-        im = Image.fromarray(sheet.astype(np.uint8), 'P'); im.putpalette([c for p in palette('A') for c in p])
+        pal = palette('A'); pal[13] = (104, 100, 120)
+        im = Image.fromarray(sheet.astype(np.uint8), 'P'); im.putpalette([c for p in pal for c in p])
         im.save(os.path.join(H, 'out', 'ow_A_%s.png' % style), transparency=0)
     big = Image.new('RGB', (144 * 6, 32 * 6 * 3 + 20), (60, 60, 70))
     big.paste(src.convert('RGB').resize((864, 192), Image.NEAREST), (0, 0))
