@@ -14742,7 +14742,7 @@ const struct Item gItemsInfo[] =
     },
 
     [ITEM_RED_BRIDLE] =          // Dreamstone Ruination: The Lost Sheep's reward (user 2026-12-08); description: Claude's draft;
-                                 // icon: the Reins of Unity's until its own is approved; field use when riding is built
+                                 // icon: side-on, as worn (user 2026-12-08: option 3); field use when riding is built
     {
         .name = _("Red Bridle"),
         .price = 0,
@@ -14754,8 +14754,8 @@ const struct Item gItemsInfo[] =
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-        .iconPic = gItemIcon_ReinsOfUnity,
-        .iconPalette = gItemIconPalette_ReinsOfUnity,
+        .iconPic = gItemIcon_RedBridle,
+        .iconPalette = gItemIconPalette_RedBridle,
     },
 
     [ITEM_EELEKTROSSITE] =       // Dreamstone Ruination: Mega Eelektross (icon: Manectite's until it gets its own)

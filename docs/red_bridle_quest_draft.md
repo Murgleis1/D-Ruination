@@ -6,7 +6,7 @@ to the boulder at (46, 25)), the farmer's three states, Bluebell (44, 12), the T
 north of the house, the den scene and boss double (smart wild AI: FLAG_DR_WILD_BOSS_AI as B_SMART_WILD_AI_FLAG, which
 adds CHECK_BAD_MOVE, TRY_TO_FAINT and CHECK_VIABILITY; the double-battle partner flag comes with any double), the hoard,
 the walk out and the white flash into the farmhouse, the reward, Wooly back in the field and Thistle by the hay bales,
-QUEST_THE_LOST_SHEEP (3 steps), ITEM_RED_BRIDLE (key item; the Reins of Unity's icon until its own is approved; no
+QUEST_THE_LOST_SHEEP (3 steps), ITEM_RED_BRIDLE (key item; its icon side-on, as worn: user 2026-12-08, option 3; no
 field use until riding), FLAG_DR_BRIDLE_GUIDE (the tab itself is still to build).
 **Claude's drafts in the build, awaiting the user:** the burrow's line before the quest ("A dark burrow runs down under
 the roots. A rank smell drifts up out of it."), its prompt ("Crawl down into the burrow?"), its line after ("The burrow

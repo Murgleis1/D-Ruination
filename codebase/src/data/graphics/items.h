@@ -1915,6 +1915,8 @@ const u32 gItemIcon_WardingRing[] = INCBIN_U32("graphics/items/icons/warding_rin
 const u32 gItemIconPalette_WardingRing[] = INCBIN_U32("graphics/items/icon_palettes/warding_ring.gbapal.lz");
 const u32 gItemIcon_Wavetreader[] = INCBIN_U32("graphics/items/icons/dr_wavetreader.4bpp.lz");
 const u32 gItemIconPalette_Wavetreader[] = INCBIN_U32("graphics/items/icon_palettes/dr_wavetreader.gbapal.lz");
+const u32 gItemIcon_RedBridle[] = INCBIN_U32("graphics/items/icons/dr_red_bridle.4bpp.lz");
+const u32 gItemIconPalette_RedBridle[] = INCBIN_U32("graphics/items/icon_palettes/dr_red_bridle.gbapal.lz");
 const u32 gItemIcon_BraviaryPass[] = INCBIN_U32("graphics/items/icons/braviary_pass.4bpp.lz");
 const u32 gItemIconPalette_BraviaryPass[] = INCBIN_U32("graphics/items/icon_palettes/braviary_pass.gbapal.lz");
 
