@@ -12,6 +12,7 @@ Stairs: row 6 of each stair is MB_NON_ANIMATED_DOOR: stepping onto it going up f
 arriving on it from the town the player faces south and takes one step down (the climb carries on).
 Doors: the Tavern (28, 16) and the lab (47, 12), non-animated.
 Water: MonoMyth's 8-frame water over every water pixel (harbour_water.py).
+Palms and driftwood: beach_patch.py, applied after the build.
 Usage: python3 tools/art/pelluca/build_harbour.py   (then make)"""
 import os, sys, json
 import numpy as np
@@ -22,6 +23,7 @@ import waterfront_mock as M
 import mapbuild as MB
 import tilequant as TQN
 import harbour_water as HW
+import beach_patch as BP
 C = MB.C
 S = 16
 NAME, LAYOUT, MAPID = 'PellucaHarbour', 'LAYOUT_PELLUCA_HARBOUR', 'MAP_PELLUCA_HARBOUR'
@@ -180,6 +182,7 @@ def main():
     MB.write(b, NAME, LAYOUT, ('pelluca_harbour_tiles', 'PellucaHarbourTiles'), ('pelluca_harbour', 'PellucaHarbour'), mapj,
              border=[border] * 4, after_layout='LAYOUT_PELLUCA_CITY', after_map='PellucaCity')
     HW.wire(runs)
+    BP.apply()                  # (2026-12-07: the palms and the driftwood, laid over the built beach: beach_patch.py)
     print('harbour built: tiles', len(b['tiles']), 'metatiles', len(b['meta']), 'palettes', len(b['pals']))
 
 if __name__ == '__main__':
