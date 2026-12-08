@@ -150,7 +150,12 @@ A new tab in the PokéLog, after the index, in the same vellum style.
   a **hollow tick** when the player **owns one in the PC** but not in the party.
 - **SELECT** switches the list between *all seen* and *bridle only*.
 - **A** opens the species' normal PokéLog page, which also gets the bridle mark beside its name.
-- **The rule for "can be bridled"** (proposed, the size cut-off): **at least 0.8 m tall and at least 25 kg**, and not
+- **The rule, revised by the user (2026-12-08): "you can't just bridle anything. It has to be big enough to ride and
+  it needs four legs. So stantler, tauroses, girafarigs, ursalunas, garchomp, etc."** Four legs = the Pokédex body
+  shape "quadruped" (PokeAPI shape 8); with the size cut-off (0.8 m, 25 kg) that is about 111 species (default forms;
+  list: tools/art/riding/, to come). Not four-legged by the Pokédex: Garchomp, Miltank, Ursaring, Arctibax and
+  Baxcalibur ("upright"), so the user decides whether any go in as exceptions.
+- **The earlier rule** (superseded; the size cut-off): **at least 0.8 m tall and at least 25 kg**, and not
   in the Human-Like, Amorphous, Mineral, Water 2 or Water 3 egg groups (no riding Machamp, Golett or Wailord). That
   gives about 478 species, then a short hand-checked list of exceptions both ways (a few big ones that make no sense to
   ride, and a few smaller ones that obviously should). Pikachu no; Ursaring and Arctibax yes, as the user said.
