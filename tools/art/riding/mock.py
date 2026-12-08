@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import rider
 G = '/home/claude/repo/codebase/graphics/pokemon/'
-MOUNTS = [('Miltank', 'miltank'), ('Paldean Tauros (Aqua)', 'tauros/paldea_aqua'), ('Stantler', 'stantler')]
+MOUNTS = [('Absol', 'absol'), ('Paldean Tauros (Aqua)', 'tauros/paldea_aqua'), ('Stantler', 'stantler')]
 RP = rider.palette()
 
 def mon(d):
@@ -28,40 +28,51 @@ def over(dst, src, x, y):
 
 DIRS = [('down', 0, False), ('up', 2, False), ('left', 4, False), ('right', 4, True)]
 OSR = np.array(Image.open(rider.OSRID))
-HIP = 26                                      # Osrid's frame row where his trousers start (his seat)
-BACK = 2                                      # how far toward the mount's rear he sits ("slightly back")
+CHIN, WAIST = 21, 25                          # Osrid's frame rows: his chin; the last row of his coat (above his legs)
+# Side-on he sits with his knee bent forward and his boot tucked against the flank (the user's reference,
+# pkmn_tauros2.png); his own frame to the waist, the bent leg drawn in his trouser colours (2 dark, 7 grey, 1 outline)
+LEG = """
+...1222BB1721...
+..12777222221...
+..1272211111....
+..1271..........
+..11111.........
+"""
 
-def seat(m, direction):
-    """the middle of the mount's back, from its own standing frame. left/right: the body's middle column moved BACK
-    toward its rear, y the top of the back there; up: the middle, 40% down (behind the head); down: the middle, 30%
-    down (he is behind its head)"""
-    op = m[..., 3] > 0; ys, xs = np.where(op); top, bot, l, r = ys.min(), ys.max(), xs.min(), xs.max()
-    cx = (l + r + 1) // 2
-    if direction == 'down': return cx, top + int((bot - top) * 0.3)
-    if direction == 'up': return cx, top + int((bot - top) * 0.45)
-    sx = cx + (BACK if direction == 'left' else -BACK)
-    col = np.where(op[:, sx])[0]
-    return sx, (col.min() if len(col) else top)
+def rider_frame(direction):
+    of = dict(down=0, up=1, left=2, right=2)[direction]
+    f = OSR[:, of * 16:of * 16 + 16].copy()
+    f[WAIST + 1:] = 0                                            # no legs: hidden in the mount (down/up)
+    if direction in ('left', 'right'):
+        rows = [r for r in LEG.strip('\n').split('\n')]
+        for i, r in enumerate(rows):
+            for x, c in enumerate(r):
+                if c != '.': f[WAIST + i, x] = rider.CH.index(c)
+    return f
 
 def compose(d, direction, step):
-    """user 2026-12-08: "place his normal sprite slightly leaned up and back on the direct center/back of four
-    legged Pokemon": Osrid's own standing frame, unchanged, his seat on the middle of the back, a little to the rear;
-    facing down he is behind the mount (its head in front of him); he bobs a pixel with its step"""
+    """after the user's reference (pkmn_tauros2.png): he sits low and well forward, the mount's body hiding his legs.
+    down: behind the mount, his chin level with the top of its head; up: over it, his shoulders over its head, its
+    back and rump below him; left/right: over its shoulders, his waist sunk to half its height, the knee bent"""
     a, pal = mon(d); fi = dict(down=0, up=2, left=4, right=4)[direction] + step
     m = rgba(a[:, fi * 32:fi * 32 + 32], pal)
     m0 = rgba(a[:, (fi - step) * 32:(fi - step) * 32 + 32], pal)
     flip = direction == 'right'
     if flip: m, m0 = m[:, ::-1], m0[:, ::-1]
-    of = dict(down=0, up=1, left=2, right=2)[direction]
-    r = rgba(OSR[:, of * 16:of * 16 + 16], RP)
+    r = rgba(rider_frame(direction), RP)
     if flip: r = r[:, ::-1]
-    sx, sy = seat(m0, direction)
+    op = m0[..., 3] > 0; ys, xs = np.where(op); top, bot, l, rr = ys.min(), ys.max(), xs.min(), xs.max()
+    cx, h = (l + rr + 1) // 2, bot - top
     canvas = np.zeros((48, 32, 4), np.uint8)
-    rx, ry = sx - 8, 16 + sy - HIP + step
     if direction == 'down':
-        over(canvas, r, rx, ry); over(canvas, m, 0, 16)
+        over(canvas, r, cx - 8, 16 + top + 3 - CHIN + step); over(canvas, m, 0, 16)
+    elif direction == 'up':
+        over(canvas, m, 0, 16); over(canvas, r, cx - 8, 16 + top + 7 - CHIN + step)
     else:
-        over(canvas, m, 0, 16); over(canvas, r, rx, ry)
+        # his face's front edge a third of the way back along the body, so its head stays clear in front of him
+        w = rr - l
+        x = l + int(w * 0.38) - 1 if direction == 'left' else rr - int(w * 0.38) + 1 - 15
+        over(canvas, m, 0, 16); over(canvas, r, x, 16 + top + int(h * 0.55) - WAIST + step)
     return canvas
 
 def flat(c, bg=(152, 200, 120)):
@@ -84,7 +95,7 @@ if __name__ == '__main__':
     for y in range(10):
         for x in range(15): bg[y * 16:y * 16 + 16, x * 16:x * 16 + 16] = ts.metatile(int(cells[y0 + y, x0 + x]) & 0x3FF)
     sc = bg.copy()
-    for (d, dn, px, py) in (('tauros/paldea_aqua', 'left', 8, 96), ('miltank', 'right', 70, 64), ('stantler', 'down', 196, 4)):
+    for (d, dn, px, py) in (('tauros/paldea_aqua', 'left', 8, 96), ('absol', 'right', 70, 64), ('stantler', 'down', 196, 4)):
         c = compose(d, dn, 0); h = c.shape[0]
         for yy in range(h):
             for xx in range(32):
@@ -92,5 +103,5 @@ if __name__ == '__main__':
     S.paste(Image.fromarray(sc).resize((480, 320), 0), (220, 3 * 210 + 40 - 4)) if False else None
     S2 = Image.new('RGB', (S.width, S.height + 340), (36, 36, 44)); S2.paste(S, (0, 0))
     S2.paste(Image.fromarray(sc).resize((480, 320), 0), (220, S.height + 10)); ImageDraw.Draw(S2).text((8, S.height + 150), 'in scene (2x), Route 11', fill=(255, 230, 140))
-    S2.save('/home/claude/repo/assets/riding/mock_v2.png')
+    S2.save('/home/claude/repo/assets/riding/mock_v3.png')
     print('ok')
