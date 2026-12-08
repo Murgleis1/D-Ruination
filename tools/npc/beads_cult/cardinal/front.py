@@ -1,4 +1,4 @@
-"""The Beads Cult's Cardinal, battle front (user 2026-12-08; a woman, as MonoMyth's female Bug Punks Elytra and Thorax who share this pic): MonoMyth's Bug Punk (trainer pic 136, Bug Punk Abdo)
+"""The Beads Cult's Cardinal, battle front (user 2026-12-08; a woman, as MonoMyth's female Bug Punks Elytra and Thorax who share this pic): MonoMyth's Bug Punk (trainer pic 136, Bug Punks Elytra, Abdo, Thorax)
 reworked: a loop of fiery beads hanging from her hand in place of the bug box (user, superseding a torch), dark purple hair, thinner glasses, and the clothes in the
 higher ranks' colours, orange with light yellow / beige and a little red trim. The coat's two hanging flaps are drawn
 two ways for the user to pick: A as flame tails (red and orange), B as beige lining edged in red.
@@ -42,7 +42,7 @@ def build(variant):
     # the hair: the dark greens flooded from the crown, never through a pixel touching the coat's light greens
     touch = greens_dark & dilate4(coat_core)
     hair = np.zeros_like(greens_dark); stack = [(y, x) for y in range(0, 4) for x in range(64) if greens_dark[y, x]]
-    # (and from the long locks the raised hand cuts off: down his left side, and over his right shoulder)
+    # (and from the long locks the raised hand cuts off: down her left side, and over her right shoulder)
     stack += [(y, x) for y in range(12, 32) for x in range(47, 60) if greens_dark[y, x]]
     stack += [(y, x) for y in range(15, 25) for x in range(17, 24) if greens_dark[y, x]]
     seen = np.zeros_like(hair)
@@ -114,7 +114,7 @@ def build(variant):
         x, y = int(round(cx + 1.25 * rx * math.sin(t))), int(round(cy - ry * math.cos(t))) - 1
         for (dy, c) in ((0, 5), (-1, 7), (-2, 6), (-3, 5)):
             if n[y + dy, x] == 0: n[y + dy, x] = c
-    # thinner glasses (user 2026-12-08, twice: "thinner"; a dark line with glints "doesn't look right"): his own
+    # thinner glasses (user 2026-12-08, twice: "thinner"; a dark line with glints "doesn't look right"): her own
     # style kept, white lenses in a dark frame, but one row of lens instead of two (the frame's top drops a row)
     for x in range(26, 38):
         if A0[8, x] == 1 and 28 <= x <= 36: n[8, x] = 12 if x not in (28, 36) else 1
