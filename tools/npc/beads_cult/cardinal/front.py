@@ -1,5 +1,5 @@
 """The Beads Cult's Cardinal, battle front (user 2026-12-08): MonoMyth's Bug Punk (trainer pic 136, Bug Punk Abdo)
-reworked: a torch in his hand in place of the bug box, dark purple hair, thinner glasses, and the clothes in the
+reworked: a loop of fiery beads hanging from his hand in place of the bug box (user, superseding a torch), dark purple hair, thinner glasses, and the clothes in the
 higher ranks' colours, orange with light yellow / beige and a little red trim. The coat's two hanging flaps are drawn
 two ways for the user to pick: A as flame tails (red and orange), B as beige lining edged in red.
 Writes out/front_A.png, out/front_B.png (64x64, indexed, 15 colours + the transparent corner)."""
@@ -75,40 +75,52 @@ def build(variant):
     n[(inner | cuff) & np.isin(n, (6, 7))] = 5
     n[box] = 0
     n[(Y >= 17) & (Y <= 23) & (X <= 15) & (a == 10)] = 12            # (the hand closed where the handle was)
-    # the torch: a shaft through the hand, a pitch-soaked head above it, the flame
-    for y in range(13, 34):
-        for x in (11, 12):
-            if y >= 24 or n[y, x] == 0: n[y, x] = 15 if x == 11 else 8
-        for x in (10, 13):
-            if n[y, x] == 0: n[y, x] = 1
-    n[34, 10:14] = [0, 1, 1, 0]
-    for y in range(12, 16):
-        n[y, 9:15] = [1, 15, 4, 15, 4, 1] if y % 2 else [1, 4, 15, 4, 15, 1]
-    flame = ["....1....",
-             "...151...",
-             "...1571..",
-             "..15761..",
-             ".157671..",
-             ".1576751.",
-             "1576967751"[:9],
-             "157699675",
-             "157699751",
-             "15769751.",
-             ".157751..",
-             "..1551..."]
-    code = {'.': None, '1': 1, '5': 5, '7': 7, '6': 6, '9': 10}
-    for dy, row in enumerate(flame):
-        for dx, ch in enumerate(row):
-            c = code[ch]
-            if c is not None and n[1 + dy, 7 + dx] == 0: n[1 + dy, 7 + dx] = c
-    # thinner glasses (rows 8-11 of the face, x 28-36): his were two tall white lenses in a heavy frame; now a slim
-    # pair, one dark line across each eye with a glint, the eyes under them, brows above, cheeks below
-    G = {8: {28: 4, 29: 4, 30: 12, 31: 12, 32: 12, 33: 4, 34: 4, 35: 4},
-         9: {28: 1, 29: 10, 30: 1, 31: 1, 32: 1, 33: 1, 34: 10, 35: 1},
-         10: {28: 12, 29: 4, 30: 12, 31: 11, 32: 12, 33: 12, 34: 4, 35: 12},
-         11: {28: 12, 29: 11, 33: 11, 34: 11, 35: 11}}
-    for y, row in G.items():
-        for x, c in row.items(): n[y, x] = c
+    # the fiery beads (user 2026-12-08: "have him hold a ring of fiery beads instead of a torch"): a loop of beads
+    # hanging from his fist, the way MonoMyth's trainers hang a thing from the hand (its #16 holds a lantern by the
+    # handle, the fingers over it): a dark cord, each bead an ember (red rim, orange, a gold core) and a few licking
+    # flames, the heaviest bead at the bottom
+    import math
+    cx, cy, rx, ry = 9.5, 31.0, 5.5, 8.0           # (the loop's top runs up into the fist at row 23)
+    for k in range(200):                            # the cord, dark, under the beads
+        t = 2 * math.pi * k / 200; x, y = int(round(cx + rx * math.sin(t))), int(round(cy - ry * math.cos(t)))
+        if y >= 22 and n[y, x] in (0,): n[y, x] = 8
+    BEAD = [".11.",
+            "1671",
+            "1751",
+            ".11."]
+    code = {'1': 1, '5': 5, '6': 6, '7': 7}
+    NB = 10
+    for k in range(NB):
+        t = 2 * math.pi * (k + 0.5) / NB
+        x0, y0 = cx + rx * math.sin(t), cy - ry * math.cos(t)
+        if y0 < 24: continue                        # (hidden in the fist)
+        X, Y = int(round(x0 - 1.5)), int(round(y0 - 1.5))
+        for dy, row in enumerate(BEAD):
+            for dx, ch in enumerate(row):
+                if ch != '.': n[Y + dy, X + dx] = code[ch]
+        if k in (2, 7): n[Y + 1, X + 1] = 10        # (two burn white-hot)
+    # the heavy bead at the bottom and its flame tassel
+    bx, by = int(round(cx)), int(round(cy + ry)) + 2
+    for dy in range(-2, 3):
+        for dx in range(-2, 3):
+            d2 = dx * dx + dy * dy
+            if d2 <= 5: n[by + dy, bx + dx] = 1 if d2 >= 5 else (5 if d2 >= 4 else (7 if d2 >= 2 else 6))
+    n[by - 1, bx - 1] = 10
+    for (dy, dx, c) in ((3, -1, 1), (3, 0, 7), (3, 1, 1), (4, -1, 1), (4, 0, 5), (4, 1, 1), (5, 0, 1)):
+        n[by + dy, bx + dx] = c
+    # little flames licking up off three beads
+    for k in (1, 3, 8):
+        t = 2 * math.pi * (k + 0.5) / NB
+        x, y = int(round(cx + 1.25 * rx * math.sin(t))), int(round(cy - ry * math.cos(t))) - 1
+        for (dy, c) in ((0, 5), (-1, 7), (-2, 6), (-3, 5)):
+            if n[y + dy, x] == 0: n[y + dy, x] = c
+    # thinner glasses (user 2026-12-08, twice: "thinner"; a dark line with glints "doesn't look right"): his own
+    # style kept, white lenses in a dark frame, but one row of lens instead of two (the frame's top drops a row)
+    for x in range(26, 38):
+        if A0[8, x] == 1 and 28 <= x <= 36: n[8, x] = 12 if x not in (28, 36) else 1
+        if A0[9, x] == 10: n[9, x] = 1
+        if A0[10, x] == 10: n[10, x] = 10
+    n[8, 30] = 4; n[9, 30:33] = 1; n[10, 30:33] = [1, 11, 1]
     return n
 
 if __name__ == '__main__':

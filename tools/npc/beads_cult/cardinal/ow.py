@@ -1,7 +1,7 @@
 """The Beads Cult's Cardinal, overworld walker (user 2026-12-08): MonoMyth's Bug Punk walker (its overworld sprite
 548, catalogue #234 in tools/monomyth/mm_overworld.py) reworked like the front (front.py): dark purple hair, slimmer
 glasses, an orange coat, beige trousers, red trim, the flaps A (flame tails: red) or B (beige edged red), and a
-torch in his right hand (S: the image's left; N: its right; W: over the far shoulder). Emerald's 9 frames, 16x32.
+loop of fiery beads hanging from his hand. Emerald's 9 frames, 16x32.
 Writes out/ow_A.png, out/ow_B.png (indexed, 144x32)."""
 import os
 import numpy as np
@@ -53,17 +53,15 @@ def frame(a, facing, v):
     # the torch
     def put(y, x, c, over=False):
         if 0 <= y < 32 and 0 <= x < 16 and (over or n[y, x] == 0): n[y, x] = c
-    R = 6 if v == 'A' else 5                         # (the flame's red)
-    FLAME = [(-1, [(0, 3)]), (0, [(-1, 3), (0, R), (1, 3)]), (1, [(-1, R), (0, 14), (1, R)]),
-             (2, [(-1, 14), (0, 12), (1, 14)]), (3, [(-1, 3), (0, 14), (1, 3)]), (4, [(0, 9)])]
-    if facing in ('S', 'N'):
-        sx = 1 if facing == 'S' else 14; f0 = top + 3
-        for y in range(f0 + 5, top + 15): put(y, sx, 8, over=True)
-    else:
-        sx = 13; f0 = top + 1
-        for y in range(f0 + 5, top + 13): put(y, sx, 8)
-    for dy, row in FLAME:
-        for dx, c in row: put(f0 + dy, sx + dx, c, over=True)
+    # the fiery beads (user 2026-12-08): a small loop hanging from his hand, embers with a white-hot glint
+    LOOP = [".EF.", "F..5", "5..F", ".F5.", "..5."]
+    code = {'E': 14, 'F': 15, '5': 5}
+    x0, y0 = {'S': (0, top + 15), 'N': (12, top + 15), 'W': (1, top + 15)}[facing]
+    for dy, row in enumerate(LOOP):
+        for dx, ch in enumerate(row):
+            if ch != '.': put(y0 + dy, x0 + dx, code[ch], over=True)
+    put(y0, x0 + 1, 12, over=True)
+    put(y0 - 1, x0 + 2, 8, over=True)                  # (the cord up into the hand)
     return n
 
 if __name__ == '__main__':
