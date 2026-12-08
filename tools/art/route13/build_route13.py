@@ -61,3 +61,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+    if True:
+        sys.path.insert(0, '/home/claude/repo/tools/audit'); import ch1_env_fixes   # (Chapter 1 audit fix, 2026-12-07)
+        print('route13_bridge:', ch1_env_fixes.FIXES['route13_bridge']())
