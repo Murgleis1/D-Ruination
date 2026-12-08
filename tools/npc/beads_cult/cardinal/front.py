@@ -36,7 +36,29 @@ def dilate(m, r):
 def dilate4(m):
     p = np.pad(m, 1); return m | p[:-2, 1:-1] | p[2:, 1:-1] | p[1:-1, :-2] | p[1:-1, 2:]
 
-def build(variant):
+def blindfold(n, style):
+    """The Beads Cardinals' blindfold (user 2026-12-08: "part of their training, to see into the essence of fire
+    without being distracted by light and to hone their battle senses. Think demon hunters from Warcraft III"), in
+    place of the glasses: a cloth band across the eyes, rows 8-11 (an outline above and below two rows of cloth), from
+    the hair at the left edge of the face to a knot behind the right ear, its two tails hanging down over her hair."""
+    hi, mid, lo = {'red': (7, 5, 8), 'black': (4, 4, 1)}[style]
+    # the band hugs the face (x 26-37): it runs into her hair at the left, where it goes round the back of her head
+    for x in range(26, 38):
+        n[8, x] = 1; n[11, x] = 1
+        n[9, x] = mid; n[10, x] = lo if x in (26, 27, 33, 34) else mid   # (plain cloth, shadowed where it creases)
+    n[9, 29] = hi; n[9, 30] = hi                         # (one catch of light)
+    # the knot, just behind the right side of her face, and its two tails falling down behind her hair
+    KNOT = {(8, 38): 1, (9, 38): mid, (10, 38): lo, (11, 38): 1, (8, 39): 1, (9, 39): hi, (10, 39): mid, (11, 39): 1,
+            (9, 40): 1, (10, 40): 1}
+    TAILS = [(12, 39), (13, 39), (14, 40), (15, 40), (16, 41), (17, 41)], [(12, 40), (13, 41), (14, 41), (15, 42), (16, 42)]
+    for (y, x), c in KNOT.items(): n[y, x] = c
+    for t, tail in enumerate(TAILS):
+        for i, (y, x) in enumerate(tail):
+            n[y, x] = mid if t == 0 else lo
+            if n[y, x + 1] not in (5, 7, 8): n[y, x + 1] = 1 if t == 1 else n[y, x + 1]
+        y, x = tail[-1]; n[y + 1, x] = 1
+
+def build(variant, fold=None):
     a = A0.copy(); n = np.zeros_like(a); Y, X = np.mgrid[0:64, 0:64]
     greens_dark = np.isin(a, (2, 8)); coat_core = np.isin(a, (6, 9))
     # the hair: the dark greens flooded from the crown, never through a pixel touching the coat's light greens
@@ -114,19 +136,25 @@ def build(variant):
         x, y = int(round(cx + 1.25 * rx * math.sin(t))), int(round(cy - ry * math.cos(t))) - 1
         for (dy, c) in ((0, 5), (-1, 7), (-2, 6), (-3, 5)):
             if n[y + dy, x] == 0: n[y + dy, x] = c
-    # thinner glasses (user 2026-12-08, twice: "thinner"; a dark line with glints "doesn't look right"): her own
-    # style kept, white lenses in a dark frame, but one row of lens instead of two (the frame's top drops a row)
-    for x in range(26, 38):
-        if A0[8, x] == 1 and 28 <= x <= 36: n[8, x] = 12 if x not in (28, 36) else 1
-        if A0[9, x] == 10: n[9, x] = 1
-        if A0[10, x] == 10: n[10, x] = 10
-    n[8, 30] = 4; n[9, 30:33] = 1; n[10, 30:33] = [1, 11, 1]
+    if fold:
+        blindfold(n, fold)
+    else:
+        # thinner glasses (user 2026-12-08, twice: "thinner"; a dark line with glints "doesn't look right"): her own
+        # style kept, white lenses in a dark frame, but one row of lens instead of two (the frame's top drops a row)
+        for x in range(26, 38):
+            if A0[8, x] == 1 and 28 <= x <= 36: n[8, x] = 12 if x not in (28, 36) else 1
+            if A0[9, x] == 10: n[9, x] = 1
+            if A0[10, x] == 10: n[10, x] = 10
+        n[8, 30] = 4; n[9, 30:33] = 1; n[10, 30:33] = [1, 11, 1]
     return n
 
 if __name__ == '__main__':
     for v in 'AB':
         n = build(v)
         im = Image.fromarray(n.astype(np.uint8), 'P'); im.putpalette([c for p in PAL for c in p]); im.save(os.path.join(H, 'out', 'front_%s.png' % v), transparency=0)
+    for style in ('red', 'black'):                  # (the blindfold options, on flaps A, the user's pick)
+        n = build('A', style)
+        im = Image.fromarray(n.astype(np.uint8), 'P'); im.putpalette([c for p in PAL for c in p]); im.save(os.path.join(H, 'out', 'front_A_%s.png' % style), transparency=0)
     sheet = Image.new('RGB', (64 * 6 * 3 + 40, 64 * 6), (60, 60, 70))
     sheet.paste(src.convert('RGB').resize((384, 384), Image.NEAREST), (0, 0))
     for i, v in enumerate('AB'):

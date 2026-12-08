@@ -30,7 +30,23 @@ def palette(v):
     p[5], p[6] = ((128, 26, 24), (200, 46, 40)) if v == 'A' else ((200, 46, 40), (250, 238, 198))
     return p
 
-def frame(a, facing, v):
+def blindfold(n, a, facing, top, style):
+    """The blindfold (user 2026-12-08) at walker size: the glasses' row and the one above become the band across
+    the face (S, W), the knot and a tail at the back of the head (N, and behind her for W)."""
+    mid, lo = {'red': (6, 5), 'black': (9, 3)}[style]
+    if facing == 'S':
+        for x in range(3, 13):
+            if a[top + 9, x] not in (0, 3): n[top + 9, x] = mid
+            if a[top + 8, x] in (10, 7, 13, 12): n[top + 8, x] = lo
+    elif facing == 'W':
+        for x in range(2, 9):
+            if a[top + 9, x] not in (0,): n[top + 9, x] = mid
+        for (y, x) in ((top + 9, 10), (top + 9, 11), (top + 10, 11), (top + 11, 12)): n[y, x] = lo
+    else:
+        for x in range(5, 11): n[top + 9, x] = mid
+        for (y, x) in ((top + 10, 7), (top + 11, 7), (top + 10, 8), (top + 11, 8), (top + 12, 8)): n[y, x] = lo
+
+def frame(a, facing, v, fold=None):
     n = a.copy(); top = int(np.nonzero(a.any(1))[0][0]); cf = top + COAT_FROM[facing]
     Y = np.arange(32)[:, None] * np.ones((1, 16), int)
     coat = Y >= cf
@@ -42,17 +58,18 @@ def frame(a, facing, v):
             for x in range(1, 15):
                 if n[y, x] in (14, 15) and (a[y, x - 1] == 9 or a[y, x + 1] == 9): n[y, x] = 6 if v == 'A' else 5
         # slim glasses: one glint per lens, the other pixel the face
-        for y in range(top + 8, top + 11):
+        for y in (range(top + 8, top + 11) if not fold else ()):
             for x in range(15):
                 if a[y, x] == 12 and a[y, x + 1] == 12:
                     n[y, x if x < 8 else x + 1] = 10
-    if facing == 'W':
+    if facing == 'W' and not fold:
         for y in range(top + 8, top + 12):
             for x in range(15):
                 if a[y, x] == 12 and a[y, x + 1] == 12: n[y, x + 1] = 10
     # the torch
     def put(y, x, c, over=False):
         if 0 <= y < 32 and 0 <= x < 16 and (over or n[y, x] == 0): n[y, x] = c
+    if fold: blindfold(n, a, facing, top, fold)
     # the fiery beads (user 2026-12-08): a small loop hanging from her hand, embers with a white-hot glint
     LOOP = [".EF.", "F..5", "5..F", ".F5.", "..5."]
     code = {'E': 14, 'F': 15, '5': 5}
@@ -70,6 +87,10 @@ if __name__ == '__main__':
         sheet = np.concatenate([frame(A0[:, k * 16:k * 16 + 16], FACING[k], v) for k in range(9)], 1)
         im = Image.fromarray(sheet.astype(np.uint8), 'P'); im.putpalette([c for p in palette(v) for c in p])
         im.save(os.path.join(H, 'out', 'ow_%s.png' % v), transparency=0); out.append(im)
+    for style in ('red', 'black'):
+        sheet = np.concatenate([frame(A0[:, k * 16:k * 16 + 16], FACING[k], 'A', style) for k in range(9)], 1)
+        im = Image.fromarray(sheet.astype(np.uint8), 'P'); im.putpalette([c for p in palette('A') for c in p])
+        im.save(os.path.join(H, 'out', 'ow_A_%s.png' % style), transparency=0)
     big = Image.new('RGB', (144 * 6, 32 * 6 * 3 + 20), (60, 60, 70))
     big.paste(src.convert('RGB').resize((864, 192), Image.NEAREST), (0, 0))
     for i, im in enumerate(out): big.paste(im.convert('RGB').resize((864, 192), Image.NEAREST), (0, 202 + i * 202))
