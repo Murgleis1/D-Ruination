@@ -43,7 +43,9 @@ import numpy as np
 if 'lab' in SC:
     # Cadmus's briefing (portraits) and the three starters
     g.restore(BASE); g.run(5)
-    setvar(0x40A1, 0); clearflag(const('FLAG_DR_HIDE_LAB_CADMUS'))
+    # the base save is after the church blast and before the Opal is shown: the lab's on-transition would send
+    # Cadmus to the church (FLAG_DR_HIDE_LAB_CADMUS), so the Opal is marked shown for the briefing as played
+    setvar(0x40A1, 0); setflag(const('FLAG_DR_OPAL_SHOWN')); clearflag(const('FLAG_DR_HIDE_LAB_CADMUS'))
     dr_warp.warp(g, 'PellucaUmbraLab', 4, 9, settle=10)
     for _ in range(4):
         through(16, wait=90); run(150)
