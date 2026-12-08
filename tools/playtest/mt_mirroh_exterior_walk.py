@@ -69,6 +69,8 @@ r = go(g, X, (15, 55), log=lambda *a: None); r2 = go(g, X, (21, 55), log=lambda 
 check('across the new bridge', r and r2, where(g))
 r = go(g, X, (32, 51), log=lambda *a: None); press('DOWN', wait=60); p = where(g)
 check('down the ledge from the foot side', r and p[0][1] >= 53, p)
+press('UP', wait=40); q = where(g)
+check('the ledge cannot be climbed from below (2026-12-07)', q[0] == p[0], (p, q))
 r = go(g, X, (38, 78), log=lambda *a: None); press('DOWN', wait=200); p = where(g); shot('back on Route 13')
 check('back down to Route 13', p[1] != mx and p[0] in ((8, 1), (9, 1)), p)
 print('wild battles run from:', BATTLES[0]); print('ALL OK' if ok_all else 'PROBLEM')

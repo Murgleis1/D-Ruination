@@ -203,7 +203,9 @@ def compose():
     for (x, y) in BRIDGE:
         n = (BRIDGE_SRC[0] + x - 16, BRIDGE_SRC[1] + y - 55)
         img[y * 16:y * 16 + 16, x * 16:x * 16 + 16] = cell_of(dm, *n); solid[y, x] = False; beh[y, x] = 0
-    for (x, y) in LEDGE: solid[y, x] = False; beh[y, x] = MB_JUMP_SOUTH       # (DM's ledge, its behaviour kept)
+    # (DM's ledge, its behaviour kept; solid, 2026-12-07: with no collision it could be walked back up from below. The
+    # jump is checked before collision, so it still hops down from the foot)
+    for (x, y) in LEDGE: solid[y, x] = True; beh[y, x] = MB_JUMP_SOUTH
     x, y = BACK_STAIR; img[y * 16:y * 16 + 16, x * 16:x * 16 + 16] = cell_of(dm, *STAIR_SRC); solid[y, x] = False; beh[y, x] = 0
     # the ladder hole: Dreamstone Mysteries' own (its 1F's ladder at (38, 45)), cut from its cave floor onto the ice
     one = np.array(Image.open(os.path.join(REPO, 'assets', 'mt_mirroh_reference', 'dm_1f.png')).convert('RGB'))
