@@ -380,7 +380,8 @@
 #define OBJ_EVENT_GFX_DR_APPLE_TREE                   357   // the Academy's apple tree, Pelluca (tools/art/academy, user 2026-12-07)
 #define OBJ_EVENT_GFX_OSRID_WAVETREADER               358   // Osrid standing on the Wavetreader, the hack's Surf (tools/art/wavetreader, user 2026-12-07)
 // DR_SLIP_OW gfx end
-#define NUM_OBJ_EVENT_GFX                          359
+#define OBJ_EVENT_GFX_DR_BEADS_CARDINAL              359   // Beads Cult Cardinal, a woman (user 2026-12-08; MonoMyth's Bug Punk reworked, flaps A)
+#define NUM_OBJ_EVENT_GFX                          360
 
 
 // These are dynamic object gfx ids.
@@ -535,6 +536,7 @@
 #define OBJ_EVENT_PAL_TAG_DR_MIRROH_GUARD       0x1139
 #define OBJ_EVENT_PAL_TAG_DR_SCHOLAR            0x113A
 #define OBJ_EVENT_PAL_TAG_DR_ANSELM             0x113B
+#define OBJ_EVENT_PAL_TAG_DR_BEADS_CARDINAL     0x11AB
 #define OBJ_EVENT_PAL_TAG_DR_WALK               0x119E
 #define OBJ_EVENT_PAL_TAG_DR_OSRID_SEATED       0x119F
 // DR_SLIP_OW pal begin (tools/art/armaldo_p/install_ow.py)

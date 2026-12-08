@@ -192,7 +192,8 @@
 #define TRAINER_PIC_DR_ACOLYTE_M          164   // Sword Cult acolyte, male (user 2026-12-01)
 #define TRAINER_PIC_DR_BEADS_M            165   // Beads Cult cultist, male (user 2026-12-01)
 #define TRAINER_PIC_DR_BEADS_F            166   // Beads Cult cultist, female (user 2026-12-01)
-#define TRAINER_PIC_COUNT                 167
+#define TRAINER_PIC_DR_BEADS_CARDINAL     167   // Beads Cult Cardinal, a woman (user 2026-12-08; MonoMyth's Bug Punk reworked, flaps A)
+#define TRAINER_PIC_COUNT                 168
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
@@ -506,8 +507,9 @@
 #define TRAINER_CLASS_NECROMANCER     0x7D   // the Necropolis Trial: Dale and Gram Langerin (user 2026-11-29)
 #define TRAINER_CLASS_ACOLYTE         0x7E   // the Sword Cult's rank and file, Mt. Mirroh (user 2026-12-01)
 #define TRAINER_CLASS_CARDINAL        0x7F   // a masked Cardinal of the Sword Cult: Urbanus, Mt. Mirroh's summit (user 2026-12-01)
+#define TRAINER_CLASS_BEADS_CARDINAL  0x80   // a Cardinal of the Beads Cult, a woman (user 2026-12-08)
 
-#define TRAINER_CLASS_COUNT          0x80
+#define TRAINER_CLASS_COUNT          0x81
 
 #define TRAINER_ENCOUNTER_MUSIC_MALE         0 // standard male encounter music
 #define TRAINER_ENCOUNTER_MUSIC_FEMALE       1 // standard female encounter music

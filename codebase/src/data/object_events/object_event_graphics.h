@@ -642,6 +642,8 @@ const u16 gObjectEventPal_DrDarkFireball[] = INCBIN_U16("graphics/object_events/
 const u16 gObjectEventPal_DrImpactDark[] = INCBIN_U16("graphics/object_events/pics/people/dr_impact_dark.gbapal");
 const u16 gObjectEventPal_DrEdenSlumped[] = INCBIN_U16("graphics/object_events/pics/people/dr_eden_slumped.gbapal");
 const u16 gObjectEventPal_DrEdenCollapsed[] = INCBIN_U16("graphics/object_events/pics/people/dr_eden_collapsed.gbapal");
+const u32 gObjectEventPic_DrBeadsCardinal[] = INCBIN_U32("graphics/object_events/pics/people/dr_beads_cardinal.4bpp");
+const u16 gObjectEventPal_DrBeadsCardinal[] = INCBIN_U16("graphics/object_events/pics/people/dr_beads_cardinal.gbapal");
 // DR_SLIP_OW end
 
 //SHUBUBU
