@@ -50,10 +50,32 @@ def rider_frame(direction):
                 if c != '.': f[WAIST + i, x] = rider.CH.index(c)
     return f
 
-def compose(d, direction, step):
-    """after the user's reference (pkmn_tauros2.png): he sits low and well forward, the mount's body hiding his legs.
-    down: behind the mount, his chin level with the top of its head; up: over it, his shoulders over its head, its
-    back and rump below him; left/right: over its shoulders, his waist sunk to half its height, the knee bent"""
+# ---- the layering (v4; user 2026-12-08: "Osrid is supposed to be in front of Tauros's tails"): the mount is two
+# layers with Osrid between them. BEHIND him: whatever is farther from the camera than his seat; IN FRONT: whatever is
+# nearer. A mask per mount and facing says which pixels are in front (the rest are behind):
+#   down (it faces the camera): its head, horns, antlers, chest and forelegs in front; what rises behind its back
+#        (Paldean Tauros's tails, a mane or tail seen over its back) behind. Default: all in front.
+#   up (it walks away): its head and horns behind him; its rump, tail and hind legs, nearer the camera, in front of his
+#        waist. Default: everything below his waist line in front.
+#   side: he sits over its back with his near leg over its flank; default: none in front (he is drawn over it).
+# Per-mount overrides where the default is wrong, as a rule on the frame's own pixel rows/columns:
+FRONT = {
+    'tauros/paldea_aqua': {'down': lambda x, y: y >= 13},     # its three tails (rows 4-12) curl up behind its back
+}
+
+def front_mask(d, direction, m, waist_y):
+    """which of the mount's pixels (its own 32x32 frame coords) are drawn over Osrid"""
+    rule = FRONT.get(d, {}).get('left' if direction in ('left', 'right') else direction)
+    H, W = m.shape[:2]; op = m[..., 3] > 0
+    if rule: return np.array([[rule(x if direction != 'right' else W - 1 - x, y) for x in range(W)] for y in range(H)]) & op
+    if direction == 'down': return op
+    if direction == 'up': return op & (np.arange(H)[:, None] > waist_y)
+    return np.zeros_like(op)
+
+def compose(d, direction, step, show_mask=False):
+    """after the user's reference (pkmn_tauros2.png), in three layers: the mount behind, Osrid, the mount's nearer
+    parts in front. down: his chin at the top of its head; up: his shoulders over its head; side: his waist sunk to
+    half its height, a third of the way back, the knee bent"""
     a, pal = mon(d); fi = dict(down=0, up=2, left=4, right=4)[direction] + step
     m = rgba(a[:, fi * 32:fi * 32 + 32], pal)
     m0 = rgba(a[:, (fi - step) * 32:(fi - step) * 32 + 32], pal)
@@ -63,16 +85,21 @@ def compose(d, direction, step):
     if flip: r = r[:, ::-1]
     op = m0[..., 3] > 0; ys, xs = np.where(op); top, bot, l, rr = ys.min(), ys.max(), xs.min(), xs.max()
     cx, h = (l + rr + 1) // 2, bot - top
-    canvas = np.zeros((48, 32, 4), np.uint8)
-    if direction == 'down':
-        over(canvas, r, cx - 8, 16 + top + 3 - CHIN + step); over(canvas, m, 0, 16)
-    elif direction == 'up':
-        over(canvas, m, 0, 16); over(canvas, r, cx - 8, 16 + top + 7 - CHIN + step)
+    if direction == 'down': rx, ry = cx - 8, top + 3 - CHIN
+    elif direction == 'up': rx, ry = cx - 8, top + 7 - CHIN
     else:
-        # his face's front edge a third of the way back along the body, so its head stays clear in front of him
         w = rr - l
-        x = l + int(w * 0.38) - 1 if direction == 'left' else rr - int(w * 0.38) + 1 - 15
-        over(canvas, m, 0, 16); over(canvas, r, x, 16 + top + int(h * 0.55) - WAIST + step)
+        rx = l + int(w * 0.38) - 1 if direction == 'left' else rr - int(w * 0.38) + 1 - 15
+        ry = top + int(h * 0.55) - WAIST
+    ry += step
+    fm = front_mask(d, direction, m, ry + WAIST)
+    front = m.copy(); front[~fm] = 0
+    canvas = np.zeros((48, 32, 4), np.uint8)
+    over(canvas, m, 0, 16); over(canvas, r, rx, 16 + ry); over(canvas, front, 0, 16)
+    if show_mask:
+        t = canvas.copy(); sub = t[16:48]
+        sub[fm] = (sub[fm].astype(int) * [1, 0.4, 1, 1] + [120, 0, 120, 0]).clip(0, 255).astype(np.uint8)
+        return t
     return canvas
 
 def flat(c, bg=(152, 200, 120)):
@@ -103,5 +130,5 @@ if __name__ == '__main__':
     S.paste(Image.fromarray(sc).resize((480, 320), 0), (220, 3 * 210 + 40 - 4)) if False else None
     S2 = Image.new('RGB', (S.width, S.height + 340), (36, 36, 44)); S2.paste(S, (0, 0))
     S2.paste(Image.fromarray(sc).resize((480, 320), 0), (220, S.height + 10)); ImageDraw.Draw(S2).text((8, S.height + 150), 'in scene (2x), Route 11', fill=(255, 230, 140))
-    S2.save('/home/claude/repo/assets/riding/mock_v3.png')
+    S2.save('/home/claude/repo/assets/riding/mock_v4.png')
     print('ok')
