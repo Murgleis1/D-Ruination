@@ -3,7 +3,7 @@ voicegroup104::
 	voice_keysplit_all voicegroup003
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
-	voice_directsound 60, 0, DirectSoundWaveData_unknown_koto_high, 255, 0, 206, 242
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0   @ was DirectSoundWaveData_unknown_koto_high (freed 2026-12-09: no song plays it)
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -77,7 +77,7 @@ voicegroup104::
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
-	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_shakuhachi, 255, 0, 255, 204
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0   @ was DirectSoundWaveData_sd90_classical_shakuhachi (freed 2026-12-09: no song plays it)
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1_alt 60, 0, 0, 1, 2, 0, 12, 5
@@ -107,5 +107,5 @@ voicegroup104::
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
-	voice_directsound 60, 0, DirectSoundWaveData_unknown_koto_low, 255, 0, 206, 242
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0   @ was DirectSoundWaveData_unknown_koto_low (freed 2026-12-09: no song plays it)
 

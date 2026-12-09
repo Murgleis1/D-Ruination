@@ -11,7 +11,7 @@ voicegroup129::
 	voice_directsound 60, 0, DirectSoundWaveData_register_noise, 255, 0, 255, 76
 	voice_directsound 60, 0, DirectSoundWaveData_unknown_18, 255, 0, 206, 204
 	voice_directsound 60, 0, DirectSoundWaveData_ethnic_flavours_ohtsuzumi, 255, 0, 206, 38
-	voice_directsound 60, 0, DirectSoundWaveData_ethnic_flavours_hyoushigi, 255, 0, 206, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0   @ was DirectSoundWaveData_ethnic_flavours_hyoushigi (freed 2026-12-09: no song plays it)
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_xylophone, 255, 235, 0, 216
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0

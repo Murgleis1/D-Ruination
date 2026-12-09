@@ -575,9 +575,7 @@ mus_dr_legend_unfolds_group_00:
 	.byte 0x00, 0x3C, 0x00, 0x00
 	.4byte mus_dr_legend_unfolds_sample_04
 	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_05
-	.byte 0xFF, 0x00, 0xFF, 0x00
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_05; freed 2026-12-09: no song plays it)
 	.byte 0x00, 0x3C, 0x00, 0x00
 	.4byte mus_dr_legend_unfolds_sample_06
 	.byte 0xFF, 0x00, 0xFF, 0x00
@@ -599,78 +597,42 @@ mus_dr_legend_unfolds_group_00:
 	.byte 0x00, 0x3C, 0x00, 0xC0
 	.4byte mus_dr_mm_route15_sample_02
 	.byte 0xFF, 0x00, 0xFF, 0xF2
-	.byte 0x00, 0x30, 0x00, 0xAC
-	.4byte mus_dr_legend_unfolds_sample_12
-	.byte 0xFF, 0xD2, 0x4D, 0xCC
-	.byte 0x00, 0x3C, 0x00, 0xCF
-	.4byte mus_dr_legend_unfolds_sample_13
-	.byte 0xFF, 0x7F, 0x00, 0xBC
-	.byte 0x00, 0x33, 0x00, 0xB6
-	.4byte mus_dr_legend_unfolds_sample_12
-	.byte 0xFF, 0xD8, 0x4D, 0xCC
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_14
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x36, 0x00, 0xC0
-	.4byte mus_dr_legend_unfolds_sample_12
-	.byte 0xFF, 0xD8, 0x4D, 0xCC
-	.byte 0x00, 0x3C, 0x00, 0xCF
-	.4byte mus_dr_legend_unfolds_sample_15
-	.byte 0xFF, 0xF2, 0x8D, 0x00
-	.byte 0x00, 0x39, 0x00, 0xC5
-	.4byte mus_dr_legend_unfolds_sample_12
-	.byte 0xFF, 0xD2, 0x4D, 0xCC
-	.byte 0x00, 0x3C, 0x00, 0xCF
-	.4byte mus_dr_legend_unfolds_sample_12
-	.byte 0xFF, 0xCC, 0x4D, 0xCC
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_16
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3E, 0x00, 0xD4
-	.4byte mus_dr_legend_unfolds_sample_12
-	.byte 0xFF, 0xCC, 0x4D, 0xCC
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_17
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_18
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xB1
-	.4byte mus_dr_legend_unfolds_sample_19
-	.byte 0xFF, 0xA5, 0x67, 0xE7
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_12; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_13; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_12; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_14; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_12; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_15; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_12; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_12; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_16; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_12; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_17; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_18; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_19; freed 2026-12-09: no song plays it)
 	.byte 0x00, 0x3C, 0x00, 0xA2
 	.4byte mus_dr_legend_unfolds_sample_20
 	.byte 0xFF, 0x7F, 0x4D, 0xCC
 	.byte 0x00, 0x3F, 0x00, 0x8E
 	.4byte mus_dr_mm_route15_sample_03
 	.byte 0xFF, 0xEB, 0x00, 0xA5
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_22
-	.byte 0xFF, 0x00, 0xFF, 0x00
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_22; freed 2026-12-09: no song plays it)
 	.byte 0x00, 0x3C, 0x00, 0xB6
 	.4byte mus_dr_mm_route15_sample_04
 	.byte 0xFF, 0xF6, 0x00, 0xD8
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_24
-	.byte 0xFF, 0x00, 0xFF, 0x00
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_24; freed 2026-12-09: no song plays it)
 	.byte 0x00, 0x3C, 0x00, 0xB6
 	.4byte mus_dr_mm_route15_sample_04
 	.byte 0xFF, 0xF6, 0x00, 0xD8
 	.byte 0x00, 0x3C, 0x00, 0xC0
 	.4byte mus_dr_mm_route15_sample_04
 	.byte 0x08, 0x00, 0xFF, 0xD8
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_25
-	.byte 0xFF, 0x00, 0xFF, 0x00
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_25; freed 2026-12-09: no song plays it)
 	.byte 0x00, 0x3C, 0x00, 0xD0
 	.4byte mus_dr_legend_unfolds_sample_26
 	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xC0
-	.4byte mus_dr_legend_unfolds_sample_27
-	.byte 0xFF, 0x00, 0xFF, 0xC4
-	.byte 0x00, 0x3C, 0x00, 0xD0
-	.4byte mus_dr_legend_unfolds_sample_28
-	.byte 0xFF, 0x00, 0xFF, 0x00
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_27; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_28; freed 2026-12-09: no song plays it)
 	.byte 0x00, 0x3C, 0x00, 0xC0
 	.4byte mus_dr_mm_route15_sample_01
 	.byte 0xFF, 0x00, 0xFF, 0x00
@@ -746,81 +708,39 @@ mus_dr_legend_unfolds_group_00:
 	.byte 0x00, 0x3C, 0x00, 0xB6
 	.4byte mus_dr_mm_route15_sample_04
 	.byte 0x08, 0x00, 0xFF, 0xD8
-	.byte 0x00, 0x3C, 0x00, 0xDE
-	.4byte mus_dr_legend_unfolds_sample_27
-	.byte 0xFF, 0x00, 0xFF, 0x00
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_27; freed 2026-12-09: no song plays it)
 	.byte 0x00, 0x3C, 0x00, 0xA2
 	.4byte mus_dr_legend_unfolds_sample_26
 	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xA2
-	.4byte mus_dr_legend_unfolds_sample_28
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xDA
-	.4byte mus_dr_legend_unfolds_sample_28
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_35
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_36
-	.byte 0xFF, 0x00, 0xFF, 0x00
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_28; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_28; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_35; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_36; freed 2026-12-09: no song plays it)
 	.byte 0x00, 0x3C, 0x00, 0x00
 	.4byte mus_dr_legend_unfolds_sample_37
 	.byte 0xFF, 0x00, 0xFF, 0x00
 	.byte 0x00, 0x3C, 0x00, 0x00
 	.4byte mus_dr_legend_unfolds_sample_38
 	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_39
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xC0
-	.4byte mus_dr_legend_unfolds_sample_40
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xC0
-	.4byte mus_dr_legend_unfolds_sample_41
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xFC
-	.4byte mus_dr_legend_unfolds_sample_41
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x8E
-	.4byte mus_dr_legend_unfolds_sample_41
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xC0
-	.4byte mus_dr_legend_unfolds_sample_42
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xFC
-	.4byte mus_dr_legend_unfolds_sample_42
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x8E
-	.4byte mus_dr_legend_unfolds_sample_42
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xC0
-	.4byte mus_dr_legend_unfolds_sample_43
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xFC
-	.4byte mus_dr_legend_unfolds_sample_43
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x8E
-	.4byte mus_dr_legend_unfolds_sample_43
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xA7
-	.4byte mus_dr_legend_unfolds_sample_44
-	.byte 0xFF, 0xF2, 0x67, 0xBC
-	.byte 0x00, 0x3C, 0x00, 0xCF
-	.4byte mus_dr_legend_unfolds_sample_44
-	.byte 0xFF, 0xF2, 0x67, 0xBC
-	.byte 0x00, 0x3C, 0x00, 0xA7
-	.4byte mus_dr_legend_unfolds_sample_44
-	.byte 0xFF, 0xA5, 0x67, 0xBC
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_39; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_40; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_41; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_41; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_41; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_42; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_42; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_42; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_43; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_43; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_43; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_44; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_44; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_44; freed 2026-12-09: no song plays it)
 	.byte 0x00, 0x3C, 0x00, 0x98
 	.4byte mus_dr_mm_route15_sample_06
 	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x36, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_17
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x36, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_18
-	.byte 0xFF, 0x00, 0xFF, 0x00
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_17; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_18; freed 2026-12-09: no song plays it)
 	.byte 0x00, 0x3C, 0x00, 0xE8
 	.4byte mus_dr_legend_unfolds_sample_46
 	.byte 0xFF, 0x00, 0xFF, 0x00
@@ -845,90 +765,42 @@ mus_dr_legend_unfolds_group_00:
 	.byte 0x00, 0x3C, 0x00, 0x9D
 	.4byte mus_dr_mm_route15_sample_04
 	.byte 0xFF, 0xEB, 0x00, 0xE7
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_49
-	.byte 0xFF, 0x00, 0xFF, 0x00
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_49; freed 2026-12-09: no song plays it)
 	.byte 0x00, 0x3C, 0x00, 0xB6
 	.4byte mus_dr_mm_route15_sample_04
 	.byte 0xFF, 0xEB, 0x00, 0xE7
 	.byte 0x00, 0x3C, 0x00, 0xB6
 	.4byte mus_dr_mm_route15_sample_04
 	.byte 0x08, 0x00, 0xFF, 0xD8
-	.byte 0x00, 0x3C, 0x00, 0xDE
-	.4byte mus_dr_legend_unfolds_sample_27
-	.byte 0xFF, 0x00, 0xFF, 0x00
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_27; freed 2026-12-09: no song plays it)
 	.byte 0x00, 0x3C, 0x00, 0xA2
 	.4byte mus_dr_legend_unfolds_sample_26
 	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xA2
-	.4byte mus_dr_legend_unfolds_sample_28
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xDA
-	.4byte mus_dr_legend_unfolds_sample_28
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_50
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_51
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_52
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_53
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_54
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xC0
-	.4byte mus_dr_legend_unfolds_sample_55
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xC0
-	.4byte mus_dr_legend_unfolds_sample_56
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xD4
-	.4byte mus_dr_legend_unfolds_sample_57
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xAC
-	.4byte mus_dr_legend_unfolds_sample_58
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xC0
-	.4byte mus_dr_legend_unfolds_sample_59
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_60
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_61
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_62
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_63
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_64
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0xA7
-	.4byte mus_dr_legend_unfolds_sample_44
-	.byte 0xFF, 0xF2, 0x67, 0xBC
-	.byte 0x00, 0x3C, 0x00, 0xCF
-	.4byte mus_dr_legend_unfolds_sample_44
-	.byte 0xFF, 0xF2, 0x67, 0xBC
-	.byte 0x00, 0x3C, 0x00, 0xA7
-	.4byte mus_dr_legend_unfolds_sample_44
-	.byte 0xFF, 0xA5, 0x67, 0xBC
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_28; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_28; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_50; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_51; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_52; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_53; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_54; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_55; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_56; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_57; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_58; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_59; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_60; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_61; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_62; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_63; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_64; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_44; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_44; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_44; freed 2026-12-09: no song plays it)
 	.byte 0x00, 0x3C, 0x00, 0x98
 	.4byte mus_dr_mm_route15_sample_06
 	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_65
-	.byte 0xFF, 0x00, 0xFF, 0x00
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_legend_unfolds_sample_66
-	.byte 0xFF, 0x00, 0xFF, 0x00
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_65; freed 2026-12-09: no song plays it)
+	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused (was mus_dr_legend_unfolds_sample_66; freed 2026-12-09: no song plays it)
 	.byte 0x00, 0x3C, 0x00, 0xE8
 	.4byte mus_dr_legend_unfolds_sample_46
 	.byte 0xFF, 0x00, 0xFF, 0x00
@@ -1525,11 +1397,6 @@ mus_dr_legend_unfolds_sample_04:
 	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_04.bin"
 
 	.align 2
-	.global mus_dr_legend_unfolds_sample_05
-mus_dr_legend_unfolds_sample_05:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_05.bin"
-
-	.align 2
 	.global mus_dr_legend_unfolds_sample_06
 mus_dr_legend_unfolds_sample_06:
 	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_06.bin"
@@ -1555,79 +1422,14 @@ mus_dr_legend_unfolds_sample_10:
 	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_10.bin"
 
 	.align 2
-	.global mus_dr_legend_unfolds_sample_12
-mus_dr_legend_unfolds_sample_12:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_12.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_13
-mus_dr_legend_unfolds_sample_13:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_13.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_14
-mus_dr_legend_unfolds_sample_14:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_14.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_15
-mus_dr_legend_unfolds_sample_15:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_15.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_16
-mus_dr_legend_unfolds_sample_16:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_16.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_17
-mus_dr_legend_unfolds_sample_17:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_17.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_18
-mus_dr_legend_unfolds_sample_18:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_18.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_19
-mus_dr_legend_unfolds_sample_19:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_19.bin"
-
-	.align 2
 	.global mus_dr_legend_unfolds_sample_20
 mus_dr_legend_unfolds_sample_20:
 	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_20.bin"
 
 	.align 2
-	.global mus_dr_legend_unfolds_sample_22
-mus_dr_legend_unfolds_sample_22:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_22.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_24
-mus_dr_legend_unfolds_sample_24:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_24.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_25
-mus_dr_legend_unfolds_sample_25:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_25.bin"
-
-	.align 2
 	.global mus_dr_legend_unfolds_sample_26
 mus_dr_legend_unfolds_sample_26:
 	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_26.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_27
-mus_dr_legend_unfolds_sample_27:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_27.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_28
-mus_dr_legend_unfolds_sample_28:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_28.bin"
 
 	.align 2
 	.global mus_dr_legend_unfolds_sample_30
@@ -1650,16 +1452,6 @@ mus_dr_legend_unfolds_sample_33:
 	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_33.bin"
 
 	.align 2
-	.global mus_dr_legend_unfolds_sample_35
-mus_dr_legend_unfolds_sample_35:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_35.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_36
-mus_dr_legend_unfolds_sample_36:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_36.bin"
-
-	.align 2
 	.global mus_dr_legend_unfolds_sample_37
 mus_dr_legend_unfolds_sample_37:
 	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_37.bin"
@@ -1668,36 +1460,6 @@ mus_dr_legend_unfolds_sample_37:
 	.global mus_dr_legend_unfolds_sample_38
 mus_dr_legend_unfolds_sample_38:
 	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_38.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_39
-mus_dr_legend_unfolds_sample_39:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_39.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_40
-mus_dr_legend_unfolds_sample_40:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_40.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_41
-mus_dr_legend_unfolds_sample_41:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_41.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_42
-mus_dr_legend_unfolds_sample_42:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_42.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_43
-mus_dr_legend_unfolds_sample_43:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_43.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_44
-mus_dr_legend_unfolds_sample_44:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_44.bin"
 
 	.align 2
 	.global mus_dr_legend_unfolds_sample_46
@@ -1713,96 +1475,6 @@ mus_dr_legend_unfolds_sample_47:
 	.global mus_dr_legend_unfolds_sample_48
 mus_dr_legend_unfolds_sample_48:
 	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_48.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_49
-mus_dr_legend_unfolds_sample_49:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_49.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_50
-mus_dr_legend_unfolds_sample_50:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_50.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_51
-mus_dr_legend_unfolds_sample_51:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_51.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_52
-mus_dr_legend_unfolds_sample_52:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_52.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_53
-mus_dr_legend_unfolds_sample_53:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_53.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_54
-mus_dr_legend_unfolds_sample_54:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_54.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_55
-mus_dr_legend_unfolds_sample_55:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_55.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_56
-mus_dr_legend_unfolds_sample_56:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_56.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_57
-mus_dr_legend_unfolds_sample_57:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_57.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_58
-mus_dr_legend_unfolds_sample_58:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_58.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_59
-mus_dr_legend_unfolds_sample_59:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_59.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_60
-mus_dr_legend_unfolds_sample_60:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_60.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_61
-mus_dr_legend_unfolds_sample_61:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_61.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_62
-mus_dr_legend_unfolds_sample_62:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_62.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_63
-mus_dr_legend_unfolds_sample_63:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_63.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_64
-mus_dr_legend_unfolds_sample_64:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_64.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_65
-mus_dr_legend_unfolds_sample_65:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_65.bin"
-
-	.align 2
-	.global mus_dr_legend_unfolds_sample_66
-mus_dr_legend_unfolds_sample_66:
-	.incbin "sound/monomyth/mus_dr_legend_unfolds/mus_dr_legend_unfolds_sample_66.bin"
 
 	.align 2
 	.global mus_dr_legend_unfolds_sample_71

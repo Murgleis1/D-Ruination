@@ -26,33 +26,15 @@ DirectSoundWaveData_sc88pro_timpani::
 DirectSoundWaveData_classical_choir_voice_ahhs::
 	.incbin "sound/direct_sound_samples/classical_choir_voice_ahhs.bin"
 
-	.align 2
-DirectSoundWaveData_sd90_classical_oboe::
-	.incbin "sound/direct_sound_samples/sd90_classical_oboe.bin"
 
-	.align 2
-DirectSoundWaveData_unused_sd90_oboe::
-	.incbin "sound/direct_sound_samples/unused_sd90_oboe.bin"
 
-	.align 2
-DirectSoundWaveData_unused_guitar_separates_power_chord::
-	.incbin "sound/direct_sound_samples/unused_guitar_separates_power_chord.bin"
 
-	.align 2
-DirectSoundWaveData_unused_sc88pro_unison_slap::
-	.incbin "sound/direct_sound_samples/unused_sc88pro_unison_slap.bin"
 
-	.align 2
-DirectSoundWaveData_unknown_snare::
-	.incbin "sound/direct_sound_samples/unknown_snare.bin"
 
 	.align 2
 DirectSoundWaveData_ethnic_flavours_ohtsuzumi::
 	.incbin "sound/direct_sound_samples/ethnic_flavours_ohtsuzumi.bin"
 
-	.align 2
-DirectSoundWaveData_ethnic_flavours_hyoushigi::
-	.incbin "sound/direct_sound_samples/ethnic_flavours_hyoushigi.bin"
 
 	.align 2
 DirectSoundWaveData_sc88pro_rnd_kick::
@@ -82,9 +64,6 @@ DirectSoundWaveData_unknown_close_hihat::
 DirectSoundWaveData_unknown_open_hihat::
 	.incbin "sound/direct_sound_samples/unknown_open_hihat.bin"
 
-	.align 2
-DirectSoundWaveData_unknown_bell::
-	.incbin "sound/direct_sound_samples/unknown_bell.bin"
 
 	.align 2
 DirectSoundWaveData_sc88pro_tambourine::
@@ -126,9 +105,6 @@ DirectSoundWaveData_dance_drums_ride_bell::
 DirectSoundWaveData_sd90_cowbell::
 	.incbin "sound/direct_sound_samples/sd90_cowbell.bin"
 
-	.align 2
-DirectSoundWaveData_unused_heart_of_asia_indian_drum::
-	.incbin "sound/direct_sound_samples/unused_heart_of_asia_indian_drum.bin"
 
 	.align 2
 DirectSoundWaveData_sd90_open_triangle::
@@ -138,17 +114,11 @@ DirectSoundWaveData_sd90_open_triangle::
 DirectSoundWaveData_sc88pro_jingle_bell::
 	.incbin "sound/direct_sound_samples/sc88pro_jingle_bell.bin"
 
-	.align 2
-DirectSoundWaveData_ethnic_flavours_atarigane::
-	.incbin "sound/direct_sound_samples/ethnic_flavours_atarigane.bin"
 
 	.align 2
 DirectSoundWaveData_sc88pro_taiko::
 	.incbin "sound/direct_sound_samples/sc88pro_taiko.bin"
 
-	.align 2
-DirectSoundWaveData_ethnic_flavours_kotsuzumi::
-	.incbin "sound/direct_sound_samples/ethnic_flavours_kotsuzumi.bin"
 
 	.align 2
 DirectSoundWaveData_sc88pro_piano1_48::
@@ -214,17 +184,8 @@ DirectSoundWaveData_sc88pro_flute::
 DirectSoundWaveData_sc88pro_fingered_bass::
 	.incbin "sound/direct_sound_samples/sc88pro_fingered_bass.bin"
 
-	.align 2
-DirectSoundWaveData_unknown_koto_high::
-	.incbin "sound/direct_sound_samples/unknown_koto_high.bin"
 
-	.align 2
-DirectSoundWaveData_sd90_classical_shakuhachi::
-	.incbin "sound/direct_sound_samples/sd90_classical_shakuhachi.bin"
 
-	.align 2
-DirectSoundWaveData_unknown_koto_low::
-	.incbin "sound/direct_sound_samples/unknown_koto_low.bin"
 
 	.align 2
 DirectSoundWaveData_sd90_classical_overdrive_guitar::
@@ -238,9 +199,6 @@ DirectSoundWaveData_sd90_classical_distortion_guitar_high::
 DirectSoundWaveData_sd90_classical_distortion_guitar_low::
 	.incbin "sound/direct_sound_samples/sd90_classical_distortion_guitar_low.bin"
 
-	.align 2
-DirectSoundWaveData_heart_of_asia_gamelan::
-	.incbin "sound/direct_sound_samples/heart_of_asia_gamelan.bin"
 
 	.align 2
 DirectSoundWaveData_sc88pro_church_organ3_low::
@@ -254,9 +212,6 @@ DirectSoundWaveData_sc88pro_church_organ3_high::
 DirectSoundWaveData_unknown_female_voice::
 	.incbin "sound/direct_sound_samples/unknown_female_voice.bin"
 
-	.align 2
-DirectSoundWaveData_unused_unknown_male_voice::
-	.incbin "sound/direct_sound_samples/unused_unknown_male_voice.bin"
 
 	.align 2
 DirectSoundWaveData_sd90_classical_detuned_ep1_low::
@@ -6380,9 +6335,6 @@ DirectSoundWaveData_Phoneme_50::
 DirectSoundWaveData_Phoneme_51::
 	.incbin "sound/direct_sound_samples/phonemes/51.bin"
 
-	.align 2
-DirectSoundWaveData_sc88pro_accordion_duplicate::
-	.incbin "sound/direct_sound_samples/sc88pro_accordion_duplicate.bin"
 
 	.align 2
 DirectSoundWaveData_steinway_b_piano::
@@ -6396,22 +6348,7 @@ DirectSoundWaveData_sd90_classical_whistle::
 DirectSoundWaveData_sd90_enhanced_delay_shaku::
 	.incbin "sound/direct_sound_samples/sd90_enhanced_delay_shaku.bin"
 
-	.align 2
-DirectSoundWaveData_pinball_7_clav::
-	.incbin "sound/direct_sound_samples/pinball_7_clav.bin"
 
-	.align 2
-DirectSoundWaveData_pinball_11_vibraphone::
-	.incbin "sound/direct_sound_samples/pinball_11_vibraphone.bin"
 
-	.align 2
-DirectSoundWaveData_pinball_12_marimba::
-	.incbin "sound/direct_sound_samples/pinball_12_marimba.bin"
 
-	.align 2
-DirectSoundWaveData_pinball_16_drawbar_organ::
-	.incbin "sound/direct_sound_samples/pinball_16_drawbar_organ.bin"
 
-	.align 2
-DirectSoundWaveData_pinball_52_clarinet::
-	.incbin "sound/direct_sound_samples/pinball_52_clarinet.bin"
