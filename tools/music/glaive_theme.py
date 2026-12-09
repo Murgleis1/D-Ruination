@@ -8,12 +8,12 @@ tools/monomyth/port_song.py, the lead and the harmony on our soft pedal piano, a
   BASS=sc88     the game's SC-88 Pro synth bass, its vanilla envelope (255, 252, 0, 115: struck, fading)
   BASS=303      the game's Trinity "30303 mega bass" (a TB-303 style acid bass), its vanilla envelope
                 (255, 178, 180, 165: held)
-Usage: BASS=sc88|303 python3 tools/music/glaive_theme.py [LABEL]       (LABEL defaults to mus_dr_glaive)"""
+Usage: BASS=303|sc88 python3 tools/music/glaive_theme.py [LABEL]   (BASS defaults to 303, the user's pick; LABEL to mus_dr_glaive)"""
 import os, sys, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from voice_swap import ROOT, swap_voice, credit
 LABEL = sys.argv[1] if len(sys.argv) > 1 else 'mus_dr_glaive'
-BASS = os.environ.get('BASS', 'sc88')
+BASS = os.environ.get('BASS', '303')   # user 2026-12-09: "entrance B 303 bass sounds better"
 VOICES = {'sc88': ('DirectSoundWaveData_sc88pro_synth_bass', (255, 252, 0, 115)),
           '303': ('DirectSoundWaveData_trinity_30303_mega_bass', (255, 178, 180, 165))}
 PIANO = '80,81,109,103,104,112'

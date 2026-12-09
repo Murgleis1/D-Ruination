@@ -1,6 +1,6 @@
 @ mus_dr_glaive: MonoMyth song 727 (header 0x98982c0), ported by tools/monomyth/port_song.py
 @ Credit: MonoMyth (its music).
-@ Glaive's entrance theme: tools/music/glaive_theme.py (BASS=sc88), the lead and harmony on our soft pedal piano.
+@ Glaive's entrance theme: tools/music/glaive_theme.py (BASS=303), the lead and harmony on our soft pedal piano.
 
 	.section .rodata
 	.align 2
@@ -404,9 +404,9 @@ mus_dr_glaive_voices:
 	.4byte voicegroup195
 	.4byte mus_dr_glaive_piano_keys
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
-	.byte 0x00, 60, 0, 0   @ program 83: the synth bass (sc88), in place of the wave bass
-	.4byte DirectSoundWaveData_sc88pro_synth_bass
-	.byte 255, 252, 0, 115
+	.byte 0x00, 60, 0, 0   @ program 83: the synth bass (303), in place of the wave bass
+	.4byte DirectSoundWaveData_trinity_30303_mega_bass
+	.byte 255, 178, 180, 165
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
