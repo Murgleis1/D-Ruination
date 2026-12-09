@@ -574,8 +574,9 @@
 #define MUS_DR_LEGEND_UNFOLDS       635 // Dreamstone Ruination: MonoMyth's "A Legend Unfolds" (the museum legend), the whole cold open (user)
 #define MUS_DR_DELIKLAWS            636 // Dreamstone Ruination: Ghost Grey's battle theme (its song 341, a legendary slot), our soft pedal piano for its piano (eerier; user 2026-11-30): the Deliklaws fight
 #define MUS_DR_BARADUS              637 // Dreamstone Ruination: Baradus's theme (user 2026-12-02): Ghost Grey's new-game intro (its song 292) on our soft pedal piano, its melody sung softly an octave up by the female voice. It plays when Baradus enters a major scene and loops until the scene's oppression lifts (on Mt. Mirroh: when Kimaris intervenes)
-#define MUS_DR_KIMARIS              638 // Dreamstone Ruination: Kimaris's triumphant arrival (user 2026-12-02): MonoMyth's song 789 (the music that comes in when Willow appears to fight you), its synths, organ, guitars and sax on our soft pedal piano; drums, bass, strings and brass kept. On Mt. Mirroh's summit it takes over from Baradus's theme when Kimaris intervenes
+#define MUS_DR_KIMARIS              638 // Dreamstone Ruination: Kimaris's triumphant arrival (user 2026-12-02): MonoMyth's song 789 (user 2026-12-09: not Willow's theme), its synths, organ, guitars and sax on our soft pedal piano; drums, bass, strings and brass kept. On Mt. Mirroh's summit it takes over from Baradus's theme when Kimaris intervenes
 #define MUS_DR_NECROPOLIS           639 // Dreamstone Ruination: the Langerin Necropolis (user 2026-12-02): MonoMyth's song 727, ported note for note. The grounds, the catacombs (the frozen lake, the Trial) and Kimaris's chamber
+#define MUS_DR_EDEN                 640 // Dreamstone Ruination: Eden's theme (user 2026-12-09): MonoMyth's song 655, Willow's theme there, its synths, organ, guitar and flutes on our soft pedal piano; drums, noise percussion and bass kept. It comes in when Eden shows up
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 

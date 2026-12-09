@@ -644,6 +644,7 @@ gSongTable::
 	song mus_dr_baradus, 0, 0
 	song mus_dr_kimaris, 0, 0
 	song mus_dr_necropolis, 0, 0
+	song mus_dr_eden, 0, 0
 
 	.align 2
 dummy_song_header:

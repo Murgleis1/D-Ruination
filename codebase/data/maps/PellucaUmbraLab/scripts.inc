@@ -551,7 +551,7 @@ DR_Lab_Theft_7:
 # 289 "data/maps/PellucaUmbraLab/scripts.pory"
 	fadescreen FADE_FROM_BLACK
 # 290 "data/maps/PellucaUmbraLab/scripts.pory"
-	playbgm MUS_ENCOUNTER_AQUA, FALSE
+	playbgm MUS_DR_EDEN, FALSE
 # 291 "data/maps/PellucaUmbraLab/scripts.pory"
 	delay 40
 # 292 "data/maps/PellucaUmbraLab/scripts.pory"

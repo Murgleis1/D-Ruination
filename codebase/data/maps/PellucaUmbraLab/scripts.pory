@@ -287,7 +287,7 @@ script DR_Lab_Theft{
     if (var(VAR_UNUSED_0x4083) == 3){ removeobject(LOCALID_DRL_BALL_TEDD) }
     delay(45)
     fadescreen(FADE_FROM_BLACK)
-    playbgm(MUS_ENCOUNTER_AQUA, FALSE)
+    playbgm(MUS_DR_EDEN, FALSE)              // Eden's theme as she shows herself (user 2026-12-09)
     delay(40)
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
     msgbox(format("...The lamps just went out. It seems we have an uninvited guest."))
