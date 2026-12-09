@@ -3,11 +3,13 @@ sequenced multitrack credited "by Andres Chait"), thinned for the GBA (the user 
 sped up to battle pace. The source is 98 bpm, 4/4 after a one-beat pickup, cleanly on sixteenths.
 
 Form (bars counted after the pickup): 1-8 drums and bass; 9-28 the groove (organ, clav, guitar); 29-40 the sax
-theme; 41-52 the brass section; 53-92 solos (guitar, sax); 93-112 the theme again; 113-140 a vamp. Bar 48's chords
-match bar 20's (0.93), so 21-48 loops cleanly: groove, lead-in, theme, brass. The game plays INTRO, then LOOP.
+theme; 41-52 the brass section; 53-92 solos (guitar, sax); 93-112 the theme again; 113-140 a vamp. The game plays
+INTRO (bars 1-28 with the pickup: drums and bass, the groove, the lead-in) once, then loops LOOP, 29-96 (the theme,
+the brass, the solos, the theme's return: user 2026-12-09, "Bar 1, loop 29-96", "keep the solos"): bar 96's chords
+match bar 28's (0.92), so it closes back into 29. (A shorter loop, 21-48, also closes: bar 48 matches bar 20.)
 Parts kept (the clav and both guitars are dropped: they made it busy):
-  lead     the melody: the sax, and the guitar in the bars where the sax is silent (it carries the tune before
-           the sax enters), every channel of each (the second channels hold bent scoops), the top note where two
+  lead     the melody: the sax, the electric guitar's solos where the sax is silent, the guitar's tune (before the
+           sax enters) where both are, every channel of each (the second channels hold bent scoops), the top note where two
            sound together; each note with its own channel's bends (range 8 semitones)        Odyssey's synth lead (80)
   echo     the lead again, 10 engine ticks later, quieter, panned the other way and a hair sharp, both with a light
            delayed vibrato: how MonoMyth, Ghost Grey, Crown and Odyssey make their battle leads full    (80)
@@ -25,10 +27,10 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 SRC = os.path.join(ROOT, 'assets', 'music', 'src', 'curves_ahead.mid')
 OUT = os.path.join(ROOT, 'codebase', 'sound', 'songs', 'midi', 'mus_dr_trainer_battle.mid')
 TEMPO = float(os.environ.get('TEMPO', '147'))            # the source's 98, x1.5; x2 (196) is the vanilla battle pace
-a = [int(x) for x in sys.argv[1:5]] if len(sys.argv) > 4 else [17, 20, 21, 48]
+a = [int(x) for x in sys.argv[1:5]] if len(sys.argv) > 4 else [1, 28, 29, 96]
 INTRO, LOOP = (a[0], a[1]), (a[2], a[3])
 PICKUP = 480                                             # one beat of 1/4 before bar 1
-SRC_TRACK = {'lead': 'Saxo', 'guitar': 'Guitarra', 'brass': 'Trompetas', 'organ': 'Organo', 'strings': 'Strings', 'bass': 'Bajo',
+SRC_TRACK = {'lead': 'Saxo', 'egt': 'G Electrica', 'guitar': 'Guitarra', 'brass': 'Trompetas', 'organ': 'Organo', 'strings': 'Strings', 'bass': 'Bajo',
              'drums': 'by Andres Chait'}
 SET = {'lead': (80, 100, 52, 0), 'echo': (80, 56, 84, 5), 'brass': (56, 84, 44, 1), 'organ': (17, 62, 84, 2), 'strings': (48, 44, 64, 3),
        'bass': (33, 112, 64, 4), 'drums': (0, 96, 64, 9)}
@@ -59,15 +61,23 @@ def load():
     return out, tpb
 
 
-def lead_line(sax, guitar, tpb):
-    """The melody as one line: the sax, and the guitar in the bars where the sax is silent (the guitar carries the
-    tune before the sax comes in). Every channel of each counts (the second channels hold the bent scoops); a new
-    note ends the one before it, and of notes struck together the top one is kept. Each note remembers its
-    source channel so its own bends go with it."""
-    bar = 4 * tpb
-    sax_bars = {(s - PICKUP) // bar for s, *_ in sax[0]}
-    notes = [(s, e, p, v, ('lead', c)) for s, e, p, v, c in sax[0]]
-    notes += [(s, e, p, v, ('guitar', c)) for s, e, p, v, c in guitar[0] if (s - PICKUP) // bar not in sax_bars]
+def lead_line(sources):
+    """The melody as one line from the instruments that carry it, in order of precedence (the sax, the electric
+    guitar's solos, the guitar's tune before the sax enters): a note of a later one is used only where no earlier
+    one is sounding. Every channel of each counts (the second channels hold bent scoops); a new note ends the one
+    before it, and of notes struck together the top one is kept. Each note remembers its source channel so its
+    own bends go with it."""
+    import bisect
+    taken = []                                            # (start, end) of the notes already in, sorted
+    notes = []
+    for part, (src, _) in sources:
+        mine = []
+        for s, e, p, v, c in src:
+            k = bisect.bisect_right(taken, (s, 10 ** 12)) - 1
+            busy = any(ts <= s < te for ts, te in taken[max(0, k - 8):k + 1])
+            if not busy: mine.append((s, e, p, v, (part, c)))
+        notes += mine
+        taken = sorted(taken + [(s, e) for s, e, *_ in mine])
     top = {}
     for n in notes:
         if n[0] not in top or n[2] > top[n[0]][2]: top[n[0]] = n
@@ -103,12 +113,14 @@ def cap(notes, most):
 def build():
     src, tpb = load()
     bar = 4 * tpb
-    t0 = PICKUP + (INTRO[0] - 1) * bar
+    t0 = PICKUP + (INTRO[0] - 1) * bar if INTRO[0] > 1 else 0      # from bar 1: the pickup beat's drum fill too
     t1 = PICKUP + LOOP[1] * bar
+    global LOOP_START
+    LOOP_START = PICKUP + (LOOP[0] - 1) * bar - t0
     parts = {}
-    line = lead_line(src['lead'], src['guitar'], tpb)
+    line = lead_line([(k, src[k]) for k in ('lead', 'egt', 'guitar')])
     bends = collections.defaultdict(list)
-    for part in ('lead', 'guitar'):
+    for part in ('lead', 'egt', 'guitar'):
         for t, pw, c in src[part][1]: bends[(part, c)].append((t, pw))
     lb = lead_bends(line, bends, t0, t1)
     keep = [(s - t0, min(e, t1) - t0, p, v) for s, e, p, v, src_ in line if t0 <= s < t1]
@@ -117,7 +129,7 @@ def build():
     parts['echo'] = ([(s + d, e + d, p, v) for s, e, p, v in keep if e + d <= t1 - t0],
                      [(t + d, min(8191, pw + DETUNE)) for t, pw in [(0, 0)] + parts['lead'][1] if t + d < t1 - t0])
     for part, (notes, bends_) in src.items():
-        if part in ('lead', 'guitar'): continue
+        if part in ('lead', 'egt', 'guitar'): continue
         if part == 'drums':
             notes = [(s, s + tpb // 8, DRUM[p], v, c) for s, e, p, v, c in notes
                      if p in DRUM and not (p == 42 and (s - PICKUP) % (tpb // 2))]   # hats: the eighths only
@@ -152,7 +164,7 @@ def limit(parts, drum_len):
 
 def write(parts, tpb, end):
     mid = mido.MidiFile(type=1, ticks_per_beat=tpb)
-    loop_start = (LOOP[0] - INTRO[0]) * 4 * tpb
+    loop_start = LOOP_START
     tm = mido.MidiTrack(); mid.tracks.append(tm)
     tm.append(mido.MetaMessage('set_tempo', tempo=mido.bpm2tempo(TEMPO), time=0))
     tm.append(mido.MetaMessage('text', text='[', time=loop_start))
