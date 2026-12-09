@@ -649,9 +649,9 @@ mus_dr_mt_mirroh_voices:
 	.4byte mus_dr_mt_mirroh_piano_keys
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
-	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_old_hq_sample_01
-	.byte 0xFF, 0xBC, 0x67, 0xA5
+	.byte 0x40, 0, 0, 0   @ piano in place of the original instrument
+	.4byte voicegroup195
+	.4byte mus_dr_mt_mirroh_piano_keys
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
@@ -663,7 +663,7 @@ mus_dr_mt_mirroh_voices:
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
 	.byte 0x00, 0x3C, 0x00, 0x00
-	.4byte mus_dr_mt_mirroh_sample_01
+	.4byte mus_dr_mt_mirroh_sample_00
 	.byte 0xFF, 0x00, 0xFF, 0x7F
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
@@ -1074,9 +1074,9 @@ mus_dr_mt_mirroh_piano_keys:
 	.byte 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
 
 	.align 2
-	.global mus_dr_mt_mirroh_sample_01
-mus_dr_mt_mirroh_sample_01:
-	.incbin "sound/monomyth/mus_dr_mt_mirroh/mus_dr_mt_mirroh_sample_01.bin"
+	.global mus_dr_mt_mirroh_sample_00
+mus_dr_mt_mirroh_sample_00:
+	.incbin "sound/monomyth/mus_dr_mt_mirroh/mus_dr_mt_mirroh_sample_00.bin"
 
 	.align 2
 	.global mus_dr_mt_mirroh

@@ -579,8 +579,9 @@
 #define MUS_DR_EDEN                 640 // Dreamstone Ruination: Eden's theme (user 2026-12-09): MonoMyth's song 655, Willow's theme there, its synths, organ, guitar and flutes on our soft pedal piano; drums, noise percussion and bass kept. It comes in when Eden shows up
 #define MUS_DR_TRAINER_BATTLE       641 // Dreamstone Ruination: the trainer battle theme (user 2026-12-09): "Curves Ahead" (the user's, MIDI transcribed with Andres Chait), thinned and sped to 147 bpm (tools/music/arrange_curves.py); lead instrument from Pokemon Odyssey's trainer battle (voicegroup196, tools/music/port_lead.py)
 #define MUS_DR_VS_EDEN              642 // Dreamstone Ruination: Eden's battle (user 2026-12-09): the trainer battle theme with Pokemon Odyssey's battle keys as the lead (voicegroup196 program 79; tools/music/arrange_curves.py SONG=mus_dr_vs_eden LEAD=79). Every trainer drawn with Eden's battle picture
-#define MUS_DR_MT_MIRROH            643 // Dreamstone Ruination: the trail up Mt. Mirroh, its cave and peak (user 2026-12-09): MonoMyth's Route 22 (its song 716), piano-forward (tools/monomyth/port_song.py, PORT_PIANO)
+#define MUS_DR_MT_MIRROH            643 // Dreamstone Ruination: the trail up Mt. Mirroh, its cave and peak (user 2026-12-09): MonoMyth's Route 22 (its song 716), its lead, the second lead and the bent guitar line on our soft pedal piano (PORT_PIANO=2,30,5; the user's pick, "716b")
 #define MUS_DR_TAVERN               644 // Dreamstone Ruination: every Templar Tavern (user 2026-12-09): MonoMyth's Fort Elderflower (its song 719), its melodies and plucks on our soft pedal piano (tools/monomyth/port_song.py, PORT_PIANO)
+#define MUS_DR_MIRROH               645 // Dreamstone Ruination: Mirroh, the town (user 2026-12-09): MonoMyth's North Edelweiss theme (its song 654), the tune and harp on our soft pedal piano, the bass on a Ghost Grey voice (tools/music/mirroh_theme.py)
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 
