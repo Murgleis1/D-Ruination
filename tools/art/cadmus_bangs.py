@@ -57,6 +57,12 @@ def brim(p, rows=2):
         sub[keep] = band[keep]
     for y0, y1, x0, x1 in ((50, 55, 24, 32), (49, 54, 42, 50)):         # the two eye boxes
         e = q[y0:y1, x0:x1]; e[np.isin(e, EYES + (H4,))] = SK9
+    # the brim's right end closed onto the ear (user 2026-12-08: "a triangle cut out of his hat"): the wedge of skin
+    # between the lowered brim and the ear's outline (x 47-54) filled with the brim's own outline colour, its bottom
+    # stepping up toward the ear
+    for y in range(45, 49 + rows):
+        for x in range(47, 55):
+            if q[y, x] == SK9 and (y < 47 + rows or x < 51): q[y, x] = B
     return q
 
 
@@ -88,3 +94,15 @@ if __name__ == '__main__':
         S.paste(v.resize((80 * Z, 80 * Z), 0), (x, 24))
         S.paste(v.resize((160, 160), 0), (x, 24 + 80 * Z + 12)); S.paste(v, (x + 172, 24 + 80 * Z + 12))
     S.save(OUT + 'cadmus_eyes_hidden_mock.png'); print('saved', S.size)
+
+
+def install():
+    # (run on the originals from git, never twice on the installed art)
+    """the user's pick (2026-12-08: "I like this one"): C3, the brim three rows lower, with the darker nose and mouth,
+    written over both expressions (indexed, their own palette kept)"""
+    for name in ('cadmus_neutral', 'cadmus_smile'):
+        im = Image.open(G + name + '.png'); out = Image.fromarray(features(brim(np.array(im), 3)), 'P')
+        out.putpalette(im.getpalette()); out.info['transparency'] = im.info.get('transparency')
+        if out.info['transparency'] is None: del out.info['transparency']
+        out.save(G + name + '.png', **({'transparency': im.info['transparency']} if 'transparency' in im.info else {}))
+        print('installed', name)
