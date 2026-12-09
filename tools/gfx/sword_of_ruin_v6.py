@@ -101,48 +101,67 @@ put(*STRIKE, 6)
 for x, y in ((CX + HW, 54), (CX + HW, 55), (CX - HW, 97)):  # chips: the outline steps in
     put(x, y, 0); put(x - (1 if x > CX else -1), y, 1)
 
-# the guard: a bar, its ends turning up into curls; a gem at the centre
+# ---- the hilt (round 7, user 2026-12-09: "The hilt could look better")
 G = GUARD
-for y in range(G, G + 6):
-    for x in range(CX - 28, CX + 29):
-        c = 1 if y in (G, G + 5) or x in (CX - 28, CX + 28) else (5 if y == G + 1 else (4 if y < G + 4 else 3))
-        put(x, y, c)
-for side in (-1, 1):                                         # the quillons' ends turn up into curls
-    bx = CX + side * 28
-    # a 3-px-wide arm rising from the bar's end and hooking back toward the blade
-    arm = [(0, 5), (0, 6), (0, 7), (0, 8), (-side, 9), (-side, 10), (-2 * side, 11), (-3 * side, 12), (-4 * side, 12), (-5 * side, 11), (-5 * side, 10), (-4 * side, 9)]
-    for dx, dy in arm:
-        for ox in (-1, 0, 1):
-            for oy in (-1, 0, 1):
-                if img[G + dy + oy, bx + dx + ox] == 0: put(bx + dx + ox, G + dy + oy, 1)
-    for k, (dx, dy) in enumerate(arm):
-        put(bx + dx, G + dy, 5 if (side < 0) == (k < 6) else 4)
-    put(bx - 4 * side, G + 10, 8); put(bx - 5 * side, G + 10, 9)
-for y in range(G - 2, G + 8):
-    for x in range(CX - 5, CX + 6):
-        d = (x - CX) ** 2 + ((y - G - 2.5) * 1.1) ** 2
-        if d <= 24: put(x, y, 1 if d > 15 else (9 if x < CX - 1 and y < G + 2 else (7 if x > CX + 1 or y > G + 4 else 8)))
+def diamond(cx, cy, hw, hh):
+    """a small faceted ice crystal: upper-left facet palest, lower-right deepest"""
+    for y in range(cy - hh, cy + hh + 1):
+        w = round(hw * (1 - abs(y - cy) / (hh + 0.5)))
+        for x in range(cx - w, cx + w + 1):
+            edge = x in (cx - w, cx + w) or y in (cy - hh, cy + hh)
+            if edge: c = 1
+            elif y < cy: c = 9 if x < cx else 8
+            else: c = 8 if x < cx else 7
+            put(x, y, c)
+    put(cx - 1, cy - hh + 2, 6)
 
-# the grip: wrapped bands
-for y in range(G + 6, G + 26):
-    for x in range(CX - 4, CX + 5):
-        band = (y - G - 6) % 4
-        c = 1 if x in (CX - 4, CX + 4) or band == 3 else (5 if x == CX - 3 else (4 if band < 2 else 3))
-        put(x, y, c)
-
-# the pommel: a faceted ice crystal (a diamond with a lit upper-left facet)
-P = G + 25
-for y in range(P, P + 16):
-    hw = min(4 + (y - P), 7) if y < P + 6 else (P + 15 - y)        # a cap as wide as the grip, then the crystal
-    hw = max(0, min(hw, 7))
+# the langet: a pointed plate running up onto the blade from the guard
+for y in range(G - 13, G + 1):
+    hw = min(6, (y - (G - 13)) // 2 + 1)
     for x in range(CX - hw, CX + hw + 1):
-        if x in (CX - hw, CX + hw) or y in (P, P + 15): c = 1
-        elif x < CX and y < P + 8: c = 9
-        elif x >= CX and y < P + 8: c = 8
-        elif x < CX: c = 8
-        else: c = 7
+        c = 1 if x in (CX - hw, CX + hw) or y == G - 13 else (5 if x < CX else (4 if x == CX else 3))
         put(x, y, c)
-put(CX - 2, P + 4, 6); put(CX - 3, P + 5, 6)
+# the crossguard: thick at the centre, tapering, its ends sweeping up toward the blade
+for d in range(0, 31):
+    th = 8 - d * 4 // 30                                       # 8 rows at the centre, 4 at the ends
+    top = G - (d * d) // 160                                   # the ends rise
+    for side in (-1, 1):
+        x = CX + side * d
+        for y in range(top, top + th):
+            if y == top or y == top + th - 1 or d == 30: c = 1
+            elif y == top + 1: c = 5 if side < 0 else 4          # the lit top edge
+            elif y >= top + th - 2: c = 3                         # the shadowed underside
+            else: c = 4 if side < 0 else 3
+            put(x, y, c)
+for side in (-1, 1):                                           # ice-crystal finials at the tips
+    top = G - (30 * 30) // 160
+    diamond(CX + side * 33, top + 2, 3, 4)
+# the setting and its gem
+for y in range(G - 3, G + 9):
+    for x in range(CX - 6, CX + 7):
+        r2 = (x - CX) ** 2 + (y - G - 3) ** 2
+        if r2 <= 36:
+            if r2 > 26: c = 1
+            elif r2 > 13: c = 2 if (x - CX) + (y - G - 3) > 0 else 4     # the metal setting
+            else: c = 9 if (x < CX and y < G + 3) else (7 if (x > CX or y > G + 4) else 8)
+            put(x, y, c)
+put(CX - 2, G + 1, 6)
+
+# the grip: a cord wound diagonally
+GT, GB = G + 9, G + 25
+for y in range(GT, GB):
+    for x in range(CX - 4, CX + 5):
+        if x in (CX - 4, CX + 4): c = 1
+        elif (x + y) % 4 == 0: c = 2                           # the cord's groove
+        elif (x + y) % 4 == 1: c = 5 if x < CX else 4          # its lit edge
+        else: c = 4 if x < CX else 3
+        put(x, y, c)
+# the collar and the pommel crystal
+for y in range(GB, GB + 3):
+    for x in range(CX - 6, CX + 7):
+        c = 1 if x in (CX - 6, CX + 6) or y in (GB, GB + 2) else (5 if x < CX - 2 else 4)
+        put(x, y, c)
+diamond(CX, GB + 9, 6, 7)
 
 # the near halves of the rings, in front of the blade
 for back, front in layers:
