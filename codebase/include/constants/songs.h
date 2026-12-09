@@ -568,7 +568,7 @@
 #define MUS_DR_TITLE                629 // Dreamstone Ruination: title screen theme (looped) -- ethereal arrangement of 'Conquest' (tools/music/arrange_conquest_title.py)
 #define MUS_DR_FAR_HORIZONS         630 // Dreamstone Ruination: the former title theme ("Far Horizons", piano + harp; commit 0dcc231), (was the cold open's music until 2026-11-20; PellucaReflection and the intro now play MUS_DR_LEGEND_UNFOLDS)
 #define MUS_DR_OLD_HQ               631 // Dreamstone Ruination: MonoMyth's Old Headquarters music (tools/monomyth/port_song.py), the ice path under the church
-#define MUS_DR_HOLLOW_HILL          632 // Dreamstone Ruination: Hollow Hill's theme, Ghost Grey's Route 1 re-arranged: pedal piano, a far-off voice echoing the tune (tools/music/arrange_hollow_hill.py)
+#define MUS_DR_HOLLOW_HILL          632 // (plays in the Langerin Necropolis since 2026-12-09: the user swapped it with MUS_DR_LANGERIN) Dreamstone Ruination: Hollow Hill's theme, Ghost Grey's Route 1 re-arranged: pedal piano, a far-off voice echoing the tune (tools/music/arrange_hollow_hill.py)
 #define MUS_DR_MM_ROUTE15           633 // Dreamstone Ruination: MonoMyth's Route 15 theme (tools/monomyth/port_song.py), Route 11 (user)
 #define MUS_DR_CROWN_PELLUCA_PIANO  634 // Dreamstone Ruination: Pokemon Crown's route theme (its song 292) with our pedal piano for its guitar, harp, clarinet and flute: Pelluca Valley's theme (user)
 #define MUS_DR_LEGEND_UNFOLDS       635 // Dreamstone Ruination: MonoMyth's "A Legend Unfolds" (the museum legend), the whole cold open (user)
@@ -583,7 +583,7 @@
 #define MUS_DR_TAVERN               644 // Dreamstone Ruination: every Templar Tavern (user 2026-12-09): MonoMyth's Fort Elderflower (its song 719), its melodies and plucks on our soft pedal piano (tools/monomyth/port_song.py, PORT_PIANO)
 #define MUS_DR_CITADEL              645 // Dreamstone Ruination: the Templar Citadel, its interiors and the Cathedral (user 2026-12-09): MonoMyth's North Edelweiss theme (its song 654), the tune and harp on our soft pedal piano, the bass on Ghost Grey's sustained battle bass (tools/music/citadel_theme.py)
 #define MUS_DR_MIRROH               646 // Dreamstone Ruination: Mirroh, the town (user 2026-12-09): Ghost Grey's Opal Village (its song 343), piano-led: its guitar tune and square counter-melody on our soft pedal piano (tools/monomyth/port_song.py, PORT_PIANO=24,81)
-#define MUS_DR_LANGERIN             647 // Dreamstone Ruination: the Langerin Necropolis, the graveyard and below (user 2026-12-09): Ghost Grey's Viridian Forest (its song 287), its guitar and piano on our soft pedal piano, the low bells and flute drone kept (tools/monomyth/port_song.py, PORT_PIANO=24,1)
+#define MUS_DR_LANGERIN             647 // Dreamstone Ruination: Hollow Hill, its den and summit (user 2026-12-09: made for the Necropolis, then swapped with MUS_DR_HOLLOW_HILL): Ghost Grey's Viridian Forest (its song 287), its guitar and piano on our soft pedal piano, the low bells and flute drone kept (tools/monomyth/port_song.py, PORT_PIANO=24,1)
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 
