@@ -790,6 +790,12 @@ u8 GetTrainerBattleTransition(void)
         || trainerClass == TRAINER_CLASS_AQUA_ADMIN)
         return B_TRANSITION_AQUA;
 
+    // Dreamstone Ruination: the cults show their emblems, as Aqua and Magma do (user 2026-12-09)
+    if (trainerClass == TRAINER_CLASS_ACOLYTE || trainerClass == TRAINER_CLASS_CARDINAL)
+        return B_TRANSITION_SWORD_OF_RUIN;
+    if (trainerClass == TRAINER_CLASS_BEADS_CARDINAL)
+        return B_TRANSITION_BEADS_OF_RUIN;
+
     if (IsTrainerDoubleBattle(trainerId))
         minPartyCount = 2; // double battles always at least have 2 Pokémon.
     else

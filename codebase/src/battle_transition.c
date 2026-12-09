@@ -111,6 +111,8 @@ static void Task_GridSquares(u8);
 static void Task_AngledWipes(u8);
 static void Task_Mugshot(u8);
 static void Task_Aqua(u8);
+static void Task_SwordOfRuin(u8);
+static void Task_BeadsOfRuin(u8);
 static void Task_Magma(u8);
 static void Task_Regice(u8);
 static void Task_Registeel(u8);
@@ -156,6 +158,10 @@ static bool8 Swirl_End(struct Task *);
 static bool8 Shuffle_Init(struct Task *);
 static bool8 Shuffle_End(struct Task *);
 static bool8 Aqua_Init(struct Task *);
+static bool8 SwordOfRuin_Init(struct Task *);
+static bool8 SwordOfRuin_SetGfx(struct Task *);
+static bool8 BeadsOfRuin_Init(struct Task *);
+static bool8 BeadsOfRuin_SetGfx(struct Task *);
 static bool8 Aqua_SetGfx(struct Task *);
 static bool8 Magma_Init(struct Task *);
 static bool8 Magma_SetGfx(struct Task *);
@@ -304,6 +310,14 @@ static const u32 sTeamAqua_Tileset[] = INCBIN_U32("graphics/battle_transitions/t
 static const u32 sTeamAqua_Tilemap[] = INCBIN_U32("graphics/battle_transitions/team_aqua.bin.lz");
 static const u32 sTeamMagma_Tileset[] = INCBIN_U32("graphics/battle_transitions/team_magma.4bpp.lz");
 static const u32 sTeamMagma_Tilemap[] = INCBIN_U32("graphics/battle_transitions/team_magma.bin.lz");
+// Dreamstone Ruination: the cults' emblems (user 2026-12-09; tools/gfx/sword_of_ruin_v6.py, beads_of_ruin.py,
+// make_transition_logo.py), each with its own palette, shown the way Aqua's and Magma's are
+static const u32 sSwordOfRuin_Tileset[] = INCBIN_U32("graphics/battle_transitions/sword_of_ruin_tiles.4bpp.lz");
+static const u32 sSwordOfRuin_Tilemap[] = INCBIN_U32("graphics/battle_transitions/sword_of_ruin.bin.lz");
+static const u16 sSwordOfRuin_Palette[] = INCBIN_U16("graphics/battle_transitions/sword_of_ruin.gbapal");
+static const u32 sBeadsOfRuin_Tileset[] = INCBIN_U32("graphics/battle_transitions/beads_of_ruin_tiles.4bpp.lz");
+static const u32 sBeadsOfRuin_Tilemap[] = INCBIN_U32("graphics/battle_transitions/beads_of_ruin.bin.lz");
+static const u16 sBeadsOfRuin_Palette[] = INCBIN_U16("graphics/battle_transitions/beads_of_ruin.gbapal");
 static const u32 sRegis_Tileset[] = INCBIN_U32("graphics/battle_transitions/regis.4bpp");
 static const u16 sRegice_Palette[] = INCBIN_U16("graphics/battle_transitions/regice.gbapal");
 static const u16 sRegisteel_Palette[] = INCBIN_U16("graphics/battle_transitions/registeel.gbapal");
@@ -358,6 +372,8 @@ static const TaskFunc sTasks_Main[B_TRANSITION_COUNT] =
     [B_TRANSITION_MUGSHOT] = Task_Mugshot,
     [B_TRANSITION_AQUA] = Task_Aqua,
     [B_TRANSITION_MAGMA] = Task_Magma,
+    [B_TRANSITION_SWORD_OF_RUIN] = Task_SwordOfRuin,
+    [B_TRANSITION_BEADS_OF_RUIN] = Task_BeadsOfRuin,
     [B_TRANSITION_REGICE] = Task_Regice,
     [B_TRANSITION_REGISTEEL] = Task_Registeel,
     [B_TRANSITION_REGIROCK] = Task_Regirock,
@@ -426,6 +442,28 @@ static const TransitionStateFunc sMagma_Funcs[] =
 {
     Magma_Init,
     Magma_SetGfx,
+    PatternWeave_Blend1,
+    PatternWeave_Blend2,
+    PatternWeave_FinishAppear,
+    FramesCountdown,
+    PatternWeave_CircularMask
+};
+
+static const TransitionStateFunc sSwordOfRuin_Funcs[] =
+{
+    SwordOfRuin_Init,
+    SwordOfRuin_SetGfx,
+    PatternWeave_Blend1,
+    PatternWeave_Blend2,
+    PatternWeave_FinishAppear,
+    FramesCountdown,
+    PatternWeave_CircularMask
+};
+
+static const TransitionStateFunc sBeadsOfRuin_Funcs[] =
+{
+    BeadsOfRuin_Init,
+    BeadsOfRuin_SetGfx,
     PatternWeave_Blend1,
     PatternWeave_Blend2,
     PatternWeave_FinishAppear,
@@ -1323,6 +1361,16 @@ static void Task_Magma(u8 taskId)
     while (sMagma_Funcs[gTasks[taskId].tState](&gTasks[taskId]));
 }
 
+static void Task_SwordOfRuin(u8 taskId)
+{
+    while (sSwordOfRuin_Funcs[gTasks[taskId].tState](&gTasks[taskId]));
+}
+
+static void Task_BeadsOfRuin(u8 taskId)
+{
+    while (sBeadsOfRuin_Funcs[gTasks[taskId].tState](&gTasks[taskId]));
+}
+
 static void Task_Regice(u8 taskId)
 {
     while (sRegice_Funcs[gTasks[taskId].tState](&gTasks[taskId]));
@@ -1463,6 +1511,61 @@ static bool8 Magma_SetGfx(struct Task *task)
 
     GetBg0TilesDst(&tilemap, &tileset);
     LZ77UnCompVram(sTeamMagma_Tilemap, tilemap);
+    SetSinWave((s16*)gScanlineEffectRegBuffers[0], 0, task->tSinIndex, 132, task->tAmplitude, DISPLAY_HEIGHT);
+
+    task->tState++;
+    return FALSE;
+}
+
+// Dreamstone Ruination: the cults' emblems, as Aqua's and Magma's (their own palettes in BG palette 15)
+static bool8 SwordOfRuin_Init(struct Task *task)
+{
+    u16 *tilemap, *tileset;
+
+    task->tEndDelay = 60;
+    InitPatternWeaveTransition(task);
+    GetBg0TilesDst(&tilemap, &tileset);
+    CpuFill16(0, tilemap, BG_SCREEN_SIZE);
+    LZ77UnCompVram(sSwordOfRuin_Tileset, tileset);
+    LoadPalette(sSwordOfRuin_Palette, BG_PLTT_ID(15), sizeof(sSwordOfRuin_Palette));
+
+    task->tState++;
+    return FALSE;
+}
+
+static bool8 SwordOfRuin_SetGfx(struct Task *task)
+{
+    u16 *tilemap, *tileset;
+
+    GetBg0TilesDst(&tilemap, &tileset);
+    LZ77UnCompVram(sSwordOfRuin_Tilemap, tilemap);
+    SetSinWave((s16*)gScanlineEffectRegBuffers[0], 0, task->tSinIndex, 132, task->tAmplitude, DISPLAY_HEIGHT);
+
+    task->tState++;
+    return FALSE;
+}
+
+static bool8 BeadsOfRuin_Init(struct Task *task)
+{
+    u16 *tilemap, *tileset;
+
+    task->tEndDelay = 60;
+    InitPatternWeaveTransition(task);
+    GetBg0TilesDst(&tilemap, &tileset);
+    CpuFill16(0, tilemap, BG_SCREEN_SIZE);
+    LZ77UnCompVram(sBeadsOfRuin_Tileset, tileset);
+    LoadPalette(sBeadsOfRuin_Palette, BG_PLTT_ID(15), sizeof(sBeadsOfRuin_Palette));
+
+    task->tState++;
+    return FALSE;
+}
+
+static bool8 BeadsOfRuin_SetGfx(struct Task *task)
+{
+    u16 *tilemap, *tileset;
+
+    GetBg0TilesDst(&tilemap, &tileset);
+    LZ77UnCompVram(sBeadsOfRuin_Tilemap, tilemap);
     SetSinWave((s16*)gScanlineEffectRegBuffers[0], 0, task->tSinIndex, 132, task->tAmplitude, DISPLAY_HEIGHT);
 
     task->tState++;

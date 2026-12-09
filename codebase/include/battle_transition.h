@@ -60,6 +60,8 @@ enum {
     B_TRANSITION_FRONTIER_CIRCLES_ASYMMETRIC_SPIRAL_IN_SEQ,
     B_TRANSITION_FRONTIER_CIRCLES_SYMMETRIC_SPIRAL_IN_SEQ,
     B_TRANSITION_DR_BLOOD,      // Dreamstone Ruination: Deliklaws's lunge, blood splatters (user 2026-11-30)
+    B_TRANSITION_SWORD_OF_RUIN, // Dreamstone Ruination: the Sword Cult's emblem, the way Aqua's and Magma's show (user 2026-12-09)
+    B_TRANSITION_BEADS_OF_RUIN, // Dreamstone Ruination: the Beads Cult's emblem (user 2026-12-09)
     B_TRANSITION_COUNT
 };
 
