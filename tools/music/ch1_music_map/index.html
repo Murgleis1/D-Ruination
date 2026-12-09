@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 1 Music Map</title>
+<meta name="claude:search" content="A cue sheet of every piece of music in Chapter 1 of a Pokémon ROM hack, area by area in story order. Each cue has a player with a recording from the game, its source, and a notes box; a lane chart at the top shows which places have their own music and which still use placeholders. Like a film score's cue sheet or a soundtrack review sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a review sheet the composer and designer mark up together
+   IDEA a film score's cue sheet: every cue, where it plays, what it is, a margin for notes
+   PICTURE a lane chart across Chapter 1 in story order, each cell coloured by whose music it is
+   COLOUR white ground, glacier-blue for our own music, pale blue for borrowed, rose for Hoenn placeholders, grey for none
+   TYPE Cinzel (the chapter's medieval lettering) for titles + Source Sans 3 for the rest
+   LAYOUT title and tally across the top, the lane chart full width beneath; cue lists by area below, one column on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1218);--ink:light-dark(#14171d,#e9edf3);--mute:light-dark(#5d6573,#9aa3b2);--line:light-dark(#e2e6ec,#252b36);--panel:light-dark(#f4f6f9,#161b24);--own:#1d4e89;--shr:light-dark(#8fb4de,#5d86b8);--van:#d1495b;--non:light-dark(#c3c8d0,#3a414d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Cinzel,Georgia,serif;letter-spacing:-.01em;line-height:1.08;margin:0;text-wrap:balance}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--own);color:#fff}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 40px;align-items:end}
+.top h1{font-size:clamp(32px,5vw,50px)}
+.top p{margin:10px 0 0;max-width:62ch;color:#dfe8f5}
+.tally{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tally div{background:rgba(255,255,255,.1);border-radius:8px;padding:10px 12px}
+.tally b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.tally span{font-size:14px;color:#dfe8f5}
+@media(max-width:760px){.top .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band top"><div class="wrap">
+ <div>
+  <h1>Chapter 1, by ear</h1>
+  <p>Every piece of music the player hears in Chapter 1, area by area in story order, each recorded from the game as it is now. Listen, write a note against any cue, then copy all your notes in one go.</p>
+ </div>
+ <div class="tally" id="tally"></div>
+</div></header>
+
+<style>
+.lanes{border-bottom:1px solid var(--line)}
+.lanes h2{font-size:clamp(22px,3vw,30px);margin-bottom:6px}
+.lanes .sub{color:var(--mute);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:120px repeat(var(--n),minmax(64px,1fr));gap:4px;min-width:900px}
+.grid .h{font-size:13px;font-weight:600;line-height:1.2;padding:0 2px 6px;align-self:end}
+.grid .h a{color:inherit;text-decoration:none}
+.grid .h a:hover{text-decoration:underline}
+.grid .l{font-size:14px;color:var(--mute);align-self:center}
+.cell{height:44px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#fff;cursor:default;padding:0 4px;text-align:center;line-height:1.1}
+.cell.own{background:var(--own)}.cell.shr{background:var(--shr);color:#0f2c52}.cell.van{background:var(--van)}.cell.non{background:var(--non);color:var(--ink)}.cell.na{background:transparent;border:1px dashed var(--line)}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font-size:14px}
+.key i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px}
+</style>
+<section class="band lanes"><div class="wrap">
+ <h2>Where the gaps are</h2>
+ <p class="sub" id="finding"></p>
+ <div class="scroll"><div class="grid" id="grid"></div></div>
+ <div class="key">
+  <span><i style="background:var(--own)"></i>Its own music</span>
+  <span><i style="background:var(--shr)"></i>Borrows another area's custom song</span>
+  <span><i style="background:var(--van)"></i>Hoenn placeholder</span>
+  <span><i style="background:var(--non)"></i>No music of its own</span>
+ </div>
+</div></section>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
+.nav{display:flex;gap:6px 14px;overflow-x:auto;font-size:14px;white-space:nowrap;padding-bottom:2px}
+.nav a{color:var(--mute);text-decoration:none;flex:none}
+.nav a:hover{color:var(--ink)}
+.btn{font:600 15px "Source Sans 3",sans-serif;background:var(--own);color:#fff;border:0;border-radius:6px;padding:0 16px;min-height:44px;cursor:pointer;flex:none}
+.btn:focus-visible,textarea:focus-visible,audio:focus-visible{outline:3px solid var(--shr);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+@media(max-width:900px){.bar{position:static}}
+</style>
+<div class="bar"><div class="wrap">
+ <nav class="nav" id="nav"></nav>
+ <div style="display:flex;gap:8px;flex-wrap:wrap"><span id="ncount" style="align-self:center;font-size:14px;color:var(--mute)"></span><button class="btn" id="copy" type="button">Copy all notes</button></div>
+</div></div>
+
+<style>
+.area{border-bottom:1px solid var(--line)}
+.area .wrap{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px 40px}
+.area h2{font-size:clamp(22px,2.6vw,28px)}
+.area .maps{color:var(--mute);font-size:14px;margin-top:8px}
+.cue{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:10px 24px;padding:16px 0;border-top:1px solid var(--line)}
+.cue:first-child{border-top:0;padding-top:0}
+.cue .w{font-weight:700}
+.cue .s{font-size:15px;margin-top:2px}
+.cue .s code{font-size:13px;color:var(--mute)}
+.cue .n{font-size:14px;color:var(--mute);margin-top:4px}
+.tag{display:inline-block;font-size:13px;font-weight:600;border-radius:4px;padding:1px 7px;margin-left:6px;vertical-align:1px;white-space:nowrap}
+.tag.own{background:var(--own);color:#fff}.tag.shr{background:var(--shr);color:#0f2c52}.tag.van{background:var(--van);color:#fff}.tag.non{background:var(--non);color:var(--ink)}
+audio{width:100%;height:40px;margin-top:10px}
+textarea{width:100%;min-height:88px;font:16px/1.45 "Source Sans 3",sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:8px 10px;resize:vertical}
+.none{font-size:14px;color:var(--mute);margin-top:10px}
+@media(max-width:760px){.area .wrap,.cue{grid-template-columns:minmax(0,1fr)}}
+.out{display:none;margin-top:10px}
+.out.on{display:block}
+footer{color:var(--mute);font-size:14px}
+</style>
+<main id="areas"></main>
+
+<section class="band"><div class="wrap">
+ <div class="out" id="out"><p style="margin:0 0 6px">Your notes (copying was refused, so here they are to select by hand):</p><textarea id="outtext" readonly style="min-height:200px"></textarea></div>
+</div></section>
+<footer class="band" style="padding-top:0"><div class="wrap">Recorded from the game's own sound engine, December 2026. Notes stay in this browser only. Custom songs credit their sources: MonoMyth, Ghost Grey, Pokémon Crown, Pokémon Odyssey, and the user's own tunes.</div></footer>
+
+<script>
+{
+const ST={own:'Its own',shr:'Borrowed',van:'Placeholder',non:'None'};
+// lanes: [station id, label, map, indoors, scenes & battles] ; cell = [status, short text] or null
+const LANES=[
+['title','Title',['own','Conquest'],null,null],
+['opening','Opening',['own','Legend'],null,null],
+['pelluca','Pelluca',['own','Crown'],['van','Museum'],['own','Eden']],
+['icepath','Ice path',['own','Old HQ'],null,['van','Rayquaza']],
+['route11','Route 11',['own','Route 15'],['van','Museum'],['van','Hoenn']],
+['hollowhill','Hollow Hill',['own','Hollow'],null,['van','Hoenn']],
+['mirroh','Mirroh',['shr','Hollow'],['van','Museum'],['own','Deliklaws']],
+['necropolis','Necropolis',['own','Necro'],null,['van','Gym']],
+['route13','Route 13',['shr','Route 15'],null,null],
+['citadel','Citadel',['shr','Route 15'],['shr','Route 15'],null],
+['mtmirroh','Mt. Mirroh',['van','Hoenn x3'],null,['van','Hoenn']],
+['summit','Summit',['van','Chimney'],null,['own','Baradus']],
+['slip','The slip',['van','Rt 113'],null,['own','Kimaris']],
+['chapel','Chapel',null,['van','Museum'],['non','None']],
+['battles','Battles',null,null,['own','Curves']]
+];
+// areas: id, title, maps, cues: [where/when, song label, constant, file or '', status, note]
+const A=[
+['title','Title screen','The title screen',[
+ ['Title screen','"Conquest", an ethereal arrangement','MUS_DR_TITLE','mus_dr_title','own','Arranged for the game (tools/music/arrange_conquest_title.py).']]],
+['opening','Opening','Tenebris\'s notes, the cold open (Pelluca Reflection)',[
+ ['Tenebris\'s notes and the cold open','"A Legend Unfolds"','MUS_DR_LEGEND_UNFOLDS','mus_dr_legend_unfolds','own','MonoMyth\'s museum legend theme.']]],
+['pelluca','Pelluca Valley','Pelluca City, Pelluca Harbour, the Academy, the dormitory, the Templar hall and monastery, the Umbra lab, five houses, the Tavern',[
+ ['Pelluca City and the harbour','Pelluca Valley\'s theme','MUS_DR_CROWN_PELLUCA_PIANO','mus_dr_crown_pelluca_piano','own','Pokémon Crown\'s route theme, its guitar, harp, clarinet and flute on our pedal piano.'],
+ ['Every Pelluca interior: Academy, dormitory, Templar hall, monastery, the lab, the houses','Lilycove Museum','MUS_LILYCOVE_MUSEUM','mus_lilycove_museum','van','A vanilla placeholder shared by nearly every interior in the chapter.'],
+ ['Pelluca Tavern','Dewford Town','MUS_DEWFORD','mus_dewford','van','Every Templar Tavern uses it (Pelluca, Mirroh, the Citadel).'],
+ ['The lab: Eden shows herself','Eden\'s theme','MUS_DR_EDEN','mus_dr_eden','own','MonoMyth\'s Willow theme on our soft pedal piano.'],
+ ['The lab: the fight with Eden','Eden\'s battle','MUS_DR_VS_EDEN','mus_dr_vs_eden','own','Curves Ahead with Odyssey\'s battle keys. Any trainer drawn with Eden\'s picture.'],
+ ['The harbour robber, and every ordinary trainer','The trainer battle','MUS_DR_TRAINER_BATTLE','mus_dr_trainer_battle','own','Listed once, under Battles.']]],
+['icepath','The ice path','Under the church (Pelluca Ice Path)',[
+ ['The ice path','Old Headquarters','MUS_DR_OLD_HQ','mus_dr_old_hq','own','MonoMyth\'s Old Headquarters.'],
+ ['The statue','Rayquaza appears','MUS_RAYQUAZA_APPEARS','mus_rayquaza_appears','van','Vanilla Emerald cue, then back to the map\'s music.']]],
+['route11','Route 11','Route 11, the farmhouse',[
+ ['Route 11','Route 15 (MonoMyth)','MUS_DR_MM_ROUTE15','mus_dr_mm_route15','own','Also plays on Route 13 and in the whole Templar Citadel and Cathedral.'],
+ ['The farmhouse','Lilycove Museum','MUS_LILYCOVE_MUSEUM','','van','Same as the Pelluca interiors.'],
+ ['The Marauders\' theft (the Eiscue scene)','Team Aqua\'s encounter','MUS_ENCOUNTER_AQUA','mus_encounter_aqua','van','Also the ambush system\'s cue and Hollow Hill\'s gauntlet.']]],
+['hollowhill','Hollow Hill','Hollow Hill, the den, the summit',[
+ ['Hollow Hill, its den and summit','Hollow Hill\'s theme','MUS_DR_HOLLOW_HILL','mus_dr_hollow_hill','own','Ghost Grey\'s Route 1, re-arranged: pedal piano and a far-off voice.'],
+ ['The gauntlet','Team Aqua\'s encounter','MUS_ENCOUNTER_AQUA','','van','As on Route 11.'],
+ ['Glaive appears','Brendan\'s encounter','MUS_ENCOUNTER_BRENDAN','mus_encounter_brendan','van','The rival walking in.'],
+ ['The fight with Glaive','Rival battle','MUS_VS_RIVAL','mus_vs_rival','van','Glaive\'s class plays the vanilla rival battle.']]],
+['mirroh','Mirroh','Lower and Upper Mirroh, the gate and gatehouses, the chapel, cottage, townhouse, snowy house, specialty shop, Langerin hall, the Tavern',[
+ ['The town, the gate and both gatehouses','Hollow Hill\'s theme','MUS_DR_HOLLOW_HILL','','shr','Borrowed: the town has no theme of its own.'],
+ ['Every Mirroh interior','Lilycove Museum','MUS_LILYCOVE_MUSEUM','','van','Same as Pelluca\'s.'],
+ ['Mirroh Tavern','Dewford Town','MUS_DEWFORD','','van','Same as every Tavern.'],
+ ['The Deliklaws fight','Deliklaws\'s battle','MUS_DR_DELIKLAWS','mus_dr_deliklaws','own','Ghost Grey\'s battle theme, eerier on our soft pedal piano.']]],
+['necropolis','The Langerin Necropolis','The grounds, the frozen lake, Kimaris\'s chamber',[
+ ['The grounds, the catacombs and the chamber','The Necropolis','MUS_DR_NECROPOLIS','mus_dr_necropolis','own','MonoMyth\'s song 727, note for note.'],
+ ['The Trial: Kimaris','Gym Leader battle','MUS_VS_GYM_LEADER','mus_vs_gym_leader','van','The first Trial Baron uses the vanilla Gym Leader battle.'],
+ ['After beating Kimaris','Gym Leader victory','MUS_VICTORY_GYM_LEADER','mus_victory_gym_leader','van','']]],
+['route13','Route 13','Route 13',[
+ ['Route 13','Route 15 (MonoMyth)','MUS_DR_MM_ROUTE15','','shr','Borrowed from Route 11.']]],
+['citadel','Templar Citadel','The courtyard, armoury, barracks, watch house, the Cathedral and its rooms, the Citadel Tavern',[
+ ['The Citadel and Cathedral, outside and in','Route 15 (MonoMyth)','MUS_DR_MM_ROUTE15','','shr','The Templars\' seat shares Route 11\'s road music, indoors too.'],
+ ['Citadel Tavern','Dewford Town','MUS_DEWFORD','','van','Same as every Tavern.']]],
+['mtmirroh','Mt. Mirroh','The trail, the cave (1F, B1F), the peak',[
+ ['The trail (exterior)','Route 120','MUS_ROUTE120','mus_route120','van',''],
+ ['The cave','Cave of Origin','MUS_CAVE_OF_ORIGIN','mus_cave_of_origin','van',''],
+ ['The peak','Mt. Chimney','MUS_MT_CHIMNEY','mus_mt_chimney','van','The peak\'s map music before the summit scenes take over.'],
+ ['Viniel\'s ambush on the peak','Team Magma\'s encounter','MUS_ENCOUNTER_MAGMA','mus_encounter_magma','van','']]],
+['summit','The summit','Mirroh Peak, the finale\'s first half',[
+ ['Baradus enters','Baradus\'s theme','MUS_DR_BARADUS','mus_dr_baradus','own','Ghost Grey\'s new-game intro on our soft pedal piano, the melody sung an octave up.'],
+ ['Kimaris intervenes','Kimaris\'s arrival','MUS_DR_KIMARIS','mus_dr_kimaris','own','MonoMyth\'s song 789 on our soft pedal piano.'],
+ ['The fight with Urbanus (Cardinal)','The trainer battle','MUS_DR_TRAINER_BATTLE','','shr','No theme of his own: his class falls back to the ordinary trainer battle.'],
+ ['The fight with Baradus (Harbinger)','The trainer battle','MUS_DR_TRAINER_BATTLE','','shr','The same: the chapter\'s villain gets the ordinary trainer battle.'],
+ ['The Somber admin','Aqua/Magma leader battle','MUS_VS_AQUA_MAGMA_LEADER','mus_vs_aqua_magma_leader','van','']]],
+['slip','The slip','Ancient Cormoria\'s slip, the storm, Armaldo',[
+ ['The slip, and the storm','Route 113','MUS_ROUTE113','mus_route113','van','The ash-fall route theme.'],
+ ['The ambush on the slip','Kimaris\'s arrival','MUS_DR_KIMARIS','','own','Reuses Kimaris\'s theme.'],
+ ['Armaldo (Primal)','Kyogre and Groudon battle','MUS_VS_KYOGRE_GROUDON','mus_vs_kyogre_groudon','van','Chosen as epic battle music (user, 2026-12-03).']]],
+['chapel','The chapel finale','Mirroh Chapel: night falls, the flame, morning, the farewell',[
+ ['The whole finale','Lilycove Museum (the map\'s own)','MUS_LILYCOVE_MUSEUM','','non','No music of its own: the emotional close of the chapter plays the generic interior placeholder.']]],
+['battles','Battles everywhere','Wild Pokémon, ordinary trainers, what plays as a trainer spots you, and after',[
+ ['Every ordinary trainer','The trainer battle ("Curves Ahead")','MUS_DR_TRAINER_BATTLE','mus_dr_trainer_battle','own','Your tune at 147 bpm with Odyssey\'s lead.'],
+ ['Wild Pokémon','Wild battle','MUS_VS_WILD','mus_vs_wild','van',''],
+ ['After a trainer','Trainer victory','MUS_VICTORY_TRAINER','mus_victory_trainer','van',''],
+ ['After a wild Pokémon','Wild victory','MUS_VICTORY_WILD','mus_victory_wild','van',''],
+ ['Spotted by Acolytes','Magma encounter','MUS_ENCOUNTER_MAGMA','','van','Recording under Mt. Mirroh.'],
+ ['Spotted by Bandits, Goons, Marauders, the Somber admin','Aqua encounter','MUS_ENCOUNTER_AQUA','','van','Recording under Route 11.'],
+ ['Spotted by Adventurers, Scholars, Necromancers, Servitors, Breeders, Templars, Team Somber (one)','Male trainer encounter','MUS_ENCOUNTER_MALE','mus_encounter_male','van',''],
+ ['Spotted by Templar and Team Somber women','Female trainer encounter','MUS_ENCOUNTER_FEMALE','mus_encounter_female','van',''],
+ ['Spotted by Witches, Robbers, the Revenant, Ninja Boy, Pokémaniac, Team Somber (one), Eden','Suspicious encounter','MUS_ENCOUNTER_SUSPICIOUS','mus_encounter_suspicious','van',''],
+ ['Spotted by Glaive, the Royal Officer, Burglar, Cardinal, Harbinger, a Cooltrainer','Intense encounter','MUS_ENCOUNTER_INTENSE','mus_encounter_intense','van',''],
+ ['Spotted by the Skier and a Cooltrainer','Cool encounter','MUS_ENCOUNTER_COOL','mus_encounter_cool','van',''],
+ ['Spotted by Hikers and the Fisher','Hiker encounter','MUS_ENCOUNTER_HIKER','mus_encounter_hiker','van',''],
+ ['Item received','Obtain item','MUS_OBTAIN_ITEM','mus_obtain_item','van','Short fanfare.'],
+ ['Healed (Taverns, Osrid\'s bed, the peak)','Heal','MUS_HEAL','mus_heal','van','Short fanfare.']]],
+['unused','In the ROM, not used','Built and kept, played nowhere',[
+ ['Nowhere (the former title and cold-open theme)','"Far Horizons", piano and harp','MUS_DR_FAR_HORIZONS','mus_dr_far_horizons','non','Free for any spot in the chapter.']]]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let notes={};try{notes=JSON.parse(localStorage.getItem('ch1music-notes')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('ch1music-notes',JSON.stringify(notes))}catch(e){}};
+// tally: distinct places (lane cells) by status
+const cells=LANES.flatMap(r=>r.slice(2).filter(Boolean));
+const cnt=s=>cells.filter(c=>c[0]===s).length;
+document.getElementById('tally').innerHTML=[['own','have their own music'],['shr','borrow another area\'s song'],['van','still play Hoenn placeholders'],['non','have no music of their own']].map(([s,t])=>`<div><b>${cnt(s)}</b><span>${t}</span></div>`).join('');
+document.getElementById('finding').textContent=`Of ${cells.length} places and moments in the chapter, ${cnt('van')} still use vanilla Hoenn music and ${cnt('shr')} borrow a song from somewhere else. Indoors, the mountain, the trials' battles and the chapel finale are the open spots.`;
+const g=document.getElementById('grid');g.style.setProperty('--n',LANES.length);
+let h='<div></div>'+LANES.map(r=>`<div class="h"><a href="#${r[0]}">${esc(r[1])}</a></div>`).join('');
+['Map','Indoors','Scenes & battles'].forEach((lab,i)=>{h+=`<div class="l">${lab}</div>`+LANES.map(r=>{const c=r[2+i];return c?`<div class="cell ${c[0]}" title="${esc(r[1]+' · '+lab+': '+ST[c[0]])}">${esc(c[1])}</div>`:'<div class="cell na"></div>'}).join('')});
+g.innerHTML=h;
+document.getElementById('nav').innerHTML=A.map(a=>`<a href="#${a[0]}">${esc(a[1])}</a>`).join('');
+document.getElementById('areas').innerHTML=A.map(a=>`<section class="band area" id="${a[0]}"><div class="wrap"><div><h2>${esc(a[1])}</h2><div class="maps">${esc(a[2])}</div></div><div>${a[3].map((c,i)=>{const k=a[0]+'-'+i;return `<div class="cue"><div><div class="w">${esc(c[0])}<span class="tag ${c[4]}">${ST[c[4]]}</span></div><div class="s">${esc(c[1])} <code>${esc(c[2])}</code></div>${c[5]?`<div class="n">${esc(c[5])}</div>`:''}${c[3]?`<audio controls preload="none" src="audio/${c[3]}.mp3"></audio>`:'<div class="none">Same recording as above.</div>'}</div><textarea id="note-${k}" data-k="${k}" placeholder="Your note on this cue">${esc(notes[k]||'')}</textarea></div>`}).join('')}</div></div></section>`).join('');
+const count=()=>{const n=Object.values(notes).filter(v=>v.trim()).length;document.getElementById('ncount').textContent=n?`${n} note${n>1?'s':''}`:'';};count();
+document.getElementById('areas').addEventListener('input',e=>{const t=e.target;if(t.dataset.k){notes[t.dataset.k]=t.value;save();count()}});
+document.addEventListener('play',e=>{document.querySelectorAll('audio').forEach(x=>{if(x!==e.target)x.pause()})},true);
+document.getElementById('copy').addEventListener('click',async()=>{
+ const lines=[];A.forEach(a=>a[3].forEach((c,i)=>{const v=(notes[a[0]+'-'+i]||'').trim();if(v)lines.push(`${a[1]} | ${c[0]} | ${c[2]}: ${v}`)}));
+ const txt=lines.length?lines.join('\n'):'(no notes yet)';const b=document.getElementById('copy');
+ try{await navigator.clipboard.writeText(txt);b.textContent='Copied';setTimeout(()=>b.textContent='Copy all notes',1600)}
+ catch(e){const o=document.getElementById('out');o.classList.add('on');document.getElementById('outtext').value=txt;o.scrollIntoView({behavior:'smooth'})}
+});
+}
+</script>
+</body>
+</html>
