@@ -379,7 +379,7 @@ DR_HH_Glaive_1:
 # 233 "data/maps/HollowHill/scripts.pory"
 	addobject 18
 # 234 "data/maps/HollowHill/scripts.pory"
-	playbgm MUS_ENCOUNTER_BRENDAN, FALSE
+	playbgm MUS_DR_GLAIVE, FALSE
 # 235 "data/maps/HollowHill/scripts.pory"
 	applymovement 18, DR_HH_Glaive_Movement_0
 # 236 "data/maps/HollowHill/scripts.pory"

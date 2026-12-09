@@ -1,6 +1,6 @@
 """Battle music routing check (2026-12-09): start a trainer battle from a script and report which song the music player
 moves to (gMPlayInfo_BGM.songHeader). Eden (any trainer with her picture) should get mus_dr_vs_eden, a normal
-trainer mus_dr_trainer_battle. Usage: python3 tools/playtest/battle_music_route.py TRAINER_DR_EDEN_LAB_1"""
+trainer mus_dr_trainer_battle, Glaive (TRAINER_CLASS_GLAIVE) mus_dr_vs_glaive. Usage: python3 tools/playtest/battle_music_route.py TRAINER_DR_EDEN_LAB_1"""
 import os, sys, struct
 os.environ.setdefault('ST', '/home/claude/scratch/r11/r11_entry.state')
 P='/home/claude/repo/tools/playtest'; sys.path.insert(0,P)
@@ -8,7 +8,7 @@ trainer=sys.argv[1]; sys.argv=[sys.argv[0]]
 exec(compile(open(P+'/ch1_wild_walk.py').read().split('# ---- the walk ----')[0],'p','exec'))
 from dr_runscript import run_script, sym
 for _ in range(4): g.tap('B'); g.run(20)
-names={sym(n):n for n in ('mus_dr_vs_eden','mus_dr_trainer_battle','mus_dr_eden')}
+names={sym(n):n for n in ('mus_dr_vs_eden','mus_dr_trainer_battle','mus_dr_eden','mus_dr_vs_glaive','mus_dr_glaive')}
 run_script(g, '''
         goto Start
     Lose: .string "...$"

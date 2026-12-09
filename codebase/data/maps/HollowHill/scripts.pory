@@ -231,7 +231,7 @@ script DR_HH_Glaive {
     setobjectxyperm(LOCALID_HH_BLACKTHORN, VAR_0x8006, 0)
     clearflag(FLAG_DR_HIDE_HH_GLAIVE)
     addobject(LOCALID_HH_GLAIVE)
-    playbgm(MUS_ENCOUNTER_BRENDAN, FALSE)
+    playbgm(MUS_DR_GLAIVE, FALSE)      // his entrance theme (user 2026-12-09: MonoMyth 727, piano + 303 bass)
     applymovement(LOCALID_HH_GLAIVE, moves(walk_down * 5))
     applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
     waitmovement(LOCALID_HH_GLAIVE)
