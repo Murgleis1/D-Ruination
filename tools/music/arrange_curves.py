@@ -6,14 +6,18 @@ Form (bars counted after the pickup): 1-8 drums and bass; 9-28 the groove (organ
 theme; 41-52 the brass section; 53-92 solos (guitar, sax); 93-112 the theme again; 113-140 a vamp. Bar 48's chords
 match bar 20's (0.93), so 21-48 loops cleanly: groove, lead-in, theme, brass. The game plays INTRO, then LOOP.
 Parts kept (the clav and both guitars are dropped: they made it busy):
-  lead     the sax (its second channel only where the first is silent), monophonic, its pitch bends kept
-           (range 8 semitones, as the source sets)                                            square (80)
+  lead     the melody: the sax, and the guitar in the bars where the sax is silent (it carries the tune before
+           the sax enters), every channel of each (the second channels hold bent scoops), the top note where two
+           sound together; each note with its own channel's bends (range 8 semitones)        Odyssey's synth lead (80)
+  echo     the lead again, 10 engine ticks later, quieter, panned the other way and a hair sharp, both with a light
+           delayed vibrato: how MonoMyth, Ghost Grey, Crown and Odyssey make their battle leads full    (80)
   brass    the trumpets, up to three                                                          trumpet (56)
   organ    the organ, at most three notes at once                                             organ (17)
   strings  the strings' few held chords, two notes, quiet                                               strings (48)
   bass     the bass                                                                           fingered bass (33)
   drums    kick, snares, toms, crashes; the hats on the eighths only (the source's run of sixteenths between two
            hat keys was the busiest thing in it); side-stick to the clap                     the game's kit (0)
+Voices: voicegroup196 (tools/music/port_lead.py: the vanilla battle voices with Odyssey's lead synth as program 80).
 Usage: TEMPO=147 python3 tools/music/arrange_curves.py [INTRO_FIRST INTRO_LAST LOOP_FIRST LOOP_LAST]"""
 import os, sys, collections
 import mido
@@ -24,12 +28,15 @@ TEMPO = float(os.environ.get('TEMPO', '147'))            # the source's 98, x1.5
 a = [int(x) for x in sys.argv[1:5]] if len(sys.argv) > 4 else [17, 20, 21, 48]
 INTRO, LOOP = (a[0], a[1]), (a[2], a[3])
 PICKUP = 480                                             # one beat of 1/4 before bar 1
-SRC_TRACK = {'lead': 'Saxo', 'brass': 'Trompetas', 'organ': 'Organo', 'strings': 'Strings', 'bass': 'Bajo',
+SRC_TRACK = {'lead': 'Saxo', 'guitar': 'Guitarra', 'brass': 'Trompetas', 'organ': 'Organo', 'strings': 'Strings', 'bass': 'Bajo',
              'drums': 'by Andres Chait'}
-SET = {'lead': (80, 100, 64, 0), 'brass': (56, 84, 44, 1), 'organ': (17, 62, 84, 2), 'strings': (48, 44, 64, 3),
+SET = {'lead': (80, 100, 52, 0), 'echo': (80, 56, 84, 5), 'brass': (56, 84, 44, 1), 'organ': (17, 62, 84, 2), 'strings': (48, 44, 64, 3),
        'bass': (33, 112, 64, 4), 'drums': (0, 96, 64, 9)}
 DRUM = {35: 36, 36: 36, 37: 39, 38: 38, 40: 38, 41: 41, 43: 43, 45: 45, 47: 47, 48: 48, 50: 50,
         42: 42, 46: 46, 49: 57, 52: 57, 55: 57, 57: 57, 54: 54}         # 44 (pedal hat), 83, 61: dropped
+ECHO = 10                      # the echo's delay, engine ticks (24 a quarter), as Odyssey's battle lead
+DETUNE = 128                   # the echo's detune: one step of the engine's bend (1/64 of 8 semitones, 12.5 cents)
+VIB_DEPTH, VIB_SPEED, VIB_DELAY = 3, 40, 12    # MOD, LFOS, LFODL
 POLY = {'brass': 3, 'organ': 3, 'strings': 2}     # with the rest, never over the engine's 12 channels
 
 
@@ -52,14 +59,38 @@ def load():
     return out, tpb
 
 
-def mono(notes, main_ch):
-    """One line: the main channel's notes, the other channel's only where the main one is silent; each note ends
-    where the next begins."""
-    main = [n for n in notes if n[4] == main_ch]
-    busy = [(s, e) for s, e, *_ in main]
-    extra = [n for n in notes if n[4] != main_ch and not any(s <= n[0] < e for s, e in busy)]
-    seq = sorted(main + extra)
-    return [(s, min(e, seq[i + 1][0]) if i + 1 < len(seq) else e, p, v, c) for i, (s, e, p, v, c) in enumerate(seq)]
+def lead_line(sax, guitar, tpb):
+    """The melody as one line: the sax, and the guitar in the bars where the sax is silent (the guitar carries the
+    tune before the sax comes in). Every channel of each counts (the second channels hold the bent scoops); a new
+    note ends the one before it, and of notes struck together the top one is kept. Each note remembers its
+    source channel so its own bends go with it."""
+    bar = 4 * tpb
+    sax_bars = {(s - PICKUP) // bar for s, *_ in sax[0]}
+    notes = [(s, e, p, v, ('lead', c)) for s, e, p, v, c in sax[0]]
+    notes += [(s, e, p, v, ('guitar', c)) for s, e, p, v, c in guitar[0] if (s - PICKUP) // bar not in sax_bars]
+    top = {}
+    for n in notes:
+        if n[0] not in top or n[2] > top[n[0]][2]: top[n[0]] = n
+    seq = [top[s] for s in sorted(top)]
+    return [(s, min(e, seq[i + 1][0]) if i + 1 < len(seq) else e, p, v, src) for i, (s, e, p, v, src) in enumerate(seq)]
+
+
+def lead_bends(line, bends, t0, t1):
+    """The pitch wheel through the line: at each note, its source channel's wheel (its value then, and its moves
+    until the next note)."""
+    import bisect
+    tl = {}
+    for (part, ch), evs in bends.items(): tl[(part, ch)] = (sorted(evs), [t for t, _ in sorted(evs)])
+    out, cur = [], 0
+    for i, (s, e, p, v, src) in enumerate(line):
+        nxt = line[i + 1][0] if i + 1 < len(line) else t1
+        evs, ts = tl.get(src, ([], []))
+        k = bisect.bisect_right(ts, s) - 1
+        val = evs[k][1] if k >= 0 else 0
+        if val != cur: out.append((s, val)); cur = val
+        for t, pw in evs[bisect.bisect_right(ts, s):bisect.bisect_left(ts, nxt)]:
+            if pw != cur: out.append((t, pw)); cur = pw
+    return [(t, pw) for t, pw in out if t0 <= t < t1]
 
 
 def cap(notes, most):
@@ -75,18 +106,48 @@ def build():
     t0 = PICKUP + (INTRO[0] - 1) * bar
     t1 = PICKUP + LOOP[1] * bar
     parts = {}
-    for part, (notes, bends) in src.items():
-        if part == 'lead':
-            notes = mono(notes, 8)
-        elif part == 'drums':
+    line = lead_line(src['lead'], src['guitar'], tpb)
+    bends = collections.defaultdict(list)
+    for part in ('lead', 'guitar'):
+        for t, pw, c in src[part][1]: bends[(part, c)].append((t, pw))
+    lb = lead_bends(line, bends, t0, t1)
+    keep = [(s - t0, min(e, t1) - t0, p, v) for s, e, p, v, src_ in line if t0 <= s < t1]
+    parts['lead'] = (keep, [(t - t0, pw) for t, pw in lb])
+    d = ECHO * tpb // 24                                   # the echo: ECHO engine ticks later, a hair sharp
+    parts['echo'] = ([(s + d, e + d, p, v) for s, e, p, v in keep if e + d <= t1 - t0],
+                     [(t + d, min(8191, pw + DETUNE)) for t, pw in [(0, 0)] + parts['lead'][1] if t + d < t1 - t0])
+    for part, (notes, bends_) in src.items():
+        if part in ('lead', 'guitar'): continue
+        if part == 'drums':
             notes = [(s, s + tpb // 8, DRUM[p], v, c) for s, e, p, v, c in notes
                      if p in DRUM and not (p == 42 and (s - PICKUP) % (tpb // 2))]   # hats: the eighths only
         elif part in POLY:
             notes = cap(notes, POLY[part])
-        keep = [(s - t0, min(e, t1) - t0, p, v) for s, e, p, v, c in notes if t0 <= s < t1]
-        bnd = [(t - t0, pw) for t, pw, c in bends if t0 <= t < t1 and c == 8] if part == 'lead' else []
-        parts[part] = (keep, bnd)
+        parts[part] = ([(s - t0, min(e, t1) - t0, p, v) for s, e, p, v, c in notes if t0 <= s < t1], [])
+    limit(parts, tpb // 8)
     return parts, tpb, t1 - t0
+
+
+CHANNELS = 12                  # the engine's DirectSound channels
+GIVE_WAY = ('strings', 'organ', 'brass')        # dropped first, in this order, where the count would pass 12
+
+
+def limit(parts, drum_len):
+    """Never more than CHANNELS notes at once: notes of the least important parts give way."""
+    def spans(skip=()):
+        out = []
+        for k, (notes, _) in parts.items():
+            if k in skip: continue
+            out += [(s, e if k != 'drums' else s + drum_len) for s, e, p, v in notes]
+        return out
+    for k in GIVE_WAY:
+        notes, b = parts[k]
+        others = spans(skip=(k,))
+        kept = []
+        for n in sorted(notes):
+            busy = sum(1 for s, e in others if s <= n[0] < e) + sum(1 for m in kept if m[0] <= n[0] < m[1])
+            if busy < CHANNELS: kept.append(n)
+        parts[k] = (kept, b)
 
 
 def write(parts, tpb, end):
@@ -101,8 +162,10 @@ def write(parts, tpb, end):
         ev = [(0, 0, mido.Message('program_change', channel=ch, program=prog)),
               (0, 1, mido.Message('control_change', channel=ch, control=7, value=vol)),
               (0, 2, mido.Message('control_change', channel=ch, control=10, value=pan))]
-        if part == 'lead':                                    # bend range: 8 semitones, as the source
-            ev += [(0, 3, mido.Message('control_change', channel=ch, control=c, value=v)) for c, v in ((101, 0), (100, 0), (6, 8))]
+        if part in ('lead', 'echo'):          # bend range 8 semitones, as the source (mid2agb: CC 20 is BENDR);
+            # a light vibrato that waits before it starts, so only held notes waver (CC 1 MOD, 21 LFOS, 26 LFODL)
+            ev += [(0, 3, mido.Message('control_change', channel=ch, control=c, value=v))
+                   for c, v in ((20, 8), (21, VIB_SPEED), (26, VIB_DELAY), (1, VIB_DEPTH))]
             ev += [(t, 5, mido.Message('pitchwheel', channel=ch, pitch=pw)) for t, pw in bends]
         for s, e, p, v in notes:
             ev.append((s, 6, mido.Message('note_on', channel=ch, note=p, velocity=v)))
