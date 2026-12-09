@@ -119,6 +119,12 @@ codebase/build/modern/data/maps.o` before `make` (builders that also rewrite lay
   frees, after checking no kept map, script, warp, heal location or region-map entry points at them), show the list,
   then delete and clear their references.
 - 2026-11-25: 96.24% (32,293,608 bytes) after Hollow Hill's webs v2, sealed door v2 and cloud cap v3.
+- 2026-12-09: the Chapter 1 music (Curves Ahead battle themes, the MonoMyth and Ghost Grey remixes) took the ROM to
+  98.89%, and with temporary previews past 100%; I had not warned the user first (their rule: say so before space runs
+  short). 116 songs no part of Dreamstone Ruination plays were cleared from the song table (old Dreamstone Mysteries
+  and unused Emerald/FireRed songs; Ancient Cormoria's music, every MUS_DR_ song and MUS_OSRID_THEME kept), ~808 KB.
+  After Glaive's two themes: 96.89% (32,511,520 bytes, __rom_end 0x09F01620), ~1,018 KB free. Not yet freed: the
+  instrument samples only the cleared songs used (tools/rom/sound_usage.py cannot yet tell them apart safely).
 - **Where the space goes (measured 2026-11-25 from pokeemerald.map; 30.8 of 32 MiB used; 32 MiB is the GBA's hard
   limit):** Pokemon cries, every species Gen 1-9, 8.0 MiB; Pokemon battle sprites/icons/palettes 6.7 MiB; Pokemon
   follower overworld sprites 1.46 MiB; music 3.0 MiB (our 4 imported songs 1.85 of it: A Legend Unfolds 1.2 MiB,
