@@ -18,18 +18,26 @@ XF = max(2, FPS * 2 // 5)                     # crossfade: 0.4 s
 
 CUTS = [
     ('title',     100,   230,   1.0),   # the title screen fading in from white
-    ('lab',      3312,  3372,   1.0),   # the starters: Heraldic Frigibax
-    ('lab',      3792,  3852,   1.0),   #               Blue Moon Teddiursa
-    ('lab',      4272,  4332,   1.0),   #               Dragonmaul Tinkatink
-    ('lab',        80,   195,   1.0),   # Cadmus by the table: "Welcome home, my Prince."
-    ('lab',       298,   362,   1.0),   # Osrid: "...No. Not yet."
-    ('statue',     20,   215,   1.5),   # the Arceus statue's ice melting
-    ('deliklaws', 8340, 8545,   1.0),   # night in Lower Mirroh: the Delibird's lunge, the blood
+    # act 1, as played from a new game (intro.rec): Cadmus meets Osrid on the harbour, up the pier to the lab, the
+    # briefing's portraits, the three starters
+    ('intro',    4840,  4960,   1.0),   # Cadmus down the great pier: "Rainhawk Alban. Welcome to Pelluca Valley."
+    ('intro',    5010,  5062,   1.0),   # the Nomad: "Slowly. The mask helps."
+    ('intro',    5120,  5310,   2.5),   # following Cadmus up the pier to the shrine
+    ('intro',    5355,  5480,   1.5),   # Cadmus into his lab, Osrid after him
+    ('intro',    5500,  5625,   1.0),   # the lab: "Welcome home, my Prince."
+    ('intro',    5716,  5768,   1.0),   # Osrid: "...No. Not yet."
+    ('intro',    6862,  6955,   1.0),   # Osrid: "Those balls behind you... are those starter Pokemon?"
+    ('intro',    6958,  7012,   1.0),   # Cadmus: "Usually. These three are different..."
+    ('intro',    8590,  8650,   1.0),   # Heraldic Frigibax
+    ('intro',    9306,  9366,   1.0),   # Blue Moon Teddiursa
+    ('intro',    9966, 10030,   1.0),   # Dragonmaul Tinkatink
+    ('statue',     20,   215,   1.8),   # the Arceus statue's ice melting
+    ('deliklaws', 8375, 8545,   1.0),   # night in Lower Mirroh: the Delibird's lunge, the blood
     ('dkintro',    10,   160,   1.0),   # THERE. IS. NO. ESCAPE.
     ('slip',    46690, 46860,   1.0),   # the summit: Baradus, Kimaris, Marshadow's Mach Punch
     ('slip',    56600, 56765,   1.0),   # the slip's north altar under the blood-red mountains
-    ('ride_a',      8,   300,   1.3),   # the Red Bridle: an Aqua Tauros ridden, then the Wavetreader out to sea
-    ('title',     420,   540,   1.0),   # the title again to close
+    ('ride_a',      8,   300,   1.6),   # the Red Bridle: an Aqua Tauros ridden, then the Wavetreader out to sea
+    ('title',     420,   500,   1.0),   # the title again to close
 ]
 
 
