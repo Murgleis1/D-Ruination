@@ -50,9 +50,8 @@ def render(text):
 
 def intro():
     src = open(C + 'src/dr_intro.c', encoding='utf-8').read(); out = []
-    for name in ['sTenebrisHeader', 'sTenebrisGreeting', 'sTenebrisP1', 'sTenebrisP2', 'sTenebrisP3', 'sTenebrisP4', 'sTenebrisP5']:
-        m = re.search(r'static const u8 ' + name + r'\[\] = _\((.*?)\);', src, re.S)
-        if not m: continue
+    # every page of the notes, in the order they are declared (sTenebrisHeader, ...Greeting, ...P1 onwards)
+    for m in re.finditer(r'static const u8 sTenebris\w*\[\] = _\((.*?)\);', src, re.S):
         text = ''.join(re.findall(r'"((?:[^"\\]|\\.)*)"', m.group(1))).replace('\\n', ' ')
         out.append('> ' + re.sub(r'\s+', ' ', text).strip())
     return '\n\n'.join(out)

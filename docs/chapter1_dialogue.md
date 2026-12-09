@@ -20,6 +20,16 @@ shows only when a new speaker starts. Where a scene branches, the other branch's
 
 > You and I are no strangers to travelling into the distant past, but even so, this period in history was like a black hole. Even I knew almost nothing about it. Until now.
 
+> It was an age of empires and of stranger faiths, when every nation vied for supremacy over the others.
+
+> But those who wrote the histories that came after did their best to bury every trace of what happened. And now I have the proof.
+
+> I've barely begun to piece it all together, but if what these papers say is true, everything we thought we knew about the modern world is going to change.
+
+> My ancestor, Cadmus Umbra, was a Vizier of the Cormorian Empire in its waning years, and he was extremely thorough in recording what he saw. So brace yourself, kiddo. It's one wild tale.
+
+> It all starts with his own copy of a letter he sent to someone very important...
+
 ## The letter and Osrid's reply
 
 *A sealed letter. Plain wax, no crest.*
