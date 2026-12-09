@@ -13,7 +13,7 @@ import numpy as np
 from PIL import Image
 OSRID = '/home/claude/repo/codebase/graphics/object_events/pics/people/osrid.png'
 CH = '.123456789ABCDEF'
-TUCKED = False                  # the tucked arms: a mock awaiting the user (2026-12-08)
+TUCKED = True                   # the arms tucked to the reins (user 2026-12-08: "looks good")
 DOWN_LEGS = """
 ...1721221721...
 ...1221111221...
