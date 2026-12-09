@@ -112,6 +112,50 @@ def beads_b():
     flame(d, cx, cy + 40, 86, 66)
     return setpal(im, BEADS_PAL)
 
+# ---- round 2 (user 2026-12-09): a grander, more classic sword emblem (an original design); the Beads as "a chain of
+# beads flowing into almost an infinity-like shape", red and black like the user's reference image
+BEADS2_PAL = [(0, 0, 0), (12, 8, 10), (40, 18, 20), (150, 16, 24), (220, 32, 36), (255, 96, 80), (255, 214, 190)]
+
+def sword_c():
+    im = canvas(); d = ImageDraw.Draw(im); cx, cy = W // 2, 86
+    # a six-pointed ice crystal behind the blade: long points and short ones between, each with a lit half
+    for k in range(6):
+        a = math.radians(60 * k)
+        for r_tip, w, fill, hi in ((74, 13, 3, 4), (40, 9, 4, 5)):
+            aa = a if r_tip == 74 else a + math.radians(30)
+            tip = (cx + r_tip * math.cos(aa), cy + r_tip * math.sin(aa))
+            l = (cx + w * math.cos(aa + math.pi / 2), cy + w * math.sin(aa + math.pi / 2))
+            r = (cx + w * math.cos(aa - math.pi / 2), cy + w * math.sin(aa - math.pi / 2))
+            poly(d, [l, tip, r], fill); poly(d, [(cx, cy), tip, r], hi)
+    circ(d, cx, cy, 16, 2); circ(d, cx, cy, 10, 3)
+    sword(d, cx, 0, 159, w=9)
+    return setpal(im, SWORD_PAL)
+
+def beads_c():
+    im = canvas(); d = ImageDraw.Draw(im); cx, cy = W // 2 + 12, 78
+    def path(t):        # an upright figure-eight (Gerono's lemniscate stood on end), leaning like a brush stroke
+        y = 62 * math.cos(t); x = 58 * math.sin(t) * math.cos(t)
+        return cx + x + 0.28 * y, cy + y
+    pts = [path(2 * math.pi * k / 360) for k in range(360)]
+    # the tail: a chain flowing in from the lower left into the lower loop's outer edge
+    j = path(math.radians(160)); start = (cx - 104, 150)
+    ctl = (cx - 70, 104)
+    tail = [((1 - u) ** 2 * start[0] + 2 * (1 - u) * u * ctl[0] + u * u * j[0],
+             (1 - u) ** 2 * start[1] + 2 * (1 - u) * u * ctl[1] + u * u * j[1]) for u in [k / 12 for k in range(13)]]
+    for (x, y) in pts + tail: d.ellipse([x - 13, y - 13, x + 13, y + 13], fill=3)      # the red edge
+    for (x, y) in pts + tail: d.ellipse([x - 11, y - 11, x + 11, y + 11], fill=1)      # the black body
+    n = 30
+    for k in range(n):
+        t2 = 2 * math.pi * (k + 0.5) / n
+        x, y = path(t2); r = 4 + 3 * abs(math.sin(t2))
+        circ(d, x, y, r, 4); circ(d, x - r * 0.35, y - r * 0.35, max(1, r // 3), 5)
+    for k in range(11):                                                                 # the tail's beads, growing
+        x, y = tail[k]; r = 2 + k * 0.4
+        circ(d, x, y, r, 4)
+    x, y = path(math.pi / 2)                                                            # the great bead at the crossing
+    circ(d, x, y, 10, 4); circ(d, x - 3, y - 3, 3, 6)
+    return setpal(im, BEADS2_PAL)
+
 def tiles(im):
     """unique 8x8 tiles, counting flips the way the tilemap can"""
     seen = set(); px = im.load()
@@ -124,5 +168,5 @@ def tiles(im):
     return len(seen)
 
 if __name__ == '__main__':
-    made = {'sword_a': sword_a(), 'sword_b': sword_b(), 'beads_a': beads_a(), 'beads_b': beads_b()}
+    made = {'sword_a': sword_a(), 'sword_b': sword_b(), 'beads_a': beads_a(), 'beads_b': beads_b(), 'sword_c': sword_c(), 'beads_c': beads_c()}
     for n, im in made.items(): im.save(os.path.join(OUT, n + '.png')); print(n, tiles(im), 'tiles (Aqua 96, Magma 128 slots)')
