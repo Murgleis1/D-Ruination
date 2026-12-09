@@ -20,19 +20,23 @@ Parts kept (the clav and both guitars are dropped: they made it busy):
   drums    kick, snares, toms, crashes; the hats on the eighths only (the source's run of sixteenths between two
            hat keys was the busiest thing in it); side-stick to the clap                     the game's kit (0)
 Voices: voicegroup196 (tools/music/port_lead.py: the vanilla battle voices with Odyssey's lead synth as program 80).
+Eden's battle (user 2026-12-09): the same song with Odyssey's battle keys as the lead (and its echo), program 79:
+  SONG=mus_dr_vs_eden LEAD=79 python3 tools/music/arrange_curves.py
 Usage: TEMPO=147 python3 tools/music/arrange_curves.py [INTRO_FIRST INTRO_LAST LOOP_FIRST LOOP_LAST]"""
 import os, sys, collections
 import mido
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 SRC = os.path.join(ROOT, 'assets', 'music', 'src', 'curves_ahead.mid')
-OUT = os.path.join(ROOT, 'codebase', 'sound', 'songs', 'midi', 'mus_dr_trainer_battle.mid')
+SONG = os.environ.get('SONG', 'mus_dr_trainer_battle')     # mus_dr_vs_eden: Eden's variant
+OUT = os.path.join(ROOT, 'codebase', 'sound', 'songs', 'midi', SONG + '.mid')
+LEAD = int(os.environ.get('LEAD', '80'))   # the lead's program in voicegroup196: 80 Odyssey's battle lead, 79 its keys
 TEMPO = float(os.environ.get('TEMPO', '147'))            # the source's 98, x1.5; x2 (196) is the vanilla battle pace
 a = [int(x) for x in sys.argv[1:5]] if len(sys.argv) > 4 else [1, 28, 29, 96]
 INTRO, LOOP = (a[0], a[1]), (a[2], a[3])
 PICKUP = 480                                             # one beat of 1/4 before bar 1
 SRC_TRACK = {'lead': 'Saxo', 'egt': 'G Electrica', 'guitar': 'Guitarra', 'brass': 'Trompetas', 'organ': 'Organo', 'strings': 'Strings', 'bass': 'Bajo',
              'drums': 'by Andres Chait'}
-SET = {'lead': (80, 100, 52, 0), 'echo': (80, 56, 84, 5), 'brass': (56, 84, 44, 1), 'organ': (17, 62, 84, 2), 'strings': (48, 44, 64, 3),
+SET = {'lead': (LEAD, 100, 52, 0), 'echo': (LEAD, 56, 84, 5), 'brass': (56, 84, 44, 1), 'organ': (17, 62, 84, 2), 'strings': (48, 44, 64, 3),
        'bass': (33, 112, 64, 4), 'drums': (0, 96, 64, 9)}
 DRUM = {35: 36, 36: 36, 37: 39, 38: 38, 40: 38, 41: 41, 43: 43, 45: 45, 47: 47, 48: 48, 50: 50,
         42: 42, 46: 46, 49: 57, 52: 57, 55: 57, 57: 57, 54: 54}         # 44 (pedal hat), 83, 61: dropped

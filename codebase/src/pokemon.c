@@ -5926,6 +5926,12 @@ u16 GetBattleBGM(void)
         else
             trainerClass = GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA);
 
+        // Dreamstone Ruination: Eden has her own battle theme (user 2026-12-09), whatever class she is booked under
+        // (in the lab she is a "???" Brigand): every trainer drawn with her picture
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && GetTrainerPicFromId(TRAINER_BATTLE_PARAM.opponentA) == TRAINER_PIC_EDEN)
+            return MUS_DR_VS_EDEN;
+
         switch (trainerClass)
         {
         case TRAINER_CLASS_AQUA_LEADER:

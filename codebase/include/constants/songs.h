@@ -578,6 +578,7 @@
 #define MUS_DR_NECROPOLIS           639 // Dreamstone Ruination: the Langerin Necropolis (user 2026-12-02): MonoMyth's song 727, ported note for note. The grounds, the catacombs (the frozen lake, the Trial) and Kimaris's chamber
 #define MUS_DR_EDEN                 640 // Dreamstone Ruination: Eden's theme (user 2026-12-09): MonoMyth's song 655, Willow's theme there, its synths, organ, guitar and flutes on our soft pedal piano; drums, noise percussion and bass kept. It comes in when Eden shows up
 #define MUS_DR_TRAINER_BATTLE       641 // Dreamstone Ruination: the trainer battle theme (user 2026-12-09): "Curves Ahead" (the user's, MIDI transcribed with Andres Chait), thinned and sped to 147 bpm (tools/music/arrange_curves.py); lead instrument from Pokemon Odyssey's trainer battle (voicegroup196, tools/music/port_lead.py)
+#define MUS_DR_VS_EDEN              642 // Dreamstone Ruination: Eden's battle (user 2026-12-09): the trainer battle theme with Pokemon Odyssey's battle keys as the lead (voicegroup196 program 79; tools/music/arrange_curves.py SONG=mus_dr_vs_eden LEAD=79). Every trainer drawn with Eden's battle picture
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 
