@@ -2,7 +2,7 @@
   "id": "MAP_MIRROH_LANGERIN_HALL",
   "name": "MirrohLangerinHall",
   "layout": "LAYOUT_MIRROH_LANGERIN_HALL",
-  "music": "MUS_LILYCOVE_MUSEUM",
+  "music": "MUS_DR_MIRROH",
   "region_map_section": "MAPSEC_MIRROH",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
