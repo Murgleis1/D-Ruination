@@ -2,7 +2,7 @@
   "id": "MAP_MIRROH_INTERIOR_1F",
   "name": "MirrohInterior_1F",
   "layout": "LAYOUT_MIRROH_INTERIOR_1F",
-  "music": "MUS_CAVE_OF_ORIGIN",
+  "music": "MUS_DR_MT_MIRROH",
   "region_map_section": "MAPSEC_MT_MIRROH_INTERIOR",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

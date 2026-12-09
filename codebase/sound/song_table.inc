@@ -647,15 +647,8 @@ gSongTable::
 	song mus_dr_eden, 0, 0
 	song mus_dr_trainer_battle, 0, 0
 	song mus_dr_vs_eden, 0, 0
-	song mus_dr_tmp_631, 0, 0
-	song mus_dr_tmp_637, 0, 0
-	song mus_dr_tmp_638, 0, 0
-	song mus_dr_tmp_651, 0, 0
-	song mus_dr_tmp_671, 0, 0
-	song mus_dr_tmp_721, 0, 0
-	song mus_dr_tmp_719, 0, 0
-	song mus_dr_tmp_748, 0, 0
-	song mus_dr_tmp_716, 0, 0
+	song mus_dr_mt_mirroh, 0, 0
+	song mus_dr_tavern, 0, 0
 
 	.align 2
 dummy_song_header:

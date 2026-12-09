@@ -2,7 +2,7 @@
   "id": "MAP_MIRROH_TAVERN",
   "name": "MirrohTavern",
   "layout": "LAYOUT_MIRROH_TAVERN",
-  "music": "MUS_DEWFORD",
+  "music": "MUS_DR_TAVERN",
   "region_map_section": "MAPSEC_MIRROH",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

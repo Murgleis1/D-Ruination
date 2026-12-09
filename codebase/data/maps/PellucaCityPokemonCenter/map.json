@@ -2,7 +2,7 @@
   "id": "MAP_PELLUCA_CITY_POKEMON_CENTER",
   "name": "PellucaCityPokemonCenter",
   "layout": "LAYOUT_PELLUCA_TAVERN",
-  "music": "MUS_DEWFORD",
+  "music": "MUS_DR_TAVERN",
   "region_map_section": "MAPSEC_PELLUCA_VALLEY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
