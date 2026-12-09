@@ -46,7 +46,7 @@ def port(R, vg, prog, label, sdir):
                   '\t.byte ' + ', '.join('0x%02X' % x for x in b[8:12])]
     body = ['', '\t.align 2', '%s_group:' % label] + lines + ['', '%s_keys:' % label, '\t.byte ' + ', '.join(str(x) for x in keys)]
     for s, name in samples.items():
-        body += ['', '\t.align 2', name + ':', '\t.incbin "sound/ported/%s/%s/%s.bin"' % (sdir, label, name)]
+        body += ['', '\t.align 2', '\t.global ' + name, name + ':', '\t.incbin "sound/ported/%s/%s/%s.bin"' % (sdir, label, name)]   # global: other ports may share it
     size = sum(os.path.getsize(os.path.join(out_dir, n + '.bin')) for n in samples.values())
     print('  program %d -> %s: %d splits, %d samples (%d bytes)' % (prog, label, len(used), len(samples), size))
     return body

@@ -205,38 +205,47 @@ dr_battle_lead_keys:
 	.byte 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 4, 4, 5, 5, 6, 6, 6, 6, 7, 7, 8, 9, 10, 10, 10, 10, 11, 12, 12, 12, 13, 13, 13, 13, 14, 14, 14, 14, 15, 15, 16, 16, 17, 17, 17, 17, 18, 18, 18, 18, 18, 19, 19, 19, 19, 20, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21
 
 	.align 2
+	.global dr_battle_lead_sample_00
 dr_battle_lead_sample_00:
 	.incbin "sound/ported/odyssey/dr_battle_lead/dr_battle_lead_sample_00.bin"
 
 	.align 2
+	.global dr_battle_lead_sample_01
 dr_battle_lead_sample_01:
 	.incbin "sound/ported/odyssey/dr_battle_lead/dr_battle_lead_sample_01.bin"
 
 	.align 2
+	.global dr_battle_lead_sample_02
 dr_battle_lead_sample_02:
 	.incbin "sound/ported/odyssey/dr_battle_lead/dr_battle_lead_sample_02.bin"
 
 	.align 2
+	.global dr_battle_lead_sample_03
 dr_battle_lead_sample_03:
 	.incbin "sound/ported/odyssey/dr_battle_lead/dr_battle_lead_sample_03.bin"
 
 	.align 2
+	.global dr_battle_lead_sample_04
 dr_battle_lead_sample_04:
 	.incbin "sound/ported/odyssey/dr_battle_lead/dr_battle_lead_sample_04.bin"
 
 	.align 2
+	.global dr_battle_lead_sample_05
 dr_battle_lead_sample_05:
 	.incbin "sound/ported/odyssey/dr_battle_lead/dr_battle_lead_sample_05.bin"
 
 	.align 2
+	.global dr_battle_lead_sample_06
 dr_battle_lead_sample_06:
 	.incbin "sound/ported/odyssey/dr_battle_lead/dr_battle_lead_sample_06.bin"
 
 	.align 2
+	.global dr_battle_lead_sample_07
 dr_battle_lead_sample_07:
 	.incbin "sound/ported/odyssey/dr_battle_lead/dr_battle_lead_sample_07.bin"
 
 	.align 2
+	.global dr_battle_lead_sample_08
 dr_battle_lead_sample_08:
 	.incbin "sound/ported/odyssey/dr_battle_lead/dr_battle_lead_sample_08.bin"
 
@@ -298,25 +307,31 @@ dr_battle_keys_keys:
 	.byte 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 6, 7, 7, 7, 7, 7, 7, 7, 8, 9, 9, 10, 10, 10, 10, 10, 11, 11, 11, 12, 12, 12, 12, 13, 13, 13, 14, 14, 15, 15, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16
 
 	.align 2
+	.global dr_battle_keys_sample_00
 dr_battle_keys_sample_00:
 	.incbin "sound/ported/odyssey/dr_battle_keys/dr_battle_keys_sample_00.bin"
 
 	.align 2
+	.global dr_battle_keys_sample_01
 dr_battle_keys_sample_01:
 	.incbin "sound/ported/odyssey/dr_battle_keys/dr_battle_keys_sample_01.bin"
 
 	.align 2
+	.global dr_battle_keys_sample_02
 dr_battle_keys_sample_02:
 	.incbin "sound/ported/odyssey/dr_battle_keys/dr_battle_keys_sample_02.bin"
 
 	.align 2
+	.global dr_battle_keys_sample_03
 dr_battle_keys_sample_03:
 	.incbin "sound/ported/odyssey/dr_battle_keys/dr_battle_keys_sample_03.bin"
 
 	.align 2
+	.global dr_battle_keys_sample_04
 dr_battle_keys_sample_04:
 	.incbin "sound/ported/odyssey/dr_battle_keys/dr_battle_keys_sample_04.bin"
 
 	.align 2
+	.global dr_battle_keys_sample_05
 dr_battle_keys_sample_05:
 	.incbin "sound/ported/odyssey/dr_battle_keys/dr_battle_keys_sample_05.bin"

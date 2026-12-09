@@ -4131,21 +4131,26 @@ mus_dr_vs_glaive_synth_keys:
 	.byte 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4
 
 	.align 2
+	.global mus_dr_vs_glaive_synth_sample_00
 mus_dr_vs_glaive_synth_sample_00:
 	.incbin "sound/ported/monomyth/mus_dr_vs_glaive_synth/mus_dr_vs_glaive_synth_sample_00.bin"
 
 	.align 2
+	.global mus_dr_vs_glaive_synth_sample_01
 mus_dr_vs_glaive_synth_sample_01:
 	.incbin "sound/ported/monomyth/mus_dr_vs_glaive_synth/mus_dr_vs_glaive_synth_sample_01.bin"
 
 	.align 2
+	.global mus_dr_vs_glaive_synth_sample_02
 mus_dr_vs_glaive_synth_sample_02:
 	.incbin "sound/ported/monomyth/mus_dr_vs_glaive_synth/mus_dr_vs_glaive_synth_sample_02.bin"
 
 	.align 2
+	.global mus_dr_vs_glaive_synth_sample_03
 mus_dr_vs_glaive_synth_sample_03:
 	.incbin "sound/ported/monomyth/mus_dr_vs_glaive_synth/mus_dr_vs_glaive_synth_sample_03.bin"
 
 	.align 2
+	.global mus_dr_vs_glaive_synth_sample_04
 mus_dr_vs_glaive_synth_sample_04:
 	.incbin "sound/ported/monomyth/mus_dr_vs_glaive_synth/mus_dr_vs_glaive_synth_sample_04.bin"
