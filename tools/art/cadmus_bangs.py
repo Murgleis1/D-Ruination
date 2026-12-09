@@ -69,7 +69,13 @@ def brim(p, rows=2):
 def features(p):
     """the nose and the mouth line a step darker, so the expression reads (user 2026-12-08), with the face's own
     shades: within the nose and mouth (x 32-46, rows 60-68) 4 -> f and 9 -> 4"""
-    q = p.copy(); r = q[60:69, 32:47]; was = r.copy()
+    q = p.copy()
+    # the cheek crease right of the mouth (the smile's (43-44, 64), the neutral's (43, 65)) taken out first (user
+    # 2026-12-08: "this dimple thing on his face is distracting"): each pixel of it to the skin beside it on its left
+    for y in range(63, 67):
+        for x in range(43, 46):
+            if q[y, x] == SK9: q[y, x] = q[y, 42]
+    r = q[60:69, 32:47]; was = r.copy()
     r[was == H4] = HF; r[was == SK9] = H4
     return q
 
