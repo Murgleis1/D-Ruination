@@ -440,13 +440,17 @@ DR_Lab_AfterChoice_1:
 	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
 # 260 "data/maps/PellucaUmbraLab/scripts.pory"
 	special DrSetPrinceNameplate
-# 261 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_AfterChoice_Text_18
 # 262 "data/maps/PellucaUmbraLab/scripts.pory"
-	hideportrait
+	message DR_Lab_AfterChoice_Text_18
 # 263 "data/maps/PellucaUmbraLab/scripts.pory"
-	closemessage
+	waitmessage
 # 264 "data/maps/PellucaUmbraLab/scripts.pory"
+	delay 18
+# 265 "data/maps/PellucaUmbraLab/scripts.pory"
+	hideportrait
+# 266 "data/maps/PellucaUmbraLab/scripts.pory"
+	closemessage
+# 267 "data/maps/PellucaUmbraLab/scripts.pory"
 	goto DR_Lab_Theft
 	return
 
@@ -504,597 +508,595 @@ DR_Lab_AfterChoice_15:
 
 
 DR_Lab_Theft::
-# 268 "data/maps/PellucaUmbraLab/scripts.pory"
-	lockall
-# 269 "data/maps/PellucaUmbraLab/scripts.pory"
-	additem ITEM_POTION, 1
-# 270 "data/maps/PellucaUmbraLab/scripts.pory"
-	setvar VAR_UNUSED_0x40A1, 2
 # 271 "data/maps/PellucaUmbraLab/scripts.pory"
-	setflag FLAG_SYS_POKEMON_GET
+	lockall
 # 272 "data/maps/PellucaUmbraLab/scripts.pory"
-	delay 20
+	additem ITEM_POTION, 1
 # 273 "data/maps/PellucaUmbraLab/scripts.pory"
-	fadeoutbgm 4
+	setvar VAR_UNUSED_0x40A1, 2
 # 274 "data/maps/PellucaUmbraLab/scripts.pory"
-	fadescreen FADE_TO_BLACK
-# 275 "data/maps/PellucaUmbraLab/scripts.pory"
-	delay 45
+	setflag FLAG_SYS_POKEMON_GET
 # 276 "data/maps/PellucaUmbraLab/scripts.pory"
-	setobjectxy OBJ_EVENT_ID_PLAYER, 9, 8
+	fadescreen FADE_TO_BLACK
 # 277 "data/maps/PellucaUmbraLab/scripts.pory"
-	turnobject OBJ_EVENT_ID_PLAYER, DIR_NORTH
+	fadeoutbgm 4
 # 278 "data/maps/PellucaUmbraLab/scripts.pory"
-	setobjectxy LOCALID_DRL_CADMUS, 5, 8
+	delay 30
 # 279 "data/maps/PellucaUmbraLab/scripts.pory"
-	turnobject LOCALID_DRL_CADMUS, DIR_NORTH
+	setobjectxy OBJ_EVENT_ID_PLAYER, 9, 8
 # 280 "data/maps/PellucaUmbraLab/scripts.pory"
-	clearflag FLAG_UNUSED_0x886
+	turnobject OBJ_EVENT_ID_PLAYER, DIR_NORTH
 # 281 "data/maps/PellucaUmbraLab/scripts.pory"
-	addobject LOCALID_DRL_EDEN
+	setobjectxy LOCALID_DRL_CADMUS, 5, 8
 # 282 "data/maps/PellucaUmbraLab/scripts.pory"
+	turnobject LOCALID_DRL_CADMUS, DIR_NORTH
+# 283 "data/maps/PellucaUmbraLab/scripts.pory"
+	clearflag FLAG_UNUSED_0x886
+# 284 "data/maps/PellucaUmbraLab/scripts.pory"
+	addobject LOCALID_DRL_EDEN
+# 285 "data/maps/PellucaUmbraLab/scripts.pory"
 	compare VAR_UNUSED_0x4083, 1
 	goto_if_eq DR_Lab_Theft_2
 DR_Lab_Theft_1:
-# 283 "data/maps/PellucaUmbraLab/scripts.pory"
+# 286 "data/maps/PellucaUmbraLab/scripts.pory"
 	compare VAR_UNUSED_0x4083, 2
 	goto_if_eq DR_Lab_Theft_5
 DR_Lab_Theft_4:
-# 284 "data/maps/PellucaUmbraLab/scripts.pory"
+# 287 "data/maps/PellucaUmbraLab/scripts.pory"
 	compare VAR_UNUSED_0x4083, 3
 	goto_if_eq DR_Lab_Theft_8
 DR_Lab_Theft_7:
-# 285 "data/maps/PellucaUmbraLab/scripts.pory"
-	delay 45
-# 286 "data/maps/PellucaUmbraLab/scripts.pory"
-	fadescreen FADE_FROM_BLACK
-# 287 "data/maps/PellucaUmbraLab/scripts.pory"
-	playbgm MUS_ENCOUNTER_AQUA, FALSE
 # 288 "data/maps/PellucaUmbraLab/scripts.pory"
-	delay 40
+	delay 45
 # 289 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+	fadescreen FADE_FROM_BLACK
 # 290 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_0
+	playbgm MUS_ENCOUNTER_AQUA, FALSE
 # 291 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE
+	delay 40
 # 292 "data/maps/PellucaUmbraLab/scripts.pory"
-	speakername DR_Lab_Theft_Text_1
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
 # 293 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_2
+	msgbox DR_Lab_Theft_Text_0
 # 294 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE
 # 295 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_3
+	speakername DR_Lab_Theft_Text_1
 # 296 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE
+	msgbox DR_Lab_Theft_Text_2
 # 297 "data/maps/PellucaUmbraLab/scripts.pory"
-	speakername DR_Lab_Theft_Text_1
-# 298 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_4
-# 299 "data/maps/PellucaUmbraLab/scripts.pory"
-	hideportrait
-# 300 "data/maps/PellucaUmbraLab/scripts.pory"
-	closemessage
-# 302 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement LOCALID_DRL_EDEN, DR_Lab_Theft_Movement_0
-# 303 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitmovement 0
-# 304 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE
-# 305 "data/maps/PellucaUmbraLab/scripts.pory"
-	speakername DR_Lab_Theft_Text_1
-# 306 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_5
-# 307 "data/maps/PellucaUmbraLab/scripts.pory"
-	hideportrait
-# 308 "data/maps/PellucaUmbraLab/scripts.pory"
-	closemessage
-# 309 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement LOCALID_DRL_EDEN, DR_Lab_Theft_Movement_1
-# 310 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitmovement 0
-# 311 "data/maps/PellucaUmbraLab/scripts.pory"
 	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
-# 312 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_6
-# 313 "data/maps/PellucaUmbraLab/scripts.pory"
+# 298 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_3
+# 299 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE
+# 300 "data/maps/PellucaUmbraLab/scripts.pory"
+	speakername DR_Lab_Theft_Text_1
+# 301 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_4
+# 302 "data/maps/PellucaUmbraLab/scripts.pory"
 	hideportrait
-# 314 "data/maps/PellucaUmbraLab/scripts.pory"
+# 303 "data/maps/PellucaUmbraLab/scripts.pory"
 	closemessage
+# 305 "data/maps/PellucaUmbraLab/scripts.pory"
+	applymovement LOCALID_DRL_EDEN, DR_Lab_Theft_Movement_0
+# 306 "data/maps/PellucaUmbraLab/scripts.pory"
+	waitmovement 0
+# 307 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE
+# 308 "data/maps/PellucaUmbraLab/scripts.pory"
+	speakername DR_Lab_Theft_Text_1
+# 309 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_5
+# 310 "data/maps/PellucaUmbraLab/scripts.pory"
+	hideportrait
+# 311 "data/maps/PellucaUmbraLab/scripts.pory"
+	closemessage
+# 312 "data/maps/PellucaUmbraLab/scripts.pory"
+	applymovement LOCALID_DRL_EDEN, DR_Lab_Theft_Movement_1
+# 313 "data/maps/PellucaUmbraLab/scripts.pory"
+	waitmovement 0
+# 314 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+# 315 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_6
 # 316 "data/maps/PellucaUmbraLab/scripts.pory"
-	clearflag FLAG_UNUSED_0x887
+	hideportrait
 # 317 "data/maps/PellucaUmbraLab/scripts.pory"
-	addobject LOCALID_DRL_NEPTUNE
-# 318 "data/maps/PellucaUmbraLab/scripts.pory"
-	playmoncry SPECIES_JOUSTEEL, CRY_MODE_NORMAL
+	closemessage
 # 319 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement LOCALID_DRL_NEPTUNE, DR_Lab_Theft_Movement_2
+	clearflag FLAG_UNUSED_0x887
 # 320 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitmovement 0
+	addobject LOCALID_DRL_NEPTUNE
 # 321 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitmoncry
+	playmoncry SPECIES_JOUSTEEL, CRY_MODE_NORMAL
+# 322 "data/maps/PellucaUmbraLab/scripts.pory"
+	applymovement LOCALID_DRL_NEPTUNE, DR_Lab_Theft_Movement_2
 # 323 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement LOCALID_DRL_EDEN, DR_Lab_Theft_Movement_3
-# 324 "data/maps/PellucaUmbraLab/scripts.pory"
 	waitmovement 0
-# 325 "data/maps/PellucaUmbraLab/scripts.pory"
-	delay 16
+# 324 "data/maps/PellucaUmbraLab/scripts.pory"
+	waitmoncry
 # 326 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement LOCALID_DRL_EDEN, DR_Lab_Theft_Movement_4
+	applymovement LOCALID_DRL_EDEN, DR_Lab_Theft_Movement_3
 # 327 "data/maps/PellucaUmbraLab/scripts.pory"
 	waitmovement 0
 # 328 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL
+	delay 16
 # 329 "data/maps/PellucaUmbraLab/scripts.pory"
-	speakername DR_Lab_Theft_Text_1
+	applymovement LOCALID_DRL_EDEN, DR_Lab_Theft_Movement_4
 # 330 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_7
+	waitmovement 0
 # 331 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE
+	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL
 # 332 "data/maps/PellucaUmbraLab/scripts.pory"
 	speakername DR_Lab_Theft_Text_1
 # 333 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_8
+	msgbox DR_Lab_Theft_Text_7
 # 334 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
-# 335 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_9
-# 336 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_10
-# 337 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
-# 338 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_11
-# 339 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL
-# 340 "data/maps/PellucaUmbraLab/scripts.pory"
-	speakername DR_Lab_Theft_Text_1
-# 341 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_AfterChoice_Text_11
-# 342 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_12
-# 343 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
-# 344 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_13
-# 345 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
-# 346 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_14
-# 347 "data/maps/PellucaUmbraLab/scripts.pory"
-	hideportrait
-# 348 "data/maps/PellucaUmbraLab/scripts.pory"
-	closemessage
-# 350 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, DR_Lab_Theft_Movement_5
-# 351 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement LOCALID_DRL_EDEN, DR_Lab_Briefing_Movement_1
-# 352 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitmovement 0
-# 353 "data/maps/PellucaUmbraLab/scripts.pory"
-	delay 12
-# 354 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL
-# 355 "data/maps/PellucaUmbraLab/scripts.pory"
-	speakername DR_Lab_Theft_Text_1
-# 356 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_15
-# 357 "data/maps/PellucaUmbraLab/scripts.pory"
 	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE
+# 335 "data/maps/PellucaUmbraLab/scripts.pory"
+	speakername DR_Lab_Theft_Text_1
+# 336 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_8
+# 337 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+# 338 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_9
+# 339 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_10
+# 340 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
+# 341 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_11
+# 342 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL
+# 343 "data/maps/PellucaUmbraLab/scripts.pory"
+	speakername DR_Lab_Theft_Text_1
+# 344 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_AfterChoice_Text_11
+# 345 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_12
+# 346 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
+# 347 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_13
+# 348 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+# 349 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_14
+# 350 "data/maps/PellucaUmbraLab/scripts.pory"
+	hideportrait
+# 351 "data/maps/PellucaUmbraLab/scripts.pory"
+	closemessage
+# 353 "data/maps/PellucaUmbraLab/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, DR_Lab_Theft_Movement_5
+# 354 "data/maps/PellucaUmbraLab/scripts.pory"
+	applymovement LOCALID_DRL_EDEN, DR_Lab_Briefing_Movement_1
+# 355 "data/maps/PellucaUmbraLab/scripts.pory"
+	waitmovement 0
+# 356 "data/maps/PellucaUmbraLab/scripts.pory"
+	delay 12
+# 357 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL
 # 358 "data/maps/PellucaUmbraLab/scripts.pory"
 	speakername DR_Lab_Theft_Text_1
 # 359 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_16
+	msgbox DR_Lab_Theft_Text_15
 # 360 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 361 "data/maps/PellucaUmbraLab/scripts.pory"
-	speakername DR_Lab_Theft_Text_17
-# 362 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_18
-# 363 "data/maps/PellucaUmbraLab/scripts.pory"
 	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE
-# 364 "data/maps/PellucaUmbraLab/scripts.pory"
+# 361 "data/maps/PellucaUmbraLab/scripts.pory"
 	speakername DR_Lab_Theft_Text_1
+# 362 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_16
+# 363 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 364 "data/maps/PellucaUmbraLab/scripts.pory"
+	speakername DR_Lab_Theft_Text_17
 # 365 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_19
+	msgbox DR_Lab_Theft_Text_18
 # 366 "data/maps/PellucaUmbraLab/scripts.pory"
-	hideportrait
+	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE
 # 367 "data/maps/PellucaUmbraLab/scripts.pory"
-	closemessage
+	speakername DR_Lab_Theft_Text_1
 # 368 "data/maps/PellucaUmbraLab/scripts.pory"
-	clearflag FLAG_UNUSED_0x88E
+	msgbox DR_Lab_Theft_Text_19
 # 369 "data/maps/PellucaUmbraLab/scripts.pory"
-	addobject LOCALID_DRL_PILFER
+	hideportrait
 # 370 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement LOCALID_DRL_PILFER, DR_Lab_Briefing_Movement_1
+	closemessage
 # 371 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitmovement 0
+	clearflag FLAG_UNUSED_0x88E
 # 372 "data/maps/PellucaUmbraLab/scripts.pory"
-	playmoncry SPECIES_NICKIT, CRY_MODE_NORMAL
+	addobject LOCALID_DRL_PILFER
 # 373 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitmoncry
+	applymovement LOCALID_DRL_PILFER, DR_Lab_Briefing_Movement_1
 # 374 "data/maps/PellucaUmbraLab/scripts.pory"
-	delay 20
+	waitmovement 0
+# 375 "data/maps/PellucaUmbraLab/scripts.pory"
+	playmoncry SPECIES_NICKIT, CRY_MODE_NORMAL
 # 376 "data/maps/PellucaUmbraLab/scripts.pory"
-	setflag FLAG_DR_STORY_BATTLE
+	waitmoncry
 # 377 "data/maps/PellucaUmbraLab/scripts.pory"
+	delay 20
+# 379 "data/maps/PellucaUmbraLab/scripts.pory"
+	setflag FLAG_DR_STORY_BATTLE
+# 380 "data/maps/PellucaUmbraLab/scripts.pory"
 	compare VAR_UNUSED_0x4083, 1
 	goto_if_eq DR_Lab_Theft_11
 DR_Lab_Theft_10:
-# 378 "data/maps/PellucaUmbraLab/scripts.pory"
+# 381 "data/maps/PellucaUmbraLab/scripts.pory"
 	compare VAR_UNUSED_0x4083, 2
 	goto_if_eq DR_Lab_Theft_14
 DR_Lab_Theft_13:
-# 379 "data/maps/PellucaUmbraLab/scripts.pory"
+# 382 "data/maps/PellucaUmbraLab/scripts.pory"
 	compare VAR_UNUSED_0x4083, 3
 	goto_if_eq DR_Lab_Theft_17
 DR_Lab_Theft_16:
-# 380 "data/maps/PellucaUmbraLab/scripts.pory"
-	clearflag FLAG_DR_STORY_BATTLE
-# 381 "data/maps/PellucaUmbraLab/scripts.pory"
-	lockall
-# 382 "data/maps/PellucaUmbraLab/scripts.pory"
-	delay 20
 # 383 "data/maps/PellucaUmbraLab/scripts.pory"
-	specialvar VAR_RESULT, GetBattleOutcome
+	clearflag FLAG_DR_STORY_BATTLE
 # 384 "data/maps/PellucaUmbraLab/scripts.pory"
+	lockall
+# 385 "data/maps/PellucaUmbraLab/scripts.pory"
+	delay 20
+# 386 "data/maps/PellucaUmbraLab/scripts.pory"
+	specialvar VAR_RESULT, GetBattleOutcome
+# 387 "data/maps/PellucaUmbraLab/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_LOST
 	goto_if_eq DR_Lab_Theft_20
 DR_Lab_Theft_19:
-# 387 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL
-# 388 "data/maps/PellucaUmbraLab/scripts.pory"
-	speakername DR_Lab_Theft_Text_1
-# 389 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_20
 # 390 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 391 "data/maps/PellucaUmbraLab/scripts.pory"
-	speakername DR_Lab_Theft_Text_17
-# 392 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_21
-# 393 "data/maps/PellucaUmbraLab/scripts.pory"
 	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL
-# 394 "data/maps/PellucaUmbraLab/scripts.pory"
+# 391 "data/maps/PellucaUmbraLab/scripts.pory"
 	speakername DR_Lab_Theft_Text_1
-# 395 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_22
-# 396 "data/maps/PellucaUmbraLab/scripts.pory"
+# 392 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_20
+# 393 "data/maps/PellucaUmbraLab/scripts.pory"
 	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 397 "data/maps/PellucaUmbraLab/scripts.pory"
+# 394 "data/maps/PellucaUmbraLab/scripts.pory"
 	speakername DR_Lab_Theft_Text_17
-# 398 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_23
-# 399 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE
-# 400 "data/maps/PellucaUmbraLab/scripts.pory"
+# 395 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_21
+# 396 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL
+# 397 "data/maps/PellucaUmbraLab/scripts.pory"
 	speakername DR_Lab_Theft_Text_1
+# 398 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_22
+# 399 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 400 "data/maps/PellucaUmbraLab/scripts.pory"
+	speakername DR_Lab_Theft_Text_17
 # 401 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_24
+	msgbox DR_Lab_Theft_Text_23
 # 402 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE
 # 403 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Theft_Text_25
+	speakername DR_Lab_Theft_Text_1
 # 404 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_24
+# 405 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+# 406 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Theft_Text_25
+# 407 "data/maps/PellucaUmbraLab/scripts.pory"
 	goto DR_Lab_TheftEnd
 	return
 
 DR_Lab_Theft_2:
-# 282 "data/maps/PellucaUmbraLab/scripts.pory"
+# 285 "data/maps/PellucaUmbraLab/scripts.pory"
 	removeobject LOCALID_DRL_BALL_TINK
 	goto DR_Lab_Theft_1
 
 DR_Lab_Theft_5:
-# 283 "data/maps/PellucaUmbraLab/scripts.pory"
+# 286 "data/maps/PellucaUmbraLab/scripts.pory"
 	removeobject LOCALID_DRL_BALL_FRIG
 	goto DR_Lab_Theft_4
 
 DR_Lab_Theft_8:
-# 284 "data/maps/PellucaUmbraLab/scripts.pory"
+# 287 "data/maps/PellucaUmbraLab/scripts.pory"
 	removeobject LOCALID_DRL_BALL_TEDD
 	goto DR_Lab_Theft_7
 
 DR_Lab_Theft_11:
-# 377 "data/maps/PellucaUmbraLab/scripts.pory"
+# 380 "data/maps/PellucaUmbraLab/scripts.pory"
 	trainerbattle_no_intro TRAINER_DR_EDEN_LAB_1, DR_Lab_Text_EdenDefeat
 	goto DR_Lab_Theft_10
 
 DR_Lab_Theft_14:
-# 378 "data/maps/PellucaUmbraLab/scripts.pory"
+# 381 "data/maps/PellucaUmbraLab/scripts.pory"
 	trainerbattle_no_intro TRAINER_DR_EDEN_LAB_2, DR_Lab_Text_EdenDefeat
 	goto DR_Lab_Theft_13
 
 DR_Lab_Theft_17:
-# 379 "data/maps/PellucaUmbraLab/scripts.pory"
+# 382 "data/maps/PellucaUmbraLab/scripts.pory"
 	trainerbattle_no_intro TRAINER_DR_EDEN_LAB_3, DR_Lab_Text_EdenDefeat
 	goto DR_Lab_Theft_16
 
 DR_Lab_Theft_20:
-# 385 "data/maps/PellucaUmbraLab/scripts.pory"
+# 388 "data/maps/PellucaUmbraLab/scripts.pory"
 	goto DR_Lab_EdenWins
 	goto DR_Lab_Theft_19
 
 
 DR_Lab_EdenWins::
-# 409 "data/maps/PellucaUmbraLab/scripts.pory"
-	setflag FLAG_DR_LOST_TO_EDEN_LAB
-# 410 "data/maps/PellucaUmbraLab/scripts.pory"
-	special HealPlayerParty
-# 411 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE
 # 412 "data/maps/PellucaUmbraLab/scripts.pory"
-	speakername DR_Lab_Theft_Text_1
+	setflag FLAG_DR_LOST_TO_EDEN_LAB
 # 413 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_EdenWins_Text_0
+	special HealPlayerParty
 # 414 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_EdenWins_Text_1
-# 415 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 416 "data/maps/PellucaUmbraLab/scripts.pory"
-	speakername DR_Lab_Theft_Text_17
-# 417 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_EdenWins_Text_2
-# 418 "data/maps/PellucaUmbraLab/scripts.pory"
 	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE
-# 419 "data/maps/PellucaUmbraLab/scripts.pory"
+# 415 "data/maps/PellucaUmbraLab/scripts.pory"
 	speakername DR_Lab_Theft_Text_1
+# 416 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_EdenWins_Text_0
+# 417 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_EdenWins_Text_1
+# 418 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 419 "data/maps/PellucaUmbraLab/scripts.pory"
+	speakername DR_Lab_Theft_Text_17
 # 420 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_EdenWins_Text_3
+	msgbox DR_Lab_EdenWins_Text_2
 # 421 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_EdenWins_Text_4
+	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE
 # 422 "data/maps/PellucaUmbraLab/scripts.pory"
-	hideportrait
+	speakername DR_Lab_Theft_Text_1
 # 423 "data/maps/PellucaUmbraLab/scripts.pory"
-	closemessage
+	msgbox DR_Lab_EdenWins_Text_3
 # 424 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement LOCALID_DRL_EDEN, DR_Lab_EdenWins_Movement_0
+	msgbox DR_Lab_EdenWins_Text_4
 # 425 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitmovement 0
-# 426 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
-# 427 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_EdenWins_Text_5
-# 428 "data/maps/PellucaUmbraLab/scripts.pory"
 	hideportrait
-# 429 "data/maps/PellucaUmbraLab/scripts.pory"
+# 426 "data/maps/PellucaUmbraLab/scripts.pory"
 	closemessage
-# 430 "data/maps/PellucaUmbraLab/scripts.pory"
-	playmoncry SPECIES_JOUSTEEL, CRY_MODE_NORMAL
-# 431 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement LOCALID_DRL_NEPTUNE, DR_Lab_EdenWins_Movement_1
-# 432 "data/maps/PellucaUmbraLab/scripts.pory"
+# 427 "data/maps/PellucaUmbraLab/scripts.pory"
+	applymovement LOCALID_DRL_EDEN, DR_Lab_EdenWins_Movement_0
+# 428 "data/maps/PellucaUmbraLab/scripts.pory"
 	waitmovement 0
+# 429 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+# 430 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_EdenWins_Text_5
+# 431 "data/maps/PellucaUmbraLab/scripts.pory"
+	hideportrait
+# 432 "data/maps/PellucaUmbraLab/scripts.pory"
+	closemessage
 # 433 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitmoncry
+	playmoncry SPECIES_JOUSTEEL, CRY_MODE_NORMAL
 # 434 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement LOCALID_DRL_EDEN, DR_Lab_Theft_Movement_3
+	applymovement LOCALID_DRL_NEPTUNE, DR_Lab_EdenWins_Movement_1
 # 435 "data/maps/PellucaUmbraLab/scripts.pory"
 	waitmovement 0
 # 436 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL
+	waitmoncry
 # 437 "data/maps/PellucaUmbraLab/scripts.pory"
-	speakername DR_Lab_Theft_Text_1
+	applymovement LOCALID_DRL_EDEN, DR_Lab_Theft_Movement_3
 # 438 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_EdenWins_Text_6
+	waitmovement 0
 # 439 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+	showportrait PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL
 # 440 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_EdenWins_Text_7
+	speakername DR_Lab_Theft_Text_1
 # 441 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_EdenWins_Text_8
+	msgbox DR_Lab_EdenWins_Text_6
 # 442 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+# 443 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_EdenWins_Text_7
+# 444 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_EdenWins_Text_8
+# 445 "data/maps/PellucaUmbraLab/scripts.pory"
 	goto DR_Lab_TheftEnd
 	return
 
 
 DR_Lab_TheftEnd::
-# 446 "data/maps/PellucaUmbraLab/scripts.pory"
-	hideportrait
-# 447 "data/maps/PellucaUmbraLab/scripts.pory"
-	closemessage
-# 448 "data/maps/PellucaUmbraLab/scripts.pory"
-	playmoncry SPECIES_JOUSTEEL, CRY_MODE_NORMAL
 # 449 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitmoncry
+	hideportrait
 # 450 "data/maps/PellucaUmbraLab/scripts.pory"
-	delay 30
+	closemessage
 # 451 "data/maps/PellucaUmbraLab/scripts.pory"
-	fadescreen FADE_TO_BLACK
+	playmoncry SPECIES_JOUSTEEL, CRY_MODE_NORMAL
 # 452 "data/maps/PellucaUmbraLab/scripts.pory"
-	setflag FLAG_UNUSED_0x885
+	waitmoncry
 # 453 "data/maps/PellucaUmbraLab/scripts.pory"
-	setflag FLAG_UNUSED_0x886
+	delay 30
 # 454 "data/maps/PellucaUmbraLab/scripts.pory"
-	setflag FLAG_UNUSED_0x887
+	fadescreen FADE_TO_BLACK
 # 455 "data/maps/PellucaUmbraLab/scripts.pory"
-	setflag FLAG_UNUSED_0x88E
+	setflag FLAG_UNUSED_0x885
 # 456 "data/maps/PellucaUmbraLab/scripts.pory"
-	warp MAP_PELLUCA_TEMPLAR_MONASTERY, 6, 6
+	setflag FLAG_UNUSED_0x886
 # 457 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitstate
+	setflag FLAG_UNUSED_0x887
 # 458 "data/maps/PellucaUmbraLab/scripts.pory"
+	setflag FLAG_UNUSED_0x88E
+# 459 "data/maps/PellucaUmbraLab/scripts.pory"
+	warp MAP_PELLUCA_TEMPLAR_MONASTERY, 6, 6
+# 460 "data/maps/PellucaUmbraLab/scripts.pory"
+	waitstate
+# 461 "data/maps/PellucaUmbraLab/scripts.pory"
 	releaseall
 	end
 
 
 DR_Lab_ShardBriefing::
-# 470 "data/maps/PellucaUmbraLab/scripts.pory"
-	lockall
-# 471 "data/maps/PellucaUmbraLab/scripts.pory"
-	setvar VAR_UNUSED_0x40A1, 4
-# 472 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, DR_Lab_ShardBriefing_Movement_0
 # 473 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement LOCALID_DRL_CADMUS, DR_Lab_Briefing_Movement_1
+	lockall
 # 474 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitmovement 0
+	setvar VAR_UNUSED_0x40A1, 4
 # 475 "data/maps/PellucaUmbraLab/scripts.pory"
-	delay 20
+	applymovement OBJ_EVENT_ID_PLAYER, DR_Lab_ShardBriefing_Movement_0
 # 476 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+	applymovement LOCALID_DRL_CADMUS, DR_Lab_Briefing_Movement_1
 # 477 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_0
+	waitmovement 0
 # 478 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+	delay 20
 # 479 "data/maps/PellucaUmbraLab/scripts.pory"
-	special DrSetPrinceNameplate
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
 # 480 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_1
+	msgbox DR_Lab_ShardBriefing_Text_0
 # 481 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
 # 482 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_2
+	special DrSetPrinceNameplate
 # 483 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_3
+	msgbox DR_Lab_ShardBriefing_Text_1
 # 484 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_4
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
 # 485 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_5
+	msgbox DR_Lab_ShardBriefing_Text_2
 # 486 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+	msgbox DR_Lab_ShardBriefing_Text_3
 # 487 "data/maps/PellucaUmbraLab/scripts.pory"
-	special DrSetPrinceNameplate
+	msgbox DR_Lab_ShardBriefing_Text_4
 # 488 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_6
+	msgbox DR_Lab_ShardBriefing_Text_5
 # 489 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
 # 490 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_7
+	special DrSetPrinceNameplate
 # 491 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_8
+	msgbox DR_Lab_ShardBriefing_Text_6
 # 492 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_9
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
 # 493 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_10
+	msgbox DR_Lab_ShardBriefing_Text_7
 # 494 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
+	msgbox DR_Lab_ShardBriefing_Text_8
 # 495 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_11
+	msgbox DR_Lab_ShardBriefing_Text_9
 # 496 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+	msgbox DR_Lab_ShardBriefing_Text_10
 # 497 "data/maps/PellucaUmbraLab/scripts.pory"
-	special DrSetPrinceNameplate
-# 498 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_12
-# 499 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
-# 500 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_13
-# 501 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 502 "data/maps/PellucaUmbraLab/scripts.pory"
-	special DrSetPrinceNameplate
-# 503 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_14
-# 504 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
-# 505 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_15
-# 506 "data/maps/PellucaUmbraLab/scripts.pory"
 	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
+# 498 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_ShardBriefing_Text_11
+# 499 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 500 "data/maps/PellucaUmbraLab/scripts.pory"
+	special DrSetPrinceNameplate
+# 501 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_ShardBriefing_Text_12
+# 502 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+# 503 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_ShardBriefing_Text_13
+# 504 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 505 "data/maps/PellucaUmbraLab/scripts.pory"
+	special DrSetPrinceNameplate
+# 506 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_ShardBriefing_Text_14
 # 507 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_ShardBriefing_Text_16
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
 # 508 "data/maps/PellucaUmbraLab/scripts.pory"
-	hideportrait
+	msgbox DR_Lab_ShardBriefing_Text_15
 # 509 "data/maps/PellucaUmbraLab/scripts.pory"
-	closemessage
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE
+# 510 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_ShardBriefing_Text_16
 # 511 "data/maps/PellucaUmbraLab/scripts.pory"
-	startquest QUEST_CORMORS_LEGACY
+	hideportrait
 # 512 "data/maps/PellucaUmbraLab/scripts.pory"
+	closemessage
+# 514 "data/maps/PellucaUmbraLab/scripts.pory"
+	startquest QUEST_CORMORS_LEGACY
+# 515 "data/maps/PellucaUmbraLab/scripts.pory"
 	goto DR_Lab_Blast
 	return
 
 
 DR_Lab_Blast::
-# 519 "data/maps/PellucaUmbraLab/scripts.pory"
-	delay 40
-# 520 "data/maps/PellucaUmbraLab/scripts.pory"
-	playse SE_M_EXPLOSION
-# 521 "data/maps/PellucaUmbraLab/scripts.pory"
-	setvar VAR_0x8004, 3
 # 522 "data/maps/PellucaUmbraLab/scripts.pory"
-	setvar VAR_0x8005, 3
+	delay 40
 # 523 "data/maps/PellucaUmbraLab/scripts.pory"
-	setvar VAR_0x8006, 20
+	playse SE_M_EXPLOSION
 # 524 "data/maps/PellucaUmbraLab/scripts.pory"
-	setvar VAR_0x8007, 4
+	setvar VAR_0x8004, 3
 # 525 "data/maps/PellucaUmbraLab/scripts.pory"
-	special ShakeCamera
+	setvar VAR_0x8005, 3
 # 526 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitstate
+	setvar VAR_0x8006, 20
 # 527 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitse
+	setvar VAR_0x8007, 4
 # 528 "data/maps/PellucaUmbraLab/scripts.pory"
-	delay 20
+	special ShakeCamera
 # 529 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement LOCALID_DRL_CADMUS, DR_Lab_AfterChoice_Movement_3
+	waitstate
 # 530 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitmovement LOCALID_DRL_CADMUS
+	waitse
 # 531 "data/maps/PellucaUmbraLab/scripts.pory"
-	delay 30
+	delay 20
 # 532 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+	applymovement LOCALID_DRL_CADMUS, DR_Lab_AfterChoice_Movement_3
 # 533 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Blast_Text_0
+	waitmovement LOCALID_DRL_CADMUS
 # 534 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+	delay 30
 # 535 "data/maps/PellucaUmbraLab/scripts.pory"
-	special DrSetPrinceNameplate
-# 536 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Blast_Text_1
-# 537 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement LOCALID_DRL_CADMUS, DR_Lab_Briefing_Movement_1
-# 538 "data/maps/PellucaUmbraLab/scripts.pory"
-	waitmovement LOCALID_DRL_CADMUS
-# 539 "data/maps/PellucaUmbraLab/scripts.pory"
 	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+# 536 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Blast_Text_0
+# 537 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
+# 538 "data/maps/PellucaUmbraLab/scripts.pory"
+	special DrSetPrinceNameplate
+# 539 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Blast_Text_1
 # 540 "data/maps/PellucaUmbraLab/scripts.pory"
-	msgbox DR_Lab_Blast_Text_2
+	applymovement LOCALID_DRL_CADMUS, DR_Lab_Briefing_Movement_1
 # 541 "data/maps/PellucaUmbraLab/scripts.pory"
-	hideportrait
-# 542 "data/maps/PellucaUmbraLab/scripts.pory"
-	closemessage
-# 543 "data/maps/PellucaUmbraLab/scripts.pory"
-	setflag FLAG_DR_CHURCH_BLASTED
-# 544 "data/maps/PellucaUmbraLab/scripts.pory"
-	setflag FLAG_DR_HIDE_LAB_CADMUS
-# 546 "data/maps/PellucaUmbraLab/scripts.pory"
-	applymovement LOCALID_DRL_CADMUS, DR_Lab_Blast_Movement_0
-# 547 "data/maps/PellucaUmbraLab/scripts.pory"
 	waitmovement LOCALID_DRL_CADMUS
-# 548 "data/maps/PellucaUmbraLab/scripts.pory"
-	playse SE_EXIT
+# 542 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+# 543 "data/maps/PellucaUmbraLab/scripts.pory"
+	msgbox DR_Lab_Blast_Text_2
+# 544 "data/maps/PellucaUmbraLab/scripts.pory"
+	hideportrait
+# 545 "data/maps/PellucaUmbraLab/scripts.pory"
+	closemessage
+# 546 "data/maps/PellucaUmbraLab/scripts.pory"
+	setflag FLAG_DR_CHURCH_BLASTED
+# 547 "data/maps/PellucaUmbraLab/scripts.pory"
+	setflag FLAG_DR_HIDE_LAB_CADMUS
 # 549 "data/maps/PellucaUmbraLab/scripts.pory"
-	removeobject LOCALID_DRL_CADMUS
+	applymovement LOCALID_DRL_CADMUS, DR_Lab_Blast_Movement_0
 # 550 "data/maps/PellucaUmbraLab/scripts.pory"
+	waitmovement LOCALID_DRL_CADMUS
+# 551 "data/maps/PellucaUmbraLab/scripts.pory"
+	playse SE_EXIT
+# 552 "data/maps/PellucaUmbraLab/scripts.pory"
+	removeobject LOCALID_DRL_CADMUS
+# 553 "data/maps/PellucaUmbraLab/scripts.pory"
 	releaseall
 	end
 
 
 PellucaUmbraLab_EventScript_Umbra::
-# 555 "data/maps/PellucaUmbraLab/scripts.pory"
-	lock
-# 556 "data/maps/PellucaUmbraLab/scripts.pory"
-	faceplayer
-# 557 "data/maps/PellucaUmbraLab/scripts.pory"
-	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
 # 558 "data/maps/PellucaUmbraLab/scripts.pory"
+	lock
+# 559 "data/maps/PellucaUmbraLab/scripts.pory"
+	faceplayer
+# 560 "data/maps/PellucaUmbraLab/scripts.pory"
+	showportrait PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL
+# 561 "data/maps/PellucaUmbraLab/scripts.pory"
 	compare VAR_UNUSED_0x40A1, 4
 	goto_if_ge PellucaUmbraLab_EventScript_Umbra_2
-# 561 "data/maps/PellucaUmbraLab/scripts.pory"
+# 564 "data/maps/PellucaUmbraLab/scripts.pory"
 	msgbox PellucaUmbraLab_EventScript_Umbra_Text_1
 PellucaUmbraLab_EventScript_Umbra_1:
-# 563 "data/maps/PellucaUmbraLab/scripts.pory"
+# 566 "data/maps/PellucaUmbraLab/scripts.pory"
 	hideportrait
-# 564 "data/maps/PellucaUmbraLab/scripts.pory"
+# 567 "data/maps/PellucaUmbraLab/scripts.pory"
 	closemessage
-# 565 "data/maps/PellucaUmbraLab/scripts.pory"
+# 568 "data/maps/PellucaUmbraLab/scripts.pory"
 	release
 	end
 
 PellucaUmbraLab_EventScript_Umbra_2:
-# 559 "data/maps/PellucaUmbraLab/scripts.pory"
+# 562 "data/maps/PellucaUmbraLab/scripts.pory"
 	msgbox PellucaUmbraLab_EventScript_Umbra_Text_0
 	goto PellucaUmbraLab_EventScript_Umbra_1
 
@@ -1261,141 +1263,141 @@ DR_Lab_AfterChoice_Movement_7:
 	face_up
 	step_end
 
-# 302 "data/maps/PellucaUmbraLab/scripts.pory"
+# 305 "data/maps/PellucaUmbraLab/scripts.pory"
 DR_Lab_Theft_Movement_0:
-# 302 "data/maps/PellucaUmbraLab/scripts.pory"
+# 305 "data/maps/PellucaUmbraLab/scripts.pory"
 	face_left
-# 302 "data/maps/PellucaUmbraLab/scripts.pory"
+# 305 "data/maps/PellucaUmbraLab/scripts.pory"
 	delay_16
-# 302 "data/maps/PellucaUmbraLab/scripts.pory"
+# 305 "data/maps/PellucaUmbraLab/scripts.pory"
 	face_down
-# 302 "data/maps/PellucaUmbraLab/scripts.pory"
+# 305 "data/maps/PellucaUmbraLab/scripts.pory"
 	delay_16
-# 302 "data/maps/PellucaUmbraLab/scripts.pory"
+# 305 "data/maps/PellucaUmbraLab/scripts.pory"
 	face_left
 	step_end
 
-# 309 "data/maps/PellucaUmbraLab/scripts.pory"
+# 312 "data/maps/PellucaUmbraLab/scripts.pory"
 DR_Lab_Theft_Movement_1:
-# 309 "data/maps/PellucaUmbraLab/scripts.pory"
+# 312 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 309 "data/maps/PellucaUmbraLab/scripts.pory"
+# 312 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 309 "data/maps/PellucaUmbraLab/scripts.pory"
+# 312 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 309 "data/maps/PellucaUmbraLab/scripts.pory"
+# 312 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 309 "data/maps/PellucaUmbraLab/scripts.pory"
+# 312 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 309 "data/maps/PellucaUmbraLab/scripts.pory"
+# 312 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
 	step_end
 
-# 319 "data/maps/PellucaUmbraLab/scripts.pory"
+# 322 "data/maps/PellucaUmbraLab/scripts.pory"
 DR_Lab_Theft_Movement_2:
-# 319 "data/maps/PellucaUmbraLab/scripts.pory"
+# 322 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_down
-# 319 "data/maps/PellucaUmbraLab/scripts.pory"
+# 322 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_right
-# 319 "data/maps/PellucaUmbraLab/scripts.pory"
+# 322 "data/maps/PellucaUmbraLab/scripts.pory"
 	face_up
 	step_end
 
-# 323 "data/maps/PellucaUmbraLab/scripts.pory"
+# 326 "data/maps/PellucaUmbraLab/scripts.pory"
 DR_Lab_Theft_Movement_3:
-# 323 "data/maps/PellucaUmbraLab/scripts.pory"
+# 326 "data/maps/PellucaUmbraLab/scripts.pory"
 	face_left
-# 323 "data/maps/PellucaUmbraLab/scripts.pory"
+# 326 "data/maps/PellucaUmbraLab/scripts.pory"
 	emote_exclamation_mark
 	step_end
 
-# 326 "data/maps/PellucaUmbraLab/scripts.pory"
+# 329 "data/maps/PellucaUmbraLab/scripts.pory"
 DR_Lab_Theft_Movement_4:
-# 326 "data/maps/PellucaUmbraLab/scripts.pory"
+# 329 "data/maps/PellucaUmbraLab/scripts.pory"
 	lock_facing_direction
-# 326 "data/maps/PellucaUmbraLab/scripts.pory"
+# 329 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_up
-# 326 "data/maps/PellucaUmbraLab/scripts.pory"
+# 329 "data/maps/PellucaUmbraLab/scripts.pory"
 	unlock_facing_direction
 	step_end
 
-# 350 "data/maps/PellucaUmbraLab/scripts.pory"
+# 353 "data/maps/PellucaUmbraLab/scripts.pory"
 DR_Lab_Theft_Movement_5:
-# 350 "data/maps/PellucaUmbraLab/scripts.pory"
+# 353 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 350 "data/maps/PellucaUmbraLab/scripts.pory"
+# 353 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 350 "data/maps/PellucaUmbraLab/scripts.pory"
+# 353 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 350 "data/maps/PellucaUmbraLab/scripts.pory"
+# 353 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_up
-# 350 "data/maps/PellucaUmbraLab/scripts.pory"
+# 353 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 350 "data/maps/PellucaUmbraLab/scripts.pory"
+# 353 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_up
-# 350 "data/maps/PellucaUmbraLab/scripts.pory"
+# 353 "data/maps/PellucaUmbraLab/scripts.pory"
 	face_up
 	step_end
 
-# 424 "data/maps/PellucaUmbraLab/scripts.pory"
+# 427 "data/maps/PellucaUmbraLab/scripts.pory"
 DR_Lab_EdenWins_Movement_0:
-# 424 "data/maps/PellucaUmbraLab/scripts.pory"
+# 427 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_up
-# 424 "data/maps/PellucaUmbraLab/scripts.pory"
+# 427 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 424 "data/maps/PellucaUmbraLab/scripts.pory"
+# 427 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 424 "data/maps/PellucaUmbraLab/scripts.pory"
+# 427 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
 	step_end
 
-# 431 "data/maps/PellucaUmbraLab/scripts.pory"
+# 434 "data/maps/PellucaUmbraLab/scripts.pory"
 DR_Lab_EdenWins_Movement_1:
-# 431 "data/maps/PellucaUmbraLab/scripts.pory"
+# 434 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 431 "data/maps/PellucaUmbraLab/scripts.pory"
+# 434 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_up
-# 431 "data/maps/PellucaUmbraLab/scripts.pory"
+# 434 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_up
-# 431 "data/maps/PellucaUmbraLab/scripts.pory"
+# 434 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_up
-# 431 "data/maps/PellucaUmbraLab/scripts.pory"
+# 434 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_up
-# 431 "data/maps/PellucaUmbraLab/scripts.pory"
+# 434 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_up
-# 431 "data/maps/PellucaUmbraLab/scripts.pory"
+# 434 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 431 "data/maps/PellucaUmbraLab/scripts.pory"
+# 434 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 431 "data/maps/PellucaUmbraLab/scripts.pory"
+# 434 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_up
-# 431 "data/maps/PellucaUmbraLab/scripts.pory"
+# 434 "data/maps/PellucaUmbraLab/scripts.pory"
 	face_right
 	step_end
 
-# 472 "data/maps/PellucaUmbraLab/scripts.pory"
+# 475 "data/maps/PellucaUmbraLab/scripts.pory"
 DR_Lab_ShardBriefing_Movement_0:
-# 472 "data/maps/PellucaUmbraLab/scripts.pory"
+# 475 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_up
-# 472 "data/maps/PellucaUmbraLab/scripts.pory"
+# 475 "data/maps/PellucaUmbraLab/scripts.pory"
 	face_up
 	step_end
 
-# 546 "data/maps/PellucaUmbraLab/scripts.pory"
+# 549 "data/maps/PellucaUmbraLab/scripts.pory"
 DR_Lab_Blast_Movement_0:
-# 546 "data/maps/PellucaUmbraLab/scripts.pory"
+# 549 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 546 "data/maps/PellucaUmbraLab/scripts.pory"
+# 549 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 546 "data/maps/PellucaUmbraLab/scripts.pory"
+# 549 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 546 "data/maps/PellucaUmbraLab/scripts.pory"
+# 549 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 546 "data/maps/PellucaUmbraLab/scripts.pory"
+# 549 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_left
-# 546 "data/maps/PellucaUmbraLab/scripts.pory"
+# 549 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_down
-# 546 "data/maps/PellucaUmbraLab/scripts.pory"
+# 549 "data/maps/PellucaUmbraLab/scripts.pory"
 	walk_fast_down
 	step_end
 
@@ -1519,9 +1521,10 @@ DR_Lab_Briefing_Text_18:
 
 DR_Lab_BallFrigibax_Text_0:
 # 127 "data/maps/PellucaUmbraLab/scripts.pory"
-	.string "Heraldic Frigibax.\p"
+	.string "Nightfrost Frigibax.\p"
 	.string "I hatched this one from an egg I found\n"
-	.string "on Mt. Mirroh. Note its colouring. In all\l"
+	.string "on Mt. Mirroh, black as night and frozen\l"
+	.string "to the touch. Note its colouring. In all\l"
 	.string "my years I have never seen another like\l"
 	.string "it.\p"
 	.string "It favours Dragon and Ice moves, and it\n"
@@ -1537,7 +1540,7 @@ DR_Lab_BallFrigibax_Text_0:
 
 DR_Lab_BallFrigibax_Text_1:
 # 129 "data/maps/PellucaUmbraLab/scripts.pory"
-	.string "Take the Heraldic Frigibax as your\n"
+	.string "Take the Nightfrost Frigibax as your\n"
 	.string "partner?$"
 
 DR_Lab_BallTeddiursa_Text_0:
@@ -1717,81 +1720,81 @@ DR_Lab_AfterChoice_Text_17:
 	.string "you burning on that beach.$"
 
 DR_Lab_AfterChoice_Text_18:
-# 261 "data/maps/PellucaUmbraLab/scripts.pory"
-	.string "...Enough debate.$"
+# 262 "data/maps/PellucaUmbraLab/scripts.pory"
+	.string "...Enough debate. What's done is don-$"
 
 DR_Lab_Theft_Text_0:
-# 290 "data/maps/PellucaUmbraLab/scripts.pory"
+# 293 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "...The lamps just went out. It seems we\n"
 	.string "have an uninvited guest.$"
 
 DR_Lab_Theft_Text_1:
-# 292 "data/maps/PellucaUmbraLab/scripts.pory"
+# 295 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Thief$"
 
 DR_Lab_Theft_Text_2:
-# 293 "data/maps/PellucaUmbraLab/scripts.pory"
+# 296 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Don't mind me, gentlemen. This won't\n"
 	.string "take long.$"
 
 DR_Lab_Theft_Text_3:
-# 295 "data/maps/PellucaUmbraLab/scripts.pory"
+# 298 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "There is nowhere for you to go, little\n"
 	.string "thief.$"
 
 DR_Lab_Theft_Text_4:
-# 298 "data/maps/PellucaUmbraLab/scripts.pory"
+# 301 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Mmm... I have my ways.$"
 
 DR_Lab_Theft_Text_5:
-# 306 "data/maps/PellucaUmbraLab/scripts.pory"
+# 309 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Anyway... I have what I came for, so I'll\n"
 	.string "just-$"
 
 DR_Lab_Theft_Text_6:
-# 312 "data/maps/PellucaUmbraLab/scripts.pory"
+# 315 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Neptune. Bar the door, and keep one eye\n"
 	.string "on the window. If she runs, pin her.\l"
 	.string "Gently.$"
 
 DR_Lab_Theft_Text_7:
-# 330 "data/maps/PellucaUmbraLab/scripts.pory"
+# 333 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "...Nobody said anything about a\n"
 	.string "Jousteel...$"
 
 DR_Lab_Theft_Text_8:
-# 333 "data/maps/PellucaUmbraLab/scripts.pory"
+# 336 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "...But it doesn't matter. Lay a hand on\n"
 	.string "me and you'll have a lot of explaining to\l"
 	.string "do, Vizier. Bigger people than you want\l"
 	.string "this delivered.$"
 
 DR_Lab_Theft_Text_9:
-# 335 "data/maps/PellucaUmbraLab/scripts.pory"
+# 338 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Bigger people, you say? No person\n"
 	.string "stands above my authority except the\l"
 	.string "Empress, child.$"
 
 DR_Lab_Theft_Text_10:
-# 336 "data/maps/PellucaUmbraLab/scripts.pory"
+# 339 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Unless... hmm. Could this be...?$"
 
 DR_Lab_Theft_Text_11:
-# 338 "data/maps/PellucaUmbraLab/scripts.pory"
+# 341 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "How kind of THEM to drop a lead right\n"
 	.string "into my lap.$"
 
 DR_Lab_Theft_Text_12:
-# 342 "data/maps/PellucaUmbraLab/scripts.pory"
+# 345 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "I... I work alone, Vizier.$"
 
 DR_Lab_Theft_Text_13:
-# 344 "data/maps/PellucaUmbraLab/scripts.pory"
+# 347 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Of course you do. I'm looking forward to\n"
 	.string "hearing ALL about it.$"
 
 DR_Lab_Theft_Text_14:
-# 346 "data/maps/PellucaUmbraLab/scripts.pory"
+# 349 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Rainhawk, our guest seems eager to\n"
 	.string "test herself. Would you oblige her?\l"
 	.string "Consider it your first lesson with your\l"
@@ -1799,52 +1802,52 @@ DR_Lab_Theft_Text_14:
 	.string "door.$"
 
 DR_Lab_Theft_Text_15:
-# 356 "data/maps/PellucaUmbraLab/scripts.pory"
+# 359 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "...And nobody said anything about a\n"
 	.string "soldier, either.$"
 
 DR_Lab_Theft_Text_16:
-# 359 "data/maps/PellucaUmbraLab/scripts.pory"
+# 362 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Who might you be? Is that a mending\n"
 	.string "mask? From Athanto? That's worth more\l"
 	.string "than this whole lab.$"
 
 DR_Lab_Theft_Text_17:
-# 361 "data/maps/PellucaUmbraLab/scripts.pory"
+# 364 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Nomad$"
 
 DR_Lab_Theft_Text_18:
-# 362 "data/maps/PellucaUmbraLab/scripts.pory"
+# 365 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Put the ball back and surrender quietly.$"
 
 DR_Lab_Theft_Text_19:
-# 365 "data/maps/PellucaUmbraLab/scripts.pory"
+# 368 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "If you want it so badly, come and take\n"
 	.string "it. Pilfer, up!$"
 
 DR_Lab_Theft_Text_20:
-# 389 "data/maps/PellucaUmbraLab/scripts.pory"
-	.string "How did you crush me so easily? I even\n"
-	.string "picked the starter that was strong\l"
+# 392 "data/maps/PellucaUmbraLab/scripts.pory"
+	.string "How did you crush me so easily? I'm sure\n"
+	.string "I picked the Pokémon that was strong\l"
 	.string "against yours!\p"
 	.string "Who are you? No... WHAT are you?$"
 
 DR_Lab_Theft_Text_21:
-# 392 "data/maps/PellucaUmbraLab/scripts.pory"
+# 395 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Nomad Alban. I'm the youngest Rainhawk\n"
 	.string "in history.$"
 
 DR_Lab_Theft_Text_22:
-# 395 "data/maps/PellucaUmbraLab/scripts.pory"
+# 398 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Never heard of you!$"
 
 DR_Lab_Theft_Text_23:
-# 398 "data/maps/PellucaUmbraLab/scripts.pory"
+# 401 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "That's fine. I've never heard of you\n"
 	.string "either.$"
 
 DR_Lab_Theft_Text_24:
-# 401 "data/maps/PellucaUmbraLab/scripts.pory"
+# 404 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Hah... you've got a sharp tongue on you,\n"
 	.string "Nomad. Just know that people like me\l"
 	.string "don't stay in cells for long.\p"
@@ -1852,7 +1855,7 @@ DR_Lab_Theft_Text_24:
 	.string "rematch. I went easy on you this time.$"
 
 DR_Lab_Theft_Text_25:
-# 403 "data/maps/PellucaUmbraLab/scripts.pory"
+# 406 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "A rematch that will never happen. The\n"
 	.string "Templars keep their holes very deep,\l"
 	.string "and very dark. And they are not known\l"
@@ -1861,47 +1864,47 @@ DR_Lab_Theft_Text_25:
 	.string "her.$"
 
 DR_Lab_EdenWins_Text_0:
-# 413 "data/maps/PellucaUmbraLab/scripts.pory"
+# 416 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Hah! That's it? Some soldier you are.$"
 
 DR_Lab_EdenWins_Text_1:
-# 414 "data/maps/PellucaUmbraLab/scripts.pory"
+# 417 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Who are you, anyway?$"
 
 DR_Lab_EdenWins_Text_2:
-# 417 "data/maps/PellucaUmbraLab/scripts.pory"
+# 420 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "...Nomad Alban. I'm the youngest\n"
 	.string "Rainhawk in history.$"
 
 DR_Lab_EdenWins_Text_3:
-# 420 "data/maps/PellucaUmbraLab/scripts.pory"
+# 423 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "The youngest Rainhawk in history, and\n"
 	.string "you lost to me? Wait until the others\l"
 	.string "hear about this.$"
 
 DR_Lab_EdenWins_Text_4:
-# 421 "data/maps/PellucaUmbraLab/scripts.pory"
+# 424 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Well, it's been fun, gentlemen, but I\n"
 	.string "really must be going.$"
 
 DR_Lab_EdenWins_Text_5:
-# 427 "data/maps/PellucaUmbraLab/scripts.pory"
+# 430 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Neptune. Pin her. Gently.$"
 
 DR_Lab_EdenWins_Text_6:
-# 438 "data/maps/PellucaUmbraLab/scripts.pory"
+# 441 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Ow! Hey! Get this walking suit of armour\n"
 	.string "off me!$"
 
 DR_Lab_EdenWins_Text_7:
-# 440 "data/maps/PellucaUmbraLab/scripts.pory"
+# 443 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Do not despair, Rainhawk. Many Trainers\n"
 	.string "lose their first battle. The ones that\l"
 	.string "become true champions are those that\l"
 	.string "learn from that loss.$"
 
 DR_Lab_EdenWins_Text_8:
-# 441 "data/maps/PellucaUmbraLab/scripts.pory"
+# 444 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "As for you, child... the Templars keep\n"
 	.string "their holes very deep, and very dark.\l"
 	.string "And they are not known for their mercy.\p"
@@ -1909,7 +1912,7 @@ DR_Lab_EdenWins_Text_8:
 	.string "her.$"
 
 DR_Lab_ShardBriefing_Text_0:
-# 477 "data/maps/PellucaUmbraLab/scripts.pory"
+# 480 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "That girl knew exactly where to look,\n"
 	.string "and exactly what to take. Someone\l"
 	.string "knows more about this place than they\l"
@@ -1917,19 +1920,19 @@ DR_Lab_ShardBriefing_Text_0:
 	.string "But just how could that be...$"
 
 DR_Lab_ShardBriefing_Text_1:
-# 480 "data/maps/PellucaUmbraLab/scripts.pory"
+# 483 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Someone who knew I was coming?$"
 
 DR_Lab_ShardBriefing_Text_2:
-# 482 "data/maps/PellucaUmbraLab/scripts.pory"
-	.string "Or someone who knew I was preparing for\n"
-	.string "someone. Either way... I can no longer\l"
+# 485 "data/maps/PellucaUmbraLab/scripts.pory"
+	.string "Or someone who knew I was carrying rare\n"
+	.string "Pokémon. Either way... I can no longer\l"
 	.string "put off telling you about your... other\l"
 	.string "mission. And this one is even more\l"
 	.string "important than the Trials.$"
 
 DR_Lab_ShardBriefing_Text_3:
-# 483 "data/maps/PellucaUmbraLab/scripts.pory"
+# 486 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Long ago, before the Empire, Cormor and\n"
 	.string "his companions sealed away a great\l"
 	.string "calamity with three stones... the\l"
@@ -1940,7 +1943,7 @@ DR_Lab_ShardBriefing_Text_3:
 	.string "learned to take those tales seriously.$"
 
 DR_Lab_ShardBriefing_Text_4:
-# 484 "data/maps/PellucaUmbraLab/scripts.pory"
+# 487 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "In any case... one of these stones was\n"
 	.string "shattered, and its nine pieces\l"
 	.string "scattered across Cormoria. A friend of\l"
@@ -1949,7 +1952,7 @@ DR_Lab_ShardBriefing_Text_4:
 	.string "came to rest.$"
 
 DR_Lab_ShardBriefing_Text_5:
-# 485 "data/maps/PellucaUmbraLab/scripts.pory"
+# 488 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "There are powerful cults in Cormoria.\n"
 	.string "Two of them are hunting those pieces. I\l"
 	.string "do not know why, but I know enough to\l"
@@ -1961,11 +1964,11 @@ DR_Lab_ShardBriefing_Text_5:
 	.string "to awaken.$"
 
 DR_Lab_ShardBriefing_Text_6:
-# 488 "data/maps/PellucaUmbraLab/scripts.pory"
+# 491 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "And the Trials?$"
 
 DR_Lab_ShardBriefing_Text_7:
-# 490 "data/maps/PellucaUmbraLab/scripts.pory"
+# 493 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "They are the reason no one will\n"
 	.string "question what a Rainhawk is doing, even\l"
 	.string "if they are all alone on a forgotten\l"
@@ -1976,35 +1979,35 @@ DR_Lab_ShardBriefing_Text_7:
 	.string "proper identification.$"
 
 DR_Lab_ShardBriefing_Text_8:
-# 491 "data/maps/PellucaUmbraLab/scripts.pory"
+# 494 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "So, your second and most critical\n"
 	.string "mission. Gather the shards, bring them\l"
 	.string "to me... and do it quietly.$"
 
 DR_Lab_ShardBriefing_Text_9:
-# 492 "data/maps/PellucaUmbraLab/scripts.pory"
+# 495 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "I know someone who can make the stone\n"
 	.string "whole again, and keep the cults from\l"
 	.string "taking control of it.$"
 
 DR_Lab_ShardBriefing_Text_10:
-# 493 "data/maps/PellucaUmbraLab/scripts.pory"
+# 496 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "The Trials will make you Champion. The\n"
 	.string "shards will make sure there is still an\l"
 	.string "Empire left for you to rule.$"
 
 DR_Lab_ShardBriefing_Text_11:
-# 495 "data/maps/PellucaUmbraLab/scripts.pory"
+# 498 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Which means no more announcing\n"
 	.string "yourself to thieves as the youngest\l"
 	.string "Rainhawk in history.$"
 
 DR_Lab_ShardBriefing_Text_12:
-# 498 "data/maps/PellucaUmbraLab/scripts.pory"
+# 501 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "...She asked.$"
 
 DR_Lab_ShardBriefing_Text_13:
-# 500 "data/maps/PellucaUmbraLab/scripts.pory"
+# 503 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Now, the PokéLog, as I promised. Every\n"
 	.string "Pokémon you record tells me where you\l"
 	.string "have been and what lives there.\p"
@@ -2015,34 +2018,34 @@ DR_Lab_ShardBriefing_Text_13:
 	.string "to pursue them.$"
 
 DR_Lab_ShardBriefing_Text_14:
-# 503 "data/maps/PellucaUmbraLab/scripts.pory"
+# 506 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Then where do I begin? There must be\n"
 	.string "something I can do, novice or not.$"
 
 DR_Lab_ShardBriefing_Text_15:
-# 505 "data/maps/PellucaUmbraLab/scripts.pory"
+# 508 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "West, past Route 11, toward Mirroh.\n"
 	.string "Kimaris Langerin oversees the first\l"
 	.string "Trial there, and there are rumours of a\l"
 	.string "piece on the mountain above it.$"
 
 DR_Lab_ShardBriefing_Text_16:
-# 507 "data/maps/PellucaUmbraLab/scripts.pory"
+# 510 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "But first, take a day to settle in. See\n"
 	.string "the valley, and get to know your new\l"
 	.string "partner. Learn its habits before\l"
 	.string "someone else tests them for you.$"
 
 DR_Lab_Blast_Text_0:
-# 533 "data/maps/PellucaUmbraLab/scripts.pory"
+# 536 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "...That came from the monastery.$"
 
 DR_Lab_Blast_Text_1:
-# 536 "data/maps/PellucaUmbraLab/scripts.pory"
+# 539 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "...Wait, Eden... did she actually...?$"
 
 DR_Lab_Blast_Text_2:
-# 540 "data/maps/PellucaUmbraLab/scripts.pory"
+# 543 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "I would presume the answer is yes. I\n"
 	.string "must go at once. Meet me at the church\l"
 	.string "when you can, my Prince, but do not\l"
@@ -2051,17 +2054,17 @@ DR_Lab_Blast_Text_2:
 	.string "you.$"
 
 PellucaUmbraLab_EventScript_Umbra_Text_0:
-# 559 "data/maps/PellucaUmbraLab/scripts.pory"
+# 562 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Trials for the crown, shards for the\n"
 	.string "Empire. But the valley first, then\l"
 	.string "Mirroh. And do try to get some sleep.$"
 
 PellucaUmbraLab_EventScript_Umbra_Text_1:
-# 561 "data/maps/PellucaUmbraLab/scripts.pory"
+# 564 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Take your time. This is an important\n"
 	.string "choice.$"
 
 DR_Lab_Text_EdenDefeat::
-# 462 "data/maps/PellucaUmbraLab/scripts.pory"
+# 465 "data/maps/PellucaUmbraLab/scripts.pory"
 	.string "Wh-what? You've had that Pokémon for\n"
 	.string "less than two minutes!$"

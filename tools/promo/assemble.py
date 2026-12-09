@@ -28,7 +28,7 @@ CUTS = [
     ('intro',    5716,  5768,   1.0),   # Osrid: "...No. Not yet."
     ('intro',    6862,  6955,   1.0),   # Osrid: "Those balls behind you... are those starter Pokemon?"
     ('intro',    6958,  7012,   1.0),   # Cadmus: "Usually. These three are different..."
-    ('intro',    8590,  8650,   1.0),   # Heraldic Frigibax
+    ('intro',    8590,  8650,   1.0),   # Nightfrost Frigibax
     ('intro',    9306,  9366,   1.0),   # Blue Moon Teddiursa
     ('intro',    9966, 10030,   1.0),   # Dragonmaul Tinkatink
     ('statue',     20,   215,   1.8),   # the Arceus statue's ice melting

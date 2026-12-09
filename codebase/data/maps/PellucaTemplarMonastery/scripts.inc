@@ -374,39 +374,50 @@ DR_Monastery_Cell_Text_13:
 DR_Monastery_Cell_Text_14:
 # 90 "data/maps/PellucaTemplarMonastery/scripts.pory"
 	.string "You fought like a soldier, Nomad Alban.\n"
-	.string "Hand signals, not one word to that\l"
-	.string "little partner of yours. It tried its\l"
-	.string "best anyway.$"
+	.string "You signalled with your hands, but not\l"
+	.string "one word to that little partner of\l"
+	.string "yours. It fought well, considering how\l"
+	.string "tough I am!$"
 
 DR_Monastery_Cell_Text_15:
 # 95 "data/maps/PellucaTemplarMonastery/scripts.pory"
-	.string "Just saying... it'll be something to see,\n"
-	.string "the day the two of you actually fight\l"
-	.string "together. I mean it.$"
+	.string "So, just saying... it'll be something to\n"
+	.string "see, the day the two of you actually\l"
+	.string "fight together. A rematch would be\l"
+	.string "worth it.$"
 
 DR_Monastery_Cell_Text_16:
 # 98 "data/maps/PellucaTemplarMonastery/scripts.pory"
 	.string "You really did fight well, Nomad Alban.\n"
 	.string "Your little partner there beat Pilfer to\l"
-	.string "a pulp, and yet you never said one word\l"
-	.string "to it. Just gestures.$"
+	.string "a pulp, and yet you never said a single\l"
+	.string "word. It was as though you were\l"
+	.string "commanding it with your mind and a few\l"
+	.string "hand gestures. You're a natural-born\l"
+	.string "talent if I ever saw one.$"
 
 DR_Monastery_Cell_Text_17:
 # 103 "data/maps/PellucaTemplarMonastery/scripts.pory"
-	.string "Just saying... that's pretty amazing. I\n"
-	.string "mean it.$"
+	.string "We should fight again when I get out of\n"
+	.string "here. That was the best battle I ever\l"
+	.string "had... I mean it.$"
 
 DR_Monastery_Cell_Text_18:
 # 110 "data/maps/PellucaTemplarMonastery/scripts.pory"
 	.string "Vizier. Rainhawk. I must ask you to\n"
-	.string "leave her with me now. She is trying to\l"
-	.string "buy time... though for what reason, I do\l"
-	.string "not know.$"
+	.string "leave her with me now. I will get to the\l"
+	.string "bottom of this and summon the\l"
+	.string "Archbishop. There are many paths to\l"
+	.string "persuasion, and I am gifted in all of\l"
+	.string "them. Give me a few hours and she'll tell\l"
+	.string "us everything we could possibly want to\l"
+	.string "know.$"
 
 DR_Monastery_Cell_Text_19:
 # 112 "data/maps/PellucaTemplarMonastery/scripts.pory"
-	.string "Of course. Come, Rainhawk. We have much\n"
-	.string "to discuss.$"
+	.string "Of that I have no doubt. Come, Rainhawk.\n"
+	.string "We have much to discuss. We will return\l"
+	.string "after the interrogation is concluded.$"
 
 DR_Monastery_Cell_Text_20:
 # 120 "data/maps/PellucaTemplarMonastery/scripts.pory"

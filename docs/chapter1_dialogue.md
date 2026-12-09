@@ -138,9 +138,9 @@ The Log lets you keep a record of every Pokémon you meet. I will tell you why i
 
 ## The starter notes beside each ball
 
-*Heraldic Frigibax.*
+*Nightfrost Frigibax.*
 
-*I hatched this one from an egg I found on Mt. Mirroh. Note its colouring. In all my years I have never seen another like it.*
+*I hatched this one from an egg I found on Mt. Mirroh, black as night and frozen to the touch. Note its colouring. In all my years I have never seen another like it.*
 
 *It favours Dragon and Ice moves, and it hits harder than anything else here, though it is slow to come into its own. Be patient with it.*
 
@@ -148,7 +148,7 @@ The Log lets you keep a record of every Pokémon you meet. I will tell you why i
 
 *One old text claims it can grow stronger still with the help of a special stone. I have found nothing to confirm it.*
 
-*Take the Heraldic Frigibax as your partner?*
+*Take the Nightfrost Frigibax as your partner?*
 
 *Blue Moon Teddiursa.*
 
@@ -228,7 +228,7 @@ My Prince... what are Pokémon to you?
 
 **Cadmus:** Certainly they did... but they also left you burning on that beach.
 
-**Prince Osrid:** ...Enough debate.
+**Prince Osrid:** ...Enough debate. What's done is don-
 
 ## The theft and the battle
 
@@ -270,7 +270,7 @@ My Prince... what are Pokémon to you?
 
 **Thief:** If you want it so badly, come and take it. Pilfer, up!
 
-**Thief:** How did you crush me so easily? I even picked the starter that was strong against yours!
+**Thief:** How did you crush me so easily? I'm sure I picked the Pokémon that was strong against yours!
 
 Who are you? No... WHAT are you?
 
@@ -338,17 +338,17 @@ Neptune, our guest is leaving. Escort her.
 
 **Eden:** ...They told me it'd be the Vizier and an empty lab. Nobody said a word about a Rainhawk.
 
-**Eden:** You fought like a soldier, Nomad Alban. Hand signals, not one word to that little partner of yours. It tried its best anyway.
+**Eden:** You fought like a soldier, Nomad Alban. You signalled with your hands, but not one word to that little partner of yours. It fought well, considering how tough I am!
 
-**Eden:** Just saying... it'll be something to see, the day the two of you actually fight together. I mean it.
+**Eden:** So, just saying... it'll be something to see, the day the two of you actually fight together. A rematch would be worth it.
 
-**Eden:** You really did fight well, Nomad Alban. Your little partner there beat Pilfer to a pulp, and yet you never said one word to it. Just gestures.
+**Eden:** You really did fight well, Nomad Alban. Your little partner there beat Pilfer to a pulp, and yet you never said a single word. It was as though you were commanding it with your mind and a few hand gestures. You're a natural-born talent if I ever saw one.
 
-**Eden:** Just saying... that's pretty amazing. I mean it.
+**Eden:** We should fight again when I get out of here. That was the best battle I ever had... I mean it.
 
-**Templar:** Vizier. Rainhawk. I must ask you to leave her with me now. She is trying to buy time... though for what reason, I do not know.
+**Templar:** Vizier. Rainhawk. I must ask you to leave her with me now. I will get to the bottom of this and summon the Archbishop. There are many paths to persuasion, and I am gifted in all of them. Give me a few hours and she'll tell us everything we could possibly want to know.
 
-**Cadmus:** Of course. Come, Rainhawk. We have much to discuss.
+**Cadmus:** Of that I have no doubt. Come, Rainhawk. We have much to discuss. We will return after the interrogation is concluded.
 
 **Eden:** I'll be seeing you again, Rainhawk. When I make a promise, I keep it.
 
@@ -362,7 +362,7 @@ But just how could that be...
 
 **Prince Osrid:** Someone who knew I was coming?
 
-**Cadmus:** Or someone who knew I was preparing for someone. Either way... I can no longer put off telling you about your... other mission. And this one is even more important than the Trials.
+**Cadmus:** Or someone who knew I was carrying rare Pokémon. Either way... I can no longer put off telling you about your... other mission. And this one is even more important than the Trials.
 
 **Cadmus:** Long ago, before the Empire, Cormor and his companions sealed away a great calamity with three stones... the Dreamstones. The old tales called them the Legacy of Cormor.
 

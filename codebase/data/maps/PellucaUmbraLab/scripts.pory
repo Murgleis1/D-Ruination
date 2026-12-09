@@ -124,9 +124,9 @@ script DR_Lab_BallFrigibax{
     lock
     faceplayer
     showmonpicshiny(SPECIES_FRIGIBAX, 10, 3)
-    msgbox(format("Heraldic Frigibax.\pI hatched this one from an egg I found on Mt. Mirroh. Note its colouring. In all my years I have never seen another like it.\pIt favours Dragon and Ice moves, and it hits harder than anything else here, though it is slow to come into its own. Be patient with it.\pIts final form, Baxcalibur, is so rare that only one other has been recorded on this continent in two hundred years.\pOne old text claims it can grow stronger still with the help of a special stone. I have found nothing to confirm it."))
+    msgbox(format("Nightfrost Frigibax.\pI hatched this one from an egg I found on Mt. Mirroh, black as night and frozen to the touch. Note its colouring. In all my years I have never seen another like it.\pIt favours Dragon and Ice moves, and it hits harder than anything else here, though it is slow to come into its own. Be patient with it.\pIts final form, Baxcalibur, is so rare that only one other has been recorded on this continent in two hundred years.\pOne old text claims it can grow stronger still with the help of a special stone. I have found nothing to confirm it."))
     hidemonpic
-    msgbox(format("Take the Heraldic Frigibax as your partner?"), MSGBOX_YESNO)
+    msgbox(format("Take the Nightfrost Frigibax as your partner?"), MSGBOX_YESNO)
     if (var(VAR_RESULT) == 1){
         setvar(VAR_UNUSED_0x4083, 1)
         givemon(SPECIES_FRIGIBAX, 5, item=ITEM_SITRUS_BERRY, isShiny=TRUE)
@@ -176,7 +176,7 @@ script DR_Lab_BallTinkatink{
 
 // After the choice (user 2026-12-04, docs/ch1_eden_escape_final.md section 1): Cadmus comes back to stand before him,
 // then the ten years, the two missions, the candles and "what are Pokemon to you?" land with his new partner beside
-// him; "...Enough debate." and the lamps go out. Cadmus waits by the door (5,8); the balls are at (8..10,6) and can be
+// him; "...Enough debate. What's done is don-" and the lamps go out on him. Cadmus waits by the door (5,8); the balls are at (8..10,6) and can be
 // taken from below (row 7), from above (row 5) or from the right (11,6).
 script DR_Lab_AfterChoice{
     lockall
@@ -258,7 +258,10 @@ script DR_Lab_AfterChoice{
     delay(50)
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
     special(DrSetPrinceNameplate)
-    msgbox(format("...Enough debate."))
+    // cut off: the box closes on its own as the lamps go out (user 2026-12-09)
+    message(format("...Enough debate. What's done is don-"))
+    waitmessage
+    delay(18)
     hideportrait
     closemessage
     goto(DR_Lab_Theft)
@@ -269,10 +272,10 @@ script DR_Lab_Theft{
     additem(ITEM_POTION, 1)
     setvar(VAR_UNUSED_0x40A1, 2)
     setflag(FLAG_SYS_POKEMON_GET)
-    delay(20)
-    fadeoutbgm(4)
+    // the lamps go out on Osrid's "What's done is don-": dark at once, the music dying in the dark (user 2026-12-09)
     fadescreen(FADE_TO_BLACK)
-    delay(45)
+    fadeoutbgm(4)
+    delay(30)
     setobjectxy(OBJ_EVENT_ID_PLAYER, 9, 8)
     turnobject(OBJ_EVENT_ID_PLAYER, DIR_NORTH)
     setobjectxy(LOCALID_DRL_CADMUS, 5, 8)
@@ -386,7 +389,7 @@ script DR_Lab_Theft{
     }
     showportrait(PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL)
     speakername("Thief")
-    msgbox(format("How did you crush me so easily? I even picked the starter that was strong against yours!\pWho are you? No... WHAT are you?"))
+    msgbox(format("How did you crush me so easily? I'm sure I picked the Pokémon that was strong against yours!\pWho are you? No... WHAT are you?"))
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
     speakername("Nomad")
     msgbox(format("Nomad Alban. I'm the youngest Rainhawk in history."))
@@ -479,7 +482,7 @@ script DR_Lab_ShardBriefing{
     special(DrSetPrinceNameplate)
     msgbox(format("Someone who knew I was coming?"))
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
-    msgbox(format("Or someone who knew I was preparing for someone. Either way... I can no longer put off telling you about your... other mission. And this one is even more important than the Trials."))
+    msgbox(format("Or someone who knew I was carrying rare Pokémon. Either way... I can no longer put off telling you about your... other mission. And this one is even more important than the Trials."))
     msgbox(format("Long ago, before the Empire, Cormor and his companions sealed away a great calamity with three stones... the Dreamstones. The old tales called them the Legacy of Cormor.\pI confess I understand how they worked less than I would like. But I have learned to take those tales seriously."))
     msgbox(format("In any case... one of these stones was shattered, and its nine pieces scattered across Cormoria. A friend of mine, whose name you are better off not knowing, has been tracing where they came to rest."))
     msgbox(format("There are powerful cults in Cormoria. Two of them are hunting those pieces. I do not know why, but I know enough to be afraid.\pIf they were to assemble the shards into a whole Dreamstone first... I believe the outcome would be catastrophic, no matter what they mean to awaken."))

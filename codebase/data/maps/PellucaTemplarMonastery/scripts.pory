@@ -87,29 +87,29 @@ script DR_Monastery_Cell {
     if (flag(FLAG_DR_LOST_TO_EDEN_LAB)) {
         // Osrid lost the lab fight: same beat, turned around. She still sees something in him.
         showportrait(PORTRAIT_EDEN, PORTRAIT_EXPR_NEUTRAL)
-        msgbox(format("You fought like a soldier, Nomad Alban. Hand signals, not one word to that little partner of yours. It tried its best anyway."))
+        msgbox(format("You fought like a soldier, Nomad Alban. You signalled with your hands, but not one word to that little partner of yours. It fought well, considering how tough I am!"))
         hideportrait
         closemessage
         delay(50)
         showportrait(PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE)
-        msgbox(format("Just saying... it'll be something to see, the day the two of you actually fight together. I mean it."))
+        msgbox(format("So, just saying... it'll be something to see, the day the two of you actually fight together. A rematch would be worth it."))
     } else {
         showportrait(PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE)
-        msgbox(format("You really did fight well, Nomad Alban. Your little partner there beat Pilfer to a pulp, and yet you never said one word to it. Just gestures."))
+        msgbox(format("You really did fight well, Nomad Alban. Your little partner there beat Pilfer to a pulp, and yet you never said a single word. It was as though you were commanding it with your mind and a few hand gestures. You're a natural-born talent if I ever saw one."))
         hideportrait
         closemessage
         delay(50)
         showportrait(PORTRAIT_EDEN, PORTRAIT_EXPR_POSITIVE)
-        msgbox(format("Just saying... that's pretty amazing. I mean it."))
+        msgbox(format("We should fight again when I get out of here. That was the best battle I ever had... I mean it."))
     }
     hideportrait
     closemessage
     applymovement(LOCALID_DRM_TEMPLAR, moves(face_left))
     waitmovement(0)
     speakername("Templar")
-    msgbox(format("Vizier. Rainhawk. I must ask you to leave her with me now. She is trying to buy time... though for what reason, I do not know."))
+    msgbox(format("Vizier. Rainhawk. I must ask you to leave her with me now. I will get to the bottom of this and summon the Archbishop. There are many paths to persuasion, and I am gifted in all of them. Give me a few hours and she'll tell us everything we could possibly want to know."))
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
-    msgbox(format("Of course. Come, Rainhawk. We have much to discuss."))
+    msgbox(format("Of that I have no doubt. Come, Rainhawk. We have much to discuss. We will return after the interrogation is concluded."))
     hideportrait
     closemessage
     applymovement(LOCALID_DRM_CADMUS, moves(face_down))
