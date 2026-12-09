@@ -25005,7 +25005,7 @@ F_TRAINER_FEMALE |
         .trainerPic = TRAINER_PIC_DR_ACOLYTE_M,
         .encounterMusic_gender =
 #line 11846
-            TRAINER_ENCOUNTER_MUSIC_MAGMA,
+            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
 #line 11847
         .doubleBattle = FALSE,
 #line 11848
@@ -25050,7 +25050,7 @@ F_TRAINER_FEMALE |
 #line 11862
 F_TRAINER_FEMALE | 
 #line 11863
-            TRAINER_ENCOUNTER_MUSIC_MAGMA,
+            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
 #line 11864
         .doubleBattle = FALSE,
 #line 11865
@@ -25093,7 +25093,7 @@ F_TRAINER_FEMALE |
         .trainerPic = TRAINER_PIC_DR_ACOLYTE_M,
         .encounterMusic_gender =
 #line 11880
-            TRAINER_ENCOUNTER_MUSIC_MAGMA,
+            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
 #line 11881
         .doubleBattle = FALSE,
 #line 11882
@@ -25222,7 +25222,7 @@ F_TRAINER_FEMALE |
         .trainerPic = TRAINER_PIC_DR_ACOLYTE_M,
         .encounterMusic_gender =
 #line 11931
-            TRAINER_ENCOUNTER_MUSIC_MAGMA,
+            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
 #line 11932
         .doubleBattle = FALSE,
 #line 11933
@@ -25267,7 +25267,7 @@ F_TRAINER_FEMALE |
 #line 11947
 F_TRAINER_FEMALE | 
 #line 11948
-            TRAINER_ENCOUNTER_MUSIC_MAGMA,
+            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
 #line 11949
         .doubleBattle = FALSE,
 #line 11950
@@ -25310,7 +25310,7 @@ F_TRAINER_FEMALE |
         .trainerPic = TRAINER_PIC_DR_ACOLYTE_M,
         .encounterMusic_gender =
 #line 11965
-            TRAINER_ENCOUNTER_MUSIC_MAGMA,
+            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
 #line 11966
         .doubleBattle = FALSE,
 #line 11967
@@ -25366,7 +25366,7 @@ F_TRAINER_FEMALE |
 #line 11985
 F_TRAINER_FEMALE | 
 #line 11986
-            TRAINER_ENCOUNTER_MUSIC_MAGMA,
+            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
 #line 11987
         .doubleBattle = FALSE,
 #line 11988
@@ -25420,7 +25420,7 @@ F_TRAINER_FEMALE |
         .trainerPic = TRAINER_PIC_DR_CARDINAL,
         .encounterMusic_gender =
 #line 12007
-            TRAINER_ENCOUNTER_MUSIC_INTENSE,
+            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
 #line 12008
         .doubleBattle = FALSE,
 #line 12009

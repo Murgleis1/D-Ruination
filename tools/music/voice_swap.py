@@ -57,3 +57,71 @@ def import_keysplit(label, prog, rom, src_vg, src_prog, name, sdir, note=''):
                                    '\t.4byte %s_keys' % name]
     open(p, 'w').write('\n'.join(lines + body) + '\n')
     return old
+
+
+STRINGS_KEYS = [0] * 69 + [1] * 12 + [2] * 47           # voicegroup006's split (KeySplitTable2): its samples at C4, C5, C6
+PIANO_KEYS = [0] * 55 + [1] * 15 + [2] * 21 + [3] * 37  # voicegroup005's split (KeySplitTable1): C3, C4, C5, C6
+
+
+def game_keysplit(label, prog, vg, keys, name, note=''):
+    """Give program PROG one of the game's own multi-sampled instruments: a key split over voicegroup VG (e.g.
+    'voicegroup006', the strings) with its own copy of the key table (the game's tables are local to their file)."""
+    p = os.path.join(C, 'sound', 'songs', label + '.s')
+    lines = open(p).read().split('\n')
+    i = lines.index(label + '_voices:') + 1
+    span = lambda l: 1 if l.split('@')[0].count(',') >= 11 else 3
+    for _ in range(prog): i += span(lines[i])
+    old = lines[i:i + span(lines[i])]
+    tab = '%s_%s_keys' % (label, name)
+    lines[i:i + span(lines[i])] = ['\t.byte 0x40, 0, 0, 0   @ program %d: %s' % (prog, note or name), '\t.4byte ' + vg, '\t.4byte ' + tab]
+    if tab + ':' not in lines:
+        lines += ['', tab + ':', '\t.byte ' + ', '.join(str(x) for x in keys)]
+    open(p, 'w').write('\n'.join(lines) + '\n')
+    return old
+
+
+def set_track_voice(label, track, old, new):
+    """In track TRACK of a ported song, every VOICE OLD command (0xBD, OLD) becomes VOICE NEW."""
+    p = os.path.join(C, 'sound', 'songs', label + '.s')
+    lines = open(p).read().split('\n')
+    start = lines.index('%s_%d:' % (label, track))
+    end = next((k for k in range(start + 1, len(lines)) if re.match(r'%s_\d+:$' % re.escape(label), lines[k])
+                or lines[k].startswith(label + '_voices') or lines[k] == '\t.align 2'), len(lines))
+    toks = []                                                  # (line, position in line, value) of every byte
+    for k in range(start, end):
+        m = re.match(r'\t\.byte (.*)$', lines[k])
+        if m: toks += [(k, j, int(v.strip(), 16)) for j, v in enumerate(m.group(1).split(','))]
+    hits = [(toks[n + 1][0], toks[n + 1][1]) for n in range(len(toks) - 1) if toks[n][2] == 0xBD and toks[n + 1][2] == old]
+    for k, j in hits:
+        vals = re.match(r'\t\.byte (.*)$', lines[k]).group(1).split(',')
+        vals[j] = ' 0x%02X' % new if j else '0x%02X' % new
+        lines[k] = '\t.byte ' + ','.join(vals)
+    open(p, 'w').write('\n'.join(lines) + '\n')
+    return len(hits)
+
+
+def prune_samples(label):
+    """Drop what nothing in a ported song names any more once instruments were swapped for the game's: the
+    sub-voicegroups and key tables of the replaced instruments, then the song's own samples only they named (and
+    the samples' files), repeating until nothing changes. port_song.py writes each of these as its own block,
+    separated by a blank line. Returns the sample bytes freed."""
+    p = os.path.join(C, 'sound', 'songs', label + '.s')
+    blocks = open(p).read().split('\n\n')
+    freed = 0
+    while True:
+        names = []
+        for b in blocks:
+            m = re.search(r'^(%s_(?:group|keys|sample|wave)_\d+):$' % re.escape(label), b, re.M)
+            names.append(m.group(1) if m else None)
+        drop = None
+        for i, n in enumerate(names):
+            if n and not any(re.search(r'\b%s\b' % re.escape(n), re.sub(r'^\s*\.global .*$|^%s:$' % re.escape(n), '', b, flags=re.M))
+                             for j, b in enumerate(blocks) if j != i):
+                drop = i; break
+        if drop is None: break
+        m = re.search(r'\.incbin "([^"]+)"', blocks[drop])
+        if m and os.path.exists(os.path.join(C, m.group(1))):
+            freed += os.path.getsize(os.path.join(C, m.group(1))); os.remove(os.path.join(C, m.group(1)))
+        del blocks[drop]
+    open(p, 'w').write('\n\n'.join(blocks))
+    return freed

@@ -11843,7 +11843,7 @@ Name: Hesketh
 Class: Acolyte
 Pic: DR Acolyte M
 Gender: Male
-Music: Magma
+Music: Sword Cult
 Double Battle: No
 AI: Basic Trainer
 
@@ -11860,7 +11860,7 @@ Name: Gunilda
 Class: Acolyte
 Pic: DR Acolyte
 Gender: Female
-Music: Magma
+Music: Sword Cult
 Double Battle: No
 AI: Basic Trainer
 
@@ -11877,7 +11877,7 @@ Name: Corvin
 Class: Acolyte
 Pic: DR Acolyte M
 Gender: Male
-Music: Magma
+Music: Sword Cult
 Double Battle: No
 AI: Basic Trainer
 
@@ -11928,7 +11928,7 @@ Name: Lonnie
 Class: Acolyte
 Pic: DR Acolyte M
 Gender: Male
-Music: Magma
+Music: Sword Cult
 Double Battle: No
 AI: Basic Trainer
 
@@ -11945,7 +11945,7 @@ Name: Isolde
 Class: Acolyte
 Pic: DR Acolyte
 Gender: Female
-Music: Magma
+Music: Sword Cult
 Double Battle: No
 AI: Basic Trainer
 
@@ -11962,7 +11962,7 @@ Name: Garrick
 Class: Acolyte
 Pic: DR Acolyte M
 Gender: Male
-Music: Magma
+Music: Sword Cult
 Double Battle: No
 AI: Basic Trainer
 
@@ -11983,7 +11983,7 @@ Name: Rowena
 Class: Acolyte
 Pic: DR Acolyte
 Gender: Female
-Music: Magma
+Music: Sword Cult
 Double Battle: No
 AI: Basic Trainer
 
@@ -12004,7 +12004,7 @@ Name: Urbanus
 Class: Cardinal
 Pic: DR Cardinal
 Gender: Male
-Music: Intense
+Music: Sword Cult
 Double Battle: No
 AI: Smart Trainer
 

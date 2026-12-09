@@ -527,6 +527,8 @@
 #define TRAINER_ENCOUNTER_MUSIC_RICH        13 // Rich Boys and Gentlemen
 #define TRAINER_ENCOUNTER_MUSIC_KOHLA       14
 #define TRAINER_ENCOUNTER_MUSIC_FINAL       15
+#define TRAINER_ENCOUNTER_MUSIC_SWORD_CULT  16 // Dreamstone Ruination: the Sword Cult spots you (user 2026-12-09)
+#define TRAINER_ENCOUNTER_MUSIC_BEADS_CULT  17 // Dreamstone Ruination: the Beads Cult spots you (user 2026-12-09)
 
 #define F_TRAINER_FEMALE (1 << 7)
 
