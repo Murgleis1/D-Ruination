@@ -48,7 +48,7 @@ script DR_R11House_Reward {
     speakername("Nomad")
     msgbox(format("As I suspected, it wasn't men who stole your flock. It was a pair of Dark-types, a full grown Mightyena and its mate, a Galarian-bred Linoone."))
     speakername(NULL)
-    msgbox(format("A pair like that you say? Not the Rougehand lot? Well, I've been cursing the wrong thing all along then!"))
+    msgbox(format("A pair like that you say? Not the Marauders? Well, I've been cursing the wrong thing all along then!"))
     msgbox(format("Thistle's leg will mend. My wife has a poultice for everything, and she'll fuss over this one like a newborn."))
     msgbox(format("I can't honestly thank you enough, master Rainhawk. You deserve something special for this trouble, and perhaps it would serve you well.\pThis was my father's, and his father's before him. A drover's bridle, dyed red so you can see it across a misty field."))
     msgbox(format("Any Pokémon of good size will respond to it and let you ride, so long as it trusts the hand that holds it. I'm too old to ride now, so it's yours."))

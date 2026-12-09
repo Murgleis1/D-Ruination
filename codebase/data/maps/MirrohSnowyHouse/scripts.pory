@@ -22,7 +22,7 @@ script DR_MP_WoodFather {
         end
     }
     if (!flag(FLAG_BADGE01_GET)) {
-        msgbox(format("Fair tidings to you, Rainhawk. We moved out from Silversun for the timber trade three years back. It was fairly peaceful for a long time. But in just the past week... “something” murderous has been watching us from outside.\pTwice I've gone outside moments after my son claimed he saw it, and yet there were no tracks. My son has seen it, and his description of it is giving me nightmares. Evil is most certainly afoot, yet the Templars have uncovered no trace of it.\pMy wife and I feel powerless. If something doesn't change soon...\pNo matter what kind of devil or apparition it may be, I must protect my family. If you can show me that you have obtained a Wraith Badge, perhaps I will trust you and request your help with this."))
+        msgbox(format("Fair tidings to you, Rainhawk. We moved out from Silversun for the timber trade three years back. But in just the past week... “something” murderous has been watching us from outside.\pTwice I've gone outside moments after my son claimed he saw it, and yet there were no tracks. My son has seen it with his own eyes, and his description of its appearance has terrified my wife and me to our wits' end. Evil is most certainly afoot, yet the Templars have uncovered no trace of it.\pMy wife and I feel powerless. If something doesn't change soon...\pNo matter what kind of devil or apparition it may be, I must protect my family. If you can show me that you have obtained a Wraith Badge, perhaps I will trust you and request your help with this."))
         call(DR_MSH_ClawsBegin)
         release
         end

@@ -916,10 +916,9 @@ DR_HH_Glaive_Text_1:
 	.string "went past me up the mountain road,\l"
 	.string "white as death itself... and now I see\l"
 	.string "why.\p"
-	.string "The famous masked war-hero of Sevii\n"
-	.string "beach, as I live and breathe. Every\l"
-	.string "tavern from here to the capital has a\l"
-	.string "song about you.$"
+	.string "Well now... if it isn't the oh-so-famous\n"
+	.string "masked hero of the Sevii Islands, as I\l"
+	.string "live and breathe.$"
 
 DR_HH_Glaive_Text_2:
 # 244 "data/maps/HollowHill/scripts.pory"
@@ -953,11 +952,10 @@ DR_HH_Glaive_Text_6:
 DR_HH_Glaive_Text_7:
 # 255 "data/maps/HollowHill/scripts.pory"
 	.string "Nomad... a bastard of that ailing house,\n"
-	.string "and yet somehow a Rainhawk at the age\l"
-	.string "of twenty. Discharged over injuries\l"
-	.string "that prove you shed good blood for this\l"
-	.string "empire... yet now you hide it all behind a\l"
-	.string "mummer's mask.$"
+	.string "and yet miraculously a Rainhawk at the\l"
+	.string "age of twenty. Yet now you hide behind\l"
+	.string "a mummer's mask? You are nothing but a\l"
+	.string "coward.$"
 
 DR_HH_Glaive_Text_8:
 # 257 "data/maps/HollowHill/scripts.pory"

@@ -2171,8 +2171,7 @@ DR_MM_Summit_Text_6:
 
 DR_MM_Summit_Text_7:
 # 576 "data/maps/MirrohPeak/scripts.pory"
-	.string "This... cannot be. What... what are you\n"
-	.string "really? No, WHO are you?$"
+	.string "This... cannot be. What... ARE... you?!!$"
 
 DR_MM_Summit_Text_8:
 # 578 "data/maps/MirrohPeak/scripts.pory"
@@ -2231,9 +2230,9 @@ DR_MM_Summit_Text_17:
 
 DR_MM_Summit_Text_18:
 # 653 "data/maps/MirrohPeak/scripts.pory"
-	.string "A pointless attempt to provocate. Let\n"
-	.string "me say this much: you were never a\l"
-	.string "factor in the success nor failure of my\l"
+	.string "A pointless provocation. Let me say\n"
+	.string "this much: you were never a factor in\l"
+	.string "the success nor failure of my\l"
 	.string "operation, nor are you valuable enough\l"
 	.string "alive to use at any point in the future\l"
 	.string "for my agenda.\p"

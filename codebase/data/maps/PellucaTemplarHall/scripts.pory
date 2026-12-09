@@ -154,12 +154,6 @@ script DR_Finale_Chapel {
     speakername(NULL)
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
     speakername("Cadmus")
-    msgbox(format("As I said, I believe Eden has more value than she yet realises. But that is a matter for another day."))
-    closemessage
-    hideportrait
-    speakername(NULL)
-    showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)
-    speakername("Cadmus")
     msgbox(format("More importantly, let us speak of the man you met. Harbinger Baradus."))
     closemessage
     hideportrait
@@ -180,13 +174,13 @@ script DR_Finale_Chapel {
     waitmovement(3)
     showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEGATIVE)
     speakername("Kimaris")
-    msgbox(format("I've heard of that place! I was told the residents were evacuated because a great swarm of Ghost-types suddenly appeared and turned the place into a living hellscape. Scores of people died before anyone could be evacuated."))
+    msgbox(format("I was there with Ambrose. A great swarm of Ghost-types had turned the place into a living hellscape, and scores of people died before anyone could get them out."))
     closemessage
     hideportrait
     speakername(NULL)
     showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEGATIVE)
     speakername("Kimaris")
-    msgbox(format("So you are saying that was all Baradus's doing? Utter madness."))
+    msgbox(format("And that was Baradus's doing? Utter madness."))
     closemessage
     hideportrait
     speakername(NULL)
@@ -335,7 +329,7 @@ script DR_Finale_Chapel {
     speakername(NULL)
     showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
     speakername("Ambrose")
-    msgbox(format("Save perhaps one. I will say it again: Reid Ashland is hot of blood, but his principles are iron, and there is nothing he would not do for his family."))
+    msgbox(format("Save perhaps one. Reid Ashland is hot of blood, but his principles are iron, and there is nothing he would not do for his family."))
     closemessage
     hideportrait
     speakername(NULL)
@@ -364,13 +358,7 @@ script DR_Finale_Chapel {
     giveitem(ITEM_BRAVIARY_PASS)
     showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
     speakername("Ambrose")
-    msgbox(format("Show it to any Templar keeping a Braviary outside a Tavern. For a small offering of fifty corms to the Order, they will fly you to any town you have visited before."))
-    closemessage
-    hideportrait
-    speakername(NULL)
-    showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
-    speakername("Ambrose")
-    msgbox(format("There is one waiting outside Pelluca's Tavern even now."))
+    msgbox(format("Show it to any Templar keeping a Braviary outside a Tavern, and for a small offering they will fly you to any town you have visited.\pThere is one waiting outside Pelluca's Tavern, in fact."))
     closemessage
     hideportrait
     speakername(NULL)
@@ -503,7 +491,7 @@ script DR_Escape_Church {
     waitmovement(9)
     applymovement(9, moves(emote_exclamation_mark))
     waitmovement(9)
-    msgbox(format("Rainhawk. Mind your step. The foundation has been shattered and you could fall through without a word into the abyss below."))
+    msgbox(format("Rainhawk. Mind your step. The floor is broken through, and there is nothing beneath it but a void of ice."))
     closemessage
     applymovement(8, moves(face_down))
     waitmovement(8)
@@ -515,7 +503,7 @@ script DR_Escape_Church {
     speakername(NULL)
     applymovement(8, moves(face_left))
     waitmovement(8)
-    msgbox(format("No, Vizier. The blast tore through the back wall of the cell... and as you can see, it has compounded a large-scale collapse across the entire foundation of the chapel.\pI had already left the room, thankfully, but I would assume in the aftermath of the blast that she took her Pokémon and all of her things. She likely slipped out the shattered wall in the back before the dust had even settled."))
+    msgbox(format("No, Vizier. The blast tore out the back wall of the cell, and the floor went with it.\pAs soon as the explosion happened, she reclaimed her Pokémon from the enclave near the wall and was gone through a chasm in less than a minute."))
     closemessage
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
     speakername("Nomad")
@@ -523,7 +511,7 @@ script DR_Escape_Church {
     closemessage
     hideportrait
     speakername(NULL)
-    msgbox(format("There is nothing comedic about this. The explosion has opened a great chasm into some undiscovered icy hell below, and the air has turned to dead cold since the floor split.\pThis entire building could fall through at any moment."))
+    msgbox(format("There is nothing comedic about this, Rainhawk. The air below has turned deathly cold since the floor split, and this whole building may follow it down."))
     closemessage
     applymovement(8, moves(face_right))
     waitmovement(8)
@@ -590,7 +578,7 @@ script DR_Escape_Opal {
     msgbox(format("{PLAYER} showed them the Sparkling Opal."))
     closemessage
     waitfanfare
-    msgbox(format("Arceus preserve us... A shrine to the Lord beneath our very floor, older than the church itself? Vizier, if this is what I think it is..."))
+    msgbox(format("A shrine to the Lord beneath our very floor, older than the church itself? Vizier, if this is what I think it is..."))
     closemessage
     applymovement(8, moves(face_right))
     waitmovement(8)

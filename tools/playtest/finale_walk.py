@@ -23,10 +23,14 @@ def has(item): return const(item) in pocket(6)   # KEYITEMS_POCKET (include/cons
 
 check('8. the Shard in the bag before', has('ITEM_DREAMSTONE_SHARD'))
 # ---- 8. the chapel
+def boxup(f):
+    """a box is up: its white band, whatever its text (boxopen() wants some dark text and misses a short line such
+    as Cadmus's "Explain.")"""
+    r = f[126:152, 24:216].astype(int); return (r.min(axis=2) > 235).mean() > 0.55
 for k in range(500):
     if on('PellucaHarbour'): break
     g.run(40); f = g.frame().copy()
-    if boxopen(f): shots.append(('8. chapel %d' % k, f)); g.run(2, 'A'); g.run(10)
+    if boxopen(f) or boxup(f): shots.append(('8. chapel %d' % k, f)); g.run(2, 'A'); g.run(10)
     elif k % 2 == 0: shots.append(('8. (moving) %d' % k, f))
 check('8. FLAG_DR_CHAPEL_FINALE_DONE', flag('FLAG_DR_CHAPEL_FINALE_DONE'))
 check('8. the Shard given to Cadmus', not has('ITEM_DREAMSTONE_SHARD'))

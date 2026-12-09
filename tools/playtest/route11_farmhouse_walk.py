@@ -23,7 +23,7 @@ def go(g, m, t, tries=4):
 R, F = 'Route11', 'Route11Farmhouse'
 r = go(g, R, (55, 15)); shot('before the farmhouse door'); check('to the farmhouse door', r, where(g)); m0 = where(g)[1]
 press('UP', wait=200); g.run(60); p = where(g); shot('inside'); check('in through the door, on the mat', p and p[1] != m0 and p[0][1] == 8, p)
-r = go(g, F, (6, 6)); shot('by the table'); check('by the table', r, where(g))
+r = go(g, F, (6, 7)); shot('by the table')   # (6,6) is the farm wife's since the Lost Sheep; check('by the table', r, where(g))
 r = go(g, F, (8, 5)); press('UP', wait=30); shot('by the beds'); check('at the foot of the beds', r, where(g))
 r = go(g, F, (9, 8)); shot('the hay corner'); check('by the hay corner', r, where(g))
 r = go(g, F, (6, 8)); press('DOWN', wait=200); g.run(60); p = where(g); shot('back out'); check('out by the mat onto Route 11', r and p and p[1] == m0 and p[0] == (55, 15), p)

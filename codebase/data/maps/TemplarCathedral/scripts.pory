@@ -76,7 +76,7 @@ script DR_Nave_Ambrose {
         showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
     } else {
         showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
-        msgbox(format("Well met, Rainhawk. Your deeds in Sevii were quite a thing if the songs being spun by every troubadour are anything to judge by."))
+        msgbox(format("Well met, Rainhawk. I have heard a great deal about you, and not only from the songs."))
     }
     msgbox(format("I am Ambrose Caymen, Archbishop of the Order. Lord Kimaris's letter reached me this morning with word that you had earned his Wraith Badge, and that you would call on me before your ascent."))
     msgbox(format("We have much to discuss. Come, walk with me to my study. Half the clergy in the Citadel cross this chamber before supper, and I hold discretion in high regard."))

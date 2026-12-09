@@ -561,8 +561,7 @@ DR_R11_Farmer_Text_3:
 
 DR_R11_Farmer_Text_4:
 # 135 "data/maps/Route11/scripts.pory"
-	.string "Did you confirm that these men were the\n"
-	.string "ones who took the Mareep?$"
+	.string "Did you see the men take them?$"
 
 DR_R11_Farmer_Text_5:
 # 137 "data/maps/Route11/scripts.pory"
@@ -589,8 +588,7 @@ DR_R11_Farmer_Text_7:
 
 DR_R11_Farmer_Text_8:
 # 141 "data/maps/Route11/scripts.pory"
-	.string "Thank you, I'll watch for them in my\n"
-	.string "travels ahead.$"
+	.string "I'll keep an eye out for them.$"
 
 DR_R11_Bluebell_Text_0:
 # 153 "data/maps/Route11/scripts.pory"

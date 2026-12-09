@@ -348,10 +348,9 @@ DR_Nave_Ambrose_Text_1:
 
 DR_Nave_Ambrose_Text_2:
 # 79 "data/maps/TemplarCathedral/scripts.pory"
-	.string "Well met, Rainhawk. Your deeds in Sevii\n"
-	.string "were quite a thing if the songs being\l"
-	.string "spun by every troubadour are anything\l"
-	.string "to judge by.$"
+	.string "Well met, Rainhawk. I have heard a great\n"
+	.string "deal about you, and not only from the\l"
+	.string "songs.$"
 
 DR_Nave_Ambrose_Text_3:
 # 81 "data/maps/TemplarCathedral/scripts.pory"

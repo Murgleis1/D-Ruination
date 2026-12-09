@@ -144,7 +144,7 @@ script PellucaIcePath_EventScript_Statue {
     delay(40)
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
     special(DrSetPrinceNameplate)
-    msgbox(format("Something fell down out of the ice... Could this be...!!"))
+    msgbox(format("Something fell out of the ice..."))
     hideportrait
     closemessage
     setvar(VAR_0x8004, ITEM_SPARKLING_OPAL)

@@ -553,8 +553,7 @@ PellucaIcePath_EventScript_GaveWay_Text_0:
 
 PellucaIcePath_EventScript_Statue_Text_0:
 # 147 "data/maps/PellucaIcePath/scripts.pory"
-	.string "Something fell down out of the ice...\n"
-	.string "Could this be...!!$"
+	.string "Something fell out of the ice...$"
 
 PellucaIcePath_EventScript_Statue_Text_1:
 # 158 "data/maps/PellucaIcePath/scripts.pory"

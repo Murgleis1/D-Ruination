@@ -1442,13 +1442,12 @@ DR_Slip_Intro_Text_6:
 
 DR_Slip_Intro_Text_7:
 # 85 "data/maps/AncientCormoriaSlip/scripts.pory"
-	.string "Moving on to more pertinent matters.\n"
-	.string "I've noticed that shard of yours is\l"
-	.string "humming like a struck bell... and\l"
-	.string "something around here is resonating\l"
-	.string "with it. It reminds me of the sense I\l"
-	.string "get when I commune with the souls of\l"
-	.string "the departed.$"
+	.string "More to the point, I've noticed that\n"
+	.string "shard of yours is humming like a struck\l"
+	.string "bell... and something around here is\l"
+	.string "resonating with it. It reminds me of the\l"
+	.string "sense I get when I commune with the\l"
+	.string "souls of the departed.$"
 
 DR_Slip_Intro_Text_8:
 # 91 "data/maps/AncientCormoriaSlip/scripts.pory"
@@ -1464,10 +1463,9 @@ DR_Slip_Intro_Text_9:
 
 DR_Slip_Intro_Text_10:
 # 109 "data/maps/AncientCormoriaSlip/scripts.pory"
-	.string "I can feel something from this shard\n"
-	.string "too... it feels as though it is\l"
-	.string "resonating with something to the north.\l"
-	.string "I'll head up that way.$"
+	.string "I can feel it from this shard too... a\n"
+	.string "pull, somewhere to the north. I'll head\l"
+	.string "up that way.$"
 
 DR_Slip_Intro_Text_11:
 # 118 "data/maps/AncientCormoriaSlip/scripts.pory"

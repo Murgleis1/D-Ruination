@@ -14,7 +14,7 @@ Page breaks in a box are shown as blank lines.
 
 **Revised:**
 
-> The famous masked war-hero of Sevii beach, as I live and breathe.
+> Well now... if it isn't the oh-so-famous masked hero of the Sevii Islands, as I live and breathe.
 
 ## 1.1b  Glaive: the discharge recital cut
 
@@ -26,7 +26,7 @@ Page breaks in a box are shown as blank lines.
 
 **Revised:**
 
-> Nomad... a bastard of that ailing house, and yet somehow a Rainhawk at the age of twenty. And now you hide behind a mummer's mask.
+> Nomad... a bastard of that ailing house, and yet miraculously a Rainhawk at the age of twenty. Yet now you hide behind a mummer's mask? You are nothing but a coward.
 
 ## 1.1c  Ambrose's greeting (when the Rufflet was not brought back): the troubadours cut
 
@@ -52,7 +52,7 @@ Page breaks in a box are shown as blank lines.
 
 **Revised:**
 
-> I am told the army gave you a rare mending mask from the Athanto kingdom while your burns heal.
+> I am told that high command has blessed you with a rare mending mask smuggled in from Athanto for your burns.
 >
 > Wear it well.
 
@@ -86,7 +86,7 @@ Page breaks in a box are shown as blank lines.
 >
 > In public you remain Nomad Alban, now head of security for my Ministry. The post lets you travel freely throughout the Empire, and few will question you.
 >
-> If anyone does, they are questioning MY authority as Vizier of Education. Use it well.
+> If you are met with any opposition, you can inform the aggressor that they are questioning MY authority as Vizier of Education by doing so. Leverage my name to the best of your ability.
 
 ## 1.3  The PokéLog: handed over in a line, its purpose kept for the shard briefing ("as I promised")
 
@@ -102,7 +102,7 @@ Page breaks in a box are shown as blank lines.
 
 > Also, before you choose, please take this.
 >
-> Keep a record of every Pokémon you meet, in your own hand. I will tell you why it matters later.
+> The Log lets you keep a record of every Pokémon you meet. I will tell you why it matters later.
 
 *PellucaUmbraLab*
 
@@ -128,9 +128,7 @@ Page breaks in a box are shown as blank lines.
 
 **Revised:**
 
-> They are the reason no one will question what a Rainhawk is doing on a mountaintop, and my name never has to come up.
->
-> A Trial challenger can go almost anywhere he pleases.
+> They are the reason no one will question what a Rainhawk is doing, even if they are all alone on a forgotten mountaintop or trekking through the depths of the Shadowmarshes in the middle of the night. A Trial challenger can go almost anywhere he pleases with proper identification.
 
 ## 1.6  The Braviary Pass: Ambrose's two boxes made one
 
@@ -148,7 +146,7 @@ Page breaks in a box are shown as blank lines.
 
 > Show it to any Templar keeping a Braviary outside a Tavern, and for a small offering they will fly you to any town you have visited.
 >
-> There is one waiting outside Pelluca's Tavern even now.
+> There is one waiting outside Pelluca's Tavern, in fact.
 
 ## 2.1  The lab: "home" said once
 
@@ -222,13 +220,13 @@ Page breaks in a box are shown as blank lines.
 
 > Because there was too much back then I didn't know... only that you were the next target.
 >
-> Hiding you from your father's assassins required drastic measures. A new identity, a Nomad cast off by the Albans: the perfect smokescreen. I meant for you to wait out the danger at a military academy overseas.
+> Hiding you from your father's assassins required drastic measures. A new identity was necessary. I made you a Nomad cast off by the Albans, and it was the perfect smokescreen. You were meant to wait out the danger as a scholarship cadet at a military academy, at most graduating into the logistics divisions and never seeing a battlefield.
 >
-> Then our dispute with Kanto became a war, and you were sent to the front lines. I lost track of you completely, and I am ashamed of how long it took to find you again.
+> However, our dispute with Kanto became a war, and you were sent to the front lines. I lost track of you completely at that point, and I am ashamed of how long it took to find you again.
 >
-> But now I have a much clearer idea of who brought about Eldred's demise. The time was right to bring you home, though I wish to Arceus it were under better circumstances.
+> But now I have a much clearer idea of who brought about your father's demise. The time was right to bring you home, though I wish to Arceus it were under better circumstances.
 >
-> You are here now, and stronger than I could have ever hoped. Your father would be proud.
+> You are here now, and stronger than I could have ever hoped. Eldred would be proud.
 
 ## 2.5a  The shard briefing: the cults, without the hedging
 
@@ -242,9 +240,9 @@ Page breaks in a box are shown as blank lines.
 
 **Revised:**
 
-> There are powerful cults in Cormoria. Two of them are hunting those pieces. I do not know why, but I know enough of them to be afraid.
+> There are powerful cults in Cormoria. Two of them are hunting those pieces. I do not know why, but I know enough to be afraid.
 >
-> If they reach the shards first... neither of us will like what they awaken.
+> If they were to assemble the shards into a whole Dreamstone first... I believe the outcome would be catastrophic, no matter what they mean to awaken.
 
 ## 2.5b  The shard briefing: "therefore, ultimately" cut
 
@@ -256,7 +254,7 @@ Page breaks in a box are shown as blank lines.
 
 **Revised:**
 
-> So, your second mission. Bring the pieces to me... and do it quietly.
+> So, your second and most critical mission. Gather the shards, bring them to me... and do it quietly.
 
 ## 2.6  The church: the Templar says the floor is dangerous once, and the blast in two sentences
 
@@ -268,7 +266,7 @@ Page breaks in a box are shown as blank lines.
 
 **Revised:**
 
-> Rainhawk. Mind your step. The floor is broken through, and there is nothing beneath it but dark.
+> Rainhawk. Mind your step. The floor is broken through, and there is nothing beneath it but a void of ice.
 
 *PellucaTemplarHall*
 
@@ -282,7 +280,7 @@ Page breaks in a box are shown as blank lines.
 
 > No, Vizier. The blast tore out the back wall of the cell, and the floor went with it.
 >
-> She had her Pokémon back and was gone through that wall before the dust settled.
+> As soon as the explosion happened, she reclaimed her Pokémon from the enclave near the wall and was gone through a chasm in less than a minute.
 
 *PellucaTemplarHall*
 
@@ -340,7 +338,7 @@ Page breaks in a box are shown as blank lines.
 
 **Revised:**
 
-> This... cannot be. A Rainhawk, and nothing more? Impossible.
+> This... cannot be. What... ARE... you?!!
 
 ## 2.9  The statue: no "Could this be...?" (Cadmus and the rubble keep theirs)
 
@@ -478,7 +476,7 @@ Page breaks in a box are shown as blank lines.
 
 **Revised:**
 
-> and yet there were no tracks. His description of it is giving me nightmares.
+> and yet there were no tracks. My son has seen it with his own eyes, and his description of its appearance has terrified my wife and me to our wits' end.
 
 ## 4.1  The chapel: Kimaris sealed the Silversun slums himself (the library says so)
 
@@ -490,7 +488,7 @@ Page breaks in a box are shown as blank lines.
 
 **Revised:**
 
-> I was there! Ambrose and I sealed those slums together. A great swarm of Ghost-types had turned the place into a living hellscape, and scores of people died before anyone could get them out.
+> I was there with Ambrose. A great swarm of Ghost-types had turned the place into a living hellscape, and scores of people died before anyone could get them out.
 
 *PellucaTemplarHall*
 
@@ -501,15 +499,3 @@ Page breaks in a box are shown as blank lines.
 **Revised:**
 
 > And that was Baradus's doing? Utter madness.
-
-## 4.2  The chapel: no "my Prince" with Ambrose in the room
-
-*PellucaTemplarHall*
-
-**Now:**
-
-> Well, my Prince... I suppose it is time you were on your way.
-
-**Revised:**
-
-> Well, Rainhawk... I suppose it is time you were on your way.

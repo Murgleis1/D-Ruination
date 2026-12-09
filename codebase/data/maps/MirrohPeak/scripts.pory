@@ -573,7 +573,7 @@ script DR_MM_Summit {
     msgbox(format("But first... I think I will make an example of you. After all... 'He' is watching. I must demonstrate my prowess, or it will all be for naught. Now fall to ruin!"))
     closemessage
     speakername(NULL)
-    trainerbattle_no_intro(TRAINER_DR_MIRROH_CARDINAL_URBANUS, format("This... cannot be. What... what are you really? No, WHO are you?"))
+    trainerbattle_no_intro(TRAINER_DR_MIRROH_CARDINAL_URBANUS, format("This... cannot be. What... ARE... you?!!"))
     speakername("Cardinal")
     msgbox(format("F... fine, I'll let her go. Let's negotiate, Rainhawk, I can-"))
     closemessage
@@ -650,7 +650,7 @@ script DR_MM_Summit {
     speakername(NULL)
     showportrait(PORTRAIT_BARADUS, PORTRAIT_EXPR_POSITIVE)
     speakername("Baradus")
-    msgbox(format("A pointless attempt to provocate. Let me say this much: you were never a factor in the success nor failure of my operation, nor are you valuable enough alive to use at any point in the future for my agenda.\pIn fact, the sum total of your bastard existence is so devoid of value that I could sell your organs and auction your Pokémon off, and the end result would still not be worth more than the breath I have wasted in this exchange with you today."))
+    msgbox(format("A pointless provocation. Let me say this much: you were never a factor in the success nor failure of my operation, nor are you valuable enough alive to use at any point in the future for my agenda.\pIn fact, the sum total of your bastard existence is so devoid of value that I could sell your organs and auction your Pokémon off, and the end result would still not be worth more than the breath I have wasted in this exchange with you today."))
     closemessage
     hideportrait
     speakername(NULL)

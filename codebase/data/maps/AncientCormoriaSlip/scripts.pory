@@ -82,7 +82,7 @@ script DR_Slip_Intro {
     speakername(NULL)
     showportrait(PORTRAIT_KIMARIS, PORTRAIT_EXPR_NEGATIVE)
     speakername("Kimaris")
-    msgbox(format("Moving on to more pertinent matters. I've noticed that shard of yours is humming like a struck bell... and something around here is resonating with it. It reminds me of the sense I get when I commune with the souls of the departed."))
+    msgbox(format("More to the point, I've noticed that shard of yours is humming like a struck bell... and something around here is resonating with it. It reminds me of the sense I get when I commune with the souls of the departed."))
     closemessage
     hideportrait
     speakername(NULL)
@@ -106,7 +106,7 @@ script DR_Slip_Intro {
     speakername(NULL)
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
     speakername("Nomad")
-    msgbox(format("I can feel something from this shard too... it feels as though it is resonating with something to the north. I'll head up that way."))
+    msgbox(format("I can feel it from this shard too... a pull, somewhere to the north. I'll head up that way."))
     closemessage
     hideportrait
     speakername(NULL)

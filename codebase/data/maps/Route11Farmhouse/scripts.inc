@@ -228,8 +228,8 @@ DR_R11House_Reward_Text_2:
 DR_R11House_Reward_Text_3:
 # 51 "data/maps/Route11Farmhouse/scripts.pory"
 	.string "A pair like that you say? Not the\n"
-	.string "Rougehand lot? Well, I've been cursing\l"
-	.string "the wrong thing all along then!$"
+	.string "Marauders? Well, I've been cursing the\l"
+	.string "wrong thing all along then!$"
 
 DR_R11House_Reward_Text_4:
 # 52 "data/maps/Route11Farmhouse/scripts.pory"

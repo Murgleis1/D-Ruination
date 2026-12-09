@@ -117,14 +117,13 @@ DR_Registry_HisuianBraviary_Text_0:
 
 DR_Registry_Keeper_Text_0:
 # 45 "data/maps/TemplarCathedralRegistry/scripts.pory"
-	.string "Arceus preserve us, Loulan's Emergent\n"
-	.string "chick! Look at the spread of those\l"
-	.string "wings already, and it barely out of the\l"
-	.string "shell. I've raised Braviaries thirty\l"
-	.string "years, the Hisuian line too, and never\l"
-	.string "one with bones like that. Fully grown,\l"
-	.string "I'd wager it outflies every bird in my\l"
-	.string "ledger.$"
+	.string "Saints alive, Loulan's Emergent chick!\n"
+	.string "Look at the spread of those wings\l"
+	.string "already, and it barely out of the shell.\l"
+	.string "I've raised Braviaries thirty years, the\l"
+	.string "Hisuian line too, and never one with\l"
+	.string "bones like that. Fully grown, I'd wager\l"
+	.string "it outflies every bird in my ledger.$"
 
 DR_Registry_Keeper_Text_1:
 # 50 "data/maps/TemplarCathedralRegistry/scripts.pory"
