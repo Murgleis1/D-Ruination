@@ -19,26 +19,28 @@ MUS_DR_VS_BEADS_CULT  MonoMyth's song 650 ("Battle: Hostile Trainer"), 204 bpm, 
 Usage: python3 tools/music/beads_cult_themes.py"""
 import os, sys, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from voice_swap import ROOT, swap_voice, game_keysplit, credit, prune_samples, STRINGS_KEYS
+from voice_swap import ROOT, swap_voice, game_keysplit, credit, prune_samples, scale_volumes, STRINGS_KEYS
 PORT = os.path.join(ROOT, 'tools', 'monomyth', 'port_song.py')
 HARP = ('DirectSoundWaveData_sc88pro_harp', (255, 242, 51, 242))
 PIZZ = ('DirectSoundWaveData_sc88pro_pizzicato_strings', (255, 216, 0, 165))
 FLUTE = ('DirectSoundWaveData_sc88pro_flute', (255, 0, 255, 127))
 BASS = ('DirectSoundWaveData_sc88pro_fingered_bass', (255, 253, 0, 149))
 
-def build(song, label, piano, swaps, strings, what):
+def build(song, label, piano, swaps, strings, what, volume=1.0):
     subprocess.run([sys.executable, PORT, str(song), label], check=True,
                    env=dict(os.environ, PORT_PIANO=piano, PORT_PIANO_VG='005'))
     for progs, (sample, adsr), note in swaps:
         for p in progs: swap_voice(label, p, sample, adsr, note)
     for p in strings: game_keysplit(label, p, 'voicegroup006', STRINGS_KEYS, 'strings', "the game's string section")
     print('%s: %d bytes of replaced samples dropped' % (label, prune_samples(label)))
+    if volume != 1.0: scale_volumes(label, volume)       # headroom: the GBA's mixer wraps round past full scale
     credit(label, what)
 
 if __name__ == '__main__':
     build(783, 'mus_dr_encounter_beads_cult', '105,118,97,42',
           [((82, 109, 94, 89), HARP, 'harp'), ((62,), PIZZ, 'pizzicato strings'), ((36,), BASS, 'fingered bass')], (85,),
-          "The Beads Cult's encounter theme: tools/music/beads_cult_themes.py (piano, harp, pizzicato, the game's strings).")
+          "The Beads Cult's encounter theme: tools/music/beads_cult_themes.py (piano, harp, pizzicato, the game's strings).",
+          volume=float(os.environ.get('BEADS_ENC_VOLUME', '0.75')))
     build(650, 'mus_dr_vs_beads_cult', '116,121,122,29',
           [((100, 113, 99), FLUTE, 'flute'), ((89,), PIZZ, 'pizzicato strings'), ((36, 38), BASS, 'fingered bass')], (17,),
           "The Beads Cult's battle theme: tools/music/beads_cult_themes.py (piano-led, flute, pizzicato, the game's strings).")

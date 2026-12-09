@@ -81,23 +81,62 @@ def game_keysplit(label, prog, vg, keys, name, note=''):
 
 
 def set_track_voice(label, track, old, new):
-    """In track TRACK of a ported song, every VOICE OLD command (0xBD, OLD) becomes VOICE NEW."""
+    """In track TRACK of a ported song, every VOICE OLD becomes VOICE NEW, including VOICE changes written as running
+    status (a byte below 0x80 where a command is due repeats the last command), read the way the engine reads them."""
+    return _walk_args(label, 0xBD, lambda v: new if v == old else v, (track,))
+
+
+def _walk_args(label, cmd, fn, tracks=None):
+    """Read a ported song's track bytes the way the engine does (commands, their arguments, running status) and
+    replace every argument of command CMD by fn(argument), in TRACKS only if given. Returns how many changed."""
     p = os.path.join(C, 'sound', 'songs', label + '.s')
     lines = open(p).read().split('\n')
-    start = lines.index('%s_%d:' % (label, track))
-    end = next((k for k in range(start + 1, len(lines)) if re.match(r'%s_\d+:$' % re.escape(label), lines[k])
-                or lines[k].startswith(label + '_voices') or lines[k] == '\t.align 2'), len(lines))
-    toks = []                                                  # (line, position in line, value) of every byte
+    start = lines.index(label + '_tracks:'); end = lines.index(label + '_voices:')
+    owner, cur = {}, None
+    for k in range(start, end):
+        m = re.match(r'%s_(\d+):$' % re.escape(label), lines[k])
+        if m: cur = int(m.group(1))
+        owner[k] = cur
+    toks = []
     for k in range(start, end):
         m = re.match(r'\t\.byte (.*)$', lines[k])
-        if m: toks += [(k, j, int(v.strip(), 16)) for j, v in enumerate(m.group(1).split(','))]
-    hits = [(toks[n + 1][0], toks[n + 1][1]) for n in range(len(toks) - 1) if toks[n][2] == 0xBD and toks[n + 1][2] == old]
-    for k, j in hits:
+        if m: toks += [[k, j, int(v.strip(), 16)] for j, v in enumerate(m.group(1).split(','))]
+    i, last, n = 0, None, 0
+    def arg(tok):
+        nonlocal n
+        if tracks is None or owner[tok[0]] in tracks:
+            v = fn(tok[2])
+            if v != tok[2]: tok[2] = v; tok.append('changed'); n += 1
+    while i < len(toks):
+        b = toks[i][2]
+        if b < 0x80:                                   # running status: the last command again, this byte its argument
+            if last == cmd: arg(toks[i]); i += 1
+            elif last is not None and 0xBA <= last <= 0xCC: i += 1
+            elif last is not None and last >= 0xCE:
+                i += 1
+                for _ in range(2):
+                    if i < len(toks) and toks[i][2] < 0x80: i += 1
+            else: i += 1
+            continue
+        if b <= 0xB0 or b in (0xB1, 0xB2, 0xB3, 0xB4): i += 1; continue     # waits, FINE, GOTO/PATT (pointer apart), PEND
+        if b == 0xB5: i += 2; continue                                       # REPT count (pointer apart)
+        if b == 0xB9: i += 4; continue                                       # MEMACC
+        if 0xBA <= b <= 0xCC:
+            last = b
+            if b == cmd and i + 1 < len(toks) and toks[i + 1][2] < 0x80: arg(toks[i + 1])
+            i += 2; continue
+        if b == 0xCD: i += 3; continue                                       # XCMD
+        last = b; i += 1                                                     # EOT, TIE, notes: up to 3 arguments
+        for _ in range(3 if b >= 0xCF else 1):
+            if i < len(toks) and toks[i][2] < 0x80: i += 1
+            else: break
+    for k, j, v, *changed in toks:
+        if not changed: continue
         vals = re.match(r'\t\.byte (.*)$', lines[k]).group(1).split(',')
-        vals[j] = ' 0x%02X' % new if j else '0x%02X' % new
+        vals[j] = (' ' if j else '') + '0x%02X' % v
         lines[k] = '\t.byte ' + ','.join(vals)
-    open(p, 'w').write('\n'.join(lines) + '\n')
-    return len(hits)
+    open(p, 'w').write('\n'.join(lines))
+    return n
 
 
 def prune_samples(label):
@@ -125,3 +164,31 @@ def prune_samples(label):
         del blocks[drop]
     open(p, 'w').write('\n\n'.join(blocks))
     return freed
+
+
+def scale_volumes(label, factor, tracks=None):
+    """Scale every volume a ported song's tracks set by FACTOR (only TRACKS, if given), running-status volume ramps
+    included. The GBA's mixer adds the sampled voices into 8-bit lanes with no clamping (m4a_1.s: add r6, r1, r6,
+    ror 8), so a mix that sums past full scale wraps round and crackles (2026-12-09, the Sword Cult battle)."""
+    return _walk_args(label, 0xBE, lambda v: max(1, min(127, round(v * factor))), tracks)
+
+
+def piano_with_low_hits(label, prog, low_sample, low_adsr, below=24, note=''):
+    """Program PROG becomes the game's piano, except keys below BELOW, which play LOW_SAMPLE unpitched (at its own
+    rate, as drums do): for a synth whose lowest keys were effect hits (2026-12-09, Crown 340's lead)."""
+    p = os.path.join(C, 'sound', 'songs', label + '.s')
+    lines = open(p).read().split('\n')
+    i = lines.index(label + '_voices:') + 1
+    span = lambda l: 1 if l.split('@')[0].count(',') >= 11 else 3
+    for _ in range(prog): i += span(lines[i])
+    grp, tab = '%s_pianohits_group' % label, '%s_pianohits_keys' % label
+    lines[i:i + span(lines[i])] = ['\t.byte 0x40, 0, 0, 0   @ program %d: %s' % (prog, note or 'piano, its lowest keys hits'),
+                                   '\t.4byte ' + grp, '\t.4byte ' + tab]
+    if grp + ':' not in lines:
+        lines += ['', '\t.align 2', grp + ':',
+                  '\t.byte 0x08, 60, 0, 0', '\t.4byte ' + low_sample, '\t.byte %d, %d, %d, %d' % tuple(low_adsr)]
+        for s, adsr in (('48', (255, 252, 0, 239)), ('60', (255, 250, 0, 221)), ('72', (255, 250, 0, 221)), ('84', (255, 247, 0, 221))):
+            lines += ['\t.byte 0x00, 60, 0, 0', '\t.4byte DirectSoundWaveData_sc88pro_piano1_' + s, '\t.byte %d, %d, %d, %d' % adsr]
+        keys = [0 if k < below else PIANO_KEYS[k] + 1 for k in range(128)]
+        lines += ['', tab + ':', '\t.byte ' + ', '.join(str(x) for x in keys)]
+    open(p, 'w').write('\n'.join(lines) + '\n')

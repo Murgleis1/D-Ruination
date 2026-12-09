@@ -19,7 +19,7 @@ MUS_DR_VS_SWORD_CULT  MonoMyth's song 825 ("Battle: Black Sands"), 116 bpm, 33 b
 Usage: python3 tools/music/sword_cult_themes.py"""
 import os, sys, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from voice_swap import ROOT, swap_voice, game_keysplit, set_track_voice, credit, prune_samples, STRINGS_KEYS, PIANO_KEYS
+from voice_swap import ROOT, swap_voice, game_keysplit, set_track_voice, credit, prune_samples, scale_volumes, STRINGS_KEYS, PIANO_KEYS
 PORT = os.path.join(ROOT, 'tools', 'monomyth', 'port_song.py')
 ODYSSEY = os.environ.get('ODYSSEY_ROM', '/mnt/user-data/uploads/odyssey_v4_1.gba')
 
@@ -34,15 +34,20 @@ def encounter(label='mus_dr_encounter_sword_cult'):
 
 def battle(label='mus_dr_vs_sword_cult', keep=()):
     """keep: programs to leave as MonoMyth had them (for tests)"""
+    piano = ','.join(str(p) for p in (42, 56, 1, 4) if p not in keep)
     subprocess.run([sys.executable, PORT, '825', label], check=True,
-                   env=dict(os.environ, PORT_PIANO='42,56,1,4', PORT_PIANO_VG='005'))
-    for prog in (104, 62, 85):
+                   env=dict(os.environ, PORT_PIANO=piano, PORT_PIANO_VG='005'))
+    for prog in [p for p in (104, 62, 85) if p not in keep]:
         game_keysplit(label, prog, 'voicegroup006', STRINGS_KEYS, 'strings', "the game's string section")
     for prog, sample, adsr, note in ((65, 'DirectSoundWaveData_sc88pro_flute', (255, 0, 255, 127), "the game's flute, for the sax line"),
                                      (81, 'DirectSoundWaveData_sc88pro_pizzicato_strings', (255, 216, 0, 165), 'pizzicato strings, for the square'),
                                      (88, 'DirectSoundWaveData_sc88pro_harp', (255, 242, 51, 242), 'harp, for the wave line')):
         if prog not in keep: swap_voice(label, prog, sample, adsr, note)
     print('%s: %d bytes of replaced samples dropped' % (label, prune_samples(label)))
+    # headroom (2026-12-09, the crackle the user heard): the GBA's mixer wraps round when the voices sum past full
+    # scale, and this song's full-velocity piano chords (tracks 1 and 6) stacked up past it every other bar
+    scale_volumes(label, float(os.environ.get('SC_VOLUME', '0.65')))
+    scale_volumes(label, float(os.environ.get('SC_PIANO_VOLUME', '0.5')), tracks=(1, 6))
     credit(label, "The Sword Cult's battle theme: tools/music/sword_cult_themes.py (piano-led, the game's strings, flute, harp, pizzicato).")
 
 if __name__ == '__main__':
