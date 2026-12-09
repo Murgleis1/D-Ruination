@@ -2,7 +2,7 @@
   "id": "MAP_PELLUCA_TEMPLAR_HALL",
   "name": "PellucaTemplarHall",
   "layout": "LAYOUT_PELLUCA_TEMPLAR_HALL",
-  "music": "MUS_LILYCOVE_MUSEUM",
+  "music": "MUS_DR_CROWN_PELLUCA_PIANO",
   "region_map_section": "MAPSEC_PELLUCA_VALLEY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

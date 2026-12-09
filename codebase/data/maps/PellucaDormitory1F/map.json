@@ -2,7 +2,7 @@
   "id": "MAP_PELLUCA_DORMITORY_1F",
   "name": "PellucaDormitory1F",
   "layout": "LAYOUT_PELLUCA_DORMITORY_1F",
-  "music": "MUS_LILYCOVE_MUSEUM",
+  "music": "MUS_DR_CROWN_PELLUCA_PIANO",
   "region_map_section": "MAPSEC_PELLUCA_VALLEY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

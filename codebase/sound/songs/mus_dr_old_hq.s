@@ -297,10 +297,12 @@ mus_dr_old_hq_voices:
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
 
 	.align 2
+	.global mus_dr_old_hq_sample_00
 mus_dr_old_hq_sample_00:
 	.incbin "sound/monomyth/mus_dr_old_hq/mus_dr_old_hq_sample_00.bin"
 
 	.align 2
+	.global mus_dr_old_hq_sample_01
 mus_dr_old_hq_sample_01:
 	.incbin "sound/monomyth/mus_dr_old_hq/mus_dr_old_hq_sample_01.bin"
 

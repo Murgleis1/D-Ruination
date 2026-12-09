@@ -579,6 +579,15 @@
 #define MUS_DR_EDEN                 640 // Dreamstone Ruination: Eden's theme (user 2026-12-09): MonoMyth's song 655, Willow's theme there, its synths, organ, guitar and flutes on our soft pedal piano; drums, noise percussion and bass kept. It comes in when Eden shows up
 #define MUS_DR_TRAINER_BATTLE       641 // Dreamstone Ruination: the trainer battle theme (user 2026-12-09): "Curves Ahead" (the user's, MIDI transcribed with Andres Chait), thinned and sped to 147 bpm (tools/music/arrange_curves.py); lead instrument from Pokemon Odyssey's trainer battle (voicegroup196, tools/music/port_lead.py)
 #define MUS_DR_VS_EDEN              642 // Dreamstone Ruination: Eden's battle (user 2026-12-09): the trainer battle theme with Pokemon Odyssey's battle keys as the lead (voicegroup196 program 79; tools/music/arrange_curves.py SONG=mus_dr_vs_eden LEAD=79). Every trainer drawn with Eden's battle picture
+#define MUS_DR_TMP_631 643 // TEMP preview, not to commit
+#define MUS_DR_TMP_637 644 // TEMP preview, not to commit
+#define MUS_DR_TMP_638 645 // TEMP preview, not to commit
+#define MUS_DR_TMP_651 646 // TEMP preview, not to commit
+#define MUS_DR_TMP_671 647 // TEMP preview, not to commit
+#define MUS_DR_TMP_721 648 // TEMP preview, not to commit
+#define MUS_DR_TMP_719 649 // TEMP preview, not to commit
+#define MUS_DR_TMP_748 650 // TEMP preview, not to commit
+#define MUS_DR_TMP_716 651 // TEMP preview, not to commit
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 

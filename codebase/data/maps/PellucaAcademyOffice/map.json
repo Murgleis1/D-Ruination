@@ -2,7 +2,7 @@
   "id": "MAP_PELLUCA_ACADEMY_OFFICE",
   "name": "PellucaAcademyOffice",
   "layout": "LAYOUT_PELLUCA_ACADEMY_OFFICE",
-  "music": "MUS_LILYCOVE_MUSEUM",
+  "music": "MUS_DR_CROWN_PELLUCA_PIANO",
   "region_map_section": "MAPSEC_PELLUCA_VALLEY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

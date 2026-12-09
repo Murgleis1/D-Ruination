@@ -2,7 +2,7 @@
   "id": "MAP_PELLUCA_UMBRA_LAB",
   "name": "PellucaUmbraLab",
   "layout": "LAYOUT_PELLUCA_UMBRA_LAB",
-  "music": "MUS_LILYCOVE_MUSEUM",
+  "music": "MUS_DR_CROWN_PELLUCA_PIANO",
   "region_map_section": "MAPSEC_PELLUCA_VALLEY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
