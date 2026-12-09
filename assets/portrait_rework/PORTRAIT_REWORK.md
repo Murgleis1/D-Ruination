@@ -551,3 +551,10 @@ carried to all four frames by the head's offset. Head, hair and mask unchanged. 
 head (R1, a round ball), a profiled mask and repainted hair (R2/R3, the hair read as stripes; the user wants the
 current mask). User 2026-11-30: "looks better for sure". In the game (Kimaris's battle, a wild Snover):
 `osrid_back_collar_ingame.png`; candidate sheet: `osrid_back_collar_candidate.png`.
+
+
+## Edits to existing art: sample, never invent (user 2026-12-08)
+Extending hair, a brim or any other part of a portrait or sprite is done with the exact pixels already on it: copy
+its own strands, edges and shades into place (and its own shades for anything recoloured). Nothing drawn procedurally
+or in new colours: generated shapes clash with the art. Before drawing bangs, hats or the like, study how MonoMyth
+(`catalogue_*.png`) and Ghost Grey (its trainer-pic busts: tables at 0x277CC0 gfx, 0x288EC0 palettes) do them.
