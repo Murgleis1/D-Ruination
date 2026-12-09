@@ -13,6 +13,7 @@ import numpy as np
 from PIL import Image
 OSRID = '/home/claude/repo/codebase/graphics/object_events/pics/people/osrid.png'
 CH = '.123456789ABCDEF'
+TUCKED = False                  # the tucked arms: a mock awaiting the user (2026-12-08)
 DOWN_LEGS = """
 ...1721221721...
 ...1221111221...
@@ -33,6 +34,19 @@ SIDE_LEG = """
 
 def rows(t): return [r for r in t.strip('\n').split('\n')]
 
+# the arms tucked in to the reins (user 2026-12-08: "does osrid look fatter/wider when he mounts?" - the seated frames
+# are 2 rows shorter than standing at the same 14 px width, so he reads stockier): in the down and up frames the
+# shoulder row and the two rows of sleeves and hands each lose one pixel per side, next to the body (14 px -> 12 px);
+# (seated row, the two columns of the 16-wide frame to drop)
+TUCK = ((24, (2, 13)), (25, (3, 12)), (26, (3, 12)))
+
+def tuck(f):
+    f = f.copy()
+    for y, (a, b) in TUCK:
+        r = [v for i, v in enumerate(f[y, 8:24]) if i not in (a, b)]
+        f[y, 8:24] = [0] + r + [0]
+    return f
+
 def seated():
     o = np.array(Image.open(OSRID)); out = {}
     for name, fi, cut, legs in (('down', 0, 26, DOWN_LEGS), ('up', 1, 26, UP_LEGS)):
@@ -41,7 +55,7 @@ def seated():
         for i, r in enumerate(rows(legs)):
             for x, c in enumerate(r):
                 if c != '.': f[cut + 2 + i, 8 + x] = CH.index(c)
-        out[name] = f
+        out[name] = tuck(f) if TUCKED else f
     f = np.zeros((32, 32), np.uint8); f[0:26, 8:24] = o[0:26, 32:48]
     for i, r in enumerate(rows(SIDE_LEG)):
         for x, c in enumerate(r):
