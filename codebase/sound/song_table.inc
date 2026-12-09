@@ -649,7 +649,9 @@ gSongTable::
 	song mus_dr_vs_eden, 0, 0
 	song mus_dr_mt_mirroh, 0, 0
 	song mus_dr_tavern, 0, 0
+	song mus_dr_citadel, 0, 0
 	song mus_dr_mirroh, 0, 0
+	song mus_dr_langerin, 0, 0
 
 	.align 2
 dummy_song_header:

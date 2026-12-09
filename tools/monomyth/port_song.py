@@ -37,6 +37,8 @@ def decode(start, end):
     ptrs, progs, i, last = {}, set(), start, None
     while i < end:
         b = ROM[i]
+        if b in (0xB2, 0xB3, 0xB5) and i + (6 if b == 0xB5 else 5) > end:
+            break                                           # a stray pad byte after the last FINE (Ghost Grey 343)
         if b in (0xB2, 0xB3):                               # GOTO, PATT
             ptrs[i + 1] = u32(i + 1); i += 5; last = None; continue
         if b == 0xB5:                                       # REPT count, address
