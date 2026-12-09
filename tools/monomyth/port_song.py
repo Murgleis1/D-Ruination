@@ -16,6 +16,10 @@ Other games (user 2026-11-20: Ghost Grey's Route 1): set the ROM, its song table
   PORT_ROM=/home/claude/ghostgrey/Ghost_Grey_EX.gba PORT_TABLE=0x8F8C2C0 PORT_CREDIT="Ghost Grey" PORT_DIR=ghostgrey
   (the samples then go to sound/ported/<PORT_DIR>/<label>/)
   PORT_PIANO=25,46 puts our soft pedal piano (voicegroup195) in place of those programs.
+  PORT_PIANO_VG=005 uses the game's own piano (voicegroup005: the same samples, its crisp vanilla envelope, no
+  pedal ring) instead: for battle themes, where fast notes should not blur.
+  PORT_FROM=53:727:60 gives program 53 the instrument of program 60 of song 727's voicegroup (the same ROM): a
+  remix's new instrument taken from another song, its samples shared when the game already has them.
 Samples the game already has, or another ported song already brought in, are used from there.
 """
 import os, sys, struct
@@ -126,16 +130,18 @@ def main(index, label):
         if a not in waves: waves[a] = f'{label}_wave_{len(waves):02d}'
         return waves[a]
     PIANO = {int(x) for x in os.environ.get('PORT_PIANO', '').split(',') if x}
+    PIANO_VG = os.environ.get('PORT_PIANO_VG', '195')
+    assert PIANO_VG in ('195', '005'), 'PORT_PIANO_VG: 195 (soft pedal) or 005 (the vanilla piano)'
     PIANO_KEYS = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
-    def voice(a, used):
+    def voice(a, used, prog_of=None):
         """One 12-byte voice at ROM offset a -> assembly lines (silent if not used)."""
         if not used: return ['\t.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused']
         if 0 <= a - o(vg) < 128 * 12 and (a - o(vg)) // 12 in PIANO:       # PORT_PIANO: our soft pedal piano
-            return ['\t.byte 0x40, 0, 0, 0   @ piano in place of the original instrument', '\t.4byte voicegroup195',
+            return ['\t.byte 0x40, 0, 0, 0   @ piano in place of the original instrument', '\t.4byte voicegroup' + PIANO_VG,
                     f'\t.4byte {label}_piano_keys']
         t = ROM[a]; b = ROM[a:a + 12]
         if t == 0x40:                          # keysplit: only the splits the song's notes reach
-            prog = (a - o(vg)) // 12 if 0 <= a - o(vg) < 128 * 12 else None
+            prog = prog_of if prog_of is not None else (a - o(vg)) // 12 if 0 <= a - o(vg) < 128 * 12 else None
             pk = drum_keys.get(prog) if prog is not None else None
             return [f'\t.byte 0x{b[0]:02X}, 0x{b[1]:02X}, 0x{b[2]:02X}, 0x{b[3]:02X}', f'\t.4byte {group(u32(a + 4), keys=u32(a + 8), played=pk)}',
                     f'\t.4byte {table(u32(a + 8))}']
@@ -172,7 +178,15 @@ def main(index, label):
         for prog, key in trk['played']:
             if prog is not None: drum_keys.setdefault(prog, set()).add(key)
     out.append(f'{label}_voices:')
-    for p in range(128): out += voice(o(vg) + 12 * p, p in progs)
+    FROM = {}
+    for spec in os.environ.get('PORT_FROM', '').split(','):
+        if spec:
+            dp, song, sp = (int(x) for x in spec.split(':'))
+            FROM[dp] = o(u32(o(u32(o(SONG_TABLE) + 8 * song)) + 4)) + 12 * sp
+    for p in range(128):
+        if p in FROM:
+            out += [l + ('   @ from another song (PORT_FROM)' if k == 0 else '') for k, l in enumerate(voice(FROM[p], p in progs, prog_of=p))]
+        else: out += voice(o(vg) + 12 * p, p in progs)
     while pending:
         a, name, used = pending.pop(0)
         out += ['', '\t.align 2', f'{name}:']

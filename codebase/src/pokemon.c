@@ -5968,7 +5968,7 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_KIMARIS:     // Dreamstone Ruination: a Trial Baron, as a Gym Leader
             return MUS_VS_GYM_LEADER;
         case TRAINER_CLASS_GLAIVE:      // Dreamstone Ruination: Glaive is the rival (bible 7, his five-fight ladder)
-            return MUS_VS_RIVAL;
+            return MUS_DR_VS_GLAIVE;    // his own battle theme (user 2026-12-09: MonoMyth 747 remixed; tools/music/glaive_battle.py)
         case TRAINER_CLASS_KOHLA_FINAL:
             return MUS_VS_ELITE_FOUR;
         case TRAINER_CLASS_RUE:

@@ -36,3 +36,24 @@ def credit(label, line):
     t = open(p).read().split('\n')
     t.insert(2, '@ ' + line)
     open(p, 'w').write('\n'.join(t))
+
+
+def import_keysplit(label, prog, rom, src_vg, src_prog, name, sdir, note=''):
+    """Give program PROG of a ported song a key-split instrument brought from another game's ROM (its voicegroup
+    SRC_VG, program SRC_PROG): the samples go to sound/ported/<sdir>/<name>/, the instrument's sub-voicegroup, key
+    table and samples are appended to the song's file. Returns the replaced voice lines."""
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from port_lead import port
+    R = open(rom, 'rb').read()
+    body = port(R, src_vg, src_prog, name, sdir)
+    p = os.path.join(C, 'sound', 'songs', label + '.s')
+    lines = open(p).read().split('\n')
+    i = lines.index(label + '_voices:') + 1
+    span = lambda l: 1 if l.split('@')[0].count(',') >= 11 else 3
+    for _ in range(prog): i += span(lines[i])
+    old = lines[i:i + span(lines[i])]
+    lines[i:i + span(lines[i])] = ['\t.byte 0x40, 0, 0, 0   @ program %d: %s' % (prog, note or name), '\t.4byte %s_group' % name,
+                                   '\t.4byte %s_keys' % name]
+    open(p, 'w').write('\n'.join(lines + body) + '\n')
+    return old
