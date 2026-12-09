@@ -14,25 +14,37 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 W, H = 240, 160
-PAL = [(0, 0, 0), (12, 6, 8), (34, 12, 16), (104, 14, 24), (190, 28, 36), (236, 78, 58), (255, 196, 160), (64, 14, 20)]
-#      0 clear   1 black    2 body (red-black)  3 deep red  4 red  5 bright red  6 highlight  7 dark red
+PAL = [(0, 0, 0), (48, 48, 48), (144, 24, 64), (176, 32, 56), (216, 32, 56), (248, 88, 112), (248, 216, 216), (248, 248, 248),
+       (16, 16, 22), (34, 34, 44), (62, 62, 78), (112, 112, 136)]
+#      8-11: the onyx beads (deepest, dark, base, light), the red bead's tones moved to black
+#      0 clear   1 outline  2 deepest   3 dark red  4 base red  5 light red  6 pale pink  7 white
+# (the tones of Emerald's own Red Orb item icon; banded the way its spheres are: Cherish Ball, Pearl String)
 
 
-def bead_sprite(r):
-    """one bead, shaded once: outline, a deep-red shadow lower right, red body, a bright crescent and a highlight
-    upper left"""
+def bead_sprite(r, onyx=False):
+    """one bead, banded like Emerald's item spheres: a near-black outline; a light band toward the upper left; flat
+    base red; a dark band toward the lower right and the deepest tone along that edge; a white highlight cluster with
+    a pale-pink pixel beside it"""
     n = 2 * r + 1; s = np.zeros((n, n), np.uint8)
+    inside = lambda x, y: 0 <= x < n and 0 <= y < n and (x - r) ** 2 + (y - r) ** 2 <= r * r + r * 0.8
     for y in range(n):
         for x in range(n):
-            dx, dy = x - r, y - r; d = math.hypot(dx, dy)
-            if d > r + 0.35: continue
-            if d > r - 0.65: s[y, x] = 1; continue
-            lit = -(dx + dy) / (math.sqrt(2) * max(d, 0.01)) * min(1, d / r)     # toward the upper left
-            if d < r * 0.35 and dx < 0 and dy < 0 and r >= 3: s[y, x] = 6
-            elif lit > 0.45: s[y, x] = 5
-            elif lit < -0.35: s[y, x] = 3
+            if not inside(x, y): continue
+            edge = not all(inside(x + dx, y + dy) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))
+            if edge: s[y, x] = 1; continue
+            diag = (x - r) + (y - r)                          # -2r (upper left) .. 2r (lower right)
+            near_edge = not all(inside(x + dx, y + dy) for dx, dy in ((2, 0), (0, 2), (1, 1)))
+            if diag >= r and near_edge: s[y, x] = 2
+            elif diag >= r * 0.6: s[y, x] = 3
+            elif diag <= -r * 0.9: s[y, x] = 5
             else: s[y, x] = 4
-    if r <= 2: s[r - 1 if r > 1 else r, r - 1 if r > 1 else r] = 6
+    if r >= 4:                                                # the highlight cluster
+        hx, hy = r - r // 2, r - r // 2
+        for dx, dy in ((0, 0), (1, 0), (0, 1)): s[hy + dy, hx + dx] = 7
+        s[hy + 1, hx + 1] = 6
+    elif r >= 2: s[r - 1, r - 1] = 7
+    if onyx:                                                  # the same bands in black: deepest, dark, base, light
+        s = np.vectorize(lambda v: {2: 8, 3: 9, 4: 10, 5: 11, 6: 11}.get(int(v), int(v)))(s).astype(np.uint8)
     return s
 
 
@@ -63,39 +75,30 @@ def even(pts, step):
     return out
 
 
-def emblem(path, tail, cross_t, r=6, step=11.5):
-    """a chain of beads along a closed figure-eight PATH(t), t in [0, 2pi), and a TAIL flowing into it; around the
-    whole chain a black outline, a red rim and a black edge (the reference's red-and-black look); at the crossing the
-    strand near t = CROSS_T passes over the other"""
+def emblem(path, tail, cross_t, r=7, step=11.5, every=4):
+    """a strung chain of beads along a closed figure-eight PATH(t) and a TAIL flowing into it, each bead overlapping
+    the one before (their outlines become the lines between them, as in Emerald's Pearl String icon); at the crossing
+    the strand near t = CROSS_T is drawn last, over the other"""
     img = np.zeros((H, W), np.uint8)
     ts = [2 * math.pi * k / 2000 for k in range(2001)]
     pts = [path(t) for t in ts]
-    beads = even(pts, step)
-    tb = [b for b in even(list(reversed(tail)), step * 0.8)][1:]          # from the join outward
-    big = bead_sprite(r)
-    # the cord: a thin dark line the beads are strung on
-    m = Image.new('1', (W, H), 0); d = ImageDraw.Draw(m)
-    for line_pts in (pts, tail):
-        for (x0, y0), (x1, y1) in zip(line_pts, line_pts[1:]): d.line([x0, y0, x1, y1], fill=1, width=3)
-    img[np.array(m)] = 2
-    over = [b for b in beads if min(abs(t - cross_t) for t in [ts[min(range(0, 2001, 4), key=lambda k: math.hypot(pts[k][0] - b[0], pts[k][1] - b[1]))]]) < 0.42]
-    for b in beads:
-        if b not in over: stamp(img, big, *b)
-    for k, b in enumerate(tb):                                             # the tail's beads shrink away from the join
-        stamp(img, bead_sprite(max(1, round(r - (r - 1) * (k + 1) / len(tb)))), *b)
-    for b in over:                                                         # the over-strand: an outline, then its beads
-        rr = r + 1
-        for j in range(-rr, rr + 1):
-            for i in range(-rr, rr + 1):
-                if i * i + j * j <= rr * rr + 1:
-                    x, y = round(b[0]) + i, round(b[1]) + j
-                    if 0 <= x < W and 0 <= y < H: img[y, x] = 1
-    for b in over: stamp(img, big, *b)
-    # the red-and-black surround
-    for c in (1, 4, 1):
-        mm = img > 0; g = np.zeros_like(mm)
-        g[1:] |= mm[:-1]; g[:-1] |= mm[1:]; g[:, 1:] |= mm[:, :-1]; g[:, :-1] |= mm[:, 1:]
-        img[g & ~mm] = c
+    beads = []
+    acc, last = 0.0, pts[0]
+    for k in range(1, len(pts)):
+        acc += math.hypot(pts[k][0] - last[0], pts[k][1] - last[1]); last = pts[k]
+        if acc >= step: beads.append((pts[k], ts[k])); acc = 0.0
+    tb = even(list(reversed(tail)), step * 0.85)[1:]
+    big = bead_sprite(r); onyx = bead_sprite(r, True)
+    kind = {i: (onyx if i % every == 0 else big) for i in range(len(beads))}
+    for k, b in enumerate(tb[::-1]):                          # the tail first (smallest at the far end)
+        kk = len(tb) - 1 - k
+        stamp(img, bead_sprite(max(2, round(r - (r - 2) * (kk + 1) / len(tb)))), *b)
+    for i, (b, tt) in enumerate(beads):
+        if abs(tt - cross_t) >= 0.45: stamp(img, kind[i], *b)
+    for i, (b, tt) in enumerate(beads):
+        if abs(tt - cross_t) < 0.45: stamp(img, kind[i], *b)
+    if tb:                                                    # a larger onyx bead where the tail joins
+        stamp(img, bead_sprite(r + 2, True), *tb[0])
     return img
 
 
@@ -117,10 +120,10 @@ def variant_a():
 
 
 def variant_b():
-    cx, cy = 122, 64
+    cx, cy = 120, 62
     def path(t):                     # a lying infinity (Bernoulli's lemniscate)
         s = math.sin(t); den = 1 + s * s
-        return cx + 98 * math.cos(t) / den, cy + 80 * s * math.cos(t) / den
+        return cx + 104 * math.cos(t) / den, cy + 86 * s * math.cos(t) / den
     j = path(math.radians(-140)); j2 = path(math.radians(-148))
     dx, dy = j[0] - j2[0], j[1] - j2[1]
     tail = bezier((cx - 20, 158), (j[0] + dx * 3, j[1] + dy * 3 + 10), j, 26)
