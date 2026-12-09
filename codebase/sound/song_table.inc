@@ -351,23 +351,23 @@ gSongTable::
 	song dummy_song_header, 0, 0
 	song dummy_song_header, 0, 0
 	song dummy_song_header, 0, 0
-	song mus_littleroot_test, 0, 0
-	song mus_gsc_route38, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_littleroot_test (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_gsc_route38 (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_caught, 0, 0
 	song mus_victory_wild, 0, 0
 	song mus_victory_gym_leader, 0, 0
 	song mus_victory_league, 0, 0
-	song mus_c_comm_center, 0, 0
-	song mus_gsc_pewter, 0, 0
-	song mus_c_vs_legend_beast, 0, 0
-	song mus_route101, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_c_comm_center (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_gsc_pewter (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_c_vs_legend_beast (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_route101 (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_route110, 0, 0
-	song mus_route120, 0, 0
-	song mus_petalburg, 0, 0
-	song mus_oldale, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_route120 (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_petalburg (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_oldale (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_gym, 0, 0
 	song mus_surf, 0, 0
-	song mus_petalburg_woods, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_petalburg_woods (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_level_up, 2, 2
 	song mus_heal, 2, 2
 	song mus_obtain_badge, 2, 2
@@ -376,16 +376,16 @@ gSongTable::
 	song mus_obtain_tmhm, 2, 2
 	song mus_lilycove_museum, 0, 0
 	song mus_route122, 0, 0
-	song mus_oceanic_museum, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_oceanic_museum (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_evolution_intro, 2, 2
 	song mus_evolution, 0, 0
 	song mus_move_deleted, 2, 2
 	song mus_encounter_girl, 0, 0
 	song mus_encounter_male, 0, 0
-	song mus_abandoned_ship, 0, 0
-	song mus_fortree, 0, 0
-	song mus_birch_lab, 0, 0
-	song mus_b_tower_rs, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_abandoned_ship (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_fortree (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_birch_lab (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_b_tower_rs (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_encounter_swimmer, 0, 0
 	song mus_cave_of_origin, 0, 0
 	song mus_obtain_berry, 2, 2
@@ -393,88 +393,88 @@ gSongTable::
 	song mus_slots_jackpot, 2, 2
 	song mus_slots_win, 2, 2
 	song mus_too_bad, 2, 2
-	song mus_roulette, 0, 0
-	song mus_link_contest_p1, 0, 0
-	song mus_link_contest_p2, 0, 0
-	song mus_link_contest_p3, 0, 0
-	song mus_link_contest_p4, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_roulette (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_link_contest_p1 (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_link_contest_p2 (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_link_contest_p3 (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_link_contest_p4 (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_encounter_rich, 0, 0
-	song mus_verdanturf, 0, 0
-	song mus_rustboro, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_verdanturf (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rustboro (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_poke_center, 0, 0
 	song mus_route104, 0, 0
 	song mus_route119, 0, 0
 	song mus_cycling, 0, 0
 	song mus_poke_mart, 0, 0
-	song mus_littleroot, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_littleroot (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_mt_chimney, 0, 0
 	song mus_encounter_female, 0, 0
-	song mus_lilycove, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_lilycove (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_route111, 0, 0
-	song mus_help, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_help (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_underwater, 0, 0
 	song mus_victory_trainer, 0, 0
-	song mus_title, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_title (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_intro, 0, 0
-	song mus_encounter_may, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_encounter_may (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_encounter_intense, 0, 0
 	song mus_encounter_cool, 0, 0
 	song mus_route113, 0, 0
 	song mus_encounter_aqua, 0, 0
-	song mus_follow_me, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_follow_me (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_encounter_brendan, 0, 0
-	song mus_ever_grande, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_ever_grande (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_encounter_suspicious, 0, 0
 	song mus_victory_aqua_magma, 0, 0
-	song mus_cable_car, 0, 0
-	song mus_game_corner, 0, 0
-	song mus_dewford, 0, 0
-	song mus_safari_zone, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_cable_car (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_game_corner (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_dewford (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_safari_zone (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_victory_road, 0, 0
-	song mus_aqua_magma_hideout, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_aqua_magma_hideout (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_sailing, 0, 0
 	song mus_mt_pyre, 0, 0
-	song mus_slateport, 0, 0
-	song mus_mt_pyre_exterior, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_slateport (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_mt_pyre_exterior (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_school, 0, 0
 	song mus_hall_of_fame, 0, 0
-	song mus_fallarbor, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_fallarbor (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_sealed_chamber, 0, 0
 	song mus_contest_winner, 0, 0
-	song mus_contest, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_contest (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_encounter_magma, 0, 0
 	song mus_intro_battle, 0, 0
 	song mus_abnormal_weather, 0, 0
-	song mus_weather_groudon, 0, 0
-	song mus_sootopolis, 0, 0
-	song mus_contest_results, 0, 0
-	song mus_hall_of_fame_room, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_weather_groudon (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_sootopolis (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_contest_results (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_hall_of_fame_room (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_trick_house, 0, 0
 	song mus_encounter_twins, 0, 0
 	song mus_encounter_elite_four, 0, 0
 	song mus_encounter_hiker, 0, 0
-	song mus_contest_lobby, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_contest_lobby (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_encounter_interviewer, 0, 0
-	song mus_encounter_champion, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_encounter_champion (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_credits, 0, 0
 	song mus_end, 0, 0
-	song mus_b_frontier, 0, 0
-	song mus_b_arena, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_b_frontier (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_b_arena (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_obtain_b_points, 2, 2
 	song mus_register_match_call, 2, 2
-	song mus_b_pyramid, 0, 0
-	song mus_b_pyramid_top, 0, 0
-	song mus_b_palace, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_b_pyramid (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_b_pyramid_top (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_b_palace (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_rayquaza_appears, 0, 0
-	song mus_b_tower, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_b_tower (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_obtain_symbol, 2, 2
-	song mus_b_dome, 0, 0
-	song mus_b_pike, 0, 0
-	song mus_b_factory, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_b_dome (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_b_pike (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_b_factory (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_vs_rayquaza, 0, 0
 	song mus_vs_frontier_brain, 0, 0
 	song mus_vs_mew, 0, 0
-	song mus_b_dome_lobby, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_b_dome_lobby (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_vs_wild, 0, 0
 	song mus_vs_aqua_magma, 0, 0
 	song mus_vs_trainer, 0, 0
@@ -485,81 +485,81 @@ gSongTable::
 	song mus_vs_rival, 0, 0
 	song mus_vs_elite_four, 0, 0
 	song mus_vs_aqua_magma_leader, 0, 0
-	song mus_rg_follow_me, 0, 0
-	song mus_rg_game_corner, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_rg_follow_me (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_game_corner (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_rg_rocket_hideout, 0, 0
 	song mus_rg_gym, 0, 0
-	song mus_rg_jigglypuff, 2, 2
-	song mus_rg_intro_fight, 0, 0
-	song mus_rg_title, 0, 0
-	song mus_rg_cinnabar, 0, 0
-	song mus_rg_lavender, 0, 0
-	song mus_rg_heal, 0, 0
+	song dummy_song_header, 2, 2   @ was mus_rg_jigglypuff (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_intro_fight (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_title (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_cinnabar (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_lavender (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_heal (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_rg_cycling, 0, 0
-	song mus_rg_encounter_rocket, 0, 0
-	song mus_rg_encounter_girl, 0, 0
-	song mus_rg_encounter_boy, 0, 0
-	song mus_rg_hall_of_fame, 0, 0
-	song mus_rg_viridian_forest, 0, 0
-	song mus_rg_mt_moon, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_rg_encounter_rocket (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_encounter_girl (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_encounter_boy (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_hall_of_fame (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_viridian_forest (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_mt_moon (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_rg_poke_mansion, 0, 0
-	song mus_rg_credits, 0, 0
-	song mus_rg_route1, 0, 0
-	song mus_rg_route24, 0, 0
-	song mus_rg_route3, 0, 0
-	song mus_rg_route11, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_rg_credits (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_route1 (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_route24 (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_route3 (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_route11 (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_rg_victory_road, 0, 0
 	song mus_rg_vs_gym_leader, 0, 0
 	song mus_rg_vs_trainer, 0, 0
-	song mus_rg_vs_wild, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_rg_vs_wild (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_rg_vs_champion, 0, 0
-	song mus_rg_pallet, 0, 0
-	song mus_rg_oak_lab, 0, 0
-	song mus_rg_oak, 0, 0
-	song mus_rg_poke_center, 0, 0
-	song mus_rg_ss_anne, 0, 0
-	song mus_rg_surf, 0, 0
-	song mus_rg_poke_tower, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_rg_pallet (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_oak_lab (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_oak (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_poke_center (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_ss_anne (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_surf (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_poke_tower (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_rg_silph, 0, 0
-	song mus_rg_fuchsia, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_rg_fuchsia (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_rg_celadon, 0, 0
-	song mus_rg_victory_trainer, 0, 0
-	song mus_rg_victory_wild, 0, 0
-	song mus_rg_victory_gym_leader, 0, 0
-	song mus_rg_vermillion, 0, 0
-	song mus_rg_pewter, 0, 0
-	song mus_rg_encounter_rival, 0, 0
-	song mus_rg_rival_exit, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_rg_victory_trainer (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_victory_wild (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_victory_gym_leader (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_vermillion (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_pewter (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_encounter_rival (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_rival_exit (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_rg_dex_rating, 2, 2
 	song mus_rg_obtain_key_item, 2, 2
 	song mus_rg_caught_intro, 2, 2
-	song mus_rg_photo, 2, 2
-	song mus_rg_game_freak, 0, 0
-	song mus_rg_caught, 0, 0
-	song mus_rg_new_game_instruct, 0, 0
-	song mus_rg_new_game_intro, 0, 0
-	song mus_rg_new_game_exit, 0, 0
-	song mus_rg_poke_jump, 0, 0
-	song mus_rg_union_room, 0, 0
-	song mus_rg_net_center, 0, 0
-	song mus_rg_mystery_gift, 0, 0
-	song mus_rg_berry_pick, 0, 0
-	song mus_rg_sevii_cave, 0, 0
+	song dummy_song_header, 2, 2   @ was mus_rg_photo (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_game_freak (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_caught (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_new_game_instruct (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_new_game_intro (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_new_game_exit (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_poke_jump (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_union_room (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_net_center (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_mystery_gift (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_berry_pick (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_sevii_cave (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_rg_teachy_tv_show, 0, 0
 	song mus_rg_sevii_route, 0, 0
-	song mus_rg_sevii_dungeon, 0, 0
-	song mus_rg_sevii_123, 0, 0
-	song mus_rg_sevii_45, 0, 0
-	song mus_rg_sevii_67, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_rg_sevii_dungeon (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_sevii_123 (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_sevii_45 (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_sevii_67 (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_rg_poke_flute, 2, 2
 	song mus_rg_vs_deoxys, 0, 0
-	song mus_rg_vs_mewtwo, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_rg_vs_mewtwo (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_rg_vs_legend, 0, 0
-	song mus_rg_encounter_gym_leader, 0, 0
-	song mus_rg_encounter_deoxys, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_rg_encounter_gym_leader (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_rg_encounter_deoxys (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_rg_trainer_tower, 0, 0
 	song mus_rg_slow_pallet, 0, 0
-	song mus_rg_teachy_tv_menu, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_rg_teachy_tv_menu (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_hgss_casino, 0, 0
 	song mus_casino_plus_1, 0, 0
 	song mus_casino_plus_2, 0, 0
@@ -625,13 +625,13 @@ gSongTable::
 
 
 
-	song mus_custom_garden_moon, 0, 0
-	song mus_custom_jetlag, 0, 0
-	song mus_custom_flockofbirds, 0, 0
-	song mus_custom_sensible, 0, 0
-	song mus_custom_lilac, 0, 0
-	song mus_custom_purple_cum, 0, 0
-	song bw_accumula_town, 0, 0
+	song dummy_song_header, 0, 0   @ was mus_custom_garden_moon (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_custom_jetlag (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_custom_flockofbirds (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_custom_sensible (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_custom_lilac (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was mus_custom_purple_cum (cleared 2026-12-09: unused by Dreamstone Ruination)
+	song dummy_song_header, 0, 0   @ was bw_accumula_town (cleared 2026-12-09: unused by Dreamstone Ruination)
 	song mus_osrid_theme, 0, 0
 	song mus_dr_title, 0, 0
 	song mus_dr_far_horizons, 0, 0
@@ -652,6 +652,7 @@ gSongTable::
 	song mus_dr_citadel, 0, 0
 	song mus_dr_mirroh, 0, 0
 	song mus_dr_langerin, 0, 0
+	song mus_dr_glaive, 0, 0
 
 	.align 2
 dummy_song_header:
