@@ -33,7 +33,7 @@ script PellucaHarbour_Arrival {
     waitmovement(0)
     delay(12)
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_SMILE)
-    msgbox(format("Rainhawk Alban. Welcome to Pelluca Valley."))
+    msgbox(format("Rainhawk Alban. I trust the crossing was kind to you."))
     closemessage
     delay(40)
     showportrait(PORTRAIT_CADMUS, PORTRAIT_EXPR_NEUTRAL)

@@ -4272,8 +4272,8 @@ DR_PellucaCity_Arrival_Text_3:
 
 DR_PellucaCity_Arrival_Text_4:
 # 1522 "data/maps/PellucaCity/scripts.pory"
-	.string "Rainhawk Alban. Welcome to Pelluca\n"
-	.string "Valley.$"
+	.string "Rainhawk Alban. I trust the crossing\n"
+	.string "was kind to you.$"
 
 DR_PellucaCity_Arrival_Text_5:
 # 1526 "data/maps/PellucaCity/scripts.pory"

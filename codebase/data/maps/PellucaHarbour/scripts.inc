@@ -965,8 +965,8 @@ PellucaHarbour_Arrival_Text_3:
 
 PellucaHarbour_Arrival_Text_4:
 # 36 "data/maps/PellucaHarbour/scripts.pory"
-	.string "Rainhawk Alban. Welcome to Pelluca\n"
-	.string "Valley.$"
+	.string "Rainhawk Alban. I trust the crossing\n"
+	.string "was kind to you.$"
 
 PellucaHarbour_Arrival_Text_5:
 # 40 "data/maps/PellucaHarbour/scripts.pory"

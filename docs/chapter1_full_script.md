@@ -70,7 +70,7 @@ It... will be good to be home again.
 
 **Sailor:** That's the one who held the beach at Sevii. Burned for it, they say.
 
-**Cadmus:** Rainhawk Alban. Welcome to Pelluca Valley.
+**Cadmus:** Rainhawk Alban. I trust the crossing was kind to you.
 
 **Cadmus:** And the burns? Are they healing?
 
