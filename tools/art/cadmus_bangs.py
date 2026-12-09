@@ -47,15 +47,16 @@ def fringe(p, glint=False):
     return q
 
 
-def brim(p):
-    """the brim lowered by its own pixels: its underside rows (47-50) copied two rows down across the face, the face
-    below them left as it was"""
+def brim(p, rows=2):
+    """the brim lowered by its own pixels: its underside rows (47-50) copied `rows` rows down across the face; what is
+    left of the eyes (whites, iris, catchlights and the grey-brown lid lines in the eye boxes) to the face's shade (9)"""
     q = p.copy(); band = p[47:51, 13:50]
-    for k in (1, 2):
+    for k in range(1, rows + 1):
         sub = q[47 + k:51 + k, 13:50]
         keep = np.isin(band, [B, HAT1, HATD, 7])
         sub[keep] = band[keep]
-    eyes = q[49:56, 20:52]; eyes[np.isin(eyes, EYES)] = SK9
+    for y0, y1, x0, x1 in ((50, 55, 24, 32), (49, 54, 42, 50)):         # the two eye boxes
+        e = q[y0:y1, x0:x1]; e[np.isin(e, EYES + (H4,))] = SK9
     return q
 
 
@@ -78,7 +79,7 @@ if __name__ == '__main__':
     sm = np.array(Image.open(G + 'cadmus_smile.png'))
     F = features
     cols = [('now', p), ('A  bangs (his own lock, copied)', F(fringe(p))), ('B  bangs, a red glint', F(fringe(p, True))),
-            ('C  brim lowered (its own pixels)', F(brim(p))), ('A  smile', F(fringe(sm)))]
+            ('C  brim lowered 2 rows', F(brim(p))), ('C3  brim lowered 3 rows', F(brim(p, 3))), ('C  smile', F(brim(sm)))]
     Z = 4; W = 80 * Z + 16
     S = Image.new('RGB', (len(cols) * W + 16, 24 + 80 * Z + 12 + 160 + 12), (28, 28, 34)); d = ImageDraw.Draw(S)
     for i, (n, a) in enumerate(cols):
