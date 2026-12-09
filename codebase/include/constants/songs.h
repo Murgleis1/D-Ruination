@@ -577,6 +577,7 @@
 #define MUS_DR_KIMARIS              638 // Dreamstone Ruination: Kimaris's triumphant arrival (user 2026-12-02): MonoMyth's song 789 (user 2026-12-09: not Willow's theme), its synths, organ, guitars and sax on our soft pedal piano; drums, bass, strings and brass kept. On Mt. Mirroh's summit it takes over from Baradus's theme when Kimaris intervenes
 #define MUS_DR_NECROPOLIS           639 // Dreamstone Ruination: the Langerin Necropolis (user 2026-12-02): MonoMyth's song 727, ported note for note. The grounds, the catacombs (the frozen lake, the Trial) and Kimaris's chamber
 #define MUS_DR_EDEN                 640 // Dreamstone Ruination: Eden's theme (user 2026-12-09): MonoMyth's song 655, Willow's theme there, its synths, organ, guitar and flutes on our soft pedal piano; drums, noise percussion and bass kept. It comes in when Eden shows up
+#define MUS_DR_TRAINER_BATTLE       641 // Dreamstone Ruination: the trainer battle theme (user 2026-12-09): the user's instrumental "The Cyberian Age", transcribed from the recording and arranged on the vanilla battle voices (tools/music/arrange_cyberian.py)
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 

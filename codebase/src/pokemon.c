@@ -5970,7 +5970,7 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_CONTENDER:
             return MUS_VS_CHAMPION;
         default:
-            return MUS_VS_TRAINER;
+            return MUS_DR_TRAINER_BATTLE;   // Dreamstone Ruination: the user's instrumental (user 2026-12-09; was MUS_VS_TRAINER)
         }
     }
     else if (GetMonData(&gEnemyParty[0], MON_DATA_SPECIES, NULL) == SPECIES_ARMALDO_PRIMAL)
