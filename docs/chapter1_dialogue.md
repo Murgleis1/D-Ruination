@@ -36,11 +36,11 @@ shows only when a new speaker starts. Where a scene branches, the other branch's
 
 **Cadmus:** Nomad Alban,
 
-The surgeon's report from Sevii reached my desk a week before your commander's did. A commander proud of his decisions does not take a week to report them.
+The surgeon's report from Sevii reached my desk a week before your commander's did. A man proud of his decisions does not take a week to report them.
 
-Burns to the face and neck, taken holding a beach that needed twice the men. Commander Surge split his forces across two fronts, and you paid for his folly.
+Burns to the face and neck, taken holding a beach that needed twice the men. Boran Surge split his forces across two fronts, and you paid for his folly.
 
-**Cadmus:** The Commander has since been invited to explain his judgement to people who outrank us both. He will be explaining it for some time, from a cell that has never seen daylight.
+**Cadmus:** Surge has since been invited to explain his judgement to people who outrank us both. He will be explaining it for some time, from a cell that has never seen daylight.
 
 **Cadmus:** I am told that high command has blessed you with a rare mending mask smuggled in from Athanto for your burns.
 
@@ -48,19 +48,21 @@ Wear it well. I suspect it will serve you longer than the burns require.
 
 I am pleased to inform you that, for your actions on that beach and in light of your injuries, you have been granted an honourable discharge from further military service, with lifetime benefits.
 
-You have also been raised to the rank of Rainhawk. At twenty, you are the youngest in Cormorian history to hold it. The rank carries the right to challenge the Trials, should you choose to, a right the Empire rarely extends beyond its noble houses. I suspect you will choose to.
+You have also been raised to the rank of Rainhawk. At twenty, you are the youngest in Cormorian history to hold it.
+
+The rank carries a right the Empire rarely extends beyond its noble houses: the right to challenge the Trials. I suspect you will make use of it.
 
 As of the day this letter reaches you, you will serve under me in the Ministry of Education.
 
 **Cadmus:** Your immediate orders are as follows. The Pale Veluza waits in the harbour south of your barracks. You are to board her and return home. She sails for Pelluca Valley, where I will meet you at the docks.
 
-Write your reply and leave it with the Templar chaplain at your barracks. It will reach me quickly. Sign it with the name you were born with, not the one I gave you a decade ago, and I will know it is truly you.
+Write your reply on the sheet I have enclosed and leave it with the Templar chaplain at your barracks. It will reach me quickly. Sign it with the name you were born with, not the one I gave you a decade ago, and I will know it is truly you.
 
-**Cadmus:** Then burn this. These days, too many people in Cormoria read letters never meant for them.
+**Cadmus:** As for this letter, incinerate it. These days, too many people in Cormoria read letters never meant for them.
 
 C.
 
-**Prince Osrid:** Received and acknowledged. I will be aboard the Veluza when she sails.
+**Prince Osrid:** Received and acknowledged. I will be aboard the ship you mentioned when she sails.
 
 It... will be good to be home again.
 
