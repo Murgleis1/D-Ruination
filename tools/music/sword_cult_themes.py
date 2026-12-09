@@ -11,7 +11,9 @@ MUS_DR_VS_SWORD_CULT  MonoMyth's song 825 ("Battle: Black Sands"), 116 bpm, 33 b
   6 its piano chords (1) and e-piano (4)                     -> piano (the same crisp one)
   2 a square-wave pad (104); 4 synth brass (62) and a synth pad (85, also in 7)   -> the string section
   5 a sax counter-line (65)                                  -> flute
-  3 the bass: a square (81, also in 7) and a sampled bass (36) -> pizzicato strings; fingered bass
+  3 the bass: a square (81, also in 7) and a sampled bass (36) -> pizzicato strings; the sampled bass kept
+    (2026-12-09: the game's fingered bass crackled on this song's hard low notes; the user heard it, and putting
+    MonoMyth's own bass back was the one change that took every click away)
   7 a wave-channel line (88)                                 -> harp
   8 the drums                                                kept
 Usage: python3 tools/music/sword_cult_themes.py"""
@@ -30,15 +32,16 @@ def encounter(label='mus_dr_encounter_sword_cult'):
     print('%s: %d bytes of replaced samples dropped' % (label, prune_samples(label)))
     credit(label, "The Sword Cult's encounter theme: tools/music/sword_cult_themes.py (piano, the game's strings).")
 
-def battle(label='mus_dr_vs_sword_cult'):
+def battle(label='mus_dr_vs_sword_cult', keep=()):
+    """keep: programs to leave as MonoMyth had them (for tests)"""
     subprocess.run([sys.executable, PORT, '825', label], check=True,
                    env=dict(os.environ, PORT_PIANO='42,56,1,4', PORT_PIANO_VG='005'))
     for prog in (104, 62, 85):
         game_keysplit(label, prog, 'voicegroup006', STRINGS_KEYS, 'strings', "the game's string section")
-    swap_voice(label, 65, 'DirectSoundWaveData_sc88pro_flute', (255, 0, 255, 127), "the game's flute, for the sax line")
-    swap_voice(label, 81, 'DirectSoundWaveData_sc88pro_pizzicato_strings', (255, 216, 0, 165), 'pizzicato strings, for the square')
-    swap_voice(label, 36, 'DirectSoundWaveData_sc88pro_fingered_bass', (255, 253, 0, 149), 'fingered bass')
-    swap_voice(label, 88, 'DirectSoundWaveData_sc88pro_harp', (255, 242, 51, 242), 'harp, for the wave line')
+    for prog, sample, adsr, note in ((65, 'DirectSoundWaveData_sc88pro_flute', (255, 0, 255, 127), "the game's flute, for the sax line"),
+                                     (81, 'DirectSoundWaveData_sc88pro_pizzicato_strings', (255, 216, 0, 165), 'pizzicato strings, for the square'),
+                                     (88, 'DirectSoundWaveData_sc88pro_harp', (255, 242, 51, 242), 'harp, for the wave line')):
+        if prog not in keep: swap_voice(label, prog, sample, adsr, note)
     print('%s: %d bytes of replaced samples dropped' % (label, prune_samples(label)))
     credit(label, "The Sword Cult's battle theme: tools/music/sword_cult_themes.py (piano-led, the game's strings, flute, harp, pizzicato).")
 

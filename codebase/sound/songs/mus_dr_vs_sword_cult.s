@@ -779,9 +779,9 @@ mus_dr_vs_sword_cult_voices:
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
-	.byte 0x00, 60, 0, 0   @ program 36: fingered bass
-	.4byte DirectSoundWaveData_sc88pro_fingered_bass
-	.byte 255, 253, 0, 149
+	.byte 0x00, 0x3C, 0x00, 0x00
+	.4byte mus_dr_kimaris_sample_00
+	.byte 0xFF, 0xEB, 0x80, 0x32
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
 	.byte 0x01, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0   @ unused
