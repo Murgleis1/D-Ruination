@@ -5968,6 +5968,8 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_ACOLYTE:     // Dreamstone Ruination: the Sword Cult, its Acolytes and Cardinals (user 2026-12-09)
         case TRAINER_CLASS_CARDINAL:
             return MUS_DR_VS_SWORD_CULT;
+        case TRAINER_CLASS_BEADS_CARDINAL:  // Dreamstone Ruination: the Beads Cult (user 2026-12-09)
+            return MUS_DR_VS_BEADS_CULT;
         case TRAINER_CLASS_KIMARIS:     // Dreamstone Ruination: a Trial Baron, as a Gym Leader
             return MUS_DR_VS_TRIAL;     // the Trial battle theme (user 2026-12-09: Crown 340 with more piano; tools/music/trial_battle.py)
         case TRAINER_CLASS_GLAIVE:      // Dreamstone Ruination: Glaive is the rival (bible 7, his five-fight ladder)
