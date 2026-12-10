@@ -21,6 +21,7 @@ DR_CUT_C := \
 
 # Pokemon Colosseum's program, sent to a GameCube on the link cable at the copyright screen (intro.c: DR_GAMECUBE_LINK).
 DR_CUT_DATA_ASM := \
+	data/contest_ai_scripts.s \
 	data/multiboot_pokemon_colosseum.s
 
 # TV (user 2026-12-10: "we don't need battle frontier, contests or TV at all"): the shows, Gabby and Ty, interviews,
@@ -28,3 +29,25 @@ DR_CUT_DATA_ASM := \
 DR_CUT_C += \
 	src/tv.c \
 	src/battle_tv.c
+
+# Contests and what only they use (user 2026-12-10: "we don't need battle frontier, contests or TV at all"; asked:
+# Pokeblocks, the berry blender, the condition screens and contest ribbons go too; berries stay): the contest engine,
+# its AI, effects, link play and painting; the berry blender; the Pokeblock case, feeding and use; the PokeNav's
+# condition and ribbon screens.
+DR_CUT_C += \
+	src/contest.c \
+	src/contest_ai.c \
+	src/contest_effect.c \
+	src/contest_link.c \
+	src/contest_link_util.c \
+	src/contest_painting.c \
+	src/contest_util.c \
+	src/berry_blender.c \
+	src/pokeblock.c \
+	src/pokeblock_feed.c \
+	src/use_pokeblock.c \
+	src/pokenav_conditions.c \
+	src/pokenav_conditions_gfx.c \
+	src/pokenav_conditions_search_results.c \
+	src/pokenav_ribbons_list.c \
+	src/pokenav_ribbons_summary.c

@@ -7,6 +7,14 @@
 #include "battle.h"
 #include "battle_tv.h"
 #include "tv.h"
+#include "berry_blender.h"
+#include "contest.h"
+#include "contest_painting.h"
+#include "contest_util.h"
+#include "pokeblock.h"
+#include "pokenav.h"
+#include "reshow_battle_screen.h"
+#include "battle_controllers.h"
 
 // slot_machine.c kept 0x68 bytes in IWRAM. Holding that room here keeps everything after it where it was:
 // gSaveBlock1Ptr stays at 0x03006a08, which the playtest tools rely on.
@@ -111,3 +119,92 @@ void TurnOffTVScreen(void) {}
 void TurnOnTVScreen(void) {}
 void UpdateTVScreensOnMap(int width, int height) {}
 void UpdateTVShowsPerDay(u16 days) {}
+
+// Contests, the berry blender, Pokeblocks and the PokeNav condition and ribbon screens, left out of the build: no
+// contest to enter, no painting, no Pokeblock, no free Pokeblock slot; the PokeNav screens open nothing (the PokeNav
+// itself never appears: nothing sets FLAG_SYS_POKENAV_GET). A Pokeblock case opens and closes at once.
+void BufferContestTrainerAndMonNames(void) {}
+void BufferContestWinnerMonName(void) {}
+void BufferContestWinnerTrainerName(void) {}
+void ClearContestWinnerPicsInContestHall(void) {}
+void ClearLinkContestFlags(void) {}
+void ClearPokeblocks(void) {}
+void ContestLinkTransfer(u8 category) {}
+bool8 CopyMonFavoritePokeblockName(u8 nature, u8 *dest) { return FALSE; }
+u8 CountPlayerMuseumPaintings(void) { return 0; }
+void CreateConditionGraphMenuLoopedTask(s32 id) {}
+void CreateRibbonsMonListLoopedTask(s32 idx) {}
+void CreateRibbonsSummaryLoopedTask(s32 id) {}
+void CreateSearchResultsLoopedTask(s32 idx) {}
+void DoBerryBlending(void) {}
+void DoesContestCategoryHaveMuseumPainting(void) {}
+void FreeConditionGraphMenuSubstruct1(void) {}
+void FreeConditionGraphMenuSubstruct2(void) {}
+void FreeRibbonsMonList(void) {}
+void FreeRibbonsMonMenu(void) {}
+void FreeRibbonsSummaryScreen1(void) {}
+void FreeRibbonsSummaryScreen2(void) {}
+void FreeSearchResultSubstruct1(void) {}
+void FreeSearchResultSubstruct2(void) {}
+void GenerateContestRand(void) {}
+u16 GetBlenderArrowPosition(void) { return 0; }
+u32 GetConditionGraphMenuCallback(void) { return 0; }
+u32 GetConditionSearchResultsCallback(void) { return 0; }
+u8 GetContestEntryEligibility(struct Pokemon *pkmn) { return 0; }
+void GetContestMonCondition(void) {}
+void GetContestMonConditionRanking(void) {}
+void GetContestMultiplayerId(void) {}
+void GetContestPlayerId(void) {}
+void GetContestWinnerId(void) {}
+void GetContestantNamesAtRank(void) {}
+s8 GetFirstFreePokeblockSlot(void) { return -1; }
+void GetNpcContestantLocalId(void) {}
+u32 GetRibbonsMonListCallback(void) { return 0; }
+u32 GetRibbonsSummaryMenuCallback(void) { return 0; }
+bool8 GiveMonArtistRibbon(void) { return FALSE; }
+void GiveMonContestRibbon(void) {}
+u16 HasMonWonThisContestBefore(void) { return 0; }
+void HideContestEntryMonPic(void) {}
+u32 IsConditionGraphMenuLoopedTaskActive(void) { return 0; }
+bool8 IsContestDebugActive(void) { return FALSE; }
+bool8 IsContestWithRSPlayer(void) { return FALSE; }
+bool32 IsRibbonsMonListLoopedTaskActive(void) { return FALSE; }
+u32 IsRibbonsSummaryLoopedTaskActive(void) { return 0; }
+bool32 IsSearchResultLoopedTaskActive(void) { return FALSE; }
+bool8 IsWirelessContest(void) { return FALSE; }
+void LinkContestTryHideWirelessIndicator(void) {}
+void LinkContestTryShowWirelessIndicator(void) {}
+bool8 LinkContestWaitForConnection(void) { return FALSE; }
+void LoadContestBgAfterMoveAnim(void) {}
+void LoadLinkContestPlayerPalettes(void) {}
+bool32 OpenConditionGraphMenu(void) { return FALSE; }
+bool32 OpenConditionSearchListFromGraph(void) { return FALSE; }
+bool32 OpenConditionSearchResults(void) { return FALSE; }
+void OpenPokeblockCaseInBattle(void) { SetMainCallback2(CB2_SetUpReshowBattleScreenAfterMenu2); }
+void OpenPokeblockCaseOnFeeder(void) { SetMainCallback2(CB2_ReturnToField); }
+bool32 OpenRibbonsMonList(void) { return FALSE; }
+bool32 OpenRibbonsMonListFromRibbonsSummary(void) { return FALSE; }
+bool32 OpenRibbonsSummaryMenu(void) { return FALSE; }
+s16 PokeblockGetGain(u8 nature, const struct Pokeblock *pokeblock) { return 0; }
+bool32 PokenavCallback_Init_ConditionGraph_Party(void) { return FALSE; }
+bool32 PokenavCallback_Init_ConditionGraph_Search(void) { return FALSE; }
+bool32 PokenavCallback_Init_ConditionSearch(void) { return FALSE; }
+bool32 PokenavCallback_Init_MonRibbonList(void) { return FALSE; }
+bool32 PokenavCallback_Init_ReturnToMonSearchList(void) { return FALSE; }
+bool32 PokenavCallback_Init_RibbonsMonListFromSummary(void) { return FALSE; }
+bool32 PokenavCallback_Init_RibbonsSummaryMenu(void) { return FALSE; }
+void ResetContestLinkResults(void) {}
+void ResetLinkContestBoolean(void) {}
+void ResetPokeblockScrollPositions(void) {}
+void SaveMuseumContestPainting(void) {}
+void SetContestTrainerGfxIds(void) {}
+void SetContestWinnerForPainting(int contestWinnerId) {}
+void SetLinkContestPlayerGfx(void) {}
+void ShouldReadyContestArtist(void) {}
+void ShowBerryBlenderRecordWindow(void) {}
+void ShowContestEntryMonPic(void) {}
+void ShowContestPainting(void) {}
+void ShowContestResults(void) {}
+void StartContest(void) {}
+void TryEnterContestMon(void) {}
+void OpenPokeblockCase(u8 caseId, void (*callback)(void)) { SetMainCallback2(callback); }

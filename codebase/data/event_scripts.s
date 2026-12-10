@@ -1125,10 +1125,10 @@ EventScript_VsSeekerChargingDone::
 	.include "data/scripts/secret_base.inc"
 	.include "data/scripts/cable_club.inc"
 	.include "data/text/cable_club.inc"
-	.include "data/scripts/contest_hall.inc"
-	.include "data/text/contest_strings.inc"
-	.include "data/text/contest_link.inc"
-	.include "data/text/contest_painting.inc"
+@	.include "data/scripts/contest_hall.inc"   @ contests, left out (dr_cut.mk)
+@	.include "data/text/contest_strings.inc"   @ contests, left out (dr_cut.mk)
+@	.include "data/text/contest_link.inc"   @ contests, left out (dr_cut.mk)
+@	.include "data/text/contest_painting.inc"   @ contests, left out (dr_cut.mk)
 @	.include "data/scripts/tv.inc"   @ TV, left out (dr_cut.mk)
 @	.include "data/text/tv.inc"   @ TV, left out (dr_cut.mk)
 @	.include "data/scripts/interview.inc"   @ TV, left out (dr_cut.mk)
@@ -1141,7 +1141,7 @@ EventScript_VsSeekerChargingDone::
 	.include "data/scripts/day_care.inc"
 	.include "data/scripts/flash.inc"
 	.include "data/scripts/players_house.inc"
-	.include "data/scripts/berry_blender.inc"
+@	.include "data/scripts/berry_blender.inc"   @ contests, left out (dr_cut.mk)
 	.include "data/text/mauville_man.inc"
 	.include "data/text/trainers.inc"
 	.include "data/scripts/repel.inc"
@@ -1161,7 +1161,7 @@ EventScript_VsSeekerChargingDone::
 	.include "data/text/apprentice.inc"
 	.include "data/text/battle_dome.inc"
 	.include "data/scripts/battle_pike.inc"
-	.include "data/text/blend_master.inc"
+@	.include "data/text/blend_master.inc"   @ contests, left out (dr_cut.mk)
 	.include "data/text/battle_tent.inc"
 	.include "data/text/event_ticket_2.inc"
 	.include "data/text/move_tutors.inc"

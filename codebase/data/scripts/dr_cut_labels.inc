@@ -1387,3 +1387,7 @@ gText_YourPartnerHasRetired::
 @ TV, left out of the build (dr_cut.mk): a TV on a map (its metatile behaviour) shows nothing.
 EventScript_TV::
 	end
+
+@ Contests, left out of the build (dr_cut.mk).
+ContestHall_Movement_Heart::
+	step_end
