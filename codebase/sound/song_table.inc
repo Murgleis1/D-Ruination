@@ -659,6 +659,7 @@ gSongTable::
 	song mus_dr_vs_sword_cult, 0, 0
 	song mus_dr_encounter_beads_cult, 0, 0
 	song mus_dr_vs_beads_cult, 0, 0
+	song mus_dr_vs_baradus, 0, 0
 
 	.align 2
 dummy_song_header:
