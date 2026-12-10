@@ -9,6 +9,9 @@
 #include "gpu_regs.h"
 #include "link.h"
 #include "multiboot_pokemon_colosseum.h"
+#ifndef DR_GAMECUBE_LINK
+#define DR_GAMECUBE_LINK FALSE   // TRUE needs data/multiboot_pokemon_colosseum.s back in the build (dr_cut.mk)
+#endif
 #include "load_save.h"
 #include "save.h"
 #include "new_game.h"
@@ -1132,6 +1135,7 @@ static u8 SetUpCopyrightScreen(void)
         CreateTask(Task_Scene1_Load, 0);
         SetMainCallback2(CB2_InitTitleScreen);
 #endif
+#if DR_GAMECUBE_LINK
         if (gMultibootProgramStruct.gcmb_field_2 != 0)
         {
             if (gMultibootProgramStruct.gcmb_field_2 == 2)
@@ -1150,6 +1154,12 @@ static u8 SetUpCopyrightScreen(void)
             GameCubeMultiBoot_Quit();
             SetSerialCallback(SerialCB);
         }
+#else
+        // Dreamstone Ruination: Pokemon Colosseum's program is left out of the ROM (dr_cut.mk), so this screen
+        // carries on as it does with no GameCube on the link cable
+        GameCubeMultiBoot_Quit();
+        SetSerialCallback(SerialCB);
+#endif
         return 0;
     }
 

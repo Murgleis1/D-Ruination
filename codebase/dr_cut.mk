@@ -1,0 +1,24 @@
+# Dreamstone Ruination: base Emerald and expansion material the game doesn't use, left out of the build (the files stay,
+# so any of it comes back by deleting its line). User 2026-12-09: "Start getting rid of the stuff you mentioned in your
+# plan to clear up more space as well, you have my permission"; 2026-12-10: "lets cut the leftover emerald content".
+# Rule (claude/rom_budget.md): list each with its bytes, check nothing kept points at it, show the list, then cut.
+# Functions that kept code or the special table still name are stubbed in src/dr_cut_stubs.c.
+# The mining minigame stays: Winterlily Hollow (linked from Mt. Mirroh's peak) calls it. The fishing minigame stays.
+
+# Game Corner minigames. No map Dreamstone Ruination reaches calls them (only Dreamstone Mysteries' Galecrest Game
+# Corner calls StartGacha, and its Rivetshore houses StartFlappyBird).
+DR_CUT_C := \
+	src/pinball.c \
+	src/pachinko.c \
+	src/game_corner_blackjack.c \
+	src/derby.c \
+	src/game_corner_gacha.c \
+	src/slot_machine.c \
+	src/roulette.c \
+	src/flappybird.c \
+	src/rogue_voltorbflip.c \
+	src/block_stacker.c
+
+# Pokemon Colosseum's program, sent to a GameCube on the link cable at the copyright screen (intro.c: DR_GAMECUBE_LINK).
+DR_CUT_DATA_ASM := \
+	data/multiboot_pokemon_colosseum.s
