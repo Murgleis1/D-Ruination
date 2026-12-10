@@ -592,6 +592,8 @@
 #define MUS_DR_ENCOUNTER_BEADS_CULT 653 // Dreamstone Ruination: a Beads Cult cultist spots you (user 2026-12-09: "remix with more piano for Beads Of Ruin cultists is villain MM 783"): MonoMyth's song 783, its tune on the game's piano, harp, pizzicato and strings (tools/music/beads_cult_themes.py)
 #define MUS_DR_VS_BEADS_CULT        654 // Dreamstone Ruination: battles with the Beads Cult (user 2026-12-09: "for battles, use a more piano focused remix of villain mm 650"): MonoMyth's song 650, piano-led, flute, pizzicato and the game's strings with its own strings, horn, oboe, trumpet and timpani (tools/music/beads_cult_themes.py)
 #define MUS_DR_VS_BARADUS          655 // Dreamstone Ruination: Baradus's battle (user 2026-12-09: his own battle theme, "His own theme, as a battle", piano + orchestra): the phrases of his theme (MUS_DR_BARADUS, Ghost Grey 292) as half notes at 152 bpm in C minor, piano octaves over a string ostinato, piano arpeggios, horns, timpani and light drums (tools/music/arrange_baradus_battle.py, voicegroup197)
+#define MUS_DR_ROUTE13              656 // Dreamstone Ruination: Route 13, the pilgrims' snowy road to the Templar Citadel (user 2026-12-09: "I like r13 B mm691 holy mountain for Route 13"): MonoMyth's song 691 ("The Holy Mountain, Mt. Thunder Mov. I") as it is (tools/monomyth/port_song.py)
+#define MUS_DR_CHAPTER1_FINALE      657 // Dreamstone Ruination: the end of Chapter 1, from the return to the chapel through Cadmus's farewell and the Braviary's flight (user 2026-12-09): MonoMyth's song 733 ("Ironbark Plateau") on piano, the game's strings and flute (tools/music/finale_theme.py)
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 

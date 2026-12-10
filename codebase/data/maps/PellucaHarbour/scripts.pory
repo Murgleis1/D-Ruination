@@ -289,6 +289,9 @@ script DR_Finale_HarbourFlags {
     if (flag(FLAG_DR_FAREWELL_PENDING)) {
         clearflag(FLAG_TEMP_11)
         setvar(VAR_TEMP_9, 1)
+        // the chapel's end-of-chapter music plays on through the farewell and the flight (user 2026-12-09)
+        savebgm(MUS_DR_CHAPTER1_FINALE)
+        clearflag(FLAG_DONT_TRANSITION_MUSIC)
     }
 }
 
@@ -392,6 +395,7 @@ script DR_Finale_Farewell {
     waitmovement(21)
     delay(90)
     setflag(FLAG_DR_CHAPTER1_DONE)
+    savebgm(MUS_DUMMY)      // the save DrChapter1End writes keeps no saved song (what plays now is unchanged)
     fadescreenspeed(FADE_TO_WHITE, 6)
     delay(30)
     special(DrChapter1End)

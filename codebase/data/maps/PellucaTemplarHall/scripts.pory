@@ -35,6 +35,8 @@ script DR_Finale_HallFlags {
         clearflag(FLAG_DR_HIDE_HALL_RETURN)
         clearflag(FLAG_TEMP_11)
         setvar(VAR_TEMP_9, 1)
+        // the end of Chapter 1's music from the return on (user 2026-12-09), carried on to the harbour's farewell
+        savebgm(MUS_DR_CHAPTER1_FINALE)
     }
 }
 
@@ -433,6 +435,8 @@ script DR_Finale_Chapel {
     setflag(FLAG_DR_CHAPEL_FINALE_DONE)
     setflag(FLAG_DR_FAREWELL_PENDING)
     clearflag(FLAG_DR_HIDE_HARBOUR_BRAVIARY)
+    // the music plays on across the warp, not faded out and started again (the harbour's flags script clears this)
+    setflag(FLAG_DONT_TRANSITION_MUSIC)
     warp(MAP_PELLUCA_HARBOUR, 28, 17)
     waitstate
     releaseall
