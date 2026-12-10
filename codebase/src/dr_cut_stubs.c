@@ -15,6 +15,26 @@
 #include "pokenav.h"
 #include "reshow_battle_screen.h"
 #include "battle_controllers.h"
+#include "apprentice.h"
+#include "battle_arena.h"
+#include "battle_dome.h"
+#include "battle_factory.h"
+#include "battle_factory_screen.h"
+#include "battle_pike.h"
+#include "battle_pyramid.h"
+#include "battle_pyramid_bag.h"
+#include "battle_tent.h"
+#include "battle_tower.h"
+#include "ereader_helpers.h"
+#include "ereader_screen.h"
+#include "frontier_pass.h"
+#include "frontier_util.h"
+#include "mystery_gift_menu.h"
+#include "trainer_hill.h"
+#include "event_data.h"
+#include "string_util.h"
+#include "constants/characters.h"
+#include "constants/global.h"
 
 // slot_machine.c kept 0x68 bytes in IWRAM. Holding that room here keeps everything after it where it was:
 // gSaveBlock1Ptr stays at 0x03006a08, which the playtest tools rely on.
@@ -208,3 +228,121 @@ void ShowContestResults(void) {}
 void StartContest(void) {}
 void TryEnterContestMon(void) {}
 void OpenPokeblockCase(u8 caseId, void (*callback)(void)) { SetMainCallback2(callback); }
+
+// The Battle Frontier, Battle Tents, the Apprentice, Trainer Hill and the e-Reader, left out of the build: never in
+// the Pyramid, the Pike, the Factory, a Tent or Trainer Hill; no Frontier, Hill or e-Reader trainer, name or picture;
+// screens that would open (the Frontier Pass, the Pyramid bag) hand straight back. Kept code only reaches the rest
+// behind those "never in" answers or a Frontier battle type.
+static const u8 sDrEmptyString[] = _("");
+void Apprentice_ScriptContext_Enable(void) {}
+void BattleArena_AddMindPoints(u8 battler) {}
+void BattleArena_AddSkillPoints(u8 battler) {}
+void BattleArena_DeductSkillPoints(u8 battler, u16 stringId) {}
+void BattleArena_InitPoints(void) {}
+u8 BattleArena_ShowJudgmentWindow(u8 *state) { return 0; }
+void CB2_PyramidBagMenuFromStartMenu(void) { SetMainCallback2(CB2_ReturnToFieldWithOpenMenu); }
+void CB2_ReshowFrontierPass(void) { SetMainCallback2(CB2_ReturnToFieldWithOpenMenu); }
+void CB2_ReturnToPyramidBagMenu(void) { SetMainCallback2(CB2_ReturnToField); }
+void CalcEmeraldBattleTowerChecksum(struct EmeraldBattleTowerRecord *record) {}
+void CallApprenticeFunction(void) {}
+void CallBattleArenaFunction(void) {}
+void CallBattleDomeFunction(void) {}
+void CallBattleFactoryFunction(void) {}
+void CallBattlePalaceFunction(void) {}
+void CallBattlePikeFunction(void) {}
+void CallBattlePyramidFunction(void) {}
+void CallBattleTowerFunc(void) {}
+void CallFallarborTentFunction(void) {}
+void CallSlateportTentFunction(void) {}
+void CallTrainerHillFunction(void) {}
+void CallVerdanturfTentFunction(void) {}
+void ChooseItemsToTossFromPyramidBag(void) {}
+void ClearEReaderTrainer(struct BattleTowerEReaderTrainer *ereaderTrainer) {}
+void ClearRankingHallRecords(void) {}
+void CloseBattlePyramidBag(u8 taskId) {}
+void CopyEReaderTrainerGreeting(void) {}
+void CopyFrontierBrainTrainerName(u8 *dst) { dst[0] = EOS; }
+void CopyFrontierTrainerText(u8 whichText, u16 trainerId) {}
+void CopyPyramidTrainerSpeechBefore(u16 trainerId) {}
+void CopyTrainerHillTrainerText(u8 which, u16 trainerId) {}
+void CreateEReaderTask(void) { SetMainCallback2(CB2_InitMysteryGift); }   // back to the Mystery Gift menu
+void DrawArenaRefereeTextBox(void) {}
+bool32 EmeraldBattleTowerRecordToRuby(struct EmeraldBattleTowerRecord *src, struct RSBattleTowerRecord *dst) { return FALSE; }
+void EraseArenaRefereeTextBox(void) {}
+void FillFrontierTrainerParty(u8 monsCount) {}
+void FillFrontierTrainersParties(u8 monsCount) {}
+void FillHillTrainerParty(void) {}
+void FillHillTrainersParties(void) {}
+void FreeTrainerHillBattleStruct(void) {}
+void GenerateBattlePyramidFloorLayout(u16 *backupMapData, bool8 setPlayerPosition) {}
+void GenerateBattlePyramidWildMon(void) {}
+void GenerateTrainerHillFloorLayout(u16 *mapArg) {}
+u32 GetAiScriptsInBattleFactory(void) { return 0; }
+const u8 *GetApprenticeNameInLanguage(u32 apprenticeId, s32 language) { return sDrEmptyString; }
+u8 GetBattlePikeWildMonHeaderId(void) { return 0; }
+u16 GetBattlePyramidPickupItemId(void) { return 0; }
+bool8 GetBattlePyramidTrainerFlag(u8 eventId) { return FALSE; }
+void GetBattleTowerTrainerLanguage(u8 *dst, u16 trainerId) { *dst = GAME_LANGUAGE; }
+u8 GetCurrentTrainerHillMapId(void) { return 0; }
+u8 GetEreaderTrainerClassId(void) { return 0; }
+u8 GetEreaderTrainerFrontSpriteId(void) { return 0; }
+void GetEreaderTrainerName(u8 *dst) { dst[0] = EOS; }
+s32 GetFronterBrainSymbol(void) { return 0; }
+u8 GetFrontierBrainTrainerClass(void) { return 0; }
+u8 GetFrontierBrainTrainerPicIndex(void) { return 0; }
+u8 GetFrontierEnemyMonLevel(u8 lvlMode) { return 0; }
+u8 GetFrontierOpponentClass(u16 trainerId) { return 0; }
+u8 GetFrontierTrainerFrontSpriteId(u16 trainerId) { return 0; }
+void GetFrontierTrainerName(u8 *dst, u16 trainerId) { dst[0] = EOS; }
+bool8 GetHillTrainerFlag(u8 objectEventId) { return FALSE; }
+u8 GetNumBattlePyramidObjectEvents(void) { return 0; }
+u8 GetNumFloorsInTrainerHillChallenge(void) { return 0; }
+u8 GetPyramidRunMultiplier(void) { return 0; }
+u8 GetTrainerEncounterMusicIdInBattlePyramid(u16 trainerId) { return 0; }
+u8 GetTrainerEncounterMusicIdInTrainerHill(u16 trainerId) { return 0; }
+u8 GetTrainerHillOpponentClass(u16 trainerId) { return 0; }
+u8 GetTrainerHillTrainerFrontSpriteId(u16 trainerId) { return 0; }
+void GetTrainerHillTrainerName(u8 *dst, u16 trainerId) { dst[0] = EOS; }
+const u8 *GetTrainerHillTrainerScript(void) { return NULL; }
+bool8 InBattleFactory(void) { return FALSE; }
+bool8 InBattlePike(void) { return FALSE; }
+u8 InBattlePyramid(void) { return 0; }
+bool8 InBattlePyramid_(void) { return FALSE; }
+bool8 InSlateportBattleTent(void) { return FALSE; }
+bool32 InTrainerHill(void) { return FALSE; }
+bool8 InTrainerHillChallenge(void) { return FALSE; }
+void InitTrainerHillBattleStruct(void) {}
+void LoadBattlePyramidFloorObjectEventScripts(void) {}
+void LoadBattlePyramidObjectEventTemplates(void) {}
+bool32 LoadTrainerHillFloorObjectEventScripts(void) { return FALSE; }
+void LoadTrainerHillObjectEventTemplates(void) {}
+u16 LocalIdToHillTrainerId(u8 localId) { return 0; }
+u16 LocalIdToPyramidTrainerId(u8 localId) { return 0; }
+void MarkApproachingPyramidTrainersAsBattled(void) {}
+bool32 OnTrainerHillEReaderChallengeFloor(void) { return FALSE; }
+void PausePyramidChallenge(void) {}
+void PrintOnTrainerHillRecordsWindow(void) {}
+void PutNewBattleTowerRecord(struct EmeraldBattleTowerRecord *newRecordEm) {}
+void ResetAllApprenticeData(void) {}
+void ResetTrainerHillResults(void) {}
+void ResetWinStreaks(void) {}
+bool32 RubyBattleTowerRecordToEmerald(struct RSBattleTowerRecord *src, struct EmeraldBattleTowerRecord *dst) { return FALSE; }
+void ScrollRankingHallRecordsWindow(void) {}
+void SetEReaderTrainerGfxId(void) {}
+void SetHillTrainerFlag(void) {}
+const struct WarpEvent* SetWarpDestinationTrainerHill4F(void) { return NULL; }
+const struct WarpEvent* SetWarpDestinationTrainerHillFinalFloor(u8 warpEventId) { return NULL; }
+void ShowRankingHallRecordsWindow(void) {}
+void SoftResetInBattlePyramid(void) {}
+void Task_CloseBattlePyramidBagMessage(u8 taskId) {}
+bool32 TryGenerateBattlePikeWildMon(bool8 checkKeenEyeIntimidate) { return FALSE; }
+void TryHideBattleTowerReporter(void) {}
+void TryLoadTrainerHillEReaderPalette(void) {}
+void TrySetLinkBattleTowerEnemyPartyLevel(void) {}
+void TryStoreHeldItemsInPyramidBag(void) {}
+void UpdatePyramidBagCursorPos(void) {}
+void UpdatePyramidBagList(void) {}
+void ValidateEReaderTrainer(void) { gSpecialVar_Result = TRUE; }   // TRUE: no valid e-Reader trainer
+void ShowFrontierPass(void (*callback)(void)) { SetMainCallback2(callback); }
+void GoToBattlePyramidBagMenu(u8 location, void (*exitCallback)(void)) { SetMainCallback2(exitCallback); }
+void DisplayItemMessageInBattlePyramid(u8 taskId, const u8 *str, void (*callback)(u8 taskId)) {}

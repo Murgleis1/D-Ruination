@@ -1391,3 +1391,11 @@ EventScript_TV::
 @ Contests, left out of the build (dr_cut.mk).
 ContestHall_Movement_Heart::
 	step_end
+
+@ The Battle Frontier and Trainer Hill, left out of the build (dr_cut.mk).
+BattleFrontier_BattlePike_EventScript_Retire::
+	end
+TrainerHill_1F_EventScript_Lost::
+	end
+EventScript_TrainerHillTimer::
+	end

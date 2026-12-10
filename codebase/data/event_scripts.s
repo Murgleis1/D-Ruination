@@ -1157,16 +1157,16 @@ EventScript_VsSeekerChargingDone::
 	.include "data/scripts/cave_hole.inc"
 	.include "data/scripts/lilycove_lady.inc"
 	.include "data/text/match_call.inc"
-	.include "data/scripts/apprentice.inc"
-	.include "data/text/apprentice.inc"
-	.include "data/text/battle_dome.inc"
-	.include "data/scripts/battle_pike.inc"
+@	.include "data/scripts/apprentice.inc"   @ Battle Frontier, left out (dr_cut.mk)
+@	.include "data/text/apprentice.inc"   @ Battle Frontier, left out (dr_cut.mk)
+@	.include "data/text/battle_dome.inc"   @ Battle Frontier, left out (dr_cut.mk)
+@	.include "data/scripts/battle_pike.inc"   @ Battle Frontier, left out (dr_cut.mk)
 @	.include "data/text/blend_master.inc"   @ contests, left out (dr_cut.mk)
-	.include "data/text/battle_tent.inc"
+@	.include "data/text/battle_tent.inc"   @ Battle Frontier, left out (dr_cut.mk)
 	.include "data/text/event_ticket_2.inc"
 	.include "data/text/move_tutors.inc"
 	.include "data/scripts/move_tutors.inc"
-	.include "data/scripts/trainer_hill.inc"
+@	.include "data/scripts/trainer_hill.inc"   @ Battle Frontier, left out (dr_cut.mk)
 	.include "data/scripts/test_signpost.inc"
 	.include "data/scripts/follower.inc"
 	.include "data/text/save.inc"
