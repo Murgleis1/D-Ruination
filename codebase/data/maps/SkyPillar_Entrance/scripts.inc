@@ -1,8 +1,3 @@
+@ Dreamstone Ruination: this Hoenn map is emptied (tools/rom/cut_hoenn_maps.py); nothing reaches it.
 SkyPillar_Entrance_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, SkyPillar_Entrance_OnTransition
 	.byte 0
-
-SkyPillar_Entrance_OnTransition:
-	setflag FLAG_LANDMARK_SKY_PILLAR
-	end
-

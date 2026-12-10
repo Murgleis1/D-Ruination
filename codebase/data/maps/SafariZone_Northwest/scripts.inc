@@ -1,7 +1,3 @@
+@ Dreamstone Ruination: this Hoenn map is emptied (tools/rom/cut_hoenn_maps.py); nothing reaches it.
 SafariZone_Northwest_MapScripts::
 	.byte 0
-
-SafariZone_Northwest_EventScript_Man::
-	msgbox SafariZone_Northwest_Text_Man, MSGBOX_NPC
-	end
-
