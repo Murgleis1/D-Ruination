@@ -1383,7 +1383,9 @@ void UpdateAmbientCry(s16 *state, u16 *delayCounter)
         break;
     case AMB_CRY_FIRST:
         // It takes between 1200-3599 frames (~20-60 seconds) to play the first ambient cry after entering a map
-        *delayCounter = (Random() % 2400) + 1200;
+        // Dreamstone Ruination (user 2026-12-09: ambient cries should "become rarer"): about 3x rarer,
+        // 3600-10799 frames (~1-3 minutes)
+        *delayCounter = (Random() % 7200) + 3600;
         *state = AMB_CRY_WAIT;
         break;
     case AMB_CRY_RESET:
@@ -1400,7 +1402,8 @@ void UpdateAmbientCry(s16 *state, u16 *delayCounter)
         }
         // Ambient cries after the first one take between 1200-2399 frames (~20-40 seconds)
         // If the player has a Pokémon with the ability Swarm in their party, the time is halved to 600-1199 frames (~10-20 seconds)
-        *delayCounter = ((Random() % 1200) + 1200) / divBy;
+        // Dreamstone Ruination (user 2026-12-09): about 3x rarer, 3600-7199 frames (~1-2 minutes), Swarm still halves it
+        *delayCounter = ((Random() % 3600) + 3600) / divBy;
         *state = AMB_CRY_WAIT;
         break;
     case AMB_CRY_WAIT:
