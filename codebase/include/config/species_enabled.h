@@ -122,7 +122,7 @@
 #define P_FAMILY_LAPRAS                  P_GEN_1_POKEMON
 #define P_FAMILY_DITTO                   FALSE  // Dreamstone Ruination: would not exist in Empire-era Cormoria (user 2026-12-10)
 #define P_FAMILY_EEVEE                   P_GEN_1_POKEMON
-#define P_FAMILY_PORYGON                 P_GEN_1_POKEMON
+#define P_FAMILY_PORYGON                 FALSE  // Dreamstone Ruination: user 2026-12-10, "get rid of all the Porygons"
 #define P_FAMILY_OMANYTE                 P_GEN_1_POKEMON
 #define P_FAMILY_KABUTO                  P_GEN_1_POKEMON
 #define P_FAMILY_AERODACTYL              P_GEN_1_POKEMON
