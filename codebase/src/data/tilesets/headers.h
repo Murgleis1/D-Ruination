@@ -57,6 +57,7 @@ const struct Tileset gTileset_Rustboro =
     .callback = InitTilesetAnim_Rustboro,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_Dewford =
 {
     .isCompressed = TRUE,
@@ -67,6 +68,7 @@ const struct Tileset gTileset_Dewford =
     .metatileAttributes = gMetatileAttributes_Dewford,
     .callback = InitTilesetAnim_Dewford,
 };
+#endif
 
 const struct Tileset gTileset_Slateport =
 {
@@ -123,6 +125,7 @@ const struct Tileset gTileset_Fortree =
     .callback = InitTilesetAnim_Fortree,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_Lilycove =
 {
     .isCompressed = TRUE,
@@ -133,6 +136,7 @@ const struct Tileset gTileset_Lilycove =
     .metatileAttributes = gMetatileAttributes_Lilycove,
     .callback = InitTilesetAnim_Lilycove,
 };
+#endif
 
 const struct Tileset gTileset_Mossdeep =
 {
@@ -145,6 +149,7 @@ const struct Tileset gTileset_Mossdeep =
     .callback = InitTilesetAnim_Mossdeep,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_EverGrande =
 {
     .isCompressed = TRUE,
@@ -155,6 +160,7 @@ const struct Tileset gTileset_EverGrande =
     .metatileAttributes = gMetatileAttributes_EverGrande,
     .callback = InitTilesetAnim_EverGrande,
 };
+#endif
 
 const struct Tileset gTileset_Pacifidlog =
 {
@@ -189,6 +195,7 @@ const struct Tileset gTileset_BattleFrontierOutsideWest =
     .callback = InitTilesetAnim_BattleFrontierOutsideWest,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_BattleFrontierOutsideEast =
 {
     .isCompressed = TRUE,
@@ -199,6 +206,7 @@ const struct Tileset gTileset_BattleFrontierOutsideEast =
     .metatileAttributes = gMetatileAttributes_BattleFrontierOutsideEast,
     .callback = InitTilesetAnim_BattleFrontierOutsideEast,
 };
+#endif
 
 const struct Tileset gTileset_Building =
 {
@@ -244,6 +252,7 @@ const struct Tileset gTileset_Cave =
     .callback = InitTilesetAnim_Cave,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_PokemonSchool =
 {
     .isCompressed = TRUE,
@@ -254,6 +263,7 @@ const struct Tileset gTileset_PokemonSchool =
     .metatileAttributes = gMetatileAttributes_PokemonSchool,
     .callback = NULL,
 };
+#endif
 
 const struct Tileset gTileset_PokemonFanClub =
 {
@@ -266,6 +276,7 @@ const struct Tileset gTileset_PokemonFanClub =
     .callback = NULL,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_Unused1 =
 {
     .isCompressed = TRUE,
@@ -276,6 +287,7 @@ const struct Tileset gTileset_Unused1 =
     .metatileAttributes = gMetatileAttributes_Unused1,
     .callback = NULL,
 };
+#endif
 
 const struct Tileset gTileset_MeteorFalls =
 {
@@ -288,6 +300,7 @@ const struct Tileset gTileset_MeteorFalls =
     .callback = NULL,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_OceanicMuseum =
 {
     .isCompressed = TRUE,
@@ -298,6 +311,7 @@ const struct Tileset gTileset_OceanicMuseum =
     .metatileAttributes = gMetatileAttributes_OceanicMuseum,
     .callback = NULL,
 };
+#endif
 
 const struct Tileset gTileset_CableClub =
 {
@@ -310,6 +324,7 @@ const struct Tileset gTileset_CableClub =
     .callback = NULL,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_SeashoreHouse =
 {
     .isCompressed = TRUE,
@@ -320,7 +335,9 @@ const struct Tileset gTileset_SeashoreHouse =
     .metatileAttributes = gMetatileAttributes_SeashoreHouse,
     .callback = NULL,
 };
+#endif
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_PrettyPetalFlowerShop =
 {
     .isCompressed = TRUE,
@@ -331,7 +348,9 @@ const struct Tileset gTileset_PrettyPetalFlowerShop =
     .metatileAttributes = gMetatileAttributes_PrettyPetalFlowerShop,
     .callback = NULL,
 };
+#endif
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_PokemonDayCare =
 {
     .isCompressed = TRUE,
@@ -342,6 +361,7 @@ const struct Tileset gTileset_PokemonDayCare =
     .metatileAttributes = gMetatileAttributes_PokemonDayCare,
     .callback = NULL,
 };
+#endif
 
 const struct Tileset gTileset_Facility =
 {
@@ -365,6 +385,7 @@ const struct Tileset gTileset_BikeShop =
     .callback = InitTilesetAnim_BikeShop,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_RusturfTunnel =
 {
     .isCompressed = TRUE,
@@ -375,7 +396,9 @@ const struct Tileset gTileset_RusturfTunnel =
     .metatileAttributes = gMetatileAttributes_RusturfTunnel,
     .callback = NULL,
 };
+#endif
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_SecretBaseBrownCave =
 {
     .isCompressed = FALSE,
@@ -386,7 +409,9 @@ const struct Tileset gTileset_SecretBaseBrownCave =
     .metatileAttributes = gMetatileAttributes_SecretBaseSecondary,
     .callback = NULL,
 };
+#endif
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_SecretBaseTree =
 {
     .isCompressed = FALSE,
@@ -397,7 +422,9 @@ const struct Tileset gTileset_SecretBaseTree =
     .metatileAttributes = gMetatileAttributes_SecretBaseSecondary,
     .callback = NULL,
 };
+#endif
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_SecretBaseShrub =
 {
     .isCompressed = FALSE,
@@ -408,7 +435,9 @@ const struct Tileset gTileset_SecretBaseShrub =
     .metatileAttributes = gMetatileAttributes_SecretBaseSecondary,
     .callback = NULL,
 };
+#endif
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_SecretBaseBlueCave =
 {
     .isCompressed = FALSE,
@@ -419,7 +448,9 @@ const struct Tileset gTileset_SecretBaseBlueCave =
     .metatileAttributes = gMetatileAttributes_SecretBaseSecondary,
     .callback = NULL,
 };
+#endif
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_SecretBaseYellowCave =
 {
     .isCompressed = FALSE,
@@ -430,6 +461,7 @@ const struct Tileset gTileset_SecretBaseYellowCave =
     .metatileAttributes = gMetatileAttributes_SecretBaseSecondary,
     .callback = NULL,
 };
+#endif
 
 const struct Tileset gTileset_SecretBaseRedCave =
 {
@@ -453,6 +485,7 @@ const struct Tileset gTileset_InsideOfTruck =
     .callback = NULL,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_Unused2 =
 {
     .isCompressed = TRUE,
@@ -463,6 +496,7 @@ const struct Tileset gTileset_Unused2 =
     .metatileAttributes = gMetatileAttributes_Unused2,
     .callback = NULL,
 };
+#endif
 
 const struct Tileset gTileset_Contest =
 {
@@ -519,6 +553,7 @@ const struct Tileset gTileset_Underwater =
     .callback = InitTilesetAnim_Underwater,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_PetalburgGym =
 {
     .isCompressed = TRUE,
@@ -529,7 +564,9 @@ const struct Tileset gTileset_PetalburgGym =
     .metatileAttributes = gMetatileAttributes_PetalburgGym,
     .callback = NULL,
 };
+#endif
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_SootopolisGym =
 {
     .isCompressed = TRUE,
@@ -540,6 +577,7 @@ const struct Tileset gTileset_SootopolisGym =
     .metatileAttributes = gMetatileAttributes_SootopolisGym,
     .callback = InitTilesetAnim_SootopolisGym,
 };
+#endif
 
 const struct Tileset gTileset_GenericBuilding =
 {
@@ -563,6 +601,7 @@ const struct Tileset gTileset_MauvilleGameCorner =
     .callback = InitTilesetAnim_MauvilleGameCorner,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_RustboroGym =
 {
     .isCompressed = TRUE,
@@ -573,7 +612,9 @@ const struct Tileset gTileset_RustboroGym =
     .metatileAttributes = gMetatileAttributes_RustboroGym,
     .callback = NULL,
 };
+#endif
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_DewfordGym =
 {
     .isCompressed = TRUE,
@@ -584,7 +625,9 @@ const struct Tileset gTileset_DewfordGym =
     .metatileAttributes = gMetatileAttributes_DewfordGym,
     .callback = NULL,
 };
+#endif
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_MauvilleGym =
 {
     .isCompressed = TRUE,
@@ -595,6 +638,7 @@ const struct Tileset gTileset_MauvilleGym =
     .metatileAttributes = gMetatileAttributes_MauvilleGym,
     .callback = InitTilesetAnim_MauvilleGym,
 };
+#endif
 
 const struct Tileset gTileset_LavaridgeGym =
 {
@@ -607,6 +651,7 @@ const struct Tileset gTileset_LavaridgeGym =
     .callback = NULL,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_TrickHousePuzzle =
 {
     .isCompressed = TRUE,
@@ -617,7 +662,9 @@ const struct Tileset gTileset_TrickHousePuzzle =
     .metatileAttributes = gMetatileAttributes_TrickHousePuzzle,
     .callback = NULL,
 };
+#endif
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_FortreeGym =
 {
     .isCompressed = TRUE,
@@ -628,7 +675,9 @@ const struct Tileset gTileset_FortreeGym =
     .metatileAttributes = gMetatileAttributes_FortreeGym,
     .callback = NULL,
 };
+#endif
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_MossdeepGym =
 {
     .isCompressed = TRUE,
@@ -639,6 +688,7 @@ const struct Tileset gTileset_MossdeepGym =
     .metatileAttributes = gMetatileAttributes_MossdeepGym,
     .callback = NULL,
 };
+#endif
 
 const struct Tileset gTileset_InsideShip =
 {
@@ -665,6 +715,7 @@ const struct Tileset gTileset_SecretBase =
 const struct Tileset * const gTilesetPointer_SecretBase = &gTileset_SecretBase;
 const struct Tileset * const gTilesetPointer_SecretBaseRedCave = &gTileset_SecretBaseRedCave;
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_EliteFour =
 {
     .isCompressed = TRUE,
@@ -675,6 +726,7 @@ const struct Tileset gTileset_EliteFour =
     .metatileAttributes = gMetatileAttributes_EliteFour,
     .callback = InitTilesetAnim_EliteFour,
 };
+#endif
 
 const struct Tileset gTileset_TemplarMonastery =
 {
@@ -698,6 +750,7 @@ const struct Tileset gTileset_BattleFrontier =
     .callback = NULL,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_BattlePalace =
 {
     .isCompressed = TRUE,
@@ -708,6 +761,7 @@ const struct Tileset gTileset_BattlePalace =
     .metatileAttributes = gMetatileAttributes_BattlePalace,
     .callback = NULL,
 };
+#endif
 
 const struct Tileset gTileset_BattleDome =
 {
@@ -742,6 +796,7 @@ const struct Tileset gTileset_BattlePike =
     .callback = NULL,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_BattleArena =
 {
     .isCompressed = TRUE,
@@ -752,6 +807,7 @@ const struct Tileset gTileset_BattleArena =
     .metatileAttributes = gMetatileAttributes_BattleArena,
     .callback = NULL,
 };
+#endif
 
 const struct Tileset gTileset_BattlePyramid =
 {
@@ -775,6 +831,7 @@ const struct Tileset gTileset_MirageTower =
     .callback = NULL,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_MossdeepGameCorner =
 {
     .isCompressed = TRUE,
@@ -785,7 +842,9 @@ const struct Tileset gTileset_MossdeepGameCorner =
     .metatileAttributes = gMetatileAttributes_MossdeepGameCorner,
     .callback = NULL,
 };
+#endif
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_IslandHarbor =
 {
     .isCompressed = TRUE,
@@ -796,6 +855,7 @@ const struct Tileset gTileset_IslandHarbor =
     .metatileAttributes = gMetatileAttributes_IslandHarbor,
     .callback = NULL,
 };
+#endif
 
 const struct Tileset gTileset_TrainerHill =
 {
@@ -808,6 +868,7 @@ const struct Tileset gTileset_TrainerHill =
     .callback = NULL,
 };
 
+#if DR_HOENN_TILESETS
 const struct Tileset gTileset_NavelRock =
 {
     .isCompressed = TRUE,
@@ -818,6 +879,7 @@ const struct Tileset gTileset_NavelRock =
     .metatileAttributes = gMetatileAttributes_NavelRock,
     .callback = NULL,
 };
+#endif
 
 const struct Tileset gTileset_BattleFrontierRankingHall =
 {
