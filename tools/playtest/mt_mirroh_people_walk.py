@@ -154,7 +154,20 @@ ok = go_wild('MirrohInterior_1F', (41, 3)); check('west of the line at (41,3)', 
 o = objs()
 check('the torturers and the kneeling captive at (45,3) (46,3) (47,3)', {(45, 3), (46, 3), (47, 3)} <= set(o.values()), o)
 shot('the torture, from the west')
-g.walk('RIGHT', 1); g.run(5)
+# (2026-12-09) the step toward the torturers is on cave floor: a wild Pokemon can come before they spot the player (a
+# wild Zubat did, once the RNG moved; the walk took it for the torturers' battle, then tried to run from theirs, and
+# after it the player still stood at (41,3), outside their sight). A wild battle's setup clears gBattleTypeFlags
+# before its transition, so the trainer bit tells the two apart: run from a wild one, then step again.
+for attempt in range(6):
+    g.walk('RIGHT', 1); g.run(5)
+    for _ in range(60):
+        if cb2() == CB2_BATTLE or boxopen(g.frame()): break
+        g.run(5)
+    if cb2() == CB2_BATTLE and ram(MAPSYM['gBattleTypeFlags'], 1)[0] & 8 == 0:
+        battle('MirrohInterior_1F', 'land')       # run from it, as the walk does from every wild battle
+        check('the torturers: a wild battle on the way, run from', cb2() == CB2_OVERWORLD, where(g))
+        continue
+    break
 fight('the torturers', [('SWINUB', 23), ('VANILLITE', 24), ('SNOM', 23), ('SANDSHREW_ALOLA', 24)], foes=(1, 3))
 for _ in range(60):                               # the runners take a while; then the captive speaks
     if boxopen(g.frame()): break
