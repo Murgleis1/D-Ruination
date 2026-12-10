@@ -2279,7 +2279,7 @@ gCryTable::
 	cry Cry_PalafinZero
 	cry Cry_PalafinHero
 .endif @ P_FAMILY_FINIZEN
-	cry Cry_Varoom   @ Dreamstone Ruination: kept with the family off, Joustroll's placeholder cry
+	cry Cry_Joustroll   @ Dreamstone Ruination: Joustroll's cry (it was Varoom's)
 .if P_FAMILY_VAROOM == TRUE
 	cry Cry_Revavroom
 .endif @ P_FAMILY_VAROOM
@@ -4708,7 +4708,7 @@ gCryTable_Reverse::
 	cry_reverse Cry_PalafinZero
 	cry_reverse Cry_PalafinHero
 .endif @ P_FAMILY_FINIZEN
-	cry_reverse Cry_Varoom
+	cry_reverse Cry_Joustroll
 .if P_FAMILY_VAROOM == TRUE
 	cry_reverse Cry_Revavroom
 .endif @ P_FAMILY_VAROOM
