@@ -1129,11 +1129,11 @@ EventScript_VsSeekerChargingDone::
 	.include "data/text/contest_strings.inc"
 	.include "data/text/contest_link.inc"
 	.include "data/text/contest_painting.inc"
-	.include "data/scripts/tv.inc"
-	.include "data/text/tv.inc"
-	.include "data/scripts/interview.inc"
-	.include "data/scripts/gabby_and_ty.inc"
-	.include "data/text/pokemon_news.inc"
+@	.include "data/scripts/tv.inc"   @ TV, left out (dr_cut.mk)
+@	.include "data/text/tv.inc"   @ TV, left out (dr_cut.mk)
+@	.include "data/scripts/interview.inc"   @ TV, left out (dr_cut.mk)
+@	.include "data/scripts/gabby_and_ty.inc"   @ TV, left out (dr_cut.mk)
+@	.include "data/text/pokemon_news.inc"   @ TV, left out (dr_cut.mk)
 	.include "data/scripts/mauville_man.inc"
 	.include "data/scripts/field_move_scripts.inc"
 	.include "data/scripts/item_ball_scripts.inc"

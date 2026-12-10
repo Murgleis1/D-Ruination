@@ -1383,3 +1383,7 @@ gText_LinkStandby3::
 	.string "$"
 gText_YourPartnerHasRetired::
 	.string "$"
+
+@ TV, left out of the build (dr_cut.mk): a TV on a map (its metatile behaviour) shows nothing.
+EventScript_TV::
+	end

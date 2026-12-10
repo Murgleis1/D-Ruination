@@ -22,3 +22,9 @@ DR_CUT_C := \
 # Pokemon Colosseum's program, sent to a GameCube on the link cable at the copyright screen (intro.c: DR_GAMECUBE_LINK).
 DR_CUT_DATA_ASM := \
 	data/multiboot_pokemon_colosseum.s
+
+# TV (user 2026-12-10: "we don't need battle frontier, contests or TV at all"): the shows, Gabby and Ty, interviews,
+# Pokemon News, and battle_tv.c, which watched battles for TV's battle seminar.
+DR_CUT_C += \
+	src/tv.c \
+	src/battle_tv.c

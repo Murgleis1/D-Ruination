@@ -15,6 +15,13 @@ os.environ.setdefault('ST', '/home/claude/scratch/r11/r11_entry.state')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 _src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ch1_wild_walk.py')).read().split('# ---- the walk ----')[0]
 exec(compile(_src, 'ch1_wild_walk', 'exec'))
+# The story chain that starts here (this walk, then Mt. Mirroh's people and summit, the slip, the finale) walks with
+# the bandit ambushes off, as the Options menu's Ambush Fights can set them (FLAG_DR_AMBUSHES_OFF): they are a chance
+# every step, so where one falls moves whenever any code that draws random numbers changes (2026-12-10: TV's removal
+# put a Goon in the summit walk's path, and its wild-battle handler tried to run). ambush_walk.py and
+# ambush_option_walk.py test the ambushes. DR_WALK_AMBUSHES=1 walks with them on.
+if os.environ.get('DR_WALK_AMBUSHES') != '1':
+    setflag(const('FLAG_DR_AMBUSHES_OFF'))
 sys.path.insert(0, '/home/claude/scratch/dorm'); from walklib import Grid
 import numpy as np
 from PIL import Image
