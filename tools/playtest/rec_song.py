@@ -26,6 +26,7 @@ for _ in range(60 * secs):
     g.em.step(); a = np.asarray(g.em.get_audio())
     if len(a): buf.append(a.copy())
 a = np.concatenate(buf).astype(np.int16)
-w = wave.open('/tmp/_song.wav', 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(int(g.em.get_audio_rate())); w.writeframes(a.tobytes()); w.close()
-subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', '/tmp/_song.wav', '-b:a', '160k', out], check=True)
-print('wrote', out)
+tmp = '/tmp/_song_%d.wav' % os.getpid()   # one per run: recordings made side by side must not share it
+w = wave.open(tmp, 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(int(g.em.get_audio_rate())); w.writeframes(a.tobytes()); w.close()
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', tmp, '-b:a', '160k', out], check=True)
+os.remove(tmp); print('wrote', out)
