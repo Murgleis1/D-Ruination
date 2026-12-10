@@ -21,6 +21,9 @@ DR_CUT_C := \
 
 # Pokemon Colosseum's program, sent to a GameCube on the link cable at the copyright screen (intro.c: DR_GAMECUBE_LINK).
 DR_CUT_DATA_ASM := \
+	data/multiboot_berry_glitch_fix.s \
+	data/mystery_gift.s \
+	data/mystery_event_script_cmd_table.s \
 	data/contest_ai_scripts.s \
 	data/multiboot_ereader.s \
 	data/multiboot_pokemon_colosseum.s
@@ -75,3 +78,60 @@ DR_CUT_C += \
 	src/trainer_hill.c \
 	src/ereader_helpers.c \
 	src/ereader_screen.c
+
+# Emerald's other leftovers (user 2026-12-10: "get rid of the non-essential leftovers that don't conflict with our
+# PokeLog and current chapter 1 material"). Checked: no map Dreamstone Ruination reaches and none of our code uses any
+# of them. Mauville's old man (bard music, storyteller, hipster, trader, giddy); the PokeNav and Match Call (nothing
+# gives the PokeNav); the union room, its chat and battles, the wireless status screen; the link minigames (Dodrio berry
+# picking, Pokemon Jump, berry crush); secret bases (decorations stay: shops, scripts, the trader and the PC use them); Mystery Gift, Mystery Events and Wonder News
+# (with the three data files above); Rayquaza's scenes, Mirage Tower, Faraway Island; record mixing, Lilycove's ladies,
+# Dewford's trends, the braille puzzles (the braille font stays: the text engine has it); Birch's starter bag (our lab has its own); the Ruby/Sapphire berry fix (with
+# multiboot_berry_glitch_fix.s above).
+# Kept: the PokeLog (dr_route_notes.c) and region_map.c, the HGSS Pokedex, trade.c (in-game trades), Safari mode,
+# mining, the cable car, mail's easy chat, the link cable club (its trade menu, which the union room held, now does
+# nothing; no cable club exists in Dreamstone Ruination's maps), the clock, title, intro and credits; the bookshelf,
+# trash-can, vase and shop-shelf scripts (check_furniture.inc).
+DR_CUT_C += \
+	src/bard_music.c \
+	src/mauville_old_man.c \
+	src/pokenav.c \
+	src/pokenav_list.c \
+	src/pokenav_main_menu.c \
+	src/pokenav_match_call_data.c \
+	src/pokenav_match_call_gfx.c \
+	src/pokenav_match_call_list.c \
+	src/pokenav_menu_handler.c \
+	src/pokenav_menu_handler_gfx.c \
+	src/pokenav_region_map.c \
+	src/match_call.c \
+	src/union_room.c \
+	src/union_room_battle.c \
+	src/union_room_chat.c \
+	src/union_room_player_avatar.c \
+	src/wireless_communication_status_screen.c \
+	src/dodrio_berry_picking.c \
+	src/pokemon_jump.c \
+	src/berry_crush.c \
+	src/secret_base.c \
+	src/mystery_gift.c \
+	src/mystery_gift_client.c \
+	src/mystery_gift_link.c \
+	src/mystery_gift_menu.c \
+	src/mystery_gift_scripts.c \
+	src/mystery_gift_server.c \
+	src/mystery_gift_view.c \
+	src/mystery_event_menu.c \
+	src/mystery_event_msg.c \
+	src/mystery_event_script.c \
+	src/wonder_news.c \
+	src/rayquaza_scene.c \
+	src/mirage_tower.c \
+	src/faraway_island.c \
+	src/record_mixing.c \
+	src/lilycove_lady.c \
+	src/dewford_trend.c \
+	src/braille_puzzles.c \
+	src/starter_choose.c \
+	src/berry_fix_program.c \
+	src/berry_fix_graphics.c \
+	src/multiboot.c

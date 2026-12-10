@@ -130,7 +130,7 @@ SECTIONS {
     {
         /* Dreamstone Ruination: multiboot_ereader.o and multiboot_pokemon_colosseum.o are left out of the build
            (dr_cut.mk); named here, the linker went on loading stale copies from the build folder. */
-        data/multiboot_berry_glitch_fix.o(.rodata);
+        /* data/multiboot_berry_glitch_fix.o: left out too (dr_cut.mk) */
     } > ROM =0
 
     gfx_data :

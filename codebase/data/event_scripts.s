@@ -458,7 +458,7 @@ gStdScripts_End::
 	.include "data/maps/TerraCave_End/scripts.inc"
 	.include "data/maps/AlteringCave/scripts.inc"
 	.include "data/maps/MeteorFalls_StevensCave/scripts.inc"
-	.include "data/scripts/shared_secret_base.inc"
+@	.include "data/scripts/shared_secret_base.inc"   @ Emerald leftover, left out (dr_cut.mk)
 	.include "data/maps/BattleColosseum_2P/scripts.inc"
 	.include "data/maps/TradeCenter/scripts.inc"
 	.include "data/maps/RecordCorner/scripts.inc"
@@ -706,7 +706,7 @@ EventScript_SetBrineyLocation_Route109::
 
 	.include "data/scripts/pkmn_center_nurse.inc"
 	.include "data/scripts/obtain_item.inc"
-	.include "data/scripts/record_mix.inc"
+@	.include "data/scripts/record_mix.inc"   @ Emerald leftover, left out (dr_cut.mk)
 	.include "data/scripts/pc.inc"
 	.include "data/scripts/dr_tavern.inc"
 	.include "data/scripts/dr_ambush.inc"
@@ -890,7 +890,7 @@ Common_EventScript_PlayerHandedOverTheItem::
 	.include "data/scripts/elite_four.inc"
 	.include "data/scripts/movement.inc"
 	.include "data/scripts/check_furniture.inc"
-	.include "data/text/record_mix.inc"
+@	.include "data/text/record_mix.inc"   @ Emerald leftover, left out (dr_cut.mk)
 	.include "data/text/pc.inc"
 	.include "data/text/pkmn_center_nurse.inc"
 	.include "data/text/mart_clerk.inc"
@@ -1122,7 +1122,7 @@ EventScript_VsSeekerChargingDone::
 	.include "data/scripts/abnormal_weather.inc"
 	.include "data/scripts/trainer_script.inc"
 	.include "data/scripts/berry_tree.inc"
-	.include "data/scripts/secret_base.inc"
+@	.include "data/scripts/secret_base.inc"   @ Emerald leftover, left out (dr_cut.mk)
 	.include "data/scripts/cable_club.inc"
 	.include "data/text/cable_club.inc"
 @	.include "data/scripts/contest_hall.inc"   @ contests, left out (dr_cut.mk)
@@ -1134,7 +1134,7 @@ EventScript_VsSeekerChargingDone::
 @	.include "data/scripts/interview.inc"   @ TV, left out (dr_cut.mk)
 @	.include "data/scripts/gabby_and_ty.inc"   @ TV, left out (dr_cut.mk)
 @	.include "data/text/pokemon_news.inc"   @ TV, left out (dr_cut.mk)
-	.include "data/scripts/mauville_man.inc"
+@	.include "data/scripts/mauville_man.inc"   @ Emerald leftover, left out (dr_cut.mk)
 	.include "data/scripts/field_move_scripts.inc"
 	.include "data/scripts/item_ball_scripts.inc"
 	.include "data/scripts/profile_man.inc"
@@ -1142,7 +1142,7 @@ EventScript_VsSeekerChargingDone::
 	.include "data/scripts/flash.inc"
 	.include "data/scripts/players_house.inc"
 @	.include "data/scripts/berry_blender.inc"   @ contests, left out (dr_cut.mk)
-	.include "data/text/mauville_man.inc"
+@	.include "data/text/mauville_man.inc"   @ Emerald leftover, left out (dr_cut.mk)
 	.include "data/text/trainers.inc"
 	.include "data/scripts/repel.inc"
 	.include "data/scripts/safari_zone.inc"
@@ -1155,7 +1155,7 @@ EventScript_VsSeekerChargingDone::
 	.include "data/text/shoal_cave.inc"
 	.include "data/text/check_furniture.inc"
 	.include "data/scripts/cave_hole.inc"
-	.include "data/scripts/lilycove_lady.inc"
+@	.include "data/scripts/lilycove_lady.inc"   @ Emerald leftover, left out (dr_cut.mk)
 	.include "data/text/match_call.inc"
 @	.include "data/scripts/apprentice.inc"   @ Battle Frontier, left out (dr_cut.mk)
 @	.include "data/text/apprentice.inc"   @ Battle Frontier, left out (dr_cut.mk)

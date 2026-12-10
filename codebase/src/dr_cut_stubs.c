@@ -35,6 +35,29 @@
 #include "string_util.h"
 #include "constants/characters.h"
 #include "constants/global.h"
+#include "berry_crush.h"
+#include "berry_fix_program.h"
+#include "dewford_trend.h"
+#include "dodrio_berry_picking.h"
+#include "faraway_island.h"
+#include "lilycove_lady.h"
+#include "main_menu.h"
+#include "match_call.h"
+#include "mauville_old_man.h"
+#include "mirage_tower.h"
+#include "mystery_event_menu.h"
+#include "mystery_event_script.h"
+#include "mystery_gift.h"
+#include "pokemon_jump.h"
+#include "rayquaza_scene.h"
+#include "record_mixing.h"
+#include "secret_base.h"
+#include "starter_choose.h"
+#include "title_screen.h"
+#include "union_room.h"
+#include "union_room_chat.h"
+#include "wonder_news.h"
+#include "braille_puzzles.h"
 
 // slot_machine.c kept 0x68 bytes in IWRAM. Holding that room here keeps everything after it where it was:
 // gSaveBlock1Ptr stays at 0x03006a08, which the playtest tools rely on.
@@ -346,3 +369,191 @@ void ValidateEReaderTrainer(void) { gSpecialVar_Result = TRUE; }   // TRUE: no v
 void ShowFrontierPass(void (*callback)(void)) { SetMainCallback2(callback); }
 void GoToBattlePyramidBagMenu(u8 location, void (*exitCallback)(void)) { SetMainCallback2(exitCallback); }
 void DisplayItemMessageInBattlePyramid(u8 taskId, const u8 *str, void (*callback)(u8 taskId)) {}
+
+// Emerald's other leftovers, left out of the build: no secret base, no Match Call, no Mauville old man, no Mirage
+// Tower or Faraway Island, no Mystery Gift or Wonder Card, no union room, no record mixing; checks asked every step or
+// map load (Match Call, Faraway Island's counter, Mirage Tower's glow, secret base entrances) answer as they do
+// anywhere outside those places. Screens that would open hand back: the PokeNav to the start menu, Mystery Gift and
+// Mystery Events to the main menu, the berry fix to the title, Birch's bag to the map.
+void BufferContestName(u8 *dest, u8 category) {}
+void BufferFavorLadyItemName(void) {}
+void BufferFavorLadyPlayerName(void) {}
+void BufferFavorLadyRequest(void) {}
+bool8 BufferQuizAuthorNameAndCheckIfLady(void) { return FALSE; }
+void BufferQuizCorrectAnswer(void) {}
+void BufferQuizPrizeItem(void) {}
+void BufferQuizPrizeName(void) {}
+void BufferTrendyPhraseString(void) {}
+bool16 BufferUnionRoomPlayerName(void) { return FALSE; }
+void CB2_ChooseStarter(void) { SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic); }
+void CB2_InitBerryFixProgram(void) { SetMainCallback2(CB2_InitTitleScreen); }
+void CB2_InitMysteryEventMenu(void) { SetMainCallback2(CB2_ReinitMainMenu); }
+void CB2_InitMysteryGift(void) { SetMainCallback2(CB2_ReinitMainMenu); }
+void CB2_InitPokeNav(void) { SetMainCallback2(CB2_ReturnToFieldWithOpenMenu); }
+void CB2_MysteryGiftEReader(void) { SetMainCallback2(CB2_ReinitMainMenu); }
+void CheckInteractedWithFriendsCushionDecor(void) {}
+void CheckInteractedWithFriendsDollDecor(void) {}
+void CheckInteractedWithFriendsFurnitureBottom(void) {}
+void CheckInteractedWithFriendsFurnitureMiddle(void) {}
+void CheckInteractedWithFriendsFurnitureTop(void) {}
+void CheckInteractedWithFriendsPosterDecor(void) {}
+void CheckInteractedWithFriendsSandOrnament(void) {}
+void CheckLeftFriendsSecretBase(void) {}
+void CheckPlayerHasSecretBase(void) {}
+bool8 CheckRelicanthWailord(void) { return FALSE; }
+void ClearAndLeaveSecretBase(void) {}
+void ClearMirageTowerPulseBlend(void) {}
+void ClearMirageTowerPulseBlendEffect(void) {}
+void ClearMysteryGift(void) {}
+void ClearQuizLadyPlayerAnswer(void) {}
+void ClearQuizLadyQuestionAndAnswer(void) {}
+void ClearSecretBases(void) {}
+void CopyCurSecretBaseOwnerName_StrVar1(void) {}
+u8 CreateTask_CreateTradeMenu(void) { return 0; }
+bool8 CurMapIsSecretBase(void) { return FALSE; }
+void DeclinedSecretBaseBattle(void) {}
+void DestroyMewEmergingGrassSprite(void) {}
+bool8 DidFavorLadyLikeItem(void) { return FALSE; }
+void DoBrailleDigEffect(void) {}
+void DoMirageTowerCeilingCrumble(void) {}
+void DoRayquazaScene(u8 animId, bool8 endEarly, void (*callback)(void)) { SetMainCallback2(callback); }
+void DoSealedChamberShakingEffect_Long(void) {}
+void DoSealedChamberShakingEffect_Short(void) {}
+void DrewSecretBaseBattle(void) {}
+void EnterNewlyCreatedSecretBase(void) {}
+void EnterSecretBase(void) {}
+u16 FavorLadyGetPrize(void) { return 0; }
+void FieldCallback_FavorLadyEnableScriptContexts(void) {}
+void FieldCallback_QuizLadyEnableScriptContexts(void) {}
+bool8 FldEff_UsePuzzleEffect(void) { return FALSE; }
+void GenerateGiddyLine(void) {}
+u8 GetContestLadyCategory(void) { return 0; }
+void GetContestLadyMonSpecies(void) {}
+void GetCurSecretBaseRegistrationValidity(void) {}
+u8 GetCurrentMauvilleOldMan(void) { return 0; }
+void GetDewfordHallPaintingNameIndex(void) {}
+u8 GetFavorLadyState(void) { return 0; }
+u32 GetMewMoveDirection(void) { return 0; }
+u16 *GetQuestionnaireWordsPtr(void) { return NULL; }
+u8 GetQuizAuthor(void) { return 0; }
+u8 GetQuizLadyState(void) { return 0; }
+s32 GetRematchIdxByTrainerIdx(s32 trainerIdx) { return 0; }
+u8 *GetSecretBaseMapName(u8 *dest) { return NULL; }
+void GetSecretBaseOwnerAndState(void) {}
+const u8 *GetSecretBaseTrainerLoseText(void) { return NULL; }
+void GetSecretBaseTypeInFrontOfPlayer(void) {}
+u16 GetStarterPokemon(u16 chosenStarterId) { return 0; }
+void GiddyShouldTellAnotherTale(void) {}
+bool8 HasAnotherPlayerGivenFavorLadyItem(void) { return FALSE; }
+void HasBardSongBeenChanged(void) {}
+void HasHipsterTaughtWord(void) {}
+bool8 HasPlayerGivenContestLadyPokeblock(void) { return FALSE; }
+bool8 HasStorytellerAlreadyRecorded(void) { return FALSE; }
+void HideSecretBaseDecorationSprites(void) {}
+void HipsterTryTeachWord(void) {}
+bool32 InUnionRoom(void) { return FALSE; }
+void InitDewfordTrend(void) {}
+void InitLilycoveLady(void) {}
+void InitMatchCallCounters(void) {}
+void InitSecretBaseAppearance(bool8 hidePC) {}
+void InitSecretBaseDecorationSprites(void) {}
+void InitSecretBaseVars(void) {}
+void InitUnionRoom(void) {}
+void InitUnionRoomChatRegisteredTexts(void) {}
+void IsCurSecretBaseOwnedByAnotherPlayer(void) {}
+void IsDodrioInParty(void) {}
+bool8 IsFavorLadyThresholdMet(void) { return FALSE; }
+bool32 IsMatchCallTaskActive(void) { return FALSE; }
+bool8 IsMewPlayingHideAndSeek(void) { return FALSE; }
+void IsPokemonJumpSpeciesInParty(void) {}
+bool8 IsQuizAnswerCorrect(void) { return FALSE; }
+bool8 IsQuizLadyWaitingForChallenger(void) { return FALSE; }
+bool32 IsSpeciesAllowedInPokemonJump(u16 species) { return FALSE; }
+void IsTrendyPhraseBoring(void) {}
+void LostSecretBaseBattle(void) {}
+void MoveOutOfSecretBase(void) {}
+void MoveOutOfSecretBaseFromOutside(void) {}
+u16 MysteryGift_GetCardStat(u32 stat) { return 0; }
+void MysteryGift_TryIncrementStat(u32 stat, u32 trainerId) {}
+bool8 ObjectEventIsFarawayIslandMew(struct ObjectEvent *objectEvent) { return FALSE; }
+void OpenPokeblockCaseForContestLady(void) {}
+void OpenPokenavForTutorial(void) {}
+void PlayBardSong(void) {}
+void PrepSecretBaseBattleFlags(void) {}
+void QuizLadyGetPlayerAnswer(void) {}
+void QuizLadyPickNewQuestion(void) {}
+void QuizLadyRecordCustomQuizData(void) {}
+void QuizLadySetCustomQuestion(void) {}
+void QuizLadySetWaitingForChallenger(void) {}
+void QuizLadyTakePrizeForCustomQuiz(void) {}
+void RecordMixingPlayerSpotTriggered(void) {}
+void ResetPokemonJumpRecords(void) {}
+void RunUnionRoom(void) {}
+void SaveBardSongLyrics(void) {}
+void Script_BufferContestLadyCategoryAndMonName(void) {}
+bool8 Script_DoesFavorLadyLikeItem(void) { return FALSE; }
+void Script_FavorLadyOpenBagMenu(void) {}
+void Script_GetCurrentMauvilleMan(void) {}
+void Script_GetLilycoveLadyId(void) {}
+void Script_QuizLadyOpenBagMenu(void) {}
+void Script_ResetUnionRoomTrade(void) {}
+void Script_StorytellerDisplayStory(void) {}
+bool8 Script_StorytellerInitializeRandomStat(void) { return FALSE; }
+bool8 SecretBaseMapPopupEnabled(void) { return FALSE; }
+void SecretBasePerStepCallback(u8 taskId) {}
+void SetBattledOwnerFromResult(void) {}
+void SetContestLadyGivenPokeblock(void) {}
+void SetCurSecretBaseIdFromPosition(const struct MapPosition *position, const struct MapEvents *events) {}
+void SetFavorLadyState_Complete(void) {}
+void SetHipsterTaughtWord(void) {}
+void SetLilycoveLadyGfx(void) {}
+void SetMatchCallRegisteredFlag(void) {}
+void SetMauvilleOldMan(void) {}
+void SetMauvilleOldManObjEventGfx(void) {}
+void SetMewAboveGrass(void) {}
+void SetMirageTowerVisibility(void) {}
+void SetMysteryEventScriptStatus(u32 status) {}
+void SetOccupiedSecretBaseEntranceMetatiles(struct MapEvents const *events) {}
+void SetPlayerSecretBase(void) {}
+void SetQuizLadyState_Complete(void) {}
+void SetQuizLadyState_GivePrize(void) {}
+void SetSecretBaseOwnerGfxId(void) {}
+void SetUpPuzzleEffectRegirock(void) {}
+void SetUpPuzzleEffectRegisteel(void) {}
+void SetUsingUnionRoomStartMenu(void) {}
+bool8 ShouldContestLadyShowGoOnAir(void) { return FALSE; }
+bool8 ShouldDoBrailleDigEffect(void) { return FALSE; }
+bool8 ShouldDoBrailleRegicePuzzle(void) { return FALSE; }
+bool8 ShouldDoBrailleRegirockEffect(void) { return FALSE; }
+void ShouldDoBrailleRegirockEffectOld(void) {}
+bool8 ShouldDoBrailleRegisteelEffect(void) { return FALSE; }
+bool8 ShouldMewShakeGrass(struct ObjectEvent *objectEvent) { return FALSE; }
+void ShowBerryCrushRankings(void) {}
+void ShowDodrioBerryPickingRecords(void) {}
+void ShowPokemonJumpRecords(void) {}
+void ShowSecretBaseDecorationMenu(void) {}
+void ShowSecretBaseRegistryMenu(void) {}
+void ShowWirelessCommunicationScreen(void) {}
+void StartMatchCallFromScript(const u8 *message) {}
+void StartMirageTowerDisintegration(void) {}
+void StartMirageTowerFossilFallAndSink(void) {}
+void StartMirageTowerShake(void) {}
+void StartPlayerDescendMirageTower(void) {}
+u8 StorytellerGetFreeStorySlot(void) { return 0; }
+void StorytellerStoryListMenu(void) {}
+bool8 StorytellerUpdateStat(void) { return FALSE; }
+void ToggleCurSecretBaseRegistry(void) {}
+void ToggleSecretBaseEntranceMetatile(void) {}
+void TryBecomeLinkLeader(void) {}
+void TryJoinLinkGroup(void) {}
+bool8 TrySetCurSecretBase(void) { return FALSE; }
+void TrySetCurSecretBaseIndex(void) {}
+bool8 TrySetTrendyPhrase(u16 *phrase) { return FALSE; }
+bool32 TryStartMatchCall(void) { return FALSE; }
+void TryStartMirageTowerPulseBlendEffect(void) {}
+void UpdateDewfordTrendPerDay(u16 days) {}
+void UpdateFarawayIslandStepCounter(void) {}
+bool32 ValidateSavedWonderCard(void) { return FALSE; }
+void WarpIntoSecretBase(const struct MapPosition *position, const struct MapEvents *events) {}
+void WonSecretBaseBattle(void) {}
+u16 WonderNews_GetRewardInfo(void) { return 0; }

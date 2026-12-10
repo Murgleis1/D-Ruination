@@ -1399,3 +1399,35 @@ TrainerHill_1F_EventScript_Lost::
 	end
 EventScript_TrainerHillTimer::
 	end
+
+@ Secret bases, left out of the build (dr_cut.mk): decorations, the field controls and Secret Power still name these.
+SecretBase_EventScript_CaveUseSecretPower::
+	end
+SecretBase_EventScript_CheckEntrance::
+	end
+SecretBase_EventScript_CushionInteract::
+	end
+SecretBase_EventScript_DollInteract::
+	end
+SecretBase_EventScript_InitDecorations::
+	end
+SecretBase_EventScript_PC::
+	end
+SecretBase_EventScript_PCCancel::
+	end
+SecretBase_EventScript_PutAwayDecoration::
+	end
+SecretBase_EventScript_RecordMixingPC::
+	end
+SecretBase_EventScript_SandOrnament::
+	end
+SecretBase_EventScript_SetDecoration::
+	end
+SecretBase_EventScript_ShieldOrToyTV::
+	end
+SecretBase_EventScript_ShrubUseSecretPower::
+	end
+SecretBase_EventScript_TreeUseSecretPower::
+	end
+SecretBase_MapScripts::
+	.byte 0
