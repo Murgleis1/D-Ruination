@@ -2281,8 +2281,8 @@ enum {
     CRY_PALAFIN_ZERO,
     CRY_PALAFIN_HERO,
 #endif //P_FAMILY_FINIZEN
+    CRY_VAROOM,     // Dreamstone Ruination: kept with the family off, Joustroll's placeholder cry
 #if P_FAMILY_VAROOM
-    CRY_VAROOM,
     CRY_REVAVROOM,
 #endif //P_FAMILY_VAROOM
 #if P_FAMILY_CYCLIZAR

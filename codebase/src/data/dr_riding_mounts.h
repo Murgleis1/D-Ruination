@@ -100,7 +100,9 @@ static const u32 sRidingFront_LycanrocMidnight[] = INCBIN_U32("graphics/object_e
 static const u32 sRidingFront_LycanrocDusk[] = INCBIN_U32("graphics/object_events/pics/riding/lycanroc_dusk_front.4bpp.lz");
 static const u32 sRidingFront_Mudbray[] = INCBIN_U32("graphics/object_events/pics/riding/mudbray_front.4bpp.lz");
 static const u32 sRidingFront_Mudsdale[] = INCBIN_U32("graphics/object_events/pics/riding/mudsdale_front.4bpp.lz");
+#if P_FAMILY_TYPE_NULL   // the family is off (user 2026-12-10)
 static const u32 sRidingFront_TypeNull[] = INCBIN_U32("graphics/object_events/pics/riding/type_null_front.4bpp.lz");
+#endif
 static const u32 sRidingFront_Solgaleo[] = INCBIN_U32("graphics/object_events/pics/riding/solgaleo_front.4bpp.lz");
 static const u32 sRidingFront_Stakataka[] = INCBIN_U32("graphics/object_events/pics/riding/stakataka_front.4bpp.lz");
 static const u32 sRidingFront_Dubwool[] = INCBIN_U32("graphics/object_events/pics/riding/dubwool_front.4bpp.lz");
@@ -232,7 +234,9 @@ static const struct DrRidingMount sDrRidingMounts[] =
     { SPECIES_LYCANROC_DUSK, 32, {{0, -12}, {0, -15}, {3, -4}}, sRidingFront_LycanrocDusk },
     { SPECIES_MUDBRAY, 32, {{-1, -8}, {-1, -8}, {1, -2}}, sRidingFront_Mudbray },
     { SPECIES_MUDSDALE, 32, {{-1, -14}, {-1, -13}, {3, -4}}, sRidingFront_Mudsdale },
+#if P_FAMILY_TYPE_NULL
     { SPECIES_TYPE_NULL, 32, {{-1, -11}, {-1, -16}, {2, -5}}, sRidingFront_TypeNull },
+#endif
     { SPECIES_SOLGALEO, 32, {{0, -17}, {0, -19}, {2, -8}}, sRidingFront_Solgaleo },
     { SPECIES_STAKATAKA, 32, {{0, -22}, {0, -20}, {3, -8}}, sRidingFront_Stakataka },
     { SPECIES_DUBWOOL, 32, {{-1, -11}, {-1, -12}, {3, -4}}, sRidingFront_Dubwool },

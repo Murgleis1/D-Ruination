@@ -120,7 +120,7 @@
 #define P_FAMILY_TAUROS                  P_GEN_1_POKEMON
 #define P_FAMILY_MAGIKARP                P_GEN_1_POKEMON
 #define P_FAMILY_LAPRAS                  P_GEN_1_POKEMON
-#define P_FAMILY_DITTO                   P_GEN_1_POKEMON
+#define P_FAMILY_DITTO                   FALSE  // Dreamstone Ruination: would not exist in Empire-era Cormoria (user 2026-12-10)
 #define P_FAMILY_EEVEE                   P_GEN_1_POKEMON
 #define P_FAMILY_PORYGON                 P_GEN_1_POKEMON
 #define P_FAMILY_OMANYTE                 P_GEN_1_POKEMON
@@ -234,7 +234,7 @@
 #define P_FAMILY_LILEEP                  P_GEN_3_POKEMON
 #define P_FAMILY_ANORITH                 P_GEN_3_POKEMON
 #define P_FAMILY_FEEBAS                  P_GEN_3_POKEMON
-#define P_FAMILY_CASTFORM                P_GEN_3_POKEMON
+#define P_FAMILY_CASTFORM                FALSE  // Dreamstone Ruination: would not exist in Empire-era Cormoria (user 2026-12-10)
 #define P_FAMILY_KECLEON                 P_GEN_3_POKEMON
 #define P_FAMILY_SHUPPET                 P_GEN_3_POKEMON
 #define P_FAMILY_DUSKULL                 P_GEN_3_POKEMON
@@ -289,7 +289,7 @@
 #define P_FAMILY_CARNIVINE               P_GEN_4_POKEMON
 #define P_FAMILY_FINNEON                 P_GEN_4_POKEMON
 #define P_FAMILY_SNOVER                  P_GEN_4_POKEMON
-#define P_FAMILY_ROTOM                   P_GEN_4_POKEMON
+#define P_FAMILY_ROTOM                   FALSE  // Dreamstone Ruination: would not exist in Empire-era Cormoria (user 2026-12-10)
 #define P_FAMILY_UXIE                    P_GEN_4_POKEMON
 #define P_FAMILY_MESPRIT                 P_GEN_4_POKEMON
 #define P_FAMILY_AZELF                   P_GEN_4_POKEMON
@@ -339,7 +339,7 @@
 #define P_FAMILY_YAMASK                  P_GEN_5_POKEMON
 #define P_FAMILY_TIRTOUGA                P_GEN_5_POKEMON
 #define P_FAMILY_ARCHEN                  P_GEN_5_POKEMON
-#define P_FAMILY_TRUBBISH                P_GEN_5_POKEMON
+#define P_FAMILY_TRUBBISH                FALSE  // Dreamstone Ruination: would not exist in Empire-era Cormoria (user 2026-12-10)
 #define P_FAMILY_ZORUA                   P_GEN_5_POKEMON
 #define P_FAMILY_MINCCINO                P_GEN_5_POKEMON
 #define P_FAMILY_GOTHITA                 P_GEN_5_POKEMON
@@ -450,7 +450,7 @@
 #define P_FAMILY_WIMPOD                  P_GEN_7_POKEMON
 #define P_FAMILY_SANDYGAST               P_GEN_7_POKEMON
 #define P_FAMILY_PYUKUMUKU               P_GEN_7_POKEMON
-#define P_FAMILY_TYPE_NULL               P_GEN_7_POKEMON
+#define P_FAMILY_TYPE_NULL               FALSE  // Dreamstone Ruination: would not exist in Empire-era Cormoria (user 2026-12-10)
 #define P_FAMILY_MINIOR                  P_GEN_7_POKEMON
 #define P_FAMILY_KOMALA                  P_GEN_7_POKEMON
 #define P_FAMILY_TURTONATOR              P_GEN_7_POKEMON
@@ -557,7 +557,7 @@
 #define P_FAMILY_WIGLETT                 P_GEN_9_POKEMON
 #define P_FAMILY_BOMBIRDIER              P_GEN_9_POKEMON
 #define P_FAMILY_FINIZEN                 P_GEN_9_POKEMON
-#define P_FAMILY_VAROOM                  P_GEN_9_POKEMON
+#define P_FAMILY_VAROOM                  FALSE  // Dreamstone Ruination: would not exist in Empire-era Cormoria (user 2026-12-10)
 #define P_FAMILY_CYCLIZAR                P_GEN_9_POKEMON
 #define P_FAMILY_ORTHWORM                P_GEN_9_POKEMON
 #define P_FAMILY_GLIMMET                 P_GEN_9_POKEMON

@@ -5804,11 +5804,12 @@ Cry_PalafinHero::
 	.incbin "sound/direct_sound_samples/cries/palafin_hero.bin"
 .endif @ P_FAMILY_FINIZEN
 
-.if P_FAMILY_VAROOM == TRUE
+@ Dreamstone Ruination: Varoom's cry is kept with the family off (Joustroll's placeholder cry)
 	.align 2
 Cry_Varoom::
 	.incbin "sound/direct_sound_samples/cries/varoom.bin"
 
+.if P_FAMILY_VAROOM == TRUE
 	.align 2
 Cry_Revavroom::
 	.incbin "sound/direct_sound_samples/cries/revavroom.bin"
