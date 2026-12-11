@@ -50,7 +50,7 @@ Rawst Berries and a Lum Berry, once.
 >
 > "Arceus bless the pair of you. Take these from the pantry, with my thanks."
 >
-> No: "Ah. The frost keeps them, then."
+> No: "Alas, I suppose I must get used to eating iced cabbage from now on." *(the user's line, 2026-12-11)*
 
 *Checked:* Chapter 1 has Fire-types to catch: Houndour (Hollow Hill), Hisuian Growlithe (Route 13) and the vigil's
 Litwick. Building this needs a small party-type check.
@@ -81,12 +81,14 @@ himself keeps his approved line and gives nothing.
 
 **1.5 The armourer.** After his approved line, once, the player chooses **body** (a **Muscle Band**) or **mind**
 (**Wise Glasses**). His line already calls you "varlet", so no insult here.
-> "The Order arms its friends. What matters more to you, strength of body or strength of mind?" (a choice: Body /
-> Mind)
+> "The Order arms its friends well, Rainhawk. What matters more to you, strength of body or strength of mind?" (a
+> choice: Body / Mind)
 >
-> Body: "A sword arm, then. Wear this, and strike harder."
+> Body: "A man of the blade, then. Wear this, and strike harder."
 >
-> Mind: "A thinker. Wear these, and see sharper."
+> Mind: "So you believe the pen is mightier than the sword? Wear these, and see with clarity beyond imagining."
+>
+> *(the user's lines, 2026-12-11)*
 
 **1.6 The barracks sleeper.** Talk to him three times and he pays you to go away with a **Potion**.
 > First: his approved line, unchanged.
@@ -179,7 +181,10 @@ Chapter 1 has five hidden items, and none is in a town. Every spot below is reac
 
 ---
 
-## Part 4. Things to do (pick any)
+## Part 4. Things to do
+
+**The user (2026-12-11): "I love all your ideas you mentioned in Part 4."** Two questions are still open: when to
+build 4.3, and 4.4's clash with the grave.
 
 **4.1 The skater's mitten (Upper Mirroh's pond).** The skating child, who lives by Lower Mirroh's little pond, has
 lost her mitten on the big frozen pond in Upper Mirroh's square. That pond is the ice below the chapel terrace and its
@@ -212,8 +217,26 @@ frame timer. **I'd hold it for Chapter 2's Citadel visit.**
 **4.4 Helga's treasure map. I'd drop it.** It would end at Alphonse's grave, which is "dug open, from below", a
 Revenant seed.
 
-**4.5 Glaive's note (from `ch1_big_picture.md`).** A note left for Osrid at the Mirroh Tavern after the Hollow Hill
-fight keeps the rival alive between his appearances. It's small. The note's text would be yours.
+**4.5 Glaive's note (the Mirroh Tavern), draft for review.** After the Hollow Hill fight, the Mirroh Tavern's barkeep
+hands it over the first time Osrid comes in.
+> *A folded note waits with the barkeep, sealed in plain wax. A soldier left it at first light, he says, and wouldn't
+> stay for breakfast.*
+>
+> "Alban. Blackthorn would not settle last night. He paced the hill road until dawn, growling at the spot where your
+> Pokémon stood, and I confess I slept no better. Train hard, and mind that mask of yours. When next we meet, I mean
+> to see what it hides.
+>
+> Glaive Valic, son of Gideon"
+>
+> Optional, Osrid after reading: **Prince Osrid:** "...Still the worst loser in the Empire."
+
+*Checked:*
+- **Who Glaive is:** a Northpoint man who insists on his full name with his father's ("Glaive Valic, son of Gideon").
+  Blackthorn is his shiny Bagon. He swore the Hollow Hill loss would be his only one. He doesn't know who Nomad is.
+- **The last line is the hook:** he means to see under the mask, and the player knows the face beneath it is the
+  friend whose funeral he speaks of.
+- **"Your Pokémon"** is used because the starter varies.
+- **No new places or plot.**
 
 ---
 
