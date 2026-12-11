@@ -98,60 +98,104 @@ DR_R13_Gareth::
 # 65 "data/maps/Route13/scripts.pory"
 	trainerbattle_single TRAINER_DR_R13_ADVENTURER_GARETH, DR_R13_Gareth_Text_0, DR_R13_Gareth_Text_1
 # 66 "data/maps/Route13/scripts.pory"
-	msgbox DR_R13_Gareth_Text_2, MSGBOX_AUTOCLOSE
+	msgbox DR_R13_Gareth_Text_2
+# 67 "data/maps/Route13/scripts.pory"
+	goto_if_unset FLAG_DR_GARETH_COIN, DR_R13_Gareth_2
+DR_R13_Gareth_1:
+# 78 "data/maps/Route13/scripts.pory"
+	closemessage
+# 79 "data/maps/Route13/scripts.pory"
+	release
 	end
+
+DR_R13_Gareth_2:
+# 68 "data/maps/Route13/scripts.pory"
+	msgbox DR_R13_Gareth_Text_3
+# 69 "data/maps/Route13/scripts.pory"
+	msgbox DR_R13_Gareth_Text_4
+# 70 "data/maps/Route13/scripts.pory"
+	speakername DR_R13_Gareth_Text_5
+# 71 "data/maps/Route13/scripts.pory"
+	msgbox DR_R13_Gareth_Text_6
+# 72 "data/maps/Route13/scripts.pory"
+	speakername NULL
+# 73 "data/maps/Route13/scripts.pory"
+	giveitem ITEM_RELIC_COPPER
+# 74 "data/maps/Route13/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq DR_R13_Gareth_4
+	goto DR_R13_Gareth_1
+
+DR_R13_Gareth_4:
+# 75 "data/maps/Route13/scripts.pory"
+	setflag FLAG_DR_GARETH_COIN
+	goto DR_R13_Gareth_1
 
 
 DR_R13_Maud::
-# 71 "data/maps/Route13/scripts.pory"
+# 84 "data/maps/Route13/scripts.pory"
 	trainerbattle_single TRAINER_DR_R13_BANDIT_MAUD, DR_R13_Maud_Text_0, DR_R13_Maud_Text_1
-# 72 "data/maps/Route13/scripts.pory"
+# 85 "data/maps/Route13/scripts.pory"
 	msgbox DR_R13_Maud_Text_2, MSGBOX_AUTOCLOSE
 	end
 
 
 DR_R13_MirrohTemplar::
-# 80 "data/maps/Route13/scripts.pory"
+# 93 "data/maps/Route13/scripts.pory"
 	lock
-# 81 "data/maps/Route13/scripts.pory"
+# 94 "data/maps/Route13/scripts.pory"
 	faceplayer
-# 82 "data/maps/Route13/scripts.pory"
+# 95 "data/maps/Route13/scripts.pory"
 	goto_if_set FLAG_DR_AMBROSE_MET, DR_R13_MirrohTemplar_2
-# 85 "data/maps/Route13/scripts.pory"
+# 98 "data/maps/Route13/scripts.pory"
 	msgbox DR_R13_MirrohTemplar_Text_1
 DR_R13_MirrohTemplar_1:
-# 87 "data/maps/Route13/scripts.pory"
+# 100 "data/maps/Route13/scripts.pory"
 	release
 	end
 
 DR_R13_MirrohTemplar_2:
-# 83 "data/maps/Route13/scripts.pory"
+# 96 "data/maps/Route13/scripts.pory"
 	msgbox DR_R13_MirrohTemplar_Text_0
 	goto DR_R13_MirrohTemplar_1
 
 
 DR_R13_MirrohTemplarGate::
-# 92 "data/maps/Route13/scripts.pory"
+# 105 "data/maps/Route13/scripts.pory"
 	goto_if_set FLAG_DR_AMBROSE_MET, DR_R13_MirrohTemplarGate_2
-# 95 "data/maps/Route13/scripts.pory"
+# 108 "data/maps/Route13/scripts.pory"
 	lockall
-# 96 "data/maps/Route13/scripts.pory"
+# 109 "data/maps/Route13/scripts.pory"
 	applymovement LOCALID_R13_MIRROH_TEMPLAR, DR_R13_MirrohTemplarGate_Movement_0
-# 97 "data/maps/Route13/scripts.pory"
+# 110 "data/maps/Route13/scripts.pory"
 	waitmovement 0
-# 98 "data/maps/Route13/scripts.pory"
+# 111 "data/maps/Route13/scripts.pory"
 	msgbox DR_R13_MirrohTemplar_Text_1
-# 99 "data/maps/Route13/scripts.pory"
+# 112 "data/maps/Route13/scripts.pory"
 	closemessage
-# 100 "data/maps/Route13/scripts.pory"
+# 113 "data/maps/Route13/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, DR_R13_TrailGate_Movement_1
-# 101 "data/maps/Route13/scripts.pory"
+# 114 "data/maps/Route13/scripts.pory"
 	waitmovement 0
-# 102 "data/maps/Route13/scripts.pory"
+# 115 "data/maps/Route13/scripts.pory"
 	releaseall
 	end
 
 DR_R13_MirrohTemplarGate_2:
+	end
+
+
+DR_R13_Stantler::
+# 122 "data/maps/Route13/scripts.pory"
+	lock
+# 123 "data/maps/Route13/scripts.pory"
+	playmoncry SPECIES_STANTLER, CRY_MODE_NORMAL
+# 124 "data/maps/Route13/scripts.pory"
+	msgbox DR_R13_Stantler_Text_0
+# 125 "data/maps/Route13/scripts.pory"
+	waitmoncry
+# 126 "data/maps/Route13/scripts.pory"
+	release
 	end
 
 
@@ -167,9 +211,9 @@ DR_R13_TrailGate_Movement_1:
 	walk_down
 	step_end
 
-# 96 "data/maps/Route13/scripts.pory"
+# 109 "data/maps/Route13/scripts.pory"
 DR_R13_MirrohTemplarGate_Movement_0:
-# 96 "data/maps/Route13/scripts.pory"
+# 109 "data/maps/Route13/scripts.pory"
 	face_right
 	step_end
 
@@ -212,8 +256,26 @@ DR_R13_Gareth_Text_2:
 	.string "guard. I mean to see the church first\l"
 	.string "and rest my feet.$"
 
-DR_R13_Maud_Text_0:
+DR_R13_Gareth_Text_3:
+# 68 "data/maps/Route13/scripts.pory"
+	.string "Meowth trots up and drops its rusted\n"
+	.string "coin in Osrid's hand.$"
+
+DR_R13_Gareth_Text_4:
+# 69 "data/maps/Route13/scripts.pory"
+	.string "Well! It never once let go of that for\n"
+	.string "me.$"
+
+DR_R13_Gareth_Text_5:
+# 70 "data/maps/Route13/scripts.pory"
+	.string "Nomad$"
+
+DR_R13_Gareth_Text_6:
 # 71 "data/maps/Route13/scripts.pory"
+	.string "...Thank you.$"
+
+DR_R13_Maud_Text_0:
+# 84 "data/maps/Route13/scripts.pory"
 	.string "You there, stop! I lost the rest of the\n"
 	.string "gang somewhere below the pass, and I\l"
 	.string "have not eaten since yesterday. Hand\l"
@@ -221,27 +283,33 @@ DR_R13_Maud_Text_0:
 	.string "pecked.$"
 
 DR_R13_Maud_Text_1:
-# 71 "data/maps/Route13/scripts.pory"
+# 84 "data/maps/Route13/scripts.pory"
 	.string "Curse it all! Staravia, come back here.$"
 
 DR_R13_Maud_Text_2:
-# 72 "data/maps/Route13/scripts.pory"
+# 85 "data/maps/Route13/scripts.pory"
 	.string "Rip will have my hide for wandering off.\n"
 	.string "Say nothing of me to the Marauders\l"
 	.string "down the road. I'll find my own way back\l"
 	.string "to them.$"
 
 DR_R13_MirrohTemplar_Text_0:
-# 83 "data/maps/Route13/scripts.pory"
+# 96 "data/maps/Route13/scripts.pory"
 	.string "So you've had your audience with the\n"
 	.string "Archbishop. Mind the ice on the\l"
 	.string "switchbacks; it's claimed better\l"
 	.string "climbers than either of us.$"
 
 DR_R13_MirrohTemplar_Text_1:
-# 85 "data/maps/Route13/scripts.pory"
+# 98 "data/maps/Route13/scripts.pory"
 	.string "Hold there, Rainhawk. The Archbishop\n"
 	.string "has asked to see you at the cathedral\l"
 	.string "before anyone sets foot on Mt. Mirroh.\l"
 	.string "Go and speak with him, and the trail will\l"
 	.string "still be here when you come back.$"
+
+DR_R13_Stantler_Text_0:
+# 124 "data/maps/Route13/scripts.pory"
+	.string "A Stantler stands in the snow, watching\n"
+	.string "you pass. Its antlers shimmer strangely\l"
+	.string "in the cold light.$"

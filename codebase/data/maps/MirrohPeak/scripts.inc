@@ -1403,6 +1403,20 @@ DR_MM_OswinFire::
 	end
 
 
+DR_Peak_Snorunt::
+# 846 "data/maps/MirrohPeak/scripts.pory"
+	lock
+# 847 "data/maps/MirrohPeak/scripts.pory"
+	playmoncry SPECIES_SNORUNT, CRY_MODE_NORMAL
+# 848 "data/maps/MirrohPeak/scripts.pory"
+	msgbox DR_Peak_Snorunt_Text_0
+# 849 "data/maps/MirrohPeak/scripts.pory"
+	waitmoncry
+# 850 "data/maps/MirrohPeak/scripts.pory"
+	release
+	end
+
+
 # 47 "data/maps/MirrohPeak/scripts.pory"
 MirrohPeak_EventScript_Viniel_Trigger0_Movement_0:
 # 47 "data/maps/MirrohPeak/scripts.pory"
@@ -2354,3 +2368,9 @@ DR_MM_Oswin_Text_2:
 	.string "back down to me whenever you need\l"
 	.string "mending. I will leave later when the\l"
 	.string "mountain is clear.$"
+
+DR_Peak_Snorunt_Text_0:
+# 848 "data/maps/MirrohPeak/scripts.pory"
+	.string "Snorunt sits as close to the campfire\n"
+	.string "as it dares, then shuffles back\l"
+	.string "whenever it starts to melt.$"

@@ -203,6 +203,22 @@
       "elevation": 5,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "DR_MM_Rubble"
+    },
+    {
+      "type": "hidden_item",
+      "x": 42,
+      "y": 35,
+      "elevation": 0,
+      "item": "ITEM_NEVER_MELT_ICE",
+      "flag": "FLAG_DR_ITEM_MM_NEVER_MELT_ICE"
+    },
+    {
+      "type": "hidden_item",
+      "x": 27,
+      "y": 18,
+      "elevation": 0,
+      "item": "ITEM_ICE_HEAL",
+      "flag": "FLAG_DR_ITEM_MM_ICE_HEAL"
     }
   ]
 }

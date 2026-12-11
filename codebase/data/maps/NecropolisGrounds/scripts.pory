@@ -9,7 +9,18 @@ script DR_MP_Keeper {
 }
 
 script DR_MP_Pilgrim {
-    msgbox(format("I walked here all the way from the capital to lay flowers for my grandmother. Every great family in the Empire has someone buried in the Necropolis. The Langerins tend them all."), MSGBOX_NPC)
+    lock
+    faceplayer
+    msgbox(format("I walked here all the way from the capital to lay flowers for my grandmother. Every great family in the Empire has someone buried in the Necropolis. The Langerins tend them all."))
+    if (!flag(FLAG_DR_PILGRIM_HERB)) {
+        msgbox(format("These are from the Langerins' own garden, for the graves. The keeper told me to give the last one to whoever looks most in need of it."))
+        giveitem(ITEM_REVIVAL_HERB)
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_PILGRIM_HERB)
+        }
+    }
+    closemessage
+    release
     end
 }
 
@@ -25,3 +36,14 @@ script DR_MP_Anselm {
     end
 }
 // ---- end of Mirroh people ----
+
+// ================= Chapter 1 value pass (docs/ch1_value_pass_beyond_pelluca.md v2; user 2026-12-11) =================
+
+script DR_NG_Duskull {
+    lock
+    playmoncry(SPECIES_DUSKULL, CRY_MODE_NORMAL)
+    msgbox(format("Duskull drifts between the headstones, pausing at each one as if reading the names."))
+    waitmoncry
+    release
+    end
+}

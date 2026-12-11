@@ -151,7 +151,27 @@ script DR_MP_Skater {
 }
 
 script DR_MP_Gardener {
-    msgbox(format("Frost took every cabbage in the row overnight. My grandfather kept a garden here for fifty winters and never lost a crop this early. The old folk blame the spirits of Hollow Hill and the young folk blame the bureaucrats who lead the Concordance, hah!"), MSGBOX_NPC)
+    lock
+    faceplayer
+    msgbox(format("Frost took every cabbage in the row overnight. My grandfather kept a garden here for fifty winters and never lost a crop this early. The old folk blame the spirits of Hollow Hill and the young folk blame the bureaucrats who lead the Concordance, hah!"))
+    if (!flag(FLAG_DR_GARDENER_THAWED)) {
+        setvar(VAR_0x8004, TYPE_FIRE)
+        special(DR_PartyHasType)
+        if (var(VAR_RESULT) == TRUE) {
+            msgbox(format("Is that a fire-breather at your heel? Would it warm my poor cabbages, just this once?"), MSGBOX_YESNO)
+            if (var(VAR_RESULT) == YES) {
+                msgbox(format("Osrid's Pokémon breathes over the frozen row. The cabbages steam and slump, then come back green."))
+                msgbox(format("Arceus bless the pair of you. Take these from the pantry, with my thanks."))
+                giveitem(ITEM_RAWST_BERRY, 2)
+                giveitem(ITEM_LUM_BERRY)
+                setflag(FLAG_DR_GARDENER_THAWED)
+            } else {
+                msgbox(format("Alas, I suppose I must get used to eating iced cabbage from now on."))
+            }
+        }
+    }
+    closemessage
+    release
     end
 }
 
@@ -165,3 +185,23 @@ script DR_MP_Townsman {
     end
 }
 // ---- end of Mirroh people ----
+
+// ================= Chapter 1 value pass (docs/ch1_value_pass_beyond_pelluca.md v2; user 2026-12-11) =================
+
+script DR_ML_Swinub {
+    lock
+    playmoncry(SPECIES_SWINUB, CRY_MODE_NORMAL)
+    msgbox(format("Swinub is rooting through the frozen cabbage rows. It seems to be having a better morning than the gardener."))
+    waitmoncry
+    release
+    end
+}
+
+script DR_ML_Cetoddle {
+    lock
+    playmoncry(SPECIES_CETODDLE, CRY_MODE_NORMAL)
+    msgbox(format("Cetoddle slides after the skating child on its belly, honking with delight."))
+    waitmoncry
+    release
+    end
+}

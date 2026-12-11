@@ -608,3 +608,4 @@ gSpecials::
 	def_special DrAmbush_Remove
 	def_special DR_WeighIn
 	def_special DR_WeighInBoard
+	def_special DR_PartyHasType

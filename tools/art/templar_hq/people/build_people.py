@@ -104,6 +104,74 @@ LINES = {
     20: ('DR_Storehouse_Quartermaster', None, True, "Grain, salt fish, lamp oil, candles. I count every sack each morning. Some jackanapes has been at the honey jars again. The winter stores must last until the passes thaw."),
 }
 SPECIAL = {
+    # ---- the value pass (docs/ch1_value_pass_beyond_pelluca.md v2; user 2026-12-11) ----
+    # the barracks sleeper: talk three times and he pays you a Potion to go away (VAR_TEMP_2 counts, per visit)
+    7: ('DR_Barracks_Sleeper', """script DR_Barracks_Sleeper {
+    lock
+    if (flag(FLAG_DR_SLEEPER_PAID)) {
+        msgbox(format("Zzz... no more onions... zzz..."))
+    } elif (var(VAR_TEMP_2) == 0) {
+        msgbox(format("Mmph... five more minutes, Sister... the bell hasn't rung yet..."))
+        setvar(VAR_TEMP_2, 1)
+    } elif (var(VAR_TEMP_2) == 1) {
+        msgbox(format("Mmmph. Go 'way. I've the dawn watch."))
+        setvar(VAR_TEMP_2, 2)
+    } else {
+        msgbox(format("Fine! Here, take this, and let a man sleep!"))
+        giveitem(ITEM_POTION)
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_SLEEPER_PAID)
+        }
+    }
+    release
+    end
+}
+"""),
+    # the armourer: strength of body (Muscle Band) or of mind (Wise Glasses), once; the user's lines
+    8: ('DR_Armoury_Armourer', """script DR_Armoury_Armourer {
+    lock
+    faceplayer
+    msgbox(format("Arms come to this room from every corner of the Empire. That halberd was forged in the capital, in Silversun itself, and those axes came all the way from Mt. Ceram. Keep your fingers off them, you varlet. That rack still wants oiling."))
+    if (!flag(FLAG_DR_ARMOURER_TOKEN)) {
+        message(format("The Order arms its friends well, Rainhawk. What matters more to you, strength of body or strength of mind?"))
+        waitmessage
+        dynmultichoice(20, 6, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "Body", "Mind")
+        if (var(VAR_RESULT) == 0) {
+            msgbox(format("A man of the blade, then. Wear this, and strike harder."))
+            giveitem(ITEM_MUSCLE_BAND)
+        } else {
+            msgbox(format("So you believe the pen is mightier than the sword? Wear these, and see with clarity beyond imagining."))
+            giveitem(ITEM_WISE_GLASSES)
+        }
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_ARMOURER_TOKEN)
+        }
+    }
+    release
+    end
+}
+"""),
+    # the scullion: help peel the onions, once, for 2 Oran Berries and a Pecha Berry
+    19: ('DR_Kitchen_Scullion', """script DR_Kitchen_Scullion {
+    lock
+    faceplayer
+    msgbox(format("Cook called me a ninnyhammer and gave me the onions again. Third day running. My eyes haven't stopped watering since matins."))
+    if (!flag(FLAG_DR_SCULLION_HELPED)) {
+        msgbox(format("Would you take a few off my hands? Cook will never know."), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            msgbox(format("Osrid peels onions until his eyes stream behind the mask."))
+            msgbox(format("You're a saint. Take these from the pantry. Cook only counts the turnips."))
+            giveitem(ITEM_ORAN_BERRY, 2)
+            giveitem(ITEM_PECHA_BERRY)
+            setflag(FLAG_DR_SCULLION_HELPED)
+        } else {
+            msgbox(format("My poor eyes..."))
+        }
+    }
+    release
+    end
+}
+"""),
     # the registry keeper: her awe at Loulan's Emergent chick the first time it (or its Braviary) is in the party
     17: ('DR_Registry_Keeper', """script DR_Registry_Keeper {
     lock

@@ -584,6 +584,20 @@ HollowHill_Burrow_7:
 	goto HollowHill_Burrow_1
 
 
+DR_HH_Phantump::
+# 341 "data/maps/HollowHill/scripts.pory"
+	lock
+# 342 "data/maps/HollowHill/scripts.pory"
+	playmoncry SPECIES_PHANTUMP, CRY_MODE_NORMAL
+# 343 "data/maps/HollowHill/scripts.pory"
+	msgbox DR_HH_Phantump_Text_0
+# 344 "data/maps/HollowHill/scripts.pory"
+	waitmoncry
+# 345 "data/maps/HollowHill/scripts.pory"
+	release
+	end
+
+
 # 94 "data/maps/HollowHill/scripts.pory"
 DR_HH_Gauntlet_Movement_0:
 # 94 "data/maps/HollowHill/scripts.pory"
@@ -1067,3 +1081,9 @@ HollowHill_Burrow_Text_2:
 HollowHill_Burrow_Text_3:
 # 325 "data/maps/HollowHill/scripts.pory"
 	.string "Crawl down into the burrow?$"
+
+DR_HH_Phantump_Text_0:
+# 343 "data/maps/HollowHill/scripts.pory"
+	.string "A small face peers out from the hollow\n"
+	.string "of a dead tree, then sinks back into the\l"
+	.string "dark.$"

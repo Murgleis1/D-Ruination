@@ -48,3 +48,34 @@ script DR_MP_Herald {
     end
 }
 // ---- end of Mirroh people ----
+
+// ================= Chapter 1 value pass (docs/ch1_value_pass_beyond_pelluca.md v2; user 2026-12-11) =================
+
+script DR_MU_Greavard {
+    lock
+    playmoncry(SPECIES_GREAVARD, CRY_MODE_NORMAL)
+    msgbox(format("Greavard is digging a hole of its own beside the gravedigger's. He hasn't the heart to tell it to stop."))
+    waitmoncry
+    if (!flag(FLAG_DR_GREAVARD_BONE)) {
+        msgbox(format("Greavard noses something out of its hole and drops it at Osrid's feet. Its tail is going like a flail."))
+        speakername("Nomad")
+        msgbox(format("...Thank you."))
+        speakername(NULL)
+        giveitem(ITEM_RARE_BONE)
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_GREAVARD_BONE)
+        }
+    }
+    closemessage
+    release
+    end
+}
+
+script DR_MU_Nosepass {
+    lock
+    playmoncry(SPECIES_NOSEPASS, CRY_MODE_NORMAL)
+    msgbox(format("Nosepass is sniffing around happily. The smell of delicious meat, freshly baked bread and roasted vegetable soup is wafting out from the nearby tavern!"))
+    waitmoncry
+    release
+    end
+}

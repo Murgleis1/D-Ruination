@@ -1,6 +1,7 @@
 mapscripts TemplarCitadel_MapScripts {
     MAP_SCRIPT_ON_TRANSITION {
         call(DR_Citadel_LoulanFlags)
+        call(DR_Citadel_GarethFlags)
     }
 }
 
@@ -165,3 +166,39 @@ script DR_Citadel_Pilgrim {
     end
 }
 // DR_CITADEL_PEOPLE end
+
+// ================= Chapter 1 value pass (docs/ch1_value_pass_beyond_pelluca.md v2; user 2026-12-11) =================
+
+script DR_Citadel_GarethFlags {
+    setflag(FLAG_DR_HIDE_CITADEL_GARETH)
+    if (defeated(TRAINER_DR_R13_ADVENTURER_GARETH)) {
+        clearflag(FLAG_DR_HIDE_CITADEL_GARETH)
+    }
+}
+
+script DR_Citadel_Gareth {
+    lock
+    faceplayer
+    msgbox(format("The church is grander than the songs make it. Meowth has been fishing in the fountain, I'm sorry to say. It wants you to have whatever it caught."))
+    if (!flag(FLAG_DR_GARETH_STARDUST)) {
+        msgbox(format("Meowth drops something glittering at Osrid's feet."))
+        speakername("Nomad")
+        msgbox(format("...Thank you."))
+        speakername(NULL)
+        giveitem(ITEM_STARDUST)
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_GARETH_STARDUST)
+        }
+    }
+    closemessage
+    release
+    end
+}
+
+script DR_Citadel_GarethMeowth {
+    lock
+    playmoncry(SPECIES_MEOWTH_GALAR, CRY_MODE_NORMAL)
+    waitmoncry
+    release
+    end
+}

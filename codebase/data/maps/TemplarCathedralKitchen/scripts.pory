@@ -16,7 +16,30 @@ script DR_Kitchen_Scullion {
     lock
     faceplayer
     msgbox(format("Cook called me a ninnyhammer and gave me the onions again. Third day running. My eyes haven't stopped watering since matins."))
+    if (!flag(FLAG_DR_SCULLION_HELPED)) {
+        msgbox(format("Would you take a few off my hands? Cook will never know."), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            msgbox(format("Osrid peels onions until his eyes stream behind the mask."))
+            msgbox(format("You're a saint. Take these from the pantry. Cook only counts the turnips."))
+            giveitem(ITEM_ORAN_BERRY, 2)
+            giveitem(ITEM_PECHA_BERRY)
+            setflag(FLAG_DR_SCULLION_HELPED)
+        } else {
+            msgbox(format("My poor eyes..."))
+        }
+    }
     release
     end
 }
 // DR_CITADEL_PEOPLE end
+
+// ================= Chapter 1 value pass (docs/ch1_value_pass_beyond_pelluca.md v2; user 2026-12-11) =================
+
+script DR_Kitchen_Lechonk {
+    lock
+    playmoncry(SPECIES_LECHONK, CRY_MODE_NORMAL)
+    msgbox(format("Lechonk sits by the turnip sack with an innocent look on its face. There are toothmarks on three of the turnips."))
+    waitmoncry
+    release
+    end
+}

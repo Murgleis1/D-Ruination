@@ -334,3 +334,14 @@ script HollowHill_Burrow {
     releaseall
     end
 }
+
+// ================= Chapter 1 value pass (docs/ch1_value_pass_beyond_pelluca.md v2; user 2026-12-11) =================
+
+script DR_HH_Phantump {
+    lock
+    playmoncry(SPECIES_PHANTUMP, CRY_MODE_NORMAL)
+    msgbox(format("A small face peers out from the hollow of a dead tree, then sinks back into the dark."))
+    waitmoncry
+    release
+    end
+}

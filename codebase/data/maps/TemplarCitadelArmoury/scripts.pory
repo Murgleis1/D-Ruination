@@ -9,6 +9,21 @@ script DR_Armoury_Armourer {
     lock
     faceplayer
     msgbox(format("Arms come to this room from every corner of the Empire. That halberd was forged in the capital, in Silversun itself, and those axes came all the way from Mt. Ceram. Keep your fingers off them, you varlet. That rack still wants oiling."))
+    if (!flag(FLAG_DR_ARMOURER_TOKEN)) {
+        message(format("The Order arms its friends well, Rainhawk. What matters more to you, strength of body or strength of mind?"))
+        waitmessage
+        dynmultichoice(20, 6, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "Body", "Mind")
+        if (var(VAR_RESULT) == 0) {
+            msgbox(format("A man of the blade, then. Wear this, and strike harder."))
+            giveitem(ITEM_MUSCLE_BAND)
+        } else {
+            msgbox(format("So you believe the pen is mightier than the sword? Wear these, and see with clarity beyond imagining."))
+            giveitem(ITEM_WISE_GLASSES)
+        }
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_ARMOURER_TOKEN)
+        }
+    }
     release
     end
 }

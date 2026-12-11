@@ -98,6 +98,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "WhiteSign_Route8_ToMtMirroh"
+    },
+    {
+      "type": "hidden_item",
+      "x": 24,
+      "y": 62,
+      "elevation": 0,
+      "item": "ITEM_ETHER",
+      "flag": "FLAG_DR_ITEM_MM_ETHER"
     }
   ]
 }

@@ -839,3 +839,14 @@ script DR_MM_OswinFire {
     end
 }
 // DR_MT_MIRROH_PEOPLE end
+
+// ================= Chapter 1 value pass (docs/ch1_value_pass_beyond_pelluca.md v2; user 2026-12-11) =================
+
+script DR_Peak_Snorunt {
+    lock
+    playmoncry(SPECIES_SNORUNT, CRY_MODE_NORMAL)
+    msgbox(format("Snorunt sits as close to the campfire as it dares, then shuffles back whenever it starts to melt."))
+    waitmoncry
+    release
+    end
+}

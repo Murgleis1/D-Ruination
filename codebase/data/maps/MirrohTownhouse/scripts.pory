@@ -4,7 +4,17 @@ mapscripts MirrohTownhouse_MapScripts {}
 // Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
 
 script DR_MP_OldSoldier {
-    msgbox(format("I served under Gideon Valic during the Sinnoh campaign when the Vizier of War was at his most tenacious. Sevii was after my time, but I heard what happened at the northern beaches.\pBy all accounts Boran Surge drove you lads hard there. A vile man, so they say... you are lucky to be alive."), MSGBOX_NPC)
+    lock
+    faceplayer
+    msgbox(format("I served under Gideon Valic during the Sinnoh campaign when the Vizier of War was at his most tenacious. Sevii was after my time, but I heard what happened at the northern beaches.\pBy all accounts Boran Surge drove you lads hard there. A vile man, so they say... you are lucky to be alive."))
+    if (!flag(FLAG_DR_OLD_SOLDIER_KIT)) {
+        msgbox(format("You carry yourself like one of Gideon's own. Take these from my old kit. His quartermaster never did ask for them back."))
+        giveitem(ITEM_X_ATTACK)
+        giveitem(ITEM_X_DEFENSE)
+        setflag(FLAG_DR_OLD_SOLDIER_KIT)
+    }
+    closemessage
+    release
     end
 }
 // ---- end of Mirroh people ----

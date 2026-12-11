@@ -101,3 +101,24 @@ script DR_Nave_Ambrose {
     waitstate
     end
 }
+
+// ================= Chapter 1 value pass (docs/ch1_value_pass_beyond_pelluca.md v2; user 2026-12-11) =================
+
+script DR_Nave_Eiscue {
+    lock
+    playmoncry(SPECIES_EISCUE, CRY_MODE_NORMAL)
+    waitmoncry
+    if (!flag(FLAG_DR_EISCUE_SNOWBALL)) {
+        msgbox(format("Eiscue waddles over and drops a Snowball at Osrid's feet. It looks very pleased with itself."))
+        speakername("Nomad")
+        msgbox(format("...For me? Thank you."))
+        speakername(NULL)
+        giveitem(ITEM_SNOWBALL)
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_EISCUE_SNOWBALL)
+        }
+        closemessage
+    }
+    release
+    end
+}

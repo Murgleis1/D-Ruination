@@ -68,6 +68,60 @@ DR_MP_Herald::
 	end
 
 
+DR_MU_Greavard::
+# 55 "data/maps/MirrohUpper/scripts.pory"
+	lock
+# 56 "data/maps/MirrohUpper/scripts.pory"
+	playmoncry SPECIES_GREAVARD, CRY_MODE_NORMAL
+# 57 "data/maps/MirrohUpper/scripts.pory"
+	msgbox DR_MU_Greavard_Text_0
+# 58 "data/maps/MirrohUpper/scripts.pory"
+	waitmoncry
+# 59 "data/maps/MirrohUpper/scripts.pory"
+	goto_if_unset FLAG_DR_GREAVARD_BONE, DR_MU_Greavard_2
+DR_MU_Greavard_1:
+# 69 "data/maps/MirrohUpper/scripts.pory"
+	closemessage
+# 70 "data/maps/MirrohUpper/scripts.pory"
+	release
+	end
+
+DR_MU_Greavard_2:
+# 60 "data/maps/MirrohUpper/scripts.pory"
+	msgbox DR_MU_Greavard_Text_1
+# 61 "data/maps/MirrohUpper/scripts.pory"
+	speakername DR_MP_Minstrel_Text_1
+# 62 "data/maps/MirrohUpper/scripts.pory"
+	msgbox DR_MU_Greavard_Text_2
+# 63 "data/maps/MirrohUpper/scripts.pory"
+	speakername NULL
+# 64 "data/maps/MirrohUpper/scripts.pory"
+	giveitem ITEM_RARE_BONE
+# 65 "data/maps/MirrohUpper/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq DR_MU_Greavard_4
+	goto DR_MU_Greavard_1
+
+DR_MU_Greavard_4:
+# 66 "data/maps/MirrohUpper/scripts.pory"
+	setflag FLAG_DR_GREAVARD_BONE
+	goto DR_MU_Greavard_1
+
+
+DR_MU_Nosepass::
+# 75 "data/maps/MirrohUpper/scripts.pory"
+	lock
+# 76 "data/maps/MirrohUpper/scripts.pory"
+	playmoncry SPECIES_NOSEPASS, CRY_MODE_NORMAL
+# 77 "data/maps/MirrohUpper/scripts.pory"
+	msgbox DR_MU_Nosepass_Text_0
+# 78 "data/maps/MirrohUpper/scripts.pory"
+	waitmoncry
+# 79 "data/maps/MirrohUpper/scripts.pory"
+	release
+	end
+
+
 DR_MP_Minstrel_Text_0:
 # 9 "data/maps/MirrohUpper/scripts.pory"
 	.string "{EMOJI_NOTE} The Rainhawk stood on Sevii sand, his\n"
@@ -135,3 +189,27 @@ DR_MP_Herald_Text_0:
 	.string "Necropolis. Challengers for the Trial\l"
 	.string "should take the Fiend's Gate on the\l"
 	.string "east side of the terrace.$"
+
+DR_MU_Greavard_Text_0:
+# 57 "data/maps/MirrohUpper/scripts.pory"
+	.string "Greavard is digging a hole of its own\n"
+	.string "beside the gravedigger's. He hasn't the\l"
+	.string "heart to tell it to stop.$"
+
+DR_MU_Greavard_Text_1:
+# 60 "data/maps/MirrohUpper/scripts.pory"
+	.string "Greavard noses something out of its\n"
+	.string "hole and drops it at Osrid's feet. Its\l"
+	.string "tail is going like a flail.$"
+
+DR_MU_Greavard_Text_2:
+# 62 "data/maps/MirrohUpper/scripts.pory"
+	.string "...Thank you.$"
+
+DR_MU_Nosepass_Text_0:
+# 77 "data/maps/MirrohUpper/scripts.pory"
+	.string "Nosepass is sniffing around happily.\n"
+	.string "The smell of delicious meat, freshly\l"
+	.string "baked bread and roasted vegetable\l"
+	.string "soup is wafting out from the nearby\l"
+	.string "tavern!$"

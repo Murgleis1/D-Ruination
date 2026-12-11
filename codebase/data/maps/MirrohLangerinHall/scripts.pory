@@ -4,7 +4,18 @@ mapscripts MirrohLangerinHall_MapScripts {}
 // Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
 
 script DR_MP_Steward {
-    msgbox(format("Lord Kimaris spends the winter months at the Necropolis and receives challengers in his private chamber across the frozen Lake of Lament beneath the Necropolis. His elder brothers, Dale and Gram, keep watch over the spectral firepits that bar the way.\pTownsfolk call them the lesser Langerins, but both are fine Trainers and most aspiring champions never even make it across the ice."), MSGBOX_NPC)
+    lock
+    faceplayer
+    msgbox(format("Lord Kimaris spends the winter months at the Necropolis and receives challengers in his private chamber across the frozen Lake of Lament beneath the Necropolis. His elder brothers, Dale and Gram, keep watch over the spectral firepits that bar the way.\pTownsfolk call them the lesser Langerins, but both are fine Trainers and most aspiring champions never even make it across the ice."))
+    if (flag(FLAG_BADGE01_GET) && !flag(FLAG_DR_STEWARD_TAG)) {
+        msgbox(format("Lord Kimaris wrote that you're to have the run of the house. He wrote that you'd want one of these as well. The House makes them for travellers on the Necropolis road."))
+        giveitem(ITEM_CLEANSE_TAG)
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_STEWARD_TAG)
+        }
+    }
+    closemessage
+    release
     end
 }
 

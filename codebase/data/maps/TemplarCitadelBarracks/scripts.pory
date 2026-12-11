@@ -16,7 +16,21 @@ script DR_Barracks_OffDuty {
 // 7. Sleeping Templar, in a bunk
 script DR_Barracks_Sleeper {
     lock
-    msgbox(format("Mmph... five more minutes, Sister... the bell hasn't rung yet..."))
+    if (flag(FLAG_DR_SLEEPER_PAID)) {
+        msgbox(format("Zzz... no more onions... zzz..."))
+    } elif (var(VAR_TEMP_2) == 0) {
+        msgbox(format("Mmph... five more minutes, Sister... the bell hasn't rung yet..."))
+        setvar(VAR_TEMP_2, 1)
+    } elif (var(VAR_TEMP_2) == 1) {
+        msgbox(format("Mmmph. Go 'way. I've the dawn watch."))
+        setvar(VAR_TEMP_2, 2)
+    } else {
+        msgbox(format("Fine! Here, take this, and let a man sleep!"))
+        giveitem(ITEM_POTION)
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_SLEEPER_PAID)
+        }
+    }
     release
     end
 }

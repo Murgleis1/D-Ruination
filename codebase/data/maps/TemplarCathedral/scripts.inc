@@ -162,6 +162,45 @@ DR_Nave_Ambrose_6:
 	goto DR_Nave_Ambrose_5
 
 
+DR_Nave_Eiscue::
+# 108 "data/maps/TemplarCathedral/scripts.pory"
+	lock
+# 109 "data/maps/TemplarCathedral/scripts.pory"
+	playmoncry SPECIES_EISCUE, CRY_MODE_NORMAL
+# 110 "data/maps/TemplarCathedral/scripts.pory"
+	waitmoncry
+# 111 "data/maps/TemplarCathedral/scripts.pory"
+	goto_if_unset FLAG_DR_EISCUE_SNOWBALL, DR_Nave_Eiscue_2
+DR_Nave_Eiscue_1:
+# 122 "data/maps/TemplarCathedral/scripts.pory"
+	release
+	end
+
+DR_Nave_Eiscue_2:
+# 112 "data/maps/TemplarCathedral/scripts.pory"
+	msgbox DR_Nave_Eiscue_Text_0
+# 113 "data/maps/TemplarCathedral/scripts.pory"
+	speakername DR_Nave_Eiscue_Text_1
+# 114 "data/maps/TemplarCathedral/scripts.pory"
+	msgbox DR_Nave_Eiscue_Text_2
+# 115 "data/maps/TemplarCathedral/scripts.pory"
+	speakername NULL
+# 116 "data/maps/TemplarCathedral/scripts.pory"
+	giveitem ITEM_SNOWBALL
+# 117 "data/maps/TemplarCathedral/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq DR_Nave_Eiscue_5
+DR_Nave_Eiscue_4:
+# 120 "data/maps/TemplarCathedral/scripts.pory"
+	closemessage
+	goto DR_Nave_Eiscue_1
+
+DR_Nave_Eiscue_5:
+# 118 "data/maps/TemplarCathedral/scripts.pory"
+	setflag FLAG_DR_EISCUE_SNOWBALL
+	goto DR_Nave_Eiscue_4
+
+
 # 88 "data/maps/TemplarCathedral/scripts.pory"
 DR_Nave_Ambrose_Movement_0:
 # 88 "data/maps/TemplarCathedral/scripts.pory"
@@ -367,3 +406,17 @@ DR_Nave_Ambrose_Text_4:
 	.string "Citadel cross this chamber before\l"
 	.string "supper, and I hold discretion in high\l"
 	.string "regard.$"
+
+DR_Nave_Eiscue_Text_0:
+# 112 "data/maps/TemplarCathedral/scripts.pory"
+	.string "Eiscue waddles over and drops a\n"
+	.string "Snowball at Osrid's feet. It looks very\l"
+	.string "pleased with itself.$"
+
+DR_Nave_Eiscue_Text_1:
+# 113 "data/maps/TemplarCathedral/scripts.pory"
+	.string "Nomad$"
+
+DR_Nave_Eiscue_Text_2:
+# 114 "data/maps/TemplarCathedral/scripts.pory"
+	.string "...For me? Thank you.$"
