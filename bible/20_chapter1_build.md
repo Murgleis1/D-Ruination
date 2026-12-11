@@ -20,7 +20,7 @@ Chapter 1 is the **western arm**: start → Route 11 → Hollow Hill → Mirroh 
 - **Public / cover mission:** learn what it means to be a true Pokémon Trainer and **earn all the Trial Badges**, so that Osrid — as Nomad Alban — can formally **challenge his sister Rhydia for the Championship** and, from that platform, safely **reveal his true identity** to the Empire (the Act-V unmasking arc — §5/§14).
 - **True / covert mission:** clandestinely recover the **9 Dreamstone Shards** (§9 — Dreamstone Shard Quest), competing against both surviving cults. *Umbra briefs this at **his** knowledge level — the operational plan (recover the 9 shards → Madame Roma reconstructs the Dreamstone → use it to disrupt the cults' revivals of Chien-Pao and Chi-Yu) — not the deep metaphysics, which he himself does not know (§1 — Cadmus knows only the "fairy-tale level").*
 
-Then the starter scene proper: three Poké-Ball-like objects on the table; Umbra gives a starter. Starters (§5): **Frigibax** (Dragon/Ice → Baxcalibur), **Teddiursa** (Blue Moon → Bloodmoon Ursaluna, Normal → Normal/Ground), **Tinkatink** (Fairy/Steel → Tinkaton).
+Then the starter scene proper: three Poké-Ball-like objects on the table; Umbra gives a starter. Starters (§5): **Frigibax** (Dragon/Ice → Baxcalibur), **Teddiursa** (Blue Moon → Bloodmoon Ursaluna, Ground/Normal at every stage), **Tinkatink** (Fairy/Steel → Tinkaton).
 
 **Beat 3 — Eden theft.** **Eden** steals the starter mechanically strongest against the player's choice (type-counter table, §5/§6). She plays a self-interested rogue; the stolen starter becomes her **permanent partner** for the whole game and the post-game marriage (§8, `[LOCKED v0.9.7]`). Explicit Silver/Crystal homage.
 
