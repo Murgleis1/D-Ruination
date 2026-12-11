@@ -56,8 +56,11 @@ def warp(g, mapname, x, y, settle=120):
     for _ in range(200):
         g.run(5)
         if _cb2(g) == ow: break
-    g.run(settle)
+    # (2026-12-11) put the heal location and money back as soon as the overworld is up, then settle. Restoring the
+    # state after the settle left the map's sprites (the player too) undrawn until the player first moved: on the
+    # Cathedral's rooms every screenshot taken straight after a warp showed an empty room.
     st = bytearray(g.state())
     st[heal:heal + 8] = old_heal; st[money:money + 4] = old_money
     g.restore(bytes(st))
+    g.run(settle)
     return _cb2(g) == ow
