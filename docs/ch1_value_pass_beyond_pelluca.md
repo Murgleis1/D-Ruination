@@ -247,7 +247,7 @@ After the Hollow Hill fight, the Mirroh Tavern's barkeep hands the note over the
 *Checked:*
 - **The hint** is true and timely. Kimaris's team carries three Will-O-Wisps, which halve a physical attacker's damage.
   That is the biggest difference between the three starters in Trial 1, where Frigibax and Tinkatink hit with their
-  bodies. Lugh says the same on the lake later, so Glaive's note warns the player before the Trial rather than in it.
+  bodies. Felix says the same on the lake later, so Glaive's note warns the player before the Trial rather than in it.
 - **"Solomonar"** is the bible's title for a Dragon master. Glaive becomes the first in more than 1,700 years (bible
   01, bible 03), so B plants his whole arc in one line, with the gloss "a true master of dragons" for players who don't
   know the word.
