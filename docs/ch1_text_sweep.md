@@ -93,6 +93,12 @@ The -ize words ("realizes", "materialized", in the finale) are acceptable Britis
 
 ## D. Style, for you to decide
 
+**Decided and applied (user 2026-12-10):** D1 "Marvellous!"; D2 Baradus keeps "success nor failure" (his foreign
+manner; "provocate" was already "provocation" from sweep 2); D3 "Empire" and "Order" capitalised in the 11 lines
+(the Library's "the Empire took his name" too; generic uses stay lowercase); D4 "shard" lowercase in speech, the
+narration and the Quest Log (the item's name and the step title "The First Shard" keep their capitals); D5 and D6
+left as they are. The people/scene generators carry the same text.
+
 - **D1. Modern words** (the rule we used in the slip): Finn's victory line opens "Mathematical!", which is modern
   slang. Proposal: "Marvellous!" Kimaris's stamp line (C, above) is the other one.
 - **D2. Baradus's grammar**: "A pointless attempt to provocate" ("provocate" isn't standard English) and "never a factor in

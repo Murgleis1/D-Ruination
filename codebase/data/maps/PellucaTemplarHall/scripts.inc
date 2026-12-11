@@ -1728,7 +1728,7 @@ DR_Finale_Chapel_Text_36:
 # 286 "data/maps/PellucaTemplarHall/scripts.pory"
 	.string "Then the Rainhawk ought not linger\n"
 	.string "here. He is seeking both Trials and\l"
-	.string "Shards, no? Your road lies east, young\l"
+	.string "shards, no? Your road lies east, young\l"
 	.string "man. Seek out the Ashland clan, on the\l"
 	.string "far side of the region.$"
 

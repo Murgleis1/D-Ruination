@@ -8,7 +8,7 @@
 mapscripts PellucaAcademyLibrary_MapScripts {}
 
 script DR_Lib_Founding {
-    msgbox(format("“The Founding of Cormoria.”\pIn the age before the Empire, when the tribes still wandered, a great darkness fell upon the land. A tribesman named Cormor went out against it with the beast Valkeerin at his side, and the darkness was driven from the world.\pFrom that deed he raised an empire, and the empire took his name.\pSomeone has written in the margin, in a cramped hand: “Proof?”"), MSGBOX_SIGN)
+    msgbox(format("“The Founding of Cormoria.”\pIn the age before the Empire, when the tribes still wandered, a great darkness fell upon the land. A tribesman named Cormor went out against it with the beast Valkeerin at his side, and the darkness was driven from the world.\pFrom that deed he raised an empire, and the Empire took his name.\pSomeone has written in the margin, in a cramped hand: “Proof?”"), MSGBOX_SIGN)
     end
 }
 

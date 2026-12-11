@@ -127,7 +127,7 @@ DR_Registry_Keeper_Text_0:
 
 DR_Registry_Keeper_Text_1:
 # 50 "data/maps/TemplarCathedralRegistry/scripts.pory"
-	.string "Every Braviary of the order hatches in\n"
+	.string "Every Braviary of the Order hatches in\n"
 	.string "this room and goes into my ledger. Mind\l"
 	.string "your fingers near the nests. The chicks\l"
 	.string "think everything is a worm.$"

@@ -298,7 +298,7 @@ script DR_MM_Corvin {
 }
 
 script DR_MM_Wystan {
-    trainerbattle_single(TRAINER_DR_MIRROH_SCHOLAR_WYSTAN, format("Mind where you tread! Some of these crystals were growing before the empire was founded. They're priceless!"), format("Oh, you made me drop my notes!"))
+    trainerbattle_single(TRAINER_DR_MIRROH_SCHOLAR_WYSTAN, format("Mind where you tread! Some of these crystals were growing before the Empire was founded. They're priceless!"), format("Oh, you made me drop my notes!"))
     msgbox(format("Those hooded invaders keep smashing the formations, hunting for something that sounds like a mineral. Barbaric beyond belief."), MSGBOX_AUTOCLOSE)
     end
 }

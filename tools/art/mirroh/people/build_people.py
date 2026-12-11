@@ -62,7 +62,7 @@ S = {
  19: ('DR_Tavern_Sage', None, None, 0),
  20: ('DR_Tavern_Caretaker', None, None, 0),
  21: ('DR_MP_Priest', None, None, 0),        # the vigil's priest: MirrohChapel/scripts.pory, above this block (2026-11-30)
- 22: ('DR_MP_TemplarSister', npc('DR_MP_TemplarSister', "Archbishop Ambrose sends two of us to Mirroh every winter to help Lord Kimaris with the dead. He holds Lord Kimaris in the highest regard of anyone in the empire. I'm grateful to be chosen."), None, 0),
+ 22: ('DR_MP_TemplarSister', npc('DR_MP_TemplarSister', "Archbishop Ambrose sends two of us to Mirroh every winter to help Lord Kimaris with the dead. He holds Lord Kimaris in the highest regard of anyone in the Empire. I'm grateful to be chosen."), None, 0),
  23: ('DR_MP_Mourner', npc('DR_MP_Mourner', "Every winter the Langerins read out the names of the dead. My father's epitaph will be at the end of the reading this year. I come here each day beforehand to sit with him a while."), None, 0),
  24: ('DR_MP_Steward', npc('DR_MP_Steward', "Lord Kimaris spends the winter months at the Necropolis and receives challengers in his private chamber across the frozen Lake of Lament beneath the Necropolis. His elder brothers, Dale and Gram, keep watch over the spectral firepits that bar the way.\\pTownsfolk call them the lesser Langerins, but both are fine Trainers and most aspiring champions never even make it across the ice."), None, 0),
  25: ('DR_MP_Maid', npc('DR_MP_Maid', "I clean this estate from top to bottom in spite of the fact that Lord Kimaris hasn't dined at home since autumn... we miss him during the winter months. He sleeps at the Necropolis more nights than not, I hear. Somebody has to keep the house fit for him when he eventually returns in early spring."), None, 0),
@@ -93,7 +93,7 @@ mart DR_MP_ShopStock {
  35: ('DR_MP_WoodWife', None, None, 0),         # the Deliklaws quest's: MirrohSnowyHouse/scripts.pory, above this block
  30: ('DR_MP_OldSoldier', npc('DR_MP_OldSoldier', "I served under Gideon Valic during the Sinnoh campaign when the Vizier of War was at his most tenacious. Sevii was after my time, but I heard what happened at the northern beaches.\\pBy all accounts Boran Surge drove you lads hard there. A vile man, so they say... you are lucky to be alive."), None, 0),
  31: ('DR_MP_Keeper', npc('DR_MP_Keeper', "Beyond this door lies the Lake of Lament. Four bonfires stand cold on the ice below, and Lord Kimaris's chamber opens to the Trainer who lights them all."), None, 0),
- 32: ('DR_MP_Pilgrim', npc('DR_MP_Pilgrim', "I walked here all the way from the capital to lay flowers for my grandmother. Every great family in the empire has someone buried in the Necropolis. The Langerins tend them all."), None, 0),
+ 32: ('DR_MP_Pilgrim', npc('DR_MP_Pilgrim', "I walked here all the way from the capital to lay flowers for my grandmother. Every great family in the Empire has someone buried in the Necropolis. The Langerins tend them all."), None, 0),
  33: ('DR_MP_Morwen', trainer('DR_MP_Morwen', 'TRAINER_DR_NECRO_WITCH_MORWEN',
      "My Ghosts have been whispering to me since you arrived in town. Let's see what your Pokémon make of them.",
      "You are rather fearless. That's admirable.",

@@ -96,7 +96,7 @@ ONE_PORY = ''.join([
             "We've turned over every rock from here to the bridges. Whatever it is, it's well hidden. Not that it "
             "matters now..."),
     trainer('Wystan', 'TRAINER_DR_MIRROH_SCHOLAR_WYSTAN',
-            "Mind where you tread! Some of these crystals were growing before the empire was founded. They're "
+            "Mind where you tread! Some of these crystals were growing before the Empire was founded. They're "
             "priceless!", "Oh, you made me drop my notes!",
             "Those hooded invaders keep smashing the formations, hunting for something that sounds like a mineral. "
             "Barbaric beyond belief."),

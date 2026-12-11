@@ -43,7 +43,7 @@ DR_MP_Pilgrim_Text_0:
 	.string "I walked here all the way from the\n"
 	.string "capital to lay flowers for my\l"
 	.string "grandmother. Every great family in the\l"
-	.string "empire has someone buried in the\l"
+	.string "Empire has someone buried in the\l"
 	.string "Necropolis. The Langerins tend them all.$"
 
 DR_MP_Morwen_Text_0:

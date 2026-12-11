@@ -187,7 +187,7 @@ DR_MP_Shopkeeper_Text_1:
 
 DR_EggSalesman_Text_0:
 # 39 "data/maps/MirrohSpecialtyShop/scripts.pory"
-	.string "Eggs from every corner of the empire,\n"
+	.string "Eggs from every corner of the Empire,\n"
 	.string "traveller, gathered by my own hand.\l"
 	.string "Every one comes from champion stock\l"
 	.string "and hatches strong as an ox. Name the\l"

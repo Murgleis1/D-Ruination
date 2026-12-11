@@ -509,7 +509,7 @@ script DR_Slip_Ambush {
     playse(SE_M_DETECT)
     fadescreenspeed(FADE_TO_WHITE, 4)
     fadescreenspeed(FADE_FROM_WHITE, 4)
-    msgbox(format("The altar blazed with the Shard's light!"))
+    msgbox(format("The altar blazed with the shard's light!"))
     closemessage
     applymovement(7, moves(face_left))
     waitmovement(0)

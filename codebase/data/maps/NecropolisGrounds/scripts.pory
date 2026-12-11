@@ -9,7 +9,7 @@ script DR_MP_Keeper {
 }
 
 script DR_MP_Pilgrim {
-    msgbox(format("I walked here all the way from the capital to lay flowers for my grandmother. Every great family in the empire has someone buried in the Necropolis. The Langerins tend them all."), MSGBOX_NPC)
+    msgbox(format("I walked here all the way from the capital to lay flowers for my grandmother. Every great family in the Empire has someone buried in the Necropolis. The Langerins tend them all."), MSGBOX_NPC)
     end
 }
 

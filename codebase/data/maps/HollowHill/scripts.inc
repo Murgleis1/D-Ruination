@@ -781,8 +781,8 @@ DR_HH_Finn_Text_0:
 
 DR_HH_Finn_Text_1:
 # 31 "data/maps/HollowHill/scripts.pory"
-	.string "Mathematical! You fight like a hero out\n"
-	.string "of the old songs.$"
+	.string "Marvellous! You fight like a hero out of\n"
+	.string "the old songs.$"
 
 DR_HH_Finn_Text_2:
 # 32 "data/maps/HollowHill/scripts.pory"
@@ -1011,7 +1011,7 @@ DR_HH_Glaive_Text_14:
 # 287 "data/maps/HollowHill/scripts.pory"
 	.string "Blackthorn knows that smell. That\n"
 	.string "hammer's kin have hunted dragons in the\l"
-	.string "deep desert since before the empire\l"
+	.string "deep desert since before the Empire\l"
 	.string "had a name.\p"
 	.string "Do not fear it, Blackthorn... shatter\n"
 	.string "your natural enemy!$"

@@ -2101,7 +2101,7 @@ DR_MM_Garrick_Text_1:
 DR_MM_Garrick_Text_2:
 # 512 "data/maps/MirrohPeak/scripts.pory"
 	.string "He has the girl at the peak. You'll be\n"
-	.string "too late. We'll find the Shard soon\l"
+	.string "too late. We'll find the shard soon\l"
 	.string "enough too!$"
 
 DR_MM_Rowena_Text_0:

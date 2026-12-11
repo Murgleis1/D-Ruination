@@ -28,7 +28,7 @@ script HollowHill_EventScript_ToMirroh19 {
 // Lines: docs/route11_hollowhill_draft.md §3 (approved by the user 2026-11-27, with the user's own tweaks).
 
 script DR_HH_Finn {
-    trainerbattle_single(TRAINER_DR_HH_ADVENTURER_FINN, format("Hail, masked one! Jake and I have sworn to rid Hollow Hill of every fell thing that haunts it, and you look foul enough to start with. En garde!"), format("Mathematical! You fight like a hero out of the old songs."))
+    trainerbattle_single(TRAINER_DR_HH_ADVENTURER_FINN, format("Hail, masked one! Jake and I have sworn to rid Hollow Hill of every fell thing that haunts it, and you look foul enough to start with. En garde!"), format("Marvellous! You fight like a hero out of the old songs."))
     msgbox(format("Jake and I have been hunting for whatever made these webs. We've seen so many all over the Hill... yet never whatever spun them. I'm starting to hope we never do."), MSGBOX_AUTOCLOSE)
     end
 }
@@ -284,7 +284,7 @@ script DR_HH_Glaive {
         msgbox(format("Is that... a Frigibax? By the stars... What an auspicious battle this will be, worthy of a new legend.\pRaise it well, Rainhawk... dragons only serve the strongest. Now let us clash, drake to drake!"))
     } elif (var(VAR_UNUSED_0x4083) == 3) {     // Tinkatink
         showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEGATIVE)
-        msgbox(format("Blackthorn knows that smell. That hammer's kin have hunted dragons in the deep desert since before the empire had a name.\pDo not fear it, Blackthorn... shatter your natural enemy!"))
+        msgbox(format("Blackthorn knows that smell. That hammer's kin have hunted dragons in the deep desert since before the Empire had a name.\pDo not fear it, Blackthorn... shatter your natural enemy!"))
     } else {                                    // Teddiursa
         msgbox(format("What a curious looking Teddiursa you have there. We will have to see how it holds up against true power. Crush it, Blackthorn!"))
     }

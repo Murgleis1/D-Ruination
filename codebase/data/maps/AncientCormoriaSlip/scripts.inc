@@ -1559,7 +1559,7 @@ DR_Slip_Ambush_Text_14:
 
 DR_Slip_Ambush_Text_15:
 # 512 "data/maps/AncientCormoriaSlip/scripts.pory"
-	.string "The altar blazed with the Shard's light!$"
+	.string "The altar blazed with the shard's light!$"
 
 DR_Slip_Ambush_Text_16:
 # 518 "data/maps/AncientCormoriaSlip/scripts.pory"

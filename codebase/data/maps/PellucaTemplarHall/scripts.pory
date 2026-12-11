@@ -283,7 +283,7 @@ script DR_Finale_Chapel {
     speakername(NULL)
     showportrait(PORTRAIT_AMBROSE, PORTRAIT_EXPR_NEUTRAL)
     speakername("Ambrose")
-    msgbox(format("Then the Rainhawk ought not linger here. He is seeking both Trials and Shards, no? Your road lies east, young man. Seek out the Ashland clan, on the far side of the region."))
+    msgbox(format("Then the Rainhawk ought not linger here. He is seeking both Trials and shards, no? Your road lies east, young man. Seek out the Ashland clan, on the far side of the region."))
     closemessage
     hideportrait
     speakername(NULL)

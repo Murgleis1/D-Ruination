@@ -101,7 +101,7 @@ def chapel():
     o += say('Cadmus', "Both of them are competing for a whole Dreamstone, and I can think of only one reason why. I believe they both mean to use it as a catalyst. They are rival orders, seeking to revive different but perhaps related primordial evils.")
     o += say('Cadmus', "Why they compete instead of cooperating, the nature of these evils, the ends these cults seek in the aftermath of such catastrophes... there is so much we need to learn, and I fear our window to learn it is already narrowing.")
     # the road east
-    o += say('Ambrose', "Then the Rainhawk ought not linger here. He is seeking both Trials and Shards, no? Your road lies east, young man. Seek out the Ashland clan, on the far side of the region.")
+    o += say('Ambrose', "Then the Rainhawk ought not linger here. He is seeking both Trials and shards, no? Your road lies east, young man. Seek out the Ashland clan, on the far side of the region.")
     o += say('Cadmus', "I agree. And should your road take you up Mt. Ceram, through the labyrinth beneath it and on toward the deserts beyond... we may be able to kill two Staraptor with one stone.", 'SMILE')
     # Cadmus to Ambrose and Kimaris
     o += say('Cadmus', "As for you two... the time is coming when we must deal with these usurpers. But that time is not today.")

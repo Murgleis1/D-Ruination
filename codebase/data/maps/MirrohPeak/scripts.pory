@@ -509,7 +509,7 @@ raw `
 
 script DR_MM_Garrick {
     trainerbattle_single(TRAINER_DR_MIRROH_ACOLYTE_GARRICK, format("Stubborn, aren't you? The Cardinal said you'd come. I said you'd never make it this far."), format("How...?"))
-    msgbox(format("He has the girl at the peak. You'll be too late. We'll find the Shard soon enough too!"), MSGBOX_AUTOCLOSE)
+    msgbox(format("He has the girl at the peak. You'll be too late. We'll find the shard soon enough too!"), MSGBOX_AUTOCLOSE)
     end
 }
 

@@ -225,7 +225,7 @@ script DR_MC_Morning {
 // Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision, 2026-11-29).
 
 script DR_MP_TemplarSister {
-    msgbox(format("Archbishop Ambrose sends two of us to Mirroh every winter to help Lord Kimaris with the dead. He holds Lord Kimaris in the highest regard of anyone in the empire. I'm grateful to be chosen."), MSGBOX_NPC)
+    msgbox(format("Archbishop Ambrose sends two of us to Mirroh every winter to help Lord Kimaris with the dead. He holds Lord Kimaris in the highest regard of anyone in the Empire. I'm grateful to be chosen."), MSGBOX_NPC)
     end
 }
 

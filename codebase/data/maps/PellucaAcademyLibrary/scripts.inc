@@ -164,7 +164,7 @@ DR_Lib_Founding_Text_0:
 	.string "beast Valkeerin at his side, and the\l"
 	.string "darkness was driven from the world.\p"
 	.string "From that deed he raised an empire, and\n"
-	.string "the empire took his name.\p"
+	.string "the Empire took his name.\p"
 	.string "Someone has written in the margin, in a\n"
 	.string "cramped hand: “Proof?”$"
 

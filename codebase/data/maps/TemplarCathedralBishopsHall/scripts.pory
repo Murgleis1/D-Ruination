@@ -6,7 +6,7 @@ mapscripts TemplarCathedralBishopsHall_MapScripts {}
 script DR_Bishops_Elder {
     lock
     faceplayer
-    msgbox(format("The Archbishop carries the whole order on his shoulders these days. We counsel him as best we can. Arceus grant him clear sight."))
+    msgbox(format("The Archbishop carries the whole Order on his shoulders these days. We counsel him as best we can. Arceus grant him clear sight."))
     release
     end
 }
@@ -15,7 +15,7 @@ script DR_Bishops_Elder {
 script DR_Bishops_Smiling {
     lock
     faceplayer
-    msgbox(format("Come up from Mirroh, have you? You'll be wanting the mountain next, I expect. Vizier Silas Moray sends the order a gift every season. Such a generous friend to us."))
+    msgbox(format("Come up from Mirroh, have you? You'll be wanting the mountain next, I expect. Vizier Silas Moray sends the Order a gift every season. Such a generous friend to us."))
     release
     end
 }

@@ -686,7 +686,7 @@ DR_MP_TemplarSister_Text_0:
 	.string "Mirroh every winter to help Lord Kimaris\l"
 	.string "with the dead. He holds Lord Kimaris in\l"
 	.string "the highest regard of anyone in the\l"
-	.string "empire. I'm grateful to be chosen.$"
+	.string "Empire. I'm grateful to be chosen.$"
 
 DR_MP_Mourner_Text_0:
 # 233 "data/maps/MirrohChapel/scripts.pory"

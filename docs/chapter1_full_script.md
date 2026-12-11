@@ -602,7 +602,7 @@ He was wild, half-starved, and angrier than I was. But neither of us has ever lo
 
 Raise it well, Rainhawk... dragons only serve the strongest. Now let us clash, drake to drake!
 
-**Glaive:** Blackthorn knows that smell. That hammer's kin have hunted dragons in the deep desert since before the empire had a name.
+**Glaive:** Blackthorn knows that smell. That hammer's kin have hunted dragons in the deep desert since before the Empire had a name.
 
 Do not fear it, Blackthorn... shatter your natural enemy!
 
@@ -910,7 +910,7 @@ You think you know the power of true sorcery? You're in for a rude awakening.
 
 *Osrid held the Dreamstone Shard out toward the altar.*
 
-*The altar blazed with the Shard's light!*
+*The altar blazed with the shard's light!*
 
 **Kimaris:** Oh, for Giratina's sake, here the blasted light comes again! Rainhawk, grab the girl tight and hold on to me!
 
@@ -978,7 +978,7 @@ You think you know the power of true sorcery? You're in for a rude awakening.
 
 **Cadmus:** Why they compete instead of cooperating, the nature of these evils, the ends these cults seek in the aftermath of such catastrophes... there is so much we need to learn, and I fear our window to learn it is already narrowing.
 
-**Ambrose:** Then the Rainhawk ought not linger here. He is seeking both Trials and Shards, no? Your road lies east, young man. Seek out the Ashland clan, on the far side of the region.
+**Ambrose:** Then the Rainhawk ought not linger here. He is seeking both Trials and shards, no? Your road lies east, young man. Seek out the Ashland clan, on the far side of the region.
 
 **Cadmus:** I agree. And should your road take you up Mt. Ceram, through the labyrinth beneath it and on toward the deserts beyond... we may be able to kill two Staraptor with one stone.
 

@@ -236,7 +236,7 @@ script DR_MM_%s {
 PEAK_PORY = ''.join([
     trainer('Garrick', 'TRAINER_DR_MIRROH_ACOLYTE_GARRICK',
             "Stubborn, aren't you? The Cardinal said you'd come. I said you'd never make it this far.", "How...?",
-            "He has the girl at the peak. You'll be too late. We'll find the Shard soon enough too!"),
+            "He has the girl at the peak. You'll be too late. We'll find the shard soon enough too!"),
     trainer('Rowena', 'TRAINER_DR_MIRROH_ACOLYTE_ROWENA',
             "The offering is nearly ready, cur. You'll not set foot on the summit while I stand.",
             "Forgive me, Cardinal...", "Go on, then. Your number is up."),

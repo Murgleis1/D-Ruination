@@ -89,14 +89,14 @@ LINES = {
     5: ('DR_Citadel_Pilgrim', None, True, "I walked up from Mirroh to pray at the four statues. My knees will tell me about it for a week. They say the Archbishop himself blesses this water each spring."),
     6: ('DR_Barracks_OffDuty', None, True, "Third watch tonight on the Route 15 line. Nobody tells us what happened down there. Our orders are to turn back everyone, merchants included."),
     7: ('DR_Barracks_Sleeper', None, False, "Mmph... five more minutes, Sister... the bell hasn't rung yet..."),
-    8: ('DR_Armoury_Armourer', None, True, "Arms come to this room from every corner of the empire. That halberd was forged in the capital, in Silversun itself, and those axes came all the way from Mt. Ceram. Keep your fingers off them, you varlet. That rack still wants oiling."),
+    8: ('DR_Armoury_Armourer', None, True, "Arms come to this room from every corner of the Empire. That halberd was forged in the capital, in Silversun itself, and those axes came all the way from Mt. Ceram. Keep your fingers off them, you varlet. That rack still wants oiling."),
     9: ('DR_WatchHouse_Captain', None, True, "The watch writes down every soul who comes through the arch. Your name is in the book now too, traveller. Word is there are Marauders camped below the pass, the thieving curs. The road gets a second patrol after dark."),
     10: ('DR_Nave_Priest', None, True, "Peace be with you, child. These walls were raised in Arceus's own colours. Sit as long as you like. The Archbishop leads vespers when his duties allow."),
     11: ('DR_Nave_Pilgrim', None, False, "Shh. I'm counting the panes in the rose window. I've lost my place twice now."),
     12: ('DR_Nave_Cleric', None, True, "The offices lie off the cloister walks either side. The registry is noisy, I warn you. The Braviaries shriek something terrible at feeding time."),
     13: ('DR_Study_Clerk', None, True, "His Grace is away from the Citadel and left word that his letters must wait for him. I can take a message. The pile on his desk is already taller than I am."),
-    14: ('DR_Bishops_Elder', None, True, "The Archbishop carries the whole order on his shoulders these days. We counsel him as best we can. Arceus grant him clear sight."),
-    15: ('DR_Bishops_Smiling', None, True, "Come up from Mirroh, have you? You'll be wanting the mountain next, I expect. Vizier Silas Moray sends the order a gift every season. Such a generous friend to us."),
+    14: ('DR_Bishops_Elder', None, True, "The Archbishop carries the whole Order on his shoulders these days. We counsel him as best we can. Arceus grant him clear sight."),
+    15: ('DR_Bishops_Smiling', None, True, "Come up from Mirroh, have you? You'll be wanting the mountain next, I expect. Vizier Silas Moray sends the Order a gift every season. Such a generous friend to us."),
     16: ('DR_Dorm_Novice', None, True, "I took my vows only last month. Sister Loulan says the first winter is the hardest. My feet haven't been warm since I arrived."),
     '17b': ('DR_Registry_Breeder', None, True, "The Hisuian line nests in that far corner. Fiercer birds, and harder to raise. Vizier Moray chose an odd-coloured chick from one of their clutches years ago, back when he still came up here himself. I hatched that egg with my own hands."),
     18: ('DR_Kitchen_Cook', None, True, "Out of my kitchen, you scrub, unless you've come to peel turnips. Forty Templars to feed by vespers, and the bread's still rising."),
@@ -120,7 +120,7 @@ SPECIAL = {
             end
         }
     }
-    msgbox(format("Every Braviary of the order hatches in this room and goes into my ledger. Mind your fingers near the nests. The chicks think everything is a worm."))
+    msgbox(format("Every Braviary of the Order hatches in this room and goes into my ledger. Mind your fingers near the nests. The chicks think everything is a worm."))
     release
     end
 }

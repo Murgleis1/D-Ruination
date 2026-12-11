@@ -963,7 +963,7 @@ DR_MM_Corvin_Text_2:
 DR_MM_Wystan_Text_0:
 # 301 "data/maps/MirrohInterior_1F/scripts.pory"
 	.string "Mind where you tread! Some of these\n"
-	.string "crystals were growing before the empire\l"
+	.string "crystals were growing before the Empire\l"
 	.string "was founded. They're priceless!$"
 
 DR_MM_Wystan_Text_1:

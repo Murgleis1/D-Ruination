@@ -47,7 +47,7 @@ script DR_Registry_Keeper {
             end
         }
     }
-    msgbox(format("Every Braviary of the order hatches in this room and goes into my ledger. Mind your fingers near the nests. The chicks think everything is a worm."))
+    msgbox(format("Every Braviary of the Order hatches in this room and goes into my ledger. Mind your fingers near the nests. The chicks think everything is a worm."))
     release
     end
 }

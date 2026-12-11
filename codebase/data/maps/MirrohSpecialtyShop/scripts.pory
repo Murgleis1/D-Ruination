@@ -36,10 +36,10 @@ script DR_EggSalesman {
     showmoneybox(0, 0)
     if (!flag(FLAG_DR_EGG_SALESMAN_MET)) {
         setflag(FLAG_DR_EGG_SALESMAN_MET)
-        msgbox(format("Eggs from every corner of the empire, traveller, gathered by my own hand. Every one comes from champion stock and hatches strong as an ox. Name the kind you fancy and it's yours for twenty-five thousand."))
+        msgbox(format("Eggs from every corner of the Empire, traveller, gathered by my own hand. Every one comes from champion stock and hatches strong as an ox. Name the kind you fancy and it's yours for twenty-five thousand."))
         message(format("A few rarer creatures got mixed into this batch, and I haven't had the time to sort them out. Their eggs look the same as all the rest. You might carry home something special for the same price."))
     } else {
-        message(format("Eggs from every corner of the empire, traveller, gathered by my own hand. Every one comes from champion stock and hatches strong as an ox. Name the kind you fancy and it's yours for twenty-five thousand."))
+        message(format("Eggs from every corner of the Empire, traveller, gathered by my own hand. Every one comes from champion stock and hatches strong as an ox. Name the kind you fancy and it's yours for twenty-five thousand."))
     }
     waitmessage
     dynmultipush("Normal", 0)

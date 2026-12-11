@@ -264,9 +264,9 @@ static const u8 sStepD_RoadWraith[] = _("Lord Kimaris keeps the First Trial,\nbe
 
 static const u8 sName_Legacy[] = _("Cormor's Legacy");
 static const u8 sDesc_Legacy[] = _("The Vizier's true charge: find the nine\nDreamstone Shards before the cults do.");
-static const u8 sDone_Legacy[] = _("All nine Shards are found.");
+static const u8 sDone_Legacy[] = _("All nine shards are found.");
 static const u8 sStep_LegacyFirst[] = _("The First Shard");
-static const u8 sStepD_LegacyFirst[] = _("The Sword Cult hunts a Shard on Mt.\nMirroh. I mean to find it first.");
+static const u8 sStepD_LegacyFirst[] = _("The Sword Cult hunts a shard on Mt.\nMirroh. I mean to find it first.");
 
 static const u8 sName_Burglar[] = _("Burglar in the Valley");
 static const u8 sDesc_Burglar[] = _("A burglar robbed an old man by the\nTavern and fled, dropping coins.");

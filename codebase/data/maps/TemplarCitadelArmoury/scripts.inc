@@ -17,7 +17,7 @@ DR_Armoury_Armourer::
 DR_Armoury_Armourer_Text_0:
 # 11 "data/maps/TemplarCitadelArmoury/scripts.pory"
 	.string "Arms come to this room from every\n"
-	.string "corner of the empire. That halberd was\l"
+	.string "corner of the Empire. That halberd was\l"
 	.string "forged in the capital, in Silversun\l"
 	.string "itself, and those axes came all the way\l"
 	.string "from Mt. Ceram. Keep your fingers off\l"

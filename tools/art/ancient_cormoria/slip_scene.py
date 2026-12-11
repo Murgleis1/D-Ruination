@@ -88,7 +88,7 @@ L = dict(   # the user's lines (2026-12-03), with the fixes agreed: typos; "reck
     K9=("Kimaris", "Agreed. Crowley and I can feel a pull from the altar just ahead, the same as your shard's. Bring "
         "the shard out, Rainhawk.", 'NEUTRAL'),
     N5="{PLAYER} held the Dreamstone Shard out toward the altar.",
-    N6="The altar blazed with the Shard's light!",
+    N6="The altar blazed with the shard's light!",
     K10=("Kimaris", "Oh, for Giratina's sake, here the blasted light comes again! Rainhawk, grab the girl tight and hold "
          "on to me!", 'NEGATIVE'),
 )
