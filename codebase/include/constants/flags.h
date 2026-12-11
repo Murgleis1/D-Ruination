@@ -1916,6 +1916,14 @@
 #define FLAG_DR_ITEM_MM_ICE_HEAL                    (DR_FLAGS_START + 0x90)   // hidden: Mt. Mirroh 1F, the north-west nook (value pass, 2026-12-11)
 #define FLAG_DR_MITTEN_FOUND                        (DR_FLAGS_START + 0x91)   // the skater's mitten picked up off Upper Mirroh's pond; hides it (value pass 4.1, 2026-12-11)
 #define FLAG_DR_MITTEN_RETURNED                     (DR_FLAGS_START + 0x92)   // ...and given back for her 3 Poke Spheres
+#define FLAG_DR_SKWOVET_CAUGHT                      (DR_FLAGS_START + 0x93)   // the honey thief caught (value pass 4.2, user 2026-12-11)
+#define FLAG_DR_SKWOVET_SHOOED                      (DR_FLAGS_START + 0x94)   // ...shooed off, or knocked out (it flees)
+#define FLAG_DR_SKWOVET_LET_BE                      (DR_FLAGS_START + 0x95)   // ...let keep the honey
+#define FLAG_DR_SKWOVET_ROAMED                      (DR_FLAGS_START + 0x96)   // ...let be, and Osrid has left the Cathedral since: it's in the nave
+#define FLAG_DR_QM_HONEY_REWARD                     (DR_FLAGS_START + 0x97)   // the quartermaster's Honey and Super Potion given
+#define FLAG_DR_SKWOVET_SITRUS                      (DR_FLAGS_START + 0x98)   // the nave Skwovet's Sitrus Berry given
+#define FLAG_DR_HIDE_KITCHEN_SKWOVET                (DR_FLAGS_START + 0x99)   // set on-transition: caught, shooed or roamed
+#define FLAG_DR_HIDE_NAVE_SKWOVET                   (DR_FLAGS_START + 0x9A)   // set on-transition: unless it has roamed there
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

@@ -31,8 +31,8 @@ say what each one was checked against.
    The approved lines stay exactly as they are; a payoff is a new box after them.
 4. **The ideas already on record** (`ch1_big_picture.md`, the value audit).
 
-**Status (2026-12-11):** Parts 1-3, 4.1 (the mitten) and 4.5 (Glaive's letter) are built and walked. 4.2's lines
-are drafted below and await review. 4.3 is held for Chapter 2; 4.4 waits on Alphonse's grave.
+**Status (2026-12-11):** Parts 1-3, 4.1 (the mitten), 4.2 (the honey thief) and 4.5 (Glaive's letter) are built and
+walked. 4.3 is held for Chapter 2; 4.4 waits on Alphonse's grave.
 
 ---
 
@@ -221,7 +221,7 @@ its cheeks full. You choose what to do with it, and each choice changes what the
 - **Shoo it off.** He gives a Honey and a Super Potion.
 - **Let it keep the honey.** It turns up in the nave later with a **Sitrus Berry**.
 
-*Lines, Claude's draft for review (2026-12-11). Checked against:* the quartermaster's approved line (kept as it is, first);
+*Lines approved by the user (2026-12-11: "this is all really great"). Checked against:* the quartermaster's approved line (kept as it is, first);
 the Cathedral's rooms (storehouse off the nave's east door, kitchen off its west door, so the trail crosses the nave);
 the cook's and scullion's lines (no "vespers" twice; insults not reused: jackanapes, knave, scrub and ninnyhammer are
 taken, so "cutpurse"); Lechonk's turnips (left as they are, a red herring on the way); bible 20 §16.15.
@@ -263,6 +263,14 @@ taken, so "cutpurse"); Lechonk's turnips (left as they are, a red herring on the
 > away, as if it had nothing to do with it.* *(Sitrus Berry)*
 >
 > After: *Skwovet is curled beneath the back pew, fast asleep.*
+
+*Built (2026-12-11).* The quartermaster is in the Templar people builder (`build_people.py`, SPECIAL 20); the three
+stains and both Skwovets are placed by `tools/rom/place_value_pass.py` (a new 16x16 honey-stain object,
+`tools/art/honey/honey.py`); their scripts are in the storehouse's, nave's and kitchen's `scripts.pory`. Flags
+0x93-0x9A. After "let be", the Skwovet stays behind the kitchen barrels (and can still be caught or shooed) until
+Osrid next steps out into the Citadel; from then on it's under the nave's back pew (5, 31). The quartermaster's
+Honey and Super Potion are given once; his line repeats after. Walked: `tools/playtest/honey_walk.py` with
+MODE=shoo, letbe, ko and catch, each ALL OK.
 
 **4.3 The Citadel wall run.** Brenna times a lap of the wall, Aldous's punishment run. It needs a step counter and a
 frame timer. **I'd hold it for Chapter 2's Citadel visit.**

@@ -1243,6 +1243,26 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrMitten = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// A honey stain, the honey thief's trail in the Cathedral (user 2026-12-11; tools/art/honey/honey.py): 16x16, one frame
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrHoney = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DR_HONEY,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 128,
+    .width = 16,
+    .height = 16,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_S,
+    .inanimate = TRUE,
+    .compressed = FALSE,
+    .tracks = TRACKS_NONE,
+    .oam = &gObjectEventBaseOam_16x16,
+    .subspriteTables = sOamTables_16x16,
+    .anims = sAnimTable_Inanimate,
+    .images = sPicTable_DrHoney,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 // Riding (user 2026-12-08): the player object while riding: empty frames, his palette (src/dr_riding.c draws him)
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_OsridRiding = {
     .tileTag = TAG_NONE,

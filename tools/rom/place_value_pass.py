@@ -19,6 +19,12 @@ OBJS = [
     ('MirrohPeak',              'SPECIES(SNORUNT)',      22, 103, 'R', 'DR_Peak_Snorunt',        '0'),
     ('TemplarCitadel',          'DR_ADVENTURER',         19, 28, 'D', 'DR_Citadel_Gareth',       'FLAG_DR_HIDE_CITADEL_GARETH'),
     ('TemplarCitadel',          'SPECIES(MEOWTH_GALAR)', 20, 28, 'D', 'DR_Citadel_GarethMeowth', 'FLAG_DR_HIDE_CITADEL_GARETH'),
+    # 4.2 the honey thief (user 2026-12-11): the trail's three stains, the Skwovet in the kitchen, and in the nave later
+    ('TemplarCathedralStorehouse', 'DR_HONEY',        2,  8, 'D', 'DR_Storehouse_HoneyJar',  '0'),
+    ('TemplarCathedral',        'DR_HONEY',           2, 23, 'D', 'DR_Nave_HoneyStain',      '0'),
+    ('TemplarCathedralKitchen', 'DR_HONEY',          14,  5, 'D', 'DR_Kitchen_HoneyStain',   '0'),
+    ('TemplarCathedralKitchen', 'SPECIES(SKWOVET)',  15,  3, 'D', 'DR_Kitchen_Skwovet',      'FLAG_DR_HIDE_KITCHEN_SKWOVET'),
+    ('TemplarCathedral',        'SPECIES(SKWOVET)',   5, 31, 'R', 'DR_Nave_Skwovet',         'FLAG_DR_HIDE_NAVE_SKWOVET'),
 ]
 # map, x, y, item, flag
 HIDDEN = [

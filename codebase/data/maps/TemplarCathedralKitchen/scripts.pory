@@ -1,4 +1,6 @@
-mapscripts TemplarCathedralKitchen_MapScripts {}
+mapscripts TemplarCathedralKitchen_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION: DR_Kitchen_SkwovetFlags
+}
 
 // DR_CITADEL_PEOPLE begin (tools/art/templar_hq/people/build_people.py; do not edit here)
 
@@ -40,6 +42,58 @@ script DR_Kitchen_Lechonk {
     playmoncry(SPECIES_LECHONK, CRY_MODE_NORMAL)
     msgbox(format("Lechonk sits by the turnip sack with an innocent look on its face. There are toothmarks on three of the turnips."))
     waitmoncry
+    release
+    end
+}
+
+// ================= value pass 4.2, the honey thief (docs/ch1_value_pass_beyond_pelluca.md; lines approved by the user 2026-12-11) =================
+
+// the honey thief stays behind the barrels until it's caught or shooed, or (let be) until it has gone to the nave
+script DR_Kitchen_SkwovetFlags {
+    clearflag(FLAG_DR_HIDE_KITCHEN_SKWOVET)
+    if (flag(FLAG_DR_SKWOVET_CAUGHT) || flag(FLAG_DR_SKWOVET_SHOOED) || flag(FLAG_DR_SKWOVET_ROAMED)) {
+        setflag(FLAG_DR_HIDE_KITCHEN_SKWOVET)
+    }
+}
+
+script DR_Kitchen_HoneyStain {
+    msgbox(format("The pawprints wind between the chair legs and stop at the barrels in the corner. Something in there is chewing."), MSGBOX_SIGN)
+    end
+}
+
+// Catch it (a wild battle, Lv 16), shoo it off, or let it be. Let be, it can still be caught or shooed until it leaves.
+script DR_Kitchen_Skwovet {
+    lock
+    playmoncry(SPECIES_SKWOVET, CRY_MODE_NORMAL)
+    message(format("A Skwovet is wedged behind the barrels, its cheeks stuffed fit to burst. Honey drips from its whiskers. It freezes and stares at Osrid."))
+    waitmessage
+    waitmoncry
+    dynmultichoice(17, 4, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, "Catch it", "Shoo it off", "Let it be")
+    if (var(VAR_RESULT) == 0) {
+        closemessage
+        setwildbattle(SPECIES_SKWOVET, 16)
+        dowildbattle
+        specialvar(VAR_RESULT, GetBattleOutcome)
+        if (var(VAR_RESULT) == B_OUTCOME_CAUGHT) {
+            setflag(FLAG_DR_SKWOVET_CAUGHT)
+            setflag(FLAG_DR_HIDE_KITCHEN_SKWOVET)
+            removeobject(VAR_LAST_TALKED)
+        } elif (var(VAR_RESULT) == B_OUTCOME_WON) {
+            msgbox(format("Skwovet staggers up and flees out the kitchen door, dribbling honey as it goes."))
+            setflag(FLAG_DR_SKWOVET_SHOOED)
+            setflag(FLAG_DR_HIDE_KITCHEN_SKWOVET)
+            removeobject(VAR_LAST_TALKED)
+        }
+    } elif (var(VAR_RESULT) == 1) {
+        msgbox(format("Osrid claps his hands once. Skwovet bolts between the cook's boots and out the door, cheeks still full."))
+        setflag(FLAG_DR_SKWOVET_SHOOED)
+        setflag(FLAG_DR_HIDE_KITCHEN_SKWOVET)
+        removeobject(VAR_LAST_TALKED)
+    } else {
+        msgbox(format("Osrid leaves it to its feast. Skwovet watches him go, chewing all the while."))
+        setflag(FLAG_DR_SKWOVET_LET_BE)
+    }
+    closemessage
     release
     end
 }

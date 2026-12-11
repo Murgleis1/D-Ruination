@@ -172,6 +172,29 @@ SPECIAL = {
     end
 }
 """),
+    # the quartermaster and the honey thief (value pass 4.2; lines approved by the user 2026-12-11)
+    20: ('DR_Storehouse_Quartermaster', """script DR_Storehouse_Quartermaster {
+    lock
+    faceplayer
+    msgbox(format("Grain, salt fish, lamp oil, candles. I count every sack each morning. Some jackanapes has been at the honey jars again. The winter stores must last until the passes thaw."))
+    if (flag(FLAG_DR_SKWOVET_CAUGHT)) {
+        msgbox(format("You caught the little cutpurse? Ha! May it serve you better than it served my larder. Keep it well away from your own rations."))
+    } elif (flag(FLAG_DR_SKWOVET_SHOOED)) {
+        msgbox(format("Chased it off, did you? The cook will curse us both for the commotion, but my jars are safe for now. Take these, Rainhawk, with the Order's thanks."))
+        if (!flag(FLAG_DR_QM_HONEY_REWARD)) {
+            giveitem(ITEM_HONEY)
+            giveitem(ITEM_SUPER_POTION)
+            setflag(FLAG_DR_QM_HONEY_REWARD)
+        }
+    } elif (flag(FLAG_DR_SKWOVET_LET_BE)) {
+        msgbox(format("You let it go, with a belly full of my honey? Saints preserve me. I'll weight every lid with a brick tonight."))
+    } else {
+        msgbox(format("The thief tracks honey across my floor wherever it goes, bold as you please. You've a hunter's eye, Rainhawk, by all accounts. Would you follow the trail and run the little cutpurse to ground? I've four hundred sacks to count before compline."))
+    }
+    release
+    end
+}
+"""),
     # the registry keeper: her awe at Loulan's Emergent chick the first time it (or its Braviary) is in the party
     17: ('DR_Registry_Keeper', """script DR_Registry_Keeper {
     lock

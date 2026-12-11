@@ -209,6 +209,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrStrongbox
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrCampfire;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrAppleTree;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrMitten;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrHoney;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrBeadsCardinal;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_OsridWavetreader;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_OsridRiding;
@@ -481,6 +482,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DR_CAMPFIRE] = &gObjectEventGraphicsInfo_DrCampfire,
     [OBJ_EVENT_GFX_DR_APPLE_TREE] = &gObjectEventGraphicsInfo_DrAppleTree,
     [OBJ_EVENT_GFX_DR_MITTEN] = &gObjectEventGraphicsInfo_DrMitten,
+    [OBJ_EVENT_GFX_DR_HONEY] = &gObjectEventGraphicsInfo_DrHoney,
     [OBJ_EVENT_GFX_DR_BEADS_CARDINAL] = &gObjectEventGraphicsInfo_DrBeadsCardinal,
     [OBJ_EVENT_GFX_OSRID_WAVETREADER] = &gObjectEventGraphicsInfo_OsridWavetreader,
     [OBJ_EVENT_GFX_OSRID_RIDING] = &gObjectEventGraphicsInfo_OsridRiding,

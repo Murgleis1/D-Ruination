@@ -2,6 +2,10 @@ mapscripts TemplarCitadel_MapScripts {
     MAP_SCRIPT_ON_TRANSITION {
         call(DR_Citadel_LoulanFlags)
         call(DR_Citadel_GarethFlags)
+        // value pass 4.2: the honey thief, let be, has moved to the nave by Osrid's next visit
+        if (flag(FLAG_DR_SKWOVET_LET_BE) && !flag(FLAG_DR_SKWOVET_CAUGHT) && !flag(FLAG_DR_SKWOVET_SHOOED)) {
+            setflag(FLAG_DR_SKWOVET_ROAMED)
+        }
     }
 }
 

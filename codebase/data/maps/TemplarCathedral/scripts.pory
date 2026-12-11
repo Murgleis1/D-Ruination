@@ -14,6 +14,11 @@ script DR_Nave_LoulanFlags {
     if (flag(FLAG_BADGE01_GET) && !flag(FLAG_DR_AMBROSE_MET) && !flag(FLAG_DR_AMBROSE_STUDY_SCENE)) {
         clearflag(FLAG_DR_HIDE_NAVE_AMBROSE)
     }
+    // the honey thief, let keep the honey, turns up under the back pew once Osrid has been out and back (value pass 4.2)
+    setflag(FLAG_DR_HIDE_NAVE_SKWOVET)
+    if (flag(FLAG_DR_SKWOVET_ROAMED)) {
+        clearflag(FLAG_DR_HIDE_NAVE_SKWOVET)
+    }
 }
 
 script DR_Nave_Loulan {
@@ -118,6 +123,30 @@ script DR_Nave_Eiscue {
             setflag(FLAG_DR_EISCUE_SNOWBALL)
         }
         closemessage
+    }
+    release
+    end
+}
+
+// ================= value pass 4.2, the honey thief (docs/ch1_value_pass_beyond_pelluca.md; lines approved by the user 2026-12-11) =================
+
+script DR_Nave_HoneyStain {
+    msgbox(format("Honey is smeared across the flagstones, and the pawprints with it. They turn in at the kitchen door."), MSGBOX_SIGN)
+    end
+}
+
+script DR_Nave_Skwovet {
+    lock
+    if (!flag(FLAG_DR_SKWOVET_SITRUS)) {
+        playmoncry(SPECIES_SKWOVET, CRY_MODE_NORMAL)
+        msgbox(format("Skwovet is curled beneath the back pew, licking honey from its paws. It nudges a Sitrus Berry toward Osrid and looks away, as if it had nothing to do with it."))
+        waitmoncry
+        giveitem(ITEM_SITRUS_BERRY)
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_SKWOVET_SITRUS)
+        }
+    } else {
+        msgbox(format("Skwovet is curled beneath the back pew, fast asleep."))
     }
     release
     end

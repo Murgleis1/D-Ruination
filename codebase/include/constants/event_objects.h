@@ -383,7 +383,8 @@
 #define OBJ_EVENT_GFX_DR_BEADS_CARDINAL              359   // Beads Cult Cardinal, a woman (user 2026-12-08; MonoMyth's Bug Punk reworked, flaps A)
 #define OBJ_EVENT_GFX_OSRID_RIDING                    360   // the player object while riding (empty: src/dr_riding.c draws the mount and the rider; user 2026-12-08)
 #define OBJ_EVENT_GFX_DR_MITTEN                       361   // the skater's lost mitten, Upper Mirroh's pond (tools/art/mitten, user 2026-12-11)
-#define NUM_OBJ_EVENT_GFX                          362
+#define OBJ_EVENT_GFX_DR_HONEY                        362   // a honey stain, the honey thief's trail in the Cathedral (tools/art/honey, user 2026-12-11)
+#define NUM_OBJ_EVENT_GFX                          363
 
 
 // These are dynamic object gfx ids.
@@ -555,6 +556,7 @@
 #define OBJ_EVENT_PAL_TAG_DR_CAMPFIRE             0x11A9
 #define OBJ_EVENT_PAL_TAG_DR_APPLE_TREE           0x11AA
 #define OBJ_EVENT_PAL_TAG_DR_MITTEN               0x11AC
+#define OBJ_EVENT_PAL_TAG_DR_HONEY                0x11AD
 #define OBJ_EVENT_PAL_TAG_DR_IMPACT             0x119D
 #define OBJ_EVENT_PAL_TAG_DR_URBANUS_REMAINS    0x119C
 #define OBJ_EVENT_PAL_TAG_DR_BEADS_M_KNEEL      0x119B
