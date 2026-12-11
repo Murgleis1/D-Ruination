@@ -217,26 +217,47 @@ frame timer. **I'd hold it for Chapter 2's Citadel visit.**
 **4.4 Helga's treasure map. I'd drop it.** It would end at Alphonse's grave, which is "dug open, from below", a
 Revenant seed.
 
-**4.5 Glaive's note (the Mirroh Tavern), draft for review.** After the Hollow Hill fight, the Mirroh Tavern's barkeep
-hands it over the first time Osrid comes in.
-> *A folded note waits with the barkeep, sealed in plain wax. A soldier left it at first light, he says, and wouldn't
-> stay for breakfast.*
->
-> "Alban. Blackthorn would not settle last night. He paced the hill road until dawn, growling at the spot where your
-> Pokémon stood, and I confess I slept no better. Train hard, and mind that mask of yours. When next we meet, I mean
-> to see what it hides.
+**4.5 Glaive's note (the Mirroh Tavern), draft v2 for review.** The user's direction (2026-12-11):
+- **Brusque.** He has fought Osrid only once, so v1 was too emotional.
+- **The fight has spurred him to test himself against the Trials,** because it showed him Blackthorn could become far
+  stronger.
+- **A useful hint for the road ahead.** He isn't purely an enemy.
+- **Two versions.** With Frigibax as the starter, the note gets the extra push: fighting someone else who has bonded
+  with a dragon makes him believe that becoming Cormoria's first dragon master in generations isn't folly.
+
+After the Hollow Hill fight, the Mirroh Tavern's barkeep hands the note over the first time Osrid comes in.
+> *A folded note waits with the barkeep, sealed in plain wax. A soldier left it at first light and wouldn't stay for
+> breakfast.*
+
+**A. With Teddiursa or Tinkatink:**
+> "Alban. I have sent my name to the Trial Barons. Blackthorn has more in him than I have asked of him, and I mean to
+> find all of it. Lord Kimaris's spirits favour Will-O-Wisp, and a burn saps any Pokémon that fights with its body.
+> Plan for it.
 >
 > Glaive Valic, son of Gideon"
+
+**B. With Frigibax:**
+> "Alban. I have sent my name to the Trial Barons. Blackthorn has more in him than I have asked of him, and seeing
+> another man fight beside a dragon has decided me. Cormoria has not named a Solomonar, a true master of dragons, in
+> seventeen hundred years, and I no longer hold it folly to mean to be the next. Lord Kimaris's spirits favour
+> Will-O-Wisp, and a burn saps any Pokémon that fights with its body. Plan for it.
 >
-> Optional, Osrid after reading: **Prince Osrid:** "...Still the worst loser in the Empire."
+> Glaive Valic, son of Gideon"
 
 *Checked:*
-- **Who Glaive is:** a Northpoint man who insists on his full name with his father's ("Glaive Valic, son of Gideon").
-  Blackthorn is his shiny Bagon. He swore the Hollow Hill loss would be his only one. He doesn't know who Nomad is.
-- **The last line is the hook:** he means to see under the mask, and the player knows the face beneath it is the
-  friend whose funeral he speaks of.
-- **"Your Pokémon"** is used because the starter varies.
-- **No new places or plot.**
+- **The hint** is true and timely. Kimaris's team carries three Will-O-Wisps, which halve a physical attacker's damage.
+  That is the biggest difference between the three starters in Trial 1, where Frigibax and Tinkatink hit with their
+  bodies. Lugh says the same on the lake later, so Glaive's note warns the player before the Trial rather than in it.
+- **"Solomonar"** is the bible's title for a Dragon master. Glaive becomes the first in more than 1,700 years (bible
+  01, bible 03), so B plants his whole arc in one line, with the gloss "a true master of dragons" for players who don't
+  know the word.
+- **"Sent my name to the Trial Barons"** keeps it vague: he is noble-born, so he has the right to challenge them.
+  **New canon if approved:** Glaive challenges the Trials alongside Osrid. Bible 03, 07 and 14 have him rise to Vizier
+  of War mid-game and fight Osrid five times (G1-G5); nothing there says he takes the Trials, so this would be recorded
+  there.
+- **The note has no last-line twist and no feelings,** and he still doesn't know who Nomad is.
+- **Length:** A is four sentences; B is five, across two boxes.
+- **Osrid's optional reaction line from v1 is dropped.** It suited the emotional version.
 
 ---
 
