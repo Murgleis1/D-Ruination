@@ -31,9 +31,14 @@ class Grid:
                 a = pa if mid < 512 else sa; at = struct.unpack_from('<H', a, (mid % 512) * 2)[0] if (mid % 512) * 2 < len(a) else 0
                 self.cell[(x, y)] = ((v >> 10) & 3, v >> 12, BEH.get(at & 0xFF, ''))
         self.objs = {(o['x'], o['y']) for o in m['object_events']}
+        self.warps = {(w['x'], w['y']) for w in m.get('warp_events', [])}
     def ok(self, p, blocked=()):
         if p not in self.cell or p in blocked or p in self.objs: return False
         col, el, beh = self.cell[p]
+        # (2026-12-11) a door, ladder or stairs warp is only ever a target: crossing one on the way takes the walk
+        # out of the map (the nave's storehouse door at (19, 21) sat on the way to the registry's). Arrow warps
+        # fire only when pressed into, so they can be crossed.
+        if p in self.warps and 'ARROW' not in beh: return False
         # (2026-12-11) Upper Mirroh's pond slides now: a step onto it would carry the walk off its path. Only there:
         # the walks that cross Route 13's and the lake's ice were written for them as they are.
         if self.name in ICE_AVOID and beh == 'MB_ICE': return False

@@ -255,6 +255,8 @@ taken, so "cutpurse"); Lechonk's turnips (left as they are, a red herring on the
   from your own rations."
 - Shooed: "Chased it off, did you? The cook will curse us both for the commotion, but my jars are safe for now. Take
   these, Rainhawk, with the Order's thanks." *(Honey, Super Potion)*
+  After: "My jars sit safe and sound, Rainhawk. The cook has almost stopped cursing your name." *(Claude's line,
+  added at the user's "fix everything", 2026-12-11, so his thanks aren't repeated with nothing given)*
 - Let be: "You let it go, with a belly full of my honey? Saints preserve me. I'll weight every lid with a brick
   tonight."
 
@@ -269,7 +271,7 @@ stains and both Skwovets are placed by `tools/rom/place_value_pass.py` (a new 16
 `tools/art/honey/honey.py`); their scripts are in the storehouse's, nave's and kitchen's `scripts.pory`. Flags
 0x93-0x9A. After "let be", the Skwovet stays behind the kitchen barrels (and can still be caught or shooed) until
 Osrid next steps out into the Citadel; from then on it's under the nave's back pew (5, 31). The quartermaster's
-Honey and Super Potion are given once; his line repeats after. Walked: `tools/playtest/honey_walk.py` with
+Honey and Super Potion are given once; after that he says his after-line. Walked: `tools/playtest/honey_walk.py` with
 MODE=shoo, letbe, ko and catch, each ALL OK.
 
 **4.3 The Citadel wall run.** Brenna times a lap of the wall, Aldous's punishment run. It needs a step counter and a

@@ -125,7 +125,9 @@ for xy, lab in (((30, 21), 'Minstrel'), ((37, 30), 'Stallholder'), ((40, 19), 'R
     meet('MirrohUpper', xy, lab)
 enter('MirrohUpper', (12, 29), 'MirrohTavern'); g.run(30); shot('the Tavern: its staff'); leave('MirrohTavern', (6, 10), 'MirrohUpper')
 enter('MirrohUpper', (30, 13), 'MirrohChapel')
-for xy, lab in (((9, 8), 'Priest'), ((13, 9), 'Templar sister'), ((6, 13), 'Mourner')): meet('MirrohChapel', xy, lab)
+# (2026-12-11) the priest last: talking him through (A on his YES/NO) starts the candle vigil, which sends the sister
+# and the mourner away for the night
+for xy, lab in (((13, 9), 'Templar sister'), ((6, 13), 'Mourner'), ((9, 8), 'Priest')): meet('MirrohChapel', xy, lab)
 leave('MirrohChapel', (8, 19), 'MirrohUpper')
 enter('MirrohUpper', (44, 26), 'MirrohLangerinHall')
 meet('MirrohLangerinHall', (5, 4), 'Steward'); meet('MirrohLangerinHall', (7, 11), 'Maid')

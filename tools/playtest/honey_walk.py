@@ -146,8 +146,8 @@ if MODE == 'shoo':
     face_to('TemplarCathedralStorehouse', 11, 7, 'quartermaster, shooed')
     check('his thanks: a Honey and a Super Potion', count('ITEM_HONEY') == min(4, honey0 + 1) and count('ITEM_SUPER_POTION') == min(4, sp0 + 1), (honey0, count('ITEM_HONEY'), sp0, count('ITEM_SUPER_POTION')))
     h1, s1 = count('ITEM_HONEY'), count('ITEM_SUPER_POTION')
-    face_to('TemplarCathedralStorehouse', 11, 7, 'quartermaster, again')
-    check('again: nothing more', count('ITEM_HONEY') == h1 and count('ITEM_SUPER_POTION') == s1)
+    n = face_to('TemplarCathedralStorehouse', 11, 7, 'quartermaster, again')
+    check('again: his after-line, nothing more', n >= 2 and count('ITEM_HONEY') == h1 and count('ITEM_SUPER_POTION') == s1, n)
     to_kitchen(); check('back in the kitchen: no Skwovet', not objvis('TemplarCathedralKitchen', 'DR_Kitchen_Skwovet'))
 elif MODE == 'ko':
     choose(0, 'ko'); wild('ko'); finish_text('ko')
