@@ -115,7 +115,7 @@ SPECIAL = {
         }
         if (var(VAR_RESULT) == TRUE) {
             setflag(FLAG_DR_REGISTRY_RUFFLET_SEEN)
-            msgbox(format("Arceus preserve us, Loulan's Emergent chick! Look at the spread of those wings already, and it barely out of the shell. I've raised Braviaries thirty years, the Hisuian line too, and never one with bones like that. Fully grown, I'd wager it outflies every bird in my ledger."))
+            msgbox(format("Saints alive, Loulan's Emergent chick! Look at the spread of those wings already, and it barely out of the shell. I've raised Braviaries thirty years, the Hisuian line too, and never one with bones like that. Fully grown, I'd wager it outflies every bird in my ledger."))
             release
             end
         }
@@ -181,11 +181,21 @@ def install():
         for o in objs:
             e = int.from_bytes(blk[(o['y'] * W + o['x']) * 2:(o['y'] * W + o['x']) * 2 + 2], 'little') >> 12
             o['elevation'] = e if 0 < e < 15 else 3
-        m['object_events'] = [o for o in m['object_events'] if o['script'] not in scripts] + objs
+        # (2026-12-11) in place: each of our objects keeps its slot (other scripts' local ids depend on the order);
+        # new ones are appended; the generated block is replaced where it stands
+        mine = {}
+        for o in objs: mine.setdefault(o['script'], []).append(o)
+        out = []
+        for o in m['object_events']:
+            out.append(mine[o['script']].pop(0) if mine.get(o['script']) else o)
+        m['object_events'] = out + [o for l in mine.values() for o in l]
         json.dump(m, open(p, 'w'), indent=2); open(p, 'a').write('\n')
         p = '%s/data/maps/%s/scripts.pory' % (C, name); s = open(p).read()
-        s = re.sub(r'\n// %s begin.*?// %s end\n' % (TAG, TAG), '\n', s, flags=re.S).rstrip('\n') + '\n'
-        s += '\n// %s begin (tools/art/templar_hq/people/build_people.py; do not edit here)\n%s// %s end\n' % (TAG, pory, TAG)
+        block = '// %s begin (tools/art/templar_hq/people/build_people.py; do not edit here)\n%s// %s end\n' % (TAG, pory, TAG)
+        if re.search(r'// %s begin.*?// %s end\n' % (TAG, TAG), s, flags=re.S):
+            s = re.sub(r'// %s begin.*?// %s end\n' % (TAG, TAG), lambda _m: block, s, count=1, flags=re.S)
+        else:
+            s = s.rstrip('\n') + '\n\n' + block
         open(p, 'w').write(s)
         print(name, len(objs), 'objects')
 
