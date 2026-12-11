@@ -6,61 +6,69 @@ nameplates. Nothing is built yet. Reply by number: take, change or drop.
 
 ---
 
-## 1. Hide and seek
+## 1. Vendetta (hide and seek)
 
-**Who:** the beach child who plays "the Champion and the wicked dragon" (Harbour, (20, 15)), and two new friends:
+**The game (user 2026-12-10):** it's called **Vendetta**. One player is the angry dragon, hunting the vagabonds who
+looted his hoard. The others hide.
+
+**Who:** the beach child (Harbour, (20, 15)), and two new friends:
 
 - **Pip**, a boy (`DR_KID_B`).
 - **Wren**, a girl (`DR_KID_C`).
 
-**When:** any time. Talk to the child; her current line stays first, and then she makes the dare.
+**Her old line goes** (the Champion-and-dragon game). Its Rhydia part is kept, as the user chose on 2026-12-10.
+
+**When:** any time.
 
 **Where they hide:**
 
 - **Pip, "by something holy":** in the nook behind the dock shrine, between the shrine and the old tower (Harbour,
   (43, 9)). You reach him from (43, 10), past the shrine keeper.
-- **Wren, "likes flowers":** behind the rose hedge across the road from the Academy garden (Pelluca City, (44, 9)),
+- **Wren, "loves flowers":** behind the rose hedge across the road from the Academy garden (Pelluca City, (44, 9)),
   under the pines.
 
 Neither friend is in town until the dare. Each one, once found, runs back to the beach and stands by the child.
 
-**The reward:** a **Poké Doll**, "for the dragon". Afterwards, all three change their lines.
+**The reward:** a **Poké Doll**, "the best thing in our hoard". Afterwards, all three change their lines.
 
 **Lines:**
 
-1.1 The dare, after her current line:
-> "Pip and Wren are hiding, and I can't find them anywhere! A wicked dragon can sniff out anybody. Will you find them
-> for me?" (YES/NO)
+1.0 Her opening, replacing the old line:
+> "When I'm grown I'll beat Rhydia, and she'll have to give me Justice! She's beaten everyone for five whole years.
+> But today we're playing Vendetta."
+
+1.1 The dare:
+> "One of us is the angry dragon, and the rest are vagabonds who looted his hoard. I was the dragon, but Pip and Wren
+> hide too well. Will you be the dragon, Rainhawk?" (YES/NO)
 
 1.2 Yes:
-> "Pip always hides by something holy, and Wren loves flowers. Go on, dragon, sniff them out!"
+> "Pip always hides by something holy, and Wren loves flowers. Go on, dragon, they've got your gold!"
 
 1.3 No:
-> "Dragons are meant to be brave, you know."
+> "A dragon who won't chase his own gold? That's the saddest thing I ever heard."
 
 1.4 Waiting, with one friend or both still hidden:
-> "Have you sniffed them out yet? Pip hides by something holy, and Wren loves flowers."
+> "The looters are still out there with your treasure! Pip hides by something holy, and Wren loves flowers."
 
 1.5 Pip, found:
-> "Aww, you found me! The old lady at the shrine didn't even notice I was here. I'm going back to the beach."
+> "Aaah, the dragon found me! Don't eat me, I'll give your gold back! I'm going back to the beach."
 
 1.6 Wren, found:
-> "Hey! How did you smell me through all these roses? Fine, fine, I'm coming."
+> "How did you sniff me out through all these roses? Fine, fine, the dragon wins. I'm coming."
 
 1.7 Both found:
-> "You found them both! You're the best wicked dragon in all Pelluca. This is for you. Every dragon needs something to
-> hug."
+> "You caught every last looter! Here's the best thing in our hoard, dragon. Every dragon needs something to hug."
 >
 > (Poké Doll)
 
 1.8 After, the child:
-> "Now Wren's the dragon. She roars ever so loud!"
+> "Now Wren's the dragon, and she roars ever so loud! One day I'll beat Rhydia too, you'll see."
 
 1.9 After, Pip:
-> "Next time I'm hiding in a barrel in the Tavern. You'll never find me there."
+> "Next time I'm hiding in a barrel in the Tavern. No dragon will ever find me there."
 
 1.10 After, Wren:
-> "Rawr! I'm the wicked dragon now, and I'll eat the Champion right up!"
+> "Rawr! Who dares loot my hoard? This means vendetta!"
 
 **Build:**
 
