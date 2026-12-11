@@ -895,7 +895,9 @@
     "TMMoves": [],
     "EggMoves": [],
     "TutorMoves": [
-      "MOVE_BITTER_BLADE"
+      "MOVE_BITTER_BLADE",
+      "MOVE_ROCK_TOMB",
+      "MOVE_LOW_SWEEP"
     ]
   },
   "BEARTIC": {
@@ -1388,7 +1390,10 @@
     "TMMoves": [],
     "EggMoves": [],
     "TutorMoves": [
-      "MOVE_BITTER_BLADE"
+      "MOVE_BITTER_BLADE",
+      "MOVE_ROCK_TOMB",
+      "MOVE_LOW_SWEEP",
+      "MOVE_THUNDER_FANG"
     ]
   },
   "GABITE": {
@@ -2588,7 +2593,9 @@
     "TMMoves": [],
     "EggMoves": [],
     "TutorMoves": [
-      "MOVE_BITTER_BLADE"
+      "MOVE_BITTER_BLADE",
+      "MOVE_WATER_PULSE",
+      "MOVE_DRAINING_KISS"
     ]
   },
   "TERRAKION": {
@@ -2716,7 +2723,9 @@
     "TMMoves": [],
     "EggMoves": [],
     "TutorMoves": [
-      "MOVE_BITTER_BLADE"
+      "MOVE_BITTER_BLADE",
+      "MOVE_WATER_PULSE",
+      "MOVE_DRAINING_KISS"
     ]
   },
   "URSARING": {
@@ -2725,7 +2734,9 @@
     "TMMoves": [],
     "EggMoves": [],
     "TutorMoves": [
-      "MOVE_BITTER_BLADE"
+      "MOVE_BITTER_BLADE",
+      "MOVE_WATER_PULSE",
+      "MOVE_DRAINING_KISS"
     ]
   },
   "VELUZA": {
@@ -3808,7 +3819,10 @@
     "TMMoves": [],
     "EggMoves": [],
     "TutorMoves": [
-      "MOVE_BITTER_BLADE"
+      "MOVE_BITTER_BLADE",
+      "MOVE_ROCK_TOMB",
+      "MOVE_LOW_SWEEP",
+      "MOVE_THUNDER_FANG"
     ]
   }
 }

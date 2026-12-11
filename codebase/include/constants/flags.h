@@ -1874,6 +1874,16 @@
 #define FLAG_DR_HIDE_LS_R11_WOOLY                   (DR_FLAGS_START + 0x66)   // Wooly back in Route 11's field with the herd (after the quest)
 #define FLAG_DR_BRIDLE_GUIDE                        (DR_FLAGS_START + 0x67)   // the PokéLog's Bridle Guide tab unlocked (the farmer's father's notes)
 #define FLAG_DR_WILD_BOSS_AI                        (DR_FLAGS_START + 0x68)   // B_SMART_WILD_AI_FLAG: a scripted wild boss plays like a trainer (set before, cleared after; whiteout clears it too)
+#define FLAG_DR_ITEM_R11_TM04                       (DR_FLAGS_START + 0x69)   // TM04: by the pond
+#define FLAG_DR_ITEM_R11_TM05                       (DR_FLAGS_START + 0x6A)   // TM05: the pine forest edge, in the nook
+#define FLAG_DR_ITEM_HH_TM09                        (DR_FLAGS_START + 0x6B)   // TM09: among the webbed trees
+#define FLAG_DR_ITEM_HH_TM11                        (DR_FLAGS_START + 0x6C)   // TM11: Rip's camp, after the Marauders
+#define FLAG_DR_ITEM_NECRO_TM10                     (DR_FLAGS_START + 0x6D)   // TM10: by the flowers
+#define FLAG_DR_ITEM_R13_TM07                       (DR_FLAGS_START + 0x6E)   // TM07: at the fork, by the snow rock
+#define FLAG_DR_CITADEL_TM02_GIVEN                  (DR_FLAGS_START + 0x6F)   // TM02: Brenna and Aldous's gift
+#define FLAG_DR_ITEM_MM_TM01                        (DR_FLAGS_START + 0x70)   // TM01: the west pocket off the climb
+#define FLAG_DR_ITEM_MM_TM16                        (DR_FLAGS_START + 0x71)   // TM16: the west river's bank
+#define FLAG_DR_ITEM_PEAK_TM08                      (DR_FLAGS_START + 0x72)   // TM08: below Garrick, under the wall
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

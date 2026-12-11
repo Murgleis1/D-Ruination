@@ -83,12 +83,24 @@ script DR_Citadel_Spar {
     trainerbattle_two_trainers(TRAINER_DR_CITADEL_TEMPLAR_BRENNA, format("Well fought, stranger."), TRAINER_DR_CITADEL_TEMPLAR_ALDOUS, format("My shield arm has gone numb."))
 }
 
+// TM02 Thunder Fang, the yard's prize (docs/ch1_tm_plan_v2.md, approved 2026-12-10); given once, to whoever beat the pair
+script DR_Citadel_SparPrize {
+    if (defeated(TRAINER_DR_CITADEL_TEMPLAR_BRENNA) && !flag(FLAG_DR_CITADEL_TM02_GIVEN)) {
+        msgbox(format("The yard keeps a prize for anyone who bests the pair of us. Few ever claim it. Take it, and teach your Pokémon to bite with lightning in its teeth."))
+        giveitem(ITEM_TM02)
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_CITADEL_TM02_GIVEN)
+        }
+    }
+}
+
 script DR_Citadel_Brenna {
     lock
     faceplayer
     if (!defeated(TRAINER_DR_CITADEL_TEMPLAR_BRENNA)) {
         call(DR_Citadel_Spar)
     }
+    call(DR_Citadel_SparPrize)
     msgbox(format("Every Templar trains for the field, the priests too. Loulan bested the pair of us last winter with only that Eiscue of hers. Go and tell her we said so."))
     release
     end
@@ -100,6 +112,7 @@ script DR_Citadel_Aldous {
     if (!defeated(TRAINER_DR_CITADEL_TEMPLAR_BRENNA)) {
         call(DR_Citadel_Spar)
     }
+    call(DR_Citadel_SparPrize)
     msgbox(format("Sister Brenna will have me running the wall at dawn for that. Twice round, in the snow. Arceus give me strength."))
     release
     end

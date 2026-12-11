@@ -4,7 +4,7 @@ her shiny Eiscue, Goon Bend, Bandit Dover, Poochyena, Purrloin and the chick); t
 player speaks to Loulan, who leaves east. Hollow Hill: the player climbs the steps to the north clearing; Rip's lines;
 the two-trainer double (Bend and Dover) with a ONE-Pokemon party, then Rip at once; they run north; the chick hops to
 the player and joins (checked: species, level 12, Adamant, 31 IVs, Ability Patch); the nickname is declined; the
-Nugget stash is picked up. Then on through Mirroh to the Templar Citadel: Loulan in the courtyard gives the choice
+Nugget stash is picked up, and the Thief TM beside it (2026-12-10). Then on through Mirroh to the Templar Citadel: Loulan in the courtyard gives the choice
 (Quick Claw taken), then her after-line.
 Test help: every other trainer's flag is set; in the three battles the foes' HP is set to 1 and ours kept full.
 Needs the r11_entry state (r11/walk1.py). Writes assets/route11_reference/ingame_marauder_walk.png."""
@@ -104,6 +104,7 @@ for t in [(55, 40), (35, 51), (35, 47), (23, 44), (23, 41), (29, 36), (34, 22), 
 check('at the foot of the steps', at()[0] == (20, 15), at())
 step(g, 'UP'); g.run(10); shot('the clearing from the steps'); step(g, 'UP')   # (20,14) then (20,13): the trigger
 check("Rip's band is in place (7 + the hidden stash)", all(l in objs() for l in range(10, 17)) and 17 not in objs(), objs())
+check("the Thief TM (21) hidden with the stash", 21 not in objs() and flag('FLAG_DR_ITEM_HH_TM11'), objs())
 before = party(); foes2, foes1 = [], []
 drive('far side', lambda: cb2() == CB2_BATTLE, maxsteps=20, every=1)
 fight('the double', foes2)
@@ -126,6 +127,10 @@ check('holding an Ability Patch', r['item'] == const('ITEM_ABILITY_PATCH'), r['i
 check("the band is gone; the stash lies where Rip stood", all(l not in objs() for l in range(10, 17)) and 17 in objs() and objs()[17][:2] == (18, 9), objs())
 go_wild('HollowHill', (18, 10)); face('UP'); talk('the stash', maxpages=4)
 check('the stash taken', flag('FLAG_DR_HIDE_HH_STASH') and 17 not in objs())
+# (2026-12-10) TM11 Thief lies beside it at (21, 9), dropped with the stash (docs/ch1_tm_plan_v2.md)
+check('the Thief TM dropped at (21, 9)', 21 in objs() and objs()[21][:2] == (21, 9), objs())
+go_wild('HollowHill', (21, 10)); face('UP'); talk('the Thief TM', maxpages=4)
+check('TM11 taken', flag('FLAG_DR_ITEM_HH_TM11') and 21 not in objs())
 
 # ---- 3. on to Templar HQ ----
 for t in [(17, 6), (17, 1)]: go_wild('HollowHill', t)

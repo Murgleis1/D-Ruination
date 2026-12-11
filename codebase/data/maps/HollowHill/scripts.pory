@@ -70,6 +70,7 @@ const LOCALID_HH_POOCHYENA = 14
 const LOCALID_HH_DOVER = 15
 const LOCALID_HH_PURRLOIN = 16
 const LOCALID_HH_STASH = 17
+const LOCALID_HH_TM11 = 21          // TM11 Thief (tools/rom/place_ch1_tms.py), dropped with the stash
 
 script DR_HH_MarauderFlags {
     setflag(FLAG_DR_HIDE_HH_MARAUDERS)
@@ -79,6 +80,7 @@ script DR_HH_MarauderFlags {
     }
     if (!flag(FLAG_DR_RUFFLET_RESCUED)) {
         setflag(FLAG_DR_HIDE_HH_STASH) // appears only when Rip drops it
+        setflag(FLAG_DR_ITEM_HH_TM11)  // the Thief TM lies with it
     }
     setflag(FLAG_DR_HIDE_HH_GLAIVE)
     if (flag(FLAG_DR_RUFFLET_RESCUED) && !defeated(TRAINER_DR_HH_GLAIVE_1)) {
@@ -133,6 +135,8 @@ script DR_HH_Gauntlet {
     removeobject(LOCALID_HH_PANCHAM)
     clearflag(FLAG_DR_HIDE_HH_STASH)
     addobject(LOCALID_HH_STASH)
+    clearflag(FLAG_DR_ITEM_HH_TM11)
+    addobject(LOCALID_HH_TM11)
     // Bend and Dover after him
     applymovement(LOCALID_HH_BEND, moves(face_up walk_fast_up * 6))
     applymovement(LOCALID_HH_POOCHYENA, moves(face_up walk_fast_up * 6))

@@ -39,6 +39,19 @@
       "trainer_sight_or_berry_tree_id": "3",
       "script": "DR_MM_Lookout",
       "flag": "FLAG_DR_MM_LOOKOUT_FLED"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_TMHM_BALL",
+      "x": 8,
+      "y": 52,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_TM01",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_DR_ITEM_MM_TM01"
     }
   ],
   "warp_events": [

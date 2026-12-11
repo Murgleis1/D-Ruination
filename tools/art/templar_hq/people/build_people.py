@@ -24,12 +24,24 @@ PEOPLE = {
     trainerbattle_two_trainers(TRAINER_DR_CITADEL_TEMPLAR_BRENNA, format("Well fought, stranger."), TRAINER_DR_CITADEL_TEMPLAR_ALDOUS, format("My shield arm has gone numb."))
 }
 
+// TM02 Thunder Fang, the yard's prize (docs/ch1_tm_plan_v2.md, approved 2026-12-10); given once, to whoever beat the pair
+script DR_Citadel_SparPrize {
+    if (defeated(TRAINER_DR_CITADEL_TEMPLAR_BRENNA) && !flag(FLAG_DR_CITADEL_TM02_GIVEN)) {
+        msgbox(format("The yard keeps a prize for anyone who bests the pair of us. Few ever claim it. Take it, and teach your Pokémon to bite with lightning in its teeth."))
+        giveitem(ITEM_TM02)
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_CITADEL_TM02_GIVEN)
+        }
+    }
+}
+
 script DR_Citadel_Brenna {
     lock
     faceplayer
     if (!defeated(TRAINER_DR_CITADEL_TEMPLAR_BRENNA)) {
         call(DR_Citadel_Spar)
     }
+    call(DR_Citadel_SparPrize)
     msgbox(format("Every Templar trains for the field, the priests too. Loulan bested the pair of us last winter with only that Eiscue of hers. Go and tell her we said so."))
     release
     end
@@ -41,6 +53,7 @@ script DR_Citadel_Aldous {
     if (!defeated(TRAINER_DR_CITADEL_TEMPLAR_BRENNA)) {
         call(DR_Citadel_Spar)
     }
+    call(DR_Citadel_SparPrize)
     msgbox(format("Sister Brenna will have me running the wall at dawn for that. Twice round, in the snow. Arceus give me strength."))
     release
     end
@@ -152,7 +165,7 @@ FIXES = {'TemplarCathedralKitchen': [((6, 4), (7, 4))]}
 def fix_maps():
     for name, cells in FIXES.items():
         m = json.load(open('%s/data/maps/%s/map.json' % (C, name)))
-        lay = [l for l in json.load(open('%s/data/layouts/layouts.json' % C))['layouts'] if l['id'] == m['layout']][0]
+        lay = [l for l in json.load(open('%s/data/layouts/layouts.json' % C))['layouts'] if l.get('id') == m['layout']][0]
         path = '%s/%s' % (C, lay['blockdata_filepath']); b = bytearray(open(path, 'rb').read()); W = lay['width']
         for (x, y), (sx, sy) in cells:
             b[(y * W + x) * 2:(y * W + x) * 2 + 2] = b[(sy * W + sx) * 2:(sy * W + sx) * 2 + 2]
@@ -163,7 +176,7 @@ def install():
     for name, (objs, pory) in PEOPLE.items():
         p = '%s/data/maps/%s/map.json' % (C, name); m = json.load(open(p))
         scripts = {o['script'] for o in objs}
-        lay = [l for l in json.load(open('%s/data/layouts/layouts.json' % C))['layouts'] if l['id'] == m['layout']][0]
+        lay = [l for l in json.load(open('%s/data/layouts/layouts.json' % C))['layouts'] if l.get('id') == m['layout']][0]
         blk = open('%s/%s' % (C, lay['blockdata_filepath']), 'rb').read(); W = lay['width']
         for o in objs:
             e = int.from_bytes(blk[(o['y'] * W + o['x']) * 2:(o['y'] * W + o['x']) * 2 + 2], 'little') >> 12

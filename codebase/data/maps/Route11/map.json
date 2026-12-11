@@ -271,6 +271,32 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "DR_R11_Wooly",
       "flag": "FLAG_DR_HIDE_LS_R11_WOOLY"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_TMHM_BALL",
+      "x": 22,
+      "y": 31,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_TM04",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_DR_ITEM_R11_TM04"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_TMHM_BALL",
+      "x": 38,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_TM05",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_DR_ITEM_R11_TM05"
     }
   ],
   "warp_events": [
