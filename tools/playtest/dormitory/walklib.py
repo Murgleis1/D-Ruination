@@ -7,6 +7,7 @@ C = '/home/claude/repo/codebase'
 IW, EW = 0x019000, 0x021000
 BEH = {int(m.group(2), 0): m.group(1) for l in open(C + '/include/constants/metatile_behaviors.h')
        for m in [re.match(r'#define (MB_\w+)\s+(0x[0-9A-Fa-f]+|\d+)', l)] if m}
+ICE_AVOID = {'MirrohUpper'}
 AVOID = ('WATER', 'OCEAN', 'WATERFALL', 'CURRENT', 'SEAWEED', 'JUMP', 'LEDGE', 'POND', 'PUDDLE_DEEP')
 LAYOUTS = {l['id']: l for l in json.load(open(C + '/data/layouts/layouts.json'))['layouts'] if 'id' in l}
 HDR = open(C + '/src/data/tilesets/headers.h').read(); MT = open(C + '/src/data/tilesets/metatiles.h').read()
@@ -18,6 +19,7 @@ def attrs(sym):
 
 class Grid:
     def __init__(self, mapname):
+        self.name = mapname
         m = json.load(open(f'{C}/data/maps/{mapname}/map.json')); L = LAYOUTS[m['layout']]
         self.w, self.h = L['width'], L['height']
         d = open(C + '/' + L['blockdata_filepath'], 'rb').read()
@@ -32,6 +34,9 @@ class Grid:
     def ok(self, p, blocked=()):
         if p not in self.cell or p in blocked or p in self.objs: return False
         col, el, beh = self.cell[p]
+        # (2026-12-11) Upper Mirroh's pond slides now: a step onto it would carry the walk off its path. Only there:
+        # the walks that cross Route 13's and the lake's ice were written for them as they are.
+        if self.name in ICE_AVOID and beh == 'MB_ICE': return False
         return col == 0 and not any(k in beh for k in AVOID)
     def path(self, a, b, blocked=()):
         D = {(1, 0): 'RIGHT', (-1, 0): 'LEFT', (0, 1): 'DOWN', (0, -1): 'UP'}
@@ -74,6 +79,12 @@ def go(g, mapname, target, log=print, settle=10):
             after = where(g)
             if after is None: return False
             if after[0] == before:
+                # (2026-12-06) a box may be waiting, e.g. a Quest Log line after a scene: B through it, try again
+                for _b in range(4):
+                    g.tap('B'); g.run(30)
+                step(g, s); after = where(g)
+                if after is None: return False
+                if after[0] != before: continue
                 dx, dy = {'RIGHT': (1, 0), 'LEFT': (-1, 0), 'DOWN': (0, 1), 'UP': (0, -1)}[s]
                 blocked.add((before[0] + dx, before[1] + dy)); break
     return where(g)[0] == target

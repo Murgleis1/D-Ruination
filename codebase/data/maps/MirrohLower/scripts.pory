@@ -146,7 +146,22 @@ script DR_MP_IceWidow {
 }
 
 script DR_MP_Skater {
-    msgbox(format("Watch me spin! Mama won't let me skate on the ice by the graves. She's 'fraid something might reach out and grab me, she said. She worries too much!"), MSGBOX_NPC)
+    lock
+    faceplayer
+    if (flag(FLAG_DR_MITTEN_RETURNED)) {
+        msgbox(format("Watch me spin! Mama won't let me skate on the ice by the graves. She's 'fraid something might reach out and grab me, she said. She worries too much!"))
+    } elif (flag(FLAG_DR_MITTEN_FOUND)) {
+        // value pass 4.1 (user 2026-12-11): the mitten brought back from Upper Mirroh's pond
+        msgbox(format("My mitten! You slid all that way? Mama gave me these for my birthday. You have them."))
+        giveitem(ITEM_POKE_BALL, 3)
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_MITTEN_RETURNED)
+        }
+    } else {
+        msgbox(format("My mitten blew right out onto the ice by the graves! Mama will skin me. You're brave, aren't you? Would you fetch it?"))
+    }
+    closemessage
+    release
     end
 }
 

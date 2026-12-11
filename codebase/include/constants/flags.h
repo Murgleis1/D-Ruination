@@ -1914,6 +1914,8 @@
 #define FLAG_DR_ITEM_MM_ETHER                       (DR_FLAGS_START + 0x8E)   // hidden: Mt. Mirroh exterior, the nook off the climb (value pass, 2026-12-11)
 #define FLAG_DR_ITEM_MM_NEVER_MELT_ICE              (DR_FLAGS_START + 0x8F)   // hidden: Mt. Mirroh 1F, the east river's bank (value pass, 2026-12-11)
 #define FLAG_DR_ITEM_MM_ICE_HEAL                    (DR_FLAGS_START + 0x90)   // hidden: Mt. Mirroh 1F, the north-west nook (value pass, 2026-12-11)
+#define FLAG_DR_MITTEN_FOUND                        (DR_FLAGS_START + 0x91)   // the skater's mitten picked up off Upper Mirroh's pond; hides it (value pass 4.1, 2026-12-11)
+#define FLAG_DR_MITTEN_RETURNED                     (DR_FLAGS_START + 0x92)   // ...and given back for her 3 Poke Spheres
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

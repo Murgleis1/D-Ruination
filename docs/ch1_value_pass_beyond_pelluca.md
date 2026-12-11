@@ -204,12 +204,64 @@ and its two rocks don't block. For the puzzle:
 Lower Mirroh's pond, where the widow and the skater stand, is only 4 by 3: too small for a puzzle, so it stays as it
 is. **Recommended**, as long as you're happy for the square's pond to become slippery for good.
 
+*Built (2026-12-11).* `tools/rom/mirroh_pond.py`: the pond's ice metatiles slide (MB_ICE; no art changed), its two
+rocks are solid and five more are set down. A search over rock and mitten cells chose the layout: the mitten lies at
+(28, 25) and takes **3 slides at the fewest**, with no 1- or 2-slide way in from any side of the bank (from the bank
+at (33, 23): down, left, up). No cell of the pond traps you. The mitten is a new 16x16 object (red wool, white cuff;
+`tools/art/mitten/mitten.py`). Picking it up sets `FLAG_DR_MITTEN_FOUND`; the skater's thanks and the 3 Poké Spheres
+set `FLAG_DR_MITTEN_RETURNED`, after which she says her old line. As on any ice in the game, once the mitten is gone
+Osrid slides on into its cell. Walked: `tools/playtest/mitten_walk.py`, ALL OK. The chapel vigil, the Deliklaws
+night and the value-pass walks still cross the square (the walks' pathfinder now keeps off this pond's ice).
+
 **4.2 The honey thief (the Cathedral storehouse). Recommended.** The quartermaster's approved line says "some
 jackanapes has been at the honey jars". A sticky trail leads through the storehouse and kitchen to a **Skwovet** with
 its cheeks full. You choose what to do with it, and each choice changes what the quartermaster says:
 - **Catch it.** A battle at Lv 16, since this is usually before Trial 1. Catchable.
 - **Shoo it off.** He gives a Honey and a Super Potion.
 - **Let it keep the honey.** It turns up in the nave later with a **Sitrus Berry**.
+
+*Lines, Claude's draft for review (2026-12-11). Checked against:* the quartermaster's approved line (kept as it is, first);
+the Cathedral's rooms (storehouse off the nave's east door, kitchen off its west door, so the trail crosses the nave);
+the cook's and scullion's lines (no "vespers" twice; insults not reused: jackanapes, knave, scrub and ninnyhammer are
+taken, so "cutpurse"); Lechonk's turnips (left as they are, a red herring on the way); bible 20 §16.15.
+
+**The quartermaster, after his line, until the thief is dealt with:**
+> "The thief tracks honey across my floor wherever it goes, bold as you please. You've a hunter's eye, Rainhawk, by
+> all accounts. Would you follow the trail and run the little cutpurse to ground? I've four hundred sacks to count
+> before compline."
+
+**The trail: three honey stains you examine.** A small 16x16 object each, like the mitten; they stay where they are.
+1. The storehouse, by the jars on the west wall: *A honey jar lies tipped on its side, licked clean to the glaze.
+   Little sticky pawprints lead away toward the door.*
+2. The nave, by the kitchen door: *Honey is smeared across the flagstones, and the pawprints with it. They turn in at
+   the kitchen door.*
+3. The kitchen, by the barrels: *The pawprints wind between the chair legs and stop at the barrels in the corner.
+   Something in there is chewing.*
+
+**The Skwovet, behind the kitchen's corner barrels (15, 3):**
+> *A Skwovet is wedged behind the barrels, its cheeks stuffed fit to burst. Honey drips from its whiskers. It freezes
+> and stares at Osrid.*
+>
+> A choice: **Catch it / Shoo it off / Let it be**
+- **Catch it:** a wild battle, Lv 16. Caught: the catch is its own ending. Knocked out: *Skwovet staggers up and
+  flees out the kitchen door, dribbling honey as it goes.* (counts as shooed). Run from: it stays behind the barrels.
+- **Shoo it off:** *Osrid claps his hands once. Skwovet bolts between the cook's boots and out the door, cheeks still
+  full.*
+- **Let it be:** *Osrid leaves it to its feast. Skwovet watches him go, chewing all the while.*
+
+**The quartermaster, after** (the reward once; the line again after):
+- Caught: "You caught the little cutpurse? Ha! May it serve you better than it served my larder. Keep it well away
+  from your own rations."
+- Shooed: "Chased it off, did you? The cook will curse us both for the commotion, but my jars are safe for now. Take
+  these, Rainhawk, with the Order's thanks." *(Honey, Super Potion)*
+- Let be: "You let it go, with a belly full of my honey? Saints preserve me. I'll weight every lid with a brick
+  tonight."
+
+**The nave, after "let it be"** (from the next time you enter): Skwovet beneath the back pews.
+> *Skwovet is curled beneath the back pew, licking honey from its paws. It nudges a Sitrus Berry toward Osrid and looks
+> away, as if it had nothing to do with it.* *(Sitrus Berry)*
+>
+> After: *Skwovet is curled beneath the back pew, fast asleep.*
 
 **4.3 The Citadel wall run.** Brenna times a lap of the wall, Aldous's punishment run. It needs a step counter and a
 frame timer. **I'd hold it for Chapter 2's Citadel visit.**

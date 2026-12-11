@@ -71,6 +71,17 @@ script DR_MU_Greavard {
     end
 }
 
+// value pass 4.1 (user 2026-12-11): the skater's mitten, out on the pond (tools/rom/mirroh_pond.py)
+script DR_MU_Mitten {
+    lock
+    msgbox(format("A child's red mitten, frozen fast to the ice. Osrid works it free and tucks it away."))
+    setflag(FLAG_DR_MITTEN_FOUND)
+    removeobject(VAR_LAST_TALKED)
+    closemessage
+    release
+    end
+}
+
 script DR_MU_Nosepass {
     lock
     playmoncry(SPECIES_NOSEPASS, CRY_MODE_NORMAL)

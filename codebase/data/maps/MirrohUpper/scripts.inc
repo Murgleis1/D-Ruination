@@ -108,16 +108,32 @@ DR_MU_Greavard_4:
 	goto DR_MU_Greavard_1
 
 
-DR_MU_Nosepass::
-# 75 "data/maps/MirrohUpper/scripts.pory"
-	lock
+DR_MU_Mitten::
 # 76 "data/maps/MirrohUpper/scripts.pory"
-	playmoncry SPECIES_NOSEPASS, CRY_MODE_NORMAL
+	lock
 # 77 "data/maps/MirrohUpper/scripts.pory"
-	msgbox DR_MU_Nosepass_Text_0
+	msgbox DR_MU_Mitten_Text_0
 # 78 "data/maps/MirrohUpper/scripts.pory"
-	waitmoncry
+	setflag FLAG_DR_MITTEN_FOUND
 # 79 "data/maps/MirrohUpper/scripts.pory"
+	removeobject VAR_LAST_TALKED
+# 80 "data/maps/MirrohUpper/scripts.pory"
+	closemessage
+# 81 "data/maps/MirrohUpper/scripts.pory"
+	release
+	end
+
+
+DR_MU_Nosepass::
+# 86 "data/maps/MirrohUpper/scripts.pory"
+	lock
+# 87 "data/maps/MirrohUpper/scripts.pory"
+	playmoncry SPECIES_NOSEPASS, CRY_MODE_NORMAL
+# 88 "data/maps/MirrohUpper/scripts.pory"
+	msgbox DR_MU_Nosepass_Text_0
+# 89 "data/maps/MirrohUpper/scripts.pory"
+	waitmoncry
+# 90 "data/maps/MirrohUpper/scripts.pory"
 	release
 	end
 
@@ -206,8 +222,14 @@ DR_MU_Greavard_Text_2:
 # 62 "data/maps/MirrohUpper/scripts.pory"
 	.string "...Thank you.$"
 
-DR_MU_Nosepass_Text_0:
+DR_MU_Mitten_Text_0:
 # 77 "data/maps/MirrohUpper/scripts.pory"
+	.string "A child's red mitten, frozen fast to the\n"
+	.string "ice. Osrid works it free and tucks it\l"
+	.string "away.$"
+
+DR_MU_Nosepass_Text_0:
+# 88 "data/maps/MirrohUpper/scripts.pory"
 	.string "Nosepass is sniffing around happily.\n"
 	.string "The smell of delicious meat, freshly\l"
 	.string "baked bread and roasted vegetable\l"

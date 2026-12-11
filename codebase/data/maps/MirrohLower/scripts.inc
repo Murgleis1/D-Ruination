@@ -274,96 +274,129 @@ DR_MP_IceWidow::
 
 DR_MP_Skater::
 # 149 "data/maps/MirrohLower/scripts.pory"
-	msgbox DR_MP_Skater_Text_0, MSGBOX_NPC
+	lock
+# 150 "data/maps/MirrohLower/scripts.pory"
+	faceplayer
+# 151 "data/maps/MirrohLower/scripts.pory"
+	goto_if_set FLAG_DR_MITTEN_RETURNED, DR_MP_Skater_2
+# 153 "data/maps/MirrohLower/scripts.pory"
+	goto_if_set FLAG_DR_MITTEN_FOUND, DR_MP_Skater_3
+# 161 "data/maps/MirrohLower/scripts.pory"
+	msgbox DR_MP_Skater_Text_2
+DR_MP_Skater_1:
+# 163 "data/maps/MirrohLower/scripts.pory"
+	closemessage
+# 164 "data/maps/MirrohLower/scripts.pory"
+	release
 	end
+
+DR_MP_Skater_2:
+# 152 "data/maps/MirrohLower/scripts.pory"
+	msgbox DR_MP_Skater_Text_0
+	goto DR_MP_Skater_1
+
+DR_MP_Skater_3:
+# 155 "data/maps/MirrohLower/scripts.pory"
+	msgbox DR_MP_Skater_Text_1
+# 156 "data/maps/MirrohLower/scripts.pory"
+	giveitem ITEM_POKE_BALL, 3
+# 157 "data/maps/MirrohLower/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq DR_MP_Skater_7
+	goto DR_MP_Skater_1
+
+DR_MP_Skater_7:
+# 158 "data/maps/MirrohLower/scripts.pory"
+	setflag FLAG_DR_MITTEN_RETURNED
+	goto DR_MP_Skater_1
 
 
 DR_MP_Gardener::
-# 154 "data/maps/MirrohLower/scripts.pory"
+# 169 "data/maps/MirrohLower/scripts.pory"
 	lock
-# 155 "data/maps/MirrohLower/scripts.pory"
+# 170 "data/maps/MirrohLower/scripts.pory"
 	faceplayer
-# 156 "data/maps/MirrohLower/scripts.pory"
+# 171 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_Gardener_Text_0
-# 157 "data/maps/MirrohLower/scripts.pory"
+# 172 "data/maps/MirrohLower/scripts.pory"
 	goto_if_unset FLAG_DR_GARDENER_THAWED, DR_MP_Gardener_2
 DR_MP_Gardener_1:
-# 173 "data/maps/MirrohLower/scripts.pory"
+# 188 "data/maps/MirrohLower/scripts.pory"
 	closemessage
-# 174 "data/maps/MirrohLower/scripts.pory"
+# 189 "data/maps/MirrohLower/scripts.pory"
 	release
 	end
 
 DR_MP_Gardener_2:
-# 158 "data/maps/MirrohLower/scripts.pory"
+# 173 "data/maps/MirrohLower/scripts.pory"
 	setvar VAR_0x8004, TYPE_FIRE
-# 159 "data/maps/MirrohLower/scripts.pory"
+# 174 "data/maps/MirrohLower/scripts.pory"
 	special DR_PartyHasType
-# 160 "data/maps/MirrohLower/scripts.pory"
+# 175 "data/maps/MirrohLower/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq DR_MP_Gardener_4
 	goto DR_MP_Gardener_1
 
 DR_MP_Gardener_4:
-# 161 "data/maps/MirrohLower/scripts.pory"
+# 176 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_Gardener_Text_1, MSGBOX_YESNO
-# 162 "data/maps/MirrohLower/scripts.pory"
+# 177 "data/maps/MirrohLower/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq DR_MP_Gardener_6
-# 169 "data/maps/MirrohLower/scripts.pory"
+# 184 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_Gardener_Text_4
 	goto DR_MP_Gardener_1
 
 DR_MP_Gardener_6:
-# 163 "data/maps/MirrohLower/scripts.pory"
+# 178 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_Gardener_Text_2
-# 164 "data/maps/MirrohLower/scripts.pory"
+# 179 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_Gardener_Text_3
-# 165 "data/maps/MirrohLower/scripts.pory"
+# 180 "data/maps/MirrohLower/scripts.pory"
 	giveitem ITEM_RAWST_BERRY, 2
-# 166 "data/maps/MirrohLower/scripts.pory"
+# 181 "data/maps/MirrohLower/scripts.pory"
 	giveitem ITEM_LUM_BERRY
-# 167 "data/maps/MirrohLower/scripts.pory"
+# 182 "data/maps/MirrohLower/scripts.pory"
 	setflag FLAG_DR_GARDENER_THAWED
 	goto DR_MP_Gardener_1
 
 
 DR_MP_Woodsman::
-# 179 "data/maps/MirrohLower/scripts.pory"
+# 194 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_Woodsman_Text_0, MSGBOX_NPC
 	end
 
 
 DR_MP_Townsman::
-# 184 "data/maps/MirrohLower/scripts.pory"
+# 199 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_MP_Townsman_Text_0, MSGBOX_NPC
 	end
 
 
 DR_ML_Swinub::
-# 192 "data/maps/MirrohLower/scripts.pory"
+# 207 "data/maps/MirrohLower/scripts.pory"
 	lock
-# 193 "data/maps/MirrohLower/scripts.pory"
+# 208 "data/maps/MirrohLower/scripts.pory"
 	playmoncry SPECIES_SWINUB, CRY_MODE_NORMAL
-# 194 "data/maps/MirrohLower/scripts.pory"
+# 209 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_ML_Swinub_Text_0
-# 195 "data/maps/MirrohLower/scripts.pory"
+# 210 "data/maps/MirrohLower/scripts.pory"
 	waitmoncry
-# 196 "data/maps/MirrohLower/scripts.pory"
+# 211 "data/maps/MirrohLower/scripts.pory"
 	release
 	end
 
 
 DR_ML_Cetoddle::
-# 201 "data/maps/MirrohLower/scripts.pory"
+# 216 "data/maps/MirrohLower/scripts.pory"
 	lock
-# 202 "data/maps/MirrohLower/scripts.pory"
+# 217 "data/maps/MirrohLower/scripts.pory"
 	playmoncry SPECIES_CETODDLE, CRY_MODE_NORMAL
-# 203 "data/maps/MirrohLower/scripts.pory"
+# 218 "data/maps/MirrohLower/scripts.pory"
 	msgbox DR_ML_Cetoddle_Text_0
-# 204 "data/maps/MirrohLower/scripts.pory"
+# 219 "data/maps/MirrohLower/scripts.pory"
 	waitmoncry
-# 205 "data/maps/MirrohLower/scripts.pory"
+# 220 "data/maps/MirrohLower/scripts.pory"
 	release
 	end
 
@@ -408,14 +441,26 @@ DR_MP_IceWidow_Text_0:
 	.string "dead runs thin in Mirroh. I believe it.$"
 
 DR_MP_Skater_Text_0:
-# 149 "data/maps/MirrohLower/scripts.pory"
+# 152 "data/maps/MirrohLower/scripts.pory"
 	.string "Watch me spin! Mama won't let me skate\n"
 	.string "on the ice by the graves. She's 'fraid\l"
 	.string "something might reach out and grab me,\l"
 	.string "she said. She worries too much!$"
 
+DR_MP_Skater_Text_1:
+# 155 "data/maps/MirrohLower/scripts.pory"
+	.string "My mitten! You slid all that way? Mama\n"
+	.string "gave me these for my birthday. You have\l"
+	.string "them.$"
+
+DR_MP_Skater_Text_2:
+# 161 "data/maps/MirrohLower/scripts.pory"
+	.string "My mitten blew right out onto the ice by\n"
+	.string "the graves! Mama will skin me. You're\l"
+	.string "brave, aren't you? Would you fetch it?$"
+
 DR_MP_Gardener_Text_0:
-# 156 "data/maps/MirrohLower/scripts.pory"
+# 171 "data/maps/MirrohLower/scripts.pory"
 	.string "Frost took every cabbage in the row\n"
 	.string "overnight. My grandfather kept a\l"
 	.string "garden here for fifty winters and never\l"
@@ -425,29 +470,29 @@ DR_MP_Gardener_Text_0:
 	.string "lead the Concordance, hah!$"
 
 DR_MP_Gardener_Text_1:
-# 161 "data/maps/MirrohLower/scripts.pory"
+# 176 "data/maps/MirrohLower/scripts.pory"
 	.string "Is that a fire-breather at your heel?\n"
 	.string "Would it warm my poor cabbages, just\l"
 	.string "this once?$"
 
 DR_MP_Gardener_Text_2:
-# 163 "data/maps/MirrohLower/scripts.pory"
+# 178 "data/maps/MirrohLower/scripts.pory"
 	.string "Osrid's Pokémon breathes over the\n"
 	.string "frozen row. The cabbages steam and\l"
 	.string "slump, then come back green.$"
 
 DR_MP_Gardener_Text_3:
-# 164 "data/maps/MirrohLower/scripts.pory"
+# 179 "data/maps/MirrohLower/scripts.pory"
 	.string "Arceus bless the pair of you. Take\n"
 	.string "these from the pantry, with my thanks.$"
 
 DR_MP_Gardener_Text_4:
-# 169 "data/maps/MirrohLower/scripts.pory"
+# 184 "data/maps/MirrohLower/scripts.pory"
 	.string "Alas, I suppose I must get used to\n"
 	.string "eating iced cabbage from now on.$"
 
 DR_MP_Woodsman_Text_0:
-# 179 "data/maps/MirrohLower/scripts.pory"
+# 194 "data/maps/MirrohLower/scripts.pory"
 	.string "Nobody cuts timber on the north slope\n"
 	.string "anymore. Strangers in grey robes have\l"
 	.string "pitched camp among the pines and slink\l"
@@ -455,7 +500,7 @@ DR_MP_Woodsman_Text_0:
 	.string "My wife calls them godless heretics.$"
 
 DR_MP_Townsman_Text_0:
-# 184 "data/maps/MirrohLower/scripts.pory"
+# 199 "data/maps/MirrohLower/scripts.pory"
 	.string "You'll see violet and black hung from\n"
 	.string "every window this month. The Langerins\l"
 	.string "mourn their dead all winter, and the\l"
@@ -463,12 +508,12 @@ DR_MP_Townsman_Text_0:
 	.string "voice low near the chapel.$"
 
 DR_ML_Swinub_Text_0:
-# 194 "data/maps/MirrohLower/scripts.pory"
+# 209 "data/maps/MirrohLower/scripts.pory"
 	.string "Swinub is rooting through the frozen\n"
 	.string "cabbage rows. It seems to be having a\l"
 	.string "better morning than the gardener.$"
 
 DR_ML_Cetoddle_Text_0:
-# 203 "data/maps/MirrohLower/scripts.pory"
+# 218 "data/maps/MirrohLower/scripts.pory"
 	.string "Cetoddle slides after the skating child\n"
 	.string "on its belly, honking with delight.$"

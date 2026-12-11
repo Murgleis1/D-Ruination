@@ -3,6 +3,12 @@ Lines: docs/mirroh_people_draft.md, "Lines, final" (the user's revision). Idempo
 named DR_MP_*, and its scripts sit between the markers below in each map's scripts.pory; a rerun replaces both.
 The gatehouse guards and the Tavern's four staff already exist on their maps: their graphics and scripts are set here.
 Usage: python3 tools/art/mirroh/people/build_people.py"""
+import sys as _sys
+# (2026-12-11) Superseded. The maps now hold later edits this file doesn't know: sweep 2, the D1-D4 style sweep and the
+# value pass (the gardener, steward, old soldier, pilgrim, the skater's mitten, the overworld Pokémon). A rerun fails its
+# object check part-way and leaves the Mirroh maps half rewritten. Edit the maps' scripts.pory and map.json directly.
+if '--force-stale' not in _sys.argv:
+    raise SystemExit('build_people.py (Mirroh) is superseded: edit the Mirroh maps directly (see the note in this file)')
 import os, sys, json, re
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from placements import P
