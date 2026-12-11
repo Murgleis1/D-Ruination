@@ -66,6 +66,7 @@ Fixed with the user's agreement: "mineral", "team", "You", "pointless", "I'm no 
   summit while I stand." / defeat "Forgive me, Cardinal..." / after "Go on, then. Your number is up."
 
 ### 5. The summit: Cardinal Urbanus (Froslass 26, Cloyster 26, Abomasnow 27, Weavile 28)
+*Team confirmed as it stands (user 2026-12-10: "no, its fine").*
 - **C1** "I had my suspicions when your appearance was reported to me, but I'm still surprised. Why is a decorated
   warrior of your caliber out here all alone, interfering in our business? / Were you hired by someone? I have many
   questions, but they'll have to wait."
