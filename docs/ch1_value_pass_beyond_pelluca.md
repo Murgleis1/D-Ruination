@@ -1,212 +1,226 @@
-# Chapter 1 value pass beyond Pelluca: draft for review (2026-12-11)
+# Chapter 1 value pass beyond Pelluca: draft v2 for review (2026-12-11)
 
-This is the second half of the Chapter 1 value audit (`docs/ch1_value_audit.md`, 2026-12-06): Hollow Hill's summit,
-Mirroh, the Necropolis, Route 13, the Citadel and Cathedral, and Mt. Mirroh. Pelluca was done in its own plan.
+This is the second half of the Chapter 1 value audit (`docs/ch1_value_audit.md`, 2026-12-06). It covers Mirroh, the
+Necropolis, Route 13, the Citadel and Cathedral, and Mt. Mirroh. Pelluca was done in its own plan.
 
-**Nothing here is built.** Every line is a draft in the house style (a medieval manner, British spelling, no em
-dashes, at most 3-4 sentences a box). These are minor characters, so they get no nameplates. Reply by number: take,
-change or drop.
+**v1 was withdrawn (user 2026-12-11).** It was drafted from the audit's map list and the NPCs' lines without checking
+the bible and the people drafts. That put content in two places Chapter 1 can't reach, and it went against the
+Revenant seeds and the dialogue rules. v2 checks every item against the four sources below, and the "Checked" notes
+say what each one was checked against.
 
-## Where things stand (counted 2026-12-11)
+1. **Access and timing:**
+   - **Hollow Hill's summit is behind the sealed door, which stays shut in Chapter 1** (bible 20, §16.10). It's out.
+   - **Mt. Mirroh B1F is under the Rock Smash rock.** It's Nemo's ritual chamber, for a later chapter (bible 20). It's
+     out.
+   - **The Citadel road is open to all, so the Citadel is usually visited before Trial 1**, at the cap of 18
+     (`citadel_people_draft.md`). Ambrose is in the Cathedral only after Trial 1.
+   - **The Mt. Mirroh trail turns back anyone the Archbishop hasn't seen** (Ambrose's line). So no ordinary traveller
+     reaches the Peak.
+2. **The seeds the lines already plant** (`mirroh_people_draft.md`, `citadel_people_draft.md`). The Revenants round
+   the Hill and the Necropolis (graves opened from below, the loaf at the gate). The thin veil in Mirroh. The Sword
+   Cult. The Route 15 incident. Silas Moray's reach into the Order. None of these is touched here.
+3. **The dialogue rules** (bible 20, §16.15, and the people drafts):
+   - a medieval manner;
+   - no "if X, then Y";
+   - no setup-and-payoff or mirrored pairs ("X, not Y", "X, never Y");
+   - no em dashes;
+   - at most 3-4 sentences;
+   - no nameplates for ordinary people;
+   - insults varied, and never twice in a room.
 
-| Area | NPCs and objects | Talk only | Gives something | Hidden items |
-|---|---|---|---|---|
-| Hollow Hill Summit | 0 | - | - | 0 |
-| Mirroh (two towns, two gatehouses, six interiors) | 33 | 27 | 0 (two quests) | 0 |
-| Necropolis grounds | 5 | 3 | 1 (TM10) | 0 |
-| Route 13 | 5 | 3 | 1 (TM07) | 1 |
-| Templar Citadel and its four buildings | 21 | 15 | 1 (TM02) | 0 |
-| Cathedral and its seven rooms | 28 | 14 (and the Registry's birds) | 0 | 0 |
-| Mt. Mirroh B1F | 0 | - | - | 0 |
+   The approved lines stay exactly as they are; a payoff is a new box after them.
+4. **The ideas already on record** (`ch1_big_picture.md`, the value audit).
 
-The bible's aim is that **about one person in three** gives something you can hold, chosen where their line already
-invites it. The rest keep their lines, which already earn their place.
-
-**Rewards** stay within the level caps (18 in Mirroh before the Wraith Badge, 26 after) and bible §11's scarcity rule:
-berries, potions, Poké Spheres, held items of the second rank, information. No TMs: Chapter 1's 13 are set.
+**Nothing here is built.** Reply by number: take, change or drop.
 
 ---
 
-## Part 1. People who give something (13)
+## Part 1. People who give something (10)
 
-### Mirroh (5 of 20 townsfolk)
+About one person in three, chosen where their approved line already invites it. Rewards stay within the cap (18
+before the Wraith Badge, 26 after) and bible §11's scarcity rule. No TMs: Chapter 1's 13 are set.
 
-**1.1 The gardener (Lower Mirroh): the frozen cabbages.** With a Fire-type in your party, she asks you to thaw a row.
-She gives 2 Rawst Berries and a Lum Berry, once. Without one, her current line plays, and then this:
-> "If you'd a fire-breather with you, I'd ask it to breathe on my cabbages. Mind, I'm not proud. I'd ask a Slugma."
+### Mirroh (4, plus the skater's game in Part 4)
 
-With one:
-> "Is that a fire-breather? Arceus be thanked! Would it breathe on my poor cabbages, just this once?" (YES/NO)
+**1.1 The gardener (Lower Mirroh).** With a Fire-type in the party, a box follows her approved line. She gives 2
+Rawst Berries and a Lum Berry, once.
+> "Is that a fire-breather at your heel? Would it warm my poor cabbages, just this once?" (YES/NO)
 >
-> *Osrid's Pokémon breathes on the frozen row. The cabbages sag, steam, and come back green.*
+> *Osrid's Pokémon breathes over the frozen row. The cabbages steam and slump, then come back green.*
 >
-> "Bless you both. Take these, from the pantry. The Lum is my last until spring, so don't waste it."
+> "Arceus bless the pair of you. Take these from the pantry, with my thanks."
+>
+> No: "Ah. The frost keeps them, then."
 
-**1.2 The stallholder (Upper Mirroh): a small stall.** After his current line, a little shop of oddments: Poké Doll,
-Smoke Ball, Honey and Escape Rope, at the usual prices.
-> "Since the carts stopped coming, I sell what I've got. Look sharp, it won't last."
+*Checked:* Chapter 1 has Fire-types to catch: Houndour (Hollow Hill), Hisuian Growlithe (Route 13) and the vigil's
+Litwick. Building this needs a small party-type check.
 
-**1.3 The gravedigger (Upper Mirroh): after the Wraith Badge.** He gives a **Spell Tag**, once.
-> "You've the Langerin badge, then. I'll tell you something I told nobody. I found this in the earth of the third
-> grave, the one pushed up from below. It's no use to me. I can't sleep with it in the house."
+**1.2 The gravedigger's Greavard (Upper Mirroh).** The Greavard digging beside him (Part 2) digs up a **Rare Bone** and
+brings it over, once.
+> *Greavard noses something out of its hole and drops it at Osrid's feet. Its tail is going like a flail.*
+>
+> **Osrid:** "...Thank you."
 
-**1.4 The old soldier (the townhouse).** After his current line, he gives an **X Attack** and an **X Defend**, once.
-> "You stand like one of us, mask or no mask. Here, from my old kit. Gideon's quartermaster never did ask for them
+*Checked:* this replaces v1's Spell Tag "from the third grave", which reached into the Revenant seed. The gravedigger
+himself keeps his approved line and gives nothing.
+
+**1.3 The old soldier (the townhouse).** After his approved line, once, he gives an **X Attack** and an **X Defend**.
+> "You carry yourself like one of Gideon's own. Take these from my old kit. His quartermaster never did ask for them
 > back."
 
-**1.5 The Langerin steward (Langerin Hall): after the Wraith Badge.** He gives a **Cleanse Tag**, once.
-> "Lord Kimaris wrote that you're to have the run of the house. He also wrote that you'd want one of these. The
-> House makes them for travellers. The dead don't trouble those who carry one."
+**1.4 The Langerin steward (Langerin Hall), after the Wraith Badge.** He gives a **Cleanse Tag**, once.
+> "Lord Kimaris wrote that you're to have the run of the house. He wrote that you'd want one of these as well. The
+> House makes them for travellers on the Necropolis road."
 
-### The Citadel and the Cathedral (6 of 28)
+**Dropped from v1:**
+- The stallholder's shop. His line says no cart has come up in a week, and Mirroh already has the Specialty Shop.
+- The widow's loaf. It's a Revenant seed. Harald's natural payoff is the solstice reading in `ch1_big_picture.md`,
+  which belongs to the story pass, not this one.
 
-**1.6 The armourer.** Once, he offers a choice, "blade or book", and gives a **Muscle Band** or **Wise Glasses**.
-> "Still here? Fine. Every new knight gets a token from this room. Blade or book, which are you?" (a choice: Blade /
-> Book)
+### The Citadel and the Cathedral (5)
+
+**1.5 The armourer.** After his approved line, once, the player chooses **body** (a **Muscle Band**) or **mind**
+(**Wise Glasses**). His line already calls you "varlet", so no insult here.
+> "The Order arms its friends. What matters more to you, strength of body or strength of mind?" (a choice: Body /
+> Mind)
 >
-> Blade: "A sword arm, then. Wear this and hit harder." Book: "A scholar. Wear these and think sharper."
+> Body: "A sword arm, then. Wear this, and strike harder."
+>
+> Mind: "A thinker. Wear these, and see sharper."
 
-**1.7 The barracks sleeper.** Talk to him three times and he wakes, grumbling, and pays you to go away: a **Potion**.
-> First: "Mmph... five more minutes, Sister... the bell hasn't rung yet..." (unchanged)
+**1.6 The barracks sleeper.** Talk to him three times and he pays you to go away with a **Potion**.
+> First: his approved line, unchanged.
+>
 > Second: "Mmmph. Go 'way. I've the dawn watch."
+>
 > Third: "Fine! Here, take this, and let a man sleep!" *(Potion)*
+>
 > After: "Zzz... no more onions... zzz..."
 
-**1.8 The kitchen scullion: the onions.** Help him peel, once, and he shares from the pantry: **2 Oran Berries and a
-Pecha Berry.**
-> "Cook called me a ninnyhammer and gave me the onions again. Third day running. Would you... help me with a few?"
-> (YES/NO)
+**1.7 The kitchen scullion.** After his approved line, help him peel, once. He gives **2 Oran Berries and a Pecha
+Berry**.
+> "Would you take a few off my hands? Cook will never know." (YES/NO)
 >
 > *Osrid peels onions until his eyes stream behind the mask.*
 >
-> "You're a saint. Take these from the pantry. Cook counts the turnips, not the berries."
+> "You're a saint. Take these from the pantry. Cook only counts the turnips."
+>
+> No: "My poor eyes..."
 
-**1.9 The quartermaster: the honey thief.** This is a short side quest (Part 4, item 4.2).
-
-**1.10 Loulan's Eiscue, after the Rufflet is safe (twice).** In the Citadel courtyard it waddles up with a
-**Snowball** in its beak. In the nave it brings an **Icy Rock**.
+**1.8 Loulan's Eiscue, in the nave once the Rufflet is safe.** It brings a **Snowball**, once.
 > *Eiscue waddles over and drops a Snowball at Osrid's feet. It looks very pleased with itself.*
 >
 > **Osrid:** "...For me? Thank you."
 
-**Osrid's thanks.** This follows the audit's idea, which you haven't decided yet. Osrid calls Pokémon "tools" in the
-lab, so his thanks start stiff ("...For me? Thank you.") and warm over later chapters. That would make them a quiet
-measure of his arc.
+*Checked:* the courtyard Eiscue shows only until the Rufflet is returned (`FLAG_DR_HIDE_HQ_LOULAN`); then it's in
+the nave with Loulan. One gift, not v1's two.
 
-**1.11 Gareth's Meowth (Route 13, the Citadel, Oswin's camp).** This is the closest thing Chapter 1 has to Breech's
-Clefairy in Dreamstone Mysteries. Gareth already says his Meowth "found a rusted coin back at the fork and has not
-let go of it since". Meowth is the gift-giver, and it brings you something it found each time you meet them:
+**1.9 Gareth's Galarian Meowth (Route 13, then the Citadel).** This is the Breech's Clefairy pattern from Dreamstone
+Mysteries: a recurring pair whose Pokémon brings the player something each time they meet. Gareth already says his
+Meowth "found a rusted coin back at the fork and has not let go of it since", and that he means to "see the church
+first and rest my feet".
+- **Route 13, after his battle** (a new box after his approved after-line):
+  > *Meowth trots up and drops its rusted coin in Osrid's hand.* (Relic Copper)
+  >
+  > Gareth: "Well! It never once let go of that for me."
+  >
+  > **Osrid:** "...Thank you."
+- **The Citadel, by the fountain** (a new object, shown once his battle is won):
+  > "The church is grander than the songs make it. Meowth has been fishing in the fountain, I'm sorry to say. It
+  > wants you to have whatever it caught."
+  >
+  > *Meowth drops something glittering at Osrid's feet.* (Stardust)
+- **A third meeting in a later chapter,** with the best gift, an Amulet Coin.
 
-| Where | When | Meowth brings |
-|---|---|---|
-| Route 13, after his battle | | Relic Copper (the rusted coin, a sale item) |
-| Templar Citadel, by the fountain | after his battle | Stardust |
-| Mt. Mirroh Peak, at Oswin's camp | after the Cathedral | **Amulet Coin** (the last, and the best) |
+*Checked:* v1's third meeting at Oswin's camp is out, because the trail Templar would never let Gareth up. His team
+is Galarian Meowth (Lv 18) and Geodude (17).
 
-> Route 13: *Meowth trots up and drops the rusted coin in Osrid's hand.* / Gareth: "Well, I never! It's never let
-> go of that for me." / **Osrid:** "...Thank you."
->
-> The Citadel: Gareth: "We made it! The church is grander than the songs. Meowth's been digging in the fountain,
-> I'm sorry to say." / *Meowth drops something glittering at Osrid's feet.*
->
-> Oswin's camp: Gareth: "The Templar here let me warm my feet. Meowth found this in the snow on the way up, and it
-> hasn't stopped looking at you." / *Meowth presses a gold coin into Osrid's hand.*
+**1.10 The Necropolis pilgrim.** After her approved line, once, she gives a **Revival Herb**.
+> "These are from the Langerins' own garden, for the graves. The keeper told me to give the last one to whoever
+> looks most in need of it."
 
-**1.12 The Necropolis pilgrim.** After the Wraith Badge, she gives a **Revival Herb**, once.
-> "I laid my flowers. These are from the Langerins' own garden, for the dead. They told me to give the last to
-> whoever looks most in need of it. I think that's you."
-
-**1.13 The Mirroh widow (the cottage): who takes the loaf?** After the Wraith Badge, she tells you. No item; a
-quiet story beat:
-> "I sat up last night to see who takes Harald's loaf. A little grey fox with a white mane, no bigger than a cat.
-> It looked back at me before it went. Harald always did feed every stray in Mirroh."
-
-*(A Hisuian Zorua lives on Hollow Hill, so the loaf thief is real.)*
+**Osrid's thanks (yours to decide).** He calls Pokémon "tools" in the lab, so his thanks to them start stiff
+("...For me? Thank you.") and warm over later chapters. They would be a quiet measure of his arc.
 
 ---
 
 ## Part 2. Overworld Pokémon with a line (9)
 
-Each one has a cry and one line (bible §11, Principle 1). The species come from each area's own wild tables, or are
+Each has a cry and one line (bible §11, Principle 1). The species come from each area's own wild tables, or are
 plausible townsfolk's Pokémon.
 
 | # | Where | Pokémon | Line |
 |---|---|---|---|
-| 2.1 | Hollow Hill, a dead tree | Phantump | A small face peers out from the hollow of a dead tree, then sinks back into the dark. |
+| 2.1 | Hollow Hill, a dead tree off the path | Phantump | A small face peers out from the hollow of a dead tree, then sinks back into the dark. |
 | 2.2 | Lower Mirroh, the gardener's rows | Swinub | Swinub is rooting through the frozen cabbage rows. It seems to be having a better morning than the gardener. |
-| 2.3 | Lower Mirroh, the ice | Cetoddle (the skater's) | Cetoddle slides after the skating child on its belly, honking with delight. |
-| 2.4 | Upper Mirroh, by the gravedigger | Greavard | Greavard is digging a hole of its own beside the gravedigger's. He hasn't the heart to tell it to stop. |
-| 2.5 | Outside the Mirroh Tavern | Nosepass (your own line from the audit) | Nosepass is sniffing around happily. The smell of delicious meat, freshly baked bread and roasted vegetable soup is wafting out from the nearby tavern! |
+| 2.3 | Lower Mirroh, beside the skater | Cetoddle | Cetoddle slides after the skating child on its belly, honking with delight. |
+| 2.4 | Upper Mirroh, beside the gravedigger | Greavard | Greavard is digging a hole of its own beside the gravedigger's. He hasn't the heart to tell it to stop. *(and 1.2's Rare Bone)* |
+| 2.5 | Outside the Mirroh Tavern | Nosepass | Your line from the audit: "Nosepass is sniffing around happily. The smell of delicious meat, freshly baked bread and roasted vegetable soup is wafting out from the nearby tavern!" |
 | 2.6 | Necropolis grounds | Duskull | Duskull drifts between the headstones, pausing at each one as if reading the names. |
 | 2.7 | Route 13, in the snow | Stantler | A Stantler stands in the snow, watching you pass. Its antlers shimmer strangely in the cold light. |
 | 2.8 | The Cathedral kitchen | the cook's Lechonk | Lechonk sits by the turnip sack with an innocent look on its face. There are toothmarks on three of the turnips. |
-| 2.9 | Mt. Mirroh Peak, Oswin's camp | Snorunt | Snorunt sits as close to the campfire as it dares, then shuffles back whenever it starts to melt. |
+| 2.9 | Mirroh Peak, Oswin's camp | Snorunt | Snorunt sits as close to the campfire as it dares, then shuffles back whenever it starts to melt. |
 
 ---
 
-## Part 3. Hidden items (7) and the empty rooms
+## Part 3. Hidden items (7)
 
-Chapter 1 has five hidden items, and none of them is in a town. This adds seven:
+Chapter 1 has five hidden items, and none is in a town. Every spot below is reachable in Chapter 1.
 
-| # | Where | Item | Why there |
-|---|---|---|---|
-| 3.1 | Hollow Hill Summit, in the cairn | Ether | Travellers leave something for the next one up. |
-| 3.2 | Lower Mirroh, by the frozen pond | Snowball | |
-| 3.3 | Upper Mirroh, behind the stall | Super Potion | |
-| 3.4 | Necropolis grounds, by an old headstone | Pearl | An offering left long ago. |
-| 3.5 | Templar Citadel, the fountain's rim | Fresh Water | The pilgrim says the Archbishop blesses the water. |
-| 3.6 | Mt. Mirroh B1F, in the ice | Never-Melt Ice | |
-| 3.7 | Mt. Mirroh B1F, in the ice | Ice Heal | |
-
-**3.8 The Summit's cairn (a sign).** It gives the summit its purpose:
-> "A cairn of flat stones, raised by travellers who reached the top. Someone has tucked a sprig of heather between
-> them."
-
-After the Rufflet is rescued:
-> "...A black-and-white feather has been laid on top."
-
-**The Sanctum** stays locked. It's the Opal's home in the story.
+| # | Where | Item |
+|---|---|---|
+| 3.1 | Lower Mirroh, at the frozen pond's edge | Snowball |
+| 3.2 | Upper Mirroh, by the stallholder's stall | Super Potion |
+| 3.3 | Necropolis grounds, by an old headstone | Pearl |
+| 3.4 | Templar Citadel, the fountain's rim (the pilgrim says the Archbishop blesses its water) | Fresh Water |
+| 3.5 | Mt. Mirroh exterior, off the climb | Ether |
+| 3.6 | Mt. Mirroh 1F, on the east river's bank | Never-Melt Ice |
+| 3.7 | Mt. Mirroh 1F, a dead-end passage | Ice Heal |
 
 ---
 
-## Part 4. Things to do when you least expect it (pick any)
+## Part 4. Things to do (pick any)
 
-These are the audit's Part D ideas for this part of the chapter, with a scope for each. I recommend building **4.1 and
-4.2** in this pass: they are small, and each fits a line that's already in the game. 4.3 and 4.4 are bigger.
-
-**4.1 The skater's mitten (Lower Mirroh).** The skating child dares you across the frozen pond to fetch the mitten
-she lost on the ice. It uses the ice-sliding the engine already has, so it's a short puzzle in the fewest moves.
-Reward: **3 Poké Spheres**. Her line already sets it up (her mother won't let her skate by
-the graves). Draft:
+**4.1 The skater's mitten (Upper Mirroh's pond).** The skating child, who lives by Lower Mirroh's little pond, has
+lost her mitten on the big frozen pond in Upper Mirroh's square. That pond is the ice below the chapel terrace and its
+graves, the one her approved line says her mother keeps her off. You fetch it in an ice-sliding puzzle, in the fewest
+moves. Reward: **3 Poké Spheres**.
 > "My mitten blew right out onto the ice by the graves! Mama will skin me. You're brave, aren't you? Would you fetch
 > it?"
 >
-> Found: "My mitten! You slid all that way? Here, Mama gave me these for my birthday. You have them."
+> Found: "My mitten! You slid all that way? Mama gave me these for my birthday. You have them."
 
-**4.2 The honey thief (the Cathedral storehouse).** The quartermaster says "some jackanapes has been at the honey
-jars". Follow the sticky trail through the storehouse and kitchen to a **Skwovet** with its cheeks full of honey. Then
-choose:
-- **Catch it.** It's a battle at Lv 22, and you can catch it.
+*Checked:* **this needs map work.** Upper Mirroh's pond is about 10 by 6 and walks like ground today: nothing slides,
+and its two rocks don't block. For the puzzle:
+- the pond's metatiles get the slide behaviour, which changes no art;
+- the rocks become solid, and a few more stopping points are added;
+- the story walks that cross the square (the chapel vigil, the Deliklaws night) are checked so they still cross.
+
+Lower Mirroh's pond, where the widow and the skater stand, is only 4 by 3: too small for a puzzle, so it stays as it
+is. **Recommended**, as long as you're happy for the square's pond to become slippery for good.
+
+**4.2 The honey thief (the Cathedral storehouse). Recommended.** The quartermaster's approved line says "some
+jackanapes has been at the honey jars". A sticky trail leads through the storehouse and kitchen to a **Skwovet** with
+its cheeks full. You choose what to do with it, and each choice changes what the quartermaster says:
+- **Catch it.** A battle at Lv 16, since this is usually before Trial 1. Catchable.
 - **Shoo it off.** He gives a Honey and a Super Potion.
-- **Let it keep the honey.** It comes back later with a **Sitrus Berry** for you.
+- **Let it keep the honey.** It turns up in the nave later with a **Sitrus Berry**.
 
-Each choice changes what the quartermaster says.
+**4.3 The Citadel wall run.** Brenna times a lap of the wall, Aldous's punishment run. It needs a step counter and a
+frame timer. **I'd hold it for Chapter 2's Citadel visit.**
 
-**4.3 The Citadel wall run (bigger).** Aldous runs the wall at dawn as a punishment, and Brenna times anyone who wants
-to try. It's a timed lap of the wall, with a prize for beating her time and a better one for beating Loulan's. This
-needs a step counter and a frame timer. **Recommend: later, or for Chapter 2's Citadel visit.**
+**4.4 Helga's treasure map. I'd drop it.** It would end at Alphonse's grave, which is "dug open, from below", a
+Revenant seed.
 
-**4.4 Helga's treasure map (bigger, with a story risk).** After her battle, Helga sells a torn map: three clues to
-three spots, ending in Alphonse's buried cache. **The risk:** Alphonse's grave is "dug open, from below", which is a
-story hook. A treasure hunt that ends at his cache might step on whatever that hook is for. **Recommend: decide what
-the open grave means first.**
+**4.5 Glaive's note (from `ch1_big_picture.md`).** A note left for Osrid at the Mirroh Tavern after the Hollow Hill
+fight keeps the rival alive between his appearances. It's small. The note's text would be yours.
 
 ---
 
 ## What you decide
 
-1. Part 1: take, change or drop each of 1.1 to 1.13, and Osrid's thanks ("...For me? Thank you.").
-2. Part 2: the nine overworld Pokémon.
-3. Part 3: the seven hidden items and the cairn.
-4. Part 4: which of 4.1 to 4.4 to build now.
+1. Part 1, items 1.1 to 1.10, and Osrid's thanks.
+2. Part 2's nine Pokémon.
+3. Part 3's seven hidden items.
+4. Part 4: which to build now (I recommend 4.1 and 4.2).
 5. Any line, by its number.

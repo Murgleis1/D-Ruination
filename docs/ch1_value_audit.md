@@ -32,8 +32,8 @@ the Talk) are all functional and are not counted as gaps.
 | Pelluca Academy Office, Lounge | Empty. The Lounge door is rusted shut; the Office has nothing in it. |
 | Osrid's room (dormitory) | A bed and a shelf, both flavour only. |
 | Dormitory 2F | Six locked doors and one student. |
-| Hollow Hill Summit | Empty. |
-| Mt. Mirroh B1F | Empty (a passage). |
+| Hollow Hill Summit | **Not a Chapter 1 place** (corrected 2026-12-11): behind the sealed door, which stays shut in Chapter 1 (bible 20). |
+| Mt. Mirroh B1F | **Not a Chapter 1 place** (corrected 2026-12-11): under the Rock Smash rock; Nemo's ritual chamber, a later chapter (bible 20). |
 | Templar Sanctum | Empty and locked (story: the Opal goes up there). |
 
 ### A2. Talk-only NPCs, by area
@@ -93,9 +93,7 @@ Potions, Poké Spheres, held items of the second rank, a TM or two, information.
   inside, the old trophy cabinet of the Headmaster's first class, Logan's name on it, and a reward (e.g. a TM).
 - **Academy Office:** Cadmus's desk. Letters (lore, kept short) and, after the Shard briefing, a gift he left for
   "his Prince": a Soothe Bell, which ties to the partnership thesis.
-- **Hollow Hill Summit:** the view and a cairn. A hidden item, and one line that changes after the Rufflet is
-  rescued.
-- **Mt. Mirroh B1F:** two hidden items in the ice.
+- ~~Hollow Hill Summit~~ and ~~Mt. Mirroh B1F~~: not Chapter 1 places (corrected 2026-12-11).
 
 ### B3. Townsfolk who give something (Mirroh, the Citadel, the Cathedral)
 
