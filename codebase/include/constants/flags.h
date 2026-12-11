@@ -1894,6 +1894,7 @@
 #define FLAG_DR_HIDE_WREN_BEACH                     (DR_FLAGS_START + 0x7A)   // set on entering the harbour until Wren is found
 #define FLAG_DR_WEIGHIN_MAGIKARP_FIRST              (DR_FLAGS_START + 0x7B)   // the weigh-in: first Magikarp record set (Big Pearl given)
 #define FLAG_DR_WEIGHIN_ARROKUDA_FIRST              (DR_FLAGS_START + 0x7C)   // the weigh-in: first Arrokuda record set (Big Pearl given)
+#define FLAG_DR_GLAIVE_LETTER_READ                  (DR_FLAGS_START + 0x7D)   // Kimaris gave Glaive's letter after Trial 1 (user 2026-12-11)
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

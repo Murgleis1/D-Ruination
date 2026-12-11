@@ -60,6 +60,7 @@ script DR_KC_Kimaris {
     msgbox(format("In addition, here is a special TM I cherish highly. It teaches your Pokémon one of my most prized and valuable skills, the move Infernal Parade. It pairs incredibly well with other skills that cause status ailments such as Will-O-Wisp, so use it wisely."))
     closemessage
     giveitem(ITEM_TM18)
+    call(DR_KC_GlaiveLetter)
     speakername("Kimaris")
     msgbox(format("The guard at the fork on Route 13 will let you up the trail to Mt. Mirroh now. Call on Archbishop Ambrose at Templar Citadel before you climb. The dead have been more restless than usual, and I believe the trouble lies with that group in the grey robes. They are guided by a terrible power, though the true shape of it escapes my sight. You have my permission to ascend to Mt. Mirroh's peak and investigate. Report what you learn to me upon your return and we'll speak with Cadmus and Ambrose afterwards."))
     completesubquest(QUEST_ROAD_OF_TRIALS, ROAD_STEP_WRAITH)
@@ -85,4 +86,29 @@ script DR_KC_ClawsBadgeStep {
         subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_THE_CLAWS_OF_WINTER, CLAWS_STEP_BADGE)
     }
     return
+}
+
+// ---- Glaive's letter (user 2026-12-11; docs/ch1_value_pass_beyond_pelluca.md 4.5, bible 07 after G1) ----
+// Glaive beat Kimaris before Osrid, the same day, and left a letter to be given only if Osrid won as well. Kimaris's
+// lines are Claude's (approved 2026-12-11); the letters are the user's. Read on parchment with Glaive's portrait, as
+// Cadmus's letter is. With Frigibax (VAR_UNUSED_0x4083 == 1) Glaive names the Solomonar; otherwise the general letter.
+script DR_KC_GlaiveLetter {
+    speakername("Kimaris")
+    msgbox(format("Oh, and one more matter, Master Alban. You are not the first challenger to best me today. Gideon Valic's boy came through at dawn with a black-and-crimson Bagon, and Crowley is still sulking about it."))
+    msgbox(format("He left this in my keeping, with strict instructions that you were to have it only if you won as well."))
+    speakername(NULL)
+    msgbox(format("Kimaris handed Osrid a sealed letter."), MSGBOX_SIGN)
+    special(DrParchmentOn)
+    showportrait(PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEUTRAL)
+    msgbox(format("Alban. I am going on ahead. Losing that skirmish to you on Hollow Hill has shown me that Blackthorn has far more fire and potential in him than I ever thought possible."))
+    if (var(VAR_UNUSED_0x4083) == 1) {
+        msgbox(format("I shall take on the remaining Trials and become the first Solomonar that Cormoria has seen in over a thousand years. Battling with you, someone who has also bonded with a true dragon... it has shown me that such dreams are far from folly."))
+    } else {
+        msgbox(format("I shall take on the remaining Trials and become the first Dragon-type Champion that Cormoria has seen in a thousand years."))
+    }
+    msgbox(format("If you make haste, I hope we can duel again before my second Trial commences at Mt. Ceram. Be well until then.\pGlaive Valic, son of Gideon"))
+    hideportrait
+    closemessage
+    special(DrParchmentOff)
+    setflag(FLAG_DR_GLAIVE_LETTER_READ)
 }

@@ -4,7 +4,7 @@
      to each (lake_puzzle's routes); after each, its bonfire lit in the map; after the fourth, the arch open.
   3. Kimaris's chamber: his welcome with Crowley beside him (Crowley's spin, hops and cry), the battle (his six,
      Crowley last), the Wraith stamp (FLAG_BADGE01_GET), the blessing (every party Pokemon's blessing bit read back
-     from its save data; its Speed before and after), TM18 Infernal Parade, his last lines.
+     from its save data; its Speed before and after), TM18 Infernal Parade, Glaive's letter (2026-12-11; DR_STARTER=1 for Frigibax's version), his last lines.
   4. Back to Route 13's fork with the badge: the guard lets the player up the trail.
 Battles: foe HP held at 1, ours full; our lead's first move Shadow Claw (Ghost: it lands on every Ghost here) and a
 Shedinja's Wonder Guard taken off in battle memory, so the walk tests the scripts, not the fights.
@@ -197,6 +197,10 @@ for t in range(6000):
         else: shot('Kimaris: welcome, between lines %d' % quiet); quiet += 1
 film[0].save(OUT.replace('ingame_trial_walk.png', 'ingame_kimaris_welcome.gif'), save_all=True, append_images=film[1::2], duration=40, loop=0)
 check("Kimaris's welcome, Crowley's turn and the challenge (%d pages, %d quiet stills)" % (n, quiet), n >= 12 and flagset('FLAG_DR_KIMARIS_MET'), n)
+# (2026-12-11) Glaive's letter varies by starter: DR_STARTER=1 (Frigibax) or 3 (Tinkatink) sets the lab's pick var
+if os.environ.get('DR_STARTER'):
+    import dr_consts
+    poke(sb(1) + dr_consts.saveblock1_offsets()[1] + (const('VAR_UNUSED_0x4083') - 0x4000) * 2, struct.pack('<H', int(os.environ['DR_STARTER'])))
 foes = fight('Kimaris', maxk=1600); before = party()       # (the party as the battle left it: before the blessing)
 team = ['GASTLY', 'HONEDGE', 'SHEDINJA', 'DHELMISE', 'DUSCLOPS', 'SPIRITOMB']
 check('Kimaris beaten, his six (his AI picks the order), Crowley last', tflag('TRAINER_DR_KIMARIS') and sorted(foes) == sorted(team)
@@ -209,6 +213,7 @@ check('Crowley max HP and Sp. Atk %s (31 IVs, 252 EVs each, Modest: 62 and 60)' 
 check('Crowley in battle: %s' % crow, crow == ['MOVE_INFERNAL_PARADE', 'MOVE_SNARL', 'MOVE_CURSE', 'MOVE_PROTECT'])
 n = pages('Kimaris: the stamp and the TM', maxp=60)
 check('the stamp, TM and his last lines (pages)', n >= 6, n)
+check("Glaive's letter handed over and read (%s)" % ('Frigibax: the Solomonar' if os.environ.get('DR_STARTER') == '1' else 'the general letter'), flagset('FLAG_DR_GLAIVE_LETTER_READ'))
 after = party()
 check('the Wraith Badge (FLAG_BADGE01_GET): the level cap 18 -> 26', flagset('FLAG_BADGE01_GET'))
 for b, a in zip(before, after):

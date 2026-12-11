@@ -58,14 +58,16 @@ DR_KC_Kimaris_4:
 # 62 "data/maps/KimarisChamber/scripts.pory"
 	giveitem ITEM_TM18
 # 63 "data/maps/KimarisChamber/scripts.pory"
-	speakername DR_KC_Kimaris_Text_0
+	call DR_KC_GlaiveLetter
 # 64 "data/maps/KimarisChamber/scripts.pory"
-	msgbox DR_KC_Kimaris_Text_10
+	speakername DR_KC_Kimaris_Text_0
 # 65 "data/maps/KimarisChamber/scripts.pory"
-	completesubquest QUEST_ROAD_OF_TRIALS, ROAD_STEP_WRAITH
+	msgbox DR_KC_Kimaris_Text_10
 # 66 "data/maps/KimarisChamber/scripts.pory"
-	call DR_KC_ClawsBadgeStep
+	completesubquest QUEST_ROAD_OF_TRIALS, ROAD_STEP_WRAITH
 # 67 "data/maps/KimarisChamber/scripts.pory"
+	call DR_KC_ClawsBadgeStep
+# 68 "data/maps/KimarisChamber/scripts.pory"
 	release
 	end
 
@@ -121,34 +123,75 @@ DR_KC_Kimaris_5:
 
 
 DR_KC_Crowley::
-# 72 "data/maps/KimarisChamber/scripts.pory"
-	lock
 # 73 "data/maps/KimarisChamber/scripts.pory"
-	playmoncry SPECIES_SPIRITOMB, CRY_MODE_NORMAL
+	lock
 # 74 "data/maps/KimarisChamber/scripts.pory"
-	applymovement LOCALID_CROWLEY, DR_KC_Crowley_Movement_0
+	playmoncry SPECIES_SPIRITOMB, CRY_MODE_NORMAL
 # 75 "data/maps/KimarisChamber/scripts.pory"
-	waitmovement 0
+	applymovement LOCALID_CROWLEY, DR_KC_Crowley_Movement_0
 # 76 "data/maps/KimarisChamber/scripts.pory"
-	waitmoncry
+	waitmovement 0
 # 77 "data/maps/KimarisChamber/scripts.pory"
+	waitmoncry
+# 78 "data/maps/KimarisChamber/scripts.pory"
 	release
 	end
 
 
 DR_KC_ClawsBadgeStep::
-# 83 "data/maps/KimarisChamber/scripts.pory"
-	questmenu QUEST_MENU_CHECK_UNLOCKED, QUEST_THE_CLAWS_OF_WINTER
 # 84 "data/maps/KimarisChamber/scripts.pory"
+	questmenu QUEST_MENU_CHECK_UNLOCKED, QUEST_THE_CLAWS_OF_WINTER
+# 85 "data/maps/KimarisChamber/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq DR_KC_ClawsBadgeStep_2
 DR_KC_ClawsBadgeStep_1:
 	return
 
 DR_KC_ClawsBadgeStep_2:
-# 85 "data/maps/KimarisChamber/scripts.pory"
+# 86 "data/maps/KimarisChamber/scripts.pory"
 	subquestmenu QUEST_MENU_COMPLETE_QUEST, QUEST_THE_CLAWS_OF_WINTER, CLAWS_STEP_BADGE
 	goto DR_KC_ClawsBadgeStep_1
+
+
+DR_KC_GlaiveLetter::
+# 96 "data/maps/KimarisChamber/scripts.pory"
+	speakername DR_KC_Kimaris_Text_0
+# 97 "data/maps/KimarisChamber/scripts.pory"
+	msgbox DR_KC_GlaiveLetter_Text_0
+# 98 "data/maps/KimarisChamber/scripts.pory"
+	msgbox DR_KC_GlaiveLetter_Text_1
+# 99 "data/maps/KimarisChamber/scripts.pory"
+	speakername NULL
+# 100 "data/maps/KimarisChamber/scripts.pory"
+	msgbox DR_KC_GlaiveLetter_Text_2, MSGBOX_SIGN
+# 101 "data/maps/KimarisChamber/scripts.pory"
+	special DrParchmentOn
+# 102 "data/maps/KimarisChamber/scripts.pory"
+	showportrait PORTRAIT_GLAIVE, PORTRAIT_EXPR_NEUTRAL
+# 103 "data/maps/KimarisChamber/scripts.pory"
+	msgbox DR_KC_GlaiveLetter_Text_3
+# 104 "data/maps/KimarisChamber/scripts.pory"
+	compare VAR_UNUSED_0x4083, 1
+	goto_if_eq DR_KC_GlaiveLetter_2
+# 107 "data/maps/KimarisChamber/scripts.pory"
+	msgbox DR_KC_GlaiveLetter_Text_5
+DR_KC_GlaiveLetter_1:
+# 109 "data/maps/KimarisChamber/scripts.pory"
+	msgbox DR_KC_GlaiveLetter_Text_6
+# 110 "data/maps/KimarisChamber/scripts.pory"
+	hideportrait
+# 111 "data/maps/KimarisChamber/scripts.pory"
+	closemessage
+# 112 "data/maps/KimarisChamber/scripts.pory"
+	special DrParchmentOff
+# 113 "data/maps/KimarisChamber/scripts.pory"
+	setflag FLAG_DR_GLAIVE_LETTER_READ
+	return
+
+DR_KC_GlaiveLetter_2:
+# 105 "data/maps/KimarisChamber/scripts.pory"
+	msgbox DR_KC_GlaiveLetter_Text_4
+	goto DR_KC_GlaiveLetter_1
 
 
 # 26 "data/maps/KimarisChamber/scripts.pory"
@@ -205,9 +248,9 @@ DR_KC_Kimaris_Movement_3:
 	face_down
 	step_end
 
-# 74 "data/maps/KimarisChamber/scripts.pory"
+# 75 "data/maps/KimarisChamber/scripts.pory"
 DR_KC_Crowley_Movement_0:
-# 74 "data/maps/KimarisChamber/scripts.pory"
+# 75 "data/maps/KimarisChamber/scripts.pory"
 	jump_in_place_down
 	step_end
 
@@ -286,7 +329,7 @@ DR_KC_Kimaris_Text_9:
 	.string "Will-O-Wisp, so use it wisely.$"
 
 DR_KC_Kimaris_Text_10:
-# 64 "data/maps/KimarisChamber/scripts.pory"
+# 65 "data/maps/KimarisChamber/scripts.pory"
 	.string "The guard at the fork on Route 13 will\n"
 	.string "let you up the trail to Mt. Mirroh now.\l"
 	.string "Call on Archbishop Ambrose at Templar\l"
@@ -301,3 +344,54 @@ DR_KC_Kimaris_Text_10:
 	.string "learn to me upon your return and we'll\l"
 	.string "speak with Cadmus and Ambrose\l"
 	.string "afterwards.$"
+
+DR_KC_GlaiveLetter_Text_0:
+# 97 "data/maps/KimarisChamber/scripts.pory"
+	.string "Oh, and one more matter, Master Alban.\n"
+	.string "You are not the first challenger to\l"
+	.string "best me today. Gideon Valic's boy came\l"
+	.string "through at dawn with a\l"
+	.string "black-and-crimson Bagon, and Crowley\l"
+	.string "is still sulking about it.$"
+
+DR_KC_GlaiveLetter_Text_1:
+# 98 "data/maps/KimarisChamber/scripts.pory"
+	.string "He left this in my keeping, with strict\n"
+	.string "instructions that you were to have it\l"
+	.string "only if you won as well.$"
+
+DR_KC_GlaiveLetter_Text_2:
+# 100 "data/maps/KimarisChamber/scripts.pory"
+	.string "Kimaris handed Osrid a sealed letter.$"
+
+DR_KC_GlaiveLetter_Text_3:
+# 103 "data/maps/KimarisChamber/scripts.pory"
+	.string "Alban. I am going on ahead. Losing that\n"
+	.string "skirmish to you on Hollow Hill has shown\l"
+	.string "me that Blackthorn has far more fire\l"
+	.string "and potential in him than I ever\l"
+	.string "thought possible.$"
+
+DR_KC_GlaiveLetter_Text_4:
+# 105 "data/maps/KimarisChamber/scripts.pory"
+	.string "I shall take on the remaining Trials and\n"
+	.string "become the first Solomonar that\l"
+	.string "Cormoria has seen in over a thousand\l"
+	.string "years. Battling with you, someone who\l"
+	.string "has also bonded with a true dragon... it\l"
+	.string "has shown me that such dreams are far\l"
+	.string "from folly.$"
+
+DR_KC_GlaiveLetter_Text_5:
+# 107 "data/maps/KimarisChamber/scripts.pory"
+	.string "I shall take on the remaining Trials and\n"
+	.string "become the first Dragon-type Champion\l"
+	.string "that Cormoria has seen in a thousand\l"
+	.string "years.$"
+
+DR_KC_GlaiveLetter_Text_6:
+# 109 "data/maps/KimarisChamber/scripts.pory"
+	.string "If you make haste, I hope we can duel\n"
+	.string "again before my second Trial commences\l"
+	.string "at Mt. Ceram. Be well until then.\p"
+	.string "Glaive Valic, son of Gideon$"
