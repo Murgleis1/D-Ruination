@@ -217,47 +217,57 @@ frame timer. **I'd hold it for Chapter 2's Citadel visit.**
 **4.4 Helga's treasure map. I'd drop it.** It would end at Alphonse's grave, which is "dug open, from below", a
 Revenant seed.
 
-**4.5 Glaive's note (the Mirroh Tavern), draft v2 for review.** The user's direction (2026-12-11):
-- **Brusque.** He has fought Osrid only once, so v1 was too emotional.
-- **The fight has spurred him to test himself against the Trials,** because it showed him Blackthorn could become far
-  stronger.
-- **A useful hint for the road ahead.** He isn't purely an enemy.
-- **Two versions.** With Frigibax as the starter, the note gets the extra push: fighting someone else who has bonded
-  with a dragon makes him believe that becoming Cormoria's first dragon master in generations isn't folly.
+**4.5 Glaive's letter: moved to Kimaris's Trial (the user, 2026-12-11).** Kimaris gives the badge, stamps the card
+and gives the Infernal Parade TM. Then he says Osrid wasn't the first to beat him today, and hands over a letter he
+was asked to keep until Osrid won as well. The letters are the user's; the only changes are spelling ("duel",
+"Trial").
 
-After the Hollow Hill fight, the Mirroh Tavern's barkeep hands the note over the first time Osrid comes in.
-> *A folded note waits with the barkeep, sealed in plain wax. A soldier left it at first light and wouldn't stay for
-> breakfast.*
+**Kimaris, before the letter (Claude's draft, for review).** This goes after the TM and before his Route 13
+directions.
+> "Oh, and one more matter, Master Alban. You are not the first challenger to best me today. Gideon Valic's boy came
+> through at dawn with a black-and-crimson Bagon, and Crowley is still sulking about it."
+>
+> "He left this in my keeping, with strict instructions that you were to have it only if you won as well."
+>
+> *Kimaris handed Osrid a sealed letter.*
 
-**A. With Teddiursa or Tinkatink:**
-> "Alban. I have sent my name to the Trial Barons. Blackthorn has more in him than I have asked of him, and I mean to
-> find all of it. Lord Kimaris's spirits favour Will-O-Wisp, and a burn saps any Pokémon that fights with its body.
-> Plan for it.
+**A. With Teddiursa or Tinkatink** (the user's):
+> "Alban. I am going on ahead. Losing that skirmish to you on Hollow Hill has shown me that Blackthorn has far more
+> fire and potential in him than I ever thought possible.
+>
+> I shall take on the remaining Trials and become the first Dragon-type Champion that Cormoria has seen in a thousand
+> years.
+>
+> If you make haste, I hope we can duel again before my second Trial commences at Mt. Ceram. Be well until then.
 >
 > Glaive Valic, son of Gideon"
 
-**B. With Frigibax:**
-> "Alban. I have sent my name to the Trial Barons. Blackthorn has more in him than I have asked of him, and seeing
-> another man fight beside a dragon has decided me. Cormoria has not named a Solomonar, a true master of dragons, in
-> seventeen hundred years, and I no longer hold it folly to mean to be the next. Lord Kimaris's spirits favour
-> Will-O-Wisp, and a burn saps any Pokémon that fights with its body. Plan for it.
+**B. With Frigibax** (the user's):
+> "Alban. I am going on ahead. Losing that skirmish to you on Hollow Hill has shown me that Blackthorn has far more
+> fire and potential in him than I ever thought possible.
+>
+> I shall take on the remaining Trials and become the first Solomonar that Cormoria has seen in over a thousand years.
+> Battling with you, someone who has also bonded with a true dragon... it has shown me that such dreams are far from
+> folly.
+>
+> If you make haste, I hope we can duel again before my second Trial commences at Mt. Ceram. Be well until then.
 >
 > Glaive Valic, son of Gideon"
 
-*Checked:*
-- **The hint** is true and timely. Kimaris's team carries three Will-O-Wisps, which halve a physical attacker's damage.
-  That is the biggest difference between the three starters in Trial 1, where Frigibax and Tinkatink hit with their
-  bodies. Felix says the same on the lake later, so Glaive's note warns the player before the Trial rather than in it.
-- **"Solomonar"** is the bible's title for a Dragon master. Glaive becomes the first in more than 1,700 years (bible
-  01, bible 03), so B plants his whole arc in one line, with the gloss "a true master of dragons" for players who don't
-  know the word.
-- **"Sent my name to the Trial Barons"** keeps it vague: he is noble-born, so he has the right to challenge them.
-  **New canon if approved:** Glaive challenges the Trials alongside Osrid. Bible 03, 07 and 14 have him rise to Vizier
-  of War mid-game and fight Osrid five times (G1-G5); nothing there says he takes the Trials, so this would be recorded
-  there.
-- **The note has no last-line twist and no feelings,** and he still doesn't know who Nomad is.
-- **Length:** A is four sentences; B is five, across two boxes.
-- **Osrid's optional reaction line from v1 is dropped.** It suited the emotional version.
+*Checked against the bible:*
+- **Trial 2 is at Mt. Ceram** (Reid Ashland's labyrinth inside it; bible 03), and the chapter's farewell sends Osrid
+  toward it by way of Agustrei. **G2** (bible 07: "later in Act I", Blackthorn, Turtonator and Scraggy) can then come
+  before Trial 2. His G2 line about seeking "a true dragon in the desert" fits too: the Seregmorn Desert lies around
+  Mt. Ceram.
+- **New canon to record once approved:** Glaive challenges the Trials, and he beats Kimaris on the same day as Osrid,
+  before him. Bible 03, 07 and 14 have him rise to Vizier of War mid-game and say nothing of Trials; nothing there
+  contradicts this.
+- **"Solomonar"** (bible 01): granted once, by Cormor himself, about 1,700 years ago, and that fact is public
+  knowledge. B's "in over a thousand years" is true to it.
+- **A's "the first Dragon-type Champion that Cormoria has seen in a thousand years"** says there was a Dragon-type
+  Champion about a thousand years ago. The bible has none, and its only dragon master is the first Solomonar, about
+  1,700 years back. **For the user:** keep it as new lore, or align it ("in seventeen hundred years", or "the first
+  Dragon-type Champion Cormoria has ever seen").
 
 ---
 
