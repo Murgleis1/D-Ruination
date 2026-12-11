@@ -790,7 +790,10 @@ u8 GetTrainerBattleTransition(void)
         || trainerClass == TRAINER_CLASS_AQUA_ADMIN)
         return B_TRANSITION_AQUA;
 
-    // Dreamstone Ruination: the cults show their emblems, as Aqua and Magma do (user 2026-12-09)
+    // Dreamstone Ruination: the cults show their emblems, as Aqua and Magma do (user 2026-12-09). Both cults' rank and
+    // file are Acolytes (user 2026-12-11); an Acolyte drawn as a Beads cultist shows the Beads emblem
+    if (trainerClass == TRAINER_CLASS_ACOLYTE && IsBeadsCultPic(GetTrainerPicFromId(TRAINER_BATTLE_PARAM.opponentA)))
+        return B_TRANSITION_BEADS_OF_RUIN;
     if (trainerClass == TRAINER_CLASS_ACOLYTE || trainerClass == TRAINER_CLASS_CARDINAL)
         return B_TRANSITION_SWORD_OF_RUIN;
     if (trainerClass == TRAINER_CLASS_BEADS_CARDINAL)

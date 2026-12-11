@@ -38,7 +38,6 @@ try:
     ''' % (gfx, px - 4, py - 1, gfx, px - 4, py + 1, gfx, px + 3, py + 1, gfx, px + 3, py - 1))
     g.run(80); shots.append(('walker: S, W (left); N, E (right)', Image.fromarray(g.frame().copy())))
     run_script(g, '''
-        .set TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, 3
         goto Start
     Lose: .string "...$"
     Start:

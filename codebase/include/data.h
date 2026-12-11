@@ -254,6 +254,13 @@ static inline const u8 GetTrainerPicFromId(u16 trainerId)
     return gTrainers[difficulty][sanitizedTrainerId].trainerPic;
 }
 
+// Dreamstone Ruination: a Beads Cult cultist's battle picture. Both cults' rank and file share the Acolyte class
+// (user 2026-12-11); the picture says which cult, for the emblem transition and the battle theme.
+static inline bool32 IsBeadsCultPic(u32 trainerPic)
+{
+    return trainerPic == TRAINER_PIC_DR_BEADS_M || trainerPic == TRAINER_PIC_DR_BEADS_F;
+}
+
 static inline const u8 GetTrainerStartingStatusFromId(u16 trainerId)
 {
     return gTrainers[GetCurrentDifficultyLevel()][SanitizeTrainerId(trainerId)].startingStatus;

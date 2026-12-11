@@ -5932,6 +5932,11 @@ u16 GetBattleBGM(void)
          && GetTrainerPicFromId(TRAINER_BATTLE_PARAM.opponentA) == TRAINER_PIC_EDEN)
             return MUS_DR_VS_EDEN;
 
+        // Dreamstone Ruination: both cults' rank and file are Acolytes (user 2026-12-11); one drawn as a Beads
+        // cultist gets the Beads battle theme
+        if (trainerClass == TRAINER_CLASS_ACOLYTE && IsBeadsCultPic(GetTrainerPicFromId(TRAINER_BATTLE_PARAM.opponentA)))
+            return MUS_DR_VS_BEADS_CULT;
+
         switch (trainerClass)
         {
         case TRAINER_CLASS_AQUA_LEADER:
@@ -5965,7 +5970,7 @@ u16 GetBattleBGM(void)
             return MUS_VS_FRONTIER_BRAIN;
         case TRAINER_CLASS_ACE_ROOKIE:
             return MUS_VS_RIVAL; //MUS_RG_VS_TRAINER
-        case TRAINER_CLASS_ACOLYTE:     // Dreamstone Ruination: the Sword Cult, its Acolytes and Cardinals (user 2026-12-09)
+        case TRAINER_CLASS_ACOLYTE:     // Dreamstone Ruination: the Sword Cult's Acolytes (a Beads Acolyte is above) and Cardinals (user 2026-12-09)
         case TRAINER_CLASS_CARDINAL:
             return MUS_DR_VS_SWORD_CULT;
         case TRAINER_CLASS_BEADS_CARDINAL:  // Dreamstone Ruination: the Beads Cult (user 2026-12-09)
