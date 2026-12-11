@@ -322,6 +322,8 @@ The v0.9.8 unified-trio-BST framework solves this by (a) actually shipping the s
 
 The Blue Moon line has **two normal abilities + one Hidden ability + one post-Champion ability-replacement state**:
 
+**The starter's ability is a coin flip between Mind's Eye and Fur Coat (user 2026-12-10: "coin flip is fine").** The lab's gift doesn't fix it, knowing that a Fur Coat cub's Normal STAB can't touch Kimaris's Ghosts or Urbanus's Froslass; its Ground STAB and coverage carry those fights.
+
 1. **Mind's Eye (normal)** — accuracy/evasion ignore + the user can hit Ghost-types with Normal and Fighting moves. *Offensive utility against the typical Normal-STAB wall.* This is canonically Bloodmoon Ursaluna's signature ability in the broader Pokemon universe; in Ruination it is carried down the *entire* Blue Moon line, available from Teddiursa onward. **Even at low levels, Teddiursa can use Echoed Voice / Round to hit Ghost-types.** This is a meaningful early-game advantage that makes the Blue Moon pick *immediately* competitive against Ghost-typing.
 
 2. **Fur Coat (normal)** — halves damage from physical attacks. *Defensive utility against the line's biggest matchup weakness (physical attackers).* The line is a high-HP slow special-attacker; physical attackers that can outspeed and burst it down are its natural counter. Fur Coat addresses this directly — physical attackers now do half damage. Bloodmoon Ursaluna with Fur Coat is one of the most durable sweepers possible in the project. Also *thematically perfect*: a bear has a thick fur coat. Species-appropriate in a way the other transplanted abilities aren't.
