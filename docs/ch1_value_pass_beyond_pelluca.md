@@ -31,7 +31,8 @@ say what each one was checked against.
    The approved lines stay exactly as they are; a payoff is a new box after them.
 4. **The ideas already on record** (`ch1_big_picture.md`, the value audit).
 
-**Nothing here is built.** Reply by number: take, change or drop.
+**Status (2026-12-11):** Parts 1-3, 4.1 (the mitten) and 4.5 (Glaive's letter) are built and walked. 4.2's lines
+are drafted below and await review. 4.3 is held for Chapter 2; 4.4 waits on Alphonse's grave.
 
 ---
 
