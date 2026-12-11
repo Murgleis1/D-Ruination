@@ -119,13 +119,16 @@ spots:
 | 11 Thief | HollowHill | (21, 9) | hidden until Rip drops it with the stash (local id 21) |
 | 10 Draining Kiss | NecropolisGrounds | (3, 15) | by the flowers, north-west |
 | 07 Rock Tomb | Route13 | (19, 29) | the fork's clearing, by the snow rock |
-| 02 Thunder Fang | TemplarCitadel | gift | `DR_Citadel_SparPrize`: Brenna or Aldous, once, after the spar (a new line, for review) |
+| 02 Thunder Fang | TemplarCitadel | gift | `DR_Citadel_SparPrize`: Brenna or Aldous, once, after the spar (the line approved, user 2026-12-10) |
 | 01 Fire Fang | MtMirrohExterior | (8, 52) | the west pocket off the climb |
 | 16 Mud Shot | MirrohInterior_1F | (14, 35) | the west river's bank |
 | 08 Low Sweep | MirrohPeak | (16, 49) | below Garrick, under the wall |
 
-The new line (Brenna or Aldous, before the TM): "The yard keeps a prize for anyone who bests the pair of us. Few ever
+The line (Brenna or Aldous, before the TM; approved, user 2026-12-10: "This is all fine"): "The yard keeps a prize for anyone who bests the pair of us. Few ever
 claim it. Take it, and teach your Pokémon to bite with lightning in its teeth."
 
 Walks: `tools/playtest/ch1_tms_walk.py` (every pickup, TM11 hidden before the Marauders, TM02 once) and
 `marauder_walk.py` (TM11 dropped with the stash and taken); finale_music_walk ALL OK.
+
+Starter check (2026-12-10), accepted as it stands by the user ("This is all fine"): Frigibax learns Dragon Claw at
+exactly 26; Tinkatink's Steel STAB stays Metal Claw (50) through Chapter 1.
