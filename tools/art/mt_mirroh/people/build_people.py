@@ -201,6 +201,7 @@ script DR_MM_Rubble {
     speakername(NULL)
     giveitem(ITEM_DREAMSTONE_SHARD)
     setflag(FLAG_DR_MM_SHARD_FOUND)
+    completesubquest(QUEST_CORMORS_LEGACY, LEGACY_STEP_FIRST_SHARD)
     releaseall
     end
 }
@@ -263,7 +264,6 @@ def install():
         W = lay['width']
         elev = lambda x, y: int.from_bytes(blk[(y * W + x) * 2:(y * W + x) * 2 + 2], 'little') >> 12
         ours = {o['script'] for o in objs} | {'DR_MM_Torturer', 'DR_MM_CaptiveKneel', 'DR_MM_Captive'}
-        keep = [o for o in m['object_events'] if o['script'] not in ours]
         new = []
         for o in objs:
             o = dict(o)
@@ -271,8 +271,18 @@ def install():
             e = elev(o['x'], o['y'])
             o['elevation'] = o.pop('force_elev', None) or (e if 0 < e < 15 else 3)
             new.append(o)
-        m['object_events'] = keep + new
-        sets = '\n'.join('    .set LOCALID_MM_%s, %d' % (o['key'], len(keep) + i + 1) for i, o in enumerate(objs))
+        # (2026-12-11) in place: each of our objects keeps its slot, so objects placed by other tools after ours
+        # (the TM balls) don't shift our local ids on a rerun; ours that are gone are dropped, new ones appended
+        mine = {}
+        for o in new: mine.setdefault(o['script'], []).append(o)
+        out = []
+        for o in m['object_events']:
+            if mine.get(o['script']): out.append(mine[o['script']].pop(0))
+            elif o['script'] not in ours: out.append(o)
+        out += [o for l in mine.values() for o in l]
+        m['object_events'] = out
+        idx = {id(o): i + 1 for i, o in enumerate(out)}
+        sets = '\n'.join('    .set LOCALID_MM_%s, %d' % (k['key'], idx[id(o)]) for k, o in zip(objs, new))
         tscripts = {t['script'] for t in trigs}
         m['coord_events'] = [c for c in m.get('coord_events', []) if c.get('script') not in tscripts]
         for t in trigs:

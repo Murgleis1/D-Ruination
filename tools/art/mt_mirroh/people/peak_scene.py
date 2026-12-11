@@ -104,7 +104,7 @@ SUMMIT_A = ''.join([
     says('Cardinal', "But first... I think I will make an example of you. After all... 'He' is watching. I must "
          "demonstrate my prowess, or it will all be for naught. Now fall to ruin!"),
     '    trainerbattle_no_intro(TRAINER_DR_MIRROH_CARDINAL_URBANUS, %s)\n'
-    % F("This... cannot be. What... what are you really? No, WHO are you?"),
+    % F("This... cannot be. What... ARE... you?!!"),
     says('Cardinal', "F... fine, I'll let her go. Let's negotiate, Rainhawk, I can-"),
     # 6. Baradus: his theme from his first word until Kimaris intervenes (user 2026-12-02)
     '    playbgm(MUS_DR_BARADUS, FALSE)\n',
@@ -141,7 +141,7 @@ SUMMIT_B = ''.join([
          'BARADUS', 'POSITIVE'),
     says('Nomad', "You presume much. Is that why your feeble cult can't find what it's looking for, oh great "
          "Harbinger? I crushed them all on my way up here.", 'OSRID', 'NEUTRAL'),
-    says('Baradus', "A pointless attempt to provocate. Let me say this much: you were never a factor in the success "
+    says('Baradus', "A pointless provocation. Let me say this much: you were never a factor in the success "
          "nor failure of my operation, nor are you valuable enough alive to use at any point in the future for my "
          "agenda. / In fact, the sum total of your bastard existence is so devoid of value that I could sell your "
          "organs and auction your Pokémon off, and the end result would still not be worth more than the breath I "
