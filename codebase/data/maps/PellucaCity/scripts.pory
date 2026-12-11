@@ -23,6 +23,7 @@ mapscripts PellucaCity_MapScripts{
     MAP_SCRIPT_ON_TRANSITION {
         setflag(FLAG_VISITED_PELLUCA_CITY)
         call(PellucaCity_EventScript_WimpodFlags)
+        call(DR_Vendetta_CityFlags)
     }
 }
 
@@ -1109,12 +1110,7 @@ script PellucaCity_Lycanroc {
 //NPCs
 //tuber at beach
 script PellucaCity_NPC1 {
-    lock
-    faceplayer
-    msgbox(format("Whee! I'm the Champion and you're the wicked dragon!\pRhydia's beaten everyone for five whole years. When I'm grown I'll beat her, and she'll have to give me Justice!"))
-    closemessage
-    release
-    end
+    goto(DR_Vendetta_Child)   // Vendetta (PellucaHarbour/scripts.pory; user 2026-12-10)
 }
 //bridge lady
 script PellucaCity_NPC2 {
@@ -1784,6 +1780,27 @@ script PellucaCity_EventScript_WimpodPond {
         completesubquest(QUEST_AN_UNEXPECTED_CATCH, CATCH_STEP_POND)
         questmenu(QUEST_MENU_SET_REWARD, QUEST_AN_UNEXPECTED_CATCH)
     }
+    release
+    end
+}
+
+// ================= Vendetta: Wren behind the rose hedge (docs/pelluca_activities_draft.md §1; user 2026-12-10) =================
+const LOCALID_PC_WREN_HEDGE = 17
+
+script DR_Vendetta_CityFlags {
+    setflag(FLAG_DR_HIDE_WREN_HEDGE)
+    if (flag(FLAG_DR_VENDETTA_STARTED) && !flag(FLAG_DR_VENDETTA_WREN_FOUND)) {
+        clearflag(FLAG_DR_HIDE_WREN_HEDGE)
+    }
+}
+
+script DR_Vendetta_WrenHiding {
+    lock
+    faceplayer
+    msgbox(format("How did you sniff me out through all these roses? Fine, fine, the dragon wins. I'm coming."))
+    closemessage
+    setflag(FLAG_DR_VENDETTA_WREN_FOUND)
+    removeobject(LOCALID_PC_WREN_HEDGE)
     release
     end
 }

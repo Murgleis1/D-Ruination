@@ -606,3 +606,5 @@ gSpecials::
 	def_special DrAmbush_ClearTrainerFlags
 	def_special DrAmbush_Reward
 	def_special DrAmbush_Remove
+	def_special DR_WeighIn
+	def_special DR_WeighInBoard

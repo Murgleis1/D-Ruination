@@ -227,3 +227,80 @@ void GiveGiftRibbonToParty(u8 index, u8 ribbonId)
             FlagSet(FLAG_SYS_RIBBON_GET);
     }
 }
+
+// ---- Dreamstone Ruination: Pelluca's harbour weigh-in (docs/pelluca_activities_draft.md §3; user 2026-12-10) ----
+// The fisherman weighs a Magikarp or an Arrokuda. Its weight is the species' Pokédex weight scaled by the cube of the
+// size roll above (the same roll as the old Seedot and Lotad size contests), so a fish 10% longer weighs a third more.
+// The standing records live in the two old size-contest vars, in hectograms; 0, or Emerald's 0x8000 new-game value,
+// means no record yet, and the fisherman's own best stands (Magikarp 11.2 kg, Arrokuda 1.1 kg).
+#define WEIGHIN_MAGIKARP_DEFAULT 112
+#define WEIGHIN_ARROKUDA_DEFAULT 11
+
+static u32 GetSizeFactorPerMille(u16 b)
+{
+    u32 i = TranslateBigMonSizeTableIndex(b);
+    return sBigMonSizeTable[i].unk0 + (u16)(b - sBigMonSizeTable[i].unk4) / sBigMonSizeTable[i].unk2;
+}
+
+static u16 WeighInRecord(u16 var, u16 def)
+{
+    u16 v = VarGet(var);
+    return (v == 0 || v >= 0x8000) ? def : v;
+}
+
+// hectograms -> "24.7 lbs" (the PokéLog's own units)
+static void FormatWeighIn(u8 *dst, u32 hg)
+{
+    u32 tenths = (hg * 220462 + 50000) / 100000;
+    dst = ConvertIntToDecimalStringN(dst, tenths / 10, STR_CONV_MODE_LEFT_ALIGN, 4);
+    *dst++ = CHAR_PERIOD;
+    *dst++ = CHAR_0 + tenths % 10;
+    StringCopy(dst, COMPOUND_STRING(" lbs"));
+}
+
+// In: VAR_0x8004, the party slot chosen. Out: VAR_RESULT 0 not a harbour fish, 1 no record, 2 a new record (the first
+// for that fish), 3 a new record (not the first); STR_VAR_1 its weight, STR_VAR_2 the record it was weighed against.
+void DR_WeighIn(void)
+{
+    struct Pokemon *mon;
+    u16 species, var, def, record;
+    u32 flag, f;
+    u64 hg;
+
+    gSpecialVar_Result = 0;
+    if (gSpecialVar_0x8004 >= PARTY_SIZE)
+        return;
+    mon = &gPlayerParty[gSpecialVar_0x8004];
+    species = GetMonData(mon, MON_DATA_SPECIES);
+    if (GetMonData(mon, MON_DATA_IS_EGG))
+        return;
+    if (species == SPECIES_MAGIKARP)
+        var = VAR_SEEDOT_SIZE_RECORD, def = WEIGHIN_MAGIKARP_DEFAULT, flag = FLAG_DR_WEIGHIN_MAGIKARP_FIRST;
+    else if (species == SPECIES_ARROKUDA)
+        var = VAR_LOTAD_SIZE_RECORD, def = WEIGHIN_ARROKUDA_DEFAULT, flag = FLAG_DR_WEIGHIN_ARROKUDA_FIRST;
+    else
+        return;
+
+    f = GetSizeFactorPerMille(GetMonSizeHash(mon));
+    hg = (u64)GetSpeciesWeight(species) * f * f * f / 1000000000;
+    if (hg == 0)
+        hg = 1;
+    record = WeighInRecord(var, def);
+    FormatWeighIn(gStringVar1, hg);
+    FormatWeighIn(gStringVar2, record);
+    if (hg <= record)
+    {
+        gSpecialVar_Result = 1;
+        return;
+    }
+    VarSet(var, hg);
+    gSpecialVar_Result = FlagGet(flag) ? 3 : 2;
+    FlagSet(flag);
+}
+
+// The chalk board: STR_VAR_1 the Magikarp record, STR_VAR_2 the Arrokuda record.
+void DR_WeighInBoard(void)
+{
+    FormatWeighIn(gStringVar1, WeighInRecord(VAR_SEEDOT_SIZE_RECORD, WEIGHIN_MAGIKARP_DEFAULT));
+    FormatWeighIn(gStringVar2, WeighInRecord(VAR_LOTAD_SIZE_RECORD, WEIGHIN_ARROKUDA_DEFAULT));
+}

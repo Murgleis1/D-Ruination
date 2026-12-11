@@ -1,8 +1,18 @@
-# Pelluca's three activities: draft for review (2026-12-10)
+# Pelluca's three activities (approved and built 2026-12-10)
 
-These are the three activities from the Pelluca value plan, §4. Every line is a draft, in the house style: a medieval
-manner, British spelling, no em dashes, at most 3-4 sentences a box. These are minor characters, so they get no
-nameplates. Nothing is built yet. Reply by number: take, change or drop.
+These are the three activities from the Pelluca value plan, §4. The lines are in the house style: a medieval manner,
+British spelling, no em dashes, at most 3-4 sentences a box. These are minor characters, so they get no nameplates.
+
+**Approved by the user (2026-12-10: "its all good yo"), and built and walked the same day.** The walk is
+`tools/playtest/pelluca_activities_walk.py` (ALL OK); the full chapter walk is also ALL OK.
+
+Three things differ from the draft below, all found while building:
+- **The beach child is a boy.** He walks as `DR_KID_A`. **Pip is `DR_KID_C`** (a boy) and **Wren is `DR_KID_B`** (a
+  girl). Pip and Wren stand on the beach at (21, 15) and (19, 15), inside the range the child wanders.
+- **Weights are shown in pounds,** to match the PokéLog (the game's `UNITS` is imperial): "24.7 lbs", with no period,
+  so a line can end on "!" or ".". The fisherman's starting records are the same weights: Magikarp 11.2 kg (24.7 lbs)
+  and Arrokuda 1.1 kg (2.4 lbs).
+- **His Basculin tip** ("Try the river up Mt. Mirroh...") is chalked beneath the records on the board.
 
 ---
 
@@ -11,12 +21,12 @@ nameplates. Nothing is built yet. Reply by number: take, change or drop.
 **The game (user 2026-12-10):** it's called **Vendetta**. One player is the angry dragon, hunting the vagabonds who
 looted his hoard. The others hide.
 
-**Who:** the beach child (Harbour, (20, 15)), and two new friends:
+**Who:** the beach child, a boy (Harbour, (20, 15); he wanders a little), and two new friends:
 
-- **Pip**, a boy (`DR_KID_B`).
-- **Wren**, a girl (`DR_KID_C`).
+- **Pip**, a boy (`DR_KID_C`).
+- **Wren**, a girl (`DR_KID_B`).
 
-**Her old line goes** (the Champion-and-dragon game). Its Rhydia part is kept, as the user chose on 2026-12-10.
+**His old line goes** (the Champion-and-dragon game). Its Rhydia part is kept, as the user chose on 2026-12-10.
 
 **When:** any time.
 
@@ -33,7 +43,7 @@ Neither friend is in town until the dare. Each one, once found, runs back to the
 
 **Lines:**
 
-1.0 Her opening, replacing the old line:
+1.0 His opening, replacing the old line:
 > "When I'm grown I'll beat Rhydia, and she'll have to give me Justice! She's beaten everyone for five whole years.
 > But today we're playing Vendetta."
 

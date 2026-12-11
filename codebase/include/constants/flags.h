@@ -1690,7 +1690,7 @@
 #define FLAG_DAILY_DR_HERBALIST                     (DAILY_FLAGS_START + 0x0)  // Pelluca H2: the hedge-healer's remedy, once a day (was FLAG_UNUSED_0x920)
 #define FLAG_DAILY_CONTEST_LOBBY_RECEIVED_BERRY     (DAILY_FLAGS_START + 0x1)
 #define FLAG_DAILY_SECRET_BASE                      (DAILY_FLAGS_START + 0x2)
-#define FLAG_UNUSED_0x923                           (DAILY_FLAGS_START + 0x3)  // Unused Flag
+#define FLAG_DAILY_DR_KNUCKLEBONES                  (DAILY_FLAGS_START + 0x3)  // Pelluca Tavern: the sailor's knucklebones, once a day (was FLAG_UNUSED_0x923)
 #define FLAG_UNUSED_0x924                           (DAILY_FLAGS_START + 0x4)  // Unused Flag
 #define FLAG_UNUSED_0x925                           (DAILY_FLAGS_START + 0x5)  // Unused Flag
 #define FLAG_UNUSED_0x926                           (DAILY_FLAGS_START + 0x6)  // Unused Flag
@@ -1884,6 +1884,16 @@
 #define FLAG_DR_ITEM_MM_TM01                        (DR_FLAGS_START + 0x70)   // TM01: the west pocket off the climb
 #define FLAG_DR_ITEM_MM_TM16                        (DR_FLAGS_START + 0x71)   // TM16: the west river's bank
 #define FLAG_DR_ITEM_PEAK_TM08                      (DR_FLAGS_START + 0x72)   // TM08: below Garrick, under the wall
+#define FLAG_DR_VENDETTA_STARTED                    (DR_FLAGS_START + 0x73)   // Pelluca, Vendetta: the beach child's dare taken
+#define FLAG_DR_VENDETTA_PIP_FOUND                  (DR_FLAGS_START + 0x74)   // Pip found behind the dock shrine
+#define FLAG_DR_VENDETTA_WREN_FOUND                 (DR_FLAGS_START + 0x75)   // Wren found behind the rose hedge
+#define FLAG_DR_VENDETTA_DONE                       (DR_FLAGS_START + 0x76)   // the Poké Doll given
+#define FLAG_DR_HIDE_PIP_SHRINE                     (DR_FLAGS_START + 0x77)   // set on entering the harbour unless Pip is hiding
+#define FLAG_DR_HIDE_WREN_HEDGE                     (DR_FLAGS_START + 0x78)   // set on entering the city unless Wren is hiding
+#define FLAG_DR_HIDE_PIP_BEACH                      (DR_FLAGS_START + 0x79)   // set on entering the harbour until Pip is found
+#define FLAG_DR_HIDE_WREN_BEACH                     (DR_FLAGS_START + 0x7A)   // set on entering the harbour until Wren is found
+#define FLAG_DR_WEIGHIN_MAGIKARP_FIRST              (DR_FLAGS_START + 0x7B)   // the weigh-in: first Magikarp record set (Big Pearl given)
+#define FLAG_DR_WEIGHIN_ARROKUDA_FIRST              (DR_FLAGS_START + 0x7C)   // the weigh-in: first Arrokuda record set (Big Pearl given)
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

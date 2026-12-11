@@ -11,4 +11,7 @@ void CompareLotadSize(void);
 
 void GiveGiftRibbonToParty(u8 index, u8 ribbonId);
 
+void DR_WeighIn(void);
+void DR_WeighInBoard(void);
+
 #endif // GUARD_POKEMON_SIZE_RECORD_H

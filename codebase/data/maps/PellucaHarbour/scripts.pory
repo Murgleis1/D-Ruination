@@ -3,6 +3,7 @@ mapscripts PellucaHarbour_MapScripts {
         call(DR_Finale_HarbourFlags)
         setflag(FLAG_VISITED_PELLUCA_CITY)
         call(PellucaHarbour_EventScript_BurglarFlags)
+        call(DR_Vendetta_HarbourFlags)
     }
     MAP_SCRIPT_ON_FRAME_TABLE [
         VAR_TEMP_9, 1: DR_Finale_Farewell
@@ -91,7 +92,7 @@ script PellucaHarbour_EventScript_Fisherman {
     } elif (flag(FLAG_DR_SUPPER_FISH) && !flag(FLAG_DR_SUPPER_DONE)) {
         msgbox(format("Off with you, before it spoils. That woman's stews are the best thing in Pelluca Valley for a cold night!"))
     } elif (flag(FLAG_DR_RECEIVED_OLD_ROD)) {
-        msgbox(format("The tide's turning, and the fish turn with it. Try the river up Mt. Mirroh one day. They say the Basculin there fight like wolves."))
+        call(DR_WeighIn_Fisherman)   // the weigh-in (user 2026-12-10); his Basculin tip is chalked on the board
     } elif (flag(FLAG_DR_WIMPOD_DONE)) {
         msgbox(format("A Wimpod, was it? The Sevii fishermen call them shore-scavengers, and a hungry one will strip a net bare before dawn. Here, take my old rod for your trouble. Cast it off any pier or riverbank and see what bites."))
         giveitem(ITEM_OLD_ROD)
@@ -437,5 +438,122 @@ script DR_PellucaHarbour_Wingull {
     }
     waitmoncry
     release
+    end
+}
+
+// ================= Vendetta (docs/pelluca_activities_draft.md §1; user 2026-12-10) =================
+// The beach child dares the Rainhawk to be the angry dragon and find Pip (behind the dock shrine) and Wren (behind the
+// rose hedge across from the Academy garden). Each, once found, joins him on the beach; both found, the Poké Doll.
+const LOCALID_PH_PIP_SHRINE = 28
+const LOCALID_PH_PIP_BEACH = 29
+const LOCALID_PH_WREN_BEACH = 30
+
+script DR_Vendetta_HarbourFlags {
+    setflag(FLAG_DR_HIDE_PIP_SHRINE)
+    if (flag(FLAG_DR_VENDETTA_STARTED) && !flag(FLAG_DR_VENDETTA_PIP_FOUND)) {
+        clearflag(FLAG_DR_HIDE_PIP_SHRINE)
+    }
+    setflag(FLAG_DR_HIDE_PIP_BEACH)
+    if (flag(FLAG_DR_VENDETTA_PIP_FOUND)) {
+        clearflag(FLAG_DR_HIDE_PIP_BEACH)
+    }
+    setflag(FLAG_DR_HIDE_WREN_BEACH)
+    if (flag(FLAG_DR_VENDETTA_WREN_FOUND)) {
+        clearflag(FLAG_DR_HIDE_WREN_BEACH)
+    }
+}
+
+script DR_Vendetta_Child {
+    lock
+    faceplayer
+    if (flag(FLAG_DR_VENDETTA_DONE)) {
+        msgbox(format("Now Wren's the dragon, and she roars ever so loud! One day I'll beat Rhydia too, you'll see."))
+    } elif (flag(FLAG_DR_VENDETTA_PIP_FOUND) && flag(FLAG_DR_VENDETTA_WREN_FOUND)) {
+        msgbox(format("You caught every last looter! Here's the best thing in our hoard, dragon. Every dragon needs something to hug."))
+        giveitem(ITEM_POKE_DOLL)
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_DR_VENDETTA_DONE)
+        }
+    } elif (flag(FLAG_DR_VENDETTA_STARTED)) {
+        msgbox(format("The looters are still out there with your treasure! Pip hides by something holy, and Wren loves flowers."))
+    } else {
+        msgbox(format("When I'm grown I'll beat Rhydia, and she'll have to give me Justice! She's beaten everyone for five whole years. But today we're playing Vendetta."))
+        msgbox(format("One of us is the angry dragon, and the rest are vagabonds who looted his hoard. I was the dragon, but Pip and Wren hide too well. Will you be the dragon, Rainhawk?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            msgbox(format("Pip always hides by something holy, and Wren loves flowers. Go on, dragon, they've got your gold!"))
+            setflag(FLAG_DR_VENDETTA_STARTED)
+            clearflag(FLAG_DR_HIDE_PIP_SHRINE)
+            addobject(LOCALID_PH_PIP_SHRINE)
+        } else {
+            msgbox(format("A dragon who won't chase his own gold? That's the saddest thing I ever heard."))
+        }
+    }
+    closemessage
+    release
+    end
+}
+
+script DR_Vendetta_PipHiding {
+    lock
+    faceplayer
+    msgbox(format("Aaah, the dragon found me! Don't eat me, I'll give your gold back! I'm going back to the beach."))
+    closemessage
+    setflag(FLAG_DR_VENDETTA_PIP_FOUND)
+    removeobject(LOCALID_PH_PIP_SHRINE)
+    clearflag(FLAG_DR_HIDE_PIP_BEACH)
+    addobject(LOCALID_PH_PIP_BEACH)
+    release
+    end
+}
+
+script DR_Vendetta_PipBeach {
+    msgbox(format("Next time I'm hiding in a barrel in the Tavern. No dragon will ever find me there."), MSGBOX_NPC)
+    end
+}
+
+script DR_Vendetta_WrenBeach {
+    msgbox(format("Rawr! Who dares loot my hoard? This means vendetta!"), MSGBOX_NPC)
+    end
+}
+
+// ================= The harbour weigh-in (docs/pelluca_activities_draft.md §3; user 2026-12-10) =================
+// After the Old Rod, the fisherman weighs a Magikarp or an Arrokuda against his board's standing record
+// (DR_WeighIn, src/pokemon_size_record.c). A record wins a Big Pearl the first time for each fish, then a Pearl.
+script DR_WeighIn_Fisherman {
+    msgbox(format("Fancy the weigh-in? Bring me a Magikarp or an Arrokuda off this pier. If it outweighs the record on my board, there's a prize in it."), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("The board will be here when you've a fish worth weighing."))
+        return
+    }
+    special(ChoosePartyMon)
+    waitstate
+    if (var(VAR_0x8004) == PARTY_NOTHING_CHOSEN) {
+        msgbox(format("The board will be here when you've a fish worth weighing."))
+        return
+    }
+    special(DR_WeighIn)
+    if (var(VAR_RESULT) == 0) {
+        msgbox(format("That's no fish of these waters, Rainhawk. A Magikarp or an Arrokuda, if you please."))
+        return
+    }
+    copyvar(VAR_0x8005, VAR_RESULT)
+    msgbox(format("Let's see... {STR_VAR_1}! The record stands at {STR_VAR_2}."))
+    if (var(VAR_0x8005) == 1) {
+        msgbox(format("A fine fish, but no record. The sea's full of bigger ones."))
+        return
+    }
+    msgbox(format("Well, I'll be! A new record for the board. Here's your prize, and I'll chalk it up myself."))
+    if (var(VAR_0x8005) == 2) {
+        giveitem(ITEM_BIG_PEARL)
+    } else {
+        giveitem(ITEM_PEARL)
+    }
+}
+
+script DR_WeighIn_Board {
+    lockall
+    special(DR_WeighInBoard)
+    msgbox(format("THE PELLUCA WEIGH-IN.\pMagikarp: {STR_VAR_1}\nArrokuda: {STR_VAR_2}\pOff this pier only, by order of the harbour.\pChalked beneath, in a rougher hand: “Try the river up Mt. Mirroh. The Basculin there fight like wolves.”"), MSGBOX_SIGN)
+    releaseall
     end
 }
