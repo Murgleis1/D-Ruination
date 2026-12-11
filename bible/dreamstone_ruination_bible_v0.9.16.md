@@ -1224,8 +1224,8 @@ Immediately after the gift scene, **Eden breaks into the basement of Umbra's est
 | Osrid picks | Eden steals | Stays with Umbra | Counter logic |
 |---|---|---|---|
 | Frigibax (Dragon/Ice) | **Tinkatink** (Fairy/Steel) | Teddiursa | Fairy is 2× into Dragon; Steel resists Ice. Eden's stolen Tinkatink is *the dragon-slayer-bloodline pick weaponized against the dragon-line Osrid chose.* |
-| Teddiursa (Normal → Normal/Ground) | **Frigibax** (Dragon/Ice) | Tinkatink | Ice STAB hits Ground super-effectively (Bloodmoon Ursaluna); Dragon-type raw offense is a special-attack threat against the Normal/Ground special-attacker Osrid raised. |
-| Tinkatink (Fairy/Steel) | **Teddiursa** (Normal → Normal/Ground) | Frigibax | Ground hits Steel super-effectively (the late-game Bloodmoon Ursaluna's Ground STAB demolishes Tinkaton's Steel half). |
+| Teddiursa (Ground/Normal) | **Frigibax** (Dragon/Ice) | Tinkatink | Ice STAB hits Ground super-effectively (the whole Blue Moon line); Dragon-type raw offense is a special-attack threat against the Normal/Ground special-attacker Osrid raised. |
+| Tinkatink (Fairy/Steel) | **Teddiursa** (Ground/Normal) | Frigibax | Ground hits Steel super-effectively (the line's Ground STAB, from Teddiursa on, demolishes Tinkaton's Steel half). |
 
 **The narrative function:**
 - **Eden begins her bond-through-theft arc.** This is the inciting moment of *her* deuteragonist journey (Section 7 — Eden, expanded v0.9.7). She does not yet love the Pokemon she just stole. She will. Over the course of the game, **the stolen starter becomes the partner she chose by accident and kept by love.**
@@ -1251,7 +1251,7 @@ Immediately after the gift scene, **Eden breaks into the basement of Umbra's est
 | Species | Final form | Type | Role in trio | Thematic anti-Ruin coverage |
 |---|---|---|---|---|
 | Frigibax | Baxcalibur (+ Mega Baxcalibur post-Champion) | Dragon/Ice | **Physical offense apex** — slow to develop, peaks highest, Mega Evolution unlocked via post-Champion Ancient Cormoria side quest | Mid against half the Treasures (Ice weak to Steel/Fire); priority covers Speed weakness via Mega |
-| Teddiursa (Blue Moon) | Bloodmoon Ursaluna (Blue Moon) | Normal → Normal/Ground | **Special offense apex** — custom Sp.Atk-focused variant of Cormorian lineage; Ancient Peat Block + Lunacy unlocked via post-Champion Ancient Cormoria side quest | Strong vs. Chi-Yu (Ground STAB); strong vs. Ting-Lu (Moonblast covers); Ground-typed Blood Moon is the strongest Ground special move in the game |
+| Teddiursa (Blue Moon) | Bloodmoon Ursaluna (Blue Moon) | Ground/Normal (all three stages) | **Special offense apex** — custom Sp.Atk-focused variant of Cormorian lineage; Ancient Peat Block + Lunacy unlocked via post-Champion Ancient Cormoria side quest | Strong vs. Chi-Yu (Ground STAB); strong vs. Ting-Lu (Moonblast covers); Ground-typed Blood Moon is the strongest Ground special move in the game |
 | Tinkatink | Tinkaton (+ Divine Cuirass post-Champion) | Fairy/Steel | **Defensive specialist** with hammer offense and Pixilate-Hyper Voice sweeper option; Divine Cuirass unlocked via post-Champion Ancient Cormoria side quest | **Best anti-Ruin defensive coverage** (Fairy resists Dark; Steel coverage) |
 
 **The starter trio's offensive/defensive trinity `[LOCKED]`:**
@@ -1491,7 +1491,7 @@ The Teddiursa line in Dreamstone Ruination is *not* the canonical Teddiursa → 
 
 **Visual identity:** Snow-white fur with blood-red lunar markings and (on Bloodmoon Ursaluna) chocolate-brown anatomical details (per v10 Bloodsnow palette locked v0.9.6 — see Section 5 visual identity subsection). The recolor reframes the line from "wild brawling bear" to "lunar ritual bear" — fitting the line's reimagined role as the trio's *Special Attack apex* and tying visually to the Phancero / Cormor blood-pact cosmology.
 
-**Type:** Normal (Teddiursa, Ursaring) → Normal/Ground (Bloodmoon Ursaluna on evolution). The Ground secondary typing emerges with the final form, paralleling canonical Bloodmoon Ursaluna's typing.
+**Type:** Ground/Normal at all three stages (Teddiursa, Ursaring, Bloodmoon Ursaluna) (user 2026-12-10: "they should be ground/normal at all three levels. They are a special teddiursa line."). Ordinary Teddiursa and Ursaring would be Normal; the Blue Moon line carries Bloodmoon Ursaluna's Ground/Normal typing from the cub onward.
 
 **Evolutionary path:**
 - Teddiursa (Blue Moon) → Ursaring (Blue Moon) at level 24 (standard level evolution)
@@ -9932,7 +9932,7 @@ Chapter 1 is the **western arm**: start → Route 11 → Hollow Hill → Mirroh 
 - **Public / cover mission:** learn what it means to be a true Pokémon Trainer and **earn all the Trial Badges**, so that Osrid — as Nomad Alban — can formally **challenge his sister Rhydia for the Championship** and, from that platform, safely **reveal his true identity** to the Empire (the Act-V unmasking arc — §5/§14).
 - **True / covert mission:** clandestinely recover the **9 Dreamstone Shards** (§9 — Dreamstone Shard Quest), competing against both surviving cults. *Umbra briefs this at **his** knowledge level — the operational plan (recover the 9 shards → Madame Roma reconstructs the Dreamstone → use it to disrupt the cults' revivals of Chien-Pao and Chi-Yu) — not the deep metaphysics, which he himself does not know (§1 — Cadmus knows only the "fairy-tale level").*
 
-Then the starter scene proper: three Poké-Ball-like objects on the table; Umbra gives a starter. Starters (§5): **Frigibax** (Dragon/Ice → Baxcalibur), **Teddiursa** (Blue Moon → Bloodmoon Ursaluna, Normal → Normal/Ground), **Tinkatink** (Fairy/Steel → Tinkaton).
+Then the starter scene proper: three Poké-Ball-like objects on the table; Umbra gives a starter. Starters (§5): **Frigibax** (Dragon/Ice → Baxcalibur), **Teddiursa** (Blue Moon → Bloodmoon Ursaluna, Ground/Normal at every stage), **Tinkatink** (Fairy/Steel → Tinkaton).
 
 **Beat 3 — Eden theft.** **Eden** steals the starter mechanically strongest against the player's choice (type-counter table, §5/§6). She plays a self-interested rogue; the stolen starter becomes her **permanent partner** for the whole game and the post-game marriage (§8, `[LOCKED v0.9.7]`). Explicit Silver/Crystal homage.
 
