@@ -217,25 +217,41 @@ Nemo retains his Sinnohian birth surname "Korolev" *with formal recognition from
 - More conservative noble families may *quietly resent* this exception as a violation of sacred order
 - The fact that Osrid (the prince) and Nemo (the unique non-royal surname-holder) are the *two most surname-distinctive people in the empire* gives their eventual meeting a quiet theological resonance: the highest possible claim on a surname meets the only known exception to the monopoly
 
-### The Solomonar title — Cormoria's rarest honorific `[LOCKED v0.9.7]`
+### The Solomonar title — Cormoria's rarest honorific `[LOCKED v0.9.7; origin, first holder and dragons' nature REVISED by the user 2026-12-11]`
 
-**Solomonar** is an ancient title that *predates* Cormoria itself, bestowed *only* on someone who has demonstrated true mastery of the Dragon type. It is one of the rarest titles in Cormorian institutional memory — not because the empire restricts it, but because the type itself is so difficult to master in Cormoria (see the Tinkatink line dragon-slayer-clan ecological subsection in Section 6).
+**Solomonar** is the title for someone who has forged **a true bond of trust and love with Dragons**. It is one of the rarest titles in Cormorian institutional memory. The Empire doesn't restrict it; the type itself is simply very hard to master in Cormoria.
 
-**Across the empire's entire ~2000-year history, the title has been bestowed only twice:**
+**Where the title comes from: Solomond `[user 2026-12-11]`.**
+- **Solomond was one of Cormor's companions** on the journey to seal Phancero, alongside Lethys and Roma.
+- **He was one of the first trainers in any recorded history to bond with Dragons.** Dragons are by nature the most wild and hostile of all Pokémon toward human beings, which is part of why Dragon-type trainers are so rare.
+- **He alone of Cormor's party refused Valkeerin's blessing of a surname and long life.** He wanted to live an ordinary mortal life and pass his love of dragons to the right successor. He did not believe he should live forever and rule.
+- **He coined "Solomonar" for that purpose,** so that whoever carried it would be known to all the world as someone who had bonded with dragons as he had.
+- **He died a natural death.** Afterwards **Cormor instituted the title officially,** to be given if the right person ever emerged.
 
-1. **The first Solomonar** — granted by Cormor Dream-Weaver personally in his **third century** of rule (~1700 years before story start). The first Solomonar's identity is *forgotten to history* — even Lethys and Roma, who lived through that era, do not preserve the name. What survived in fragmentary Cormorian oral tradition is one detail: **the first Solomonar's ace was a shiny Haxorus, widely remembered as devastating in battle.** Nothing else of the first Solomonar's identity, accomplishments, or fate is preserved. Cormoria simply remembers that the title was *given* once, in Cormor's third century, and that a shiny Haxorus carried his partnership.
+**Across the Empire's ~2000-year history, the title has been given only twice:**
 
-2. **The second Solomonar** — **Glaive** (Section 7 — Glaive). Cormoria's modern-era dragon-master receives the title during the Act IV/V period as part of his ascent to Vizier of War. He is the **first recognized Solomonar in 1700+ years.**
+1. **Leomidas** `[user 2026-12-11; was "identity forgotten to history", a permanent [OPEN]]`.
+   - He came from an ordinary **Pelluca Valley farming family**.
+   - In Cormor's **third century** of rule (~1700 years before the story), he became **both that era's Champion and the first official Solomonar.** He was the first to earn the title in the three centuries since Cormor instituted it, and the only one in Cormor's lifetime.
+   - **His partner was the unique shiny Haxorus,** remembered as devastating in battle.
+   - **Since his death there has been neither a new Dragon-type Champion of the region nor another Solomonar.** He has become something like a myth.
+2. **Glaive** (bible 07).
+   - He receives the title in the Act IV/V period, as part of his rise to Vizier of War. He is **the first Solomonar in 1700+ years.**
+   - In Chapter 1 he already dreams of it. He names the title outright in his letter to a Frigibax-starter Osrid, and with the other starters he speaks of becoming "the first Dragon-type Champion" (bible 07, after G1).
 
 **Cultural framing:**
-- The *fact* that a Solomonar existed in Cormor's era is **public knowledge** — taught in Cormorian schools, cited in scholarly works
-- The *identity* of that first Solomonar is *lost* — no name, no House, no biographical details survive
-- The title's rarity gives Glaive's ascension *generational* weight rather than just *career* weight: he is the first person in 1700 years to be officially recognized as having mastered the Dragon type
+- **Public knowledge:** a Solomonar existed in Cormor's era, and his ace was a shiny Haxorus. It is taught in Cormorian schools and cited in scholarly works.
+- **Generational weight:** the title's rarity gives Glaive's rise generational weight, not only career weight.
+- **The 1700-year gap:** there just haven't been many trainers in those years who managed to tame a whole team of Dragons. Every so often a strong trainer has one or two on a team.
+- **Into the modern era:** this is also why Lance is revered in Red/Blue's day. **He is one of the youngest true Dragon masters to emerge in the Pokémon world since Glaive Valic himself** (bible 00: Lance's family descends from Glaive's Dragon's Den order).
 
-**Why dragons are so difficult in Cormoria:** The empire's chronically low Dragon-type ecological presence is the result of *centuries* of dragon-hunting by the Tinkaton clan in the far desert mountains (Section 6 — Tinkatink line). Glaive's accomplishment is not just rare in *training* terms but in *ecological availability* terms — most Cormorians who might have pursued Dragon mastery had no dragons to bond with. **The Solomonar title's vanishing-rarity is downstream of the Tinkaton clan's ecological dominance**, a connection most Cormorians never make.
+**Why dragons are so difficult in Cormoria:** two causes.
+- **Dragons' own nature** `[user 2026-12-11]`: they are the most wild and hostile of all Pokémon toward human beings.
+- **Their scarcity:** centuries of dragon-hunting by the Tinkaton clan in the far desert mountains (Section 6, Tinkatink line). Most Cormorians who might have pursued Dragon mastery had no dragons to bond with, and the few that exist are extremely rare and reclusive. **The Solomonar title's vanishing rarity follows from both causes,** a connection most Cormorians never make.
 
-`[OPEN]` First Solomonar's identity (intentionally permanent open — historical footnote only)
-`[OPEN]` Whether any other dragon-trainers were *almost* given the title across the 1700-year gap and were judged short of true mastery
+`[OPEN, for the user]` **In-world, is Leomidas's name still known (a legend told in Pelluca, say), or only the bare facts (a Solomonar, a farmer's son, a shiny Haxorus)?** The v0.9.7 text had even Lethys and Roma not preserving the name; now that he has one, Roma (alive and Valkeerin-blessed) would surely remember him.
+`[OPEN]` Whether Solomond is counted as a Solomonar himself (the namesake), or only as the title's originator.
+`[OPEN]` Whether any other dragon trainers were *almost* given the title across the 1700-year gap.
 
 ### Cormorian military-managed orphanages `[LOCKED]`
 
