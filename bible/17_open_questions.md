@@ -286,7 +286,7 @@ These items emerged from the v0.9.7 character-expansion and parallel-quest patch
 - Whether she knows Roma's deeper identity
 
 **The Solomonar title and history (Section 2):**
-- First Solomonar's identity (intentionally permanent `[OPEN]` — historical footnote only, shiny Haxorus ace)
+- ~~First Solomonar's identity~~ **Resolved (user 2026-12-11): Leomidas**, a Pelluca Valley farmer's son, Champion and first Solomonar in Cormor's third century, shiny Haxorus ace; the title comes from Solomond, Cormor's companion (bible 01). Still open: whether his name survives in-world.
 - Whether any other dragon-trainers were *almost* given the title across the 1700-year gap
 
 **House Ramses (Section 2):**
