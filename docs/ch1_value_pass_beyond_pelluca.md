@@ -264,10 +264,11 @@ directions.
   contradicts this.
 - **"Solomonar"** (bible 01): granted once, by Cormor himself, about 1,700 years ago, and that fact is public
   knowledge. B's "in over a thousand years" is true to it.
-- **A's "the first Dragon-type Champion that Cormoria has seen in a thousand years"** says there was a Dragon-type
-  Champion about a thousand years ago. The bible has none, and its only dragon master is the first Solomonar, about
-  1,700 years back. **For the user:** keep it as new lore, or align it ("in seventeen hundred years", or "the first
-  Dragon-type Champion Cormoria has ever seen").
+- **A's "the first Dragon-type Champion that Cormoria has seen in a thousand years" is decided as written (user
+  2026-12-11).** It's new lore: there hasn't been a Dragon-type Champion in at least a thousand years. The two letters
+  differ on purpose. With Frigibax, Glaive feels a stronger bond, a commonality with someone who has also bonded with
+  a true dragon, so he names his true dream, the Solomonar, outright. The general letter keeps to "Dragon-type
+  Champion". This is recorded in bible 07 (Glaive, after G1).
 
 ---
 
