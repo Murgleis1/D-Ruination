@@ -1,4 +1,4 @@
-# Chapter 1 TMs: plan v2, for approval (2026-12-10)
+# Chapter 1 TMs: plan v2 (approved and built 2026-12-10)
 
 This plan updates design v1 §4 (2026-12-04) against the current game. The TM set, its numbering and the ten proposed
 placements haven't changed. What's new here: what Chapter 1 actually hands out today, which Pokémon each TM reaches,
@@ -58,7 +58,7 @@ Pounce and Low Sweep reach few wild Pokémon. I've kept them because each fits i
 
 Each line's moves by level up to the chapter's cap of 26 (from `level_up_learnsets/gen_9.h`):
 
-- **Teddiursa (Blue Moon), special:** Echoed Voice, Confuse Ray, Fake Tears, Mud Slap (10), Psybeam (14), Rest and
+- **Teddiursa (Blue Moon), Ground/Normal at every stage (user 2026-12-10), special:** Echoed Voice, Confuse Ray, Fake Tears, Mud Slap (10), Psybeam (14), Rest and
   Snore (20), Scorching Sands (24). Hyper Voice when it evolves.
 - **Frigibax, physical:** Ice Shard (7), Breaking Swipe (11), Metal Claw (15), Chilly Reception (19), Dragon Claw (26).
   Ice Fang when it evolves.
@@ -105,3 +105,27 @@ This change touches every Teddiursa and Frigibax, not only the starters. Neither
 4. Give Brenna and Aldous's TM after both are beaten.
 5. Add the compatibility entries and regenerate `teachable_learnsets.h`.
 6. Walk each pickup in the emulator, then run the regression walk and the full chapter walk.
+
+## Built (2026-12-10, d4c3b3850)
+
+`tools/rom/place_ch1_tms.py` places the balls and adds the flags (`FLAG_DR_ITEM_*_TMxx`, DR flags 0x69-0x72). Exact
+spots:
+
+| TM | Map | Tile | Notes |
+|---|---|---|---|
+| 04 Water Pulse | Route11 | (22, 31) | beside the pond patch |
+| 05 Trailblaze | Route11 | (38, 4) | the nook in the north pines |
+| 09 Pounce | HollowHill | (6, 22) | among the webbed trees, top of the west strip |
+| 11 Thief | HollowHill | (21, 9) | hidden until Rip drops it with the stash (local id 21) |
+| 10 Draining Kiss | NecropolisGrounds | (3, 15) | by the flowers, north-west |
+| 07 Rock Tomb | Route13 | (19, 29) | the fork's clearing, by the snow rock |
+| 02 Thunder Fang | TemplarCitadel | gift | `DR_Citadel_SparPrize`: Brenna or Aldous, once, after the spar (a new line, for review) |
+| 01 Fire Fang | MtMirrohExterior | (8, 52) | the west pocket off the climb |
+| 16 Mud Shot | MirrohInterior_1F | (14, 35) | the west river's bank |
+| 08 Low Sweep | MirrohPeak | (16, 49) | below Garrick, under the wall |
+
+The new line (Brenna or Aldous, before the TM): "The yard keeps a prize for anyone who bests the pair of us. Few ever
+claim it. Take it, and teach your Pokémon to bite with lightning in its teeth."
+
+Walks: `tools/playtest/ch1_tms_walk.py` (every pickup, TM11 hidden before the Marauders, TM02 once) and
+`marauder_walk.py` (TM11 dropped with the stash and taken); finale_music_walk ALL OK.
