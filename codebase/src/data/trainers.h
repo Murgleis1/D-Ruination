@@ -25379,7 +25379,7 @@ F_TRAINER_FEMALE |
 #line 11990
             .iv = TRAINER_PARTY_IVS(22, 22, 22, 22, 22, 22),
 #line 11989
-            .lvl = 28,
+            .lvl = 27,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },

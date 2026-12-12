@@ -1,7 +1,7 @@
 # Chapter 1 starter audit (2026-12-04)
 
 How the three starters hold up from the lab (Lv 5) to the end of Chapter 1. The caps are **18** until Kimaris's
-badge and **26** after it, up to the Mt. Mirroh climb, Urbanus (26-28) and the Armaldo-P double (28).
+badge and **26** after it, up to the Mt. Mirroh climb, Urbanus (26-27) and the Armaldo-P double (28).
 Stats are HP/Atk/Def/SpA/SpD/Spe. Read from the game's own data: stats and abilities (`species_info`), level-up lists (`level_up_learnsets/gen_9.h`,
 also checked in the built ROM), TM compatibility, every Chapter 1 trainer's team, the wild tables, and what Chapter 1
 hands out (TMs: **TM31 Bitter Blade** in Pelluca, **TM40 Hydro Pump** on the harbour, **TM18 Infernal Parade** from

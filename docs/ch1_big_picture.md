@@ -54,7 +54,7 @@ and `ch1_starter_audit.md`). Ordered: what works, what needs fixing, what to wat
    Four to six of them across Hollow Hill, Mirroh, Route 13 and the mountain would fix most of the coverage gaps in the
    starter audit, Ursaring's especially.
 4. **Mt. Mirroh has no heal point.** The climb runs from the trail through the cave to the peak: about ten trainers at 21-26,
-   then Urbanus's four (26-28), with the nearest Tavern back down at Mirroh or the Citadel. A Templar
+   then Urbanus's four (26-27), with the nearest Tavern back down at Mirroh or the Citadel. A Templar
    field-chaplain at the cave exit fits the lore (Ambrose's man already guards the trail) and saves a long walk
    back.
 5. **Two fights above the cap before Trial 1** (Mimikyu 20, Staravia 20) and **Hydro Pump on the harbour** at the

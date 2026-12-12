@@ -52,7 +52,7 @@ for step in range(900):
     if cb2() == CB2_BATTLE:
         g.run(200); shot('battle %d' % (battles + 1))
         if battles == 0:
-            battle('Cardinal Urbanus', True, [('FROSLASS', 26), ('CLOYSTER', 26), ('ABOMASNOW', 27), ('WEAVILE', 28)])
+            battle('Cardinal Urbanus', True, [('FROSLASS', 26), ('CLOYSTER', 26), ('ABOMASNOW', 27), ('WEAVILE', 27)])
             lose_setup()
         else:
             battle("Baradus's Crabominable", False, [('CRABOMINABLE', 50)])

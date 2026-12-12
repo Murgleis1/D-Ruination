@@ -58,3 +58,6 @@ part of the KOs the starter makes itself; it gets half of the rest through the E
 With the hard cap, every player style above reaches Kimaris at 18 at most (Frigibax at 16 with story fights only) and
 Urbanus at 26 at most. Spare EXP reaches the rest of the party through the Exp. Share. A Nuzlocke mode or forced
 monotype runs may come later.
+
+Urbanus's ace, Weavile, was Lv 28; the user lowered it to 27 the same day, "just to ease up slightly". The table
+above was run before that change.

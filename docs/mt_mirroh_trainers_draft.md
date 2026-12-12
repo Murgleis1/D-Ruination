@@ -65,7 +65,7 @@ Fixed with the user's agreement: "mineral", "team", "You", "pointless", "I'm no 
 - **P2** (Vanillish 25, Alolan Sandslash 25, Glalie 26) "The offering is nearly ready, cur. You'll not set foot on the
   summit while I stand." / defeat "Forgive me, Cardinal..." / after "Go on, then. Your number is up."
 
-### 5. The summit: Cardinal Urbanus (Froslass 26, Cloyster 26, Abomasnow 27, Weavile 28)
+### 5. The summit: Cardinal Urbanus (Froslass 26, Cloyster 26, Abomasnow 27, Weavile 27)
 *Team confirmed as it stands (user 2026-12-10: "no, its fine").*
 - **C1** "I had my suspicions when your appearance was reported to me, but I'm still surprised. Why is a decorated
   warrior of your caliber out here all alone, interfering in our business? / Were you hired by someone? I have many
