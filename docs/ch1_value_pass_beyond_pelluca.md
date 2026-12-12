@@ -32,7 +32,7 @@ say what each one was checked against.
 4. **The ideas already on record** (`ch1_big_picture.md`, the value audit).
 
 **Status (2026-12-11):** Parts 1-3, 4.1 (the mitten), 4.2 (the honey thief) and 4.5 (Glaive's letter) are built and
-walked. 4.3 is held for Chapter 2; 4.4 waits on Alphonse's grave.
+walked. 4.3 is held for Chapter 2; 4.4 is dropped unless a design comes along that does it well.
 
 ---
 
@@ -277,7 +277,7 @@ MODE=shoo, letbe, ko and catch, each ALL OK.
 **4.3 The Citadel wall run.** Brenna times a lap of the wall, Aldous's punishment run. It needs a step counter and a
 frame timer. **I'd hold it for Chapter 2's Citadel visit.**
 
-**4.4 Helga's treasure map. I'd drop it.** It would end at Alphonse's grave, which is "dug open, from below", a
+**4.4 Helga's treasure map. Dropped unless it can be done well (user 2026-12-11: "I don't really care about the treasure map stuff unless you can do it well"). I'd drop it.** It would end at Alphonse's grave, which is "dug open, from below", a
 Revenant seed.
 
 **4.5 Glaive's letter: moved to Kimaris's Trial (the user, 2026-12-11).** Kimaris gives the badge, stamps the card

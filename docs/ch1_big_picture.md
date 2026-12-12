@@ -90,13 +90,13 @@ middle, and a single sighting on Route 13 or in Mirroh would keep her present.
 - **The lost second verse.** The Pelluca minstrel's song of Cormor has a missing verse "no one in all Cormoria can
   give back". Make it a chapter-spanning collectible, one verse per chapter, with the final verse tied to the
   Dreamstone lore.
-- **The solstice reading.** Edric says Kimaris reads every epitaph aloud on the eve of the solstice. A short
+- ~~**The solstice reading.**~~ **Not in Chapter 1 (user 2026-12-11):** the player has moved on to Chapter 2 before any solstice; it happens between Chapters 2 and 3, offscreen. Edric says Kimaris reads every epitaph aloud on the eve of the solstice. A short
   post-Trial event in the Necropolis, possibly where the widow's Harald or the mourner's father gets a line. It's quiet
   storytelling, and it rewards the townsfolk you've met.
-- **Tavern sparring boards.** A notice of local trainers willing to spar for coin, rematchable once a day. It gives
+- **Tavern sparring boards.** **Wanted (user 2026-12-11: "good idea"); being drafted in `docs/ch1_sparring_boards_draft.md`.** A notice of local trainers willing to spar for coin, rematchable once a day. It gives
   players a way to reach the cap without grinding wild Pokémon, and money for the 20,000-25,000 Mirroh items.
-- **EXP for catching** (`B_EXP_CATCH` is off). It's a one-line change that makes catching feel worthwhile and smooths the curve.
-- **"Previously..." on loading Chapter 2.** The Chapter 2 card could be followed by a few lines from Cadmus's notes
+- **EXP for catching. On (user 2026-12-11: "this should definitley be turned on"):** `B_EXP_CATCH` is `GEN_LATEST` (TRUE would read as Gen 1 and do nothing); checked in game, the lead Pokémon gains EXP for the catch and the level cap still applies. Was: `B_EXP_CATCH` off. It's a one-line change that makes catching feel worthwhile and smooths the curve.
+- **"Previously..." on loading Chapter 2.** **Saved for Chapter 2 (user 2026-12-11: "a great idea").** The Chapter 2 card could be followed by a few lines from Cadmus's notes
   summarising Chapter 1, useful for players returning after months between releases.
 - **Glaive's shadow.** A note left for Osrid at the Mirroh Tavern after the Hollow Hill fight ("Our next skirmish is
   coming, Alban") keeps the rival alive between his appearances.
