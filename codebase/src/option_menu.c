@@ -47,8 +47,7 @@ enum
 
 enum 
 {
-    MENUITEM_DIFFICULTY,   
-    MENUITEM_EXPCAP,   
+    // (Dreamstone Ruination, user 2026-12-12: no Difficulty and no EXP cap rows; one difficulty, the caps always hard)
     MENUITEM_BATTLESTYLE,
     MENUITEM_BATTLESPEED,
     MENUITEM_BATTLESCENE,  
@@ -93,8 +92,6 @@ enum
 #define YPOS_BIKESURFMUS  (MENUITEM_BIKESURFMUS * 16)
 #define YPOS_AFFECTION    (MENUITEM_AFFECTION * 16)
 
-#define YPOS_DIFFICULTY   (MENUITEM_DIFFICULTY * 16)
-#define YPOS_EXPCAP       (MENUITEM_EXPCAP * 16)
 #define YPOS_AUTOSCROLL   (MENUITEM_AUTOSCROLL * 16)
 
 #define PAGE_COUNT  3
@@ -137,10 +134,6 @@ static u8   Affection_ProcessInput(u8 selection);
 static void Affection_DrawChoices(u8 selection);
 static u8   Autoscroll_ProcessInput(u8 selection);
 static void Autoscroll_DrawChoices(u8 selection);
-static u8   Difficulty_ProcessInput(u8 selection);
-static void Difficulty_DrawChoices(u8 selection);
-static u8   ExpCap_ProcessInput(u8 selection);
-static void ExpCap_DrawChoices(u8 selection);
 static u8 Sound_ProcessInput(u8 selection);
 static void Sound_DrawChoices(u8 selection);
 static u8 FrameType_ProcessInput(u8 selection);
@@ -172,8 +165,6 @@ static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
 static const u8 *const sOptionMenuItemsNames_Pg2[MENUITEM_COUNT_PG2] =
 {
 
-    [MENUITEM_DIFFICULTY]  = gText_Difficulty,   
-    [MENUITEM_EXPCAP]      = gText_ExpCap, 
     [MENUITEM_BATTLESTYLE] = gText_BattleStyle,
     [MENUITEM_BATTLESPEED] = gText_BattleSpeed,       
     [MENUITEM_BATTLESCENE] = gText_BattleScene,   
@@ -293,8 +284,6 @@ static void ReadAllCurrentSettings(u8 taskId)
     gTasks[taskId].tQuickRun = FlagGet(FLAG_SYS_QUICK_RUN);       
     gTasks[taskId].tBikeSurfMus = FlagGet(FLAG_SYS_BIKE_SURF_MUS);    
     gTasks[taskId].tAffection = FlagGet(FLAG_SYS_AFFECTION_ENABLED);  
-    gTasks[taskId].tDifficulty = VarGet(VAR_SYS_DIFFICULTY);
-    gTasks[taskId].tExpCap = VarGet(VAR_SYS_EXP_CAP);     
     gTasks[taskId].tAutoscroll = FlagGet(FLAG_SYS_AUTOSCROLL);
     gTasks[taskId].tOverworldSpeed = VarGet(VAR_OVERWORLD_SPEEDUP);
     gTasks[taskId].tAutoheal = FlagGet(FLAG_SYS_AUTOHEAL); 
@@ -317,8 +306,6 @@ static void DrawOptionsPg1(u8 taskId)
 static void DrawOptionsPg2(u8 taskId)
 {
     ReadAllCurrentSettings(taskId);
-    Difficulty_DrawChoices(gTasks[taskId].tDifficulty); 
-    ExpCap_DrawChoices(gTasks[taskId].tExpCap);
     BattleStyle_DrawChoices(gTasks[taskId].tBattleStyle);
     OverworldSpeed_DrawChoices(gTasks[taskId].tOverworldSpeed);
     BattleSpeed_DrawChoices(gTasks[taskId].tBattleSpeed);
@@ -481,8 +468,6 @@ static void Task_ChangePage(u8 taskId)
     gTasks[taskId].tQuickRun == 0 ? FlagClear(FLAG_SYS_QUICK_RUN) : FlagSet(FLAG_SYS_QUICK_RUN);
     gTasks[taskId].tBikeSurfMus == 0 ? FlagClear(FLAG_SYS_BIKE_SURF_MUS) : FlagSet(FLAG_SYS_BIKE_SURF_MUS);
     gTasks[taskId].tAffection == 0 ? FlagClear(FLAG_SYS_AFFECTION_ENABLED) : FlagSet(FLAG_SYS_AFFECTION_ENABLED);
-    VarSet(VAR_SYS_DIFFICULTY, gTasks[taskId].tDifficulty);
-    VarSet(VAR_SYS_EXP_CAP, gTasks[taskId].tExpCap);
     gTasks[taskId].tAutoscroll == 0 ? FlagClear(FLAG_SYS_AUTOSCROLL) : FlagSet(FLAG_SYS_AUTOSCROLL);
     VarSet(VAR_OVERWORLD_SPEEDUP, gTasks[taskId].tOverworldSpeed);
     gTasks[taskId].tAutoheal == 0 ? FlagClear(FLAG_SYS_AUTOHEAL) : FlagSet(FLAG_SYS_AUTOHEAL);
@@ -673,20 +658,6 @@ static void Task_OptionMenuProcessInput_Pg2(u8 taskId)
 
         switch (gTasks[taskId].tMenuSelection)
         {
-        case MENUITEM_DIFFICULTY:
-            previousOption = gTasks[taskId].tDifficulty;
-            gTasks[taskId].tDifficulty = Difficulty_ProcessInput(gTasks[taskId].tDifficulty);
-
-            if (previousOption != gTasks[taskId].tDifficulty)
-                Difficulty_DrawChoices(gTasks[taskId].tDifficulty);
-            break;
-        case MENUITEM_EXPCAP:
-            previousOption = gTasks[taskId].tExpCap;
-            gTasks[taskId].tExpCap = ExpCap_ProcessInput(gTasks[taskId].tExpCap);
-
-            if (previousOption != gTasks[taskId].tExpCap)
-                ExpCap_DrawChoices(gTasks[taskId].tExpCap);
-            break;
         case MENUITEM_BATTLESTYLE:
             previousOption = gTasks[taskId].tBattleStyle;
             gTasks[taskId].tBattleStyle = BattleStyle_ProcessInput(gTasks[taskId].tBattleStyle);
@@ -850,8 +821,6 @@ static void Task_OptionMenuSave(u8 taskId)
     gTasks[taskId].tQuickRun == 0 ? FlagClear(FLAG_SYS_QUICK_RUN) : FlagSet(FLAG_SYS_QUICK_RUN);
     gTasks[taskId].tBikeSurfMus == 0 ? FlagClear(FLAG_SYS_BIKE_SURF_MUS) : FlagSet(FLAG_SYS_BIKE_SURF_MUS);
     gTasks[taskId].tAffection == 0 ? FlagClear(FLAG_SYS_AFFECTION_ENABLED) : FlagSet(FLAG_SYS_AFFECTION_ENABLED);
-    VarSet(VAR_SYS_DIFFICULTY, gTasks[taskId].tDifficulty);
-    VarSet(VAR_SYS_EXP_CAP, gTasks[taskId].tExpCap);
     gTasks[taskId].tAutoscroll == 0 ? FlagClear(FLAG_SYS_AUTOSCROLL) : FlagSet(FLAG_SYS_AUTOSCROLL);
     VarSet(VAR_OVERWORLD_SPEEDUP, gTasks[taskId].tOverworldSpeed);
     gTasks[taskId].tAutoheal == 0 ? FlagClear(FLAG_SYS_AUTOHEAL) : FlagSet(FLAG_SYS_AUTOHEAL);
@@ -1373,111 +1342,6 @@ static void Affection_DrawChoices(u8 selection)
 }
 
 
-static u8 Difficulty_ProcessInput(u8 selection)
-{
-    if (JOY_NEW(DPAD_RIGHT))
-    {
-        PlayOptionChangeSE();
-        if (selection <= 0)
-            selection++;
-        else
-            selection = 0;
-
-        sArrowPressed = TRUE;
-    }
-    if (JOY_NEW(DPAD_LEFT))
-    {
-        PlayOptionChangeSE();
-        if (selection != 0)
-            selection--;
-        else
-            selection = 1;
-
-        sArrowPressed = TRUE;
-    }
-    return selection;
-}
-
-static void Difficulty_DrawChoices(u8 selection)
-{
-    /* FALSE = Have the middle text be exactly in between where the first text ends and second text begins.
-       TRUE = Have the mid text be in the middle of the frame, ignoring the first and last text size. 
-    Setting it to FALSE is how vanilla code does it for the TEST SPEED, but the layout looks off-center if there's
-    multiple three-item options in one page and the length of characters for the first and last choices
-    of one of the options mismatch.*/
-    bool8 centerMid = TRUE;
-    s32 widthEasy, widthNormal, widthHard, xMid;
-
-//    ALT
-    u8 styles[4];
-
-    styles[0] = 0; //1x
-    styles[1] = 0; //2x
-    styles[2] = 0; //3x
-    styles[3] = 0; //4x
-
-    styles[selection] = 1;
-
-    DrawOptionMenuChoice(gText_DifficultyEasy, 104, YPOS_DIFFICULTY, styles[0]);       //normal
-    DrawOptionMenuChoice(gText_DifficultyNormal, 146, YPOS_DIFFICULTY, styles[1]);     //hard
-//    DrawOptionMenuChoice(gText_DifficultyHard, 180, YPOS_DIFFICULTY, styles[2]);       //wild
-    // DrawOptionMenuChoice(gText_BattleSpeed4X, 176, YPOS_BATTLESPEED, styles[3]);
-
-
-}
-
-static u8 ExpCap_ProcessInput(u8 selection)
-{
-    if (JOY_NEW(DPAD_RIGHT))
-    {
-        PlayOptionChangeSE();
-        if (selection <= 1)
-            selection++;
-        else
-            selection = 0;
-
-        sArrowPressed = TRUE;
-    }
-    if (JOY_NEW(DPAD_LEFT))
-    {
-        PlayOptionChangeSE();
-        if (selection != 0)
-            selection--;
-        else
-            selection = 2;
-
-        sArrowPressed = TRUE;
-    }
-    return selection;
-}
-
-static void ExpCap_DrawChoices(u8 selection)
-{
-    /* FALSE = Have the middle text be exactly in between where the first text ends and second text begins.
-       TRUE = Have the mid text be in the middle of the frame, ignoring the first and last text size. 
-    Setting it to FALSE is how vanilla code does it for the TEST SPEED, but the layout looks off-center if there's
-    multiple three-item options in one page and the length of characters for the first and last choices
-    of one of the options mismatch.*/
-    bool8 centerMid = TRUE;
-    s32 widthEasy, widthNormal, widthHard, xMid;
-
-//    ALT
-    u8 styles[4];
-
-    styles[0] = 0; //1x
-    styles[1] = 0; //2x
-    styles[2] = 0; //3x
-    styles[3] = 0; //4x
-
-    styles[selection] = 1;
-
-    DrawOptionMenuChoice(gText_ExpCapNone, 104, YPOS_EXPCAP, styles[0]);       //normal
-    DrawOptionMenuChoice(gText_ExpCapSoft, 142, YPOS_EXPCAP, styles[1]);       //hard
-    DrawOptionMenuChoice(gText_ExpCapHard, 180, YPOS_EXPCAP, styles[2]);       //wild
-    // DrawOptionMenuChoice(gText_BattleSpeed4X, 176, YPOS_BATTLESPEED, styles[3]);
-
-
-}
 
 
 static u8 Autoscroll_ProcessInput(u8 selection)

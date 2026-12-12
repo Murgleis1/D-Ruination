@@ -3988,7 +3988,7 @@ bool8 PokemonUseItemEffects(struct Pokemon *mon, u16 item, u8 partyIndex, u8 mov
                     u16 species = GetMonData(mon, MON_DATA_SPECIES, NULL);
                     dataUnsigned = sExpCandyExperienceTable[param - 1] + GetMonData(mon, MON_DATA_EXP, NULL);
 
-                    if (B_RARE_CANDY_CAP && VarGet(VAR_SYS_EXP_CAP) == EXP_CAP_HARD)
+                    if (TRUE) // Dreamstone Ruination: the level caps are always hard (user 2026-12-12: "Let's fully enforce the level caps from the beginning. There is no other modes"): EXP Candies stop at the cap
                     {
                         u32 currentLevelCap = GetCurrentLevelCap();
                         if (dataUnsigned > gExperienceTables[gSpeciesInfo[species].growthRate][currentLevelCap])

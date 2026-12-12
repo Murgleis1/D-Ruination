@@ -43,15 +43,12 @@ u32 GetCurrentLevelCap(void)
 
 u32 GetSoftLevelCapExpValue(u32 level, u32 expValue)
 {
-    static const u32 sExpScalingDown[5] = { 4, 3, 2, 2, 2 };
     static const u32 sExpScalingUp[5]   = { 16, 16, 12, 10, 6};
 
     u32 levelDifference;
     u32 currentLevelCap = GetCurrentLevelCap();
 
-    if (VarGet(VAR_SYS_EXP_CAP) == EXP_CAP_NONE)
-        return expValue;
-
+    // Dreamstone Ruination: the level caps are always hard (user 2026-12-12: "Let's fully enforce the level caps from the beginning. There is no other modes"): no EXP at or above the cap, and VAR_SYS_EXP_CAP no longer chooses.
     if (level < currentLevelCap)
     {
         if (B_LEVEL_CAP_EXP_UP)
@@ -67,21 +64,9 @@ u32 GetSoftLevelCapExpValue(u32 level, u32 expValue)
             return expValue;
         }
     }
-    else if (VarGet(VAR_SYS_EXP_CAP) == EXP_CAP_HARD)
-    {
-        return 0;
-    }
-    else if (VarGet(VAR_SYS_EXP_CAP) == EXP_CAP_SOFT)
-    {
-        levelDifference = level - currentLevelCap;
-        if (levelDifference > ARRAY_COUNT(sExpScalingDown) - 1)
-            return expValue - (expValue / sExpScalingDown[ARRAY_COUNT(sExpScalingDown) - 1]);
-        else
-            return expValue - (expValue / sExpScalingDown[levelDifference]);
-    }
     else
     {
-       return expValue;
+        return 0;
     }
 }
 

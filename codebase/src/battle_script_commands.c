@@ -5220,7 +5220,7 @@ static void Cmd_getexp(void)
 
                     ApplyExperienceMultipliers(&gBattleStruct->battlerExpReward, *expMonId, gBattlerFainted);
 
-                    if (VarGet(VAR_SYS_EXP_CAP) == EXP_CAP_HARD && gBattleStruct->battlerExpReward != 0)
+                    if (gBattleStruct->battlerExpReward != 0) // Dreamstone Ruination: the level caps are always hard (user 2026-12-12: "Let's fully enforce the level caps from the beginning. There is no other modes")
                     {
                         u32 growthRate = gSpeciesInfo[GetMonData(&gPlayerParty[*expMonId], MON_DATA_SPECIES)].growthRate;
                         u32 currentExp = GetMonData(&gPlayerParty[*expMonId], MON_DATA_EXP);

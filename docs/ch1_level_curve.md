@@ -44,3 +44,17 @@ part of the KOs the starter makes itself; it gets half of the rest through the E
    25 at Urbanus. The sparring boards are their way up to the cap.
 3. **A hard cap as the new game's default** would keep every style at 18 and 26 exactly. Spare EXP would go to the rest
    of the party through the Exp. Share, and players who want the soft cap or none can still choose it in the options.
+
+## Decided (user 2026-12-12)
+
+"I say get rid of a soft level cap entirely. Let's fully enforce the level caps from the beginning. There is no
+'other modes'." Built the same day:
+- **`src/caps.c`:** no EXP at or above the cap; the bonus below it stays.
+- **`battle_script_commands.c`:** a battle's EXP is clamped to reach the cap exactly.
+- **`party_menu.c`, `pokemon.c`:** no Rare Candy or EXP Candy past the cap.
+- **The options menu:** its Difficulty and EXP cap rows are gone.
+- **`B_VAR_DIFFICULTY` is 0:** every trainer uses its Normal team. Eden's identical Easy duplicates were removed.
+
+With the hard cap, every player style above reaches Kimaris at 18 at most (Frigibax at 16 with story fights only) and
+Urbanus at 26 at most. Spare EXP reaches the rest of the party through the Exp. Share. A Nuzlocke mode or forced
+monotype runs may come later.

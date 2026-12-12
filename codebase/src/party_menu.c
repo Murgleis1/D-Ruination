@@ -5817,7 +5817,7 @@ void ItemUseCB_RareCandy(u8 taskId, TaskFunc task)
     sInitialLevel = GetMonData(mon, MON_DATA_LEVEL);
     if (!(B_RARE_CANDY_CAP && sInitialLevel >= GetCurrentLevelCap()))
     {
-        if (VarGet(VAR_SYS_EXP_CAP) == 2 && sInitialLevel >= GetCurrentLevelCap())
+        if (sInitialLevel >= GetCurrentLevelCap()) // Dreamstone Ruination: the level caps are always hard (user 2026-12-12: "Let's fully enforce the level caps from the beginning. There is no other modes"): no Rare Candy at the cap
         {
             cannotUseEffect = TRUE;
         }
