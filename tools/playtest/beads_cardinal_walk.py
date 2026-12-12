@@ -13,7 +13,8 @@ GTR = int(re.search(r'^([0-9a-f]{8}) \w gTrainers$', nm, re.M).group(1), 16) - 0
 cls = int(re.search(r'#define TRAINER_CLASS_BEADS_CARDINAL\s+(0x[0-9A-Fa-f]+)', open(C + '/include/constants/trainers.h').read()).group(1), 16)
 pic = int(re.search(r'#define TRAINER_PIC_DR_BEADS_CARDINAL\s+(\d+)', open(C + '/include/constants/trainers.h').read()).group(1))
 gfx = int(re.search(r'#define OBJ_EVENT_GFX_DR_BEADS_CARDINAL\s+(\d+)', open(C + '/include/constants/event_objects.h').read()).group(1))
-URB = 263; ENTRY = GTR + 40 * (275 + URB)
+TCOUNT = int(re.search(r"#define TRAINERS_COUNT\s+(\d+)", open(C + "/include/constants/opponents.h").read()).group(1))
+URB = 263; ENTRY = GTR + 40 * (TCOUNT + URB)
 shutil.copy(ROM, BAK)
 try:
     rom = bytearray(open(ROM, 'rb').read()); rom[ENTRY + 0x10] = cls; rom[ENTRY + 0x12] = pic

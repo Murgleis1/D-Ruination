@@ -24340,148 +24340,155 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11579
-    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_SCHOLAR_EDRIC] =
+    [DIFFICULTY_NORMAL][TRAINER_DR_PELLUCA_LOGAN_1] =
     {
 #line 11580
-        .trainerName = _("Edric"),
+        .trainerName = _("Logan"),
 #line 11581
         .trainerClass = TRAINER_CLASS_SCHOLAR,
 #line 11582
-        .trainerPic = TRAINER_PIC_DR_SCHOLAR,
+        .trainerPic = TRAINER_PIC_DR_LOGAN,
         .encounterMusic_gender =
 #line 11584
             TRAINER_ENCOUNTER_MUSIC_MALE,
 #line 11585
         .doubleBattle = FALSE,
 #line 11586
+        .aiFlags = AI_FLAG_BASIC_TRAINER | AI_FLAG_ACE_POKEMON,
+        .partySize = 4,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11588
+            .species = SPECIES_WIGLETT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11590
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11589
+            .lvl = 7,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 11591
+                MOVE_WATER_GUN,
+                MOVE_MUD_SLAP,
+                MOVE_SAND_ATTACK,
+            },
+            },
+            {
+#line 11595
+            .species = SPECIES_TOEDSCOOL,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11597
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11596
+            .lvl = 7,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 11598
+                MOVE_WRAP,
+                MOVE_MUD_SLAP,
+                MOVE_ABSORB,
+            },
+            },
+            {
+#line 11602
+            .species = SPECIES_CORSOLA_GALAR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11604
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11603
+            .lvl = 7,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 11605
+                MOVE_TACKLE,
+                MOVE_HARDEN,
+                MOVE_ASTONISH,
+            },
+            },
+            {
+#line 11609
+            .nickname = COMPOUND_STRING("Squall"),
+#line 11609
+            .species = SPECIES_TOGEDEMARU,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11612
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11611
+            .ability = ABILITY_TWIN_SPARK,
+#line 11610
+            .lvl = 8,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 11613
+                MOVE_THUNDER_SHOCK,
+                MOVE_TACKLE,
+                MOVE_DEFENSE_CURL,
+            },
+            },
+        },
+    },
+#line 11617
+    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_SCHOLAR_EDRIC] =
+    {
+#line 11618
+        .trainerName = _("Edric"),
+#line 11619
+        .trainerClass = TRAINER_CLASS_SCHOLAR,
+#line 11620
+        .trainerPic = TRAINER_PIC_DR_SCHOLAR,
+        .encounterMusic_gender =
+#line 11622
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 11623
+        .doubleBattle = FALSE,
+#line 11624
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
-#line 11588
+#line 11626
             .species = SPECIES_NATU,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11590
+#line 11628
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11589
+#line 11627
             .lvl = 15,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 11592
+#line 11630
             .species = SPECIES_ELGYEM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11594
+#line 11632
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11593
+#line 11631
             .lvl = 16,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 11597
-    [DIFFICULTY_NORMAL][TRAINER_DR_NECRO_WITCH_MORWEN] =
-    {
-#line 11598
-        .trainerName = _("Morwen"),
-#line 11599
-        .trainerClass = TRAINER_CLASS_WITCH,
-#line 11600
-        .trainerPic = TRAINER_PIC_DR_WITCH,
-        .encounterMusic_gender =
-#line 11601
-F_TRAINER_FEMALE | 
-#line 11602
-            TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
-#line 11603
-        .doubleBattle = FALSE,
-#line 11604
-        .aiFlags = AI_FLAG_BASIC_TRAINER,
-        .partySize = 2,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 11606
-            .species = SPECIES_SHUPPET,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11608
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11607
-            .lvl = 16,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
-#line 11610
-            .species = SPECIES_MISDREAVUS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11612
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11611
-            .lvl = 17,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 11615
-    [DIFFICULTY_NORMAL][TRAINER_DR_NECRO_TEMPLAR_ANSELM] =
-    {
-#line 11616
-        .trainerName = _("Anselm"),
-#line 11617
-        .trainerClass = TRAINER_CLASS_TEMPLAR,
-#line 11618
-        .trainerPic = TRAINER_PIC_DR_ANSELM,
-        .encounterMusic_gender =
-#line 11620
-            TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 11621
-        .doubleBattle = FALSE,
-#line 11622
-        .aiFlags = AI_FLAG_BASIC_TRAINER,
-        .partySize = 2,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 11624
-            .species = SPECIES_MEDITITE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11626
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11625
-            .lvl = 16,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
-#line 11628
-            .species = SPECIES_SPRITZEE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11630
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11629
-            .lvl = 17,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
 #line 11635
-    [DIFFICULTY_NORMAL][TRAINER_DR_NECRO_LUGH] =
+    [DIFFICULTY_NORMAL][TRAINER_DR_NECRO_WITCH_MORWEN] =
     {
 #line 11636
-        .trainerName = _("Lugh"),
+        .trainerName = _("Morwen"),
 #line 11637
-        .trainerClass = TRAINER_CLASS_SERVITOR,
+        .trainerClass = TRAINER_CLASS_WITCH,
 #line 11638
-        .trainerPic = TRAINER_PIC_DR_LUGH,
+        .trainerPic = TRAINER_PIC_DR_WITCH,
         .encounterMusic_gender =
+#line 11639
+F_TRAINER_FEMALE | 
 #line 11640
-            TRAINER_ENCOUNTER_MUSIC_MALE,
+            TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
 #line 11641
         .doubleBattle = FALSE,
 #line 11642
@@ -24491,134 +24498,123 @@ F_TRAINER_FEMALE |
         {
             {
 #line 11644
-            .species = SPECIES_PUMPKABOO_SMALL,
+            .species = SPECIES_SHUPPET,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11646
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
 #line 11645
-            .lvl = 15,
+            .lvl = 16,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
 #line 11648
-            .species = SPECIES_YAMASK,
+            .species = SPECIES_MISDREAVUS,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11650
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
 #line 11649
-            .lvl = 16,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 11652
-    [DIFFICULTY_NORMAL][TRAINER_DR_NECRO_FELIX] =
-    {
-#line 11653
-        .trainerName = _("Felix"),
-#line 11654
-        .trainerClass = TRAINER_CLASS_SERVITOR,
-#line 11655
-        .trainerPic = TRAINER_PIC_DR_FELIX,
-        .encounterMusic_gender =
-#line 11657
-            TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 11658
-        .doubleBattle = FALSE,
-#line 11659
-        .aiFlags = AI_FLAG_BASIC_TRAINER,
-        .partySize = 2,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 11661
-            .species = SPECIES_PUMPKABOO_LARGE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11663
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11662
-            .lvl = 15,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
-#line 11665
-            .species = SPECIES_DRIFLOON,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11667
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11666
-            .lvl = 16,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 11669
-    [DIFFICULTY_NORMAL][TRAINER_DR_NECRO_DALE] =
-    {
-#line 11670
-        .trainerName = _("Dale"),
-#line 11671
-        .trainerClass = TRAINER_CLASS_NECROMANCER,
-#line 11672
-        .trainerPic = TRAINER_PIC_DR_DALE,
-        .encounterMusic_gender =
-#line 11674
-            TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 11675
-        .doubleBattle = FALSE,
-#line 11676
-        .aiFlags = AI_FLAG_BASIC_TRAINER,
-        .partySize = 3,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 11678
-            .species = SPECIES_SABLEYE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11680
-            .iv = TRAINER_PARTY_IVS(15, 15, 15, 15, 15, 15),
-#line 11679
-            .lvl = 16,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
-#line 11682
-            .species = SPECIES_SINISTEA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11684
-            .iv = TRAINER_PARTY_IVS(15, 15, 15, 15, 15, 15),
-#line 11683
-            .lvl = 16,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
-#line 11686
-            .species = SPECIES_GOLETT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11688
-            .iv = TRAINER_PARTY_IVS(15, 15, 15, 15, 15, 15),
-#line 11687
             .lvl = 17,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
+#line 11653
+    [DIFFICULTY_NORMAL][TRAINER_DR_NECRO_TEMPLAR_ANSELM] =
+    {
+#line 11654
+        .trainerName = _("Anselm"),
+#line 11655
+        .trainerClass = TRAINER_CLASS_TEMPLAR,
+#line 11656
+        .trainerPic = TRAINER_PIC_DR_ANSELM,
+        .encounterMusic_gender =
+#line 11658
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 11659
+        .doubleBattle = FALSE,
+#line 11660
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11662
+            .species = SPECIES_MEDITITE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11664
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11663
+            .lvl = 16,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11666
+            .species = SPECIES_SPRITZEE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11668
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11667
+            .lvl = 17,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 11673
+    [DIFFICULTY_NORMAL][TRAINER_DR_NECRO_LUGH] =
+    {
+#line 11674
+        .trainerName = _("Lugh"),
+#line 11675
+        .trainerClass = TRAINER_CLASS_SERVITOR,
+#line 11676
+        .trainerPic = TRAINER_PIC_DR_LUGH,
+        .encounterMusic_gender =
+#line 11678
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 11679
+        .doubleBattle = FALSE,
+#line 11680
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11682
+            .species = SPECIES_PUMPKABOO_SMALL,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11684
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11683
+            .lvl = 15,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11686
+            .species = SPECIES_YAMASK,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11688
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11687
+            .lvl = 16,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
 #line 11690
-    [DIFFICULTY_NORMAL][TRAINER_DR_NECRO_GRAM] =
+    [DIFFICULTY_NORMAL][TRAINER_DR_NECRO_FELIX] =
     {
 #line 11691
-        .trainerName = _("Gram"),
+        .trainerName = _("Felix"),
 #line 11692
-        .trainerClass = TRAINER_CLASS_NECROMANCER,
+        .trainerClass = TRAINER_CLASS_SERVITOR,
 #line 11693
-        .trainerPic = TRAINER_PIC_DR_GRAM,
+        .trainerPic = TRAINER_PIC_DR_FELIX,
         .encounterMusic_gender =
 #line 11695
             TRAINER_ENCOUNTER_MUSIC_MALE,
@@ -24626,80 +24622,177 @@ F_TRAINER_FEMALE |
         .doubleBattle = FALSE,
 #line 11697
         .aiFlags = AI_FLAG_BASIC_TRAINER,
-        .partySize = 3,
+        .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
 #line 11699
-            .species = SPECIES_BRAMBLIN,
+            .species = SPECIES_PUMPKABOO_LARGE,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11701
-            .iv = TRAINER_PARTY_IVS(15, 15, 15, 15, 15, 15),
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
 #line 11700
-            .lvl = 16,
+            .lvl = 15,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
 #line 11703
-            .species = SPECIES_SANDYGAST,
+            .species = SPECIES_DRIFLOON,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11705
-            .iv = TRAINER_PARTY_IVS(15, 15, 15, 15, 15, 15),
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
 #line 11704
             .lvl = 16,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
-            {
+        },
+    },
 #line 11707
-            .species = SPECIES_GIMMIGHOUL,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11709
-            .iv = TRAINER_PARTY_IVS(15, 15, 15, 15, 15, 15),
+    [DIFFICULTY_NORMAL][TRAINER_DR_NECRO_DALE] =
+    {
 #line 11708
+        .trainerName = _("Dale"),
+#line 11709
+        .trainerClass = TRAINER_CLASS_NECROMANCER,
+#line 11710
+        .trainerPic = TRAINER_PIC_DR_DALE,
+        .encounterMusic_gender =
+#line 11712
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 11713
+        .doubleBattle = FALSE,
+#line 11714
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 3,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11716
+            .species = SPECIES_SABLEYE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11718
+            .iv = TRAINER_PARTY_IVS(15, 15, 15, 15, 15, 15),
+#line 11717
+            .lvl = 16,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11720
+            .species = SPECIES_SINISTEA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11722
+            .iv = TRAINER_PARTY_IVS(15, 15, 15, 15, 15, 15),
+#line 11721
+            .lvl = 16,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11724
+            .species = SPECIES_GOLETT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11726
+            .iv = TRAINER_PARTY_IVS(15, 15, 15, 15, 15, 15),
+#line 11725
             .lvl = 17,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 11711
+#line 11728
+    [DIFFICULTY_NORMAL][TRAINER_DR_NECRO_GRAM] =
+    {
+#line 11729
+        .trainerName = _("Gram"),
+#line 11730
+        .trainerClass = TRAINER_CLASS_NECROMANCER,
+#line 11731
+        .trainerPic = TRAINER_PIC_DR_GRAM,
+        .encounterMusic_gender =
+#line 11733
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 11734
+        .doubleBattle = FALSE,
+#line 11735
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 3,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 11737
+            .species = SPECIES_BRAMBLIN,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11739
+            .iv = TRAINER_PARTY_IVS(15, 15, 15, 15, 15, 15),
+#line 11738
+            .lvl = 16,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11741
+            .species = SPECIES_SANDYGAST,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11743
+            .iv = TRAINER_PARTY_IVS(15, 15, 15, 15, 15, 15),
+#line 11742
+            .lvl = 16,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11745
+            .species = SPECIES_GIMMIGHOUL,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11747
+            .iv = TRAINER_PARTY_IVS(15, 15, 15, 15, 15, 15),
+#line 11746
+            .lvl = 17,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 11749
     [DIFFICULTY_NORMAL][TRAINER_DR_KIMARIS] =
     {
-#line 11712
+#line 11750
         .trainerName = _("Kimaris"),
-#line 11713
+#line 11751
         .trainerClass = TRAINER_CLASS_KIMARIS,
-#line 11714
+#line 11752
         .trainerPic = TRAINER_PIC_KIMARIS,
         .encounterMusic_gender =
-#line 11716
+#line 11754
             TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 11717
+#line 11755
         .doubleBattle = FALSE,
-#line 11718
+#line 11756
         .aiFlags = AI_FLAG_SMART_TRAINER | AI_FLAG_ACE_POKEMON,
         .partySize = 6,
         .party = (const struct TrainerMon[])
         {
             {
-#line 11720
+#line 11758
             .species = SPECIES_GASTLY,
-#line 11720
+#line 11758
             .gender = TRAINER_MON_FEMALE,
-#line 11720
+#line 11758
             .heldItem = ITEM_EVIOLITE,
-#line 11723
+#line 11761
             .iv = TRAINER_PARTY_IVS(20, 20, 20, 20, 20, 20),
-#line 11722
+#line 11760
             .ability = ABILITY_LEVITATE,
-#line 11721
+#line 11759
             .lvl = 16,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 11724
+#line 11762
                 MOVE_NIGHT_SHADE,
                 MOVE_WILL_O_WISP,
                 MOVE_CURSE,
@@ -24707,22 +24800,22 @@ F_TRAINER_FEMALE |
             },
             },
             {
-#line 11729
+#line 11767
             .species = SPECIES_HONEDGE,
-#line 11729
+#line 11767
             .gender = TRAINER_MON_MALE,
-#line 11729
+#line 11767
             .heldItem = ITEM_MUSCLE_BAND,
-#line 11732
+#line 11770
             .iv = TRAINER_PARTY_IVS(20, 20, 20, 20, 20, 20),
-#line 11731
+#line 11769
             .ability = ABILITY_NO_GUARD,
-#line 11730
+#line 11768
             .lvl = 16,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 11733
+#line 11771
                 MOVE_SHADOW_SNEAK,
                 MOVE_METAL_CLAW,
                 MOVE_AERIAL_ACE,
@@ -24730,21 +24823,21 @@ F_TRAINER_FEMALE |
             },
             },
             {
-#line 11738
+#line 11776
             .species = SPECIES_SHEDINJA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11738
+#line 11776
             .heldItem = ITEM_KINGS_ROCK,
-#line 11741
+#line 11779
             .iv = TRAINER_PARTY_IVS(20, 20, 20, 20, 20, 20),
-#line 11740
+#line 11778
             .ability = ABILITY_WONDER_GUARD,
-#line 11739
+#line 11777
             .lvl = 17,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 11742
+#line 11780
                 MOVE_ASTONISH,
                 MOVE_INFESTATION,
                 MOVE_WILL_O_WISP,
@@ -24752,21 +24845,21 @@ F_TRAINER_FEMALE |
             },
             },
             {
-#line 11747
+#line 11785
             .species = SPECIES_DHELMISE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11747
+#line 11785
             .heldItem = ITEM_QUICK_CLAW,
-#line 11750
+#line 11788
             .iv = TRAINER_PARTY_IVS(20, 20, 20, 20, 20, 20),
-#line 11749
+#line 11787
             .ability = ABILITY_STEELWORKER,
-#line 11748
+#line 11786
             .lvl = 17,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 11751
+#line 11789
                 MOVE_ASTONISH,
                 MOVE_SMART_STRIKE,
                 MOVE_RAZOR_LEAF,
@@ -24774,22 +24867,22 @@ F_TRAINER_FEMALE |
             },
             },
             {
-#line 11756
+#line 11794
             .species = SPECIES_DUSCLOPS,
-#line 11756
+#line 11794
             .gender = TRAINER_MON_FEMALE,
-#line 11756
+#line 11794
             .heldItem = ITEM_EVIOLITE,
-#line 11759
+#line 11797
             .iv = TRAINER_PARTY_IVS(20, 20, 20, 20, 20, 20),
-#line 11758
+#line 11796
             .ability = ABILITY_PRESSURE,
-#line 11757
+#line 11795
             .lvl = 17,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 11760
+#line 11798
                 MOVE_SHADOW_SNEAK,
                 MOVE_WILL_O_WISP,
                 MOVE_CURSE,
@@ -24797,28 +24890,28 @@ F_TRAINER_FEMALE |
             },
             },
             {
-#line 11765
+#line 11803
             .nickname = COMPOUND_STRING("Crowley"),
-#line 11765
+#line 11803
             .species = SPECIES_SPIRITOMB,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11765
+#line 11803
             .heldItem = ITEM_LEFTOVERS,
-#line 11770
+#line 11808
             .ev = TRAINER_PARTY_EVS(252, 0, 0, 0, 252, 4),
-#line 11769
+#line 11807
             .iv = TRAINER_PARTY_IVS(31, 20, 20, 20, 31, 20),
-#line 11767
+#line 11805
             .ability = ABILITY_PRANKSTER,
-#line 11766
+#line 11804
             .lvl = 18,
-#line 11771
+#line 11809
             .nature = NATURE_MODEST,
-#line 11768
+#line 11806
             .isShiny = TRUE,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 11772
+#line 11810
                 MOVE_INFERNAL_PARADE,
                 MOVE_SNARL,
                 MOVE_CURSE,
@@ -24827,537 +24920,438 @@ F_TRAINER_FEMALE |
             },
         },
     },
-#line 11777
+#line 11815
     [DIFFICULTY_NORMAL][TRAINER_DR_R13_ADVENTURER_GARETH] =
     {
-#line 11778
+#line 11816
         .trainerName = _("Gareth"),
-#line 11779
+#line 11817
         .trainerClass = TRAINER_CLASS_ADVENTURER,
-#line 11780
+#line 11818
         .trainerPic = TRAINER_PIC_DR_ADVENTURER,
         .encounterMusic_gender =
-#line 11782
+#line 11820
             TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 11783
+#line 11821
         .doubleBattle = FALSE,
-#line 11784
+#line 11822
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
-#line 11786
+#line 11824
             .species = SPECIES_MEOWTH_GALAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11788
+#line 11826
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11787
+#line 11825
             .lvl = 18,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 11790
+#line 11828
             .species = SPECIES_GEODUDE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11792
+#line 11830
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11791
+#line 11829
             .lvl = 17,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 11794
+#line 11832
     [DIFFICULTY_NORMAL][TRAINER_DR_R13_BANDIT_MAUD] =
     {
-#line 11795
+#line 11833
         .trainerName = _("Maud"),
-#line 11796
+#line 11834
         .trainerClass = TRAINER_CLASS_BANDIT,
-#line 11797
+#line 11835
         .trainerPic = TRAINER_PIC_DR_BANDIT,
         .encounterMusic_gender =
-#line 11798
+#line 11836
 F_TRAINER_FEMALE | 
-#line 11799
+#line 11837
             TRAINER_ENCOUNTER_MUSIC_AQUA,
-#line 11800
+#line 11838
         .doubleBattle = FALSE,
-#line 11801
+#line 11839
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 1,
         .party = (const struct TrainerMon[])
         {
             {
-#line 11803
+#line 11841
             .species = SPECIES_STARAVIA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11805
+#line 11843
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11804
+#line 11842
             .lvl = 20,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 11807
+#line 11845
     [DIFFICULTY_NORMAL][TRAINER_DR_CITADEL_TEMPLAR_BRENNA] =
     {
-#line 11808
+#line 11846
         .trainerName = _("Brenna"),
-#line 11809
+#line 11847
         .trainerClass = TRAINER_CLASS_TEMPLAR,
-#line 11810
+#line 11848
         .trainerPic = TRAINER_PIC_TEMPLAR,
         .encounterMusic_gender =
-#line 11811
+#line 11849
 F_TRAINER_FEMALE | 
-#line 11812
+#line 11850
             TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 11813
+#line 11851
         .doubleBattle = FALSE,
-#line 11814
+#line 11852
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
-#line 11816
+#line 11854
             .species = SPECIES_RUFFLET,
-#line 11816
+#line 11854
             .gender = TRAINER_MON_FEMALE,
-#line 11818
+#line 11856
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11817
+#line 11855
             .lvl = 15,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 11820
+#line 11858
             .species = SPECIES_KARRABLAST,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11822
+#line 11860
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11821
+#line 11859
             .lvl = 16,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 11824
+#line 11862
     [DIFFICULTY_NORMAL][TRAINER_DR_CITADEL_TEMPLAR_ALDOUS] =
     {
-#line 11825
+#line 11863
         .trainerName = _("Aldous"),
-#line 11826
+#line 11864
         .trainerClass = TRAINER_CLASS_TEMPLAR,
-#line 11827
+#line 11865
         .trainerPic = TRAINER_PIC_TEMPLAR_MALE,
         .encounterMusic_gender =
-#line 11829
+#line 11867
             TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 11830
+#line 11868
         .doubleBattle = FALSE,
-#line 11831
+#line 11869
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
-#line 11833
+#line 11871
             .species = SPECIES_RUFFLET,
-#line 11833
+#line 11871
             .gender = TRAINER_MON_MALE,
-#line 11835
+#line 11873
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11834
+#line 11872
             .lvl = 15,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 11837
+#line 11875
             .species = SPECIES_SHELMET,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11839
+#line 11877
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11838
+#line 11876
             .lvl = 14,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 11841
+#line 11879
     [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_LOOKOUT_HESKETH] =
     {
-#line 11842
-        .trainerName = _("Hesketh"),
-#line 11843
-        .trainerClass = TRAINER_CLASS_ACOLYTE,
-#line 11844
-        .trainerPic = TRAINER_PIC_DR_ACOLYTE_M,
-        .encounterMusic_gender =
-#line 11846
-            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
-#line 11847
-        .doubleBattle = FALSE,
-#line 11848
-        .aiFlags = AI_FLAG_BASIC_TRAINER,
-        .partySize = 2,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 11850
-            .species = SPECIES_SNORUNT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11852
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11851
-            .lvl = 21,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
-#line 11854
-            .species = SPECIES_VULPIX_ALOLA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11856
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11855
-            .lvl = 21,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 11858
-    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_ACOLYTE_GUNILDA] =
-    {
-#line 11859
-        .trainerName = _("Gunilda"),
-#line 11860
-        .trainerClass = TRAINER_CLASS_ACOLYTE,
-#line 11861
-        .trainerPic = TRAINER_PIC_DR_ACOLYTE,
-        .encounterMusic_gender =
-#line 11862
-F_TRAINER_FEMALE | 
-#line 11863
-            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
-#line 11864
-        .doubleBattle = FALSE,
-#line 11865
-        .aiFlags = AI_FLAG_BASIC_TRAINER,
-        .partySize = 2,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 11867
-            .species = SPECIES_SPHEAL,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11869
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11868
-            .lvl = 22,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
-#line 11871
-            .species = SPECIES_BERGMITE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11873
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11872
-            .lvl = 23,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 11875
-    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_ACOLYTE_CORVIN] =
-    {
-#line 11876
-        .trainerName = _("Corvin"),
-#line 11877
-        .trainerClass = TRAINER_CLASS_ACOLYTE,
-#line 11878
-        .trainerPic = TRAINER_PIC_DR_ACOLYTE_M,
-        .encounterMusic_gender =
 #line 11880
-            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
+        .trainerName = _("Hesketh"),
 #line 11881
-        .doubleBattle = FALSE,
+        .trainerClass = TRAINER_CLASS_ACOLYTE,
 #line 11882
+        .trainerPic = TRAINER_PIC_DR_ACOLYTE_M,
+        .encounterMusic_gender =
+#line 11884
+            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
+#line 11885
+        .doubleBattle = FALSE,
+#line 11886
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
-            {
-#line 11884
-            .species = SPECIES_CUBCHOO,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11886
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11885
-            .lvl = 22,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
             {
 #line 11888
-            .species = SPECIES_SNOVER,
+            .species = SPECIES_SNORUNT,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11890
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
 #line 11889
-            .lvl = 23,
+            .lvl = 21,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11892
+            .species = SPECIES_VULPIX_ALOLA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11894
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11893
+            .lvl = 21,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 11892
-    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_SCHOLAR_WYSTAN] =
+#line 11896
+    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_ACOLYTE_GUNILDA] =
     {
-#line 11893
-        .trainerName = _("Wystan"),
-#line 11894
-        .trainerClass = TRAINER_CLASS_SCHOLAR,
-#line 11895
-        .trainerPic = TRAINER_PIC_DR_SCHOLAR,
-        .encounterMusic_gender =
 #line 11897
-            TRAINER_ENCOUNTER_MUSIC_MALE,
+        .trainerName = _("Gunilda"),
 #line 11898
-        .doubleBattle = FALSE,
+        .trainerClass = TRAINER_CLASS_ACOLYTE,
 #line 11899
+        .trainerPic = TRAINER_PIC_DR_ACOLYTE,
+        .encounterMusic_gender =
+#line 11900
+F_TRAINER_FEMALE | 
+#line 11901
+            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
+#line 11902
+        .doubleBattle = FALSE,
+#line 11903
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
-#line 11901
-            .species = SPECIES_NOSEPASS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11903
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11902
-            .lvl = 22,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
 #line 11905
-            .species = SPECIES_CRYOGONAL,
+            .species = SPECIES_SPHEAL,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11907
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
 #line 11906
-            .lvl = 23,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 11909
-    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_ADVENTURER_DUNCAN] =
-    {
-#line 11910
-        .trainerName = _("Duncan"),
-#line 11911
-        .trainerClass = TRAINER_CLASS_ADVENTURER,
-#line 11912
-        .trainerPic = TRAINER_PIC_DR_ADVENTURER,
-        .encounterMusic_gender =
-#line 11914
-            TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 11915
-        .doubleBattle = FALSE,
-#line 11916
-        .aiFlags = AI_FLAG_BASIC_TRAINER,
-        .partySize = 2,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 11918
-            .species = SPECIES_ROLYCOLY,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11920
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11919
             .lvl = 22,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
+#line 11909
+            .species = SPECIES_BERGMITE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11911
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11910
+            .lvl = 23,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 11913
+    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_ACOLYTE_CORVIN] =
+    {
+#line 11914
+        .trainerName = _("Corvin"),
+#line 11915
+        .trainerClass = TRAINER_CLASS_ACOLYTE,
+#line 11916
+        .trainerPic = TRAINER_PIC_DR_ACOLYTE_M,
+        .encounterMusic_gender =
+#line 11918
+            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
+#line 11919
+        .doubleBattle = FALSE,
+#line 11920
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
 #line 11922
-            .species = SPECIES_GEODUDE_ALOLA,
+            .species = SPECIES_CUBCHOO,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11924
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
 #line 11923
+            .lvl = 22,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11926
+            .species = SPECIES_SNOVER,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11928
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11927
             .lvl = 23,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 11926
-    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_TORTURER_LONNIE] =
+#line 11930
+    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_SCHOLAR_WYSTAN] =
     {
-#line 11927
-        .trainerName = _("Lonnie"),
-#line 11928
-        .trainerClass = TRAINER_CLASS_ACOLYTE,
-#line 11929
-        .trainerPic = TRAINER_PIC_DR_ACOLYTE_M,
-        .encounterMusic_gender =
 #line 11931
-            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
+        .trainerName = _("Wystan"),
 #line 11932
-        .doubleBattle = FALSE,
+        .trainerClass = TRAINER_CLASS_SCHOLAR,
 #line 11933
+        .trainerPic = TRAINER_PIC_DR_SCHOLAR,
+        .encounterMusic_gender =
+#line 11935
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 11936
+        .doubleBattle = FALSE,
+#line 11937
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
-#line 11935
-            .species = SPECIES_SWINUB,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11937
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11936
-            .lvl = 23,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
 #line 11939
-            .species = SPECIES_VANILLITE,
+            .species = SPECIES_NOSEPASS,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11941
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
 #line 11940
-            .lvl = 24,
+            .lvl = 22,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11943
+            .species = SPECIES_CRYOGONAL,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11945
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11944
+            .lvl = 23,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 11943
-    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_TORTURER_ISOLDE] =
-    {
-#line 11944
-        .trainerName = _("Isolde"),
-#line 11945
-        .trainerClass = TRAINER_CLASS_ACOLYTE,
-#line 11946
-        .trainerPic = TRAINER_PIC_DR_ACOLYTE,
-        .encounterMusic_gender =
 #line 11947
-F_TRAINER_FEMALE | 
+    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_ADVENTURER_DUNCAN] =
+    {
 #line 11948
-            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
+        .trainerName = _("Duncan"),
 #line 11949
-        .doubleBattle = FALSE,
+        .trainerClass = TRAINER_CLASS_ADVENTURER,
 #line 11950
+        .trainerPic = TRAINER_PIC_DR_ADVENTURER,
+        .encounterMusic_gender =
+#line 11952
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 11953
+        .doubleBattle = FALSE,
+#line 11954
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
-#line 11952
-            .species = SPECIES_SNOM,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11954
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 11953
-            .lvl = 23,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
 #line 11956
-            .species = SPECIES_SANDSHREW_ALOLA,
+            .species = SPECIES_ROLYCOLY,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11958
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
 #line 11957
-            .lvl = 24,
+            .lvl = 22,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 11960
+            .species = SPECIES_GEODUDE_ALOLA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 11962
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 11961
+            .lvl = 23,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 11960
-    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_ACOLYTE_GARRICK] =
+#line 11964
+    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_TORTURER_LONNIE] =
     {
-#line 11961
-        .trainerName = _("Garrick"),
-#line 11962
+#line 11965
+        .trainerName = _("Lonnie"),
+#line 11966
         .trainerClass = TRAINER_CLASS_ACOLYTE,
-#line 11963
+#line 11967
         .trainerPic = TRAINER_PIC_DR_ACOLYTE_M,
         .encounterMusic_gender =
-#line 11965
+#line 11969
             TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
-#line 11966
+#line 11970
         .doubleBattle = FALSE,
-#line 11967
+#line 11971
         .aiFlags = AI_FLAG_BASIC_TRAINER,
-        .partySize = 3,
+        .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
-#line 11969
-            .species = SPECIES_SEALEO,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 11971
-            .iv = TRAINER_PARTY_IVS(16, 16, 16, 16, 16, 16),
-#line 11970
-            .lvl = 25,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
 #line 11973
-            .species = SPECIES_PILOSWINE,
+            .species = SPECIES_SWINUB,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11975
-            .iv = TRAINER_PARTY_IVS(16, 16, 16, 16, 16, 16),
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
 #line 11974
-            .lvl = 25,
+            .lvl = 23,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
 #line 11977
-            .species = SPECIES_CETODDLE,
+            .species = SPECIES_VANILLITE,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11979
-            .iv = TRAINER_PARTY_IVS(16, 16, 16, 16, 16, 16),
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
 #line 11978
-            .lvl = 25,
+            .lvl = 24,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
 #line 11981
-    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_ACOLYTE_ROWENA] =
+    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_TORTURER_ISOLDE] =
     {
 #line 11982
-        .trainerName = _("Rowena"),
+        .trainerName = _("Isolde"),
 #line 11983
         .trainerClass = TRAINER_CLASS_ACOLYTE,
 #line 11984
@@ -25371,147 +25365,246 @@ F_TRAINER_FEMALE |
         .doubleBattle = FALSE,
 #line 11988
         .aiFlags = AI_FLAG_BASIC_TRAINER,
-        .partySize = 3,
+        .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
 #line 11990
-            .species = SPECIES_VANILLISH,
+            .species = SPECIES_SNOM,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11992
-            .iv = TRAINER_PARTY_IVS(16, 16, 16, 16, 16, 16),
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
 #line 11991
-            .lvl = 25,
+            .lvl = 23,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
 #line 11994
-            .species = SPECIES_SANDSLASH_ALOLA,
+            .species = SPECIES_SANDSHREW_ALOLA,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11996
-            .iv = TRAINER_PARTY_IVS(16, 16, 16, 16, 16, 16),
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
 #line 11995
+            .lvl = 24,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 11998
+    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_ACOLYTE_GARRICK] =
+    {
+#line 11999
+        .trainerName = _("Garrick"),
+#line 12000
+        .trainerClass = TRAINER_CLASS_ACOLYTE,
+#line 12001
+        .trainerPic = TRAINER_PIC_DR_ACOLYTE_M,
+        .encounterMusic_gender =
+#line 12003
+            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
+#line 12004
+        .doubleBattle = FALSE,
+#line 12005
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 3,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 12007
+            .species = SPECIES_SEALEO,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12009
+            .iv = TRAINER_PARTY_IVS(16, 16, 16, 16, 16, 16),
+#line 12008
             .lvl = 25,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 11998
+#line 12011
+            .species = SPECIES_PILOSWINE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12013
+            .iv = TRAINER_PARTY_IVS(16, 16, 16, 16, 16, 16),
+#line 12012
+            .lvl = 25,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 12015
+            .species = SPECIES_CETODDLE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12017
+            .iv = TRAINER_PARTY_IVS(16, 16, 16, 16, 16, 16),
+#line 12016
+            .lvl = 25,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 12019
+    [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_ACOLYTE_ROWENA] =
+    {
+#line 12020
+        .trainerName = _("Rowena"),
+#line 12021
+        .trainerClass = TRAINER_CLASS_ACOLYTE,
+#line 12022
+        .trainerPic = TRAINER_PIC_DR_ACOLYTE,
+        .encounterMusic_gender =
+#line 12023
+F_TRAINER_FEMALE | 
+#line 12024
+            TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
+#line 12025
+        .doubleBattle = FALSE,
+#line 12026
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 3,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 12028
+            .species = SPECIES_VANILLISH,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12030
+            .iv = TRAINER_PARTY_IVS(16, 16, 16, 16, 16, 16),
+#line 12029
+            .lvl = 25,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 12032
+            .species = SPECIES_SANDSLASH_ALOLA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12034
+            .iv = TRAINER_PARTY_IVS(16, 16, 16, 16, 16, 16),
+#line 12033
+            .lvl = 25,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 12036
             .species = SPECIES_GLALIE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12000
+#line 12038
             .iv = TRAINER_PARTY_IVS(16, 16, 16, 16, 16, 16),
-#line 11999
+#line 12037
             .lvl = 26,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 12002
+#line 12040
     [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_CARDINAL_URBANUS] =
     {
-#line 12003
+#line 12041
         .trainerName = _("Urbanus"),
-#line 12004
+#line 12042
         .trainerClass = TRAINER_CLASS_CARDINAL,
-#line 12005
+#line 12043
         .trainerPic = TRAINER_PIC_DR_CARDINAL,
         .encounterMusic_gender =
-#line 12007
+#line 12045
             TRAINER_ENCOUNTER_MUSIC_SWORD_CULT,
-#line 12008
+#line 12046
         .doubleBattle = FALSE,
-#line 12009
+#line 12047
         .aiFlags = AI_FLAG_SMART_TRAINER,
         .partySize = 4,
         .party = (const struct TrainerMon[])
         {
             {
-#line 12011
+#line 12049
             .species = SPECIES_FROSLASS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12013
+#line 12051
             .iv = TRAINER_PARTY_IVS(22, 22, 22, 22, 22, 22),
-#line 12012
+#line 12050
             .lvl = 26,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 12015
+#line 12053
             .species = SPECIES_CLOYSTER,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12017
+#line 12055
             .iv = TRAINER_PARTY_IVS(22, 22, 22, 22, 22, 22),
-#line 12016
+#line 12054
             .lvl = 26,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 12019
+#line 12057
             .species = SPECIES_ABOMASNOW,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12021
+#line 12059
             .iv = TRAINER_PARTY_IVS(22, 22, 22, 22, 22, 22),
-#line 12020
+#line 12058
             .lvl = 27,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 12023
+#line 12061
             .species = SPECIES_WEAVILE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12025
+#line 12063
             .iv = TRAINER_PARTY_IVS(22, 22, 22, 22, 22, 22),
-#line 12024
+#line 12062
             .lvl = 28,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 12027
+#line 12065
     [DIFFICULTY_NORMAL][TRAINER_DR_MIRROH_BARADUS] =
     {
-#line 12028
+#line 12066
         .trainerName = _("Baradus"),
-#line 12029
+#line 12067
         .trainerClass = TRAINER_CLASS_HARBINGER,
-#line 12030
+#line 12068
         .trainerPic = TRAINER_PIC_BARADUS,
         .encounterMusic_gender =
-#line 12032
+#line 12070
             TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 12033
+#line 12071
         .doubleBattle = FALSE,
-#line 12034
+#line 12072
         .aiFlags = AI_FLAG_SMART_TRAINER,
         .partySize = 1,
         .party = (const struct TrainerMon[])
         {
             {
-#line 12036
+#line 12074
             .species = SPECIES_CRABOMINABLE,
-#line 12036
+#line 12074
             .gender = TRAINER_MON_MALE,
-#line 12036
+#line 12074
             .heldItem = ITEM_PUNCHING_GLOVE,
-#line 12040
+#line 12078
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 12038
+#line 12076
             .ability = ABILITY_IRON_FIST,
-#line 12037
+#line 12075
             .lvl = 50,
             .nature = NATURE_HARDY,
-#line 12039
+#line 12077
             .isShiny = TRUE,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 12041
+#line 12079
                 MOVE_ICE_HAMMER,
                 MOVE_CLOSE_COMBAT,
                 MOVE_EARTHQUAKE,
@@ -25520,125 +25613,28 @@ F_TRAINER_FEMALE |
             },
         },
     },
-#line 12049
+#line 12087
     [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_JIMH] =
     {
-#line 12050
-        .trainerName = _("Jimh"),
-#line 12051
-        .trainerClass = TRAINER_CLASS_GOON,
-#line 12052
-        .trainerPic = TRAINER_PIC_DR_GOON,
-        .encounterMusic_gender =
-#line 12054
-            TRAINER_ENCOUNTER_MUSIC_AQUA,
-#line 12055
-        .doubleBattle = FALSE,
-#line 12056
-        .aiFlags = AI_FLAG_BASIC_TRAINER,
-        .partySize = 2,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 12058
-            .species = SPECIES_ZUBAT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12060
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 12059
-            .lvl = 5,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
-#line 12062
-            .species = SPECIES_KOFFING,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12064
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 12063
-            .lvl = 5,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 12066
-    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_JACKOE] =
-    {
-#line 12067
-        .trainerName = _("Jackoe"),
-#line 12068
-        .trainerClass = TRAINER_CLASS_GOON,
-#line 12069
-        .trainerPic = TRAINER_PIC_DR_GOON,
-        .encounterMusic_gender =
-#line 12071
-            TRAINER_ENCOUNTER_MUSIC_AQUA,
-#line 12072
-        .doubleBattle = FALSE,
-#line 12073
-        .aiFlags = AI_FLAG_BASIC_TRAINER,
-        .partySize = 2,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 12075
-            .species = SPECIES_ZUBAT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12077
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 12076
-            .lvl = 5,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
-#line 12079
-            .species = SPECIES_KOFFING,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12081
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 12080
-            .lvl = 5,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 12083
-    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_MOCK] =
-    {
-#line 12084
-        .trainerName = _("Mock"),
-#line 12085
-        .trainerClass = TRAINER_CLASS_GOON,
-#line 12086
-        .trainerPic = TRAINER_PIC_DR_GOON,
-        .encounterMusic_gender =
 #line 12088
-            TRAINER_ENCOUNTER_MUSIC_AQUA,
+        .trainerName = _("Jimh"),
 #line 12089
-        .doubleBattle = FALSE,
+        .trainerClass = TRAINER_CLASS_GOON,
 #line 12090
+        .trainerPic = TRAINER_PIC_DR_GOON,
+        .encounterMusic_gender =
+#line 12092
+            TRAINER_ENCOUNTER_MUSIC_AQUA,
+#line 12093
+        .doubleBattle = FALSE,
+#line 12094
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
-            {
-#line 12092
-            .species = SPECIES_ZUBAT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12094
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 12093
-            .lvl = 5,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
             {
 #line 12096
-            .species = SPECIES_KOFFING,
+            .species = SPECIES_ZUBAT,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 12098
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
@@ -25647,41 +25643,41 @@ F_TRAINER_FEMALE |
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
+            {
+#line 12100
+            .species = SPECIES_KOFFING,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12102
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 12101
+            .lvl = 5,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
         },
     },
-#line 12100
-    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_XAMOS] =
+#line 12104
+    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_JACKOE] =
     {
-#line 12101
-        .trainerName = _("Xamos"),
-#line 12102
+#line 12105
+        .trainerName = _("Jackoe"),
+#line 12106
         .trainerClass = TRAINER_CLASS_GOON,
-#line 12103
+#line 12107
         .trainerPic = TRAINER_PIC_DR_GOON,
         .encounterMusic_gender =
-#line 12105
+#line 12109
             TRAINER_ENCOUNTER_MUSIC_AQUA,
-#line 12106
+#line 12110
         .doubleBattle = FALSE,
-#line 12107
+#line 12111
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
-#line 12109
-            .species = SPECIES_ZUBAT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12111
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 12110
-            .lvl = 5,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
 #line 12113
-            .species = SPECIES_KOFFING,
+            .species = SPECIES_ZUBAT,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 12115
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
@@ -25690,41 +25686,41 @@ F_TRAINER_FEMALE |
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
+            {
+#line 12117
+            .species = SPECIES_KOFFING,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12119
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 12118
+            .lvl = 5,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
         },
     },
-#line 12117
-    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_LENNIS] =
+#line 12121
+    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_MOCK] =
     {
-#line 12118
-        .trainerName = _("Lennis"),
-#line 12119
+#line 12122
+        .trainerName = _("Mock"),
+#line 12123
         .trainerClass = TRAINER_CLASS_GOON,
-#line 12120
+#line 12124
         .trainerPic = TRAINER_PIC_DR_GOON,
         .encounterMusic_gender =
-#line 12122
+#line 12126
             TRAINER_ENCOUNTER_MUSIC_AQUA,
-#line 12123
+#line 12127
         .doubleBattle = FALSE,
-#line 12124
+#line 12128
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
-#line 12126
-            .species = SPECIES_ZUBAT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12128
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 12127
-            .lvl = 5,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
 #line 12130
-            .species = SPECIES_KOFFING,
+            .species = SPECIES_ZUBAT,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 12132
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
@@ -25733,43 +25729,41 @@ F_TRAINER_FEMALE |
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
+            {
+#line 12134
+            .species = SPECIES_KOFFING,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12136
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 12135
+            .lvl = 5,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
         },
     },
-#line 12134
-    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_TREIA] =
-    {
-#line 12135
-        .trainerName = _("Treia"),
-#line 12136
-        .trainerClass = TRAINER_CLASS_BANDIT,
-#line 12137
-        .trainerPic = TRAINER_PIC_DR_BANDIT,
-        .encounterMusic_gender =
 #line 12138
-F_TRAINER_FEMALE | 
+    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_XAMOS] =
+    {
 #line 12139
-            TRAINER_ENCOUNTER_MUSIC_AQUA,
+        .trainerName = _("Xamos"),
 #line 12140
-        .doubleBattle = FALSE,
+        .trainerClass = TRAINER_CLASS_GOON,
 #line 12141
+        .trainerPic = TRAINER_PIC_DR_GOON,
+        .encounterMusic_gender =
+#line 12143
+            TRAINER_ENCOUNTER_MUSIC_AQUA,
+#line 12144
+        .doubleBattle = FALSE,
+#line 12145
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
-#line 12143
-            .species = SPECIES_ZUBAT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12145
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 12144
-            .lvl = 5,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
 #line 12147
-            .species = SPECIES_KOFFING,
+            .species = SPECIES_ZUBAT,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 12149
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
@@ -25778,43 +25772,41 @@ F_TRAINER_FEMALE |
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
+            {
+#line 12151
+            .species = SPECIES_KOFFING,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12153
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 12152
+            .lvl = 5,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
         },
     },
-#line 12151
-    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_MERLINI] =
-    {
-#line 12152
-        .trainerName = _("Merlini"),
-#line 12153
-        .trainerClass = TRAINER_CLASS_BANDIT,
-#line 12154
-        .trainerPic = TRAINER_PIC_DR_BANDIT,
-        .encounterMusic_gender =
 #line 12155
-F_TRAINER_FEMALE | 
+    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_LENNIS] =
+    {
 #line 12156
-            TRAINER_ENCOUNTER_MUSIC_AQUA,
+        .trainerName = _("Lennis"),
 #line 12157
-        .doubleBattle = FALSE,
+        .trainerClass = TRAINER_CLASS_GOON,
 #line 12158
+        .trainerPic = TRAINER_PIC_DR_GOON,
+        .encounterMusic_gender =
+#line 12160
+            TRAINER_ENCOUNTER_MUSIC_AQUA,
+#line 12161
+        .doubleBattle = FALSE,
+#line 12162
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
-#line 12160
-            .species = SPECIES_ZUBAT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12162
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 12161
-            .lvl = 5,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
 #line 12164
-            .species = SPECIES_KOFFING,
+            .species = SPECIES_ZUBAT,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 12166
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
@@ -25823,43 +25815,43 @@ F_TRAINER_FEMALE |
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
+            {
+#line 12168
+            .species = SPECIES_KOFFING,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12170
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 12169
+            .lvl = 5,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
         },
     },
-#line 12168
-    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_YSMA] =
+#line 12172
+    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_TREIA] =
     {
-#line 12169
-        .trainerName = _("Ysma"),
-#line 12170
+#line 12173
+        .trainerName = _("Treia"),
+#line 12174
         .trainerClass = TRAINER_CLASS_BANDIT,
-#line 12171
+#line 12175
         .trainerPic = TRAINER_PIC_DR_BANDIT,
         .encounterMusic_gender =
-#line 12172
+#line 12176
 F_TRAINER_FEMALE | 
-#line 12173
+#line 12177
             TRAINER_ENCOUNTER_MUSIC_AQUA,
-#line 12174
+#line 12178
         .doubleBattle = FALSE,
-#line 12175
+#line 12179
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
-#line 12177
-            .species = SPECIES_ZUBAT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12179
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 12178
-            .lvl = 5,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
 #line 12181
-            .species = SPECIES_KOFFING,
+            .species = SPECIES_ZUBAT,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 12183
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
@@ -25868,43 +25860,43 @@ F_TRAINER_FEMALE |
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
+            {
+#line 12185
+            .species = SPECIES_KOFFING,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12187
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 12186
+            .lvl = 5,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
         },
     },
-#line 12185
-    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_NEIF] =
+#line 12189
+    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_MERLINI] =
     {
-#line 12186
-        .trainerName = _("Neif"),
-#line 12187
+#line 12190
+        .trainerName = _("Merlini"),
+#line 12191
         .trainerClass = TRAINER_CLASS_BANDIT,
-#line 12188
+#line 12192
         .trainerPic = TRAINER_PIC_DR_BANDIT,
         .encounterMusic_gender =
-#line 12189
+#line 12193
 F_TRAINER_FEMALE | 
-#line 12190
+#line 12194
             TRAINER_ENCOUNTER_MUSIC_AQUA,
-#line 12191
+#line 12195
         .doubleBattle = FALSE,
-#line 12192
+#line 12196
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
-#line 12194
-            .species = SPECIES_ZUBAT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12196
-            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 12195
-            .lvl = 5,
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
 #line 12198
-            .species = SPECIES_KOFFING,
+            .species = SPECIES_ZUBAT,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 12200
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
@@ -25913,47 +25905,148 @@ F_TRAINER_FEMALE |
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
+            {
+#line 12202
+            .species = SPECIES_KOFFING,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12204
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 12203
+            .lvl = 5,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
         },
     },
-#line 12202
-    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_JOLEE] =
+#line 12206
+    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_YSMA] =
     {
-#line 12203
-        .trainerName = _("Jolee"),
-#line 12204
+#line 12207
+        .trainerName = _("Ysma"),
+#line 12208
         .trainerClass = TRAINER_CLASS_BANDIT,
-#line 12205
+#line 12209
         .trainerPic = TRAINER_PIC_DR_BANDIT,
         .encounterMusic_gender =
-#line 12206
+#line 12210
 F_TRAINER_FEMALE | 
-#line 12207
+#line 12211
             TRAINER_ENCOUNTER_MUSIC_AQUA,
-#line 12208
+#line 12212
         .doubleBattle = FALSE,
-#line 12209
+#line 12213
         .aiFlags = AI_FLAG_BASIC_TRAINER,
         .partySize = 2,
         .party = (const struct TrainerMon[])
         {
             {
-#line 12211
+#line 12215
             .species = SPECIES_ZUBAT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12213
+#line 12217
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 12212
+#line 12216
             .lvl = 5,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 12215
+#line 12219
             .species = SPECIES_KOFFING,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 12217
+#line 12221
             .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
-#line 12216
+#line 12220
+            .lvl = 5,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 12223
+    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_NEIF] =
+    {
+#line 12224
+        .trainerName = _("Neif"),
+#line 12225
+        .trainerClass = TRAINER_CLASS_BANDIT,
+#line 12226
+        .trainerPic = TRAINER_PIC_DR_BANDIT,
+        .encounterMusic_gender =
+#line 12227
+F_TRAINER_FEMALE | 
+#line 12228
+            TRAINER_ENCOUNTER_MUSIC_AQUA,
+#line 12229
+        .doubleBattle = FALSE,
+#line 12230
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 12232
+            .species = SPECIES_ZUBAT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12234
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 12233
+            .lvl = 5,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 12236
+            .species = SPECIES_KOFFING,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12238
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 12237
+            .lvl = 5,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 12240
+    [DIFFICULTY_NORMAL][TRAINER_DR_AMBUSH_JOLEE] =
+    {
+#line 12241
+        .trainerName = _("Jolee"),
+#line 12242
+        .trainerClass = TRAINER_CLASS_BANDIT,
+#line 12243
+        .trainerPic = TRAINER_PIC_DR_BANDIT,
+        .encounterMusic_gender =
+#line 12244
+F_TRAINER_FEMALE | 
+#line 12245
+            TRAINER_ENCOUNTER_MUSIC_AQUA,
+#line 12246
+        .doubleBattle = FALSE,
+#line 12247
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 12249
+            .species = SPECIES_ZUBAT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12251
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 12250
+            .lvl = 5,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 12253
+            .species = SPECIES_KOFFING,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12255
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 12254
             .lvl = 5,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,

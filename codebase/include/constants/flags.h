@@ -1924,6 +1924,9 @@
 #define FLAG_DR_SKWOVET_SITRUS                      (DR_FLAGS_START + 0x98)   // the nave Skwovet's Sitrus Berry given
 #define FLAG_DR_HIDE_KITCHEN_SKWOVET                (DR_FLAGS_START + 0x99)   // set on-transition: caught, shooed or roamed
 #define FLAG_DR_HIDE_NAVE_SKWOVET                   (DR_FLAGS_START + 0x9A)   // set on-transition: unless it has roamed there
+#define FLAG_DR_LOGAN_MET                           (DR_FLAGS_START + 0x9B)   // Logan's greeting given; after it he goes straight to the offer (docs/logan_exam_1_draft.md)
+#define FLAG_DR_LOGAN_EXAM1_PASSED                  (DR_FLAGS_START + 0x9C)   // his first examination passed: all right and a flawless win; the Leftovers given
+#define FLAG_DR_LOGAN_NO_BAG                        (DR_FLAGS_START + 0x9D)   // set only during his battle: B_FLAG_NO_BAG_USE (user 2026-12-11: "no items")
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

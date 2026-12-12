@@ -162,7 +162,7 @@ Opt-in per character (the Pokémon Empire model): **dialogue is portrait-less by
    between a trainer and their Pokémon. He is **one of the first people Osrid meets in Chapter 1 who broadens Osrid's
    view of Pokémon and the bond they share with people** (the soldier's command-and-control mindset meeting the
    partnership thesis), and **one of the first people Osrid would consider a friend**.
-   `[OPEN]` fight 1's exact sets, questions and dialogue (drafts with the user); fights 2 and 3 in their chapters.
+   **Fight 1 built (2026-12-11; `docs/logan_exam_1_draft.md`).** The user's decisions: a wrong answer ends the sitting (he names the book; talk again for a fresh draw); the bag is shut for his battle (`B_FLAG_NO_BAG_USE` = `FLAG_DR_LOGAN_NO_BAG`); a win with a Pokémon fainted means the whole examination again. He heals the party before the battle, and losing doesn't white out. Team: Wiglett 7, Toedscool 7, Galarian Corsola 7, Squall (Togedemaru, Twin Spark) 8 (`TRAINER_DR_PELLUCA_LOGAN_1`); Paldean Wooper and Galarian Stunfisk wait for fights 2-3. The questions come from `docs/logan_question_pool.md` (`tools/rom/logan_quiz.py` → `src/data/dr_logan_quiz.h`; `src/dr_logan_quiz.c`). Squall sits beside him in the classroom. Walked: `tools/playtest/logan_walk.py` (MODE=pass, fainted, lose). Fights 2 and 3 in their chapters.
    Battle front: MonoMyth's post-game Monty (front 114) with Logan's dark blue hair, **flipped**, his clothes **light grey
    with orange**, re-cut from MonoMyth's karate gi into a **tunic** (light grey, a dark leather belt with an orange
    buckle, trousers the same light grey) (user 2026-11-26). **Trainer class: Scholar** ("Scholar Logan").

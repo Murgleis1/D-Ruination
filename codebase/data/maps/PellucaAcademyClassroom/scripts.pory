@@ -1,8 +1,8 @@
 // ============ DREAMSTONE RUINATION - Pelluca Valley: the Academy, classroom ============
 // Built by tools/art/academy/rooms/build_rooms.py from classroom_mock.py (user design 2026-11-19).
 // Logan Orphel teaches at the front (bible 16.6 item 9); three students sit at the desks (on the chair tiles,
-// facing the board, so they do not turn round when spoken to). Logan's quiz and battles are [OPEN]: his line here
-// is his first meeting's greeting until the quest is written.
+// facing the board, so they do not turn round when spoken to). Logan's first examination is built (docs/logan_exam_1_draft.md,
+// the user's decisions 2026-12-11); his second and third come in later chapters.
 
 mapscripts PellucaAcademyClassroom_MapScripts {}
 
@@ -10,14 +10,115 @@ script DR_Class_Logan {
     lock
     faceplayer
     speakername("Logan")
-    msgbox(format("You'll be the Rainhawk the Headmaster spoke of. Logan Orphel.\pThe Headmaster built this school so trainers would know their Pokémon before they learn to win with them. I ask questions, and I remember who answers them."))
-    closemessage
-    speakername(NULL)
-    // the Quest Log: his examinations begin at the first talk (the first one ticks at the Leftovers, with his fight)
-    questmenu(QUEST_MENU_CHECK_UNLOCKED, QUEST_LOGAN_ORPHEL)
-    if (var(VAR_RESULT) == FALSE) {
-        startquest(QUEST_LOGAN_ORPHEL)
+    if (!flag(FLAG_DR_LOGAN_MET)) {
+        msgbox(format("You'll be the Rainhawk the Headmaster spoke of. Logan Orphel.\pThe Headmaster built this school so trainers would know their Pokémon before they learn to win with them. I ask questions, and I remember who answers them."))
+        setflag(FLAG_DR_LOGAN_MET)
+        // the Quest Log: his examinations begin at the first talk (the first one ticks at the Leftovers, with his fight)
+        questmenu(QUEST_MENU_CHECK_UNLOCKED, QUEST_LOGAN_ORPHEL)
+        if (var(VAR_RESULT) == FALSE) {
+            startquest(QUEST_LOGAN_ORPHEL)
+        }
     }
+    if (flag(FLAG_DR_LOGAN_EXAM1_PASSED)) {
+        msgbox(format("You'll be off to the Trials soon enough. Come and sit my second examination once you've four badges to your name. I'll have harder questions, and Squall will have grown."))
+        goto(DR_Class_Logan_End)
+    }
+    // His first examination (docs/logan_exam_1_draft.md; the user's decisions 2026-12-11): a wrong answer ends the
+    // sitting; his bag rule is enforced; a win with a Pokémon fainted means the whole examination again.
+    msgbox(format("The Headmaster's library holds every answer I'll ask for. Three questions, each from a different book, then a battle against my own team. Will you sit the examination?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Then read a while longer. The library is across the hall, and the books will keep."))
+        goto(DR_Class_Logan_End)
+    }
+    special(DR_LoganQuizDraw)
+    setvar(VAR_0x8004, 0)
+    msgbox("First question.$")
+    call(DR_Class_Logan_Ask)
+    if (var(VAR_RESULT) == FALSE) { goto(DR_Class_Logan_Wrong) }
+    setvar(VAR_0x8004, 1)
+    msgbox("Second question.$")
+    call(DR_Class_Logan_Ask)
+    if (var(VAR_RESULT) == FALSE) { goto(DR_Class_Logan_Wrong) }
+    setvar(VAR_0x8004, 2)
+    msgbox("Last question.$")
+    call(DR_Class_Logan_Ask)
+    if (var(VAR_RESULT) == FALSE) { goto(DR_Class_Logan_Wrong) }
+    msgbox(format("Three for three. Now for the part no book can teach you."))
+    msgbox(format("I'll see to your Pokémon first, and your bag stays shut until we're done. My prize goes only to a student who wins without a single Pokémon falling."))
+    call(DR_Class_Logan_Heal)
+    speakername(NULL)
+    cleartrainerflag(TRAINER_DR_PELLUCA_LOGAN_1)
+    setflag(FLAG_DR_STORY_BATTLE)
+    setflag(FLAG_DR_LOGAN_NO_BAG)
+    trainerbattle_no_intro(TRAINER_DR_PELLUCA_LOGAN_1, DR_Class_Text_LoganDefeat)
+    clearflag(FLAG_DR_LOGAN_NO_BAG)
+    clearflag(FLAG_DR_STORY_BATTLE)
+    lock
+    faceplayer
+    speakername("Logan")
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) != B_OUTCOME_WON) {
+        msgbox(format("Squall and I have the better of you today. Rest your team, read a little more, and come back when you're ready."))
+        call(DR_Class_Logan_Heal)
+        goto(DR_Class_Logan_End)
+    }
+    special(DR_PartyAnyFainted)
+    if (var(VAR_RESULT) == TRUE) {
+        msgbox(format("You won, though not every Pokémon of yours was standing at the end. My prize waits for a cleaner win. Come back whenever you like, and we'll begin again from the books."))
+        goto(DR_Class_Logan_End)
+    }
+    msgbox(format("Not one of your Pokémon fell, Rainhawk. You read my team before you'd seen half of it."))
+    msgbox(format("Squall looked harmless to you at first, I'd wager. Most things worth fearing do. Take these Leftovers, and give them to whichever partner you trust to hold the line."))
+    speakername(NULL)
+    giveitem(ITEM_LEFTOVERS)
+    setflag(FLAG_DR_LOGAN_EXAM1_PASSED)
+    completesubquest(QUEST_LOGAN_ORPHEL, LOGAN_STEP_FIRST)
+    goto(DR_Class_Logan_End)
+}
+
+script DR_Class_Logan_End {
+    speakername(NULL)
+    closemessage
+    release
+    end
+}
+
+script DR_Class_Logan_Wrong {
+    msgbox("No. You'll find that in\n“{STR_VAR_1}”.\pRead it again, and come back\nwhen you have.$")
+    goto(DR_Class_Logan_End)
+}
+
+// One question (VAR_0x8004 = 0-2): the question, its three answers in a menu. Out: VAR_RESULT TRUE if right.
+script DR_Class_Logan_Ask {
+    special(DR_LoganQuizQuestion)
+    message("{STR_VAR_1}$")
+    waitmessage
+    special(DR_LoganQuizAnswers)
+    dynmultichoice(8, 4, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, "{STR_VAR_1}", "{STR_VAR_2}", "{STR_VAR_3}")
+    special(DR_LoganQuizCheck)
+    return
+}
+
+script DR_Class_Logan_Heal {
+    closemessage
+    fadescreen(FADE_TO_BLACK)
+    playfanfare(MUS_HEAL)
+    waitfanfare
+    special(HealPlayerParty)
+    fadescreen(FADE_FROM_BLACK)
+    return
+}
+
+text DR_Class_Text_LoganDefeat {
+    format("Well fought. Now let's see what you took from it.")
+}
+
+// Squall, Logan's Togedemaru (bible 20 item 9: not shiny; appearances deceive)
+script DR_Class_Squall {
+    lock
+    playmoncry(SPECIES_TOGEDEMARU, CRY_MODE_NORMAL)
+    msgbox(format("Squall is curled up by Logan's desk like a pincushion. One spine twitches with a spark as you lean closer."))
+    waitmoncry
     release
     end
 }

@@ -11576,6 +11576,44 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Ember
 - Leer
 
+=== TRAINER_DR_PELLUCA_LOGAN_1 ===
+Name: Logan
+Class: Scholar
+Pic: DR Logan
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer / Ace Pokemon
+
+Wiglett
+Level: 7
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Water Gun
+- Mud-Slap
+- Sand Attack
+
+Toedscool
+Level: 7
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Wrap
+- Mud-Slap
+- Absorb
+
+Corsola-Galar
+Level: 7
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Tackle
+- Harden
+- Astonish
+
+Squall (Togedemaru)
+Level: 8
+Ability: Twin Spark
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Thunder Shock
+- Tackle
+- Defense Curl
+
 === TRAINER_DR_MIRROH_SCHOLAR_EDRIC ===
 Name: Edric
 Class: Scholar

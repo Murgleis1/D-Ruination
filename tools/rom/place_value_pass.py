@@ -25,6 +25,8 @@ OBJS = [
     ('TemplarCathedralKitchen', 'DR_HONEY',          14,  5, 'D', 'DR_Kitchen_HoneyStain',   '0'),
     ('TemplarCathedralKitchen', 'SPECIES(SKWOVET)',  15,  3, 'D', 'DR_Kitchen_Skwovet',      'FLAG_DR_HIDE_KITCHEN_SKWOVET'),
     ('TemplarCathedral',        'SPECIES(SKWOVET)',   5, 31, 'R', 'DR_Nave_Skwovet',         'FLAG_DR_HIDE_NAVE_SKWOVET'),
+    # Logan's Squall, beside him at the front of the classroom (bible 20 item 9; docs/logan_exam_1_draft.md)
+    ('PellucaAcademyClassroom', 'SPECIES(TOGEDEMARU)', 9,  2, 'D', 'DR_Class_Squall',         '0'),
 ]
 # map, x, y, item, flag
 HIDDEN = [

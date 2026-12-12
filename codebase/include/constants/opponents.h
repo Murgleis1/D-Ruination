@@ -376,6 +376,7 @@
 #define TRAINER_DR_AMBUSH_YSMA       272
 #define TRAINER_DR_AMBUSH_NEIF       273
 #define TRAINER_DR_AMBUSH_JOLEE      274
+#define TRAINER_DR_PELLUCA_LOGAN_1   275  // Scholar Logan, his first examination (the Academy classroom; docs/logan_exam_1_draft.md)
 #define TRAINER_DR_AMBUSH_FIRST             TRAINER_DR_AMBUSH_JIMH
 #define TRAINER_DR_AMBUSH_LAST              TRAINER_DR_AMBUSH_JOLEE
 
@@ -383,7 +384,7 @@
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT                      275
+#define TRAINERS_COUNT                      276
 #define MAX_TRAINERS_COUNT                  1024 // Dreamstone Ruination (user 2026-11-27): raised from 864; old saves need not load
 #define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)
 

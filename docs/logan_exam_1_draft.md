@@ -1,4 +1,12 @@
-# Logan's first examination: draft for review (2026-12-11)
+# Logan's first examination (2026-12-11)
+
+**Built and walked (2026-12-11).** The user chose the recommended answer to all three decisions (A: a wrong answer
+ends the sitting; B: the bag is shut; C: the whole examination again after a win that isn't flawless). The lines and
+sets below are as built. Walked with `tools/playtest/logan_walk.py`: MODE=pass (the greeting and the quest, No, a
+wrong answer naming its book, three right, the heal, "Items can't be used now." in battle, a flawless win and the
+Leftovers, his after-line), MODE=fainted (no prize, the offer again) and MODE=lose (no white-out, healed, the offer
+again), each ALL OK. One question, the enchanters', is three lines long, so its first line scrolls up before the
+answers show.
 
 **Why this is next.** Logan's Quest Log entry, "The Examinations of Logan Orphel", starts the first time you speak to
 him. The examination itself doesn't exist yet, so the entry can never be finished. It's the last Chapter 1 quest a

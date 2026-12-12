@@ -609,3 +609,8 @@ gSpecials::
 	def_special DR_WeighIn
 	def_special DR_WeighInBoard
 	def_special DR_PartyHasType
+	def_special DR_LoganQuizDraw
+	def_special DR_LoganQuizQuestion
+	def_special DR_LoganQuizAnswers
+	def_special DR_LoganQuizCheck
+	def_special DR_PartyAnyFainted
