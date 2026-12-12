@@ -25,6 +25,29 @@ bible and the Chapter 1 game, with the open questions that have to be settled be
 In short: help Cleo with the auction, side quests around the city, get the shard, then the gauntlet north as the Beads
 cultists try to stop him reaching Mt. Ceram. Other plot details come later.
 
+## The user's answers (2026-12-12, second message)
+
+- **The stone in public.** It is never listed as a Dreamstone Shard. **The Beads Cult plans a heist precisely because
+  they are not sure what it is**: they want it whatever it is, without alerting anyone to what they are after. That is
+  the player's chance to pull the rug out from under them, all the more because **Goma is not there**: the operation is
+  led by **Amethyst, one of her two Cardinals**.
+- **Names:** Agustrei Heights; Thulemore.
+- **The owner:** **Lord Thulemore owns the shard.** He found it far up in the **Seregmorn Desert** during a mining
+  survey for a mineral excavation site. He doesn't know what it is; it glows and fits the description of a dreamstone,
+  but he thinks it may be **an unknown Mega Stone**, so the auction's list calls it **"Unknown Mega-Stone"**.
+- **How Osrid gets it:** Osrid and Cleo **stumble on the Beads Cult's plot together**, and **Cleo learns about Osrid's
+  true mission from Cadmus Umbra**. She wants to help: she believes it matters more for Vizier Umbra to recover the shards
+  than for Lord Thulemore to make a petty profit. Out of a sense of justice she helps Osrid undermine the Beads' plan by
+  **swapping the stone for a similar fake before the Beads raid the auction house** (or carry out whatever they plan).
+- **The Labyrinth** is like the front door, leading up to the fortress.
+- **Route 0** is not closed, but the player can't go all the way to Fennilahl. The Dune Path: later.
+- **Cleo is Sir Novan's squire only**, because her family is in debt to his; she is young and unmarried. **Later in the
+  game she and Cadmus fall in love.**
+- **Who knows it is a Shard:** only Osrid at first; Cleo learns during the first part of Chapter 2.
+
+Recorded in the bible (split files and the canonical file): the shard row (13), Amethyst and Goma's two Cardinals (12),
+Agustrei / Route 0 / the Labyrinth (19), Houses Thulemore and Zedras with Cleo (01).
+
 ## What the game and the bible already have
 
 - **Chapter 1 ends** with Cadmus sending Osrid by Braviary to **Agustrei Heights**: "a fine place to build ties, and to
@@ -60,7 +83,8 @@ cultists try to stop him reaching Mt. Ceram. Other plot details come later.
 1. **Secrecy of the shard quest.** The cults must not learn that the Mt. Mirroh Dreamstone was broken into shards that
    the Empire is gathering. The Sword Cult already knows something was on Mt. Mirroh (Baradus came for it). Unless the user decides otherwise, the cleanest reading:
    the auction lists it as a curio (a dreamstone of rare clarity); the Beads Cardinal wants it because the Beads hunt
-   any strong dreamstone for Chi-Yu; only Osrid (and Cadmus) know it is a Shard.
+   any strong dreamstone for Chi-Yu; only Osrid (and Cadmus) know it is a Shard. **Settled by the user: listed as an
+   "Unknown Mega-Stone"; the Beads are not sure what it is; Cleo learns early in the chapter.**
 2. **The Beads' later raid on the Labyrinth (Act III, ~70%).** A Chapter 2 chase into the Labyrinth must not reach the
    lava-pool room or reveal it. It could, though, be where the Beads first learn the Labyrinth's ways, which would give
    Goma's later choice of Mt. Ceram a cause the player has seen.
@@ -75,20 +99,27 @@ cultists try to stop him reaching Mt. Ceram. Other plot details come later.
 6. **The atlas still describes the old Trial 2 approach** (a northern Shadowmarsh side-route while Veddev is sealed).
    The Braviary ending superseded it; the atlas line needs updating, and Route 0 west needs a reason to be closed.
 
-## A first outline (for discussion, not decided)
+## The outline, with the user's answers (still for discussion)
 
 1. **Arrival.** The "Previously..." card; the Braviary lands at Agustrei Heights.
 2. **Cleo.** The meeting, the bond over the two security roles, the service contract.
-3. **The security work.** Tasks around the city that are also reasons to explore it (the vault, the guest list, the
-   hall, the staff), side quests in between. Signs of the Beads' preparations, which the noble's paranoia keeps them
-   from forcing.
-4. **The auction.** The reveal, the heist, Osrid undermines it and ends up holding the shard.
-5. **The pursuit north.** Acolytes along the road through the Ashlands; the Cardinal.
-6. **The Labyrinth.** The chase ends at the Ashland fortress; Reid (and the sisters, a first meeting).
-7. **Trial 2.** Smelt Badge, cap 34.
-8. **Chapter close,** leading to Chapter 3 (the post-Trial 2 palace plot).
+3. **The security work.** Tasks around the city that are also reasons to explore it; side quests in between.
+4. **The discovery.** Osrid and Cleo stumble on Amethyst's plot together.
+5. **Cleo is told.** She learns Osrid's mission from Cadmus (how Cadmus tells her: `[OPEN]`) and chooses to help.
+6. **The swap.** They replace the "Unknown Mega-Stone" with a similar fake before the Beads move.
+7. **The Beads move** on the auction and take the fake, or try to; Amethyst finds she has been had (`[OPEN]`: how
+   she learns it, and how she knows it was Osrid).
+8. **The pursuit north.** Acolytes along the road by the Ashlands; into the Ashland Labyrinth, the front door; up to
+   the fortress; Amethyst.
+9. **The fortress.** Reid (and his sisters, a first meeting, if wanted).
+10. **Trial 2.** Smelt Badge; the cap rises to 34.
+11. **Chapter close,** toward Chapter 3 (the palace plot after Trial 2).
 
-## Open questions for the user (to settle before stage 1)
+## Open questions
+
+**Answered 2026-12-12 (above):** 1-7 of the first list.
+
+### The first list (2026-12-12)
 
 Answers are recorded here when given.
 
@@ -115,3 +146,19 @@ Answers are recorded here when given.
 Glaive's G2 in this chapter or not; Reid's sisters met here (the bible recommends it); which guild the Thulemores are
 tied to; Cardinal vs Bishop rank order; whether this chase seeds Goma's later choice of Mt. Ceram; whether Cleo fights
 beside the player; updating the shard table's numbering and the atlas's old Trial 2 route.
+
+### Raised by the answers (2026-12-12)
+
+- **Cleo learns the mission, not the prince.** The bible keeps Osrid's identity known only to Cadmus until Rhydia
+  (~50%). So Cadmus tells Cleo about the shard hunt and Osrid's work for him, and she still knows him as Nomad Alban.
+- **How Cadmus tells her:** in person (he flies in), by letter, or through Osrid.
+- **What becomes of the fake:** do the Beads steal it, and does Lord Thulemore ever learn his stone was swapped?
+  Cleo works against her lord's profit while her house is in his debt; what she risks should show.
+- **How Amethyst learns she was had,** and how she knows to chase Osrid.
+- **Cleo's age:** young and unmarried, with a romance with Cadmus later; worth fixing an age when her character is
+  written. (The bible gives no age for Cadmus either.)
+- **Two shards from the Seregmorn Desert:** the Tinkaton Matriarch's shard is also in the deep desert. Thulemore's
+  survey there could hint at the clan (a survey party that came back short of men?).
+- **What stops the player on Route 0.**
+- **Where the lava-pool room sits** now that the Labyrinth is the front door: inside the fortress, below it, or deep in
+  the Labyrinth as the bible had it.

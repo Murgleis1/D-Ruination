@@ -120,6 +120,11 @@ Gated pacing: **Veddev is sealed** by a shadowy barrier until mid-game, forcing 
 - **Northpoint Academy** `[LOCKED]` `[LOCKED v0.9.10 — placement]` — *(east-central, near Fennilahl)* — the **Cormorian Northpoint Military Academy** (Section 2): the empire's oldest/most prestigious academy; alumni include Eldred Nightfall, Silas Moray, Gideon & Glaive Valic, Cadmus Umbra, Kimaris Langerin. **Distinct from Cadmus's Pelluca Academy.**
 - **Blue Moon Monastery** `[LOCKED v0.9.10 — placement]` — *(east-central, near Galecrest / Route 4)* — where **the player meets the Blue Moon Hermit (Sage Lethys)** — Master partnership-teacher, starter Stage-3 (Blood Moon) tutor, post-game Book-of-the-Moon compiler (Sections 7, 11). *(Distinct from the desert: the desert is only where **Glaive** crossed the Hermit's path mid-travel; the Hermit does not live there.)*
 - **Agustrei Heights** `[LOCKED v0.9.10]` — *(far east)* — the eastern approach settlement; Mt. Ceram lies north of it. DM-fate: **Gastree City**.
+  **Chapter 2 `[user 2026-12-12]`:** the player arrives by Braviary. Lord Novan Thulemore's auction here (the
+  "Unknown Mega-Stone", a Dreamstone Shard), Cleo Zedras, the Beads Cult's heist under the Cardinal Amethyst. **Route 0
+  is not closed in Chapter 2, but the player cannot go all the way to Fennilahl.** The Dune Path is to be discussed.
+  **The Ashland Labyrinth is the front door** of the Ashlands' fortress in Mt. Ceram: the way in, leading up to the
+  fortress itself (`docs/ch2_plan.md`).
 - **Mt. Ceram / The Ashlands** `[LOCKED]` — *(east; volcanic badlands)* — holds the **Ashland Labyrinth**: **Trial 2 venue** (Reid Ashland, Fire, Smelt, cap 26) and the lava-pool room that is the backup **Chi-Yu** ritual site (Section 8). "The Ashlands" is the cracked volcanic region around it. DM-fate: **Mt. Ceram**.
 - **Seregmorn Desert** `[LOCKED v0.9.10]` — *(NE frontier; arid)* — the **deep desert**: **Tinkaton-clan** dragon-suppression territory; where **Glaive** pursues the legendary Garchomp and is caught in the sandstorm (the Blackthorn / Blue-Moon-Hermit rescue event, Section 7). Reached via the **Dune Path**.
 - **Tinkaton Lair** `[LOCKED v0.9.10]` — *(far NE, in Seregmorn)* — the **Tinkaton clan's** home (the Tinkatink dragon-slayer bloodline / starter-line lore, Section 6).

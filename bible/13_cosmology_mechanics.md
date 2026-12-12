@@ -105,7 +105,14 @@ The intelligence on the shard locations comes from **Nemo Korolev's private merc
 | 1 | Ancient cave in the far desert/mountains | **The sleeping Tinkaton Matriarch** (Section 6 — Tinkatink Line; she guards the shard, awakening when the player intrudes deep enough) | Defeat the Matriarch in combat (mid-game side quest) |
 | 2 | Held secretly by the Archbishop | **Ambrose Caymen** (Section 7 — Ambrose Caymen; he has held it for years, paralyzed by indecision about whom to entrust it to) | Defeat Ambrose in combat → he surrenders the shard upon gaining clarity through partnership-demonstration |
 
-**Remaining 7 shards: `[OPEN]`** — locations and custodians to be distributed across the 9 chapters of the game in parallel with the Trial circuit progression. **The 7 remaining shards' design will integrate with major story beats:**
+**Shards placed since v0.9.7 (the numbers above are ids, not the order of play):**
+
+| Shard | Location | Custodian | Recovery |
+|---|---|---|---|
+| Mt. Mirroh (Chapter 1) | Mt. Mirroh 1F, under rubble at the old Peak exit (Chapter 1 build, 8b) | none; overlooked by the Sword Cult | Found by the player before the summit; given to Cadmus in the chapel (8f) |
+| Agustrei Heights (Chapter 2) `[user 2026-12-12]` | **Lord Novan Thulemore's** auction in Agustrei Heights | **Lord Thulemore**, who found it far up in the **Seregmorn Desert** while surveying a site for a mineral excavation. He does not know what it is: it glows, and he takes it for **an unknown Mega Stone**, so the auction list calls it **"Unknown Mega-Stone"** | The player and **Cleo Zedras** swap it for a similar fake before the Beads Cult can steal it (`docs/ch2_plan.md`) |
+
+**Remaining 5 shards: `[OPEN]`** — locations and custodians to be distributed across the 9 chapters of the game in parallel with the Trial circuit progression. **The 7 remaining shards' design will integrate with major story beats:**
 - Some shards may be in cult-controlled locations the player penetrates as part of cult-war operations
 - Some may be in noble-house custody (knowingly or unknowingly)
 - Some may be in ancient ruins or specifically the Ashland Labyrinth, the Jalviss ruins, or Ancient Cormoria
