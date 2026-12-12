@@ -121,6 +121,12 @@ pool, with its three answers.
 
 ## 4. The library's Solomonar book (done)
 
-The user (2026-12-11): "The academy's copy can name Leomidas." It now reads: "The Solomonar he made was Leomidas, a
-farmer's son of Pelluca Valley and the Champion of his day, with a Haxorus of rare colour at his side. His name is
-little spoken outside the Academies, for he was born no noble. None has held the title since."
+The user's text (2026-12-11), with three small corrections flagged to the user ("is little spoken of very rarely" →
+"is spoken of very rarely"; "rise about" → "rise above"; "Empirical rule" → "Imperial rule"):
+
+> "The Solomonar he anointed was Leomidas, a farmer's son born in Pelluca Valley who became the Champion of his day
+> through sheer battle prowess. He was well known for having a Haxorus of rare colour as his signature companion. His
+> name, sadly, is spoken of very rarely outside the Academies, if not outright suppressed. It is speculated that this
+> is due to the Concordance's fear that Leomidas's life would inspire common men of no renown to rebel against the
+> noble houses and attempt to rise above their stations in ways that would destabilize Imperial rule. None has held
+> the title since."
