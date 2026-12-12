@@ -91,6 +91,8 @@ def go_wild(mapname, target, tries=200):
         pos = where(g)[0]
         if pos == target: return True
         path = G.path(pos, target, blocked)
+        if path is None and blocked:             # (2026-12-12) a wandering Pokemon blocked a step and was marked as a
+            blocked.clear(); g.run(90); continue  # wall; it moves on, so forget it and try again (the registry's row 9)
         if path is None: print('no path', mapname, pos, target); return False
         for s in path:
             before = where(g)[0]; step(g, s)

@@ -30,3 +30,104 @@ mart MirrohTavern_Stock {
     ITEM_ICE_HEAL
     ITEM_AWAKENING
 }
+
+// ==== DR_SPARRING BEGIN (tools/rom/sparring.py; do not edit by hand) ====
+
+script DR_Spar_Board_MirrohTavern {
+    msgbox(format("SPARRING FOR COIN. These trainers keep their Pokémon sharp in this Tavern, and each will meet one challenger a day. Winner takes the purse.\pWendel, traveller. Hale, of the gate watch."), MSGBOX_SIGN)
+    end
+}
+
+script DR_Spar_Wendel {
+    lock
+    faceplayer
+    if (flag(FLAG_DAILY_DR_SPAR_WENDEL)) {
+        msgbox(format("Once a day's my limit, friend. Any more and I'd be begging at the gate."))
+        release
+        end
+    }
+    msgbox(format("I came up the mountain for the Trials and stayed for the ale. A practice bout keeps a trainer honest. Will you?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Then I'll keep drinking. It's cheaper than losing."))
+        release
+        end
+    }
+    closemessage
+    setflag(FLAG_DR_STORY_BATTLE)
+    if (flag(FLAG_BADGE01_GET)) {
+        cleartrainerflag(TRAINER_DR_SPAR_WENDEL_2)
+        trainerbattle_no_intro(TRAINER_DR_SPAR_WENDEL_2, DR_Spar_Text_Wendel_Beaten)
+    } else {
+        cleartrainerflag(TRAINER_DR_SPAR_WENDEL_1)
+        trainerbattle_no_intro(TRAINER_DR_SPAR_WENDEL_1, DR_Spar_Text_Wendel_Beaten)
+    }
+    clearflag(FLAG_DR_STORY_BATTLE)
+    lock
+    faceplayer
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) == B_OUTCOME_WON) {
+        setflag(FLAG_DAILY_DR_SPAR_WENDEL)
+    } else {
+        msgbox(format("Ha! Buy yourself a hot cider and try me again."))
+        call(DR_Spar_Heal_MirrohTavern)
+    }
+    release
+    end
+}
+
+text DR_Spar_Text_Wendel_Beaten {
+    format("Well, that settles who pays for supper.")
+}
+
+script DR_Spar_Hale {
+    lock
+    faceplayer
+    if (flag(FLAG_DAILY_DR_SPAR_HALE)) {
+        msgbox(format("One bout is my ration, and the night watch starts at dusk. Tomorrow."))
+        release
+        end
+    }
+    msgbox(format("Off duty, and the gate is another man's worry tonight. My Pokémon have gone soft on guard work. A bout, for coin?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("As you like. I've ale to finish."))
+        release
+        end
+    }
+    closemessage
+    setflag(FLAG_DR_STORY_BATTLE)
+    if (flag(FLAG_BADGE01_GET)) {
+        cleartrainerflag(TRAINER_DR_SPAR_HALE_2)
+        trainerbattle_no_intro(TRAINER_DR_SPAR_HALE_2, DR_Spar_Text_Hale_Beaten)
+    } else {
+        cleartrainerflag(TRAINER_DR_SPAR_HALE_1)
+        trainerbattle_no_intro(TRAINER_DR_SPAR_HALE_1, DR_Spar_Text_Hale_Beaten)
+    }
+    clearflag(FLAG_DR_STORY_BATTLE)
+    lock
+    faceplayer
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) == B_OUTCOME_WON) {
+        setflag(FLAG_DAILY_DR_SPAR_HALE)
+    } else {
+        msgbox(format("Not so soft after all. Again, when you've caught your breath."))
+        call(DR_Spar_Heal_MirrohTavern)
+    }
+    release
+    end
+}
+
+text DR_Spar_Text_Hale_Beaten {
+    format("Soft indeed. The purse is yours.")
+}
+
+script DR_Spar_Heal_MirrohTavern {
+    closemessage
+    fadescreen(FADE_TO_BLACK)
+    playfanfare(MUS_HEAL)
+    waitfanfare
+    special(HealPlayerParty)
+    fadescreen(FADE_FROM_BLACK)
+    return
+}
+
+// ==== DR_SPARRING END ====

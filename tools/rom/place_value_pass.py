@@ -41,6 +41,14 @@ HIDDEN = [
 # an existing object whose script changes: (map, old script at x, y) -> new script
 RESCRIPT = [('TemplarCathedral', 18, 22, 'DR_Citadel_Eiscue', 'DR_Nave_Eiscue')]
 
+# (2026-12-12) Two of the registry's wandering Rufflets could stop in the one-tile passage of row 9 (x 10-12), the only
+# way from the door's side to the keeper's, and stay there while the player stood at its end (a wanderer only moves
+# into a free cell inside its range). Each now starts where its range keeps it out of the passage.
+MOVES = [
+    ('TemplarCathedralRegistry', 'TemplarCathedralRegistry_EventScript_Rufflet', (10, 8), (7, 8)),
+    ('TemplarCathedralRegistry', 'TemplarCathedralRegistry_EventScript_Rufflet', (13, 10), (15, 10)),
+]
+
 def layout_cell(m, x, y):
     lay = [l for l in json.load(open(C + '/data/layouts/layouts.json'))['layouts'] if l.get('id') == m['layout']][0]
     b = open(C + '/' + lay['blockdata_filepath'], 'rb').read(); i = (y * lay['width'] + x) * 2
@@ -75,6 +83,10 @@ def main():
         m = load(n)
         for o in m['object_events']:
             if (o['x'], o['y']) == (x, y) and o['script'] in (old, new): o['script'] = new
+    for n, sc, old, new in MOVES:
+        m = load(n)
+        for o in m['object_events']:
+            if (o['x'], o['y']) == old and o['script'] == sc: o['x'], o['y'] = new
     for n, m in maps.items():
         p = '%s/data/maps/%s/map.json' % (C, n)
         json.dump(m, open(p, 'w'), indent=2); open(p, 'a').write('\n')

@@ -14,6 +14,7 @@ import dr_consts
 
 C = dr_consts.C
 IW, EW = 0x019000, 0x021000
+K_ENCKEY = 0xAC   # offsetof(struct SaveBlock2, encryptionKey) (global.h)
 
 @functools.lru_cache(None)
 def _sym(name):
@@ -45,8 +46,10 @@ def warp(g, mapname, x, y, settle=120):
     kS, kH, kM = _offsets()
     st = bytearray(g.state())
     sb1 = struct.unpack_from('<I', st, _addr(_sym('gSaveBlock1Ptr')))[0]
+    sb2 = struct.unpack_from('<I', st, _addr(_sym('gSaveBlock2Ptr')))[0]
     heal, money = _addr(sb1 + kH), _addr(sb1 + kM)
-    old_heal, old_money = bytes(st[heal:heal + 8]), bytes(st[money:money + 4])
+    old_heal = bytes(st[heal:heal + 8])
+    old_money = struct.unpack_from('<I', st, money)[0] ^ struct.unpack_from('<I', st, _addr(sb2 + K_ENCKEY))[0]
     struct.pack_into('<bbbxhh', st, heal, grp, num, -1, x, y)
     gm = _addr(_sym('gMain'))
     struct.pack_into('<I', st, gm + 4, _sym('CB2_WhiteOut') | 1)
@@ -59,8 +62,15 @@ def warp(g, mapname, x, y, settle=120):
     # (2026-12-11) put the heal location and money back as soon as the overworld is up, then settle. Restoring the
     # state after the settle left the map's sprites (the player too) undrawn until the player first moved: on the
     # Cathedral's rooms every screenshot taken straight after a warp showed an empty room.
+    # (2026-12-12) ...at the save blocks' new addresses, and the money under the new key: a map load moves the save
+    # blocks and re-encrypts with a new key (MoveSaveBlocks_ResetHeap). Writing the old bytes at the old addresses had
+    # been putting 12 stray bytes into other data whenever the blocks moved.
     st = bytearray(g.state())
-    st[heal:heal + 8] = old_heal; st[money:money + 4] = old_money
+    sb1 = struct.unpack_from('<I', st, _addr(_sym('gSaveBlock1Ptr')))[0]
+    sb2 = struct.unpack_from('<I', st, _addr(_sym('gSaveBlock2Ptr')))[0]
+    heal, money = _addr(sb1 + kH), _addr(sb1 + kM)
+    st[heal:heal + 8] = old_heal
+    struct.pack_into('<I', st, money, old_money ^ struct.unpack_from('<I', st, _addr(sb2 + K_ENCKEY))[0])
     g.restore(bytes(st))
     g.run(settle)
     return _cb2(g) == ow

@@ -1263,6 +1263,26 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrHoney = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// The Taverns' sparring board (2026-12-12; tools/art/notice_board/notice_board.py): 16x32, one frame
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrNoticeBoard = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DR_NOTICE_BOARD,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = TRUE,
+    .compressed = FALSE,
+    .tracks = TRACKS_NONE,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Inanimate,
+    .images = sPicTable_DrNoticeBoard,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 // Riding (user 2026-12-08): the player object while riding: empty frames, his palette (src/dr_riding.c draws him)
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_OsridRiding = {
     .tileTag = TAG_NONE,

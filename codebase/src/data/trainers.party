@@ -12253,3 +12253,235 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Koffing
 Level: 5
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+/* DR_SPARRING BEGIN (tools/rom/sparring.py; do not edit by hand) */
+
+=== TRAINER_DR_SPAR_BRAM_1 ===
+Name: Bram
+Class: Mariner
+Pic: DR Mariner
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Wingull
+Level: 15
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Buizel
+Level: 16
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_SPAR_BRAM_2 ===
+Name: Bram
+Class: Mariner
+Pic: DR Mariner
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Wingull
+Level: 22
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Wattrel
+Level: 22
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Buizel
+Level: 23
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_SPAR_GARRICK_1 ===
+Name: Garrick
+Class: Woodsman
+Pic: DR Woodsman
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Hoothoot
+Level: 15
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Nuzleaf
+Level: 16
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_SPAR_GARRICK_2 ===
+Name: Garrick
+Class: Woodsman
+Pic: DR Woodsman
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Pancham
+Level: 22
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Noctowl
+Level: 23
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Nuzleaf
+Level: 23
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_SPAR_WENDEL_1 ===
+Name: Wendel
+Class: Adventurer
+Pic: DR Adventurer
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Rockruff
+Level: 15
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Snover
+Level: 16
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_SPAR_WENDEL_2 ===
+Name: Wendel
+Class: Adventurer
+Pic: DR Adventurer
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Sandshrew-Alola
+Level: 22
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Snover
+Level: 22
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Rockruff
+Level: 23
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_SPAR_HALE_1 ===
+Name: Hale
+Class: Royal Officer
+Pic: DR Royal Officer
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Lillipup
+Level: 15
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Aron
+Level: 16
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_SPAR_HALE_2 ===
+Name: Hale
+Class: Royal Officer
+Pic: DR Royal Officer
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Herdier
+Level: 22
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Growlithe-Hisui
+Level: 22
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Aron
+Level: 23
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_SPAR_CORWIN_1 ===
+Name: Corwin
+Class: Templar
+Pic: Templar Male
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Makuhita
+Level: 15
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Riolu
+Level: 16
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_SPAR_CORWIN_2 ===
+Name: Corwin
+Class: Templar
+Pic: Templar Male
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Meditite
+Level: 22
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Makuhita
+Level: 23
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Riolu
+Level: 23
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_SPAR_MAELIS_1 ===
+Name: Maelis
+Class: Templar
+Pic: Templar
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Ralts
+Level: 15
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Snubbull
+Level: 16
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+=== TRAINER_DR_SPAR_MAELIS_2 ===
+Name: Maelis
+Class: Templar
+Pic: Templar
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Snubbull
+Level: 22
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Bergmite
+Level: 22
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Kirlia
+Level: 23
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+/* DR_SPARRING END */

@@ -147,3 +147,104 @@ script PellucaCity_PokemonCenter_Chansey{
 	msgbox(format("Seeyyy!!\pChansey wants to unionise too!"), MSGBOX_NPC)
 	end
 }
+
+// ==== DR_SPARRING BEGIN (tools/rom/sparring.py; do not edit by hand) ====
+
+script DR_Spar_Board_PellucaCityPokemonCenter {
+    msgbox(format("SPARRING FOR COIN. These trainers keep their Pokémon sharp in this Tavern, and each will meet one challenger a day. Winner takes the purse.\pBram, dockhand. Garrick, woodcutter."), MSGBOX_SIGN)
+    end
+}
+
+script DR_Spar_Bram {
+    lock
+    faceplayer
+    if (flag(FLAG_DAILY_DR_SPAR_BRAM)) {
+        msgbox(format("That's enough for one day. Come back tomorrow, and bring that arm with you."))
+        release
+        end
+    }
+    msgbox(format("Unloading cargo all morning, and my Pokémon are restless as gulls. Fancy a bout? Winner takes the purse."), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Suit yourself. I'll be here till the evening tide."))
+        release
+        end
+    }
+    closemessage
+    setflag(FLAG_DR_STORY_BATTLE)
+    if (flag(FLAG_BADGE01_GET)) {
+        cleartrainerflag(TRAINER_DR_SPAR_BRAM_2)
+        trainerbattle_no_intro(TRAINER_DR_SPAR_BRAM_2, DR_Spar_Text_Bram_Beaten)
+    } else {
+        cleartrainerflag(TRAINER_DR_SPAR_BRAM_1)
+        trainerbattle_no_intro(TRAINER_DR_SPAR_BRAM_1, DR_Spar_Text_Bram_Beaten)
+    }
+    clearflag(FLAG_DR_STORY_BATTLE)
+    lock
+    faceplayer
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) == B_OUTCOME_WON) {
+        setflag(FLAG_DAILY_DR_SPAR_BRAM)
+    } else {
+        msgbox(format("The purse stays with me this time. Rest your lot and have another go."))
+        call(DR_Spar_Heal_PellucaCityPokemonCenter)
+    }
+    release
+    end
+}
+
+text DR_Spar_Text_Bram_Beaten {
+    format("Well struck! The purse is yours.")
+}
+
+script DR_Spar_Garrick {
+    lock
+    faceplayer
+    if (flag(FLAG_DAILY_DR_SPAR_GARRICK)) {
+        msgbox(format("My lot need their rest. Tomorrow, if you're still in Pelluca."))
+        release
+        end
+    }
+    msgbox(format("I fell trees by day and spar by night, when the Tavern's quiet. One bout, for coin?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Another time, then. My axe wants sharpening anyway."))
+        release
+        end
+    }
+    closemessage
+    setflag(FLAG_DR_STORY_BATTLE)
+    if (flag(FLAG_BADGE01_GET)) {
+        cleartrainerflag(TRAINER_DR_SPAR_GARRICK_2)
+        trainerbattle_no_intro(TRAINER_DR_SPAR_GARRICK_2, DR_Spar_Text_Garrick_Beaten)
+    } else {
+        cleartrainerflag(TRAINER_DR_SPAR_GARRICK_1)
+        trainerbattle_no_intro(TRAINER_DR_SPAR_GARRICK_1, DR_Spar_Text_Garrick_Beaten)
+    }
+    clearflag(FLAG_DR_STORY_BATTLE)
+    lock
+    faceplayer
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) == B_OUTCOME_WON) {
+        setflag(FLAG_DAILY_DR_SPAR_GARRICK)
+    } else {
+        msgbox(format("Steady now. Even a pine takes more than one swing."))
+        call(DR_Spar_Heal_PellucaCityPokemonCenter)
+    }
+    release
+    end
+}
+
+text DR_Spar_Text_Garrick_Beaten {
+    format("Hah! You hit like a falling pine.")
+}
+
+script DR_Spar_Heal_PellucaCityPokemonCenter {
+    closemessage
+    fadescreen(FADE_TO_BLACK)
+    playfanfare(MUS_HEAL)
+    waitfanfare
+    special(HealPlayerParty)
+    fadescreen(FADE_FROM_BLACK)
+    return
+}
+
+// ==== DR_SPARRING END ====

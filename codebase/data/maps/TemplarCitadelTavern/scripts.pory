@@ -31,3 +31,104 @@ mart TemplarCitadelTavern_Stock {
     ITEM_AWAKENING
     ITEM_REPEL
 }
+
+// ==== DR_SPARRING BEGIN (tools/rom/sparring.py; do not edit by hand) ====
+
+script DR_Spar_Board_TemplarCitadelTavern {
+    msgbox(format("SPARRING FOR COIN. These trainers keep their Pokémon sharp in this Tavern, and each will meet one challenger a day. Winner takes the purse.\pBrother Corwin. Sister Maelis."), MSGBOX_SIGN)
+    end
+}
+
+script DR_Spar_Corwin {
+    lock
+    faceplayer
+    if (flag(FLAG_DAILY_DR_SPAR_CORWIN)) {
+        msgbox(format("My knees won't take a second bout today. Tomorrow, friend."))
+        release
+        end
+    }
+    msgbox(format("Brother Aldous has us spar every evening, and my winnings go to the alms box. Will you test me?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Then I'll go back to the yard. Arceus keep you."))
+        release
+        end
+    }
+    closemessage
+    setflag(FLAG_DR_STORY_BATTLE)
+    if (flag(FLAG_BADGE01_GET)) {
+        cleartrainerflag(TRAINER_DR_SPAR_CORWIN_2)
+        trainerbattle_no_intro(TRAINER_DR_SPAR_CORWIN_2, DR_Spar_Text_Corwin_Beaten)
+    } else {
+        cleartrainerflag(TRAINER_DR_SPAR_CORWIN_1)
+        trainerbattle_no_intro(TRAINER_DR_SPAR_CORWIN_1, DR_Spar_Text_Corwin_Beaten)
+    }
+    clearflag(FLAG_DR_STORY_BATTLE)
+    lock
+    faceplayer
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) == B_OUTCOME_WON) {
+        setflag(FLAG_DAILY_DR_SPAR_CORWIN)
+    } else {
+        msgbox(format("Arceus favoured me this once. Rest, and come again."))
+        call(DR_Spar_Heal_TemplarCitadelTavern)
+    }
+    release
+    end
+}
+
+text DR_Spar_Text_Corwin_Beaten {
+    format("Well fought. The alms box will have to wait.")
+}
+
+script DR_Spar_Maelis {
+    lock
+    faceplayer
+    if (flag(FLAG_DAILY_DR_SPAR_MAELIS)) {
+        msgbox(format("One bout a day is plenty for me and mine. Tomorrow?"))
+        release
+        end
+    }
+    msgbox(format("Sister Brenna says I fight with my heart and forget my head. Help me practise? There's coin in it for the winner."), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Another evening, then. I'll be here."))
+        release
+        end
+    }
+    closemessage
+    setflag(FLAG_DR_STORY_BATTLE)
+    if (flag(FLAG_BADGE01_GET)) {
+        cleartrainerflag(TRAINER_DR_SPAR_MAELIS_2)
+        trainerbattle_no_intro(TRAINER_DR_SPAR_MAELIS_2, DR_Spar_Text_Maelis_Beaten)
+    } else {
+        cleartrainerflag(TRAINER_DR_SPAR_MAELIS_1)
+        trainerbattle_no_intro(TRAINER_DR_SPAR_MAELIS_1, DR_Spar_Text_Maelis_Beaten)
+    }
+    clearflag(FLAG_DR_STORY_BATTLE)
+    lock
+    faceplayer
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) == B_OUTCOME_WON) {
+        setflag(FLAG_DAILY_DR_SPAR_MAELIS)
+    } else {
+        msgbox(format("My head remembered! Again, whenever you're ready."))
+        call(DR_Spar_Heal_TemplarCitadelTavern)
+    }
+    release
+    end
+}
+
+text DR_Spar_Text_Maelis_Beaten {
+    format("My head forgot again. Take the purse, you've earned it.")
+}
+
+script DR_Spar_Heal_TemplarCitadelTavern {
+    closemessage
+    fadescreen(FADE_TO_BLACK)
+    playfanfare(MUS_HEAL)
+    waitfanfare
+    special(HealPlayerParty)
+    fadescreen(FADE_FROM_BLACK)
+    return
+}
+
+// ==== DR_SPARRING END ====

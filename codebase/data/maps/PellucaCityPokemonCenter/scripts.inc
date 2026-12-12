@@ -274,6 +274,168 @@ PellucaCity_PokemonCenter_Chansey::
 	end
 
 
+DR_Spar_Board_PellucaCityPokemonCenter::
+# 154 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	msgbox DR_Spar_Board_PellucaCityPokemonCenter_Text_0, MSGBOX_SIGN
+	end
+
+
+DR_Spar_Bram::
+# 159 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	lock
+# 160 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	faceplayer
+# 161 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	goto_if_set FLAG_DAILY_DR_SPAR_BRAM, DR_Spar_Bram_2
+# 166 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	msgbox DR_Spar_Bram_Text_1, MSGBOX_YESNO
+# 167 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	compare VAR_RESULT, NO
+	goto_if_eq DR_Spar_Bram_5
+# 172 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	closemessage
+# 173 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	setflag FLAG_DR_STORY_BATTLE
+# 174 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	goto_if_set FLAG_BADGE01_GET, DR_Spar_Bram_8
+# 178 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	cleartrainerflag TRAINER_DR_SPAR_BRAM_1
+# 179 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	trainerbattle_no_intro TRAINER_DR_SPAR_BRAM_1, DR_Spar_Text_Bram_Beaten
+DR_Spar_Bram_7:
+# 181 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	clearflag FLAG_DR_STORY_BATTLE
+# 182 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	lock
+# 183 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	faceplayer
+# 184 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	specialvar VAR_RESULT, GetBattleOutcome
+# 185 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	compare VAR_RESULT, B_OUTCOME_WON
+	goto_if_eq DR_Spar_Bram_12
+# 188 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	msgbox DR_Spar_Bram_Text_3
+# 189 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	call DR_Spar_Heal_PellucaCityPokemonCenter
+DR_Spar_Bram_11:
+# 191 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	release
+	end
+
+DR_Spar_Bram_2:
+# 162 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	msgbox DR_Spar_Bram_Text_0
+# 163 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	release
+	end
+
+DR_Spar_Bram_5:
+# 168 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	msgbox DR_Spar_Bram_Text_2
+# 169 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	release
+	end
+
+DR_Spar_Bram_8:
+# 175 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	cleartrainerflag TRAINER_DR_SPAR_BRAM_2
+# 176 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	trainerbattle_no_intro TRAINER_DR_SPAR_BRAM_2, DR_Spar_Text_Bram_Beaten
+	goto DR_Spar_Bram_7
+
+DR_Spar_Bram_12:
+# 186 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	setflag FLAG_DAILY_DR_SPAR_BRAM
+	goto DR_Spar_Bram_11
+
+
+DR_Spar_Garrick::
+# 200 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	lock
+# 201 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	faceplayer
+# 202 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	goto_if_set FLAG_DAILY_DR_SPAR_GARRICK, DR_Spar_Garrick_2
+# 207 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	msgbox DR_Spar_Garrick_Text_1, MSGBOX_YESNO
+# 208 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	compare VAR_RESULT, NO
+	goto_if_eq DR_Spar_Garrick_5
+# 213 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	closemessage
+# 214 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	setflag FLAG_DR_STORY_BATTLE
+# 215 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	goto_if_set FLAG_BADGE01_GET, DR_Spar_Garrick_8
+# 219 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	cleartrainerflag TRAINER_DR_SPAR_GARRICK_1
+# 220 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	trainerbattle_no_intro TRAINER_DR_SPAR_GARRICK_1, DR_Spar_Text_Garrick_Beaten
+DR_Spar_Garrick_7:
+# 222 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	clearflag FLAG_DR_STORY_BATTLE
+# 223 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	lock
+# 224 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	faceplayer
+# 225 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	specialvar VAR_RESULT, GetBattleOutcome
+# 226 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	compare VAR_RESULT, B_OUTCOME_WON
+	goto_if_eq DR_Spar_Garrick_12
+# 229 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	msgbox DR_Spar_Garrick_Text_3
+# 230 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	call DR_Spar_Heal_PellucaCityPokemonCenter
+DR_Spar_Garrick_11:
+# 232 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	release
+	end
+
+DR_Spar_Garrick_2:
+# 203 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	msgbox DR_Spar_Garrick_Text_0
+# 204 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	release
+	end
+
+DR_Spar_Garrick_5:
+# 209 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	msgbox DR_Spar_Garrick_Text_2
+# 210 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	release
+	end
+
+DR_Spar_Garrick_8:
+# 216 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	cleartrainerflag TRAINER_DR_SPAR_GARRICK_2
+# 217 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	trainerbattle_no_intro TRAINER_DR_SPAR_GARRICK_2, DR_Spar_Text_Garrick_Beaten
+	goto DR_Spar_Garrick_7
+
+DR_Spar_Garrick_12:
+# 227 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	setflag FLAG_DAILY_DR_SPAR_GARRICK
+	goto DR_Spar_Garrick_11
+
+
+DR_Spar_Heal_PellucaCityPokemonCenter::
+# 241 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	closemessage
+# 242 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	fadescreen FADE_TO_BLACK
+# 243 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	playfanfare MUS_HEAL
+# 244 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	waitfanfare
+# 245 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	special HealPlayerParty
+# 246 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	fadescreen FADE_FROM_BLACK
+	return
+
+
 DR_Tavern_Barkeep_Text_0:
 # 17 "data/maps/PellucaCityPokemonCenter/scripts.pory"
 	.string "Provisions for the road? Have a look.$"
@@ -393,3 +555,61 @@ PellucaCity_PokemonCenter_Chansey_Text_0:
 # 147 "data/maps/PellucaCityPokemonCenter/scripts.pory"
 	.string "Seeyyy!!\p"
 	.string "Chansey wants to unionise too!$"
+
+DR_Spar_Board_PellucaCityPokemonCenter_Text_0:
+# 154 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	.string "SPARRING FOR COIN. These trainers keep\n"
+	.string "their Pokémon sharp in this Tavern, and\l"
+	.string "each will meet one challenger a day.\l"
+	.string "Winner takes the purse.\p"
+	.string "Bram, dockhand. Garrick, woodcutter.$"
+
+DR_Spar_Bram_Text_0:
+# 162 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	.string "That's enough for one day. Come back\n"
+	.string "tomorrow, and bring that arm with you.$"
+
+DR_Spar_Bram_Text_1:
+# 166 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	.string "Unloading cargo all morning, and my\n"
+	.string "Pokémon are restless as gulls. Fancy a\l"
+	.string "bout? Winner takes the purse.$"
+
+DR_Spar_Bram_Text_2:
+# 168 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	.string "Suit yourself. I'll be here till the\n"
+	.string "evening tide.$"
+
+DR_Spar_Bram_Text_3:
+# 188 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	.string "The purse stays with me this time. Rest\n"
+	.string "your lot and have another go.$"
+
+DR_Spar_Garrick_Text_0:
+# 203 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	.string "My lot need their rest. Tomorrow, if\n"
+	.string "you're still in Pelluca.$"
+
+DR_Spar_Garrick_Text_1:
+# 207 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	.string "I fell trees by day and spar by night,\n"
+	.string "when the Tavern's quiet. One bout, for\l"
+	.string "coin?$"
+
+DR_Spar_Garrick_Text_2:
+# 209 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	.string "Another time, then. My axe wants\n"
+	.string "sharpening anyway.$"
+
+DR_Spar_Garrick_Text_3:
+# 229 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	.string "Steady now. Even a pine takes more than\n"
+	.string "one swing.$"
+
+DR_Spar_Text_Bram_Beaten::
+# 195 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	.string "Well struck! The purse is yours.$"
+
+DR_Spar_Text_Garrick_Beaten::
+# 236 "data/maps/PellucaCityPokemonCenter/scripts.pory"
+	.string "Hah! You hit like a falling pine.$"

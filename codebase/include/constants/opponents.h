@@ -377,6 +377,20 @@
 #define TRAINER_DR_AMBUSH_NEIF       273
 #define TRAINER_DR_AMBUSH_JOLEE      274
 #define TRAINER_DR_PELLUCA_LOGAN_1   275  // Scholar Logan, his first examination (the Academy classroom; docs/logan_exam_1_draft.md)
+// ==== DR_SPARRING BEGIN (tools/rom/sparring.py; do not edit by hand) ====
+#define TRAINER_DR_SPAR_BRAM_1               276  // Tavern sparring: Bram, before the Wraith Badge
+#define TRAINER_DR_SPAR_BRAM_2               277  // Tavern sparring: Bram, after the Wraith Badge
+#define TRAINER_DR_SPAR_GARRICK_1            278  // Tavern sparring: Garrick, before the Wraith Badge
+#define TRAINER_DR_SPAR_GARRICK_2            279  // Tavern sparring: Garrick, after the Wraith Badge
+#define TRAINER_DR_SPAR_WENDEL_1             280  // Tavern sparring: Wendel, before the Wraith Badge
+#define TRAINER_DR_SPAR_WENDEL_2             281  // Tavern sparring: Wendel, after the Wraith Badge
+#define TRAINER_DR_SPAR_HALE_1               282  // Tavern sparring: Hale, before the Wraith Badge
+#define TRAINER_DR_SPAR_HALE_2               283  // Tavern sparring: Hale, after the Wraith Badge
+#define TRAINER_DR_SPAR_CORWIN_1             284  // Tavern sparring: Corwin, before the Wraith Badge
+#define TRAINER_DR_SPAR_CORWIN_2             285  // Tavern sparring: Corwin, after the Wraith Badge
+#define TRAINER_DR_SPAR_MAELIS_1             286  // Tavern sparring: Maelis, before the Wraith Badge
+#define TRAINER_DR_SPAR_MAELIS_2             287  // Tavern sparring: Maelis, after the Wraith Badge
+// ==== DR_SPARRING END ====
 #define TRAINER_DR_AMBUSH_FIRST             TRAINER_DR_AMBUSH_JIMH
 #define TRAINER_DR_AMBUSH_LAST              TRAINER_DR_AMBUSH_JOLEE
 
@@ -384,7 +398,7 @@
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT                      276
+#define TRAINERS_COUNT                      288
 #define MAX_TRAINERS_COUNT                  1024 // Dreamstone Ruination (user 2026-11-27): raised from 864; old saves need not load
 #define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)
 
