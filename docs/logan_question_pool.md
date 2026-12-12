@@ -26,7 +26,9 @@ Every answer checked against the library text as built (`data/maps/PellucaAcadem
 | The Road of Trials | Who sets the level caps that the badges enforce? | The League Association / The Viziers / The Templars |
 | The Road of Trials | Where does the Wraith Badge hold its Trial? | The Summoning Chamber / The Templar Citadel / Hollow Hill |
 | The Road of Trials | What is the Road of Trials' legally designated name in recent years? | Champion Initiative / League Concordance / Road of Nine |
-| The Enchanters of the Empire | What did the enchanters recreate from the lost works of forgotten civilisations? | Poké Spheres / Mega Stones / Masks and blades |
+| The Enchanters of the Empire | What did the enchanters recreate from forgotten civilisations? | Poké Spheres / Mega Stones / Masks and blades |
 
 Notes: the Dragons answer stands because "Of Dragons" now names the Tinkatink clans of the Seregmorn Desert; the
 Hauntings question names the Templars because the revised book does (the escalation, bible Section 4).
+
+The enchanters' question was shortened (user 2026-12-11, "If the enchanter question is too long, then fix it") so it fits the two lines above the answer menu; it was "...from the lost works of forgotten civilisations?".

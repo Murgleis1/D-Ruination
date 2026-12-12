@@ -5,8 +5,8 @@ ends the sitting; B: the bag is shut; C: the whole examination again after a win
 sets below are as built. Walked with `tools/playtest/logan_walk.py`: MODE=pass (the greeting and the quest, No, a
 wrong answer naming its book, three right, the heal, "Items can't be used now." in battle, a flawless win and the
 Leftovers, his after-line), MODE=fainted (no prize, the offer again) and MODE=lose (no white-out, healed, the offer
-again), each ALL OK. One question, the enchanters', is three lines long, so its first line scrolls up before the
-answers show.
+again), each ALL OK. The enchanters' question was shortened to fit two lines (user 2026-12-11): "What did the
+enchanters recreate from forgotten civilisations?"
 
 **Why this is next.** Logan's Quest Log entry, "The Examinations of Logan Orphel", starts the first time you speak to
 him. The examination itself doesn't exist yet, so the entry can never be finished. It's the last Chapter 1 quest a
@@ -119,10 +119,8 @@ pool, with its three answers.
 
 ---
 
-## 4. One thing I noticed in the library (not part of this build)
+## 4. The library's Solomonar book (done)
 
-"The Solomonar" book says **"The name of the Solomonar he made is lost."** Today's lore (your point 1) is that
-Leomidas's name is known to scholars and learned nobles, though not to the common folk. An Academy library is a
-scholar's shelf. Should the book name him (for example "...a Pelluca farmer's son named Leomidas, though few outside
-the Academies remember it"), or stay as the commoner's version? Logan's Solomonar question, "What type was the
-Solomonar's specialty?", is unaffected either way.
+The user (2026-12-11): "The academy's copy can name Leomidas." It now reads: "The Solomonar he made was Leomidas, a
+farmer's son of Pelluca Valley and the Champion of his day, with a Haxorus of rare colour at his side. His name is
+little spoken outside the Academies, for he was born no noble. None has held the title since."

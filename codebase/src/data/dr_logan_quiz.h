@@ -62,6 +62,6 @@ static const struct LoganQuizQuestion sLoganQuiz[LOGAN_QUIZ_QUESTIONS] = {
       .answers = { COMPOUND_STRING("The Summoning Chamber"), COMPOUND_STRING("The Templar Citadel"), COMPOUND_STRING("Hollow Hill") } },
     { .book = 14, .question = COMPOUND_STRING("What is the Road of Trials' legally\ndesignated name in recent years?"),
       .answers = { COMPOUND_STRING("Champion Initiative"), COMPOUND_STRING("League Concordance"), COMPOUND_STRING("Road of Nine") } },
-    { .book = 15, .question = COMPOUND_STRING("What did the enchanters recreate from\nthe lost works of forgotten\lcivilisations?"),
+    { .book = 15, .question = COMPOUND_STRING("What did the enchanters recreate from\nforgotten civilisations?"),
       .answers = { COMPOUND_STRING("Poké Spheres"), COMPOUND_STRING("Mega Stones"), COMPOUND_STRING("Masks and blades") } },
 };

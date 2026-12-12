@@ -1,7 +1,7 @@
 """Logan's examination questions (docs/logan_question_pool.md, the user's revision of 2026-12-06) as C data:
 writes codebase/src/data/dr_logan_quiz.h for src/dr_logan_quiz.c. Each question is wrapped to the message box
-(208 px, FONT_NORMAL) and should fit its two lines, because the answer menu opens under it; a third line scrolls up (one
-question, the enchanters', needs one).
+(208 px, FONT_NORMAL) and should fit its two lines, because the answer menu opens under it (a third line would scroll up
+before the answers show; the enchanters' question was shortened for this, user 2026-12-11).
 The first answer in the pool is the right one; the game shuffles them. Usage: python3 tools/rom/logan_quiz.py"""
 import os, re, sys
 R = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))

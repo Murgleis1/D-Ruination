@@ -274,10 +274,13 @@ DR_Lib_Solomonar_Text_0:
 	.string "mastery of dragons. Cormor himself\l"
 	.string "granted it once, in the third century of\l"
 	.string "his reign.\p"
-	.string "The name of the Solomonar he made is\n"
-	.string "lost; all that is remembered is that a\l"
-	.string "Haxorus of rare colour fought at his\l"
-	.string "side. None has held the title since.$"
+	.string "The Solomonar he made was Leomidas, a\n"
+	.string "farmer's son of Pelluca Valley and the\l"
+	.string "Champion of his day, with a Haxorus of\l"
+	.string "rare colour at his side. His name is\l"
+	.string "little spoken outside the Academies,\l"
+	.string "for he was born no noble. None has held\l"
+	.string "the title since.$"
 
 DR_Lib_Ranks_Text_0:
 # 56 "data/maps/PellucaAcademyLibrary/scripts.pory"

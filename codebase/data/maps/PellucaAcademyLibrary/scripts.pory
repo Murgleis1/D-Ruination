@@ -48,7 +48,7 @@ script DR_Lib_Jalviss {
 }
 
 script DR_Lib_Solomonar {
-    msgbox(format("“The Solomonar.”\pThe title of Solomonar is older than the Empire and is given only for true mastery of dragons. Cormor himself granted it once, in the third century of his reign.\pThe name of the Solomonar he made is lost; all that is remembered is that a Haxorus of rare colour fought at his side. None has held the title since."), MSGBOX_SIGN)
+    msgbox(format("“The Solomonar.”\pThe title of Solomonar is older than the Empire and is given only for true mastery of dragons. Cormor himself granted it once, in the third century of his reign.\pThe Solomonar he made was Leomidas, a farmer's son of Pelluca Valley and the Champion of his day, with a Haxorus of rare colour at his side. His name is little spoken outside the Academies, for he was born no noble. None has held the title since."), MSGBOX_SIGN)
     end
 }
 
