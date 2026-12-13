@@ -214,6 +214,13 @@ Thulemore's auction. The Beads are **not sure** what the stone is; they want it 
 to what they are after, and Lord Thulemore's paranoia and security keep them from forcing it. The player undermines the
 heist from under her nose, and she and her acolytes pursue him north through the Ashland Labyrinth to the Ashlands'
 fortress in Mt. Ceram (`docs/ch2_plan.md`). The second Cardinal is `[OPEN]`.
+**How it goes `[user 2026-12-12]`:** the Beads steal the fake and do not realise at once that the real stone was taken
+by someone else (the player). One of the Beads members is caught by Thulemore's retinue, and the Beads Cult suddenly
+becomes public enemy number one to Sir Novan and the other nobles who lead Agustrei Heights. The Beads already hold key
+positions between the city and the Labyrinth, so the player's movements are not covert for long. **Chapter 2 culminates
+with the player facing Amethyst and her attendants alone, as a decoy,** while Cleo carries the shard back to Pelluca
+Valley: the Beads think the player has it. The Beads' base in Agustrei is underground, beneath the city's run-down
+eastern shantytown.
 
 Has NOT yet successfully incarnated Chi-Yu at story start.
 

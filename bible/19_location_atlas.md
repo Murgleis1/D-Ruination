@@ -125,6 +125,11 @@ Gated pacing: **Veddev is sealed** by a shadowy barrier until mid-game, forcing 
   is not closed in Chapter 2, but the player cannot go all the way to Fennilahl.** The Dune Path is to be discussed.
   **The Ashland Labyrinth is the front door** of the Ashlands' fortress in Mt. Ceram: the way in, leading up to the
   fortress itself (`docs/ch2_plan.md`).
+  **Layout `[user 2026-12-12]`:** the city is a mix of very fine houses, a few isolated mansions, and a slightly
+  run-down eastern **shantytown**, beneath which the Beads Cult has secretly built an underground base. **North of the
+  Heights a route leads to the Ashland Labyrinth; through the Labyrinth lies Mt. Ceram itself, and House Ashland's
+  fiery fortress is built into the mountain as their base.** (This supersedes "the Ashland Labyrinth inside Mt. Ceram"
+  as the description of the venue; where the lava-pool room sits is left for the Act III design.)
 - **Mt. Ceram / The Ashlands** `[LOCKED]` — *(east; volcanic badlands)* — holds the **Ashland Labyrinth**: **Trial 2 venue** (Reid Ashland, Fire, Smelt, cap 26) and the lava-pool room that is the backup **Chi-Yu** ritual site (Section 8). "The Ashlands" is the cracked volcanic region around it. DM-fate: **Mt. Ceram**.
 - **Seregmorn Desert** `[LOCKED v0.9.10]` — *(NE frontier; arid)* — the **deep desert**: **Tinkaton-clan** dragon-suppression territory; where **Glaive** pursues the legendary Garchomp and is caught in the sandstorm (the Blackthorn / Blue-Moon-Hermit rescue event, Section 7). Reached via the **Dune Path**.
 - **Tinkaton Lair** `[LOCKED v0.9.10]` — *(far NE, in Seregmorn)* — the **Tinkaton clan's** home (the Tinkatink dragon-slayer bloodline / starter-line lore, Section 6).

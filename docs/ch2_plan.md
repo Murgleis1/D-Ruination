@@ -48,6 +48,29 @@ cultists try to stop him reaching Mt. Ceram. Other plot details come later.
 Recorded in the bible (split files and the canonical file): the shard row (13), Amethyst and Goma's two Cardinals (12),
 Agustrei / Route 0 / the Labyrinth (19), Houses Thulemore and Zedras with Cleo (01).
 
+## The user's answers (2026-12-12, third message)
+
+1. **What Cleo is told.** Cadmus does not tell Cleo who Osrid really is. He tells her **the true mission** he has
+   given Osrid regarding the shards, and **their fears about both cults** and what their plans may be. Cleo has a
+   strong sense of justice: after Osrid has helped her a few times and proven himself a man of noble character in her
+   eyes, she trusts what he says.
+2. **How it turns out** (specifics to be worked out while building the chapter): **the cult steals the fake** and
+   does not realise at once that the real one was taken by someone else (Osrid). **One Beads member is caught by
+   Thulemore's retinue**, and the Beads Cult suddenly becomes **public enemy number one** to Novan and the other nobles
+   who lead Agustrei Heights. That sudden rise in factional conflict gives Osrid and Cleo the chance to **head north**.
+   But Beads members already hold **key positions throughout the area** between the city and the Labyrinth, so Osrid's
+   existence isn't covert for long. **Chapter 2 culminates with Osrid facing Amethyst and her attendants alone, as a
+   decoy, while Cleo takes the shard all the way back to Pelluca Valley.** The Beads think Osrid has it, and he faces
+   one of their strongest leaders alone: "a cool hype moment".
+3. **The city:** a mix of very nice houses, a few isolated mansions, and a slightly run-down **eastern shantytown**
+   where the Beads have secretly built an **underground base of operations**.
+4. **The way north:** north from the Heights a **route** leads to **the Labyrinth**; through the Labyrinth to **Mt.
+   Ceram** itself; **the Ashlands' fiery fortress is built into the mountain** as their base. The lava-pool room is
+   irrelevant to Chapter 2.
+
+Recorded in the bible: 12 (how the heist goes, the base under the shantytown), 19 (the city's make-up, the way north,
+superseding "the Labyrinth inside Mt. Ceram"), 10 (the Trial 2 venue note).
+
 ## What the game and the bible already have
 
 - **Chapter 1 ends** with Cadmus sending Osrid by Braviary to **Agustrei Heights**: "a fine place to build ties, and to
@@ -99,21 +122,21 @@ Agustrei / Route 0 / the Labyrinth (19), Houses Thulemore and Zedras with Cleo (
 6. **The atlas still describes the old Trial 2 approach** (a northern Shadowmarsh side-route while Veddev is sealed).
    The Braviary ending superseded it; the atlas line needs updating, and Route 0 west needs a reason to be closed.
 
-## The outline, with the user's answers (still for discussion)
+## The outline (after the third answers; still for discussion)
 
 1. **Arrival.** The "Previously..." card; the Braviary lands at Agustrei Heights.
 2. **Cleo.** The meeting, the bond over the two security roles, the service contract.
-3. **The security work.** Tasks around the city that are also reasons to explore it; side quests in between.
-4. **The discovery.** Osrid and Cleo stumble on Amethyst's plot together.
-5. **Cleo is told.** She learns Osrid's mission from Cadmus (how Cadmus tells her: `[OPEN]`) and chooses to help.
-6. **The swap.** They replace the "Unknown Mega-Stone" with a similar fake before the Beads move.
-7. **The Beads move** on the auction and take the fake, or try to; Amethyst finds she has been had (`[OPEN]`: how
-   she learns it, and how she knows it was Osrid).
-8. **The pursuit north.** Acolytes along the road by the Ashlands; into the Ashland Labyrinth, the front door; up to
-   the fortress; Amethyst.
-9. **The fortress.** Reid (and his sisters, a first meeting, if wanted).
-10. **Trial 2.** Smelt Badge; the cap rises to 34.
-11. **Chapter close,** toward Chapter 3 (the palace plot after Trial 2).
+3. **Proving himself.** Osrid helps Cleo a few times (the security work, which is also the way to explore the city);
+   side quests in between.
+4. **The discovery.** Osrid and Cleo stumble on Amethyst's plot (the shantytown, the base beneath it).
+5. **Cleo is told** the mission and the fears about both cults, by Cadmus; she trusts Osrid by now, and chooses to help.
+6. **The swap.** They take the real "Unknown Mega-Stone" and leave a similar fake.
+7. **The heist.** The Beads steal the fake. One of them is caught by Thulemore's retinue; the Beads become public enemy
+   number one to the nobles of the Heights. In the uproar, Osrid and Cleo head north.
+8. **The route north.** Beads members hold key positions along the way; Osrid's cover doesn't last.
+9. **The Labyrinth.**
+10. **The parting and the stand.** Cleo takes the shard back to Pelluca Valley; Osrid draws Amethyst and her
+    attendants onto himself and faces them alone. **The chapter's climax.**
 
 ## Open questions
 
@@ -162,3 +185,17 @@ beside the player; updating the shard table's numbering and the atlas's old Tria
 - **What stops the player on Route 0.**
 - **Where the lava-pool room sits** now that the Labyrinth is the front door: inside the fortress, below it, or deep in
   the Labyrinth as the bible had it.
+
+### Raised by the third answers (2026-12-12)
+
+- **Trial 2 and the chapter's end.** The chapter culminates with the stand against Amethyst. Does Trial 2 (Reid, the
+  fortress) still fall inside Chapter 2, after the stand, or does it open Chapter 3? (The palace plot comes after Trial
+  2 either way.) This also decides whether the whole chapter is played at cap 26.
+- **Where the stand happens:** at the far end of the Labyrinth, at the foot of Mt. Ceram, or at the fortress gates?
+  And where Cleo and Osrid part.
+- **Amethyst at the cap.** With hard caps, her team can be at most a level over the cap (as Urbanus is, at 27), so "one
+  of their strongest leaders" has to show through the team's quality and the fight's shape (her attendants first, with
+  or without a heal between), not through levels.
+- **Who Cleo brings the shard to** in Pelluca Valley: Cadmus himself, presumably.
+- **After Chapter 2, the Beads know Nomad Alban's face** as the man who has their stone, though still not what it is.
+  That carries into the palace plot.

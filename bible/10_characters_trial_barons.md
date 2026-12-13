@@ -372,6 +372,7 @@ The Cormorian common-knowledge view that "House Ashland probably helped assassin
 - ~~`[OPEN]` Trial 2 Badge name~~ — **LOCKED v0.9.9: Smelt** (smelting/forge — Mt. Ceram's volcanic refining, House Ashland). **All 9 Trial Badges now named:** Wraith/T1, Smelt/T2, Haywire/T3, Nonpareil/T4, Firmament/T5, Verdant/T6, Gloaming/T7, Glamour/T8, Upheaval/T9.
 - `[OPEN]` Specific personalities and ages of the three sisters (Rain, Brook, River)
 - `[OPEN]` Trial 2 venue specifics beyond "the Ashland Labyrinth inside Mt. Ceram" (deferred to map-design session per Section 11 — the Labyrinth itself is locked)
+  - `[user 2026-12-12]` The Labyrinth is the approach: a route north of Agustrei Heights leads to it, and through it lies Mt. Ceram, where House Ashland's fortress is built into the mountain. See the atlas (Agustrei Heights).
 - `[OPEN]` Pre- and post-battle specific dialog
 - `[OPEN]` Cultist teams the player fights immediately before the Mt. Ceram pyrokinesis scene
 - `[OPEN]` Reid's eventual Fire-type sanctuary at Mt. Ceram — does it actually get established in-story (post-game / late-game cutaway), or is it left as Reid's stated aspiration with the player understanding it as inevitable?

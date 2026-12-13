@@ -3649,6 +3649,7 @@ The Cormorian common-knowledge view that "House Ashland probably helped assassin
 - ~~`[OPEN]` Trial 2 Badge name~~ — **LOCKED v0.9.9: Smelt** (smelting/forge — Mt. Ceram's volcanic refining, House Ashland). **All 9 Trial Badges now named:** Wraith/T1, Smelt/T2, Haywire/T3, Nonpareil/T4, Firmament/T5, Verdant/T6, Gloaming/T7, Glamour/T8, Upheaval/T9.
 - `[OPEN]` Specific personalities and ages of the three sisters (Rain, Brook, River)
 - `[OPEN]` Trial 2 venue specifics beyond "the Ashland Labyrinth inside Mt. Ceram" (deferred to map-design session per Section 11 — the Labyrinth itself is locked)
+  - `[user 2026-12-12]` The Labyrinth is the approach: a route north of Agustrei Heights leads to it, and through it lies Mt. Ceram, where House Ashland's fortress is built into the mountain. See the atlas (Agustrei Heights).
 - `[OPEN]` Pre- and post-battle specific dialog
 - `[OPEN]` Cultist teams the player fights immediately before the Mt. Ceram pyrokinesis scene
 - `[OPEN]` Reid's eventual Fire-type sanctuary at Mt. Ceram — does it actually get established in-story (post-game / late-game cutaway), or is it left as Reid's stated aspiration with the player understanding it as inevitable?
@@ -4967,6 +4968,13 @@ Thulemore's auction. The Beads are **not sure** what the stone is; they want it 
 to what they are after, and Lord Thulemore's paranoia and security keep them from forcing it. The player undermines the
 heist from under her nose, and she and her acolytes pursue him north through the Ashland Labyrinth to the Ashlands'
 fortress in Mt. Ceram (`docs/ch2_plan.md`). The second Cardinal is `[OPEN]`.
+**How it goes `[user 2026-12-12]`:** the Beads steal the fake and do not realise at once that the real stone was taken
+by someone else (the player). One of the Beads members is caught by Thulemore's retinue, and the Beads Cult suddenly
+becomes public enemy number one to Sir Novan and the other nobles who lead Agustrei Heights. The Beads already hold key
+positions between the city and the Labyrinth, so the player's movements are not covert for long. **Chapter 2 culminates
+with the player facing Amethyst and her attendants alone, as a decoy,** while Cleo carries the shard back to Pelluca
+Valley: the Beads think the player has it. The Beads' base in Agustrei is underground, beneath the city's run-down
+eastern shantytown.
 
 Has NOT yet successfully incarnated Chi-Yu at story start.
 
@@ -9886,6 +9894,11 @@ Gated pacing: **Veddev is sealed** by a shadowy barrier until mid-game, forcing 
   is not closed in Chapter 2, but the player cannot go all the way to Fennilahl.** The Dune Path is to be discussed.
   **The Ashland Labyrinth is the front door** of the Ashlands' fortress in Mt. Ceram: the way in, leading up to the
   fortress itself (`docs/ch2_plan.md`).
+  **Layout `[user 2026-12-12]`:** the city is a mix of very fine houses, a few isolated mansions, and a slightly
+  run-down eastern **shantytown**, beneath which the Beads Cult has secretly built an underground base. **North of the
+  Heights a route leads to the Ashland Labyrinth; through the Labyrinth lies Mt. Ceram itself, and House Ashland's
+  fiery fortress is built into the mountain as their base.** (This supersedes "the Ashland Labyrinth inside Mt. Ceram"
+  as the description of the venue; where the lava-pool room sits is left for the Act III design.)
 - **Mt. Ceram / The Ashlands** `[LOCKED]` — *(east; volcanic badlands)* — holds the **Ashland Labyrinth**: **Trial 2 venue** (Reid Ashland, Fire, Smelt, cap 26) and the lava-pool room that is the backup **Chi-Yu** ritual site (Section 8). "The Ashlands" is the cracked volcanic region around it. DM-fate: **Mt. Ceram**.
 - **Seregmorn Desert** `[LOCKED v0.9.10]` — *(NE frontier; arid)* — the **deep desert**: **Tinkaton-clan** dragon-suppression territory; where **Glaive** pursues the legendary Garchomp and is caught in the sandstorm (the Blackthorn / Blue-Moon-Hermit rescue event, Section 7). Reached via the **Dune Path**.
 - **Tinkaton Lair** `[LOCKED v0.9.10]` — *(far NE, in Seregmorn)* — the **Tinkaton clan's** home (the Tinkatink dragon-slayer bloodline / starter-line lore, Section 6).
