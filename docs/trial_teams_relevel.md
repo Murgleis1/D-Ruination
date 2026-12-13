@@ -9,7 +9,8 @@
 - Items: the user left the open ones to Claude; the picks are below, with the reasons.
 
 The caps were revised on 2026-11-30 (bible/03): 18 / **26 / 34 / 40 / 47 / 54 / 62 / 73 / 84**, then 90 for the Viziers and
-Champion and 100 for the Necropolis Final. The Trial 2–9 teams in bible/10 were locked at the old caps (25 / 31 / 36 / 41 /
+Champion and 100 for the Necropolis Final. **Trial 2's cap became 29 on 2026-12-12** (user; bible 03: the cap is 26 from
+the Wraith Badge until Chapter 1 ends, then 29), so Reid's team below is re-levelled to 27-29. The Trial 2–9 teams in bible/10 were locked at the old caps (25 / 31 / 36 / 41 /
 45 / 50 / 65 / 80) and never had levels for each Pokémon. This doc gives each Pokémon a level and fills in what was open.
 Species, genders, abilities, moves and the items bible/10 had already chosen are unchanged. This doc serves every later
 chapter, and each Trial is built from it when its chapter comes.
@@ -199,12 +200,12 @@ kept as it stands for the unhealed carry-over (user 2026-12-02).**
 
 ## What re-levelling changed, and what it didn't
 
-- **No Pokémon reaches an evolution the bible keeps it from.** Charmeleon (25; evolves at 36) and Zweilous (61; evolves
+- **No Pokémon reaches an evolution the bible keeps it from.** Charmeleon (28; evolves at 36) and Zweilous (61; evolves
   at 64) both stay as they are. Zweilous is the close one: at the old cap of 50 it sat right at its evolution level, and at
   61 it is three levels short of Hydreigon.
 - **Three are still under their natural level, as they were at the old caps:**
-  - Magmar at 25: Magby evolves at 30.
-  - Coalossal at 24: Carkol evolves at 34.
+  - Magmar at 28: Magby evolves at 30.
+  - Coalossal at 27: Carkol evolves at 34.
   - Eelektross at 33: Eelektrik evolves at 39.
 
   Kimaris's Dusclops (17; Duskull evolves at 37) is the built precedent for this, so they're left as they are.
@@ -216,8 +217,8 @@ kept as it stands for the unhealed carry-over (user 2026-12-02).**
 - **Grants that weren't named in the bible's notes** are listed in the tables:
   - Zarude's Power Whip (learns it at 84) and Synthesis (66) at 61.
   - Morpeko's Aura Wheel (55) at 32 (Morpeko replaced Togedemaru, user 2026-12-05).
-  - Coalossal's Heat Crash (35) at 24.
-  - Torkoal's Lava Plume (28) at 24.
+  - Coalossal's Heat Crash (35) at 27.
+  - Torkoal's Lava Plume (28) at 27.
 
   These need no work, since a trainer's party can carry any move. They're listed so they don't surprise anyone at build
   time.
