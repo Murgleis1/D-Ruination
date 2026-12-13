@@ -286,6 +286,18 @@ Sizes are first guesses against Chapter 1 (Pelluca City 80x42 + Harbour 80x33; M
 8. **Shanty dwellings** (side, one story), 2-3: one is the hidden way down.
 9. **The Beads' underground base** (story), 1-2 maps.
 
+### Added by the user (2026-12-13)
+
+- **A guardhouse** (story): the city watch's post, with a cell; where the Beads member caught by Thulemore's retinue is
+  held. One interior.
+- **A market** (side): where the player can buy **vitamins** (Protein, HP Up, Iron, Calcium, Zinc, Carbos) and other
+  goods. Claude's suggestion: open-air stalls on a market street or square in the Heights, so the city feels busy, with
+  one stall for vitamins. (None are sold in Chapter 1; the build's price is 2,500 each, to be checked against Chapter 2's
+  money when the stock is set, stage 7.)
+- **A waterfront** (side): Claude's suggestion: its own small map (~50x25) below the cliffs, reached by a stair down
+  from the Heights and joining the East End along the shore: docks, fishermen, boats. Not a working port for travel
+  (the bible gives Agustrei none).
+
 ### Beyond the city
 
 10. **Route 0, the east end** (~60x30; side): open, but the player can't go all the way to Fennilahl.
