@@ -242,45 +242,71 @@ beside the player; updating the shard table's numbering and the atlas's old Tria
 - **After Chapter 2, the Beads know Nomad Alban's face** as the man who has their stone, though still not what it is.
   That carries into the palace plot.
 
-## Stage 1 proposal: the places (Claude, 2026-12-12; for the user to confirm or cut)
+## The user's answers (2026-12-12, seventh message: the vault)
 
-What the story needs, as maps. Sizes are first guesses, measured against Chapter 1 (Pelluca City 80x42 + Harbour 80x33;
-Mirroh Upper 60x39 + Lower 60x31; Route-sized maps about 60x80).
+- **The stone is kept in a vault in Thulemore's house,** and moved to the auction house only within a few hours of the
+  auction. Novan Thulemore is wily but paranoid, always trying to think three steps ahead. **His risk aversion is why
+  the Beads Cult is struggling to get the shard, even under the sharp direction of Amethyst, who is a good strategist.**
+- **Agustrei will be mocked after most of the city's locations are settled** (no reference art).
 
-**Agustrei Heights (two exterior maps, so each district gets its own tileset and look):**
-| Map | Size | What it holds |
-|---|---|---|
-| Agustrei Heights | ~70x50 | Walled city on the sea cliffs: the fine houses, the Tavern, the auction house, the Braviary landing, a few isolated mansions on the cliff edges (Thulemore's among them). Gates west (Route 0) and north (the route to the Labyrinth). |
-| Agustrei East End (the shantytown) | ~40x40 | The run-down eastern quarter: shacks and sheds; one hides the way down to the Beads' base. |
+## Stage 1: the places (Claude, 2026-12-12; revised after the seventh answers; for the user to confirm or cut)
 
-**Interiors:**
-- **Thulemore manor:** entrance hall, Sir Novan's study, the vault, and Cleo's quarters as his squire.
-- **The auction house:** the hall where the sale is held, and a strongroom behind it.
-- **The Tavern:** merchant and rooms, as every Tavern has; a sparring board can come later.
-- **3-4 fine houses,** for NPCs and side quests (stage 2-3).
-- **One other noble's mansion,** for "the other nobles who lead Agustrei Heights" (the fallout after the heist).
-- **2-3 shanty dwellings,** one of them the hidden entrance.
-- **The Beads' underground base:** 1-2 maps.
+Sizes are first guesses against Chapter 1 (Pelluca City 80x42 + Harbour 80x33; Mirroh Upper 60x39 + Lower 60x31).
+"Story" marks a place the main plot needs; "side" a place for NPCs and side quests.
 
-**Beyond the city:**
-| Map | Size | What it holds |
-|---|---|---|
-| Route 0 (east part) | ~60x30 | Open, but stops short of Fennilahl (what stops it: open). |
-| The route north | ~40x80 | The run-up to the Labyrinth along the edge of the Ashlands; Beads members in key positions; Cleo and Osrid part at its end. |
-| The Ashland Labyrinth | ~60x60, maybe 2 floors | The maze; Osrid leads the pursuers in; the stand against Amethyst and her attendants. |
-| Mt. Ceram (exterior) | ~50x60 | The mountain face and the fortress gate. DM's MtCeram (60x80) may serve as a base. |
-| The Ashland fortress | 2-3 interiors | Entrance hall, the Trial hall (Reid), the family's quarters (the sisters). |
+### Agustrei Heights, outdoors
 
-**Tilesets, recommended:**
-- **The city:** reuse Pelluca's primary (`Cormoria`: grass, paths, water) and make a **new secondary** from Evernahn's
-  unused structures (the large gabled manor, stone walls, fences), **recoloured to a warm coastal palette**, with sea-cliff
-  edges, so Agustrei is clearly not Pelluca. The DM Gastree tileset is an autumn forest village and does not fit.
+1. **Agustrei Heights** (~70x50; story). The walled city on the sea cliffs. In it:
+   - the **Braviary landing**, where Chapter 2 opens;
+   - the **west gate** to Route 0 and the **north gate** to the route north;
+   - a **square** with the **auction house** on it;
+   - the **fine houses**;
+   - the **Thulemore estate**: a walled, guarded mansion on the cliffs (his paranoia shows from the street: guards at the
+     gate, a wall, one way in);
+   - **one other isolated mansion**, of another of the nobles who lead the Heights;
+   - the **Tavern**;
+   - the **street between the manor and the auction house**, which matters because the stone is carried along it a few
+     hours before the sale.
+2. **Agustrei East End** (~40x40; story). The run-down eastern shantytown: shacks, sheds, washing lines; one shack
+   hides the way down to the Beads' base.
+
+### Agustrei Heights, indoors
+
+3. **Thulemore manor** (story), 3-4 maps:
+   - the **entrance hall**;
+   - **Sir Novan's study**;
+   - **Cleo's quarters** (a squire's room near the guard post);
+   - **the vault**, where the stone is kept until the day of the sale.
+4. **The auction house** (story), 2 maps: the **sale hall**, and the **strongroom** where the stone waits for the few
+   hours before it is shown.
+5. **The other noble's mansion** (story or side), 1-2 rooms: where the nobles of the Heights meet after a Beads member
+   is caught.
+6. **The Tavern** (story and side): rest and healing, the merchant, its rooms; a sparring board later.
+7. **Fine houses** (side), 3-4: townsfolk, side quests.
+8. **Shanty dwellings** (side, one story), 2-3: one is the hidden way down.
+9. **The Beads' underground base** (story), 1-2 maps.
+
+### Beyond the city
+
+10. **Route 0, the east end** (~60x30; side): open, but the player can't go all the way to Fennilahl.
+11. **The route north** (~40x80; story): from the north gate along the edge of the Ashlands; Beads members in key
+    positions along it; at its far end Osrid and Cleo part.
+12. **The Ashland Labyrinth** (~60x60, maybe two floors; story): the front door to Mt. Ceram; Osrid leads the pursuers
+    in; the stand against Amethyst and her attendants.
+13. **Mt. Ceram** (~50x60; story): the mountain beyond the Labyrinth, up to the fortress gate.
+14. **The Ashland fortress** (story), 2-3 maps: the entrance hall, the Trial hall (Reid), the family's quarters (Reid's
+    sisters).
+
+### Not new maps
+
+- **Pelluca Valley:** the Chapter 3 opening (the Templar's message, the flight back, Cleo already with Cadmus) uses
+  Chapter 1's maps.
+
+### Tilesets (recommended; the mock comes after the list is settled)
+
+- **The city:** Pelluca's primary (`Cormoria`: grass, paths, water) and a **new secondary** from Evernahn's unused
+  structures (the large gabled manor, stone walls, fences), recoloured to a warm coastal palette, with sea cliffs.
 - **The East End:** its own secondary from Evernahn's ruined brick cottages, sheds, tents and barrels.
-- **The route north, the Labyrinth, Mt. Ceram:** volcanic: ash ground, cracked rock, lava seams. Start from DM's
-  Lavaridge-based tiles for Mt. Ceram, and adapt the Mt. Mirroh cave tiles (recoloured to basalt) for the Labyrinth.
-- **The fortress:** new interior tiles, like the Templar Citadel's rooms.
-
-**Open, to decide with the list:**
-- Where the stone is kept before the sale: Thulemore's vault (the swap happens in the manor) or the auction house's
-  strongroom (the swap happens there). Only one of them needs the deeper build.
-- Whether the user has reference art in mind for Agustrei; otherwise Claude mocks the city first, as with Pelluca.
+- **The route north, the Labyrinth, Mt. Ceram:** volcanic (ash ground, basalt, lava seams); DM's Lavaridge-based tiles
+  as a start for Mt. Ceram; Mt. Mirroh's cave tiles recoloured to basalt for the Labyrinth.
+- **The fortress:** new interior tiles.

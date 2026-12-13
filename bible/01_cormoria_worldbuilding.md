@@ -276,7 +276,10 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
 **Two houses of the southeast `[user 2026-12-12]`** (Chapter 2, `docs/ch2_plan.md`):
 - **House Thulemore** — a **major** noble power of the Concordance, with strong ties to the major merchant guilds
   (which guild `[OPEN]`) and to House Moray. **Sir Novan Thulemore**, a local lord in Agustrei Heights, is extremely
-  paranoid and keeps a great deal of security around his valuables. He holds an auction in Chapter 2.
+  paranoid and keeps a great deal of security around his valuables. He holds an auction in Chapter 2. Wily as well as
+  paranoid, always trying to think three steps ahead: he keeps the stone in **a vault in his house** and moves it to the
+  auction house only **a few hours before the sale** `[user 2026-12-12]`. His risk aversion is why the Beads Cult
+  struggles to get it.
 - **House Zedras** — a **minor** noble house, the second most powerful in the southeast of Cormoria, **in debt to the
   Thulemores**. **Claiomh "Cleo" Zedras**, a young unmarried knight, serves Sir Novan as his **squire** because of that
   debt, and heads security for his auction. A portrait character. **24.** She believes in the tenets of a true
