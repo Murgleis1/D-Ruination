@@ -349,8 +349,13 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   paranoid and keeps a great deal of security around his valuables. He holds an auction in Chapter 2.
 - **House Zedras** — a **minor** noble house, the second most powerful in the southeast of Cormoria, **in debt to the
   Thulemores**. **Claiomh "Cleo" Zedras**, a young unmarried knight, serves Sir Novan as his **squire** because of that
-  debt, and heads security for his auction. A portrait character; she and **Cadmus Umbra** fall in love later in the
-  game.
+  debt, and heads security for his auction. A portrait character. **About 24.** She believes in the tenets of a true
+  Cormorian knight who strives to do the right thing. **Osrid tells her his mission** (not who he is) after a few
+  incidents together; once she sees it is tied to the fate of the whole Empire, she helps him, though it puts her and
+  her family at risk with the Thulemores. **She and Cadmus Umbra (close to 40)**: her ethics and strategic mind give
+  them common ground; an intense initial attraction begins **off-screen** after Osrid sends her back to Pelluca Valley
+  with the shard, and by the start of Chapter 3 she is smitten and he is embarrassed about it. After the events of
+  Ruination they have a family; **their descendants lead to Professor Tenebris** and her relatives `[user 2026-12-12]`.
 
 **Implied other houses** `[OPEN]` — Each Trial Baron (9 total) is associated with a noble house, EXCEPT Nemo Korolev. So at least 8 noble houses exist with type-tradition specialties. We have currently named 8 (Moray, Nightfall, Langerin, Ashland, Raptora, Surge, Alban, Jalviss). With Jalviss destroyed, that leaves 7 active type-tradition houses. The 8th active type-tradition house is yet to be designed when the remaining Trial Baron seats are written.
 
@@ -2256,7 +2261,8 @@ Glaive's Salamence (Blackthorn) eventually obtains Mega Evolution capability. **
 **Public role:**
 - Vizier of Education throughout the Cormorian Empire
 - Empire-era equivalent of Professor Oak/Elm
-- Ancestor of Professor Tenebris (Dreamstone Mysteries)
+- Ancestor of Professor Tenebris (Dreamstone Mysteries), through his family with **Cleo Zedras** after the events of Ruination `[user 2026-12-12]`
+- **Close to 40** during the game `[user 2026-12-12]`. From Chapter 2 on, Cleo Zedras (about 24) is smitten with him, and he is embarrassed by it (bible 01, House Zedras)
 - Latin-shadow naming tradition (Umbra = "shadow"; Tenebris = "darkness") — deliberate family tradition
 - Title "Pokémon Philosopher" rather than "Professor" reflects the pre-modern era
 - A counterweight to Cormorian warrior-Pokémon culture — pushes back against weaponization-thinking even within the Empire's military traditions
@@ -7956,6 +7962,7 @@ House Raptora is the youngest of the five-oldest Houses but became one of the em
 
 - Umbra's family preserves Latin-shadow naming tradition across ~2,000 years
 - Tenebris (Dreamstone Mysteries) is a descendant
+- **Through Cadmus and Cleo Zedras** `[user 2026-12-12]`: after the events of Ruination, Cadmus Umbra and Claiomh "Cleo" Zedras have a family, and their descendants lead all the way to Professor Tenebris and her relatives (House Zedras, bible 01).
 - Tied to scholarly/philosophical lineage
 - **House Umbra's heraldic-symbol Pokemon line is Joustroll/Jousteel** (Water/Steel; full lore in Section 9 — The Joustroll/Jousteel Line). The line is Cormorian-exclusive — no other house, commoner, or foreign trainer has access — and the Umbra family's centuries-long cultivation of this line is what has anchored an Umbra at the Vizier-of-Education role across so much of Cormorian history. Heraldic symbol *and* structural source of the family's political durability across generations.
 - **Cormorian engineered-weapons twin-pair narrative** (Section 9): four absent canonical legendaries (Zacian-Crowned, Zamazenta, Lunala, Solgaleo) have their signature moves repurposed as Cormorian-engineered weapons (Behemoth Blade, Behemoth Bash, Moongeist Beam, Sunsteel Strike) handed to the three starter lines + Tinkaton's Stage-3 Behemoth Bash. The thematic statement: *Cormorian engineering surpasses legendary gifts.* House Umbra's centuries-old Jousteel cultivation is the *living tradition* parallel to this engineering achievement — both are demonstrations of the Cormorian conviction that *partnership and craft can rival cosmic-tier resources.* Where the engineered weapons exist as moves in starter learnsets, House Umbra's contribution exists as the living Joustroll bloodline itself. **Same thematic, different medium.**

@@ -35,8 +35,8 @@ cultists try to stop him reaching Mt. Ceram. Other plot details come later.
 - **The owner:** **Lord Thulemore owns the shard.** He found it far up in the **Seregmorn Desert** during a mining
   survey for a mineral excavation site. He doesn't know what it is; it glows and fits the description of a dreamstone,
   but he thinks it may be **an unknown Mega Stone**, so the auction's list calls it **"Unknown Mega-Stone"**.
-- **How Osrid gets it:** Osrid and Cleo **stumble on the Beads Cult's plot together**, and **Cleo learns about Osrid's
-  true mission from Cadmus Umbra**. She wants to help: she believes it matters more for Vizier Umbra to recover the shards
+- **How Osrid gets it:** Osrid and Cleo **stumble on the Beads Cult's plot together**, and **Cleo learns about the
+  mission Cadmus Umbra gave Osrid** (corrected in the fifth answers: **Osrid** tells her). She wants to help: she believes it matters more for Vizier Umbra to recover the shards
   than for Lord Thulemore to make a petty profit. Out of a sense of justice she helps Osrid undermine the Beads' plan by
   **swapping the stone for a similar fake before the Beads raid the auction house** (or carry out whatever they plan).
 - **The Labyrinth** is like the front door, leading up to the fortress.
@@ -50,8 +50,9 @@ Agustrei / Route 0 / the Labyrinth (19), Houses Thulemore and Zedras with Cleo (
 
 ## The user's answers (2026-12-12, third message)
 
-1. **What Cleo is told.** Cadmus does not tell Cleo who Osrid really is. He tells her **the true mission** he has
-   given Osrid regarding the shards, and **their fears about both cults** and what their plans may be. Cleo has a
+1. **What Cleo is told.** Cleo is not told who Osrid really is. She is told **the true mission** Cadmus has
+   given Osrid regarding the shards, and **their fears about both cults** and what their plans may be (**Osrid tells
+   her**, per the fifth answers). Cleo has a
    strong sense of justice: after Osrid has helped her a few times and proven himself a man of noble character in her
    eyes, she trusts what he says.
 2. **How it turns out** (specifics to be worked out while building the chapter): **the cult steals the fake** and
@@ -82,6 +83,21 @@ superseding "the Labyrinth inside Mt. Ceram"), 10 (the Trial 2 venue note).
   far end, before Mt. Ceram, and Trial 2 follows it.)
 
 This supersedes the third answers' "Chapter 2 culminates with facing Amethyst". Bible 12 corrected.
+
+## The user's answers (2026-12-12, fifth message: corrections and Cleo)
+
+- **Osrid is the one who tells Cleo about his mission,** after they go through a few incidents together in Chapter 2
+  (not Cadmus; earlier entries corrected). Once she understands why he is after the shard, and that it is tied to the
+  fate of the whole Empire, she is motivated to take part and help, **even though it puts her and her family at risk
+  with the Thulemores.**
+- **Why:** Cleo believes in the tenets of a true Cormorian knight who strives to do the right thing.
+- **Cleo and Cadmus:** her strong ethics and strategic mind give her common ground with Cadmus Umbra. **He is close to
+  40; she is about 24.** They have an intense **off-screen** initial attraction **after Osrid sends her back to Pelluca
+  Valley.** By the time Osrid flies back to start Chapter 3, she is already quite smitten with him and **he is
+  embarrassed about it**; that is how strong their chemistry is.
+- **The line:** after the events of Ruination, Cadmus and Cleo have a family, and **their descendants lead all the way
+  to the modern era: Professor Tenebris and her relatives.** (Consistent with the locked Umbra -> Tenebris line,
+  bible 00 and 16.)
 
 ## What the game and the bible already have
 
@@ -142,7 +158,8 @@ This supersedes the third answers' "Chapter 2 culminates with facing Amethyst". 
 3. **Proving himself.** Osrid helps Cleo a few times (the security work, which is also the way to explore the city);
    side quests in between.
 4. **The discovery.** Osrid and Cleo stumble on Amethyst's plot (the shantytown, the base beneath it).
-5. **Cleo is told** the mission and the fears about both cults, by Cadmus; she trusts Osrid by now, and chooses to help.
+5. **Osrid tells Cleo** the mission and the fears about both cults, after a few incidents together; she sees that it is
+   tied to the fate of the whole Empire, and chooses to help, though it puts her and her family at risk with the Thulemores.
 6. **The swap.** They take the real "Unknown Mega-Stone" and leave a similar fake.
 7. **The heist.** The Beads steal the fake. One of them is caught by Thulemore's retinue; the Beads become public enemy
    number one to the nobles of the Heights. In the uproar, Osrid and Cleo head north.
@@ -190,13 +207,12 @@ beside the player; updating the shard table's numbering and the atlas's old Tria
 ### Raised by the answers (2026-12-12)
 
 - **Cleo learns the mission, not the prince.** The bible keeps Osrid's identity known only to Cadmus until Rhydia
-  (~50%). So Cadmus tells Cleo about the shard hunt and Osrid's work for him, and she still knows him as Nomad Alban.
-- **How Cadmus tells her:** in person (he flies in), by letter, or through Osrid.
+  (~50%). Osrid tells Cleo about the shard hunt and his work for Cadmus; she still knows him as Nomad Alban.
+- ~~How Cadmus tells her~~: answered (fifth message). Osrid tells her himself.
 - **What becomes of the fake:** do the Beads steal it, and does Lord Thulemore ever learn his stone was swapped?
   Cleo works against her lord's profit while her house is in his debt; what she risks should show.
 - **How Amethyst learns she was had,** and how she knows to chase Osrid.
-- **Cleo's age:** young and unmarried, with a romance with Cadmus later; worth fixing an age when her character is
-  written. (The bible gives no age for Cadmus either.)
+- ~~Cleo's age~~: answered (fifth message). About 24; Cadmus is close to 40.
 - **Two shards from the Seregmorn Desert:** the Tinkaton Matriarch's shard is also in the deep desert. Thulemore's
   survey there could hint at the clan (a survey party that came back short of men?).
 - **What stops the player on Route 0.**

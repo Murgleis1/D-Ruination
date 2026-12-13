@@ -279,8 +279,13 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   paranoid and keeps a great deal of security around his valuables. He holds an auction in Chapter 2.
 - **House Zedras** — a **minor** noble house, the second most powerful in the southeast of Cormoria, **in debt to the
   Thulemores**. **Claiomh "Cleo" Zedras**, a young unmarried knight, serves Sir Novan as his **squire** because of that
-  debt, and heads security for his auction. A portrait character; she and **Cadmus Umbra** fall in love later in the
-  game.
+  debt, and heads security for his auction. A portrait character. **About 24.** She believes in the tenets of a true
+  Cormorian knight who strives to do the right thing. **Osrid tells her his mission** (not who he is) after a few
+  incidents together; once she sees it is tied to the fate of the whole Empire, she helps him, though it puts her and
+  her family at risk with the Thulemores. **She and Cadmus Umbra (close to 40)**: her ethics and strategic mind give
+  them common ground; an intense initial attraction begins **off-screen** after Osrid sends her back to Pelluca Valley
+  with the shard, and by the start of Chapter 3 she is smitten and he is embarrassed about it. After the events of
+  Ruination they have a family; **their descendants lead to Professor Tenebris** and her relatives `[user 2026-12-12]`.
 
 **Implied other houses** `[OPEN]` — Each Trial Baron (9 total) is associated with a noble house, EXCEPT Nemo Korolev. So at least 8 noble houses exist with type-tradition specialties. We have currently named 8 (Moray, Nightfall, Langerin, Ashland, Raptora, Surge, Alban, Jalviss). With Jalviss destroyed, that leaves 7 active type-tradition houses. The 8th active type-tradition house is yet to be designed when the remaining Trial Baron seats are written.
 
