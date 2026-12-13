@@ -217,9 +217,12 @@ fortress in Mt. Ceram (`docs/ch2_plan.md`). The second Cardinal is `[OPEN]`.
 **How it goes `[user 2026-12-12]`:** the Beads steal the fake and do not realise at once that the real stone was taken
 by someone else (the player). One of the Beads members is caught by Thulemore's retinue, and the Beads Cult suddenly
 becomes public enemy number one to Sir Novan and the other nobles who lead Agustrei Heights. The Beads already hold key
-positions between the city and the Labyrinth, so the player's movements are not covert for long. **Chapter 2 culminates
-with the player facing Amethyst and her attendants alone, as a decoy,** while Cleo carries the shard back to Pelluca
-Valley: the Beads think the player has it. The Beads' base in Agustrei is underground, beneath the city's run-down
+positions between the city and the Labyrinth, so the player's movements are not covert for long. **On the route
+before the Labyrinth, the player tells Cleo he will lead their Beads pursuers into the Labyrinth while she takes what
+they are really after back to Cadmus in Pelluca Valley.** The player faces Amethyst and her attendants alone, as a
+decoy: the Beads think he has it. **Chapter 2's climax is Trial 2** (Reid, the Ashlands' fortress in Mt. Ceram);
+afterwards a Templar's message tells the player to fly back to Pelluca Valley and meet Cadmus before pursuing any new
+leads or Trials `[user 2026-12-12]`. The Beads' base in Agustrei is underground, beneath the city's run-down
 eastern shantytown.
 
 Has NOT yet successfully incarnated Chi-Yu at story start.

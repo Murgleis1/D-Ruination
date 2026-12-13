@@ -71,6 +71,18 @@ Agustrei / Route 0 / the Labyrinth (19), Houses Thulemore and Zedras with Cleo (
 Recorded in the bible: 12 (how the heist goes, the base under the shantytown), 19 (the city's make-up, the way north,
 superseding "the Labyrinth inside Mt. Ceram"), 10 (the Trial 2 venue note).
 
+## The user's answers (2026-12-12, fourth message)
+
+- **The climax is beating Trial 2.** Afterwards **a Templar's message tells Osrid to fly back to Pelluca Valley to
+  meet Cadmus** before pursuing any new leads or Trials.
+- **The parting:** in the run-up to the Labyrinth, before Mt. Ceram and the Ashland fortress, Osrid tells Cleo (who is
+  with him) that **he will lead their Beads pursuers into the Labyrinth** while **she takes what they are really after
+  back to Cadmus in Pelluca Valley**, on Osrid's behalf.
+- (Claude's reading, to confirm: so the stand against Amethyst and her attendants happens in the Labyrinth or at its
+  far end, before Mt. Ceram, and Trial 2 follows it.)
+
+This supersedes the third answers' "Chapter 2 culminates with facing Amethyst". Bible 12 corrected.
+
 ## What the game and the bible already have
 
 - **Chapter 1 ends** with Cadmus sending Osrid by Braviary to **Agustrei Heights**: "a fine place to build ties, and to
@@ -135,8 +147,12 @@ superseding "the Labyrinth inside Mt. Ceram"), 10 (the Trial 2 venue note).
    number one to the nobles of the Heights. In the uproar, Osrid and Cleo head north.
 8. **The route north.** Beads members hold key positions along the way; Osrid's cover doesn't last.
 9. **The Labyrinth.**
-10. **The parting and the stand.** Cleo takes the shard back to Pelluca Valley; Osrid draws Amethyst and her
-    attendants onto himself and faces them alone. **The chapter's climax.**
+10. **The parting** (on the route, before the Labyrinth). Cleo takes the shard back to Cadmus in Pelluca Valley;
+    Osrid leads the pursuers into the Labyrinth.
+11. **The stand.** Amethyst and her attendants, alone, in the Labyrinth (placement to confirm).
+12. **Mt. Ceram and the fortress. Trial 2, the climax.** Reid (his sisters, a first meeting, if wanted). Smelt Badge;
+    the cap rises to 34.
+13. **The close.** A Templar's message: fly back to Pelluca Valley to meet Cadmus (Chapter 3 opens there).
 
 ## Open questions
 
@@ -188,14 +204,11 @@ beside the player; updating the shard table's numbering and the atlas's old Tria
 
 ### Raised by the third answers (2026-12-12)
 
-- **Trial 2 and the chapter's end.** The chapter culminates with the stand against Amethyst. Does Trial 2 (Reid, the
-  fortress) still fall inside Chapter 2, after the stand, or does it open Chapter 3? (The palace plot comes after Trial
-  2 either way.) This also decides whether the whole chapter is played at cap 26.
-- **Where the stand happens:** at the far end of the Labyrinth, at the foot of Mt. Ceram, or at the fortress gates?
-  And where Cleo and Osrid part.
+- ~~Trial 2 and the chapter's end~~: answered (fourth message). Trial 2 is the climax, so the whole chapter is played at cap 26.
+- ~~Where the stand happens~~: answered (fourth message). They part before the Labyrinth; the stand is in the Labyrinth (to confirm).
 - **Amethyst at the cap.** With hard caps, her team can be at most a level over the cap (as Urbanus is, at 27), so "one
   of their strongest leaders" has to show through the team's quality and the fight's shape (her attendants first, with
   or without a heal between), not through levels.
-- **Who Cleo brings the shard to** in Pelluca Valley: Cadmus himself, presumably.
+- ~~Who Cleo brings the shard to~~: answered (fourth message). Cadmus, in Pelluca Valley.
 - **After Chapter 2, the Beads know Nomad Alban's face** as the man who has their stone, though still not what it is.
   That carries into the palace plot.
