@@ -80,16 +80,19 @@ egg moves). Under each source, the Pokémon:
 A trainer's party can carry any move, so a grant needs no engine work. Abilities marked * are the bible's custom
 overrides.
 
-## Trial 2: Reid Ashland (Fire), cap 26 (was 25)
+## Trial 2: Reid Ashland (Fire), cap 29 (was 26, and 25 before that)
+
+Re-levelled +3 on 2026-12-12 (user: Chapter 2's cap goes to 29; bible 03). The checks below were redone at the new
+levels: nothing changes (Torkoal still learns Lava Plume at 28, so at 27 it stays a grant).
 
 | Slot | Pokémon | Level | Ability | Item | Nature; EVs | Moves (how it knows each at this level) | Evolution check |
 |---|---|---|---|---|---|---|---|
-| 1 | Magmar | **25** | Flame Body | Eviolite | IVs 20, no EVs (as Kimaris's) | Flamethrower (TM); Thunderbolt (grant); Focus Blast (TM); Sunny Day (TM) | **under its natural level** (evolves in at 30) |
-| 2 | Coalossal | **24** | Steam Engine | Weakness Policy | IVs 20, no EVs (as Kimaris's) | Rock Slide (TM); Heat Crash (grant (learns it at 35)); Stealth Rock (TM); Rapid Spin (Lv 1) | **under its natural level** (evolves in at 34) |
-| 3 | Charmeleon | **25** | Solar Power | Eviolite | IVs 20, no EVs (as Kimaris's) | Flamethrower (Lv 24); Dragon Pulse (TM); Solar Beam (grant); Roost (grant) | evolves at 36, stays as it is |
-| 4 | Arcanine | **25** | Intimidate | Sitrus Berry | IVs 20, no EVs (as Kimaris's) | Extreme Speed (on evolving); Flare Blitz (Lv 1); Morning Sun (egg move); Snarl (grant) |  |
-| 5 | Torkoal | **24** | Drought | Leftovers | IVs 20, no EVs (as Kimaris's) | Lava Plume (grant (learns it at 28)); Earth Power (TM); Yawn (egg move); Body Press (TM) |  |
-| Ace | Phlegein (shiny Heatran) | **26** | Earth Eater* | Passho Berry | Modest; IVs 31 HP / 31 SpA, the rest 20; 252 HP / 252 SpA / 4 SpD (as Crowley) | Torch Song (grant); Magnet Bomb (grant); Freeze-Dry (grant); Scorching Sands (grant) |  |
+| 1 | Magmar | **28** | Flame Body | Eviolite | IVs 20, no EVs (as Kimaris's) | Flamethrower (TM); Thunderbolt (grant); Focus Blast (TM); Sunny Day (TM) | **under its natural level** (evolves in at 30) |
+| 2 | Coalossal | **27** | Steam Engine | Weakness Policy | IVs 20, no EVs (as Kimaris's) | Rock Slide (TM); Heat Crash (grant (learns it at 35)); Stealth Rock (TM); Rapid Spin (Lv 1) | **under its natural level** (evolves in at 34) |
+| 3 | Charmeleon | **28** | Solar Power | Eviolite | IVs 20, no EVs (as Kimaris's) | Flamethrower (Lv 24); Dragon Pulse (TM); Solar Beam (grant); Roost (grant) | evolves at 36, stays as it is |
+| 4 | Arcanine | **28** | Intimidate | Sitrus Berry | IVs 20, no EVs (as Kimaris's) | Extreme Speed (on evolving); Flare Blitz (Lv 1); Morning Sun (egg move); Snarl (grant) |  |
+| 5 | Torkoal | **27** | Drought | Leftovers | IVs 20, no EVs (as Kimaris's) | Lava Plume (grant (learns it at 28)); Earth Power (TM); Yawn (egg move); Body Press (TM) |  |
+| Ace | Phlegein (shiny Heatran) | **29** | Earth Eater* | Passho Berry | Modest; IVs 31 HP / 31 SpA, the rest 20; 252 HP / 252 SpA / 4 SpD (as Crowley) | Torch Song (grant); Magnet Bomb (grant); Freeze-Dry (grant); Scorching Sands (grant) |  |
 
 ## Trial 3: Manus Surge (Electric), cap 34 (was 31)
 

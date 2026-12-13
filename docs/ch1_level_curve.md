@@ -61,3 +61,25 @@ monotype runs may come later.
 
 Urbanus's ace, Weavile, was Lv 28; the user lowered it to 27 the same day, "just to ease up slightly". The table
 above was run before that change.
+
+## Hard caps, and the cap step at the end of Chapter 1 (2026-12-12)
+
+The tool now models the hard caps (no EXP at or above the cap; a battle's EXP stops at it). Rerun:
+
+```
+Kimaris: cap 18, his ace Lv 18.  Urbanus: cap 26, his ace Lv 27.
+Player                                        Frigibax  Teddiursa  Tinkatink   (at Kimaris / at Urbanus)
+A. Story fights only                          16 / 25   17 / 26    18 / 26
+B. Every trainer                              18 / 26   18 / 26    18 / 26
+C. B plus one round of sparring per half      18 / 26   18 / 26    18 / 26
+D. B plus three rounds of sparring per half   18 / 26   18 / 26    18 / 26
+```
+
+Where a "B" player's starter reaches 26 on Mt. Mirroh: Tinkatink at Lonnie (1F), Teddiursa among the Peak's wild
+Pokémon, Frigibax at Garrick (the Peak). Lowering all of Mt. Mirroh by 3-4 levels only slowed the "A" player (23-25);
+"B" players still reached 26. Raising the cap to 29 during Mt. Mirroh would have put Urbanus (27) under the cap.
+
+**Decided (user 2026-12-12): one more step.** The cap is 26 from the Wraith Badge until **Chapter 1 ends**
+(`FLAG_DR_CHAPTER1_DONE`, set at the fly-off), then **29 until the Smelt Badge**. Mt. Mirroh and Urbanus are unchanged;
+Chapter 2 starts about three levels under its cap; Reid's team goes to 27-29 (`docs/trial_teams_relevel.md`). The step
+is the chapter's end, not Urbanus's defeat, because Baradus (Lv 50) and the slip come after him.

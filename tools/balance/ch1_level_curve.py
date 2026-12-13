@@ -1,7 +1,7 @@
 """Chapter 1's level curve, measured (2026-12-12): what level a player's starter reaches before Kimaris (cap 18) and
 before Urbanus (cap 26), for each starter, from the game's own numbers: every trainer's team (trainers.party), the
 wild tables, base EXP yields and growth rates (species_info), and the EXP code as built (battle_script_commands.c:
-yield x level / 6; no trainer bonus; the scaling table; the soft cap of caps.c, the new game's default; catch EXP).
+yield x level / 6; no trainer bonus; the scaling table; the hard caps of caps.c (user 2026-12-12); catch EXP).
 Prints a report; changes nothing. Usage: python3 tools/balance/ch1_level_curve.py"""
 import glob, json, os, re
 C = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'codebase'))
@@ -65,13 +65,11 @@ def wild_avg(mapc):
     return [(s, l, wt / sum(w)) for (s, l), wt in zip(mons, w)]
 
 # ---- the EXP code --------------------------------------------------------------------------------------------------
-SOFT_DOWN = [4, 3, 2, 2, 2]; UP = [16, 16, 12, 10, 6]
+UP = [16, 16, 12, 10, 6]
 def soft(level, cap, v):
-    if level < cap:
-        d = cap - level
-        return v + v // UP[min(d, 4)]
-    d = level - cap
-    return v - v // SOFT_DOWN[min(d, 4)]
+    # hard caps (user 2026-12-12; caps.c GetSoftLevelCapExpValue): the EXP-up bonus below the cap, nothing at or above it
+    if level >= cap: return 0
+    return v + v // UP[min(cap - level, 4)]
 
 def yld(foe):
     if foe in YIELD: return YIELD[foe]
@@ -92,6 +90,8 @@ class Mon:
         return n
     def beat(self, foe, flv, cap, share=False):
         self.exp += gain(foe, flv, self.level, cap, share)
+    def clamp(self, cap):   # battle_script_commands.c: a battle's EXP stops exactly at the cap
+        self.exp = min(self.exp, exp_for(self.growth, cap))
 
 # ---- Chapter 1, in story order -------------------------------------------------------------------------------------
 REQUIRED = {  # fights that stand in the story's way (bible 20 and the maps); the rest are optional
@@ -136,7 +136,7 @@ def run(starter, style):
                 if style['required_only'] and what not in REQUIRED: continue
                 for sp, lv in TEAMS[what]:
                     f = style['share']
-                    mon.exp += round(f * gain(sp, lv, mon.level, cap) + (1 - f) * gain(sp, lv, mon.level, cap, True))
+                    mon.exp += round(f * gain(sp, lv, mon.level, cap) + (1 - f) * gain(sp, lv, mon.level, cap, True)); mon.clamp(cap)
             elif kind == 'wild':
                 for _ in range(style['wild_kos'] + style['catches']):
                     tot = 0
@@ -144,13 +144,13 @@ def run(starter, style):
                         lv = int(lv)
                         f = style['share']
                         tot += w * (f * gain(sp, lv, mon.level, cap) + (1 - f) * gain(sp, lv, mon.level, cap, True))
-                    mon.exp += round(tot)
+                    mon.exp += round(tot); mon.clamp(cap)
             elif kind == 'spar':
                 for _ in range(style['spar_rounds']):
                     for k in SPARS:
                         for sp, lv in TEAMS['TRAINER_DR_SPAR_%s_%d' % (k, what)]:
                             f = style['share']
-                            mon.exp += round(f * gain(sp, lv, mon.level, cap) + (1 - f) * gain(sp, lv, mon.level, cap, True))
+                            mon.exp += round(f * gain(sp, lv, mon.level, cap) + (1 - f) * gain(sp, lv, mon.level, cap, True)); mon.clamp(cap)
         out['end cap %d' % cap] = mon.level
     return out
 

@@ -97,7 +97,7 @@ This supersedes the third answers' "Chapter 2 culminates with facing Amethyst". 
   MtCeram_Caves, MtCeram_Peak, CeramBaseCamp, AncientCeram. Pelluca was rebuilt from scratch at 80x60 on a converted
   tileset; Agustrei, with an auction house, a lord's residence and a vault, will need the same scale of work.
 - **The Ashland Labyrinth** (bible 10, 19): House Ashland's subterranean fortress inside Mt. Ceram, the Trial 2 venue
-  (Reid Ashland, Fire, Smelt, cap 26); its deepest room, the lava pool, is Chi-Yu's Leyline point, which the Ashlands
+  (Reid Ashland, Fire, Smelt, cap 29 since 2026-12-12; was 26); its deepest room, the lava pool, is Chi-Yu's Leyline point, which the Ashlands
   guard without knowing. Venue specifics are open.
 - **The Beads Cult** (bible 12): Goma's cult; women for the most part; ranks Acolyte and Bishop, and the **Beads
   Cardinal** (a woman, blindfolded, already built in the game as `TRAINER_CLASS_BEADS_CARDINAL`, unused). Its funding
@@ -126,9 +126,10 @@ This supersedes the third answers' "Chapter 2 culminates with facing Amethyst". 
 3. **Rank order.** The post-Trial 2 palace plot (Goma's Operation 1) is led on the ground by a **Bishop**; a Cardinal
    here, first, puts the higher rank before the lower one. Either the palace plot gets a Cardinal (or Goma) too, or
    the escalation is carried by scale, not rank.
-4. **The level cap.** The cap is already 26 after the Wraith Badge, and the player reaches Urbanus at 26. **All of
-   Chapter 2 is played at cap 26**, so the lead gains nothing all chapter. The chapter's growth has to be breadth: new
-   species around Agustrei and the Ashlands, raised to 26 through the Exp. Share, and new moves and items.
+4. **The level cap. Settled (user 2026-12-12): the cap is 26 until Chapter 1 ends, then 29 for Chapter 2 and
+   Trial 2** (bible 03; `docs/ch1_level_curve.md`); Reid's team goes to 27-29. Before that: the cap was already 26 after the Wraith Badge, and the player reached Urbanus at 26, so
+   all of Chapter 2 would have been played at the cap, and the lead would have gained nothing all chapter.
+   Now Chapter 2 starts about three levels under its cap, and new species can be raised alongside.
 5. **Merchant-guild ties.** If the Thulemores' guild is Sylphon & Stone, that explains how the Beads know the catalogue,
    but the guild must not be exposed this early. If it is Amber-Letz (Vandras's family's guild), it plants that name.
 6. **The atlas still describes the old Trial 2 approach** (a northern Shadowmarsh side-route while Veddev is sealed).
@@ -181,7 +182,7 @@ Answers are recorded here when given.
 7. **Who knows it is a Shard.** Recommendation: nobody but Osrid; the catalogue calls it a dreamstone of rare clarity,
    and the Cardinal wants it as a strong dreamstone for Chi-Yu (keeps the bible's secrecy rule).
 
-**Can wait (noted, not urgent):** cap 26 for the whole chapter (recommendation: keep it; growth through new species);
+**Can wait (noted, not urgent):** ~~cap 26 for the whole chapter~~ (settled: 29 from Chapter 2's start);
 Glaive's G2 in this chapter or not; Reid's sisters met here (the bible recommends it); which guild the Thulemores are
 tied to; Cardinal vs Bishop rank order; whether this chase seeds Goma's later choice of Mt. Ceram; whether Cleo fights
 beside the player; updating the shard table's numbering and the atlas's old Trial 2 route.
@@ -204,9 +205,9 @@ beside the player; updating the shard table's numbering and the atlas's old Tria
 
 ### Raised by the third answers (2026-12-12)
 
-- ~~Trial 2 and the chapter's end~~: answered (fourth message). Trial 2 is the climax, so the whole chapter is played at cap 26.
+- ~~Trial 2 and the chapter's end~~: answered (fourth message). Trial 2 is the climax. (The cap for Chapter 2 is now 29.)
 - ~~Where the stand happens~~: answered (fourth message). They part before the Labyrinth; the stand is in the Labyrinth (to confirm).
-- **Amethyst at the cap.** With hard caps, her team can be at most a level over the cap (as Urbanus is, at 27), so "one
+- **Amethyst at the cap.** With hard caps (29 in Chapter 2), her team should sit around 27-28, under Reid, so "one
   of their strongest leaders" has to show through the team's quality and the fight's shape (her attendants first, with
   or without a heal between), not through levels.
 - ~~Who Cleo brings the shard to~~: answered (fourth message). Cadmus, in Pelluca Valley.

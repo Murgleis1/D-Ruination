@@ -7,12 +7,14 @@
 
 u32 GetCurrentLevelCap(void)
 {
-    // Dreamstone Ruination: the nine Trials' caps (user 2026-11-30; bible 03, the Trial level cap structure). A Trial's
-    // cap holds until its stamp is won; after the ninth, 90 for the Vizier Gauntlet and the Champion, then none (100).
+    // Dreamstone Ruination: the nine Trials' caps (user 2026-11-30; bible 03, the Trial level cap structure), with one
+    // story step (Chapter 1's end, user 2026-12-12). A Trial's cap holds until its stamp is won; after the ninth, 90 for the Vizier Gauntlet and the Champion, then none (100).
     static const u32 sLevelCapFlagMap[][2] =
     {
         {FLAG_BADGE01_GET, 18},     // Wraith (Kimaris)
-        {FLAG_BADGE02_GET, 26},     // Smelt (Reid)
+        {FLAG_DR_CHAPTER1_DONE, 26}, // Mt. Mirroh and Urbanus, to the end of Chapter 1 (user 2026-12-12: raised at the end
+                                     // of the chapter, not at Urbanus's defeat, so Baradus and the slip cannot lift a team past 26)
+        {FLAG_BADGE02_GET, 29},     // Smelt (Reid): Chapter 2 (user 2026-12-12: "add to that cap"; was 26)
         {FLAG_BADGE03_GET, 34},     // Haywire (Manus)
         {FLAG_BADGE04_GET, 40},     // Nonpareil (Simone)
         {FLAG_BADGE05_GET, 47},     // Firmament (Falco)
