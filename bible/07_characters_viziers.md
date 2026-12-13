@@ -144,7 +144,7 @@ Glaive's Salamence (Blackthorn) eventually obtains Mega Evolution capability. **
 - Vizier of Education throughout the Cormorian Empire
 - Empire-era equivalent of Professor Oak/Elm
 - Ancestor of Professor Tenebris (Dreamstone Mysteries), through his family with **Cleo Zedras** after the events of Ruination `[user 2026-12-12]`
-- **Close to 40** during the game `[user 2026-12-12]`. From Chapter 2 on, Cleo Zedras (about 24) is smitten with him, and he is embarrassed by it (bible 01, House Zedras)
+- **44 at the start of the game** `[user 2026-12-12]`: the same age as Eldred and Pierra (34 when Eldred was assassinated). **Unmarried**, though he is thought handsome: his high position, his duties and his larger-than-life standing throughout the Empire (the four Viziers are the most powerful people in the Empire after the Emperor or Empress and their consort) mean he has simply never met the right woman, which is unlucky. From Chapter 2 on, Cleo Zedras (24) is smitten with him, and he is embarrassed by it (bible 01, House Zedras)
 - Latin-shadow naming tradition (Umbra = "shadow"; Tenebris = "darkness") — deliberate family tradition
 - Title "Pokémon Philosopher" rather than "Professor" reflects the pre-modern era
 - A counterweight to Cormorian warrior-Pokémon culture — pushes back against weaponization-thinking even within the Empire's military traditions

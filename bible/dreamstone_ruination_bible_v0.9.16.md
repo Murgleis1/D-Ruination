@@ -349,11 +349,15 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   paranoid and keeps a great deal of security around his valuables. He holds an auction in Chapter 2.
 - **House Zedras** — a **minor** noble house, the second most powerful in the southeast of Cormoria, **in debt to the
   Thulemores**. **Claiomh "Cleo" Zedras**, a young unmarried knight, serves Sir Novan as his **squire** because of that
-  debt, and heads security for his auction. A portrait character. **About 24.** She believes in the tenets of a true
+  debt, and heads security for his auction. A portrait character. **24.** She believes in the tenets of a true
   Cormorian knight who strives to do the right thing. **Osrid tells her his mission** (not who he is) after a few
   incidents together; once she sees it is tied to the fate of the whole Empire, she helps him, though it puts her and
-  her family at risk with the Thulemores. **She and Cadmus Umbra (close to 40)**: her ethics and strategic mind give
-  them common ground; an intense initial attraction begins **off-screen** after Osrid sends her back to Pelluca Valley
+  her family at risk with the Thulemores. **She and Cadmus Umbra (44)**, a May-December romance: her ethics and strategic
+  mind give them a lot in common, and their chemistry is very high. In Cormorian society it is rare for a woman to pass 25
+  without a partner, but at 24 Cleo is not treated as an old maid; being a knight is what is unusual about her, even in a
+  society where men and women are essentially equals. She doesn't say it outright, but she is attracted to the idea of
+  an older partner with more experience of life; Cadmus, like most men, is naturally drawn to women a bit younger than
+  him, though not usually as young as Cleo. **Osrid is their unintentional matchmaker.** an intense initial attraction begins **off-screen** after Osrid sends her back to Pelluca Valley
   with the shard, and by the start of Chapter 3 she is smitten and he is embarrassed about it. After the events of
   Ruination they have a family; **their descendants lead to Professor Tenebris** and her relatives `[user 2026-12-12]`.
 
@@ -1925,6 +1929,7 @@ Early in the game, **Eden** (Paldean thief, Beads Cult recruit) steals the start
 **Empress Pierra Cormoria I** — the woman two men loved, the woman who outlives them both `[LOCKED]`
 - Direct descendant of the Cormoria royal line; the founder-monarch of this dynastic branch (hence "I")
 - Mother of Osrid and Rhydia
+- **Ages `[user 2026-12-12]`:** Eldred, Pierra and Cadmus Umbra were the same age. Osrid and Rhydia were born when Eldred was 24; he was 34 when he was assassinated, and so was Cadmus. At the start of the game Pierra and Cadmus are 44, and the twins 20.
 - **Was loved by two men in her generation: Eldred Nightfall and Silas Moray.** Eldred won her; they married and had two children. Silas watched from outside the family he wanted. This unrequited-love wound is the *original* injury in Silas Moray's life and the predicate for everything that comes after (Section 7 — Silas).
 - Relied heavily on her late husband Eldred for political strategy and empire management
 - After Eldred's assassination she became gradually overwhelmed by grief and **retreated to the royal Secret Villa** (Section 2 — Royal Secret Villa) — a secluded family estate physically far from the imperial capital and *geographically near House Moray's estate.* She has lived in self-imposed seclusion there for most of the 10 years since Eldred's assassination.
@@ -2262,7 +2267,7 @@ Glaive's Salamence (Blackthorn) eventually obtains Mega Evolution capability. **
 - Vizier of Education throughout the Cormorian Empire
 - Empire-era equivalent of Professor Oak/Elm
 - Ancestor of Professor Tenebris (Dreamstone Mysteries), through his family with **Cleo Zedras** after the events of Ruination `[user 2026-12-12]`
-- **Close to 40** during the game `[user 2026-12-12]`. From Chapter 2 on, Cleo Zedras (about 24) is smitten with him, and he is embarrassed by it (bible 01, House Zedras)
+- **44 at the start of the game** `[user 2026-12-12]`: the same age as Eldred and Pierra (34 when Eldred was assassinated). **Unmarried**, though he is thought handsome: his high position, his duties and his larger-than-life standing throughout the Empire (the four Viziers are the most powerful people in the Empire after the Emperor or Empress and their consort) mean he has simply never met the right woman, which is unlucky. From Chapter 2 on, Cleo Zedras (24) is smitten with him, and he is embarrassed by it (bible 01, House Zedras)
 - Latin-shadow naming tradition (Umbra = "shadow"; Tenebris = "darkness") — deliberate family tradition
 - Title "Pokémon Philosopher" rather than "Professor" reflects the pre-modern era
 - A counterweight to Cormorian warrior-Pokémon culture — pushes back against weaponization-thinking even within the Empire's military traditions

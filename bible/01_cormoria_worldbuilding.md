@@ -279,11 +279,15 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   paranoid and keeps a great deal of security around his valuables. He holds an auction in Chapter 2.
 - **House Zedras** — a **minor** noble house, the second most powerful in the southeast of Cormoria, **in debt to the
   Thulemores**. **Claiomh "Cleo" Zedras**, a young unmarried knight, serves Sir Novan as his **squire** because of that
-  debt, and heads security for his auction. A portrait character. **About 24.** She believes in the tenets of a true
+  debt, and heads security for his auction. A portrait character. **24.** She believes in the tenets of a true
   Cormorian knight who strives to do the right thing. **Osrid tells her his mission** (not who he is) after a few
   incidents together; once she sees it is tied to the fate of the whole Empire, she helps him, though it puts her and
-  her family at risk with the Thulemores. **She and Cadmus Umbra (close to 40)**: her ethics and strategic mind give
-  them common ground; an intense initial attraction begins **off-screen** after Osrid sends her back to Pelluca Valley
+  her family at risk with the Thulemores. **She and Cadmus Umbra (44)**, a May-December romance: her ethics and strategic
+  mind give them a lot in common, and their chemistry is very high. In Cormorian society it is rare for a woman to pass 25
+  without a partner, but at 24 Cleo is not treated as an old maid; being a knight is what is unusual about her, even in a
+  society where men and women are essentially equals. She doesn't say it outright, but she is attracted to the idea of
+  an older partner with more experience of life; Cadmus, like most men, is naturally drawn to women a bit younger than
+  him, though not usually as young as Cleo. **Osrid is their unintentional matchmaker.** an intense initial attraction begins **off-screen** after Osrid sends her back to Pelluca Valley
   with the shard, and by the start of Chapter 3 she is smitten and he is embarrassed about it. After the events of
   Ruination they have a family; **their descendants lead to Professor Tenebris** and her relatives `[user 2026-12-12]`.
 

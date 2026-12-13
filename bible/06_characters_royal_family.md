@@ -9,6 +9,7 @@
 **Empress Pierra Cormoria I** — the woman two men loved, the woman who outlives them both `[LOCKED]`
 - Direct descendant of the Cormoria royal line; the founder-monarch of this dynastic branch (hence "I")
 - Mother of Osrid and Rhydia
+- **Ages `[user 2026-12-12]`:** Eldred, Pierra and Cadmus Umbra were the same age. Osrid and Rhydia were born when Eldred was 24; he was 34 when he was assassinated, and so was Cadmus. At the start of the game Pierra and Cadmus are 44, and the twins 20.
 - **Was loved by two men in her generation: Eldred Nightfall and Silas Moray.** Eldred won her; they married and had two children. Silas watched from outside the family he wanted. This unrequited-love wound is the *original* injury in Silas Moray's life and the predicate for everything that comes after (Section 7 — Silas).
 - Relied heavily on her late husband Eldred for political strategy and empire management
 - After Eldred's assassination she became gradually overwhelmed by grief and **retreated to the royal Secret Villa** (Section 2 — Royal Secret Villa) — a secluded family estate physically far from the imperial capital and *geographically near House Moray's estate.* She has lived in self-imposed seclusion there for most of the 10 years since Eldred's assassination.

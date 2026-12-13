@@ -91,13 +91,25 @@ This supersedes the third answers' "Chapter 2 culminates with facing Amethyst". 
   fate of the whole Empire, she is motivated to take part and help, **even though it puts her and her family at risk
   with the Thulemores.**
 - **Why:** Cleo believes in the tenets of a true Cormorian knight who strives to do the right thing.
-- **Cleo and Cadmus:** her strong ethics and strategic mind give her common ground with Cadmus Umbra. **He is close to
-  40; she is about 24.** They have an intense **off-screen** initial attraction **after Osrid sends her back to Pelluca
+- **Cleo and Cadmus:** her strong ethics and strategic mind give her common ground with Cadmus Umbra. **He is 44; she is
+  24** (sixth message). They have an intense **off-screen** initial attraction **after Osrid sends her back to Pelluca
   Valley.** By the time Osrid flies back to start Chapter 3, she is already quite smitten with him and **he is
   embarrassed about it**; that is how strong their chemistry is.
 - **The line:** after the events of Ruination, Cadmus and Cleo have a family, and **their descendants lead all the way
   to the modern era: Professor Tenebris and her relatives.** (Consistent with the locked Umbra -> Tenebris line,
   bible 00 and 16.)
+
+## The user's answers (2026-12-12, sixth message: the ages)
+
+- **Cadmus was the same age as Eldred and Pierra.** Osrid and Rhydia were born as twins when Eldred was 24; he was 34
+  when he was assassinated, and so was Cadmus. **So Cadmus is 44 now**, and unmarried though he is thought handsome:
+  with his high position, his duties and his larger-than-life standing (the four Viziers are the most powerful people in
+  the Empire after the Emperor or Empress and their consort), he has simply never met the right woman, which is unlucky.
+- **Cleo is only 24.** In Cormorian society it is rare for a woman to pass 25 without a partner, but she is not treated
+  as an old maid; being a knight is what is unusual about her, even where men and women are essentially equals.
+- **A May-December romance:** they have a lot in common and very high chemistry. Cleo doesn't say it outright, but she
+  is attracted to the idea of an older partner with more experience of life; Cadmus, like most men, is naturally drawn
+  to women a bit younger than him, though not usually as young as Cleo. **Osrid is their unintentional matchmaker.**
 
 ## What the game and the bible already have
 
@@ -212,7 +224,7 @@ beside the player; updating the shard table's numbering and the atlas's old Tria
 - **What becomes of the fake:** do the Beads steal it, and does Lord Thulemore ever learn his stone was swapped?
   Cleo works against her lord's profit while her house is in his debt; what she risks should show.
 - **How Amethyst learns she was had,** and how she knows to chase Osrid.
-- ~~Cleo's age~~: answered (fifth message). About 24; Cadmus is close to 40.
+- ~~Cleo's age~~: answered. 24; Cadmus is 44 (sixth message).
 - **Two shards from the Seregmorn Desert:** the Tinkaton Matriarch's shard is also in the deep desert. Thulemore's
   survey there could hint at the clan (a survey party that came back short of men?).
 - **What stops the player on Route 0.**
