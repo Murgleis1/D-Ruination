@@ -322,3 +322,48 @@ Sizes are first guesses against Chapter 1 (Pelluca City 80x42 + Harbour 80x33; M
 - **The route north, the Labyrinth, Mt. Ceram:** volcanic (ash ground, basalt, lava seams); DM's Lavaridge-based tiles
   as a start for Mt. Ceram; Mt. Mirroh's cave tiles recoloured to basalt for the Labyrinth.
 - **The fortress:** new interior tiles.
+
+## Agustrei Heights: the template survey (Claude, 2026-12-13; user: "follow the process you used for Pelluca ... come up with the ideal layout based on an existing map in Crown, Odyssey, MonoMyth or Ghost Grey")
+
+**Surveyed:** every outdoor map typed TOWN or CITY in the four ROMs (`tools/agustrei/survey_fr.py` for the FireRed
+hacks, `survey_mm.py` for MonoMyth; contact sheets via `sheet.py`), plus MonoMyth's Watercress Port and Wood Avens.
+- **Crown:** Seaside City 60x54 (harbour market town), Lockholme 72x44 (walled, moated capital), Villamton Hamlet
+  (cathedral on a moat island), Everbloom Town. The other "towns" are unused FireRed leftovers.
+- **Odyssey:** island and cliff villages (Fibernia, Varley, Talrega, Charon, Gorenil...), no cities.
+- **Ghost Grey:** greyscale Kanto remakes; its Saffron (66x55) is fully walled with four gatehouses. No colour.
+- **MonoMyth:** Fort Elderflower 60x76 (fortress terraces), Speedwell 62x78 (a town climbing terraced cliffs), modern
+  cities (Edelweiss, New Old Bay), Port Ginseng's docks, Watercress Port (town above a cliff, docks below).
+
+Sheet: `assets/agustrei_reference/candidates.png` (A Seaside City, B Lockholme, C Speedwell, D Fort Elderflower,
+E Watercress Port).
+
+**Recommended template: Crown's Seaside City, mirrored left to right.** The region map puts Agustrei on a headland with
+Route 0 coming from the west, the road north leaving from the north-west and the sea to the south and east; Seaside
+City has its sea west and south, so mirrored it lines up. It already has most of Agustrei's program in the right
+relationships:
+- walls round the town, a fountain square at the centre, a civic hall on the square;
+- a market terrace of striped stalls on its own street;
+- a watchtower by the north road (the guardhouse);
+- a walled garden with a single gate on the cliff edge over the sea (the Thulemore estate);
+- docks at the foot with stairs down (the waterfront), and a bridge across an inlet (east once mirrored: toward the East
+  End).
+
+Overlay: `assets/agustrei_reference/template_seaside_mirrored_annotated.png` (mirrored tile coordinates):
+1 north gate (route north); 2 guardhouse (the watchtower); 3 Thulemore estate (the walled garden, enlarged into manor
+grounds); 4 auction house (the large building south-west of the square); 5 the square; 6 the market; 7 the Tavern (the
+half-timbered hall on the square); 8 fine houses; 9 the other noble's mansion; 10 the Braviary landing (open ground by
+the north gate); 11 the west gate (Route 0); 12 the bridge to the East End; 13 stairs down to the waterfront. Yellow:
+the stone's route, estate gate down the main street and across the square to the auction house (the hall and the
+auction house were swapped so that the route is a real walk, not three steps).
+
+**What changes from the template (for the mock):**
+- **"Heights":** the town is raised onto cliffs. The docks become a retaining wall over the sea, as at Pelluca, and the
+  stairs become warps to the waterfront map (Pelluca's split climb).
+- **The estate** grows into a manor with grounds (the fountain garden kept as its garden), one guarded gate.
+- **The other mansion** (9) is walled off on its own so it reads as isolated.
+- **Tiles:** Agustrei's own warm coastal look (Evernahn structures recoloured, sea cliffs), not Crown's tiles; Crown's
+  map is the plan, as Watercress was for Pelluca Harbour.
+- **Size:** 60x54, close to the ~70x50 guessed above.
+
+Alternatives, if the user prefers: **Lockholme** for a grander walled capital (gatehouse, canal blocks) with less market
+life; **Speedwell** for a town stepping up terraced cliffs (the most literal "Heights"), but a desert village, not a city.
