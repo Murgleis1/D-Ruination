@@ -6,6 +6,7 @@ import frlib as F, frrender as R
 from PIL import Image
 import numpy as np
 name, outd = sys.argv[1], sys.argv[2]; os.makedirs(outd, exist_ok=True)
+TYPES = tuple(int(t) for t in (sys.argv[3] if len(sys.argv) > 3 else "1,2").split(","))
 ROM = F.ROM
 gt = F.off(F.u32(0x5524C))
 groups = []
@@ -35,7 +36,7 @@ for gi, g in enumerate(groups):
         L = F.layout(F.u32(h))
         if not L: continue
         mtype = ROM[h + 0x17]; ms = ROM[h + 0x14]
-        if mtype not in (1, 2): continue
+        if mtype not in TYPES: continue
         rows.append(dict(g=gi, m=mi, w=L['w'], h=L['h'], type=mtype, mapsec=ms, name=mapsec_name(ms), layout=hex(L['addr'])))
         img = R.render(L)
         Image.fromarray(img).resize((L['w'] * 4, L['h'] * 4), Image.BOX).save('%s/%s_%d_%d.png' % (outd, name, gi, mi))

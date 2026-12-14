@@ -337,7 +337,7 @@ hacks, `survey_mm.py` for MonoMyth; contact sheets via `sheet.py`), plus MonoMyt
 Sheet: `assets/agustrei_reference/candidates.png` (A Seaside City, B Lockholme, C Speedwell, D Fort Elderflower,
 E Watercress Port).
 
-**Recommended template: Crown's Seaside City, mirrored left to right.** The region map puts Agustrei on a headland with
+**Approved (user 2026-12-13, "lets do it"): Crown's Seaside City, mirrored left to right, with the overlay's placements.** The region map puts Agustrei on a headland with
 Route 0 coming from the west, the road north leaving from the north-west and the sea to the south and east; Seaside
 City has its sea west and south, so mirrored it lines up. It already has most of Agustrei's program in the right
 relationships:
@@ -367,3 +367,24 @@ auction house were swapped so that the route is a real walk, not three steps).
 
 Alternatives, if the user prefers: **Lockholme** for a grander walled capital (gatehouse, canal blocks) with less market
 life; **Speedwell** for a town stepping up terraced cliffs (the most literal "Heights"), but a desert village, not a city.
+
+## The East End and the waterfront: template survey (Claude, 2026-12-13, after the user approved Seaside City)
+
+**Surveyed further:** every map typed ROUTE or OCEAN ROUTE in Crown, Odyssey and Ghost Grey, and every ROUTE map in
+MonoMyth (`tools/agustrei/survey_fr.py ... 3,6`, `survey_mm_routes.py`, `sheet2.py`, `half_fr.py`), because slums and
+docks are often typed as routes. Crown's maps beside Seaside City (two Outskirts, the Cove, the Beach) are wooded routes
+and beaches; Ghost Grey's Saffron back alleys and Vermilion are modern and greyscale; Odyssey's Underground City renders
+with missing tiles; MonoMyth's Port Ginseng is a canal town. **None of the four games has a true slum**, so the East
+End takes its layout from the closest settlement and its run-down look from Evernahn's ruined cottages.
+
+Sheets: `assets/agustrei_reference/waterfront_candidates.png`, `east_end_candidates.png`.
+
+**Waterfront, recommended: Crown's Seaside City docks (the template's own), set at the foot of a cliff with a stair
+down, as MonoMyth's Mandrake City reaches its shore.** Wooden boardwalk docks with barrels and crates on stilts, the
+town's wall above: it continues the city's template, and it looks nothing like Pelluca's stone quay (which came from
+Watercress). The shore runs east under the cliffs toward the East End.
+
+**East End, recommended: MonoMyth's Old Bay Island settlement** (header 0x86D9DC, the timber shacks, sheds, fences and
+laundry posts on a headland above the sea), made run-down with Evernahn's ruined brick cottages, sheds, tents and
+barrels. MonoMyth's Wormwood Borough (dark timber huts packed round a lane) is the alternative for a denser, gloomier
+quarter; Old Pueblo (adobe terraces) doesn't fit.
