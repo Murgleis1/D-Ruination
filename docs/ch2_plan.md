@@ -419,3 +419,16 @@ is mocked.)
 - Unchanged from the template: the north gate (1) and the watchtower (2, the guardhouse), the market (6), the square (5),
   the Tavern (7, the hall on the square), the auction house (4), houses (8), the other mansion (9), the west gate (11).
 - Not yet: the other mansion's own wall; the sea corners' rock edges where the terraces meet the water.
+
+## The waterfront: art mock v1 (Claude, 2026-12-13)
+
+`assets/agustrei_reference/mock_waterfront_v1.png` (60x12); the two maps joined: `mock_heights_and_waterfront_v1.png`;
+script `tools/art/agustrei/waterfront_mock.py`. The mirrored template's own bottom rows: the stone quay face at the
+cliff foot with its drains, the stair (x12-14) where the Heights' main stair comes down, the great boardwalk on its
+pilings. Added: a narrow walk east along the foot that crosses the inlet's mouth (open water under the Heights' bridge)
+as a timber jetty on pilings to the east edge, toward the East End; Crown's rowboats moored; crates and barrels.
+Fishermen and dockhands come in stage 2.
+
+**Open for the East End mock:** its art. With Old Town as the template (a warren of walled alleys), either Old Town's
+own art (MonoMyth's grey brick, barred windows, wooden doors, notices, as in the user's screenshots) or Evernahn's
+ruined brick cottages, sheds and tents (the earlier plan, made when Old Bay was the template).
