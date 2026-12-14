@@ -379,12 +379,19 @@ End takes its layout from the closest settlement and its run-down look from Ever
 
 Sheets: `assets/agustrei_reference/waterfront_candidates.png`, `east_end_candidates.png`.
 
-**Waterfront, recommended: Crown's Seaside City docks (the template's own), set at the foot of a cliff with a stair
+**Waterfront, approved (user 2026-12-13, "I like your recommendations"): Crown's Seaside City docks (the template's own), set at the foot of a cliff with a stair
 down, as MonoMyth's Mandrake City reaches its shore.** Wooden boardwalk docks with barrels and crates on stilts, the
 town's wall above: it continues the city's template, and it looks nothing like Pelluca's stone quay (which came from
 Watercress). The shore runs east under the cliffs toward the East End.
 
-**East End, recommended: MonoMyth's Old Bay Island settlement** (header 0x86D9DC, the timber shacks, sheds, fences and
+**East End, approved (user 2026-12-13): MonoMyth's Old Bay Island settlement** (header 0x86D9DC, the timber shacks, sheds, fences and
 laundry posts on a headland above the sea), made run-down with Evernahn's ruined brick cottages, sheds, tents and
 barrels. MonoMyth's Wormwood Borough (dark timber huts packed round a lane) is the alternative for a denser, gloomier
 quarter; Old Pueblo (adobe terraces) doesn't fit.
+
+**Art (user 2026-12-13, "plan 1"):** Agustrei Heights and the waterfront are drawn in **Crown's own art** (red tiled
+roofs, half-timbering, grey cobbles, wooden docks), as Pelluca Harbour was drawn in Watercress'; **Evernahn** supplies
+the Thulemore manor (its gothic gabled manor) and the East End (its ruined brick cottages, sheds, tents). Measured:
+Seaside City uses 372 metatiles, 671 tiles and 13 palettes, so it fits its own tileset pair (512+512 tiles, 6+7
+palettes); fitting Evernahn's manor in means merging a few close palettes. Credit: Blah and the Crown team; the Evernahn
+artists; the MonoMyth team (Old Bay Island, Mandrake City layouts).
