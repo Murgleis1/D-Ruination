@@ -402,3 +402,20 @@ opening into small courtyards (`assets/agustrei_reference/east_end_template_mono
 the Beads can hide a base beneath. MonoMyth types it as an indoor map (no sky), so the East End adapts it as an open-air
 quarter: the alleys and courtyards as Old Town has them, under the sky, run down. (Its art is settled when the East End
 is mocked.)
+
+## Agustrei Heights: art mock v1 (Claude, 2026-12-13)
+
+`assets/agustrei_reference/mock_heights_v1.png` (60x53), numbered copy `mock_heights_v1_annotated.png`; script
+`tools/art/agustrei/heights_mock.py`. Crown's Seaside City, mirrored, in Crown's art, with:
+- **The Thulemore estate (3):** the walled garden as manor grounds. The manor is two of Lockholme's turreted brick
+  townhouses under blue slate joined into one house (a turret at each end); the fountain on the west lawn; a path from
+  the single gate in the south wall to the door, flanked by Lockholme's two stone dragon statues. (Evernahn's grand
+  manor was the first idea, but it is already Pelluca's Templar Hall.)
+- **The Braviary landing (10):** a raised timber deck in the docks' planks, inside the north wall beside the road.
+- **The south edge:** the docks removed (they go to the waterfront map). The town's grey stone parapet runs along the
+  edge; below it the headland drops in Crown's own terraces (from its Seaside Cove: tan rock, then a two-step brown edge),
+  and the main stair (13) runs down through it in the Cove's stone steps to the waterfront.
+- **The east quay:** the small east dock removed; the quay edge closed beside the bridge (12).
+- Unchanged from the template: the north gate (1) and the watchtower (2, the guardhouse), the market (6), the square (5),
+  the Tavern (7, the hall on the square), the auction house (4), houses (8), the other mansion (9), the west gate (11).
+- Not yet: the other mansion's own wall; the sea corners' rock edges where the terraces meet the water.
