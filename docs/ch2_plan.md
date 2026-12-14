@@ -395,3 +395,10 @@ the Thulemore manor (its gothic gabled manor) and the East End (its ruined brick
 Seaside City uses 372 metatiles, 671 tiles and 13 palettes, so it fits its own tileset pair (512+512 tiles, 6+7
 palettes); fitting Evernahn's manor in means merging a few close palettes. Credit: Blah and the Crown team; the Evernahn
 artists; the MonoMyth team (Old Bay Island, Mandrake City layouts).
+
+**East End, changed (user 2026-12-13): model it after MonoMyth's "The Old Town" (Edelweiss), header 0x86DE58, 50x40**,
+not Old Bay Island. A warren of narrow grey-brick alleys with barred windows, wooden doors, notice boards and litter,
+opening into small courtyards (`assets/agustrei_reference/east_end_template_monomyth_old_town.png`). It suits a quarter
+the Beads can hide a base beneath. MonoMyth types it as an indoor map (no sky), so the East End adapts it as an open-air
+quarter: the alleys and courtyards as Old Town has them, under the sky, run down. (Its art is settled when the East End
+is mocked.)
