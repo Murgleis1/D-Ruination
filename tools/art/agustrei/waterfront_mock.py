@@ -1,4 +1,5 @@
-"""Agustrei waterfront, art mock v1 (Chapter 2, stage 1).
+"""Agustrei waterfront, art mock v2 (Chapter 2, stage 1). v2: 70 wide under the Heights; the east walk ends as a
+fishing pier (the East End is reached only through the breach).
 
 Template (user-approved 2026-12-13): Crown's Seaside City docks, the template's own (credit: Blah and the Crown team),
 mirrored as the Heights are, set at the foot of the Heights' terraces; the shore walk runs east under the cliffs to
@@ -19,7 +20,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..', '..', '..'))
 REF = os.path.join(ROOT, 'assets')
 S = 16
-W, H = 60, 12
+W, H = 70, 12
+TW = 60
 
 
 def tile(im, x, y, w=1, h=1):
@@ -42,7 +44,7 @@ def main(outdir):
     for y in range(0, H, 2):
         for x in range(0, W, 2):
             paste(out, water, x, y)
-    out.paste(sea.crop((0, 47 * S, W * S, 54 * S)), (0, 0))
+    out.paste(sea.crop((0, 47 * S, TW * S, 54 * S)), (0, 0))
 
     # the quay face along the whole cliff foot, and the east walk on its pilings
     face = tile(sea, 20, 47, 6, 1)
@@ -52,18 +54,19 @@ def main(outdir):
     for x in range(44, W):
         paste(out, water.crop((0, 0, S, S)), x, 0)
     paste(out, face.crop((0, 0, S, S)), 44, 0)
-    for x in range(28, W):
+    # v2 (user 2026-12-15: the East End only through the breach): the walk ends as a fishing pier at x52
+    for x in range(28, 53):
         paste(out, plank, x, 1)
         paste(out, edge, x, 2)
 
     boat = piece('rowboat')
-    for bx, by in ((8, 7), (21, 7), (36, 3), (47, 3)):
+    for bx, by in ((8, 7), (21, 7), (36, 3), (47, 3), (53, 1)):
         paste(out, boat, bx, by, boat)
     for name, x, y in (('crate', 33, 1), ('barrel', 34, 1), ('barrel', 50, 1), ('crate', 51, 1), ('crate_small', 52, 1)):
         p = piece(name)
         paste(out, p, x, y, p)
 
-    out.save(os.path.join(outdir, 'mock_waterfront_v1.png'))
+    out.save(os.path.join(outdir, 'mock_waterfront_v2.png'))
     print('saved', out.size)
 
 

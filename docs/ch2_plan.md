@@ -442,3 +442,17 @@ The user's first screenshot (2026-12-13) is MonoMyth's own version, found by tem
 0x86952C, 78x70) at about (57, 28). A narrow back alley, squeezed between a plaza terrace's side wall and a row of trees
 behind tall buildings, dead-ends at a jagged hole knocked in the face of the great wall; the hole leads into Old Town.
 Reference: `assets/agustrei_reference/breach_reference_monomyth_north_edelweiss.png`.
+
+**The sealed gate: approved (user 2026-12-15, "the sealed gate works for me").** Mock v2:
+`assets/agustrei_reference/mock_heights_v2.png` (70x53; numbered copy `mock_heights_v2_annotated.png`) and
+`mock_waterfront_v2.png` (70x12); joined: `mock_heights_and_waterfront_v2.png`. The Heights grow 10 tiles east for the
+far bank:
+- **The bridge (12)** runs on two tiles to a paved landing on the far bank.
+- **The East End's great wall** crosses the bank (Crown's Lockholme outer wall: crenellations, banners, pilasters), with
+  **the old gate (14)** facing the landing, bricked up inside Lockholme's arch (its portcullis chain still hanging).
+- **The strip (15):** east of the gate a stand of trees screens a strip of bare ground along the wall's foot; it
+  dead-ends at **the breach**, MonoMyth's hole (`piece_breach_hole.png`, recoloured to Crown's stone), the only way
+  into the East End.
+- **Behind the wall:** the East End's thatched roofs (Crown's village cottages, placeholders for the view across the
+  inlet; the quarter itself is its own map, modelled on Old Town).
+- **The waterfront's east walk** now ends as a fishing pier (x52), so the breach stays the only way in.
