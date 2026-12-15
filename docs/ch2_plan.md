@@ -456,3 +456,34 @@ far bank:
 - **Behind the wall:** the East End's thatched roofs (Crown's village cottages, placeholders for the view across the
   inlet; the quarter itself is its own map, modelled on Old Town).
 - **The waterfront's east walk** now ends as a fishing pier (x52), so the breach stays the only way in.
+
+## Agustrei Heights: the audit and mock v3 (user 2026-12-15: "do another audit of this whole map and just make sure everything is arranged properly")
+
+`assets/agustrei_reference/mock_heights_v3.png` (70x53), numbered `mock_heights_v3_annotated.png`, joined with the
+waterfront: `mock_heights_and_waterfront_v3.png`. Found and fixed:
+1. **The estate's fountain (user):** v1-v2 had cleared Crown's formal garden and squeezed the fountain onto the west
+   lawn. Now **Crown's garden is kept exactly as drawn** (the fountain on the gate's axis inside its U of soft sand
+   paths, benches, trees), and the manor is set into the garden's back wall (x37-50); its two doors (x39, x45) each
+   meet one of the garden's side paths through one tile of path. The dragon statues are dropped (no clean place in a
+   full garden; gate guards will show Thulemore's paranoia).
+2. **The bridge's east end (user):** it now ends as Crown ends it on the town side: the end post (mirrored), a
+   flagstone approach, and a quay wall down the landing's west face.
+3. **The stray edge (user):** the quay ledge that stuck out west of the landing into the water is gone; the landing's
+   quay edge runs under the landing only.
+4. **Broken trees (user):** the pines by the strip were a slice of Crown's solid forest, cut through; now whole
+   standalone pines with their shadows (the garden's pine pair, its wall edge repainted as grass).
+5. **The bank behind the great wall:** the template's trees, cut in half at its old map edge, are replaced by a line
+   of whole pines; three cottages (the middle one mirrored) instead of four identical ones.
+6. **A second way into the East End:** the template's islet in the channel had stairs up the far bank, which broke the
+   one-way-in rule. It is channel now, and the bank's cliff edge runs on unbroken.
+7. **The terraces' ends:** they stopped flat in the sea; now they finish with the Cove's own end pieces (mirrored on
+   the east).
+8. **The Braviary deck** overlapped the top of a rock ridge; moved onto clear grass inside the north wall (x2-5,
+   y11-14).
+9. **No way in from the west (needs the user's approval):** the overlay's west gate (11) was at a row of trees with the
+   market's wall behind it, a dead end. Proposed: **Agustrei has one landward gate, the north gate under the
+   guardhouse tower; Route 0 (west) and the road north fork outside it, on the route maps.** The region map has both
+   roads leaving the city's north-west side, and one gate suits a headland city ruled by nervous nobles.
+
+Still open: the other noble's mansion (9) is an ordinary townhouse in a row, not isolated. Proposal: move it onto the
+rock plateau west of the market (x0-6, y19-27), alone above the town, reached by a stair where the plateau's cave is.

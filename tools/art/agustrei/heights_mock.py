@@ -1,4 +1,6 @@
-"""Agustrei Heights, art mock v2 (Chapter 2, stage 1). v2 adds the far bank (see far_bank()).
+"""Agustrei Heights, art mock v3 (Chapter 2, stage 1). v2 added the far bank (see far_bank()); v3 is the audit
+(user 2026-12-15): Crown's garden kept round the manor, the bridge's far end, the landing's edges, whole trees, the
+terraces' ends.
 
 Template (user-approved 2026-12-13): Crown's Seaside City (credit: Blah and the Crown team), mirrored left to right so
 the sea lies south and east, as on the region map. Art plan 1 (user 2026-12-13): Crown's own art.
@@ -48,31 +50,24 @@ def main(outdir):
     path = tile(sea, 37, 19)             # the garden's sand path
     cobble = tile(sea, 30, 40)           # street cobbles
     water = tile(sea, 56, 48, 2, 2)      # open sea, a 2x2 block
-    fountain = tile(sea, 39, 14, 6, 5)
     stair = tile(sea, 12, 45, 3, 1)
 
-    # --- Thulemore estate -------------------------------------------------------------------------------------
-    for y in range(10, 23):
-        for x in range(33, 51):
-            paste(out, grass, x, y)
-    # the two turreted townhouses joined (west wing: Lockholme x30-36, turret at its west end; east wing: x15-21,
-    # turret at its east end); the west wing's door falls on the path from the gate (x41-42)
+    # --- Thulemore estate (v3) ------------------------------------------------------------------------------------
+    # Crown's formal garden is kept exactly as drawn (the fountain on the gate's axis inside its U of sand paths,
+    # benches, trees). The manor (two of Lockholme's turreted townhouses joined, a turret at each end) is set into the
+    # garden's back wall at x37-50; its doors (x39, x45) each meet one of the garden's side paths through one tile of
+    # path, clear of the fountain.
     west_wing, east_wing = tile(lock, 30, 9, 7, 7), tile(lock, 15, 9, 7, 7)
-    paste(out, west_wing, 37, 10)
-    paste(out, east_wing, 44, 10)
-    paste(out, fountain, 33, 17)
-    for y in range(17, 26):
-        for x in (41, 42):
-            paste(out, path, x, y)
-    statue = tile(lock, 22, 8, 2, 3)
-    paste(out, statue, 39, 19)
-    paste(out, statue, 43, 19)
+    paste(out, west_wing, 37, 8)
+    paste(out, east_wing, 44, 8)
+    paste(out, path, 39, 15)
+    paste(out, path, 45, 15)
 
     # --- The Braviary landing ---------------------------------------------------------------------------------
     # a raised timber landing deck in the docks' own planks (5x4), on the open ground inside the north wall
     plank, ledge, tedge, corner = tile(sea, 4, 40), tile(sea, 3, 39), tile(sea, 4, 37), tile(sea, 3, 37)
     flipx, flipy = ImageOps.mirror, ImageOps.flip
-    x0, y0, w, h = 2, 12, 5, 4
+    x0, y0, w, h = 2, 11, 4, 4   # v3: clear of the rock ridge at x6 and the pines below (y15)
     for y in range(y0, y0 + h):
         for x in range(x0, x0 + w):
             t = plank
@@ -111,6 +106,10 @@ def main(outdir):
     for y, cy in rows:
         for x in range(8, 46):
             paste(out, tile(cove, 27 + x % 3, cy), x, y)
+    # the terraces' ends where they meet the sea: the Cove's own finished left end (its x24-25), mirrored for the right
+    for y, cy in rows:
+        paste(out, tile(cove, 24, cy, 2, 1), 8, y)
+        paste(out, ImageOps.mirror(tile(cove, 24, cy, 2, 1)), 44, y)
     steps = [tile(cove, 8, 63), tile(cove, 9, 63), tile(cove, 8, 64), tile(cove, 9, 64)]
     for y in range(46, H):
         top = (y - 46) % 2 == 0
@@ -124,8 +123,22 @@ def main(outdir):
         paste(out, qwall, x, 38)
 
     far_bank(out, sea, lock, grass, cobble, water)
-    out.save(os.path.join(outdir, 'mock_heights_v2.png'))
+    out.save(os.path.join(outdir, 'mock_heights_v3.png'))
     print('saved', out.size)
+
+
+def clean_pines(block):
+    """The garden's pine pair has the garden wall's bottom edge across its top 8 pixel rows; repaint the wall's four
+    greys there as the garden's grass, leaving the pine tips that rise through it."""
+    import numpy as np
+    a = np.asarray(block).copy()
+    wall = [(112, 128, 144), (72, 88, 104), (40, 40, 48), (120, 120, 128)]
+    top = a[:8]
+    m = np.zeros(top.shape[:2], bool)
+    for c in wall:
+        m |= (top == c).all(-1)
+    top[m] = (128, 192, 136)
+    return Image.fromarray(a)
 
 
 def far_bank(out, sea, lock, grass, cobble, water):
@@ -137,22 +150,38 @@ def far_bank(out, sea, lock, grass, cobble, water):
     village cottages) across the inlet from the Thulemore estate."""
     vill = Image.open(os.path.join(REF, 'crown_reference', 'village_thatched.png')).convert('RGB')
     hole = Image.open(os.path.join(REF, 'agustrei_reference', 'piece_breach_hole.png')).convert('RGBA')
-    # behind the wall: bare ground, cottages, a few trees
-    dirt = tile(vill, 20, 15)
+    pines = clean_pines(tile(sea, 33, 10, 4, 4))   # the garden's pair of standalone pines, with shadows (v3)
+    vgrass = tile(vill, 0, 9)                # the village's plain grass, to sit with its cottages
+    # behind the wall (v3): the bank keeps only the template's cliff edge (x57); a line of whole pines along it
+    # (x58-61) replaces the trees the template's map edge had cut in half; then grass and the East End's cottages
     for y in range(0, 25):
-        for x in range(60, W):
-            paste(out, dirt, x, y)
+        for x in range(58, W):
+            paste(out, vgrass, x, y)
+    for ty in range(0, 25, 4):
+        paste(out, pines.crop((0, 0, 4 * S, min(4, 25 - ty) * S)), 58, ty)
     cottage = tile(vill, 12, 8, 8, 5)
-    for cx, cy in ((60, 1), (61, 8), (62, 15), (63, 20)):
-        paste(out, cottage, cx if cx + 8 <= W else W - 8, cy)
-    # the bridge runs on two tiles to the far bank
-    for x in (60, 61):
-        paste(out, tile(sea, 57, 33, 1, 5), x, 33)
-    # the landing
+    for i, cy in enumerate((1, 9, 17)):
+        paste(out, ImageOps.mirror(cottage) if i == 1 else cottage, 62, cy)
+    # the template's islet in the channel had stairs up the bank, which would be a second way into the East End:
+    # it becomes channel, and the bank's cliff edge runs on unbroken (v3)
+    for y in range(14, 24, 2):
+        for x in range(52, 57, 2):
+            paste(out, water, x, y)
+    for y in range(14, 24):
+        paste(out, tile(sea, 57, 6 + (y % 4)), 57, y)
+    # the bridge runs on to the far bank and ends as Crown ends it at the town side: its end post (mirrored), then
+    # the flagstone approach and the quay wall facing the water (the town's east edge, x50-51, mirrored) (v3)
+    paste(out, tile(sea, 57, 33, 1, 5), 60, 33)
+    paste(out, ImageOps.mirror(tile(sea, 52, 32, 1, 6)), 61, 32)
     for y in range(31, 39):
         for x in range(62, W):
             paste(out, cobble, x, y)
-    for x in range(60, W):
+    # rows 33-38 of the town's x50-51 (the flagstone approach, its kerb, the quay wall and its corner), mirrored; above
+    # the bridge (rows 31-32) only the quay wall column (x51), the rest landing paving
+    paste(out, ImageOps.mirror(tile(sea, 50, 33, 2, 6)), 62, 33)
+    paste(out, ImageOps.mirror(tile(sea, 51, 33, 1, 2)), 62, 31)
+    # the landing's quay edge to the water, under the landing only (v3: no longer sticking out west of it)
+    for x in range(62, W):
         paste(out, tile(sea, 20, 44, 1, 2), x, 39)
     # the great wall across the bank: crenellations (Lockholme row 36) and face (rows 37-41), x57-69
     for x in range(57, W):
@@ -163,15 +192,12 @@ def far_bank(out, sea, lock, grass, cobble, water):
     brick = tile(lock, 29, 38, 3, 3)
     gate.paste(brick.crop((0, 0, 3 * S - 2, 3 * S)), (6, S // 2 + 2))
     paste(out, gate, 63, 27)
-    # the screen of trees east of the gate, the strip along the wall's foot (row 31), and the breach at its end
-    tree = tile(sea, 48, 4, 2, 2)
-    for ty in (32, 34, 36):
-        for tx in (66, 68):
-            paste(out, tree, tx, ty)
+    # the screen east of the gate (v3: whole pines), the strip of grass along the wall's foot (row 31), the breach
+    paste(out, pines, 66, 32)
+    paste(out, pines, 66, 35)
     for x in range(66, W):
-        paste(out, tile(vill, 20, 15), x, 31)   # the strip: bare ground, not the landing's paving
+        paste(out, grass, x, 31)
     out.paste(hole, (67 * S + 4, 30 * S - 6), hole)
-
 
 if __name__ == '__main__':
     main(sys.argv[1] if len(sys.argv) > 1 else os.path.join(REF, 'agustrei_reference'))
