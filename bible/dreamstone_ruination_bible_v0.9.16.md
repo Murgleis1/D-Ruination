@@ -9914,7 +9914,8 @@ Gated pacing: **Veddev is sealed** by a shadowy barrier until mid-game, forcing 
   **The Ashland Labyrinth is the front door** of the Ashlands' fortress in Mt. Ceram: the way in, leading up to the
   fortress itself (`docs/ch2_plan.md`).
   **Layout `[user 2026-12-12]`:** the city is a mix of very fine houses, a few isolated mansions, and a slightly
-  run-down eastern **shantytown**, beneath which the Beads Cult has secretly built an underground base. **North of the
+  run-down eastern **shantytown**, beneath which the Beads Cult has secretly built an underground base. **The shantytown
+  can be entered only through a broken hole in a major wall** `[user 2026-12-15]`. **North of the
   Heights a route leads to the Ashland Labyrinth; through the Labyrinth lies Mt. Ceram itself, and House Ashland's
   fiery fortress is built into the mountain as their base.** (This supersedes "the Ashland Labyrinth inside Mt. Ceram"
   as the description of the venue; where the lava-pool room sits is left for the Act III design.)

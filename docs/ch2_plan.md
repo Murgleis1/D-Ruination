@@ -432,3 +432,13 @@ Fishermen and dockhands come in stage 2.
 **Open for the East End mock:** its art. With Old Town as the template (a warren of walled alleys), either Old Town's
 own art (MonoMyth's grey brick, barred windows, wooden doors, notices, as in the user's screenshots) or Evernahn's
 ruined brick cottages, sheds and tents (the earlier plan, made when Old Bay was the template).
+
+## The way into the East End (user 2026-12-15)
+
+**"You can only get into the shantytown through a broken hole in a major wall somewhere."** The v1 mocks did not have
+this: the Heights' stone bridge (12) and the waterfront's jetty both led east in the open.
+
+The user's first screenshot (2026-12-13) is MonoMyth's own version, found by template match: **North Edelweiss** (header
+0x86952C, 78x70) at about (57, 28). A narrow back alley, squeezed between a plaza terrace's side wall and a row of trees
+behind tall buildings, dead-ends at a jagged hole knocked in the face of the great wall; the hole leads into Old Town.
+Reference: `assets/agustrei_reference/breach_reference_monomyth_north_edelweiss.png`.
