@@ -609,3 +609,14 @@ Saved in `assets/cleo_reference/base_*`. Credit: the MonoMyth team.
 Pass 1 (colour only), `tools/art/cleo/cleo_recolour.py` -> `assets/cleo_reference/cleo_p1_*`: pink hair (her
 portraits share two hair slots with the jacket: the hair is split out by region, the jacket keeps its own dark greys),
 skin a little darker and warmer. Pass 2: the knight's outfit in the house colours.
+
+**Battle sprites (user: "her battle front and back sprites if they exist"):** front = MonoMyth trainer pic #115
+(timeskip Willow holding her old beanie; user: "this might be her front sprite"); back = MonoMyth back pic #8, but that
+is young Willow (beanie, long loose hair): no timeskip back exists.
+
+**Pass 2, light armour (user 2026-12-19: "change her clothing style to light armor")**, same script ->
+`assets/cleo_reference/cleo_p2_*` (sheet `cleo_p2_sheet.png`): a house-pink surcoat with dark brown trim where
+Willow's lapels and lining were, steel pauldrons, a steel gorget for the scarf, mail at the chest; on the battle front,
+brown leather breeches and boots, the beanie in her hand a steel helm carried, the scarf's long tail a pink sash; the
+hair a lighter rose so it parts from the surcoat; the hair clip removed. Overworld the same at 16x32 (sash down her
+back in the north frames).
