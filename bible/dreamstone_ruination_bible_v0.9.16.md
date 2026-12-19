@@ -351,7 +351,8 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   auction house only **a few hours before the sale** `[user 2026-12-12]`. His risk aversion is why the Beads Cult
   struggles to get it.
 - **House Zedras** — a **minor** noble house, the second most powerful in the southeast of Cormoria, **in debt to the
-  Thulemores**. **Claiomh "Cleo" Zedras**, a young unmarried knight, serves Sir Novan as his **squire** because of that
+  Thulemores**. **The Zedras are known for their pink hair; the house colours are pink with dark brown trim**
+  `[user 2026-12-19]`. **Claiomh "Cleo" Zedras**, a young unmarried knight, serves Sir Novan as his **squire** because of that
   debt, and heads security for his auction. A portrait character. **24.** She believes in the tenets of a true
   Cormorian knight who strives to do the right thing. **Osrid tells her his mission** (not who he is) after a few
   incidents together; once she sees it is tied to the fate of the whole Empire, she helps him, though it puts her and

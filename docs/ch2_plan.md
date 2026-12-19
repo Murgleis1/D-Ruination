@@ -597,3 +597,15 @@ crates.** It ties the way down to the story and gives the East End its first cha
 and hasn't come back up.** That is why she talks when nobody else will. Osrid and Cleo know no one in the East End.
 Open (stage 2): her name; the grandson's part below (if any); the Beads' base itself
 (1-2 maps below this one).
+
+## Cleo's sprites and portraits (user 2026-12-19)
+
+**Base (user):** MonoMyth's post-game (timeskip) Willow: overworld sprite #174 (user: "this is the correct base
+overworld sprite") and her timeskip portraits, catalogue #222-230 (the game's 230-238; her post-game lines use 230-236).
+Saved in `assets/cleo_reference/base_*`. Credit: the MonoMyth team.
+**The change (user):** "a pink haired female knight version of those assets ... with slightly darker skin than Willow".
+**House Zedras (user, recorded in bible 01):** known for their pink hair; the house colours are pink with dark brown trim.
+
+Pass 1 (colour only), `tools/art/cleo/cleo_recolour.py` -> `assets/cleo_reference/cleo_p1_*`: pink hair (her
+portraits share two hair slots with the jacket: the hair is split out by region, the jacket keeps its own dark greys),
+skin a little darker and warmer. Pass 2: the knight's outfit in the house colours.
