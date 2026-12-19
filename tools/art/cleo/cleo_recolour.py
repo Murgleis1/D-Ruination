@@ -167,9 +167,29 @@ def shield_front(a):
     return a
 
 
+def arm_in_pocket(a):
+    """The raised arm goes (user 2026-12-19: "have her keep that hand in her pocket and get rid of the weird position of
+    her arm there entirely"): the elbow, forearm and hand left of the sleeve are cleared; the arm hangs straight from the
+    pauldron, a steel vambrace at the wrist, the hand down in the pocket of her breeches."""
+    a[0:34, 0:22] = 0
+    a[26:34, 22] = 0
+    a[34:50, 0:21] = 0                                        # the strap that hung from the raised elbow
+    for y in range(26, 37):                                  # the hanging arm: outline, lit edge, pink, shade
+        a[y, 21] = 4
+        a[y, 22], a[y, 23] = (5, 11) if y < 32 else (7, 8)  # sleeve above, vambrace (steel) from the wrist
+        a[y, 24] = 1 if y < 32 else 13
+    a[25, 21:24] = 4                                          # the top of the sleeve under the pauldron
+    a[31, 22:25] = 15                                         # the sleeve's brown cuff
+    for y in range(37, 41):                                  # the breeches widen over the hip; the pocket takes the hand
+        a[y, 21] = 4
+        a[y, 22:25] = 10 if y > 37 else 15
+    a[37, 22:25] = 4                                          # the pocket's mouth
+    return a
+
+
 def main_front(outdir=REF):
     im = Image.open(os.path.join(REF, 'base_mm_front115_willow_timeskip.png'))
-    recolour(im, FRONT_PAL, lambda a0: shield_front(armour_front(a0))).save(os.path.join(outdir, 'cleo_p2_front.png'), transparency=0)
+    recolour(im, FRONT_PAL, lambda a0: arm_in_pocket(armour_front(a0))).save(os.path.join(outdir, 'cleo_p2_front.png'), transparency=0)
     print('saved pass 2 front')
 
 
