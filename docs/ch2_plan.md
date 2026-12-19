@@ -567,3 +567,12 @@ Stalls, notices and people come in stage 2.
 the great wall, in place of the cottages and pines: the prison fortress itself, rising in three stepped stone tiers
 (Lockholme's crenellations, a wall face with its small windows, a stone walkway behind), with Seaside's round watchtower
 on the top tier at either end. The bank keeps only its cliff edge; the channel's islet stays removed.
+
+## The East End: 2F and 3F, the cell blocks, mock v1 (Claude, 2026-12-18)
+
+`assets/agustrei_reference/mock_east_end_2f_v1.png` (32x23) and `mock_east_end_3f_v1.png` (32x16), labelled copies
+`*_annotated.png`; same script and the same stone as the ground floor. Each floor is long stone galleries lined with the
+old cells, each cell an arched doorway (a home; enterable interiors to come where the story wants one), a barred gate on
+every fourth cell (still shut), the tenants' crates and barrels along the outer rail. A north-south hall at the west
+end joins the galleries and carries the stairs: 2F has three galleries, the stairs down to the ground floor and up to
+3F; 3F has two galleries and the stairs down. People and the cell interiors come in stage 2.

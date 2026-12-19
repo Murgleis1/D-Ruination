@@ -40,9 +40,7 @@ def tile(im, x, y, w=1, h=1):
     return im.crop((x * S, y * S, (x + w) * S, (y + h) * S))
 
 
-def main(outdir):
-    os.makedirs(outdir, exist_ok=True)
-    grid = json.load(open(os.path.join(REF, 'agustrei_reference', 'old_town_grid.json')))
+def render_floor(grid, outpath, stairs=(), breach=None, seed=7):
     H, W = len(grid), len(grid[0])
     dun = Image.open(os.path.join(REF, 'agustrei_reference', 'east_end_art_crown_flooded_dungeon.png')).convert('RGB')
     piece = lambda n: Image.open(os.path.join(REF, 'crown_reference', 'pieces', n + '.png')).convert('RGBA')
@@ -108,7 +106,7 @@ def main(outdir):
             if role(x, y + 1) == 'void': a[(y + 1) * S - 4:(y + 1) * S, x * S:(x + 1) * S] = (40, 28, 30)
     out = Image.fromarray(a)
     # things on the floor
-    rnd = random.Random(7)
+    rnd = random.Random(seed)
     barrel, crate, stack = piece('barrel'), piece('crate'), piece('barrel_stack')
     for y in range(H):
         for x in range(W):
@@ -126,12 +124,50 @@ def main(outdir):
     def restone(im):
         g = ImageOps.grayscale(im)
         return ImageOps.colorize(g, black=(34, 26, 26), mid=(128, 112, 104), white=(206, 196, 184))
-    out.paste(restone(ImageOps.mirror(tile(cel, 23, 1, 3, 4))), (7 * S, 3 * S))
-    out.paste(restone(ImageOps.mirror(tile(cel, 0, 2, 2, 3))), (36 * S, 3 * S))
-    # the way in: the breach in the outer wall at Old Town's notch
-    out.paste(hole, (34 * S + 6, 35 * S - 6), hole)
-    out.save(os.path.join(outdir, 'mock_east_end_1f_v1.png'))
-    print('saved', out.size)
+    for kind, sx, sy in stairs:
+        if kind == 'up':
+            out.paste(restone(ImageOps.mirror(tile(cel, 23, 1, 3, 4))), (sx * S, sy * S))
+        else:
+            out.paste(restone(ImageOps.mirror(tile(cel, 0, 2, 2, 3))), (sx * S, sy * S))
+    if breach:
+        out.paste(hole, (breach[0] * S + 6, breach[1] * S - 6), hole)
+    out.save(outpath)
+    print('saved', outpath, out.size)
+
+
+VOID, FLOORID, DOORID, GATEID = 538, 542, 566, 570
+
+
+def cell_block(W, H, galleries, hall):
+    """A cell-block floor as an Old-Town-like grid: galleries (y0, y1, x0, x1) of floor with a door to a cell every
+    four tiles along the wall above (a barred gate every fourth), and a north-south hall (x0, x1, y0, y1)."""
+    g = [[VOID] * W for _ in range(H)]
+    for (y0, y1, x0, x1) in galleries:
+        for y in range(y0, y1 + 1):
+            for x in range(x0, x1 + 1):
+                g[y][x] = FLOORID
+        for i, x in enumerate(range(x0 + 2, x1 - 1, 4)):   # two rows deep, as Old Town's frontages are
+            g[y0 - 2][x] = g[y0 - 1][x] = GATEID if i % 4 == 3 else DOORID
+        for x in range(x0 + 4, x1, 7):                    # the tenants' things along the outer rail
+            g[y1][x] = 548
+    hx0, hx1, hy0, hy1 = hall
+    for y in range(hy0, hy1 + 1):
+        for x in range(hx0, hx1 + 1):
+            g[y][x] = FLOORID
+    return g
+
+
+def main(outdir):
+    os.makedirs(outdir, exist_ok=True)
+    R_ = os.path.join
+    old = json.load(open(R_(REF, 'agustrei_reference', 'old_town_grid.json')))
+    render_floor(old, R_(outdir, 'mock_east_end_1f_v1.png'), stairs=(('up', 7, 3), ('down', 36, 3)), breach=(34, 35))
+    # 2F and 3F, the cell blocks (user 2026-12-18: "a multi floor medieval apartment building"): stone galleries lined
+    # with the old cells, now homes; a north-south hall at the west end carries the stairs
+    f2 = cell_block(32, 23, [(4, 6, 6, 30), (11, 13, 6, 30), (18, 20, 6, 30)], (2, 5, 4, 20))
+    render_floor(f2, R_(outdir, 'mock_east_end_2f_v1.png'), stairs=(('down', 2, 1), ('up', 2, 17)), seed=8)
+    f3 = cell_block(32, 16, [(4, 6, 6, 30), (11, 13, 6, 30)], (2, 5, 4, 13))
+    render_floor(f3, R_(outdir, 'mock_east_end_3f_v1.png'), stairs=(('down', 2, 1),), seed=9)
 
 
 if __name__ == '__main__':
