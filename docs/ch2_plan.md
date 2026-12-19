@@ -586,5 +586,7 @@ the water to an island and on to the far platform. In that platform's corner, a 
 stands behind a wall of crates and barrels the Beads keep in front of it. The water is clear dark blue-green with
 ripples and shade under every ledge, in place of the template's murk (user: "what's all this black ground stuff?").
 
-Open (stage 2): how the player gets past the crates to the ladder (pushed with Strength, moved by a tenant who tips
-the player off, or cleared once a story beat is done); the Beads' base itself (1-2 maps below this one).
+**Decided (user 2026-12-19): a tenant who has watched Acolytes coming and going tips Osrid off and helps him shift the
+crates.** It ties the way down to the story and gives the East End its first character (recorded in bible 19).
+Open (stage 2): who the tenant is (name, age, why they talk to Osrid when nobody else will); the Beads' base itself
+(1-2 maps below this one).

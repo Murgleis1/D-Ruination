@@ -130,7 +130,9 @@ Gated pacing: **Veddev is sealed** by a shadowy barrier until mid-game, forcing 
   can be entered only through a broken hole in a major wall** `[user 2026-12-15]`. **The shantytown is a massive old
   prison fortress converted into housing for the poor** `[user 2026-12-18]`: an interior map (halls and courtyards under
   stone, no sky), its outer wall the great wall the breach is knocked through. **Treat it as a multi-floor medieval apartment
-  building** `[user 2026-12-18]`. **North of the
+  building** `[user 2026-12-18]`. The way down to the Beads' base is a ladder in the flooded old dungeons beneath it,
+  kept behind a wall of the Beads' crates; **a tenant who has watched Acolytes coming and going tips Osrid off and helps
+  him shift the crates** `[user 2026-12-19]` (the East End's first named character; who they are is open). **North of the
   Heights a route leads to the Ashland Labyrinth; through the Labyrinth lies Mt. Ceram itself, and House Ashland's
   fiery fortress is built into the mountain as their base.** (This supersedes "the Ashland Labyrinth inside Mt. Ceram"
   as the description of the venue; where the lava-pool room sits is left for the Act III design.)
