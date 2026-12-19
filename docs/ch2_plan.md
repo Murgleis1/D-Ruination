@@ -625,5 +625,5 @@ back in the north frames).
 
 **Easter egg (user 2026-12-19; bible 01):** Cleo says the Zedras bloodline originally came from the lands of Athanto;
 so MonoMyth's Willow, two thousand years on, looks like Cleo's spitting image because her ancestors were probably Zedras
-nobility. Open: whether the Zedras left the Athanto kingdom itself (it stands in Cleo's day) or came from those lands
-before it rose; where in Chapter 2 she says it.
+nobility. **Settled (user 2026-12-19): Cleo says that a lot of people don't know the Zedras family has roots in Athanto
+from before the kingdom closed itself off.** Open: where in Chapter 2 she says it.
