@@ -487,3 +487,26 @@ waterfront: `mock_heights_and_waterfront_v3.png`. Found and fixed:
 
 Still open: the other noble's mansion (9) is an ordinary townhouse in a row, not isolated. Proposal: move it onto the
 rock plateau west of the market (x0-6, y19-27), alone above the town, reached by a stair where the plateau's cave is.
+
+## Agustrei Heights: mock v4 (2026-12-18)
+
+The user (2026-12-18): "there should be an entrance to the west for sure, and an entrance north that takes you into
+the general direction of where you need to go for badge 2"; the dock area and cliffs were "a bit weirdly laid out";
+"the end of the rocks on the east side is also broken looking". So the one-gate proposal is dropped.
+
+`assets/agustrei_reference/mock_heights_v4.png` (70x54), numbered `mock_heights_v4_annotated.png`:
+- **The docks are Crown's own again, in this map.** v1-v3 had cut the template's docks off into a separate waterfront
+  map and filled the gap with an invented terrace drop under a parapet (the tan slab, the stepped brown edges and their
+  broken east end). Seaside City's south side is restored exactly: the stone quay walls with their corners, the main
+  stair (x12-14) down to the great boardwalk and its pier, the west dock along the town's west wall, the small east dock
+  with its stair beside the bridge. Crown's rowboats are moored in the slips (under the boardwalk, beside the pier,
+  under the quay face east of the stair, by the east dock), as MonoMyth's Watercress Port moors its boats between its
+  piers. **The separate waterfront map is gone**: like Watercress, town and docks are one map (13 on the overlay is the
+  docks). `waterfront_mock.py` is marked superseded. (Also fixes v3's water fill that clipped a house roof at x7.)
+- **The west entrance (11):** Route 0 comes in from the west edge between the plateau and the cliff ledge (the
+  template's single row of three pines there gives way to the road) and enters the market through a gateway in its
+  west wall (rows 28-29), onto the market's open floor.
+- **The north gate (1)** stays as it is: the road toward Mt. Ceram and badge 2.
+
+Read as approved with "I like your suggestions" (to confirm): the other mansion (9) moves to the rock plateau west of
+the market; the East End uses Old Town's own art.

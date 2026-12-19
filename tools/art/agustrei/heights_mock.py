@@ -1,4 +1,5 @@
-"""Agustrei Heights, art mock v3 (Chapter 2, stage 1). v2 added the far bank (see far_bank()); v3 is the audit
+"""Agustrei Heights, art mock v4 (Chapter 2, stage 1). v4 (user 2026-12-18): Crown's docks restored in this map
+(the separate waterfront map folded in), boats moored, the west entrance. v2 added the far bank (see far_bank()); v3 is the audit
 (user 2026-12-15): Crown's garden kept round the manor, the bridge's far end, the landing's edges, whole trees, the
 terraces' ends.
 
@@ -26,7 +27,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..', '..', '..'))
 REF = os.path.join(ROOT, 'assets')
 S = 16
-W, H = 70, 53
+W, H = 70, 54
 TW = 60   # the template's width; x60-69 are the far bank (v2)
 
 
@@ -43,7 +44,7 @@ def main(outdir):
     sea = ImageOps.mirror(Image.open(os.path.join(REF, 'crown_reference', 'town_harbour_market.png')).convert('RGB'))
     lock = Image.open(os.path.join(REF, 'crown_reference', 'town_walled_capital.png')).convert('RGB')
     out = Image.new('RGB', (W * S, H * S))
-    out.paste(sea.crop((0, 0, TW * S, 46 * S)), (0, 0))
+    out.paste(sea.crop((0, 0, TW * S, H * S)), (0, 0))   # v4: the whole template, docks included
 
     # samples from the template itself
     grass = tile(sea, 47, 20)            # plain garden grass
@@ -81,49 +82,33 @@ def main(outdir):
                 t = flipx(ledge)
             paste(out, t, x, y)
 
-    # --- The south edge: no docks; the headland's cliff; the stair down ---------------------------------------
-    for y in range(34, H, 2):
-        for x in range(0, 8, 2):
+    # --- v4 (user 2026-12-18: the dock area and cliffs "weirdly laid out", the rocks' east end "broken looking"):
+    # Crown's own south side is restored as Seaside City has it (the stone quay walls with their corners, the main stair
+    # down to the great boardwalk and its pier, the west dock, the small east dock and its stair); the waterfront is
+    # part of this map again, as MonoMyth's Watercress has town, cliff and docks in one. Crown's rowboats are moored in
+    # the slips, Watercress-style.
+    for x in range(TW, W, 2):
+        for y in range(0, H, 2):
             paste(out, water, x, y)
-    for y in range(0, H, 2):
-        for x in range(TW, W, 2):
-            paste(out, water, x, y)
-    for y in range(38, H, 2):
-        for x in range(46, TW, 2):
-            paste(out, water, x, y)
-    # the drop under the town's south wall: Crown's rock face (the plateau's face west of its cave), then the base
-    # row where the rock meets the shore below
-    # The drop under the town's south wall, in Crown's own manner (its Seaside Cove, beside Seaside City): the wall's
-    # face, two rows of tan rock terrace, then the terrace's two-step brown edge down to the shore. The stair is cut
-    # through it with the Cove's stone steps.
-    cove = Image.open(os.path.join(REF, 'agustrei_reference', 'crown_seaside_cove.png')).convert('RGB')
-    rows = [(48, 34), (49, 36), (50, 37), (51, 38), (52, 39)]
-    # the town's parapet along the edge (the estate's own grey stone wall, 2 rows), open at the stair
-    for x in range(8, 46):
-        if x in (12, 13, 14):
-            continue
-        paste(out, tile(sea, 48 + x % 3, 24, 1, 2), x, 46)
-    for y, cy in rows:
-        for x in range(8, 46):
-            paste(out, tile(cove, 27 + x % 3, cy), x, y)
-    # the terraces' ends where they meet the sea: the Cove's own finished left end (its x24-25), mirrored for the right
-    for y, cy in rows:
-        paste(out, tile(cove, 24, cy, 2, 1), 8, y)
-        paste(out, ImageOps.mirror(tile(cove, 24, cy, 2, 1)), 44, y)
-    steps = [tile(cove, 8, 63), tile(cove, 9, 63), tile(cove, 8, 64), tile(cove, 9, 64)]
-    for y in range(46, H):
-        top = (y - 46) % 2 == 0
-        for i, x in enumerate((12, 13, 14)):
-            paste(out, steps[(0 if top else 2) + (i % 2)], x, y)
-    # the east quay: the small dock is gone; the town's quay wall closes the edge east of the main street
-    for y in range(38, H):
-        paste(out, water.crop((0, 0, S, S)), 45, y)
-    qwall = tile(sea, 20, 44, 1, 2)
-    for x in range(45, 51):
-        paste(out, qwall, x, 38)
+    boat = Image.open(os.path.join(REF, 'crown_reference', 'pieces', 'rowboat.png')).convert('RGBA')
+    for bx, by in ((8, 51), (16, 51), (31, 47), (38, 47), (49, 44), (1, 50)):
+        out.paste(boat, (bx * S, by * S), boat)
+
+    # --- v4: the west entrance (user 2026-12-18: "there should be an entrance to the west for sure"). Route 0 comes
+    # in from the west edge between the plateau and the cliff ledge (the template's single row of three pines there
+    # gives way to the road) and enters the market through a gateway in its west wall (rows 28-29), onto the market's open floor.
+    road = tile(sea, 12, 14, 1, 2)
+    for y in range(28, 32):
+        for x in range(0, 6):
+            paste(out, grass, x, y)
+    for x in range(0, 7):
+        paste(out, road, x, 28)
+    for y in (28, 29):                       # the gateway: the wall's gap opens onto the market's floor
+        paste(out, cobble, 6, y)
+        paste(out, cobble, 7, y)
 
     far_bank(out, sea, lock, grass, cobble, water)
-    out.save(os.path.join(outdir, 'mock_heights_v3.png'))
+    out.save(os.path.join(outdir, 'mock_heights_v4.png'))
     print('saved', out.size)
 
 

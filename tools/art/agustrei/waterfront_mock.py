@@ -1,4 +1,6 @@
-"""Agustrei waterfront, art mock v2 (Chapter 2, stage 1). v2: 70 wide under the Heights; the east walk ends as a
+"""SUPERSEDED (2026-12-18): the waterfront is part of the Heights map again (heights_mock.py v4).
+
+Agustrei waterfront, art mock v2 (Chapter 2, stage 1). v2: 70 wide under the Heights; the east walk ends as a
 fishing pier (the East End is reached only through the breach).
 
 Template (user-approved 2026-12-13): Crown's Seaside City docks, the template's own (credit: Blah and the Crown team),
