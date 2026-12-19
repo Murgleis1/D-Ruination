@@ -107,6 +107,20 @@ def main(outdir):
         paste(out, cobble, 6, y)
         paste(out, cobble, 7, y)
 
+    # --- v4: the other noble's mansion (9) on the rock plateau west of the market (user 2026-12-18: "yes to your
+    # suggestions"; "getting rid of that cave would be helpful"): Lockholme's gabled brick house under blue slate on a
+    # small paved terrace on top of the rock, alone above the town; the cave is gone, and stone steps (the Cove's) are
+    # cut down the face in its place, onto the west road below: the only way up.
+    lcob = tile(lock, 6, 12)
+    for y in range(20, 26):
+        for x in range(0, 5):
+            paste(out, lcob, x, y)
+    paste(out, tile(lock, 7, 11, 5, 5), 0, 20)
+    cove = Image.open(os.path.join(REF, 'agustrei_reference', 'crown_seaside_cove.png')).convert('RGB')
+    for y, top in ((26, True), (27, False)):
+        for i, x in enumerate((2, 3)):
+            paste(out, tile(cove, 8 + i, 63 if top else 64), x, y)
+
     far_bank(out, sea, lock, grass, cobble, water)
     out.save(os.path.join(outdir, 'mock_heights_v4.png'))
     print('saved', out.size)

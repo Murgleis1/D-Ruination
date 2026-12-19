@@ -510,3 +510,9 @@ the general direction of where you need to go for badge 2"; the dock area and cl
 
 Read as approved with "I like your suggestions" (to confirm): the other mansion (9) moves to the rock plateau west of
 the market; the East End uses Old Town's own art.
+- **Confirmed (user 2026-12-18, "yes to your suggestions"):** the other mansion moves to the plateau; the East End uses
+  Old Town's own art.
+- **The other noble's mansion (9), done:** on the rock plateau west of the market: Lockholme's gabled brick house under
+  blue slate on a small paved terrace, alone above the town. **The plateau's cave is gone** (user: "getting rid of that
+  cave would be helpful"); stone steps (the Cove's) are cut down the face in its place, onto the west road: the only
+  way up. The building that was 9 (south of the square) is an ordinary house (8).
