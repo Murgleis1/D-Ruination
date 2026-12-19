@@ -516,3 +516,32 @@ the market; the East End uses Old Town's own art.
   blue slate on a small paved terrace, alone above the town. **The plateau's cave is gone** (user: "getting rid of that
   cave would be helpful"); stone steps (the Cove's) are cut down the face in its place, onto the west road: the only
   way up. The building that was 9 (south of the square) is an ordinary house (8).
+
+## The East End is a prison fortress (user 2026-12-18)
+
+"The shantytown is a massive prison fortress that was converted into housing for the poor. That's why it's an interior
+map." And: the East End must be "Old Town but with more medieval looking wall textures". So:
+- **The East End map stays an interior,** as Old Town is: its enclosed courtyards, halls and passages, the black void
+  around them, re-textured in medieval stone (walls, cell doors, barred windows) instead of MonoMyth's modern brick. (A
+  first attempt that turned Old Town's void into an open-air roofscape is dropped.)
+- **In the Heights map, behind the great wall is the fortress itself,** not cottages and pines: the great wall is the
+  fortress's outer wall, with the fortress's further tiers, battlements and towers above it.
+- **"Treat shantytown as a multi floor medieval apartment building basically"** (user 2026-12-18).
+
+**Art found for it (Claude, 2026-12-18):** MonoMyth's Fort Elderflower interiors are wood-panelled rooms, not stone.
+Crown's own cellars fit a prison fortress: **Seaside City's cellar** (Crown map 5.5, 26x19: blue-grey stone block walls
+with pillars and a carved top band, worn red flagstones, a stone ledge, stairs, crates, bones) and **its flooded
+dungeon** (Crown 5.4, 30x30: the same walls with arched doorways and a barred gate, dark water, stone platforms, plank
+bridges, shelves, cobwebs); **Lockholme's smithy** (7.5) adds rough boulder walls and a rubble floor. Old Town's two
+smaller maps (a shop, an outdoor plot) are not floors.
+
+**Proposed floor plan (for the user):**
+- **Outside (the Heights map, far bank):** the fortress seen from outside: the great wall with the breach at its foot,
+  and above it the building's upper tiers (stone, small barred windows, a few lit), battlements and towers, in place
+  of the cottages and pines.
+- **1F, the Yards** (Old Town's layout, 50x40): the old prison yards and halls under stone, now the quarter's streets
+  inside: doors to homes, stalls, notices. Entered through the breach (Old Town's notch, bottom). Stairs up and down.
+- **2F and 3F, the cell blocks** (~30x20 each): stone galleries lined with the old cells, now homes (the arched
+  doorways; some barred gates still shut); a few enterable for NPCs and side quests.
+- **B1, the old dungeons** (the flooded dungeon's style): dark water, stone walkways, plank bridges; the hidden way
+  down to **the Beads' base** beneath (1-2 maps).
