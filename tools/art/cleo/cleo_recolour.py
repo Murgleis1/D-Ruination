@@ -132,9 +132,44 @@ def armour_front(a0):
     return a
 
 
+def shield_front(a):
+    """In place of the beanie in her raised hand: a knight's heater shield (user 2026-12-19: "a cool shield instead,
+    like a knight would have"), in the house colours: pink field, dark brown rim, a dark brown chevron, steel rivets
+    at the top corners; her hand stays over its lower edge, gripping it."""
+    hand = a[27:31, 8:17].copy()
+    a[9:27, 4:19] = 0
+    X0, Y0, W, H = 3, 7, 15, 22
+    cx = X0 + W // 2
+    def half(y):                                              # straight sides, then a curve to the point
+        yr = y - 7                                            # two arcs of radius 17.5 meeting at the point
+        return 7 if yr < 0 else max(0.0, (17.5 ** 2 - yr * yr) ** 0.5 - 10.5)
+    inside = np.zeros((H, W), bool)
+    for y in range(H):
+        h = half(y)
+        for x in range(W):
+            inside[y, x] = abs(x - W // 2) <= h + 0.2
+    edge = inside & ~ndimage.binary_erosion(inside)
+    rim = ndimage.binary_erosion(inside) & ~ndimage.binary_erosion(inside, iterations=2)
+    for y in range(H):
+        for x in range(W):
+            if not inside[y, x]: continue
+            gx, gy = X0 + x, Y0 + y
+            if edge[y, x]: c = 4
+            elif rim[y, x]: c = 15
+            else:
+                dx = x - W // 2
+                c = 5 if (dx < -2 and y < 9) else 1 if dx > 3 else 11
+                if 0 <= (y - 6) - (5 - abs(dx)) * 0.9 < 2.2 and abs(dx) <= 5: c = 15   # the chevron
+            a[gy, gx] = c
+    a[Y0 + 2, X0 + 2] = 7; a[Y0 + 2, X0 + W - 3] = 7               # rivets
+    hm = hand != 0
+    a[27:31, 8:17][hm] = hand[hm]
+    return a
+
+
 def main_front(outdir=REF):
     im = Image.open(os.path.join(REF, 'base_mm_front115_willow_timeskip.png'))
-    recolour(im, FRONT_PAL, armour_front).save(os.path.join(outdir, 'cleo_p2_front.png'), transparency=0)
+    recolour(im, FRONT_PAL, lambda a0: shield_front(armour_front(a0))).save(os.path.join(outdir, 'cleo_p2_front.png'), transparency=0)
     print('saved pass 2 front')
 
 

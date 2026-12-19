@@ -617,6 +617,8 @@ is young Willow (beanie, long loose hair): no timeskip back exists.
 **Pass 2, light armour (user 2026-12-19: "change her clothing style to light armor")**, same script ->
 `assets/cleo_reference/cleo_p2_*` (sheet `cleo_p2_sheet.png`): a house-pink surcoat with dark brown trim where
 Willow's lapels and lining were, steel pauldrons, a steel gorget for the scarf, mail at the chest; on the battle front,
-brown leather breeches and boots, the beanie in her hand a steel helm carried, the scarf's long tail a pink sash; the
+brown leather breeches and boots, in her raised hand a knight's heater shield in place of the beanie (user: "a cool
+shield instead, like a knight would have": pink field, dark brown rim and chevron, steel rivets), the scarf's long tail a
+pink sash; the
 hair a lighter rose so it parts from the surcoat; the hair clip removed. Overworld the same at 16x32 (sash down her
 back in the north frames).
