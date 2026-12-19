@@ -352,7 +352,11 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   struggles to get it.
 - **House Zedras** — a **minor** noble house, the second most powerful in the southeast of Cormoria, **in debt to the
   Thulemores**. **The Zedras are known for their pink hair; the house colours are pink with dark brown trim**
-  `[user 2026-12-19]`. **Claiomh "Cleo" Zedras**, a young unmarried knight, serves Sir Novan as his **squire** because of that
+  `[user 2026-12-19]`. **Easter egg (user 2026-12-19): the Zedras bloodline originally came from the lands of Athanto**,
+  and Cleo says so. Two thousand years on, MonoMyth's **Willow** is the spitting image of Cleo (Cleo's sprites and
+  portraits are drawn from Willow's) because **Willow's ancestors were probably Zedras nobility**. `[OPEN]` How Cleo puts
+  it, since the Athanto kingdom stands in her day (bible 20): her forebears left the kingdom itself (rare, it being so
+  closed), or came from those lands before the kingdom rose. **Claiomh "Cleo" Zedras**, a young unmarried knight, serves Sir Novan as his **squire** because of that
   debt, and heads security for his auction. A portrait character. **24.** She believes in the tenets of a true
   Cormorian knight who strives to do the right thing. **Osrid tells her his mission** (not who he is) after a few
   incidents together; once she sees it is tied to the fate of the whole Empire, she helps him, though it puts her and

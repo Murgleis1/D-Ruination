@@ -622,3 +622,8 @@ the hand in the pocket of her breeches (user: "have her keep that hand in her po
 her arm there entirely"; a heater shield there first did not look natural), the scarf's long tail a pink sash; the
 hair a lighter rose so it parts from the surcoat; the hair clip removed. Overworld the same at 16x32 (sash down her
 back in the north frames).
+
+**Easter egg (user 2026-12-19; bible 01):** Cleo says the Zedras bloodline originally came from the lands of Athanto;
+so MonoMyth's Willow, two thousand years on, looks like Cleo's spitting image because her ancestors were probably Zedras
+nobility. Open: whether the Zedras left the Athanto kingdom itself (it stands in Cleo's day) or came from those lands
+before it rose; where in Chapter 2 she says it.
