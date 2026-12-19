@@ -35,7 +35,8 @@ cultists try to stop him reaching Mt. Ceram. Other plot details come later.
 - **The owner:** **Lord Thulemore owns the shard.** He found it far up in the **Seregmorn Desert** during a mining
   survey for a mineral excavation site. He doesn't know what it is; it glows and fits the description of a dreamstone,
   but he thinks it may be **an unknown Mega Stone**, so the auction's list calls it **"Unknown Mega-Stone"**.
-- **How Osrid gets it:** Osrid and Cleo **stumble on the Beads Cult's plot together**, and **Cleo learns about the
+- **How Osrid gets it:** Osrid and Cleo **uncover the Beads Cult's plot together** (not by chance: they both suspect the
+  Beads would hide in the East End fortress, and Cleo goes in to investigate; user 2026-12-19), and **Cleo learns about the
   mission Cadmus Umbra gave Osrid** (corrected in the fifth answers: **Osrid** tells her). She wants to help: she believes it matters more for Vizier Umbra to recover the shards
   than for Lord Thulemore to make a petty profit. Out of a sense of justice she helps Osrid undermine the Beads' plan by
   **swapping the stone for a similar fake before the Beads raid the auction house** (or carry out whatever they plan).
@@ -169,7 +170,11 @@ This supersedes the third answers' "Chapter 2 culminates with facing Amethyst". 
 2. **Cleo.** The meeting, the bond over the two security roles, the service contract.
 3. **Proving himself.** Osrid helps Cleo a few times (the security work, which is also the way to explore the city);
    side quests in between.
-4. **The discovery.** Osrid and Cleo stumble on Amethyst's plot (the shantytown, the base beneath it).
+4. **The discovery.** Osrid and Cleo both suspect that the Beads, planning their heist, would most likely hold up in a
+   makeshift base in the squalor of the East End fortress; Cleo wants to investigate it, and they go in together
+   (user 2026-12-19). Neither knows anyone there. Nobody will talk, until an old washerwoman on the ground floor, whose
+   grandson joined the Beads as an Acolyte and hasn't come back up, tips them off and helps shift the crates in front of
+   the ladder in the flooded dungeons. Below lies the base, and Amethyst's plot.
 5. **Osrid tells Cleo** the mission and the fears about both cults, after a few incidents together; she sees that it is
    tied to the fate of the whole Empire, and chooses to help, though it puts her and her family at risk with the Thulemores.
 6. **The swap.** They take the real "Unknown Mega-Stone" and leave a similar fake.
@@ -588,5 +593,7 @@ ripples and shade under every ledge, in place of the template's murk (user: "wha
 
 **Decided (user 2026-12-19): a tenant who has watched Acolytes coming and going tips Osrid off and helps him shift the
 crates.** It ties the way down to the story and gives the East End its first character (recorded in bible 19).
-Open (stage 2): who the tenant is (name, age, why they talk to Osrid when nobody else will); the Beads' base itself
+**The tenant (user 2026-12-19): an old washerwoman on the ground floor whose grandson joined the Beads as an Acolyte
+and hasn't come back up.** That is why she talks when nobody else will. Osrid and Cleo know no one in the East End.
+Open (stage 2): her name; the grandson's part below (if any); the Beads' base itself
 (1-2 maps below this one).

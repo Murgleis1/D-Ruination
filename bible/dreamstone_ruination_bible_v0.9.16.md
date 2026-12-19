@@ -4992,7 +4992,8 @@ they are really after back to Cadmus in Pelluca Valley.** The player faces Ameth
 decoy: the Beads think he has it. **Chapter 2's climax is Trial 2** (Reid, the Ashlands' fortress in Mt. Ceram);
 afterwards a Templar's message tells the player to fly back to Pelluca Valley and meet Cadmus before pursuing any new
 leads or Trials `[user 2026-12-12]`. The Beads' base in Agustrei is underground, beneath the city's run-down
-eastern shantytown.
+eastern shantytown. Osrid and Cleo find it on purpose: both suspect the Beads would hold up there in the squalor while
+they plan the heist, and Cleo goes in to investigate `[user 2026-12-19]`. Neither knows anyone in the shantytown.
 
 Has NOT yet successfully incarnated Chi-Yu at story start.
 
@@ -9920,7 +9921,8 @@ Gated pacing: **Veddev is sealed** by a shadowy barrier until mid-game, forcing 
   stone, no sky), its outer wall the great wall the breach is knocked through. **Treat it as a multi-floor medieval apartment
   building** `[user 2026-12-18]`. The way down to the Beads' base is a ladder in the flooded old dungeons beneath it,
   kept behind a wall of the Beads' crates; **a tenant who has watched Acolytes coming and going tips Osrid off and helps
-  him shift the crates** `[user 2026-12-19]` (the East End's first named character; who they are is open). **North of the
+  him shift the crates** `[user 2026-12-19]`: **an old washerwoman on the ground floor whose grandson joined the Beads as
+  an Acolyte and hasn't come back up** `[user 2026-12-19]` (the East End's first named character; her name is open). **North of the
   Heights a route leads to the Ashland Labyrinth; through the Labyrinth lies Mt. Ceram itself, and House Ashland's
   fiery fortress is built into the mountain as their base.** (This supersedes "the Ashland Labyrinth inside Mt. Ceram"
   as the description of the venue; where the lava-pool room sits is left for the Act III design.)

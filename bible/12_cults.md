@@ -224,7 +224,8 @@ they are really after back to Cadmus in Pelluca Valley.** The player faces Ameth
 decoy: the Beads think he has it. **Chapter 2's climax is Trial 2** (Reid, the Ashlands' fortress in Mt. Ceram);
 afterwards a Templar's message tells the player to fly back to Pelluca Valley and meet Cadmus before pursuing any new
 leads or Trials `[user 2026-12-12]`. The Beads' base in Agustrei is underground, beneath the city's run-down
-eastern shantytown.
+eastern shantytown. Osrid and Cleo find it on purpose: both suspect the Beads would hold up there in the squalor while
+they plan the heist, and Cleo goes in to investigate `[user 2026-12-19]`. Neither knows anyone in the shantytown.
 
 Has NOT yet successfully incarnated Chi-Yu at story start.
 
