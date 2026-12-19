@@ -576,3 +576,15 @@ old cells, each cell an arched doorway (a home; enterable interiors to come wher
 every fourth cell (still shut), the tenants' crates and barrels along the outer rail. A north-south hall at the west
 end joins the galleries and carries the stairs: 2F has three galleries, the stairs down to the ground floor and up to
 3F; 3F has two galleries and the stairs down. People and the cell interiors come in stage 2.
+
+## The East End: B1, the old dungeons, flooded, mock v1 (Claude, 2026-12-18)
+
+`assets/agustrei_reference/mock_east_end_b1_v1.png` (36x26), labelled copy `mock_east_end_b1_v1_annotated.png`; same
+script (`render_basement`), Crown's flooded dungeon (5.4). A walkway along the old cells under the north wall (all shut;
+the stairs up to the ground floor at its east end), a stone causeway south with an old pillar on it, plank bridges over
+the water to an island and on to the far platform. In that platform's corner, a ladder goes down to the Beads' base; it
+stands behind a wall of crates and barrels the Beads keep in front of it. The water is clear dark blue-green with
+ripples and shade under every ledge, in place of the template's murk (user: "what's all this black ground stuff?").
+
+Open (stage 2): how the player gets past the crates to the ladder (pushed with Strength, moved by a tenant who tips
+the player off, or cleared once a story beat is done); the Beads' base itself (1-2 maps below this one).

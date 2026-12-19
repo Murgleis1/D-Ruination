@@ -19,7 +19,7 @@ Usage: python3 east_end_mock.py OUTDIR
 """
 import os, sys, json, random
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..', '..', '..'))
@@ -157,6 +157,94 @@ def cell_block(W, H, galleries, hall):
     return g
 
 
+def render_basement(outpath, seed=11):
+    """B1, the old dungeons, flooded (Crown's flooded dungeon, 5.4): a walkway along the old cells under the north wall,
+    a stone causeway south, plank bridges over the water to an island and on to the far platform, where a ladder in
+    the corner, kept behind crates, goes down to the Beads' base. The water is clear dark blue-green with ripples
+    (user 2026-12-18: the template's murky black-green read as "black ground")."""
+    from PIL import ImageOps
+    W, H = 36, 26
+    dun = Image.open(os.path.join(REF, 'agustrei_reference', 'east_end_art_crown_flooded_dungeon.png')).convert('RGB')
+    cel = Image.open(os.path.join(REF, 'agustrei_reference', 'east_end_art_crown_seaside_cellar.png')).convert('RGB')
+    piece = lambda n: Image.open(os.path.join(REF, 'crown_reference', 'pieces', n + '.png')).convert('RGBA')
+    G = [['w'] * W for _ in range(H)]
+    def box(x0, y0, x1, y1, r):
+        for y in range(y0, y1 + 1):
+            for x in range(x0, x1 + 1):
+                G[y][x] = r
+    box(0, 0, W - 1, 0, 'v'); box(0, 1, W - 1, 2, 'W'); box(0, 3, W - 1, 5, 'F')     # the cells' wall, the walkway
+    box(5, 6, 7, 20, 'F')                                                               # the causeway
+    box(15, 10, 22, 15, 'F')                                                            # the island
+    box(19, 20, 28, 23, 'F')                                                            # the far platform
+    box(8, 12, 14, 13, 'P')                                                             # planks, causeway to island
+    box(20, 16, 21, 19, 'p')                                                            # planks, island to platform
+    for y in range(1, H):                                                               # a ledge face under each floor
+        for x in range(W):
+            if G[y][x] == 'w' and G[y - 1][x] == 'F':
+                G[y][x] = 'L'
+    floor = [tile(dun, 13, 5), tile(dun, 14, 5), tile(dun, 13, 6), tile(dun, 14, 6)]
+    shadow, ledge = tile(dun, 13, 4), [tile(dun, 1, 8), tile(dun, 2, 8), tile(dun, 3, 8)]
+    wall_up, wall_lo = [tile(dun, 20 + i, 2) for i in range(3)], [tile(dun, 20 + i, 3) for i in range(3)]
+    pilaster, arch, gate = tile(dun, 6, 2, 1, 2), tile(dun, 4, 2, 2, 2), tile(dun, 16, 2, 2, 2)
+    plank = tile(dun, 16, 18)
+    plank_v = plank.rotate(90, expand=True)
+    rnd = random.Random(seed)
+    out = Image.new('RGB', (W * S, H * S))
+    a = np.zeros((H * S, W * S, 3), np.uint8)
+    # the water: dark blue-green, a slow light/dark mottle, ripples, darker where it laps under a ledge or a platform
+    yy, xx = np.mgrid[0:H * S, 0:W * S]
+    mott = (np.sin(xx / 23.0) + np.sin(yy / 17.0 + xx / 41.0)) * 4
+    base = np.stack([16 + mott, 44 + mott * 1.5, 52 + mott * 1.5], -1).clip(0, 255).astype(np.uint8)
+    a[:] = base
+    out = Image.fromarray(a)
+    d = ImageDraw.Draw(out)
+    for y in range(H):
+        for x in range(W):
+            if G[y][x] != 'w': continue
+            for _ in range(2):
+                if rnd.random() < 0.45:
+                    px, py, n = x * S + rnd.randrange(1, 10), y * S + rnd.randrange(2, 14), rnd.randrange(3, 7)
+                    d.line([(px, py), (px + n, py)], fill=(62, 112, 116)); d.line([(px + 1, py + 1), (px + n - 1, py + 1)], fill=(12, 32, 38))
+    for y in range(H):
+        for x in range(W):
+            r = G[y][x]
+            if r == 'v': out.paste(Image.new('RGB', (S, S)), (x * S, y * S))
+            elif r == 'F': out.paste(floor[(x % 2) + 2 * (y % 2)], (x * S, y * S))
+            elif r == 'L': out.paste(ledge[x % 3], (x * S, y * S))
+            elif r == 'P': out.paste(plank, (x * S, y * S))
+            elif r == 'p': out.paste(plank_v, (x * S, y * S))
+            elif r == 'W': out.paste((wall_up if y == 1 else wall_lo)[x % 3], (x * S, y * S))
+    for x in range(W):
+        out.paste(shadow, (x * S, 3 * S))
+    for x in range(0, W, 6):
+        out.paste(pilaster, (x * S, S))
+    for i, x in enumerate(range(2, W - 6, 6)):                                         # the old cells, all shut
+        out.paste(gate if i % 3 else arch, (x * S, S))
+    a = np.asarray(out).copy()
+    for y in range(H):                                     # water in a ledge's or platform's shade; platform sides
+        for x in range(W):
+            if G[y][x] == 'w' and y > 0 and G[y - 1][x] == 'L':
+                a[y * S:y * S + 5, x * S:(x + 1) * S] = (a[y * S:y * S + 5, x * S:(x + 1) * S] * 0.55).astype(np.uint8)
+            if G[y][x] in 'FL':
+                if x > 0 and G[y][x - 1] == 'w': a[y * S:(y + 1) * S, x * S:x * S + 2] = (38, 26, 28)
+                if x < W - 1 and G[y][x + 1] == 'w': a[y * S:(y + 1) * S, (x + 1) * S - 2:(x + 1) * S] = (38, 26, 28)
+    out = Image.fromarray(a)
+    for (px, py) in ((16, 10), (21, 10), (6, 9)):                                       # old pillars
+        out.paste(tile(dun, 4, 5, 1, 3), (px * S, (py - 1) * S))
+    def restone(im):
+        return ImageOps.colorize(ImageOps.grayscale(im), black=(34, 26, 26), mid=(128, 112, 104), white=(206, 196, 184))
+    out.paste(restone(ImageOps.mirror(tile(cel, 23, 1, 3, 4))), (32 * S, 1 * S))       # up to the ground floor
+    lad = np.asarray(tile(dun, 27, 12, 2, 2)).astype(int)                             # the ladder down to the Beads,
+    murk = (lad.max(-1) < 70) & (lad[..., 1] >= lad[..., 0])                          # without the template's murk
+    lm = Image.fromarray(np.where(murk, 0, 255).astype(np.uint8))
+    out.paste(Image.fromarray(lad.astype(np.uint8)), (27 * S, 20 * S), lm)
+    crate, barrel, stack = piece('crate'), piece('barrel'), piece('barrel_stack')
+    for (px, py, pc) in ((25, 20, stack), (26, 21, crate), (26, 22, crate), (27, 22, barrel), (28, 22, crate), (19, 23, barrel)):
+        out.paste(pc, (px * S, py * S), pc)
+    out.save(outpath)
+    print('saved', outpath, out.size)
+
+
 def main(outdir):
     os.makedirs(outdir, exist_ok=True)
     R_ = os.path.join
@@ -168,6 +256,7 @@ def main(outdir):
     render_floor(f2, R_(outdir, 'mock_east_end_2f_v1.png'), stairs=(('down', 2, 1), ('up', 2, 17)), seed=8)
     f3 = cell_block(32, 16, [(4, 6, 6, 30), (11, 13, 6, 30)], (2, 5, 4, 13))
     render_floor(f3, R_(outdir, 'mock_east_end_3f_v1.png'), stairs=(('down', 2, 1),), seed=9)
+    render_basement(R_(outdir, 'mock_east_end_b1_v1.png'))
 
 
 if __name__ == '__main__':
