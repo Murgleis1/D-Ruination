@@ -122,7 +122,7 @@ def main(outdir):
             paste(out, tile(cove, 8 + i, 63 if top else 64), x, y)
 
     far_bank(out, sea, lock, grass, cobble, water)
-    out.save(os.path.join(outdir, 'mock_heights_v4.png'))
+    out.save(os.path.join(outdir, 'mock_heights_v5.png'))
     print('saved', out.size)
 
 
@@ -151,18 +151,22 @@ def far_bank(out, sea, lock, grass, cobble, water):
     hole = Image.open(os.path.join(REF, 'agustrei_reference', 'piece_breach_hole.png')).convert('RGBA')
     pines = clean_pines(tile(sea, 33, 10, 4, 4))   # the garden's pair of standalone pines, with shadows (v3)
     vgrass = tile(vill, 0, 9)                # the village's plain grass, to sit with its cottages
-    # behind the wall (v3): the bank keeps only the template's cliff edge (x57); a line of whole pines along it
-    # (x58-61) replaces the trees the template's map edge had cut in half; then grass and the East End's cottages
+    # behind the wall (v5, user 2026-12-18: the East End is a massive prison fortress converted into housing for the
+    # poor, a multi-floor medieval apartment building): the fortress itself, not cottages. Above its outer wall (the
+    # great wall) the building rises in stepped tiers, each Lockholme's crenellations, a wall face with its small
+    # windows, and a stone walkway behind; Seaside's round watchtower (Crown) on the top tier at either end. The bank
+    # keeps only its cliff edge (x57).
+    walk = tile(lock, 40, 1)
     for y in range(0, 25):
         for x in range(58, W):
-            paste(out, vgrass, x, y)
-    for ty in range(0, 25, 4):
-        paste(out, pines.crop((0, 0, 4 * S, min(4, 25 - ty) * S)), 58, ty)
-    cottage = tile(vill, 12, 8, 8, 5)
-    for i, cy in enumerate((1, 9, 17)):
-        paste(out, ImageOps.mirror(cottage) if i == 1 else cottage, 62, cy)
-    # the template's islet in the channel had stairs up the bank, which would be a second way into the East End:
-    # it becomes channel, and the bank's cliff edge runs on unbroken (v3)
+            paste(out, walk, x, y)
+    for top in (1, 9, 17):                 # three tiers, 8 rows each: crenellations, five rows of face, walkway
+        for x in range(58, W):
+            paste(out, tile(lock, 28 + x % 4, 36, 1, 6), x, top)
+    tower = tile(sea, 11, 6, 3, 6)
+    for tx in (58, 66):
+        paste(out, tower, tx, 1)
+    # the template's islet in the channel had stairs up the bank, a second way in: channel, cliff edge unbroken (v3)
     for y in range(14, 24, 2):
         for x in range(52, 57, 2):
             paste(out, water, x, y)

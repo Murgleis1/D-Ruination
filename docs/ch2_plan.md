@@ -560,3 +560,10 @@ flooded-dungeon stone (Crown 5.4; one stone for every floor of the building):
   to the old dungeons (top-right hall, east end);
 - the way in: the breach at Old Town's notch (bottom).
 Stalls, notices and people come in stage 2.
+
+## Agustrei Heights: mock v5, the fortress seen from outside (Claude, 2026-12-18)
+
+`assets/agustrei_reference/mock_heights_v5.png`, numbered `mock_heights_v5_annotated.png` (16 is the fortress). Behind
+the great wall, in place of the cottages and pines: the prison fortress itself, rising in three stepped stone tiers
+(Lockholme's crenellations, a wall face with its small windows, a stone walkway behind), with Seaside's round watchtower
+on the top tier at either end. The bank keeps only its cliff edge; the channel's islet stays removed.
