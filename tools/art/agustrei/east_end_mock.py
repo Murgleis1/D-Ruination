@@ -1,22 +1,25 @@
-"""Agustrei East End, art mock v2 (Chapter 2, stage 1). v2: whole Crown roofs in three weathers instead of one roof
-carpet; Old Town's 4-row frontages as slices of a Crown house front; the great wall along the south.
+"""Agustrei East End, ground floor ("the Yards"), art mock v1 (Chapter 2, stage 1).
 
-Layout (user 2026-12-13): MonoMyth's "The Old Town" (Edelweiss), header 0x86DE58, 50x40 (credit: the MonoMyth team):
-its courtyards and narrow passages, cell for cell (`assets/agustrei_reference/old_town_grid.json`, the map's metatile
-ids). Art (user 2026-12-18): "Old Town but with more medieval looking wall textures": Crown's medieval art (credit:
-Blah and the Crown team) instead of MonoMyth's modern grey brick.
+The East End (user 2026-12-18) is a massive old prison fortress converted into housing for the poor, an interior, "a
+multi floor medieval apartment building". Its ground floor takes MonoMyth's "The Old Town" (Edelweiss, header 0x86DE58,
+50x40; credit: the MonoMyth team) cell for cell (`assets/agustrei_reference/old_town_grid.json`): its halls,
+passages and the black void around them. Its walls are re-textured in medieval stone (user: "Old Town but with more
+medieval looking wall textures"): Crown's flooded-dungeon stone (Crown map 5.4, `east_end_art_crown_flooded_dungeon.png`;
+credit: Blah and the Crown team), one stone for every floor of the building.
 
-Old Town is an indoor map (black void, no sky). Under the sky each block of void becomes buildings: where it faces a
-courtyard or passage from the north it gets a frontage (Crown's half-timbered walls, its doors where Old Town has
-doors, its windows where Old Town has windows) under an eave and a tiled roof; elsewhere roof, with the roof's back
-edge or side edge where it meets the ground. Pavement becomes flagstones, the ground cobbles; litter becomes the odd
-crate or barrel, bins barrels, the skips crate stacks, lamps Crown's lamps. Old Town's notch at the bottom (x34-36)
-is where the breach in the great wall lets the player in.
+- Walls: two rows of the dungeon's stone over black (the ceiling), on Old Town's frontages and on every other north
+  side of a hall; Old Town's doors become the stone's arched doorways (homes), its paired windows the barred gates.
+- Floor: the dungeon's red tiles; a shadow at the foot of each wall; a dark edge where a hall meets the void.
+- Clutter: litter becomes the odd crate or barrel, bins barrels, the skips crate stacks.
+- The way in: the breach in the outer wall at Old Town's notch (bottom, x34-36).
+- Stairs (Crown's Seaside cellar, 5.5): up to the cell blocks (top-left hall, west end), down to the old dungeons
+  (top-right hall, east end).
 
 Usage: python3 east_end_mock.py OUTDIR
 """
 import os, sys, json, random
-from PIL import Image, ImageOps
+import numpy as np
+from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..', '..', '..'))
@@ -31,8 +34,6 @@ PAVE = {515, 516, 517, 518, 523, 524, 525, 526, 540, 588, 596, 519, 554, 555}
 FLOOR = {533, 534, 535, 541, 542, 543, 548, 549, 556, 557, 552, 558, 591, 550, 583}
 LITTER = {548, 549, 556, 557, 552}
 CAN = {519, 558, 591}
-SKIP = {554, 555}
-LAMP = {550, 583}
 
 
 def tile(im, x, y, w=1, h=1):
@@ -43,121 +44,93 @@ def main(outdir):
     os.makedirs(outdir, exist_ok=True)
     grid = json.load(open(os.path.join(REF, 'agustrei_reference', 'old_town_grid.json')))
     H, W = len(grid), len(grid[0])
-    sea = ImageOps.mirror(Image.open(os.path.join(REF, 'crown_reference', 'town_harbour_market.png')).convert('RGB'))
+    dun = Image.open(os.path.join(REF, 'agustrei_reference', 'east_end_art_crown_flooded_dungeon.png')).convert('RGB')
     piece = lambda n: Image.open(os.path.join(REF, 'crown_reference', 'pieces', n + '.png')).convert('RGBA')
     hole = Image.open(os.path.join(REF, 'agustrei_reference', 'piece_breach_hole.png')).convert('RGBA')
 
     def base_role(x, y):
-        if not (0 <= x < W and 0 <= y < H):
-            return 'void'
+        if not (0 <= x < W and 0 <= y < H): return 'void'
         m = grid[y][x]
         if m in FACADE: return 'facade'
-        if m in PAVE: return 'pave'
-        if m in FLOOR: return 'floor'
+        if m in PAVE or m in FLOOR: return 'floor'
         return 'void'
-    # things mounted on a frontage (a lamp, a scrap of paper) count as frontage, not open ground (v2)
     R = [[base_role(x, y) for x in range(W)] for y in range(H)]
-    for y in range(H):
+    for y in range(H):                     # things mounted on a frontage count as frontage
         for x in range(1, W - 1):
-            if R[y][x] in ('floor', 'pave') and R[y][x - 1] == 'facade' and R[y][x + 1] == 'facade':
+            if R[y][x] == 'floor' and R[y][x - 1] == 'facade' and R[y][x + 1] == 'facade':
                 R[y][x] = 'facade'
-    def role(x, y):
-        return R[y][x] if (0 <= x < W and 0 <= y < H) else 'void'
-    ground = lambda r: r in ('pave', 'floor')
+    for x in range(W):                     # a frontage only one row deep is a stray, not a wall: floor
+        for y in range(H):
+            if R[y][x] == 'facade' and (y == 0 or R[y - 1][x] != 'facade') and (y + 1 >= H or R[y + 1][x] != 'facade'):
+                R[y][x] = 'floor'
+    role = lambda x, y: R[y][x] if (0 <= x < W and 0 <= y < H) else 'void'
 
-    cobble, flag = tile(sea, 30, 40), tile(sea, 51, 35)
-    # a whole Crown roof (Seaside's house: x7-11, rows 32-35: back edge, two rows of tiles, eave), in three weathers
-    roof = tile(sea, 7, 32, 5, 4)
-    def weather(im, k):
-        import numpy as np
-        a = np.asarray(im).astype(float)
-        if k == 1:   # old brown tiles
-            g = a.mean(-1, keepdims=True); a = g * [0.95, 0.78, 0.62] * 1.05
-        elif k == 2:  # slate grey
-            g = a.mean(-1, keepdims=True); a = g * [0.78, 0.84, 0.95]
-        return Image.fromarray(a.clip(0, 255).astype('uint8'))
-    roofs = [roof, weather(roof, 1), weather(roof, 2)]
-    house = tile(sea, 7, 34, 5, 4)          # a house front's slice: dormer row, eave, two rows of wall
-    col_door, col_window, col_wall = 3, 1, 2  # columns of that slice: door (x10), window (x8), plain wall (x9)
+    floor = [tile(dun, 13, 5), tile(dun, 14, 5), tile(dun, 13, 6), tile(dun, 14, 6)]
+    shadow = tile(dun, 13, 4)                      # floor at the foot of a wall
+    wall_up, wall_lo = [tile(dun, 20, 2), tile(dun, 21, 2), tile(dun, 22, 2)], [tile(dun, 20, 3), tile(dun, 21, 3), tile(dun, 22, 3)]
+    pilaster = tile(dun, 6, 2, 1, 2)
+    arch = tile(dun, 4, 2, 2, 2)                   # an arched doorway: a home
+    gate = tile(dun, 16, 2, 2, 2)                  # a barred gate: an old cell still shut
+    black = Image.new('RGB', (S, S), (0, 0, 0))
 
     out = Image.new('RGB', (W * S, H * S))
-    # 1. the ground, and the roofscape over the void (v3): rows of roof three tiles deep (back edge, two rows of
-    #    tiles), each row split into runs 3-7 tiles wide, each run its own roof with its own side edges and weather;
-    #    no eaves except where a building faces open ground (step 2)
-    segs = {}
-    for g in range(H // 3 + 1):
-        r2 = random.Random(100 + g); x = -r2.randint(0, 4)
-        while x < W:
-            w = r2.randint(3, 7)
-            for xx in range(x, x + w):
-                segs[(g, xx)] = (x, x + w - 1, r2.choice((0, 0, 0, 1, 2)))
-            x += w
+    # floor and void; then walls: every column where void (or frontage) stands over floor gets two rows of stone
     for y in range(H):
         for x in range(W):
-            r = role(x, y)
-            if r == 'floor':
-                out.paste(cobble, (x * S, y * S)); continue
-            if r == 'pave':
-                out.paste(flag, (x * S, y * S)); continue
-            g, ry = y // 3, y % 3
-            x0, x1, k = segs[(g, x)]
-            rf = roofs[k]
-            sx = 0 if x == x0 else 4 if x == x1 else 1 + (x % 3)
-            sy = 0 if ry == 0 else 1 + (ry % 2)
-            if ground(role(x, y - 1)): sy = 0
-            if ground(role(x - 1, y)): sx = 0
-            if ground(role(x + 1, y)): sx = 4
-            out.paste(rf.crop((sx * S, sy * S, (sx + 1) * S, (sy + 1) * S)), (x * S, y * S))
-    # 1b. buildings that face open ground from the north, where Old Town has no frontage: a house front slice
+            out.paste(floor[(x % 2) + 2 * (y % 2)] if role(x, y) == 'floor' else black, (x * S, y * S))
+    walls = {}                                     # (x, y_of_lower_row) -> kind
     for y in range(1, H):
         for x in range(W):
-            if role(x, y) == 'void' and ground(role(x, y + 1)) and role(x, y - 1) == 'void':
-                c = 1 if x % 4 == 1 else 3 if x % 9 == 4 else 2
-                for i in range(min(4, y + 1)):
-                    if role(x, y - i) != 'void':
-                        break
-                    out.paste(house.crop((c * S, (3 - i) * S, (c + 1) * S, (4 - i) * S)), (x * S, (y - i) * S))
-    # 2. frontages: every column of facade becomes a slice of a Crown house front (bottom up: wall, wall, eave,
-    #    dormer row), its column chosen by what Old Town has there
-    for x in range(W):
-        y = 0
-        while y < H:
-            if role(x, y) != 'facade':
-                y += 1; continue
-            y0 = y
-            while y < H and role(x, y) == 'facade':
-                y += 1
-            ids = {grid[yy][x] for yy in range(y0, y)}
-            c = col_door if ids & DOOR else col_window if ids & WINDOW else col_wall
-            n = y - y0
-            for i in range(min(n, 4)):
-                yy = y - 1 - i
-                out.paste(house.crop((c * S, (3 - i) * S, (c + 1) * S, (4 - i) * S)), (x * S, yy * S))
-    # 3. things on the ground
+            if role(x, y) == 'floor' and role(x, y - 1) != 'floor':
+                ids = {grid[yy][x] for yy in range(max(0, y - 4), y)}
+                walls[(x, y - 1)] = 'door' if ids & DOOR else 'window' if ids & WINDOW else 'wall'
+    for (x, y), k in walls.items():
+        out.paste(wall_up[x % 3], (x * S, (y - 1) * S)); out.paste(wall_lo[x % 3], (x * S, y * S))
+        out.paste(shadow, (x * S, (y + 1) * S))
+    for (x, y), k in walls.items():
+        if x % 6 == 0 and k == 'wall' and walls.get((x - 1, y)) == 'wall' and walls.get((x + 1, y)) == 'wall':
+            out.paste(pilaster, (x * S, (y - 1) * S))
+    for (x, y), k in walls.items():                # a wall run ends on a pilaster where it meets the void
+        if k == 'wall' and ((x - 1, y) not in walls or (x + 1, y) not in walls):
+            out.paste(pilaster, (x * S, (y - 1) * S))
+    placed = set()
+    for (x, y), k in sorted(walls.items()):
+        if k in ('door', 'window') and (x, y) not in placed:
+            x0 = x if walls.get((x + 1, y)) else x - 1
+            out.paste(arch if k == 'door' else gate, (x0 * S, (y - 1) * S)); placed |= {(x0, y), (x0 + 1, y)}
+    # a dark edge where a hall meets the void at its sides or foot
+    a = np.asarray(out).copy()
+    for y in range(H):
+        for x in range(W):
+            if role(x, y) != 'floor': continue
+            if role(x - 1, y) == 'void' and (x - 1, y) not in walls: a[y * S:(y + 1) * S, x * S:x * S + 3] = (40, 28, 30)
+            if role(x + 1, y) == 'void' and (x + 1, y) not in walls: a[y * S:(y + 1) * S, (x + 1) * S - 3:(x + 1) * S] = (40, 28, 30)
+            if role(x, y + 1) == 'void': a[(y + 1) * S - 4:(y + 1) * S, x * S:(x + 1) * S] = (40, 28, 30)
+    out = Image.fromarray(a)
+    # things on the floor
     rnd = random.Random(7)
-    barrel, crate, crates = piece('barrel'), piece('crate'), piece('barrel_stack')
-    lamp = tile(sea, 11, 26, 1, 2)
+    barrel, crate, stack = piece('barrel'), piece('crate'), piece('barrel_stack')
     for y in range(H):
         for x in range(W):
             m = grid[y][x]
-            if role(x, y) not in ('floor', 'pave'):
-                continue
-            if m in CAN:
-                out.paste(barrel, (x * S, y * S), barrel)
+            if role(x, y) != 'floor' or (x, y - 1) in walls: continue
+            if m in CAN: out.paste(barrel, (x * S, y * S), barrel)
             elif m in LITTER and rnd.random() < 0.35:
                 p = rnd.choice((barrel, crate)); out.paste(p, (x * S, y * S), p)
-            elif m == 554:
-                out.paste(crates, (x * S, (y - 1) * S), crates)
-            elif m in LAMP and (y == 0 or grid[y - 1][x] not in LAMP):
-                out.paste(lamp, (x * S, (y - 1) * S))
-    # 4. the great wall along the south, seen from inside (its crenellated top, Lockholme's), and the breach in it
-    lock = Image.open(os.path.join(REF, 'crown_reference', 'town_walled_capital.png')).convert('RGB')
-    for x in range(W):
-        if x in (34, 35, 36):
-            continue
-        out.paste(tile(lock, 28 + x % 4, 36), (x * S, 35 * S))
-    out.paste(hole, (34 * S + 6, 35 * S - 4), hole)
-    out.save(os.path.join(outdir, 'mock_east_end_v3.png'))
+            elif m == 554: out.paste(stack, (x * S, (y - 1) * S), stack)
+    # stairs (Crown's Seaside cellar, 5.5): up to the cell blocks at the west end of the top-left hall, down to the old
+    # dungeons at the east end of the top-right hall
+    from PIL import ImageOps
+    cel = Image.open(os.path.join(REF, 'agustrei_reference', 'east_end_art_crown_seaside_cellar.png')).convert('RGB')
+    # the cellar's stone is blue-grey: recoloured into the dungeon stone's own browns and greys
+    def restone(im):
+        g = ImageOps.grayscale(im)
+        return ImageOps.colorize(g, black=(34, 26, 26), mid=(128, 112, 104), white=(206, 196, 184))
+    out.paste(restone(ImageOps.mirror(tile(cel, 23, 1, 3, 4))), (7 * S, 3 * S))
+    out.paste(restone(ImageOps.mirror(tile(cel, 0, 2, 2, 3))), (36 * S, 3 * S))
+    # the way in: the breach in the outer wall at Old Town's notch
+    out.paste(hole, (34 * S + 6, 35 * S - 6), hole)
+    out.save(os.path.join(outdir, 'mock_east_end_1f_v1.png'))
     print('saved', out.size)
 
 

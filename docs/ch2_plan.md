@@ -545,3 +545,18 @@ smaller maps (a shop, an outdoor plot) are not floors.
   doorways; some barred gates still shut); a few enterable for NPCs and side quests.
 - **B1, the old dungeons** (the flooded dungeon's style): dark water, stone walkways, plank bridges; the hidden way
   down to **the Beads' base** beneath (1-2 maps).
+
+## The East End: ground floor ("the Yards"), mock v1 (Claude, 2026-12-18; user: "proceed with it all")
+
+`assets/agustrei_reference/mock_east_end_1f_v1.png` (50x40), labelled copy `mock_east_end_1f_v1_annotated.png`; script
+`tools/art/agustrei/east_end_mock.py`. Old Town's halls and passages cell for cell, an interior (black void), in Crown's
+flooded-dungeon stone (Crown 5.4; one stone for every floor of the building):
+- walls: two rows of stone on every north side of a hall (Old Town's frontages and the rest), pilasters, finished on a
+  pilaster where a wall run meets the void; Old Town's doors become arched doorways (homes), its paired windows barred
+  gates (old cells still shut);
+- floor: the dungeon's red tiles, a shadow at each wall's foot, a dark edge where a hall meets the void;
+- clutter: crates and barrels where Old Town has litter and bins;
+- stairs (Crown's Seaside cellar, recoloured to the same stone): up to the cell blocks (top-left hall, west end), down
+  to the old dungeons (top-right hall, east end);
+- the way in: the breach at Old Town's notch (bottom).
+Stalls, notices and people come in stage 2.
