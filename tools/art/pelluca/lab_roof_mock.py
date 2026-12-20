@@ -65,11 +65,11 @@ def option_b(s, hall=None):
         return 720 - w, 719 + w
     for y in range(top, 170):
         L, R = span(y)
-        for x in range(L, R + 1):
+        for x in range(L, min(R, X1 - 1) + 1):            # the hall's wall begins at X1: the roof meets it, no overlap
             eb = eave(x)
             if y > eb: continue
             d = (x - cx) / 19.0
-            if y == top or y == eb or x in (L, R): c = OUTLINE_B
+            if y == top or y == eb or x in (L, R) or x == X1 - 1: c = OUTLINE_B
             elif y == top + 1: c = SLATE[3]
             elif y == eb - 1: c = SLATE[1]
             elif y == eb - 2: c = SLATE[3]                     # the eave's lit lip
@@ -95,7 +95,8 @@ def main(src='/tmp/agm/harbour16.png', out='assets/pelluca_reference'):
     hall = orig[150:166, 740:780]                          # the main hall's slate
     # clear the spire: the cliff's foot and the quay paving it stood against, from the columns either side
     for y in range(124, BODY_TOP + 1):                      # the cliff is the same all along; the paving repeats
-        for x in range(X0 - 4, X1 + 4):                    # every 32 px: both from clean ground well clear of it
+        for x in range(X0 - 4, X1):                        # every 32 px: both from clean ground well clear of it
+                                                           # (never past X1: x 736 on is the hall's own wall)
             s[y, x] = orig[y, x + 192] if y < CLIFF_FOOT else orig[y + 64, x]
     a, b = option_a(s), option_b(s, hall)
     crop = lambda im: im[96:240, 656:800]
