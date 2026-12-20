@@ -93,11 +93,31 @@ def sweep_bones(a, rows=None):
     return out
 
 
+LAB_WALL = {   # the lab's back wall redone (user 2026-12-19: "re-do the entire back wall of the lab so a door heading
+               # around to the storage area looks more normal"), the way MonoMyth's Fort Elderflower rooms set a door in
+               # this wall: its three-wide doorway (91-93 over 99-101; 100 is the door), the wall either side unbroken
+    0: {1: 91, 2: 92, 3: 93, 4: 86, 5: 86, 6: 87, 7: 86, 8: 86, 9: 86, 10: 63},
+    1: {1: 99, 2: 100, 3: 101, 4: 3, 5: 4, 6: 82, 7: 26, 8: 27, 9: 90, 10: 71},     # doorway, bookcase, gramophone,
+    2: {1: 119, 2: 119, 3: 119, 4: 11, 5: 12, 6: 28, 7: 34, 8: 35, 9: 19, 10: 20},  # sofa, desk (the dresser goes to
+    3: {1: 48, 2: 48, 3: 48, 4: 119, 5: 119, 6: 119, 7: 119, 8: 119, 9: 84, 10: 85},  # the storage room, the small
+}                                                                                    # painting is dropped)
+
+
+def lab_cells():
+    import struct
+    d = open(os.path.join(REPO, 'codebase/data/layouts/PellucaUmbraLab/map.bin'), 'rb').read()
+    cells = [[struct.unpack_from('<H', d, (y * 12 + x) * 2)[0] for x in range(12)] for y in range(11)]
+    for y, row in LAB_WALL.items():
+        for x, m in row.items(): cells[y][x] = (cells[y][x] & ~0x3FF) | m
+    return cells
+
+
 def lab_panel():
-    a = r16('/tmp/agm/LAYOUT_PELLUCA_UMBRA_LAB.png')
-    a[16:48, 32:48] = a[16:48, 80:96]                                # x2: the plain wall (the dresser's other half gone)
-    a[48:64, 16:32] = a[48:64, 96:112]                               # (1, 3): floor under the old stool
-    door(a, 1, 1)
+    sys.path.insert(0, os.path.join(REPO, 'tools')); import render_layout as RL
+    ts = RL.TS('LAYOUT_PELLUCA_UMBRA_LAB')
+    a = np.zeros((11 * S, 12 * S, 3), np.uint8)
+    for y, row in enumerate(lab_cells()):
+        for x, v in enumerate(row): a[y * S:(y + 1) * S, x * S:(x + 1) * S] = ts.metatile(v & 0x3FF)
     return a
 
 
@@ -147,7 +167,7 @@ def manor_panel():
 
 def main(out=os.path.join(REPO, 'assets/pelluca_reference')):
     F = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 11)
-    panels = [('1 Lab: the new door', lab_panel()),
+    panels = [('1 Lab: the back wall redone', lab_panel()),
               ('2 Storage room', storage_panel()),
               ('3 Tunnel', tunnel_panel()),
               ('4 Manor: trapdoor', manor_panel())]
@@ -169,7 +189,7 @@ def main(out=os.path.join(REPO, 'assets/pelluca_reference')):
         d.rectangle([tx + lx - 2, ty + ly - 1, tx + lx + w + 2, ty + ly + 11], fill=(0, 0, 0))
         d.text((tx + lx, ty + ly), txt, fill=(255, 255, 255), font=G)
     sheet = sheet.resize((sheet.width * 2, sheet.height * 2), Image.NEAREST)
-    sheet.save(os.path.join(out, 'annex_mock_v1.png')); print('saved', sheet.size)
+    sheet.save(os.path.join(out, 'annex_mock_v2.png')); print('saved', sheet.size)
 
 
 if __name__ == '__main__':
