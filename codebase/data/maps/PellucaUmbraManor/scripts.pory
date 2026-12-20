@@ -3,3 +3,19 @@
 // Built but locked: the city door keeps its sign. NPCs and dialogue come with the story.
 
 mapscripts PellucaUmbraManor_MapScripts {}
+
+// (user 2026-12-19) the trapdoor by the bookcase: a ladder down to the tunnel that runs to the lab's storage room.
+// The manor itself is locked until the sigil quest, so this is only ever reached from inside.
+script PellucaUmbraManor_EventScript_Trapdoor {
+    lockall
+    msgbox(format("A trapdoor lies in the floor beside the bookcase. A ladder goes down into the dark. Climb down?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        releaseall
+        end
+    }
+    playse(SE_EXIT)
+    warp(MAP_PELLUCA_UMBRA_TUNNEL, 24, 3)
+    waitstate
+    releaseall
+    end
+}

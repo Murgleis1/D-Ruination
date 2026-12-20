@@ -2994,6 +2994,26 @@
       "blockdata_filepath": "data/layouts/PellucaUmbraLab/map.bin"
     },
     {
+      "id": "LAYOUT_PELLUCA_UMBRA_STORAGE",
+      "name": "PellucaUmbraStorage_Layout",
+      "width": 10,
+      "height": 9,
+      "primary_tileset": "gTileset_UmbraStorageTiles",
+      "secondary_tileset": "gTileset_UmbraStorage",
+      "border_filepath": "data/layouts/PellucaUmbraStorage/border.bin",
+      "blockdata_filepath": "data/layouts/PellucaUmbraStorage/map.bin"
+    },
+    {
+      "id": "LAYOUT_PELLUCA_UMBRA_TUNNEL",
+      "name": "PellucaUmbraTunnel_Layout",
+      "width": 26,
+      "height": 19,
+      "primary_tileset": "gTileset_UmbraTunnelTiles",
+      "secondary_tileset": "gTileset_UmbraTunnel",
+      "border_filepath": "data/layouts/PellucaUmbraTunnel/border.bin",
+      "blockdata_filepath": "data/layouts/PellucaUmbraTunnel/map.bin"
+    },
+    {
       "id": "LAYOUT_PELLUCA_TAVERN",
       "name": "PellucaTavern_Layout",
       "width": 14,

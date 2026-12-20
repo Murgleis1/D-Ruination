@@ -129,11 +129,14 @@ def storage_panel():
     a[0:4 * S, S:(W - 1) * S] = cel[0:4 * S, 3 * S:(3 + W - 2) * S]          # the turret's stone wall
     for y in range(4, H - 1):                                               # the floor: the cellar's cobbles, row 4 only
         a[y * S:(y + 1) * S, S:(W - 1) * S] = cel[4 * S:5 * S, 3 * S:(3 + W - 2) * S]
-    a[(H - 1) * S:H * S, S:(W - 1) * S] = (24, 20, 24)                      # the front wall's top, seen from inside
-    a[(H - 1) * S, S:(W - 1) * S] = (40, 28, 30)
     for x in (0, W - 1):                                                    # the side walls' dark edge
-        a[S:H * S, x * S + (12 if x == 0 else 0):x * S + (16 if x == 0 else 4)] = (40, 28, 30)
-    a[(H - 1) * S:H * S, 4 * S:6 * S] = lab[9 * S:10 * S, 3 * S:5 * S]     # the doorway back to the lab: the mat
+        a[S:(H - 1) * S, x * S + (12 if x == 0 else 0):x * S + (16 if x == 0 else 4)] = (40, 28, 30)
+    # the way back to the lab: the lab's own mat, as it lies there (over the floor's last row, hanging into the black
+    # row below; its cells 3-5 of rows 9-10), laid at x 4-6 of rows 7-8 here; the wood round it is left out
+    mat = lab[9 * S:11 * S, 3 * S:6 * S]
+    wood = {tuple(int(v) for v in c) for c in lab[4 * S:5 * S, 1 * S:3 * S].reshape(-1, 3)}
+    mm = np.array([[tuple(int(v) for v in c) not in wood and any(c) for c in row] for row in mat])
+    sub = a[(H - 2) * S:H * S, 4 * S:7 * S]; sub[mm] = mat[mm]
     a = sweep_bones(a)
     im = Image.fromarray(a)
     im.paste(Image.fromarray(lab[16:48, 16:48]), (S, 2 * S))                # the dresser, moved here from the lab
@@ -143,7 +146,7 @@ def storage_panel():
     stand('barrel_stack', 6, 4 * S); stand('crate', 7, 4 * S); stand('crate', 7, 4 * S - 16); stand('crate_small', 8, 4 * S)
     stand('crate', 1, 7 * S); stand('barrel', 8, 7 * S)
     a = np.array(im)
-    hatch(a, 6, 6, (56, 52, 72))
+    hatch(a, 6, 5, (56, 52, 72))
     return a
 
 

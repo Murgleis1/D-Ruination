@@ -67,6 +67,7 @@ def top_on(m, base):
 
 STONE = [(40, 40, 48), (72, 72, 80), (104, 92, 96), (120, 104, 104), (152, 134, 134), (184, 160, 160)]  # the bust's stone
 JOUSTEEL_OW = os.path.join(ROOT, 'codebase', 'graphics', 'pokemon', 'jousteel', 'overworld.png')
+TRAPDOOR = (1, LW + 3)               # (user 2026-12-19) the trapdoor down to the tunnel, by the bookcase
 STATUE_AT = (3, LW)                   # (x, y) of the statue's top-left cell; the plinth below. Against the left wall,
                                        # mirroring the staircase on the right (user)
 
@@ -216,6 +217,17 @@ def compose():
     solid |= {(sx, sy + 2), (sx + 1, sy + 2)}
     put(1, LW + 8, top_on(JUG, cell(FLOOR))); put(1, LW + 9, top_on(COAT, cell(FLOOR))); solid |= {(1, LW + 8), (1, LW + 9)}
     put(10, H - 1, recolour(cell(MAT[0]), MAROON_MAT)); put(11, H - 1, recolour(cell(MAT[1]), MAROON_MAT))
+    # (user 2026-12-19) the trapdoor by the bookcase: the ladder up from the tunnel to the lab's storage room comes up
+    # here (tools/art/umbra_tunnel/). An iron-bound plank hatch in the hall's golden wood, set into the floor.
+    tx, ty = TRAPDOOR; x0, y0 = tx * 16, ty * 16
+    img[y0 + 1:y0 + 15, x0 + 1:x0 + 15] = (80, 64, 48)
+    img[y0 + 2:y0 + 14, x0 + 2:x0 + 14] = (144, 104, 64)
+    for xx in range(x0 + 2, x0 + 14):
+        if (xx - x0) % 4 == 1: img[y0 + 2:y0 + 14, xx] = (104, 80, 64)
+    img[y0 + 2, x0 + 2:x0 + 14] = (192, 160, 104)
+    for yy in (y0 + 4, y0 + 11): img[yy, x0 + 2:x0 + 14] = (56, 56, 64)
+    img[y0 + 7:y0 + 9, x0 + 7:x0 + 9] = (128, 136, 144); img[y0 + 9, x0 + 7:x0 + 9] = (56, 56, 64)
+    solid.add(TRAPDOOR)
     return img, solid
 
 if __name__ == '__main__':

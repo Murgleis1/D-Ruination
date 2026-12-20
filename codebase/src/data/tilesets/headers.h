@@ -1290,6 +1290,50 @@ const struct Tileset gTileset_AcademyHall =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_UmbraTunnel =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_UmbraTunnel,
+    .palettes = gTilesetPalettes_UmbraTunnel,
+    .metatiles = gMetatiles_UmbraTunnel,
+    .metatileAttributes = gMetatileAttributes_UmbraTunnel,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_UmbraTunnelTiles =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_UmbraTunnelTiles,
+    .palettes = gTilesetPalettes_UmbraTunnelTiles,
+    .metatiles = gMetatiles_UmbraTunnelTiles,
+    .metatileAttributes = gMetatileAttributes_UmbraTunnelTiles,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_UmbraStorage =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_UmbraStorage,
+    .palettes = gTilesetPalettes_UmbraStorage,
+    .metatiles = gMetatiles_UmbraStorage,
+    .metatileAttributes = gMetatileAttributes_UmbraStorage,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_UmbraStorageTiles =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_UmbraStorageTiles,
+    .palettes = gTilesetPalettes_UmbraStorageTiles,
+    .metatiles = gMetatiles_UmbraStorageTiles,
+    .metatileAttributes = gMetatileAttributes_UmbraStorageTiles,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_HollowHillDen =
 {
     .isCompressed = TRUE,

@@ -2473,6 +2473,94 @@ const u16 gTilesetPalettes_AcademyHall[][16] =
 
 const u32 gTilesetTiles_AcademyHall[] = INCBIN_U32("data/tilesets/secondary/academy_hall/tiles.4bpp.lz");
 
+const u16 gTilesetPalettes_UmbraTunnel[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_tunnel/palettes/15.gbapal"),
+};
+
+const u32 gTilesetTiles_UmbraTunnel[] = INCBIN_U32("data/tilesets/secondary/umbra_tunnel/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_UmbraTunnelTiles[][16] =
+{
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_tunnel_tiles/palettes/15.gbapal"),
+};
+
+const u32 gTilesetTiles_UmbraTunnelTiles[] = INCBIN_U32("data/tilesets/primary/umbra_tunnel_tiles/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_UmbraStorage[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/umbra_storage/palettes/15.gbapal"),
+};
+
+const u32 gTilesetTiles_UmbraStorage[] = INCBIN_U32("data/tilesets/secondary/umbra_storage/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_UmbraStorageTiles[][16] =
+{
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/primary/umbra_storage_tiles/palettes/15.gbapal"),
+};
+
+const u32 gTilesetTiles_UmbraStorageTiles[] = INCBIN_U32("data/tilesets/primary/umbra_storage_tiles/tiles.4bpp.lz");
+
 const u16 gTilesetPalettes_HollowHillDen[][16] =
 {
     INCBIN_U16("data/tilesets/secondary/hollow_hill_den/palettes/00.gbapal"),

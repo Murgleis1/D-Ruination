@@ -187,7 +187,9 @@
     "PellucaHarbour",
     "HollowHillSummit",
     "PellucaDormitoryStudentRoom",
-    "HollowHillDen"
+    "HollowHillDen",
+    "PellucaUmbraStorage",
+    "PellucaUmbraTunnel"
   ],
   "gMapGroup_Phase4": [
     "WinterlilyHollow",

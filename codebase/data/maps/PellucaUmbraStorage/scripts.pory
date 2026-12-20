@@ -1,0 +1,25 @@
+// ============ DREAMSTONE RUINATION - Pelluca: the lab's storage room (the turret) ============
+// Built by tools/art/umbra_tunnel/build_annex.py from annex_mock.py (user 2026-12-19).
+// "Just a storage room for extra lab equipment, though it features a secret tunnel under the floor that leads all
+// the way back to his house" (user). The hatch is barred from below until the manor opens (user's choice).
+
+mapscripts PellucaUmbraStorage_MapScripts {}
+
+script PellucaUmbraStorage_EventScript_Hatch {
+    lockall
+    if (!flag(FLAG_DR_UMBRA_MANOR_OPEN)) {
+        msgbox(format("An iron-bound hatch is set into the floor. It will not lift. Something holds it fast from below."))
+        releaseall
+        end
+    }
+    msgbox(format("The hatch lifts on oiled hinges. A ladder goes down into the dark. Climb down?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        releaseall
+        end
+    }
+    playse(SE_EXIT)
+    warp(MAP_PELLUCA_UMBRA_TUNNEL, 24, 14)
+    waitstate
+    releaseall
+    end
+}

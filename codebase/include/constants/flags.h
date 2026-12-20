@@ -1927,6 +1927,7 @@
 #define FLAG_DR_LOGAN_MET                           (DR_FLAGS_START + 0x9B)   // Logan's greeting given; after it he goes straight to the offer (docs/logan_exam_1_draft.md)
 #define FLAG_DR_LOGAN_EXAM1_PASSED                  (DR_FLAGS_START + 0x9C)   // his first examination passed: all right and a flawless win; the Leftovers given
 #define FLAG_DR_LOGAN_NO_BAG                        (DR_FLAGS_START + 0x9D)   // set only during his battle: B_FLAG_NO_BAG_USE (user 2026-12-11: "no items")
+#define FLAG_DR_UMBRA_MANOR_OPEN                    (DR_FLAGS_START + 0x9E)   // the manor unlocked (mid-game, the sigil quest; to be set there): the lab's storage hatch is no longer barred from below
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

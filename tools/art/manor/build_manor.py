@@ -40,6 +40,7 @@ def cells():
     solid |= {(20, LW + 2)}                                              # clock
     solid |= rect(MM.TABLE_X - 1, MM.TABLE_X + MM.TABLE_LEN, LW + 5, LW + 6)   # the table and its two chairs
     solid |= rect(20, 20, LW + 4, LW + 7) | {(1, LW + 8), (1, LW + 9)}   # side table; jug, coat stand
+    solid |= {MM.TRAPDOOR}                                              # (2026-12-19) the trapdoor to the tunnel
     return (floor - solid) | mats, mats
 
 def main():
@@ -51,11 +52,17 @@ def main():
     r = IT.build(img, W, H, walk=walk, beh=lambda x, y: MB_SOUTH_ARROW_WARP if (x, y) in mats else 0, merge=16, rare=300, tries=2000)
     bad = IT.check(r)
     warps = [{'x': x, 'y': y, 'elevation': 0, 'dest_map': 'MAP_PELLUCA_CITY', 'dest_warp_id': str(CITY_WARP)} for x, y in sorted(mats)]
-    mapj = {'id': MAP, 'name': NAME, 'layout': LAYOUT, 'music': 'MUS_LILYCOVE_MUSEUM',
+    # (2026-12-19) warp 2: where the ladder up from the tunnel leaves the player, beside the trapdoor (a plain floor
+    # cell: a place to stand, never triggered by a step); the trapdoor itself is a sign (yes/no, then down)
+    tx, ty = MM.TRAPDOOR
+    warps.append({'x': tx + 1, 'y': ty, 'elevation': 3, 'dest_map': 'MAP_PELLUCA_UMBRA_TUNNEL', 'dest_warp_id': '1'})
+    bgs = [{'type': 'sign', 'x': tx, 'y': ty, 'elevation': 0, 'player_facing_dir': 'BG_EVENT_PLAYER_FACING_ANY',
+            'script': 'PellucaUmbraManor_EventScript_Trapdoor'}]
+    mapj = {'id': MAP, 'name': NAME, 'layout': LAYOUT, 'music': 'MUS_DR_CROWN_PELLUCA_PIANO',   # (the map's music since; was MUS_LILYCOVE_MUSEUM)
             'region_map_section': 'MAPSEC_PELLUCA_VALLEY', 'requires_flash': False, 'weather': 'WEATHER_NONE',
             'map_type': 'MAP_TYPE_INDOOR', 'allow_cycling': False, 'allow_escaping': False, 'allow_running': True,
             'show_map_name': False, 'battle_scene': 'MAP_BATTLE_SCENE_NORMAL', 'connections': None, 'object_events': [],
-            'warp_events': warps, 'coord_events': [], 'bg_events': []}
+            'warp_events': warps, 'coord_events': [], 'bg_events': bgs}
     IT.write_room(r, NAME, LAYOUT, PRIM, SEC, mapj, after_layout='LAYOUT_PELLUCA_ACADEMY_LOUNGE', after_map='PellucaAcademyLounge')
     sp = os.path.join(IT.C, 'data/maps', NAME, 'scripts.pory')
     if not os.path.exists(sp):

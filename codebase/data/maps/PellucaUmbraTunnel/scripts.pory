@@ -1,0 +1,5 @@
+// ============ DREAMSTONE RUINATION - Pelluca: the tunnel from the lab to Umbra's house ============
+// Built by tools/art/umbra_tunnel/build_annex.py from annex_mock.py (user 2026-12-19). Crown's seaside cellar: the
+// lower corridor's ladder up to the lab's storage room, a stair up to the upper corridor, its ladder up to the manor.
+
+mapscripts PellucaUmbraTunnel_MapScripts {}
