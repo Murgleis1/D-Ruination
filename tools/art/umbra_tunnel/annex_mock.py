@@ -133,7 +133,7 @@ def tunnel_panel():
     a = sweep_bones(a, rows=((66, 92), (242, 268)))                          # the bones swept out (the floors only)
     # the east ends: the stairs there become ladders up (lower: to the storage room; upper: to the manor)
     for (r0, r1) in ((1, 5), (12, 16)):
-        a[r0 * S:r1 * S, 24 * S:26 * S] = a[r0 * S:r1 * S, 8 * S:10 * S]     # (clear wall; the pillars every 8 columns)
+        a[r0 * S:r1 * S, 24 * S:26 * S] = a[r0 * S:r1 * S, 4 * S:6 * S]      # (clear wall in both corridors; pillars every 4 columns)
     ladder(a, 24, 2, 4)
     ladder(a, 24, 13, 15)
     return a
@@ -163,8 +163,8 @@ def main(out=os.path.join(REPO, 'assets/pelluca_reference')):
     # the route through the tunnel
     tx, ty = pos[2]
     G = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 9)
-    for (lx, ly, txt) in ((20 * S, 16 * S + 4, 'ladder up to the storage room'), (1 * S + 6, 16 * S + 4, 'stairs: up a level'),
-                          (1 * S + 6, 5 * S + 4, 'stairs'), (19 * S, 5 * S + 4, 'ladder up to the manor')):
+    for (lx, ly, txt) in ((15 * S, 16 * S + 4, "ladder up to the storage room"), (1 * S + 6, 16 * S + 4, 'stairs: up a level'),
+                          (1 * S + 6, 5 * S + 4, 'stairs'), (17 * S, 5 * S + 4, "ladder up to the manor")):
         w = d.textlength(txt, font=G)
         d.rectangle([tx + lx - 2, ty + ly - 1, tx + lx + w + 2, ty + ly + 11], fill=(0, 0, 0))
         d.text((tx + lx, ty + ly), txt, fill=(255, 255, 255), font=G)
