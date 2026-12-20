@@ -45,31 +45,47 @@ def option_a(s):
     return s
 
 
-def option_b(s, hall):
+SLATE = [(48, 56, 80), (64, 72, 104), (88, 88, 96), (128, 120, 120)]   # the hall's own slate, dark to light
+OUTLINE_B = (48, 48, 56)                                                  # the old spire's outline
+
+
+def option_b(s, hall=None):
+    """Crown's bay roof, drawn clean: a flat ridge at the cliff's foot, straight sloped sides, an eave that follows the
+    old spire's base arc one row lower (so all of the turret below is its own stone, untouched), slate courses of four
+    rows bowing with the tower, joints staggered, lit from the left."""
     s = s.copy()
-    stone_rows(s, 156, BODY_TOP + 1)                       # a little more of the body shows under the low roof
-    outline = np.array((40, 40, 56), np.uint8)
-    top, eave = 142, 164                                   # the roof's flat top and its eave (at the centre)
-    for y in range(top, eave + 4):
-        t = (y - top) / (eave - top)
-        half = 9 + t * 9                                    # 18 wide at the top, 36 at the eave (an overhang of 2)
-        cx = (X0 + X1) / 2
-        for x in range(int(cx - half), int(cx + half) + 1):
-            dx = (x - cx) / max(half, 1)
-            yeave = eave + int(3 * (1 - dx * dx))           # the eave bows down at the middle: the tower is round
-            if y > yeave: continue
-            src = hall[(y - top) % hall.shape[0], (x - X0) % hall.shape[1]]
-            c = src.astype(int)
-            c = (c * (0.75 + 0.35 * (1 - abs(dx)))).clip(0, 255)   # rounded: darker toward the sides
-            s[y, x] = c.astype(np.uint8)
-            if y == yeave or abs(x - (cx - half)) < 1 or abs(x - (cx + half)) < 1: s[y, x] = outline
-    s[top, int(cx - 9):int(cx + 10)] = outline              # the flat ridge
-    s[top + 1, int(cx - 8):int(cx + 9)] = hall[0, 0] // 2 + 90
-    # the shade the eave throws on the stone below it
-    for x in range(X0 + 1, X1 - 1):
-        dx = (x - (X0 + X1) / 2) / 18
-        y = eave + int(3 * (1 - dx * dx)) + 1
-        s[y:y + 2, x] = (s[y:y + 2, x] * 0.6).astype(np.uint8)
+    top, cx = 144, (X0 + X1 - 1) / 2
+    def eave(x):                                       # the old base arc: y 164 at the sides, 168 at the middle, +1
+        d = (x - cx) / 16.0
+        return int(round(165 + 4 * max(0.0, 1 - d * d)))
+    def half(y):                                        # 9 wide either side at the ridge, 19 at the eave
+        return 9 + (y - top) * 10 / (168 - top)
+    def span(y):                                        # one outline pixel a side, mirrored about the centre
+        w = int(round(half(min(y, 168))))
+        return 720 - w, 719 + w
+    for y in range(top, 170):
+        L, R = span(y)
+        for x in range(L, R + 1):
+            eb = eave(x)
+            if y > eb: continue
+            d = (x - cx) / 19.0
+            if y == top or y == eb or x in (L, R): c = OUTLINE_B
+            elif y == top + 1: c = SLATE[3]
+            elif y == eb - 1: c = SLATE[1]
+            elif y == eb - 2: c = SLATE[3]                     # the eave's lit lip
+            else:
+                bow = 4 * max(0.0, 1 - d * d) * (y - top) / (168 - top)
+                v = (y - top - 2) - bow
+                course, r = int(v // 4), int(v % 4)
+                k = [2, 1, 1, 0][r]                            # each course: its lit top, its body, its shaded foot
+                if r in (1, 2) and (x + 3 * course) % 5 == 0: k = 0          # the joints, staggered
+                if d < -0.5 and r in (1, 2) and k: k = 2                     # lit from the left (one step, no more)
+                if d > 0.5 and r == 0: k = 1                                 # the right side in shade
+                c = SLATE[k]
+            s[y, x] = c
+    for x in range(X0 + 1, X1 - 1):                      # the shade the eave throws on the stone
+        y = eave(x) + 1
+        s[y, x] = (s[y, x].astype(int) * 0.65).astype(np.uint8)
     return s
 
 
@@ -88,6 +104,8 @@ def main(src='/tmp/agm/harbour16.png', out='assets/pelluca_reference'):
     Image.fromarray(sheet).resize((sheet.shape[1] * 4, sheet.shape[0] * 4), Image.NEAREST).save(
         out + '/lab_roof_options.png')
     print('saved', out + '/lab_roof_options.png')
+    ba = np.concatenate([crop(orig), np.full((144, 6, 3), 255, np.uint8), crop(b)], 1)
+    Image.fromarray(ba).resize((ba.shape[1] * 4, ba.shape[0] * 4), Image.NEAREST).save(out + '/lab_roof_b.png')
 
 
 if __name__ == '__main__':
