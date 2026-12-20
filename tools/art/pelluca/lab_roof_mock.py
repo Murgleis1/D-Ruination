@@ -10,7 +10,7 @@ import numpy as np
 from PIL import Image
 
 X0, X1 = 704, 736                 # the turret body's columns (x 44-45)
-BODY_TOP, CLIFF_FOOT = 167, 143   # where the spire meets the body; the cliff's last row above
+BODY_TOP, CLIFF_FOOT = 167, 144   # where the spire meets the body; the cliff's last row above
 
 
 def stone_rows(s, top, bottom):
@@ -65,11 +65,11 @@ def option_b(s, hall=None):
         return 720 - w, 719 + w
     for y in range(top, 170):
         L, R = span(y)
-        for x in range(L, min(R, X1 - 1) + 1):            # the hall's wall begins at X1: the roof meets it, no overlap
+        for x in range(max(L, X0), min(R, X1 - 1) + 1):   # within the turret's own columns: flush with it both sides
             eb = eave(x)
             if y > eb: continue
             d = (x - cx) / 19.0
-            if y == top or y == eb or x in (L, R) or x == X1 - 1: c = OUTLINE_B
+            if y == top or y == eb or x in (L, R) or x in (X0, X1 - 1): c = OUTLINE_B
             elif y == top + 1: c = SLATE[3]
             elif y == eb - 1: c = SLATE[1]
             elif y == eb - 2: c = SLATE[3]                     # the eave's lit lip
@@ -89,6 +89,25 @@ def option_b(s, hall=None):
     return s
 
 
+def eave_y(x):
+    """the roof's eave: the old spire's base arc (y 164 at the turret's sides, 168 at its middle), one row lower"""
+    d = (x - (X0 + X1 - 1) / 2) / 16.0
+    return int(round(165 + 4 * max(0.0, 1 - d * d)))
+
+
+def compose(orig):
+    """the harbour (16 px) with the new roof: the spire cleared only where it stood (the turret's columns, down to the
+    eave; the cliff above the quay from clean cliff, the quay from clean quay 64 rows down), then the roof. Returns the
+    picture and the roof's own pixels (a mask)."""
+    s = orig.copy()
+    for x in range(X0, X1):
+        for y in range(124, eave_y(x) + 1):
+            s[y, x] = orig[y, x + 192] if y < CLIFF_FOOT else orig[y + 64, x]
+    b = option_b(s)
+    roof = (b != s).any(-1)
+    return b, roof
+
+
 def main(src='/tmp/agm/harbour16.png', out='assets/pelluca_reference'):
     s = np.array(Image.open(src).convert('RGB'))
     orig = s.copy()
@@ -98,7 +117,7 @@ def main(src='/tmp/agm/harbour16.png', out='assets/pelluca_reference'):
         for x in range(X0 - 4, X1):                        # every 32 px: both from clean ground well clear of it
                                                            # (never past X1: x 736 on is the hall's own wall)
             s[y, x] = orig[y, x + 192] if y < CLIFF_FOOT else orig[y + 64, x]
-    a, b = option_a(s), option_b(s, hall)
+    a, b = option_a(s), compose(orig)[0]
     crop = lambda im: im[96:240, 656:800]
     sheet = np.concatenate([crop(orig), np.full((144, 6, 3), 255, np.uint8), crop(a),
                             np.full((144, 6, 3), 255, np.uint8), crop(b)], 1)
