@@ -627,3 +627,26 @@ back in the north frames).
 so MonoMyth's Willow, two thousand years on, looks like Cleo's spitting image because her ancestors were probably Zedras
 nobility. **Settled (user 2026-12-19): Cleo says that a lot of people don't know the Zedras family has roots in Athanto
 from before the kingdom closed itself off.** Open: where in Chapter 2 she says it.
+
+## The first major event sequence: meeting Cleo (user 2026-12-19, in substance)
+
+1. **Free roam.** Osrid arrives at Agustrei Heights on the Braviary Cadmus sent him on. He can walk the town, talk to
+   NPCs, interact with the environment and enter houses.
+2. **The trigger: trying to leave by the north** (the way up to the main route to the Labyrinth). As soon as he tries,
+   a voice: "Stop those men!" (or the like). **Two thieves** come running; Osrid blocks their way. **Cleo** comes up
+   behind them.
+3. She asks whether he is a trainer; he says yes. The thieves, angry, try to push past him; she comes up beside him and
+   asks him to help her stop them. **A double battle: Osrid and Cleo against both thieves at once.**
+4. **After the win** Cleo formally apprehends them. **Guards** come up and thank her for the initiative: the two had just
+   tried to rob **one of Lord Thulemore's attendants**, out on errands for him. Stopping them helped both Cleo and
+   Thulemore.
+5. Cleo thanks Osrid. **Once she learns who he is** (Cadmus Umbra's representative, just arrived and challenging the
+   Trials) she offers to take him to meet the Lord: **Novan Thulemore would want to meet him.** She takes him to the
+   Thulemore manor. (That meeting opens the next part.)
+
+**Checked against the plan and bible (Claude):** it is the outline's step 2 ("Cleo: the meeting"); the bond over the two
+security roles and the service contract can follow at the manor. "Who he is" is his cover, Nomad Alban, Cadmus's
+representative: Cleo is not told who Osrid really is (third answers, 1). **The double battle is a partner battle**
+(`multi_2_vs_2`, as Route 6; Eden fights beside the player the same way in the Slip, `PARTNER_DR_EDEN_SLIP_*`): **Cleo
+needs a team now, and a battle back sprite** (the partner is shown from behind; Eden's was made by `tools/art/eden_back`).
+The thieves' class: Brigand exists (Eden's). Chapter 2's cap is 29.
