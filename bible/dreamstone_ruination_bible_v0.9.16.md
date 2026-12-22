@@ -384,9 +384,11 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   friendly fight with her as an enemy trainer**; and **a potential late-game sidequest rematch**, after she **rises to
   Grand Master of all the knights in the country** (late game, as both cults become more visible threats and things
   spill out into the open): the knighthood's highest rank, the domestic general of all Cormoria's knights, directly
-  below the Vizier of War (Glaive, by then); see the knighthood hierarchy. `[OPEN]` How her
-  Knight's rank sits with serving Sir Novan as his squire (the debt) is to be settled. **Her team `[user 2026-12-21]`: her ace and
-  partner, a shiny Diggersby named Ears; a Galarian Farfetch'd; a Bruxish.** No one else uses Diggersby as a major
+  below the Vizier of War (Glaive, by then); see the knighthood hierarchy. **Her rank (user 2026-12-21):
+  technically a Knight, but her family's debts have forced her into a long-term contract of service with the
+  Thulemores** (hence a squire's duties to Sir Novan). **Once the contract is fully served, any remaining debt is waived
+  and she receives a formal recommendation to become a Royal Officer in the capital.** **Her team `[user 2026-12-21]`: her ace and
+  partner, a shiny Diggersby named Ears (Huge Power, user 2026-12-21); a Galarian Farfetch'd; a Bruxish.** No one else uses Diggersby as a major
   Pokemon in a key fight. She first fights beside Osrid (a partner battle) against two thieves at the Heights' north
   entrance, the opening of Chapter 2, and learns his cover right after. She believes in the tenets of a true
   Cormorian knight who strives to do the right thing. **Osrid tells her his mission** (not who he is) after a few

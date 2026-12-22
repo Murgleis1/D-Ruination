@@ -682,3 +682,7 @@ Pokemon. Her class in battle: Knight. Open: how that sits with "Cleo is Sir Nova
 trainer later in Chapter 2** (where: to place in the outline); a potential late-game sidequest rematch once she is
 **Grand Master of all Cormoria's knights** (the knighthood's highest rank: the domestic general of all the knights, directly below the Vizier of War; user 2026-12-21). (Her team stays Ears the shiny Diggersby, a Galarian Farfetch'd and a
 Bruxish; the friendly fight's levels to fit the cap of 29.)
+**Settled (user 2026-12-21):** Ears has **Huge Power**. Cleo's rank: technically a Knight, bound by her family's debts
+to a long-term contract of service with the Thulemores; once it is fully served, any remaining debt is waived and she
+receives a formal recommendation to become a Royal Officer in the capital. The knight sprites and the new trainer
+classes go into the game now.
