@@ -1855,9 +1855,9 @@ void CB2_ContinueSavedGame(void)
 
     FieldClearVBlankHBlankCallbacks();
     StopMapMusic();
-    // Dreamstone Ruination: Chapter 1 is over (src/dr_finale.c). Until Chapter 2 is built, continuing that save
-    // shows the Chapter 2 title card again and returns to the title screen.
-    if (FlagGet(FLAG_DR_CHAPTER1_DONE))
+    // Dreamstone Ruination: Chapter 1 is over (src/dr_finale.c). Continuing that save shows the Chapter 2 title card,
+    // which then flies the player to Agustrei Heights (DrStartChapter2); once Chapter 2 has begun, saves load as usual.
+    if (FlagGet(FLAG_DR_CHAPTER1_DONE) && !FlagGet(FLAG_DR_CHAPTER2_STARTED))
     {
         void CB2_DrChapterCard(void);
         SetMainCallback2(CB2_DrChapterCard);

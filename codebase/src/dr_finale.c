@@ -3,8 +3,12 @@
 //     the camera stays put (Cadmus is left standing alone). VAR_0x8004 = the Braviary's local id. Use with waitstate.
 //   DrChapter1End: at the white screen, saves the game (FLAG_DR_CHAPTER1_DONE already set by the script) and shows
 //     the Chapter 2 title card, then returns to the title screen.
-//   CB2_DrChapterCard: the card itself, also shown when a save with FLAG_DR_CHAPTER1_DONE is continued (hooked in
-//     CB2_ContinueSavedGame), until Chapter 2 is built.
+//   CB2_DrChapterCard: the card itself, also shown when a save with FLAG_DR_CHAPTER1_DONE (and Chapter 2 not yet
+//     begun) is continued (hooked in CB2_ContinueSavedGame). After the card, DrStartChapter2.
+//   DrStartChapter2 (2026-12-22): sets FLAG_DR_CHAPTER2_STARTED and flies the player to Agustrei Heights: the map
+//     loads with the player and the Templar's Braviary hidden, then the two come down from the upper left onto the
+//     Braviary deck (Task_DrBraviaryFlyIn), he steps off, and AgustreiHeights_EventScript_Arrival runs.
+//   DrBraviaryFlyOff with VAR_0x8005 = 1: the bird leaves alone (the camera and the player stay).
 #include "global.h"
 #include "main.h"
 #include "task.h"
@@ -25,6 +29,11 @@
 #include "field_player_avatar.h"
 #include "fieldmap.h"
 #include "overworld.h"
+#include "play_time.h"
+#include "field_screen_effect.h"
+#include "constants/maps.h"
+#include "constants/flags.h"
+#include "constants/vars.h"
 #include "constants/rgb.h"
 #include "constants/characters.h"
 #include "constants/songs.h"
@@ -34,6 +43,9 @@
 void DrBraviaryFlyOff(void);
 void DrChapter1End(void);
 void CB2_DrChapterCard(void);
+void DrStartChapter2(void);
+extern const u8 AgustreiHeights_EventScript_Arrival[];
+#define LOCALID_AG_BRAVIARY 1   // AgustreiHeights' first object: the Templar's Braviary on the deck
 
 // ---------------------------------------------------------------- the fly-off
 #define tState    data[0]
@@ -43,6 +55,7 @@ void CB2_DrChapterCard(void);
 #define tY        data[4]
 #define tVX       data[5]
 #define tVY       data[6]
+#define tBirdOnly data[7]   // VAR_0x8005 = 1: the bird leaves alone
 
 static void Task_DrBraviaryFlyOff(u8 taskId)
 {
@@ -55,19 +68,27 @@ static void Task_DrBraviaryFlyOff(u8 taskId)
     switch (tState)
     {
     case 0:     // take both sprites off the map's coordinates; the camera stays where it is
-        CameraObjectFreeze();
+        if (!tBirdOnly)
+            CameraObjectFreeze();
         bird->fixedPriority = TRUE;
-        player->fixedPriority = TRUE;
         bs->coordOffsetEnabled = FALSE;
-        ps->coordOffsetEnabled = FALSE;
+        if (!tBirdOnly)
+        {
+            player->fixedPriority = TRUE;
+            ps->coordOffsetEnabled = FALSE;
+        }
         tX = (bs->x + bs->x2 + gSpriteCoordOffsetX) * 16;
         tY = (bs->y + bs->y2 + gSpriteCoordOffsetY) * 16;
-        bs->x2 = 0; bs->y2 = 0; ps->x2 = 0; ps->y2 = 0;
+        bs->x2 = 0; bs->y2 = 0;
         StartSpriteAnim(bs, GetMoveDirectionAnimNum(DIR_EAST));
         bs->animPaused = FALSE;
         tVX = 0; tVY = 0;
-        ps->oam.priority = bs->oam.priority;
-        ps->subpriority = bs->subpriority < 255 ? bs->subpriority + 1 : 255;   // the rider behind its body: seated on its back
+        if (!tBirdOnly)
+        {
+            ps->x2 = 0; ps->y2 = 0;
+            ps->oam.priority = bs->oam.priority;
+            ps->subpriority = bs->subpriority < 255 ? bs->subpriority + 1 : 255;   // the rider behind its body: seated on its back
+        }
         PlaySE(SE_M_FLY);
         tState++;
         // fallthrough
@@ -83,14 +104,18 @@ static void Task_DrBraviaryFlyOff(u8 taskId)
         tY += tVY;
         bs->x = tX / 16;
         bs->y = tY / 16;
-        ps->x = bs->x;
-        ps->y = bs->y - (tTimer < 16 ? tTimer : 16);
+        if (!tBirdOnly)
+        {
+            ps->x = bs->x;
+            ps->y = bs->y - (tTimer < 16 ? tTimer : 16);
+        }
         if (tTimer == 36 || tTimer == 70)
             PlaySE(SE_M_FLY);
         if (bs->y < -48 || bs->x > DISPLAY_WIDTH + 48)
         {
             bird->invisible = TRUE;
-            player->invisible = TRUE;
+            if (!tBirdOnly)
+                player->invisible = TRUE;
             tState++;
         }
         break;
@@ -106,6 +131,123 @@ void DrBraviaryFlyOff(void)
     u8 taskId = CreateTask(Task_DrBraviaryFlyOff, 80);
     gTasks[taskId].tBird = GetObjectEventIdByLocalIdAndMap(gSpecialVar_0x8004, gSaveBlock1Ptr->location.mapNum,
                                                            gSaveBlock1Ptr->location.mapGroup);
+    gTasks[taskId].tBirdOnly = (gSpecialVar_0x8005 == 1);
+}
+
+// ---------------------------------------------------------------- the arrival at Agustrei Heights (Chapter 2)
+#define tGoalBX   data[9]   // where the bird lands (screen px)
+#define tGoalBY   data[10]
+#define tGoalPX   data[11]  // where the player stands (screen px)
+#define tGoalPY   data[12]
+#define tSaveBX   data[13]  // the sprites' own (map) positions, put back after the landing
+#define tSaveBY   data[14]
+#define tSavePX   data[15]
+
+static void Task_DrBraviaryFlyIn(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+    struct ObjectEvent *bird = &gObjectEvents[tBird];
+    struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId];
+    struct Sprite *bs = &gSprites[bird->spriteId];
+    struct Sprite *ps = &gSprites[player->spriteId];
+    s32 dx, dy;
+
+    switch (tState)
+    {
+    case 0:     // both start high off to the upper left; the camera holds on the deck
+        CameraObjectFreeze();
+        bird->fixedPriority = TRUE;
+        player->fixedPriority = TRUE;
+        tGoalBX = bs->x + bs->x2 + gSpriteCoordOffsetX;
+        tGoalBY = bs->y + bs->y2 + gSpriteCoordOffsetY;
+        tGoalPX = ps->x + ps->x2 + gSpriteCoordOffsetX;
+        tGoalPY = ps->y + ps->y2 + gSpriteCoordOffsetY;
+        tSaveBX = bs->x; tSaveBY = bs->y; tSavePX = ps->x;
+        gTasks[taskId].data[6] = ps->y;      // (tVY's slot: the player's own y, put back at the end)
+        bs->coordOffsetEnabled = FALSE;
+        ps->coordOffsetEnabled = FALSE;
+        bs->x2 = 0; bs->y2 = 0; ps->x2 = 0; ps->y2 = 0;
+        tX = (tGoalBX - 176) * 16;
+        tY = (tGoalBY - 128) * 16;
+        bs->x = tX / 16; bs->y = tY / 16;
+        ps->x = bs->x; ps->y = bs->y - 16;
+        ps->oam.priority = bs->oam.priority;
+        ps->subpriority = bs->subpriority < 255 ? bs->subpriority + 1 : 255;   // the rider on its back
+        bird->invisible = FALSE;
+        player->invisible = FALSE;
+        StartSpriteAnim(bs, GetMoveDirectionAnimNum(DIR_EAST));
+        bs->animPaused = FALSE;
+        PlaySE(SE_M_FLY);
+        tTimer = 0;
+        tState++;
+        break;
+    case 1:     // a long glide down to the deck, slowing as it comes in, a flap now and then
+        tTimer++;
+        dx = tGoalBX * 16 - tX;
+        dy = tGoalBY * 16 - tY;
+        tX += dx / 14 + (dx > 0 ? 4 : (dx < 0 ? -4 : 0));
+        tY += dy / 14 + (dy > 0 ? 4 : (dy < 0 ? -4 : 0));
+        if ((dx < 0 ? -dx : dx) < 24 && (dy < 0 ? -dy : dy) < 24)
+        {
+            tX = tGoalBX * 16; tY = tGoalBY * 16;
+            tTimer = 0;
+            tState++;
+        }
+        bs->x = tX / 16;
+        bs->y = tY / 16 + ((tTimer & 16) ? 1 : 0);
+        ps->x = bs->x;
+        ps->y = bs->y - 16;
+        if (tTimer % 40 == 20)
+            PlaySE(SE_M_FLY);
+        break;
+    case 2:     // he climbs down beside it
+        tTimer++;
+        ps->x = bs->x + (tGoalPX - tGoalBX) * tTimer / 12;
+        ps->y = bs->y - 16 + (tGoalPY - tGoalBY + 16) * tTimer / 12;
+        if (tTimer >= 12)
+            tState++;
+        break;
+    case 3:     // back onto the map's coordinates; the scene goes on in the script
+        bs->coordOffsetEnabled = TRUE;
+        ps->coordOffsetEnabled = TRUE;
+        bs->x = tSaveBX; bs->y = tSaveBY;
+        ps->x = tSavePX; ps->y = gTasks[taskId].data[6];
+        bird->fixedPriority = FALSE;
+        player->fixedPriority = FALSE;
+        StartSpriteAnim(bs, GetFaceDirectionAnimNum(DIR_WEST));
+        CameraObjectReset();
+        UnfreezeObjectEvents();
+        ScriptContext_SetupScript(AgustreiHeights_EventScript_Arrival);
+        DestroyTask(taskId);
+        break;
+    }
+}
+
+static void FieldCB_DrChapter2Arrival(void)
+{
+    u8 taskId;
+    Overworld_PlaySpecialMapMusic();
+    LockPlayerFieldControls();
+    FreezeObjectEvents();
+    taskId = CreateTask(Task_DrBraviaryFlyIn, 80);
+    gTasks[taskId].tBird = GetObjectEventIdByLocalIdAndMap(LOCALID_AG_BRAVIARY, gSaveBlock1Ptr->location.mapNum,
+                                                           gSaveBlock1Ptr->location.mapGroup);
+    gObjectEvents[gTasks[taskId].tBird].invisible = TRUE;
+    gObjectEvents[gPlayerAvatar.objectEventId].invisible = TRUE;
+    FadeInFromBlack();
+    gFieldCallback = NULL;
+}
+
+void DrStartChapter2(void)
+{
+    FlagSet(FLAG_DR_CHAPTER2_STARTED);
+    FlagClear(FLAG_DR_HIDE_AGUSTREI_BRAVIARY);
+    VarSet(VAR_DR_CH2_STATE, 0);
+    SetWarpDestination(MAP_GROUP(AGUSTREI_HEIGHTS), MAP_NUM(AGUSTREI_HEIGHTS), WARP_ID_NONE, 3, 12);
+    WarpIntoMap();
+    PlayTimeCounter_Start();
+    gFieldCallback = FieldCB_DrChapter2Arrival;
+    SetMainCallback2(CB2_LoadMap);
 }
 
 #undef tState
@@ -215,7 +357,13 @@ static void Task_DrChapterCard(u8 taskId)
         if (!gPaletteFade.active)
         {
             FreeAllWindowBuffers();
-            DoSoftReset();
+            if (FlagGet(FLAG_DR_CHAPTER1_DONE) && !FlagGet(FLAG_DR_CHAPTER2_STARTED))
+            {
+                DestroyTask(taskId);
+                DrStartChapter2();      // (2026-12-22: Chapter 2 is built: on to Agustrei Heights)
+            }
+            else
+                DoSoftReset();
         }
         break;
     }

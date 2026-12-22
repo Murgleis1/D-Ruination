@@ -1,1 +1,80 @@
-mapscripts AgustreiHeights_MapScripts {}
+// Agustrei Heights (Chapter 2; user 2026-12-22: the city built from the approved mock v5, tools/art/agustrei/build_heights.py).
+// Until their interiors are built, every door is shut (a sign on the door's cell; the door becomes a warp later).
+raw `
+    .set LOCALID_AG_BRAVIARY, 1     // the Templar's Braviary on the deck (src/dr_finale.c's LOCALID_AG_BRAVIARY)
+`
+
+mapscripts AgustreiHeights_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        setflag(FLAG_VISITED_GASTREE_CITY)      // (Dreamstone Mysteries' flag for this region-map section: Agustrei's fly point)
+    }
+}
+
+script AgustreiHeights_EventScript_DoorManor {
+    msgbox(format("The Thulemore manor. The door is shut fast, and guarded from within."), MSGBOX_SIGN)
+    end
+}
+
+script AgustreiHeights_EventScript_DoorMansion {
+    msgbox(format("A noble's house, high above the town. Nobody answers."), MSGBOX_SIGN)
+    end
+}
+
+script AgustreiHeights_EventScript_DoorGuardhouse {
+    msgbox(format("The guardhouse. The door is barred."), MSGBOX_SIGN)
+    end
+}
+
+script AgustreiHeights_EventScript_DoorTavern {
+    msgbox(format("The Tavern. Its door is shut for now."), MSGBOX_SIGN)
+    end
+}
+
+script AgustreiHeights_EventScript_DoorAuctionHouse {
+    msgbox(format("The auction house. Its doors stay shut until the day of the sale."), MSGBOX_SIGN)
+    end
+}
+
+script AgustreiHeights_EventScript_DoorHouse {
+    msgbox(format("The door is locked."), MSGBOX_SIGN)
+    end
+}
+
+script AgustreiHeights_EventScript_Breach {
+    msgbox(format("Stones lie broken where the old wall gave way. Beyond the hole there is only darkness."), MSGBOX_SIGN)
+    end
+}
+
+// The arrival (Chapter 2 opens): src/dr_finale.c lands the Braviary and the player on the deck, then runs this.
+// The line is a DRAFT for the user (docs/ch2_opening_dialogue_draft.md).
+script AgustreiHeights_EventScript_Arrival {
+    lockall
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_right))
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("Agustrei Heights at last. My thanks, friend. Fly safe back to Pelluca."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    playmoncry(SPECIES_BRAVIARY, CRY_MODE_NORMAL)
+    waitmoncry
+    setvar(VAR_0x8004, LOCALID_AG_BRAVIARY)
+    setvar(VAR_0x8005, 1)
+    special(DrBraviaryFlyOff)
+    waitstate
+    removeobject(LOCALID_AG_BRAVIARY)
+    setflag(FLAG_DR_HIDE_AGUSTREI_BRAVIARY)
+    setvar(VAR_DR_CH2_STATE, 1)
+    releaseall
+    end
+}
+
+script AgustreiHeights_EventScript_Braviary {
+    lock
+    faceplayer
+    playmoncry(SPECIES_BRAVIARY, CRY_MODE_NORMAL)
+    waitmoncry
+    release
+    end
+}

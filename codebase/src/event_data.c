@@ -157,7 +157,7 @@ void ClearMysteryGiftVars(void)
     // VarSet(VAR_GIFT_UNUSED_4, 0);
     // VarSet(VAR_GIFT_UNUSED_5, 0);
     // VarSet(VAR_GIFT_UNUSED_6, 0);
-    // VarSet(VAR_GIFT_UNUSED_7, 0);
+    // VarSet(VAR_DR_CH2_STATE, 0);   // (was VAR_GIFT_UNUSED_7)
 }
 
 void DisableResetRTC(void)

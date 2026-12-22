@@ -33,6 +33,12 @@ DOORS = {(39, 14): 'the Thulemore manor', (45, 14): 'the Thulemore manor', (2, 2
          (12, 11): 'the guardhouse', (34, 30): 'the Tavern', (25, 41): 'the auction house',
          (10, 37): 'a house', (16, 37): 'a house', (38, 41): 'a house', (45, 31): 'a house', (49, 32): 'a house'}
 LANDING = (3, 12)                         # the Braviary deck: the fly point and the arrival
+NORTH_GATE = [(6, 10), (7, 10), (8, 10)]  # the gap in the low north wall the sand road runs through (the opening's trigger)
+# fixes after the walk check (2026-12-22): the far bank's clifftop along the channel (x 58) reached up to the map's
+# top edge from the bridge; the breach's strip ran on past the breach to the east edge; west of the deck, open grass
+# ran off the west edge (nothing in the plan goes that way): a pine (copied from just below) closes it
+SOLID_EXTRA = {(58, y) for y in range(0, 31)} | {(69, 31)} | {(x, y) for x in (0, 1) for y in range(11, 15)}
+COPY = {(0, 11): (0, 13), (1, 11): (1, 13), (0, 12): (0, 14), (1, 12): (1, 14)}
 
 def layers(cells, mock):
     bottom = mock.copy(); mid = np.zeros_like(mock); midm = np.zeros(mock.shape[:2], bool)
@@ -61,6 +67,8 @@ def main():
     walk, water, beh = plan(cells)
     b = MB.build(bottom, mid, top, W, H, walk | water, lambda x, y: beh.get((x, y), 0))
     g = b['grid']
+    for dst, src in COPY.items(): g[dst[1], dst[0]] = g[src[1], src[0]]
+    walk -= SOLID_EXTRA
     for y in range(H):
         for x in range(W):
             if (x, y) in water: col, el = 0, 1
@@ -69,8 +77,9 @@ def main():
             g[y, x] = (g[y, x] & 0x3FF) | (col << 10) | (el << 12)
     out = MB.render(b)
     Image.fromarray(out).save(os.path.join(HERE, '..', '..', '..', 'assets', 'agustrei_reference', 'built_heights.png'))
-    diff = int((np.abs(out.astype(int) - mock.astype(int)).sum(-1) > 24).sum())
-    print('rebuilt from its tiles: %d pixels differ from the mock by more than a GBA step or so' % diff)
+    diff = (np.abs(out.astype(int) - mock.astype(int)).sum(-1) > 24)
+    diff[11 * 16:13 * 16, 0:32] = False                   # (the pine copied west of the deck)
+    print('rebuilt from its tiles: %d pixels differ from the mock by more than a GBA step or so' % int(diff.sum()))
     border = int(g[H - 1, W - 1] & 0x3FF)
     mapj = {'id': MAPID, 'name': NAME, 'layout': LAYOUT, 'music': 'MUS_DR_CROWN_PELLUCA_PIANO',
             'region_map_section': 'MAPSEC_AGUSTREI_HEIGHTS', 'requires_flash': False, 'weather': 'WEATHER_NONE',
