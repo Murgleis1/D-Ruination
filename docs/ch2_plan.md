@@ -224,10 +224,17 @@ This supersedes the outline below (kept for the record). The user's beats, conde
     that these two overheard her in the shantytown depths; she and her cultists break off from Thulemore and pursue.
     She sets the other cult members near Mt. Ceram on watch to stop them; Osrid and Cleo beat them.
 11. **The parting.** Just before the top, Osrid and Cleo **discover a secret path back to the basement of the Tavern in
-    Agustrei Heights** (the cult has not seen it). Osrid makes the hard choice: he takes on the rest of the cultists
+    Agustrei Heights** (the cult has not seen it). **How (user 2026-12-21):** through the Labyrinth they reach the
+    fortress's **massive metal drawbridge gate over a molten moat of lava**, a dead end. **Osrid deduces** that there must
+    be ways in and around Mt. Ceram that don't force merchants through a perilous labyrinth, thinking back on what he
+    heard in town (the Thulemores trade with the Ashlands and run mining operations with them in the desert further
+    north). They look around outside the gate; **Cleo spots a hidden well with a ladder down it, behind a copse of trees
+    near the far left of the dead end.** It is a secret path some of **Thulemore's traders and the Ashlands' people** use
+    to bypass the Labyrinth; **Cleo deduces it is kept secret** so that most people have no easy way round the Labyrinth
+    (the Ashlands want to keep most people out). Osrid makes the hard choice: he takes on the rest of the cultists
     and **pretends he has the shard**, while **Cleo takes the shard to Cadmus Umbra**. She wishes him luck with the
     fight and the Trial, and goes.
-12. **The stand.** **A double battle against two Beads cultists, then Amethyst herself.** Beaten, she tries to mob him
+12. **The stand,** at the drawbridge gate (user 2026-12-21: the reading confirmed). **A double battle against two Beads cultists, then Amethyst herself.** Beaten, she tries to mob him
     with all her cultists in a fit of prideful rage; **Reid Ashland emerges and blasts them all away with his Heatran**,
     a spectacle. He thanks Osrid for the chance to blast the pests that have hung around for over a month, and chides
     him for leading them all to his doorstep. He learns who Osrid is and will hear the whole story, but only if Osrid

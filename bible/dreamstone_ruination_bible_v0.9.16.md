@@ -9987,6 +9987,11 @@ Gated pacing: **Veddev is sealed** by a shadowy barrier until mid-game, forcing 
   Heights a route leads to the Ashland Labyrinth; through the Labyrinth lies Mt. Ceram itself, and House Ashland's
   fiery fortress is built into the mountain as their base.** (This supersedes "the Ashland Labyrinth inside Mt. Ceram"
   as the description of the venue; where the lava-pool room sits is left for the Act III design.)
+  **The fortress gate and the hidden well `[user 2026-12-21]`:** beyond the Labyrinth the way ends at the fortress's
+  **massive metal drawbridge gate over a molten moat of lava**, a dead end. **Behind a copse of trees near the far left
+  of the dead end is a hidden well with a ladder down it:** a secret path, used by some of **Thulemore's traders and the
+  Ashlands' people to bypass the Labyrinth**, that comes out in **the basement of the Tavern in Agustrei Heights**. It is
+  kept secret so that most people have no easy way round the Labyrinth: the Ashlands want to keep most people out.
 - **Mt. Ceram / The Ashlands** `[LOCKED]` — *(east; volcanic badlands)* — holds the **Ashland Labyrinth**: **Trial 2 venue** (Reid Ashland, Fire, Smelt, cap 29; user 2026-12-12, was 26) and the lava-pool room that is the backup **Chi-Yu** ritual site (Section 8). "The Ashlands" is the cracked volcanic region around it. DM-fate: **Mt. Ceram**.
 - **Seregmorn Desert** `[LOCKED v0.9.10]` — *(NE frontier; arid)* — the **deep desert**: **Tinkaton-clan** dragon-suppression territory; where **Glaive** pursues the legendary Garchomp and is caught in the sandstorm (the Blackthorn / Blue-Moon-Hermit rescue event, Section 7). Reached via the **Dune Path**.
 - **Tinkaton Lair** `[LOCKED v0.9.10]` — *(far NE, in Seregmorn)* — the **Tinkaton clan's** home (the Tinkatink dragon-slayer bloodline / starter-line lore, Section 6).
