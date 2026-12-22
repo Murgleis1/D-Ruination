@@ -122,6 +122,11 @@ Opt-in per character (the Pokémon Empire model): **dialogue is portrait-less by
    Pokemon Gaia team), recoloured to the Empire's purple and gold with **a different hair colour each** (user):
    lilac-purple tabard and blonde; gold tabard and chestnut; deep plum tabard with a gold emblem and black.
    `assets/knights/`, `tools/art/knights/knights_recolour.py`. Thulemore's household guards are knights.
+   **The knightly ranks (user 2026-12-21): Royal Officers are the highest ranked knights in the kingdom (unless higher
+   up the domestic military chain); below them Knight, Apprentice-Knight and Squire** (three trainer classes). Which
+   sprite is which (Claude, by armour and age): **Knight** the bearded veteran in full plate and the gold tabard;
+   **Apprentice-Knight** the young one in full kit, the plum tabard with the gold emblem; **Squire** the lightest kit
+   (no pauldrons), the lilac tabard. (Cleo, a squire, keeps her own sprite.)
 
 8. **Marauders** (`[NEW canon — user 2026-11-26]`): a trainer class of **pillagers and thieves who rob and steal from
    travellers**, and on occasion **form gangs to invade towns**. Named Marauders, not Brigands, as the new class.

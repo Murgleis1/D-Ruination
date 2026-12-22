@@ -79,9 +79,12 @@ def recolour_ow(n):
 
 def main(outdir=OUT):
     os.makedirs(outdir, exist_ok=True)
-    for k, (o, t) in enumerate(((75, 132), (76, 133), (77, 134)), 1):
-        recolour_ow(o).save(os.path.join(outdir, 'knight%d_ow.png' % k))
-        recolour_trainer(t).save(os.path.join(outdir, 'knight%d_trainer.png' % k))
+    # the classes (user 2026-12-21: Royal Officer > Knight > Apprentice-Knight > Squire; "you need to decide which
+    # sprite is which trainer class"), by armour and age: the bearded veteran in full plate and gold, the Knight; the
+    # young one in full kit and plum, the Apprentice-Knight; the lightest kit (no pauldrons) and lilac, the Squire
+    for name, (o, t) in (('squire', (75, 132)), ('knight', (76, 133)), ('apprentice_knight', (77, 134))):
+        recolour_ow(o).save(os.path.join(outdir, '%s_ow.png' % name))
+        recolour_trainer(t).save(os.path.join(outdir, '%s_trainer.png' % name))
     print('saved to', outdir)
 
 
