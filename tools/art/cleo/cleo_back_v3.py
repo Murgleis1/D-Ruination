@@ -49,15 +49,44 @@ def frame(f, head):
     yy, xx = np.mgrid[0:H, 0:W]
     bys, bxs = np.nonzero(beanie); top, left, bottom = bys.min(), bxs.min(), wy + 10
     willow_head = (yy <= bottom) & (xx >= left - 4) & (xx <= wx + 6) & ~(np.isin(f, (2, 3)) & (yy > wy + 6))
-    out[willow_head & (beanie | np.isin(f, (4, 5, 6, 7, 11, 12, 13, 14, 1) + GREEN))] = 0
+    # Willow's face and eye are kept (user 2026-12-22: "you need to have Willow's eye from her original backsprite")
+    face = willow_head & np.isin(f, (6, 11, 12, 13, 14)) & ~ndimage.binary_dilation(beanie, iterations=1) & (yy >= wy - 3)
+    face_out = (f == 1) & ndimage.binary_dilation(face, iterations=1) & (xx >= wx - 4)
+    keep = face | face_out
+    out[willow_head & ~keep & (beanie | np.isin(f, (4, 5, 6, 7, 11, 12, 13, 14, 1) + GREEN))] = 0
     back = ~willow_head & np.isin(f, (4, 5))                # her loose hair below: the surcoat (the ponytail covers it)
     out[back & (f == 4)] = 2; out[back & (f == 5)] = 3
     # the transplanted head and ponytail
-    for y, x in zip(*np.nonzero(kind)):
+    for y, x in zip(*np.nonzero(kind == 1)):                      # the hair only, never over her face
         ty, tx = y + dy, x + dx
-        if 0 <= ty < H and 0 <= tx < W: out[ty, tx] = idx[y, x]
-    # holes between the new head and the body: the surcoat's dark
-    solid = out != 0; holes = ndimage.binary_fill_holes(solid) & ~solid; out[holes] = 2
+        if 0 <= ty < H and 0 <= tx < W and not keep[ty, tx]: out[ty, tx] = idx[y, x]
+    # holes: inside the head, hair's dark; between the head and the body, the surcoat's dark
+    solid = out != 0; holes = ndimage.binary_fill_holes(solid) & ~solid
+    out[holes & (yy <= wy + 4)] = 4; out[holes & (yy > wy + 4)] = 2
+    # the armour, as on her front sprite and portraits (user 2026-12-22): a steel pauldron over the near shoulder (the top
+    # of the jacket's lit patch by the neck: light steel at its top edge, steel, dark steel where the jacket was in shade,
+    # a rivet), and her white shirt collar as the steel gorget
+    # the gorget: the first surcoat below and behind her face (the nape), found from the eye; then the pauldron below it
+    sur = np.isin(out, (2, 3)) & (yy > wy + 7) & (xx >= wx - 9) & (xx <= wx + 1)
+    if sur.any():
+        ys, xs = np.nonzero(sur); top = ys.min(); cx_ = int(np.median(xs[ys <= top + 2]))
+        cap = ((((xx - cx_) / 4.6) ** 2 + ((yy - (top + 2.5)) / 3.2) ** 2) <= 1.0) & np.isin(out, (2, 3))
+        out[cap & (out == 3)] = 9; out[cap & (out == 2)] = 8
+        for x in range(cx_ - 5, cx_ + 6):                          # its lit top edge
+            col = np.nonzero(cap[:, x])[0]
+            if len(col): out[col.min(), x] = 10
+        # the pauldron: on the shoulder's hump below the gorget, where the arm starts
+        pcx, pcy = cx_ - 1, top + 7.5
+        pd = ((((xx - pcx) / 5.4) ** 2 + ((yy - pcy) / 3.4) ** 2) <= 1.0) & np.isin(out, (2, 3))
+        out[pd & (out == 3)] = 9; out[pd & (out == 2)] = 8
+        for x in range(pcx - 6, pcx + 7):
+            col = np.nonzero(pd[:, x])[0]
+            if len(col):
+                out[col.min(), x] = 10                                  # its lit top edge
+                if col.max() + 1 < 64 and out[col.max() + 1, x] in (2, 3): out[col.max() + 1, x] = 1   # its lower rim
+        if pd[int(pcy), pcx + 2]: out[int(pcy), pcx + 2] = 10           # a rivet
+    shirt = ~willow_head & np.isin(f, (13, 14))
+    out[shirt & (f == 14)] = 10; out[shirt & (f == 13)] = 9
     return out, (dy, dx)
 
 def circlet(out, eye):
