@@ -361,7 +361,10 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   portraits are drawn from Willow's) because **Willow's ancestors were probably Zedras nobility**. **The Zedras have roots
   in Athanto from before the kingdom closed itself off**, and **a lot of people don't know it**; Cleo says so
   `[user 2026-12-19]`. (The kingdom stands in her day and is closed and secretive: bible 20.) **Claiomh "Cleo" Zedras**, a young unmarried knight, serves Sir Novan as his **squire** because of that
-  debt, and heads security for his auction. A portrait character. **24.** **Her team `[user 2026-12-21]`: her ace and
+  debt, and heads security for his auction. A portrait character. **24.** **Special (user 2026-12-21): a noble, a woman
+  and a Knight at once, and already almost at the point where she could qualify as a Royal Officer, should she take the
+  exams, despite her youth; an extremely talented swordswoman even without her Pokemon's help.** `[OPEN]` How her
+  Knight's rank sits with serving Sir Novan as his squire (the debt) is to be settled. **Her team `[user 2026-12-21]`: her ace and
   partner, a shiny Diggersby named Ears; a Galarian Farfetch'd; a Bruxish.** No one else uses Diggersby as a major
   Pokemon in a key fight. She first fights beside Osrid (a partner battle) against two thieves at the Heights' north
   entrance, the opening of Chapter 2, and learns his cover right after. She believes in the tenets of a true
@@ -10137,7 +10140,8 @@ Opt-in per character (the Pokémon Empire model): **dialogue is portrait-less by
    Squire**. **Sprite to class (user 2026-12-21: "The middle gold one is just Knight, and the two purple ones are male
    and female squires"):** **Knight** = the gold tabard (Gaia's Enoch); **Squire (female)** = the lilac-purple tabard
    (Gaia's Eunice); **Squire (male)** = the deep plum tabard with the gold emblem (Gaia's Ezekiel). Apprentice-Knight:
-   no sprite of its own yet `[OPEN]`. Cleo's class in battle: Squire.
+   no sprite of its own yet `[OPEN]`. **Cleo is a Knight** (user 2026-12-21; nearly Royal Officer calibre): her own
+   sprites, her class in battle Knight.
    **Who the player meets (user 2026-12-21):** most of the lower-level guards and knights in cities like **Agustrei
    Heights** are **Squires, male and female** (so Thulemore's household guards are mostly Squires). At a **major fort**
    or in **Silversun, the capital**, there are many more **Knights and Royal Officers**, and the player fights them on

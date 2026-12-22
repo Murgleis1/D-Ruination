@@ -674,3 +674,7 @@ The thieves' class: Brigand exists (Eden's). Chapter 2's cap is 29.
 
 **Notes (Claude):** in a partner battle the player brings three Pokemon (the game asks which), as Cleo brings her three.
 The thieves: two Brigands (Eden's class), two Pokemon each, about Lv 24-25 under the cap of 29 (to be set when built).
+
+**Cleo (user 2026-12-21):** special: a noble, a woman and a Knight at the same time, already almost able to qualify as a
+Royal Officer should she take the exams, despite her youth; an extremely talented swordswoman even without her
+Pokemon. Her class in battle: Knight. Open: how that sits with "Cleo is Sir Novan's squire only" (fifth answers).
