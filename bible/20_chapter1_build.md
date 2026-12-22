@@ -122,6 +122,13 @@ Opt-in per character (the Pokémon Empire model): **dialogue is portrait-less by
    Pokemon Gaia team), recoloured to the Empire's purple and gold with **a different hair colour each** (user):
    lilac-purple tabard and blonde; gold tabard and chestnut; deep plum tabard with a gold emblem and black.
    `assets/knights/`, `tools/art/knights/knights_recolour.py`. Thulemore's household guards are knights.
+   **The ranks (user 2026-12-21):** the **Royal Officers** are the highest-ranked knights in the kingdom (save someone
+   with a special designation, or someone distinguished like Glaive); below them **Knight, Apprentice-Knight and
+   Squire**. **Sprite to class (Claude, by armour and age):** **Knight** = the gold tabard (Gaia's Enoch: bearded, full
+   plate pauldrons; gold the nearest to the Royal Officers' trim); **Apprentice-Knight** = the deep plum tabard with the
+   gold emblem (Gaia's Ezekiel: plate shoulders, a house emblem, a young face); **Squire** = the lilac-purple tabard
+   (Gaia's Eunice: the least armour; a woman, so generic squires read female unless a variant is made). Cleo's class in
+   battle: Squire.
    **The knightly ranks (user 2026-12-21): Royal Officers are the highest ranked knights in the kingdom (unless higher
    up the domestic military chain); below them Knight, Apprentice-Knight and Squire** (three trainer classes). Which
    sprite is which (Claude, by armour and age): **Knight** the bearded veteran in full plate and the gold tabard;

@@ -8,3 +8,6 @@ purple and gold (the Royal Officer's own purples and golds), each with hair of t
 one in full kit, deep plum tabard with a gold emblem, black hair (77/134); `squire_*` the lightest kit, lilac-purple
 tabard, blonde (75/132). `*_ow.png` nine overworld frames (16x32), `*_trainer.png` 64x64; `knights_sheet.png`. Built by
 `tools/art/knights/knights_recolour.py` from the Gaia ROM. Credit: the Pokemon Gaia team.
+
+Ranks (user 2026-12-21): Royal Officer > Knight > Apprentice-Knight > Squire. Sprite to class (Claude): knight2 (gold) =
+Knight; knight3 (plum, gold emblem) = Apprentice-Knight; knight1 (lilac-purple) = Squire.
