@@ -128,6 +128,10 @@ Opt-in per character (the Pokémon Empire model): **dialogue is portrait-less by
    and female squires"):** **Knight** = the gold tabard (Gaia's Enoch); **Squire (female)** = the lilac-purple tabard
    (Gaia's Eunice); **Squire (male)** = the deep plum tabard with the gold emblem (Gaia's Ezekiel). Apprentice-Knight:
    no sprite of its own yet `[OPEN]`. Cleo's class in battle: Squire.
+   **Who the player meets (user 2026-12-21):** most of the lower-level guards and knights in cities like **Agustrei
+   Heights** are **Squires, male and female** (so Thulemore's household guards are mostly Squires). At a **major fort**
+   or in **Silversun, the capital**, there are many more **Knights and Royal Officers**, and the player fights them on
+   occasion.
    **The knightly ranks (user 2026-12-21): Royal Officers are the highest ranked knights in the kingdom (unless higher
    up the domestic military chain); below them Knight, Apprentice-Knight and Squire** (three trainer classes). Which
    sprite is which (Claude, by armour and age): **Knight** the bearded veteran in full plate and the gold tabard;
