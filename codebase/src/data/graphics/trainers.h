@@ -433,6 +433,12 @@ const u32 gTrainerFrontPic_DrMerchant[] = INCBIN_U32("graphics/trainers/front_pi
 const u32 gTrainerPalette_DrMerchant[] = INCBIN_U32("graphics/trainers/front_pics/dr_merchant.gbapal.lz");
 const u32 gTrainerFrontPic_DrTemplarPriest[] = INCBIN_U32("graphics/trainers/front_pics/dr_templar_priest.4bpp.lz");
 const u32 gTrainerPalette_DrTemplarPriest[] = INCBIN_U32("graphics/trainers/front_pics/dr_templar_priest.gbapal.lz");
+const u32 gTrainerFrontPic_DrKnight[] = INCBIN_U32("graphics/trainers/front_pics/dr_knight.4bpp.lz");
+const u32 gTrainerPalette_DrKnight[] = INCBIN_U32("graphics/trainers/front_pics/dr_knight.gbapal.lz");
+const u32 gTrainerFrontPic_DrSquireF[] = INCBIN_U32("graphics/trainers/front_pics/dr_squire_f.4bpp.lz");
+const u32 gTrainerPalette_DrSquireF[] = INCBIN_U32("graphics/trainers/front_pics/dr_squire_f.gbapal.lz");
+const u32 gTrainerFrontPic_DrSquireM[] = INCBIN_U32("graphics/trainers/front_pics/dr_squire_m.4bpp.lz");
+const u32 gTrainerPalette_DrSquireM[] = INCBIN_U32("graphics/trainers/front_pics/dr_squire_m.gbapal.lz");
 const u32 gTrainerFrontPic_DrRoyalOfficer[] = INCBIN_U32("graphics/trainers/front_pics/dr_royal_officer.4bpp.lz");
 const u32 gTrainerPalette_DrRoyalOfficer[] = INCBIN_U32("graphics/trainers/front_pics/dr_royal_officer.gbapal.lz");
 const u32 gTrainerFrontPic_DrMinstrel[] = INCBIN_U32("graphics/trainers/front_pics/dr_minstrel.4bpp.lz");
@@ -714,6 +720,9 @@ const struct TrainerSprite gTrainerSprites[] =
     TRAINER_SPRITE(TRAINER_PIC_DR_BEADS_M, gTrainerFrontPic_DrBeadsM, gTrainerPalette_DrBeadsM),
     TRAINER_SPRITE(TRAINER_PIC_DR_BEADS_F, gTrainerFrontPic_DrBeadsF, gTrainerPalette_DrBeadsF),
     TRAINER_SPRITE(TRAINER_PIC_DR_BEADS_CARDINAL, gTrainerFrontPic_DrBeadsCardinal, gTrainerPalette_DrBeadsCardinal),
+    TRAINER_SPRITE(TRAINER_PIC_DR_KNIGHT, gTrainerFrontPic_DrKnight, gTrainerPalette_DrKnight),
+    TRAINER_SPRITE(TRAINER_PIC_DR_SQUIRE_F, gTrainerFrontPic_DrSquireF, gTrainerPalette_DrSquireF),
+    TRAINER_SPRITE(TRAINER_PIC_DR_SQUIRE_M, gTrainerFrontPic_DrSquireM, gTrainerPalette_DrSquireM),
 // DR_CAST end [TRAINER_SPRITETRAINER_PIC_TEMPLAR_MALE]
 };
 

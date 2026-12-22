@@ -127,7 +127,11 @@ Opt-in per character (the Pokémon Empire model): **dialogue is portrait-less by
    Squire**. **Sprite to class (user 2026-12-21: "The middle gold one is just Knight, and the two purple ones are male
    and female squires"):** **Knight** = the gold tabard (Gaia's Enoch); **Squire (female)** = the lilac-purple tabard
    (Gaia's Eunice); **Squire (male)** = the deep plum tabard with the gold emblem (Gaia's Ezekiel). Apprentice-Knight:
-   no sprite of its own yet `[OPEN]`. **Cleo is a Knight** (user 2026-12-21; nearly Royal Officer calibre): her own
+   no sprite of its own yet `[OPEN]`. **In the game (2026-12-21, `tools/art/knights/install_knights.py`):** overworld
+   `OBJ_EVENT_GFX_DR_KNIGHT` / `DR_SQUIRE_F` / `DR_SQUIRE_M` (364-366); trainer pictures `TRAINER_PIC_DR_KNIGHT` /
+   `DR_SQUIRE_F` / `DR_SQUIRE_M` (168-170); classes **Squire, Apprentice-Knight, Knight** (`TRAINER_CLASS_SQUIRE` /
+   `APPRENTICE_KNIGHT` / `KNIGHT`, 0x81-0x83; class names widened to 17 characters for "Apprentice-Knight"). Seen in the
+   game: `assets/knights/ingame_knights.png`. **Cleo is a Knight** (user 2026-12-21; nearly Royal Officer calibre): her own
    sprites, her class in battle Knight.
    **Who the player meets (user 2026-12-21):** most of the lower-level guards and knights in cities like **Agustrei
    Heights** are **Squires, male and female** (so Thulemore's household guards are mostly Squires). At a **major fort**

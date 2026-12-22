@@ -25,8 +25,9 @@ BLACK = [(72, 64, 80), (40, 36, 48)]
 # trainer pictures: slot -> colour, and (slot -> colour) for the head only (y < HEAD)
 TRAINER = {
     132: dict(all={2: PURPLE[0], 8: PURPLE[1]}, head={9: BLONDE[1], 10: BLONDE[0]}, body={9: GOLD[2], 10: GOLD[0]}),
-    133: dict(all={8: GOLD[0], 1: GOLD[1]}, head={10: CHESTNUT[1], 12: CHESTNUT[0]}, body={10: PURPLE[1], 12: GOLD[2]}),
-    134: dict(all={4: PLUM[0], 14: PLUM[1]}, head={9: BLACK[0], 13: BLACK[1], 11: BLACK[1]},
+    133: dict(all={8: GOLD[0], 1: GOLD[1]}, head={10: CHESTNUT[1], 12: CHESTNUT[0]}, body={10: (120, 72, 88)}),   # (the trim in
+          # the picture's own mauve, slot 9: Gaia uses all 15 colours, and the hair split must not add one)
+    134: dict(all={4: PLUM[0], 14: PLUM[1]}, head={9: BLACK[0], 13: BLACK[1], 11: BLACK[1], 15: (112, 120, 128)},
               body={9: GOLD[1], 13: GOLD[2], 8: (160, 112, 184), 15: PLUM[1], 11: PLUM[1]}, head_rows=28),
 }                                                   # (Gaia's white tabard: highlights in slot 8, shade in 15)
 HEAD = 24

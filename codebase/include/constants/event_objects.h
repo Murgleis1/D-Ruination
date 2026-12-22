@@ -385,7 +385,10 @@
 #define OBJ_EVENT_GFX_DR_MITTEN                       361   // the skater's lost mitten, Upper Mirroh's pond (tools/art/mitten, user 2026-12-11)
 #define OBJ_EVENT_GFX_DR_HONEY                        362   // a honey stain, the honey thief's trail in the Cathedral (tools/art/honey, user 2026-12-11)
 #define OBJ_EVENT_GFX_DR_NOTICE_BOARD                 363   // the Taverns' sparring board (tools/art/notice_board, 2026-12-12)
-#define NUM_OBJ_EVENT_GFX                          364
+#define OBJ_EVENT_GFX_DR_KNIGHT                      364   // Knight: the gold tabard (Cormorian knights (user 2026-12-21; Gaia Elder Knights recoloured, tools/art/knights))
+#define OBJ_EVENT_GFX_DR_SQUIRE_F                    365   // Squire, female: the lilac-purple tabard (Cormorian knights (user 2026-12-21; Gaia Elder Knights recoloured, tools/art/knights))
+#define OBJ_EVENT_GFX_DR_SQUIRE_M                    366   // Squire, male: the deep plum tabard (Cormorian knights (user 2026-12-21; Gaia Elder Knights recoloured, tools/art/knights))
+#define NUM_OBJ_EVENT_GFX                          367
 
 
 // These are dynamic object gfx ids.
@@ -609,6 +612,9 @@
 #define OBJ_EVENT_PAL_TAG_DR_STUDENT_A                0x118E
 #define OBJ_EVENT_PAL_TAG_DR_STUDENT_B                0x118F
 #define OBJ_EVENT_PAL_TAG_DR_STUDENT_C                0x1190
+#define OBJ_EVENT_PAL_TAG_DR_KNIGHT                  0x11AF
+#define OBJ_EVENT_PAL_TAG_DR_SQUIRE_F                0x11B0
+#define OBJ_EVENT_PAL_TAG_DR_SQUIRE_M                0x11B1
 // DR_CAST end [defineOBJ_EVENT_PAL_TAG_TEMPLAR_MALE]
 #define OBJ_EVENT_PAL_TAG_SHUBUBU                 0x1125
 #define OBJ_EVENT_PAL_TAG_GUBUKING                0x1126

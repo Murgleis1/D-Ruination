@@ -690,3 +690,10 @@ const u32 gObjectEventPic_LeaderRaazi[] = INCBIN_U32("graphics/object_events/pic
 const u32 gObjectEventPic_BugCatcherF[] = INCBIN_U32("graphics/object_events/pics/custom/bug_catcher_f.4bpp");
 const u32 gObjectEventPic_SkiierF[] = INCBIN_U32("graphics/object_events/pics/custom/skiier_f.4bpp");
 const u32 gObjectEventPic_ProfTenebris[] = INCBIN_U32("graphics/object_events/pics/custom/prof_tenebris.4bpp");
+// Cormorian knights (user 2026-12-21; Gaia Elder Knights recoloured, tools/art/knights)
+const u32 gObjectEventPic_DrKnight[] = INCBIN_U32("graphics/object_events/pics/people/dr_knight.4bpp");
+const u16 gObjectEventPal_DrKnight[] = INCBIN_U16("graphics/object_events/pics/people/dr_knight.gbapal");
+const u32 gObjectEventPic_DrSquireF[] = INCBIN_U32("graphics/object_events/pics/people/dr_squire_f.4bpp");
+const u16 gObjectEventPal_DrSquireF[] = INCBIN_U16("graphics/object_events/pics/people/dr_squire_f.gbapal");
+const u32 gObjectEventPic_DrSquireM[] = INCBIN_U32("graphics/object_events/pics/people/dr_squire_m.4bpp");
+const u16 gObjectEventPal_DrSquireM[] = INCBIN_U16("graphics/object_events/pics/people/dr_squire_m.gbapal");

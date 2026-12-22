@@ -1716,3 +1716,7 @@ static const struct SpriteFrameImage sPicTable_SkiierF[] = {
 static const struct SpriteFrameImage sPicTable_ProfTenebris[] = {
     overworld_ascending_frames(gObjectEventPic_ProfTenebris, 2, 4),
 };
+// Cormorian knights (user 2026-12-21; Gaia Elder Knights recoloured, tools/art/knights)
+static const struct SpriteFrameImage sPicTable_DrKnight[] = { overworld_ascending_frames(gObjectEventPic_DrKnight, 2, 4), };
+static const struct SpriteFrameImage sPicTable_DrSquireF[] = { overworld_ascending_frames(gObjectEventPic_DrSquireF, 2, 4), };
+static const struct SpriteFrameImage sPicTable_DrSquireM[] = { overworld_ascending_frames(gObjectEventPic_DrSquireM, 2, 4), };

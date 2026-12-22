@@ -103,7 +103,7 @@ struct Trainer
 
 struct TrainerClass
 {
-    u8 name[17]; // DR: 16 characters + EOS (was 13), so class names longer than 12 fit ("Royal Officer", user 2026-11-26)
+    u8 name[18]; // DR: 17 characters + EOS (was 13): "Royal Officer" (user 2026-11-26), "Apprentice-Knight" (2026-12-21)
     u8 money;
     u16 ball;
 };
