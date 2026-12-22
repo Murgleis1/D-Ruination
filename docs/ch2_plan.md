@@ -231,8 +231,14 @@ This supersedes the outline below (kept for the record). The user's beats, conde
 
 **What this settles or supersedes:**
 - **The friendly Cleo fight:** the banquet, the night before the auction.
-- **Cleo meets Osrid at the north gate**, not over a service contract: the deal is **Thulemore's** (letters to the
-  Ashlands and the Knights' Order), not a contract with Cleo.
+- **Cleo meets Osrid at the north gate.** **Osrid's deal is with Thulemore** (the letters to the Ashlands and the
+  Knights' Order): Cleo does not hire him (the first notes had her enlist him with a contract). **Cleo's own long-term
+  service contract with the Thulemores stands, wholly separate** (user 2026-12-21, correcting Claude's first reading).
+- **That contract is the stake (user 2026-12-21):** Cleo helps Osrid swap the shard **knowing it could put her at risk
+  with Thulemore**. Even if the chance is low that he ever finds out the stone was swapped for an ordinary jewel, being
+  found out would put her whole existence at risk: the contract, her family's debts, the recommendation to Royal
+  Officer. **Choosing to help in spite of that is a great act of trust in Osrid**, and the endearing heart of the
+  conflict; the scenes should let the player feel what she is putting on the line.
 - **Osrid tells Cleo after the sewers** (the old outline's step 5 stays in place); the swap is now a stealth mission
   the night before, and the Beads steal the fake on the day while Thulemore, forewarned, springs the trap.
 - **The parting** is near the top, by the secret path to the Tavern's basement; Cleo carries the shard **to Cadmus**
