@@ -245,6 +245,16 @@ This supersedes the outline below (kept for the record). The user's beats, conde
 
 "We'll map out the rest after this."
 
+**The two parts of Chapter 2 (user 2026-12-21):**
+- **Part 1:** everything above, steps 1-13, up to the Trial.
+- **Part 2:** **the Trial fight** (the sisters' gauntlet, then Reid), **the aftermath**, and finally **a rematch with
+  Glaive**, who **also defeated Reid before Osrid** (as he beat Kimaris first in Chapter 1). Beating him **lets Osrid fly
+  back to Pelluca Valley** to reconvene with **Cadmus, Ambrose and now Cleo** (Chapter 3 opens there).
+- This is Glaive's **G2** (bible 07): Bagon (Blackthorn), Turtonator and Scraggy at higher levels; afterwards he heads
+  for "a true dragon in the desert", which fits Mt. Ceram, the edge of the Seregmorn Desert and its Dune Path. It
+  answers the old "can wait" question (Glaive's G2 in this chapter or not): yes. Levels to fit the cap after Trial 2
+  (34).
+
 **What this settles or supersedes:**
 - **The friendly Cleo fight:** the banquet, the night before the auction.
 - **Cleo meets Osrid at the north gate.** **Osrid's deal is with Thulemore** (the letters to the Ashlands and the
@@ -289,7 +299,8 @@ This supersedes the outline below (kept for the record). The user's beats, conde
 11. **The stand.** Amethyst and her attendants, alone, in the Labyrinth (placement to confirm).
 12. **Mt. Ceram and the fortress. Trial 2, the climax.** Reid (his sisters, a first meeting, if wanted). Smelt Badge;
     the cap rises to 34.
-13. **The close.** A Templar's message: fly back to Pelluca Valley to meet Cadmus (Chapter 3 opens there).
+13. **The close.** A Templar's message: fly back to Pelluca Valley to meet Cadmus (Chapter 3 opens there). (2026-12-21:
+    the rematch with Glaive now comes before the flight back; see "The two parts of Chapter 2".)
 
 ## Open questions
 
