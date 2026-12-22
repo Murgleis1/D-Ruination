@@ -231,6 +231,22 @@ These are background facts about the Cormorian Empire's recent past (within the 
   - **Nemo Korolev** — had idolized Eldred as the ideal leader; the assassination devastates him and triggers his career pivot from Dawnstar to Trial Baron (cover for his secret cult-hunt)
 - The Ashland family's political shadow only lifts when Sable returns alive in the mid-game Mt. Ceram plot beat (Section 10)
 
+### Cormorian knighthood hierarchy `[user 2026-12-21]`
+
+The knighthood is its own ladder, apart from the military (above). From lowest to highest:
+
+1. **Squire** (male and female; most of the guards and lower knights in cities like Agustrei Heights)
+2. **Apprentice-Knight**
+3. **Knight** (many more at major forts and in Silversun)
+4. **Royal Officer** (the highest-ranked knights in the kingdom, save someone with a special designation or someone
+   distinguished like Glaive; entered by exams)
+5. **Grand Master**: the highest rank in the knighthood (higher only by applying to serve in the military). **The
+   domestic general of all the knights in the country, serving directly below the Vizier of War's command.** Cleo
+   Zedras rises to it late in the game (the Vizier of War then is Glaive).
+
+Sprites (`assets/knights/`, Pokemon Gaia's Elder Knights recoloured purple and gold): Knight = the gold tabard; Squire =
+the lilac-purple (female) and deep plum (male) tabards; Royal Officer = its own (already in the game).
+
 ### Cormorian military rank hierarchy `[LOCKED]`
 
 The full Cormorian military rank structure, from lowest to highest:
@@ -366,8 +382,9 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   exams, despite her youth; an extremely talented swordswoman even without her Pokemon's help.** **Battles (user
   2026-12-21):** she fights beside Osrid first (the partner battle that opens Chapter 2); **later in Chapter 2 Osrid has a
   friendly fight with her as an enemy trainer**; and **a potential late-game sidequest rematch**, after she **rises to
-  Grand Master of all of Silversun's knights** (late game, as both cults become more visible threats and things spill
-  out into the open). (No Grand Master was in the bible before: a new office.) `[OPEN]` How her
+  Grand Master of all the knights in the country** (late game, as both cults become more visible threats and things
+  spill out into the open): the knighthood's highest rank, the domestic general of all Cormoria's knights, directly
+  below the Vizier of War (Glaive, by then); see the knighthood hierarchy. `[OPEN]` How her
   Knight's rank sits with serving Sir Novan as his squire (the debt) is to be settled. **Her team `[user 2026-12-21]`: her ace and
   partner, a shiny Diggersby named Ears; a Galarian Farfetch'd; a Bruxish.** No one else uses Diggersby as a major
   Pokemon in a key fight. She first fights beside Osrid (a partner battle) against two thieves at the Heights' north

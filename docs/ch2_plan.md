@@ -680,5 +680,5 @@ Royal Officer should she take the exams, despite her youth; an extremely talente
 Pokemon. Her class in battle: Knight. Open: how that sits with "Cleo is Sir Novan's squire only" (fifth answers).
 **Cleo's battles (user 2026-12-21):** the partner battle at the north gate; **a friendly fight with her as an enemy
 trainer later in Chapter 2** (where: to place in the outline); a potential late-game sidequest rematch once she is
-**Grand Master of all of Silversun's knights**. (Her team stays Ears the shiny Diggersby, a Galarian Farfetch'd and a
+**Grand Master of all Cormoria's knights** (the knighthood's highest rank: the domestic general of all the knights, directly below the Vizier of War; user 2026-12-21). (Her team stays Ears the shiny Diggersby, a Galarian Farfetch'd and a
 Bruxish; the friendly fight's levels to fit the cap of 29.)
