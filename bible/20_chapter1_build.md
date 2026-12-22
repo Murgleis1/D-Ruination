@@ -573,6 +573,14 @@ Apply to every NPC line in the game, Chapter 1 included:
 
 - **Mt. Mirroh built and walked (Beat 8; 2026-12-02).** `tools/art/mt_mirroh/people/build_people.py` (+ `peak_scene.py`) writes the people and scenes into the exterior, 1F, the Peak and the slip: the lookout Hesketh (flees inside); 1F's Gunilda, Wystan, Duncan, Corvin; 8a the torture (Lonnie and Isolde, a double; the captive kneels, then gets up and speaks); the **Dreamstone Shard** (key item `ITEM_DREAMSTONE_SHARD`) in the rubble at the old Peak exit, and **without it Osrid turns back at the Peak exit** (the user's lines); the Peak's Garrick and Rowena (Rowena one tile up, (23,18), so she guards the stair's foot); **the summit**: Urbanus with Eden, his battle, Baradus's theme as his voice cuts in, the cold flash, the scream, a red flash and shake, **his remains** (`OBJ_EVENT_GFX_DR_URBANUS_REMAINS`, after Ghost Grey's corpses), the story battle lost to the shiny Crabominable (no money lost), Kimaris in a flash of shadow (his theme), Marshadow's Mach Punch, N1, the light, K4, a white warp to the slip, where Kimaris and Eden stand by the south altar (what follows there is the slip's own story, to be written with the user). Walked end to end: `tools/playtest/mt_mirroh_people_walk.py` (+ `mt_mirroh_summit_walk.py`), ALL OK.
 
+### 16.16 The game's fire `[user 2026-12-22]`
+
+**MonoMyth's Camp Tarragon fire** (the chieftain's hall) is the game's fire: its 4-frame loop, and **a burst to life**
+played once when a fire is lit (sparks, the flame catching and climbing, a flare, then the loop). **The Lake of Lament's
+bonfires (Kimaris's Trial) burn blue and white**; **Arceus's ice shrine fire rings burn natural orange**, as in
+Tarragon's hall (both user). The bonfires keep their approved wood. Built: `tools/art/fire/`,
+`assets/fire_reference/README.md`; `special DrFireBurst` lights any fire later in the game the same way.
+
 ## Music themes for scenes (reused across the story)
 
 - **`MUS_DR_BARADUS`** `[LOCKED user 2026-12-02]`: Baradus's theme (Ghost Grey's new-game intro on our piano, the melody softly sung by the female voice). Plays whenever he enters a major scene and loops until the oppression lifts. First use: Mt. Mirroh's summit, from his voice cutting in until Kimaris intervenes.
