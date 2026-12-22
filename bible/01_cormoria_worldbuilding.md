@@ -166,13 +166,24 @@ These are background facts about the Cormorian Empire's recent past (within the 
 The knighthood is its own ladder, apart from the military (above). From lowest to highest:
 
 1. **Squire** (male and female; most of the guards and lower knights in cities like Agustrei Heights)
-2. **Apprentice-Knight**
+2. **Apprentice-Knight** (a rank only: never fought, no trainer class)
 3. **Knight** (many more at major forts and in Silversun)
 4. **Royal Officer** (the highest-ranked knights in the kingdom, save someone with a special designation or someone
    distinguished like Glaive; entered by exams)
 5. **Grand Master**: the highest rank in the knighthood (higher only by applying to serve in the military). **The
    domestic general of all the knights in the country, serving directly below the Vizier of War's command.** Cleo
    Zedras rises to it late in the game (the Vizier of War then is Glaive).
+
+**The knights the player fights (user 2026-12-21): only four classes, Grand Master, Royal Officer, Knight and Squire.**
+- **Grand Master: only two characters in the game hold it.** The current one is **a villainous character secretly serving
+  Vizier Moray and the Swords of Ruin** (name `[OPEN]`); **Cleo eventually replaces him** later in the game, and he is
+  fought eventually.
+- **Chapter 1** has only one Royal Officer (Denth, Hollow Hill) and **Glaive**: a genius young military graduate, given
+  special authority by the Crown to investigate things, though he mostly uses that freedom to pursue his ultimate dream
+  of becoming the Solomonar.
+- **After Chapter 1** the Knight and Squire classes are seen very often; when the player fights Cormorian knights it is
+  mostly Squires and the occasional Knight. **Much later** come a few more Royal Officers, and eventually the current
+  Grand Master.
 
 Sprites (`assets/knights/`, Pokemon Gaia's Elder Knights recoloured purple and gold): Knight = the gold tabard; Squire =
 the lilac-purple (female) and deep plum (male) tabards; Royal Officer = its own (already in the game).

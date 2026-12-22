@@ -1,11 +1,11 @@
 """Put Cormoria's knights into the game (user 2026-12-21: "Add all the knight sprites and new trainer classes").
 Sprites (assets/knights/, Gaia's Elder Knights recoloured): the gold tabard is the Knight; the lilac-purple and the
 deep plum tabards the female and male Squires (user). Classes, one rank each below the Royal Officer (bible 01, the
-knighthood): Squire, Apprentice-Knight (no sprite of its own yet), Knight.
+knighthood): Squire, Knight, Grand Master (no sprite of its own yet: the villain who serves Moray, later Cleo).
 Adds: three overworld sprites (OBJ_EVENT_GFX_DR_KNIGHT / DR_SQUIRE_F / DR_SQUIRE_M, 364-366, palette tags
 0x11AF-0x11B1), three trainer pictures (TRAINER_PIC_DR_KNIGHT / DR_SQUIRE_F / DR_SQUIRE_M, 168-170) and three classes
-(TRAINER_CLASS_SQUIRE / APPRENTICE_KNIGHT / KNIGHT, 0x81-0x83). Class names widened to 17 characters for
-"Apprentice-Knight" (every reader copies them into buffers of 32 or more, or only shows them).
+(TRAINER_CLASS_SQUIRE / KNIGHT / GRAND_MASTER, 0x81-0x83). (User, the same evening: the player fights only four classes
+of Cormorian knights, Grand Master, Royal Officer, Knight and Squire: no Apprentice-Knight class.)
 Idempotent: each edit is skipped when its marker is already there. Credit: the Pokemon Gaia team (the Elder Knights)."""
 import os, re
 import numpy as np
@@ -107,8 +107,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_%s = {
         pics = ''.join('#define TRAINER_PIC_%-21s %d   // %s (%s)\n' % (k, n, w, MARK) for _, _, _, k, _, _, n, w in SPR)
         s = s.replace('#define TRAINER_PIC_COUNT                 168', pics + '#define TRAINER_PIC_COUNT                 171')
         cls = ('#define TRAINER_CLASS_SQUIRE            0x81   // the knighthood\'s lowest rank: most city guards (user 2026-12-21)\n'
-               '#define TRAINER_CLASS_APPRENTICE_KNIGHT 0x82   // the knighthood, above Squire (user 2026-12-21)\n'
-               '#define TRAINER_CLASS_KNIGHT            0x83   // the knighthood, below Royal Officer (user 2026-12-21)\n')
+               '#define TRAINER_CLASS_KNIGHT            0x82   // the knighthood, below Royal Officer (user 2026-12-21)\n'
+               '#define TRAINER_CLASS_GRAND_MASTER      0x83   // the knighthood\'s highest rank: the villain who serves Moray, later Cleo (user 2026-12-21)\n')
         s = s.replace("#define TRAINER_CLASS_BEADS_CARDINAL  0x80   // a Cardinal of the Beads Cult, a woman (user 2026-12-08)\n",
                       "#define TRAINER_CLASS_BEADS_CARDINAL  0x80   // a Cardinal of the Beads Cult, a woman (user 2026-12-08)\n" + cls)
         return s.replace('#define TRAINER_CLASS_COUNT          0x81', '#define TRAINER_CLASS_COUNT          0x84')
@@ -117,11 +117,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_%s = {
         '    [TRAINER_CLASS_BEADS_CARDINAL] = { _("Beads Cardinal"), 30 },\n',
         '    [TRAINER_CLASS_BEADS_CARDINAL] = { _("Beads Cardinal"), 30 },\n'
         '    [TRAINER_CLASS_SQUIRE] = { _("Squire"), 10 },\n'
-        '    [TRAINER_CLASS_APPRENTICE_KNIGHT] = { _("Apprentice-Knight"), 12 },\n'
-        '    [TRAINER_CLASS_KNIGHT] = { _("Knight"), 14 },\n'))
-    ed('include/data.h', lambda s: s.replace(
-        '    u8 name[17]; // DR: 16 characters + EOS (was 13), so class names longer than 12 fit ("Royal Officer", user 2026-11-26)',
-        '    u8 name[18]; // DR: 17 characters + EOS (was 13): "Royal Officer" (user 2026-11-26), "Apprentice-Knight" (2026-12-21)'))
+        '    [TRAINER_CLASS_KNIGHT] = { _("Knight"), 14 },\n'
+        '    [TRAINER_CLASS_GRAND_MASTER] = { _("Grand Master"), 30 },\n'))
     def tgfx(s):
         if 'gTrainerFrontPic_DrKnight[]' in s: return s
         inc = ''.join('const u32 gTrainerFrontPic_%s[] = INCBIN_U32("graphics/trainers/front_pics/%s.4bpp.lz");\n'

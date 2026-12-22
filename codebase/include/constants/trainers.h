@@ -512,8 +512,8 @@
 #define TRAINER_CLASS_CARDINAL        0x7F   // a masked Cardinal of the Sword Cult: Urbanus, Mt. Mirroh's summit (user 2026-12-01)
 #define TRAINER_CLASS_BEADS_CARDINAL  0x80   // a Cardinal of the Beads Cult, a woman (user 2026-12-08)
 #define TRAINER_CLASS_SQUIRE            0x81   // the knighthood's lowest rank: most city guards (user 2026-12-21)
-#define TRAINER_CLASS_APPRENTICE_KNIGHT 0x82   // the knighthood, above Squire (user 2026-12-21)
-#define TRAINER_CLASS_KNIGHT            0x83   // the knighthood, below Royal Officer (user 2026-12-21)
+#define TRAINER_CLASS_KNIGHT            0x82   // the knighthood, below Royal Officer (user 2026-12-21)
+#define TRAINER_CLASS_GRAND_MASTER      0x83   // the knighthood's highest rank: the villain who serves Moray, later Cleo (user 2026-12-21)
 
 #define TRAINER_CLASS_COUNT          0x84
 

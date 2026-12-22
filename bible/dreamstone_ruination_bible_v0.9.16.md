@@ -236,13 +236,24 @@ These are background facts about the Cormorian Empire's recent past (within the 
 The knighthood is its own ladder, apart from the military (above). From lowest to highest:
 
 1. **Squire** (male and female; most of the guards and lower knights in cities like Agustrei Heights)
-2. **Apprentice-Knight**
+2. **Apprentice-Knight** (a rank only: never fought, no trainer class)
 3. **Knight** (many more at major forts and in Silversun)
 4. **Royal Officer** (the highest-ranked knights in the kingdom, save someone with a special designation or someone
    distinguished like Glaive; entered by exams)
 5. **Grand Master**: the highest rank in the knighthood (higher only by applying to serve in the military). **The
    domestic general of all the knights in the country, serving directly below the Vizier of War's command.** Cleo
    Zedras rises to it late in the game (the Vizier of War then is Glaive).
+
+**The knights the player fights (user 2026-12-21): only four classes, Grand Master, Royal Officer, Knight and Squire.**
+- **Grand Master: only two characters in the game hold it.** The current one is **a villainous character secretly serving
+  Vizier Moray and the Swords of Ruin** (name `[OPEN]`); **Cleo eventually replaces him** later in the game, and he is
+  fought eventually.
+- **Chapter 1** has only one Royal Officer (Denth, Hollow Hill) and **Glaive**: a genius young military graduate, given
+  special authority by the Crown to investigate things, though he mostly uses that freedom to pursue his ultimate dream
+  of becoming the Solomonar.
+- **After Chapter 1** the Knight and Squire classes are seen very often; when the player fights Cormorian knights it is
+  mostly Squires and the occasional Knight. **Much later** come a few more Royal Officers, and eventually the current
+  Grand Master.
 
 Sprites (`assets/knights/`, Pokemon Gaia's Elder Knights recoloured purple and gold): Knight = the gold tabard; Squire =
 the lilac-purple (female) and deep plum (male) tabards; Royal Officer = its own (already in the game).
@@ -10166,12 +10177,12 @@ Opt-in per character (the Pokémon Empire model): **dialogue is portrait-less by
    with a special designation, or someone distinguished like Glaive); below them **Knight, Apprentice-Knight and
    Squire**. **Sprite to class (user 2026-12-21: "The middle gold one is just Knight, and the two purple ones are male
    and female squires"):** **Knight** = the gold tabard (Gaia's Enoch); **Squire (female)** = the lilac-purple tabard
-   (Gaia's Eunice); **Squire (male)** = the deep plum tabard with the gold emblem (Gaia's Ezekiel). Apprentice-Knight:
-   no sprite of its own yet `[OPEN]`. **In the game (2026-12-21, `tools/art/knights/install_knights.py`):** overworld
+   (Gaia's Eunice); **Squire (male)** = the deep plum tabard with the gold emblem (Gaia's Ezekiel). (Apprentice-Knight
+   is a rank only, never fought.) Grand Master: no sprite yet (the villain; Cleo has her own). **In the game (2026-12-21, `tools/art/knights/install_knights.py`):** overworld
    `OBJ_EVENT_GFX_DR_KNIGHT` / `DR_SQUIRE_F` / `DR_SQUIRE_M` (364-366); trainer pictures `TRAINER_PIC_DR_KNIGHT` /
-   `DR_SQUIRE_F` / `DR_SQUIRE_M` (168-170); classes **Squire, Apprentice-Knight, Knight** (`TRAINER_CLASS_SQUIRE` /
-   `APPRENTICE_KNIGHT` / `KNIGHT`, 0x81-0x83; class names widened to 17 characters for "Apprentice-Knight"). Seen in the
-   game: `assets/knights/ingame_knights.png`. **Cleo is a Knight** (user 2026-12-21; nearly Royal Officer calibre): her own
+   `DR_SQUIRE_F` / `DR_SQUIRE_M` (168-170); classes **Squire, Knight, Grand Master** (`TRAINER_CLASS_SQUIRE` /
+   `KNIGHT` / `GRAND_MASTER`, 0x81-0x83; with the Royal Officer, the only four knight classes fought, user 2026-12-21:
+   no Apprentice-Knight class). Seen in the game: `assets/knights/ingame_knights.png`. **Cleo is a Knight** (user 2026-12-21; nearly Royal Officer calibre): her own
    sprites, her class in battle Knight.
    **Who the player meets (user 2026-12-21):** most of the lower-level guards and knights in cities like **Agustrei
    Heights** are **Squires, male and female** (so Thulemore's household guards are mostly Squires). At a **major fort**
