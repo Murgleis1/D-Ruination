@@ -213,70 +213,64 @@ PellucaIcePath_EventScript_Statue::
 # 133 "data/maps/PellucaIcePath/scripts.pory"
 	delay 20
 # 134 "data/maps/PellucaIcePath/scripts.pory"
-	call PellucaIcePath_EventScript_LightLeftFire
+	call PellucaIcePath_EventScript_IgniteLeftFire
 # 135 "data/maps/PellucaIcePath/scripts.pory"
-	special DrawWholeMapView
+	delay 10
 # 136 "data/maps/PellucaIcePath/scripts.pory"
-	playse SE_M_SACRED_FIRE
+	call PellucaIcePath_EventScript_IgniteRightFire
 # 137 "data/maps/PellucaIcePath/scripts.pory"
-	delay 30
+	delay 24
 # 138 "data/maps/PellucaIcePath/scripts.pory"
-	call PellucaIcePath_EventScript_LightRightFire
-# 139 "data/maps/PellucaIcePath/scripts.pory"
-	special DrawWholeMapView
-# 140 "data/maps/PellucaIcePath/scripts.pory"
-	playse SE_M_SACRED_FIRE
-# 141 "data/maps/PellucaIcePath/scripts.pory"
 	waitse
-# 142 "data/maps/PellucaIcePath/scripts.pory"
+# 139 "data/maps/PellucaIcePath/scripts.pory"
 	delay 30
-# 143 "data/maps/PellucaIcePath/scripts.pory"
+# 140 "data/maps/PellucaIcePath/scripts.pory"
 	fadedefaultbgm
-# 144 "data/maps/PellucaIcePath/scripts.pory"
+# 141 "data/maps/PellucaIcePath/scripts.pory"
 	delay 40
-# 145 "data/maps/PellucaIcePath/scripts.pory"
+# 142 "data/maps/PellucaIcePath/scripts.pory"
 	showportrait PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL
-# 146 "data/maps/PellucaIcePath/scripts.pory"
+# 143 "data/maps/PellucaIcePath/scripts.pory"
 	special DrSetPrinceNameplate
-# 147 "data/maps/PellucaIcePath/scripts.pory"
+# 144 "data/maps/PellucaIcePath/scripts.pory"
 	msgbox PellucaIcePath_EventScript_Statue_Text_0
-# 148 "data/maps/PellucaIcePath/scripts.pory"
+# 145 "data/maps/PellucaIcePath/scripts.pory"
 	hideportrait
-# 149 "data/maps/PellucaIcePath/scripts.pory"
+# 146 "data/maps/PellucaIcePath/scripts.pory"
 	closemessage
-# 150 "data/maps/PellucaIcePath/scripts.pory"
+# 147 "data/maps/PellucaIcePath/scripts.pory"
 	setvar VAR_0x8004, ITEM_SPARKLING_OPAL
-# 151 "data/maps/PellucaIcePath/scripts.pory"
+# 148 "data/maps/PellucaIcePath/scripts.pory"
 	setvar VAR_0x8005, 1
-# 152 "data/maps/PellucaIcePath/scripts.pory"
+# 149 "data/maps/PellucaIcePath/scripts.pory"
 	setvar VAR_0x8006, ITEM_SPARKLING_OPAL
-# 153 "data/maps/PellucaIcePath/scripts.pory"
+# 150 "data/maps/PellucaIcePath/scripts.pory"
 	setvar VAR_0x8007, TRUE
-# 154 "data/maps/PellucaIcePath/scripts.pory"
+# 151 "data/maps/PellucaIcePath/scripts.pory"
 	additem ITEM_SPARKLING_OPAL
-# 155 "data/maps/PellucaIcePath/scripts.pory"
+# 152 "data/maps/PellucaIcePath/scripts.pory"
 	bufferitemname STR_VAR_2, ITEM_SPARKLING_OPAL
-# 156 "data/maps/PellucaIcePath/scripts.pory"
+# 153 "data/maps/PellucaIcePath/scripts.pory"
 	checkitemtype ITEM_SPARKLING_OPAL
-# 157 "data/maps/PellucaIcePath/scripts.pory"
+# 154 "data/maps/PellucaIcePath/scripts.pory"
 	call EventScript_BufferPocketNameAndTryFanfare
-# 158 "data/maps/PellucaIcePath/scripts.pory"
+# 155 "data/maps/PellucaIcePath/scripts.pory"
 	message PellucaIcePath_EventScript_Statue_Text_1
-# 159 "data/maps/PellucaIcePath/scripts.pory"
+# 156 "data/maps/PellucaIcePath/scripts.pory"
 	showitemdescription
-# 160 "data/maps/PellucaIcePath/scripts.pory"
+# 157 "data/maps/PellucaIcePath/scripts.pory"
 	waitfanfare
-# 161 "data/maps/PellucaIcePath/scripts.pory"
+# 158 "data/maps/PellucaIcePath/scripts.pory"
 	waitmessage
-# 162 "data/maps/PellucaIcePath/scripts.pory"
+# 159 "data/maps/PellucaIcePath/scripts.pory"
 	msgbox gText_PutItemInPocket, MSGBOX_DEFAULT
-# 163 "data/maps/PellucaIcePath/scripts.pory"
+# 160 "data/maps/PellucaIcePath/scripts.pory"
 	hideitemdescription
-# 164 "data/maps/PellucaIcePath/scripts.pory"
+# 161 "data/maps/PellucaIcePath/scripts.pory"
 	setflag FLAG_DR_STATUE_AWAKENED
-# 165 "data/maps/PellucaIcePath/scripts.pory"
+# 162 "data/maps/PellucaIcePath/scripts.pory"
 	completesubquest QUEST_THE_FROZEN_ALTAR, ALTAR_STEP_AWAKEN
-# 166 "data/maps/PellucaIcePath/scripts.pory"
+# 163 "data/maps/PellucaIcePath/scripts.pory"
 	releaseall
 	end
 
@@ -285,264 +279,308 @@ PellucaIcePath_EventScript_Statue_2:
 
 
 PellucaIcePath_EventScript_Melt0::
-# 171 "data/maps/PellucaIcePath/scripts.pory"
+# 168 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 6, 4, 0x20B, FALSE
-# 172 "data/maps/PellucaIcePath/scripts.pory"
+# 169 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 6, 5, 0x24E, FALSE
-# 173 "data/maps/PellucaIcePath/scripts.pory"
+# 170 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 1, 0x205, TRUE
-# 174 "data/maps/PellucaIcePath/scripts.pory"
+# 171 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 2, 0x244, TRUE
-# 175 "data/maps/PellucaIcePath/scripts.pory"
+# 172 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 3, 0x247, TRUE
-# 176 "data/maps/PellucaIcePath/scripts.pory"
+# 173 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 4, 0x24A, TRUE
-# 177 "data/maps/PellucaIcePath/scripts.pory"
+# 174 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 5, 0x24F, TRUE
-# 178 "data/maps/PellucaIcePath/scripts.pory"
+# 175 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 6, 0x253, FALSE
-# 179 "data/maps/PellucaIcePath/scripts.pory"
+# 176 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 1, 0x243, TRUE
-# 180 "data/maps/PellucaIcePath/scripts.pory"
+# 177 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 2, 0x245, TRUE
-# 181 "data/maps/PellucaIcePath/scripts.pory"
+# 178 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 3, 0x248, TRUE
-# 182 "data/maps/PellucaIcePath/scripts.pory"
+# 179 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 4, 0x24B, TRUE
-# 183 "data/maps/PellucaIcePath/scripts.pory"
+# 180 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 5, 0x250, TRUE
-# 184 "data/maps/PellucaIcePath/scripts.pory"
+# 181 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 6, 0x254, FALSE
-# 185 "data/maps/PellucaIcePath/scripts.pory"
+# 182 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 1, 0x207, TRUE
-# 186 "data/maps/PellucaIcePath/scripts.pory"
+# 183 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 2, 0x246, TRUE
-# 187 "data/maps/PellucaIcePath/scripts.pory"
+# 184 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 3, 0x249, TRUE
-# 188 "data/maps/PellucaIcePath/scripts.pory"
+# 185 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 4, 0x24C, TRUE
-# 189 "data/maps/PellucaIcePath/scripts.pory"
+# 186 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 5, 0x251, TRUE
-# 190 "data/maps/PellucaIcePath/scripts.pory"
+# 187 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 6, 0x255, FALSE
-# 191 "data/maps/PellucaIcePath/scripts.pory"
+# 188 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 10, 3, 0x20B, FALSE
-# 192 "data/maps/PellucaIcePath/scripts.pory"
+# 189 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 10, 4, 0x24D, FALSE
-# 193 "data/maps/PellucaIcePath/scripts.pory"
+# 190 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 10, 5, 0x252, FALSE
 	return
 
 
 PellucaIcePath_EventScript_Melt1::
-# 198 "data/maps/PellucaIcePath/scripts.pory"
+# 195 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 6, 4, 0x20B, FALSE
-# 199 "data/maps/PellucaIcePath/scripts.pory"
+# 196 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 6, 5, 0x25E, FALSE
-# 200 "data/maps/PellucaIcePath/scripts.pory"
+# 197 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 1, 0x205, TRUE
-# 201 "data/maps/PellucaIcePath/scripts.pory"
+# 198 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 2, 0x244, TRUE
-# 202 "data/maps/PellucaIcePath/scripts.pory"
+# 199 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 3, 0x258, TRUE
-# 203 "data/maps/PellucaIcePath/scripts.pory"
+# 200 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 4, 0x25B, TRUE
-# 204 "data/maps/PellucaIcePath/scripts.pory"
+# 201 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 5, 0x25F, TRUE
-# 205 "data/maps/PellucaIcePath/scripts.pory"
+# 202 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 6, 0x263, FALSE
-# 206 "data/maps/PellucaIcePath/scripts.pory"
+# 203 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 1, 0x243, TRUE
-# 207 "data/maps/PellucaIcePath/scripts.pory"
+# 204 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 2, 0x257, TRUE
-# 208 "data/maps/PellucaIcePath/scripts.pory"
+# 205 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 3, 0x259, TRUE
-# 209 "data/maps/PellucaIcePath/scripts.pory"
+# 206 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 4, 0x25C, TRUE
-# 210 "data/maps/PellucaIcePath/scripts.pory"
+# 207 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 5, 0x260, TRUE
-# 211 "data/maps/PellucaIcePath/scripts.pory"
+# 208 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 6, 0x264, FALSE
-# 212 "data/maps/PellucaIcePath/scripts.pory"
+# 209 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 1, 0x256, TRUE
-# 213 "data/maps/PellucaIcePath/scripts.pory"
+# 210 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 2, 0x246, TRUE
-# 214 "data/maps/PellucaIcePath/scripts.pory"
+# 211 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 3, 0x25A, TRUE
-# 215 "data/maps/PellucaIcePath/scripts.pory"
+# 212 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 4, 0x25D, TRUE
-# 216 "data/maps/PellucaIcePath/scripts.pory"
+# 213 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 5, 0x261, TRUE
-# 217 "data/maps/PellucaIcePath/scripts.pory"
+# 214 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 6, 0x265, FALSE
-# 218 "data/maps/PellucaIcePath/scripts.pory"
+# 215 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 10, 3, 0x20B, FALSE
-# 219 "data/maps/PellucaIcePath/scripts.pory"
+# 216 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 10, 4, 0x20B, FALSE
-# 220 "data/maps/PellucaIcePath/scripts.pory"
+# 217 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 10, 5, 0x262, FALSE
 	return
 
 
 PellucaIcePath_EventScript_Melt2::
-# 225 "data/maps/PellucaIcePath/scripts.pory"
+# 222 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 6, 4, 0x20B, FALSE
-# 226 "data/maps/PellucaIcePath/scripts.pory"
+# 223 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 6, 5, 0x20B, FALSE
-# 227 "data/maps/PellucaIcePath/scripts.pory"
+# 224 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 1, 0x205, TRUE
-# 228 "data/maps/PellucaIcePath/scripts.pory"
+# 225 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 2, 0x244, TRUE
-# 229 "data/maps/PellucaIcePath/scripts.pory"
+# 226 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 3, 0x258, TRUE
-# 230 "data/maps/PellucaIcePath/scripts.pory"
+# 227 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 4, 0x266, TRUE
-# 231 "data/maps/PellucaIcePath/scripts.pory"
+# 228 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 5, 0x269, TRUE
-# 232 "data/maps/PellucaIcePath/scripts.pory"
+# 229 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 6, 0x26C, FALSE
-# 233 "data/maps/PellucaIcePath/scripts.pory"
+# 230 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 1, 0x243, TRUE
-# 234 "data/maps/PellucaIcePath/scripts.pory"
+# 231 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 2, 0x257, TRUE
-# 235 "data/maps/PellucaIcePath/scripts.pory"
+# 232 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 3, 0x259, TRUE
-# 236 "data/maps/PellucaIcePath/scripts.pory"
+# 233 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 4, 0x267, TRUE
-# 237 "data/maps/PellucaIcePath/scripts.pory"
+# 234 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 5, 0x26A, TRUE
-# 238 "data/maps/PellucaIcePath/scripts.pory"
+# 235 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 6, 0x26D, FALSE
-# 239 "data/maps/PellucaIcePath/scripts.pory"
+# 236 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 1, 0x256, TRUE
-# 240 "data/maps/PellucaIcePath/scripts.pory"
+# 237 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 2, 0x246, TRUE
-# 241 "data/maps/PellucaIcePath/scripts.pory"
+# 238 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 3, 0x25A, TRUE
-# 242 "data/maps/PellucaIcePath/scripts.pory"
+# 239 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 4, 0x268, TRUE
-# 243 "data/maps/PellucaIcePath/scripts.pory"
+# 240 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 5, 0x26B, TRUE
-# 244 "data/maps/PellucaIcePath/scripts.pory"
+# 241 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 6, 0x26E, FALSE
-# 245 "data/maps/PellucaIcePath/scripts.pory"
+# 242 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 10, 3, 0x20B, FALSE
-# 246 "data/maps/PellucaIcePath/scripts.pory"
+# 243 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 10, 4, 0x20B, FALSE
-# 247 "data/maps/PellucaIcePath/scripts.pory"
+# 244 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 10, 5, 0x20B, FALSE
 	return
 
 
 PellucaIcePath_EventScript_Melt3::
-# 252 "data/maps/PellucaIcePath/scripts.pory"
+# 249 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 6, 4, 0x20B, FALSE
-# 253 "data/maps/PellucaIcePath/scripts.pory"
+# 250 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 6, 5, 0x20B, FALSE
-# 254 "data/maps/PellucaIcePath/scripts.pory"
+# 251 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 1, 0x205, TRUE
-# 255 "data/maps/PellucaIcePath/scripts.pory"
+# 252 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 2, 0x244, TRUE
-# 256 "data/maps/PellucaIcePath/scripts.pory"
+# 253 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 3, 0x258, TRUE
-# 257 "data/maps/PellucaIcePath/scripts.pory"
+# 254 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 4, 0x266, TRUE
-# 258 "data/maps/PellucaIcePath/scripts.pory"
+# 255 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 5, 0x26F, TRUE
-# 259 "data/maps/PellucaIcePath/scripts.pory"
+# 256 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 6, 0x272, FALSE
-# 260 "data/maps/PellucaIcePath/scripts.pory"
+# 257 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 1, 0x243, TRUE
-# 261 "data/maps/PellucaIcePath/scripts.pory"
+# 258 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 2, 0x257, TRUE
-# 262 "data/maps/PellucaIcePath/scripts.pory"
+# 259 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 3, 0x259, TRUE
-# 263 "data/maps/PellucaIcePath/scripts.pory"
+# 260 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 4, 0x267, TRUE
-# 264 "data/maps/PellucaIcePath/scripts.pory"
+# 261 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 5, 0x270, TRUE
-# 265 "data/maps/PellucaIcePath/scripts.pory"
+# 262 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 6, 0x273, FALSE
-# 266 "data/maps/PellucaIcePath/scripts.pory"
+# 263 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 1, 0x256, TRUE
-# 267 "data/maps/PellucaIcePath/scripts.pory"
+# 264 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 2, 0x246, TRUE
-# 268 "data/maps/PellucaIcePath/scripts.pory"
+# 265 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 3, 0x25A, TRUE
-# 269 "data/maps/PellucaIcePath/scripts.pory"
+# 266 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 4, 0x268, TRUE
-# 270 "data/maps/PellucaIcePath/scripts.pory"
+# 267 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 5, 0x271, TRUE
-# 271 "data/maps/PellucaIcePath/scripts.pory"
+# 268 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 6, 0x274, FALSE
-# 272 "data/maps/PellucaIcePath/scripts.pory"
+# 269 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 10, 3, 0x20B, FALSE
-# 273 "data/maps/PellucaIcePath/scripts.pory"
+# 270 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 10, 4, 0x20B, FALSE
-# 274 "data/maps/PellucaIcePath/scripts.pory"
+# 271 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 10, 5, 0x20B, FALSE
 	return
 
 
 PellucaIcePath_EventScript_Melt4::
-# 279 "data/maps/PellucaIcePath/scripts.pory"
+# 276 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 6, 4, 0x20B, FALSE
-# 280 "data/maps/PellucaIcePath/scripts.pory"
+# 277 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 6, 5, 0x20B, FALSE
-# 281 "data/maps/PellucaIcePath/scripts.pory"
+# 278 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 1, 0x205, TRUE
-# 282 "data/maps/PellucaIcePath/scripts.pory"
+# 279 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 2, 0x244, TRUE
-# 283 "data/maps/PellucaIcePath/scripts.pory"
+# 280 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 3, 0x258, TRUE
-# 284 "data/maps/PellucaIcePath/scripts.pory"
+# 281 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 4, 0x266, TRUE
-# 285 "data/maps/PellucaIcePath/scripts.pory"
+# 282 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 5, 0x275, TRUE
-# 286 "data/maps/PellucaIcePath/scripts.pory"
+# 283 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 7, 6, 0x278, FALSE
-# 287 "data/maps/PellucaIcePath/scripts.pory"
+# 284 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 1, 0x243, TRUE
-# 288 "data/maps/PellucaIcePath/scripts.pory"
+# 285 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 2, 0x257, TRUE
-# 289 "data/maps/PellucaIcePath/scripts.pory"
+# 286 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 3, 0x259, TRUE
-# 290 "data/maps/PellucaIcePath/scripts.pory"
+# 287 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 4, 0x267, TRUE
-# 291 "data/maps/PellucaIcePath/scripts.pory"
+# 288 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 5, 0x276, TRUE
-# 292 "data/maps/PellucaIcePath/scripts.pory"
+# 289 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 8, 6, 0x279, FALSE
-# 293 "data/maps/PellucaIcePath/scripts.pory"
+# 290 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 1, 0x256, TRUE
-# 294 "data/maps/PellucaIcePath/scripts.pory"
+# 291 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 2, 0x246, TRUE
-# 295 "data/maps/PellucaIcePath/scripts.pory"
+# 292 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 3, 0x25A, TRUE
-# 296 "data/maps/PellucaIcePath/scripts.pory"
+# 293 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 4, 0x268, TRUE
-# 297 "data/maps/PellucaIcePath/scripts.pory"
+# 294 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 5, 0x277, TRUE
-# 298 "data/maps/PellucaIcePath/scripts.pory"
+# 295 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 9, 6, 0x27A, FALSE
-# 299 "data/maps/PellucaIcePath/scripts.pory"
+# 296 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 10, 3, 0x20B, FALSE
-# 300 "data/maps/PellucaIcePath/scripts.pory"
+# 297 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 10, 4, 0x20B, FALSE
-# 301 "data/maps/PellucaIcePath/scripts.pory"
+# 298 "data/maps/PellucaIcePath/scripts.pory"
 	setmetatile 10, 5, 0x20B, FALSE
 	return
 
 
 PellucaIcePath_EventScript_LightLeftFire::
-# 306 "data/maps/PellucaIcePath/scripts.pory"
-	setmetatile 5, 5, 0x280, TRUE
+# 304 "data/maps/PellucaIcePath/scripts.pory"
+	setmetatile 5, 5, METATILE_PellucaIcePath_FireLit, TRUE
+# 305 "data/maps/PellucaIcePath/scripts.pory"
+	setmetatile 5, 4, METATILE_PellucaIcePath_FireTip, TRUE
 	return
 
 
 PellucaIcePath_EventScript_LightRightFire::
+# 310 "data/maps/PellucaIcePath/scripts.pory"
+	setmetatile 11, 5, METATILE_PellucaIcePath_FireLit, TRUE
 # 311 "data/maps/PellucaIcePath/scripts.pory"
-	setmetatile 11, 5, 0x280, TRUE
+	setmetatile 11, 4, METATILE_PellucaIcePath_FireTip, TRUE
+	return
+
+
+PellucaIcePath_EventScript_IgniteLeftFire::
+# 317 "data/maps/PellucaIcePath/scripts.pory"
+	setvar VAR_0x8004, 5
+# 318 "data/maps/PellucaIcePath/scripts.pory"
+	setvar VAR_0x8005, 5
+# 319 "data/maps/PellucaIcePath/scripts.pory"
+	setvar VAR_0x8006, 0
+# 320 "data/maps/PellucaIcePath/scripts.pory"
+	playse SE_M_SACRED_FIRE
+# 321 "data/maps/PellucaIcePath/scripts.pory"
+	special DrFireBurst
+# 322 "data/maps/PellucaIcePath/scripts.pory"
+	delay 34
+# 323 "data/maps/PellucaIcePath/scripts.pory"
+	call PellucaIcePath_EventScript_LightLeftFire
+# 324 "data/maps/PellucaIcePath/scripts.pory"
+	special DrawWholeMapView
+	return
+
+
+PellucaIcePath_EventScript_IgniteRightFire::
+# 329 "data/maps/PellucaIcePath/scripts.pory"
+	setvar VAR_0x8004, 11
+# 330 "data/maps/PellucaIcePath/scripts.pory"
+	setvar VAR_0x8005, 5
+# 331 "data/maps/PellucaIcePath/scripts.pory"
+	setvar VAR_0x8006, 0
+# 332 "data/maps/PellucaIcePath/scripts.pory"
+	playse SE_M_SACRED_FIRE
+# 333 "data/maps/PellucaIcePath/scripts.pory"
+	special DrFireBurst
+# 334 "data/maps/PellucaIcePath/scripts.pory"
+	delay 34
+# 335 "data/maps/PellucaIcePath/scripts.pory"
+	call PellucaIcePath_EventScript_LightRightFire
+# 336 "data/maps/PellucaIcePath/scripts.pory"
+	special DrawWholeMapView
 	return
 
 
@@ -552,9 +590,9 @@ PellucaIcePath_EventScript_GaveWay_Text_0:
 	.string "himself back up onto the landing.$"
 
 PellucaIcePath_EventScript_Statue_Text_0:
-# 147 "data/maps/PellucaIcePath/scripts.pory"
+# 144 "data/maps/PellucaIcePath/scripts.pory"
 	.string "Something fell out of the ice...$"
 
 PellucaIcePath_EventScript_Statue_Text_1:
-# 158 "data/maps/PellucaIcePath/scripts.pory"
+# 155 "data/maps/PellucaIcePath/scripts.pory"
 	.string "{PLAYER} found the Sparkling Opal!$"

@@ -1353,8 +1353,10 @@ void InitTilesetAnim_Cormoria(void)
 }
 
 // DR: the ice path's lit fire rings (tools/art/icepath/build_icepath.py): DR_ICE_PATH_FIRE_FRAMES frames of the
-// holy sapphire flame on a run of DR_ICE_PATH_FIRE_TILES dedicated primary tiles from DR_ICE_PATH_FIRE_TILE (only
-// the lit-ring metatile uses them, so the flames show once the shrine has awakened). A new frame every 8 game frames.
+// Tarragon fire (MonoMyth; natural orange, user 2026-12-22; tools/art/fire/install_fires.py) on a run of
+// DR_ICE_PATH_FIRE_TILES dedicated primary tiles from DR_ICE_PATH_FIRE_TILE, and its tip on 2 more from
+// DR_ICE_PATH_FIRE_TIP_TILE (only the lit metatiles use them, so the flames show once the shrine has awakened).
+// A new frame every 8 game frames.
 static const u16 gTilesetAnims_PellucaIcePath_Fire_Frame0[] = INCBIN_U16("data/tilesets/primary/pelluca_ice_path_tiles/anim/fire/0.4bpp");
 static const u16 gTilesetAnims_PellucaIcePath_Fire_Frame1[] = INCBIN_U16("data/tilesets/primary/pelluca_ice_path_tiles/anim/fire/1.4bpp");
 static const u16 gTilesetAnims_PellucaIcePath_Fire_Frame2[] = INCBIN_U16("data/tilesets/primary/pelluca_ice_path_tiles/anim/fire/2.4bpp");
@@ -1363,6 +1365,14 @@ static const u16 *const gTilesetAnims_PellucaIcePath_Fire[] = {
     gTilesetAnims_PellucaIcePath_Fire_Frame0, gTilesetAnims_PellucaIcePath_Fire_Frame1,
     gTilesetAnims_PellucaIcePath_Fire_Frame2, gTilesetAnims_PellucaIcePath_Fire_Frame3,
 };
+static const u16 gTilesetAnims_PellucaIcePath_FireTip_Frame0[] = INCBIN_U16("data/tilesets/primary/pelluca_ice_path_tiles/anim/fire_tip/0.4bpp");
+static const u16 gTilesetAnims_PellucaIcePath_FireTip_Frame1[] = INCBIN_U16("data/tilesets/primary/pelluca_ice_path_tiles/anim/fire_tip/1.4bpp");
+static const u16 gTilesetAnims_PellucaIcePath_FireTip_Frame2[] = INCBIN_U16("data/tilesets/primary/pelluca_ice_path_tiles/anim/fire_tip/2.4bpp");
+static const u16 gTilesetAnims_PellucaIcePath_FireTip_Frame3[] = INCBIN_U16("data/tilesets/primary/pelluca_ice_path_tiles/anim/fire_tip/3.4bpp");
+static const u16 *const gTilesetAnims_PellucaIcePath_FireTip[] = {
+    gTilesetAnims_PellucaIcePath_FireTip_Frame0, gTilesetAnims_PellucaIcePath_FireTip_Frame1,
+    gTilesetAnims_PellucaIcePath_FireTip_Frame2, gTilesetAnims_PellucaIcePath_FireTip_Frame3,
+};
 
 static void TilesetAnim_PellucaIcePath(u16 timer)
 {
@@ -1370,6 +1380,10 @@ static void TilesetAnim_PellucaIcePath(u16 timer)
         AppendTilesetAnimToBuffer(gTilesetAnims_PellucaIcePath_Fire[(timer / 8) % DR_ICE_PATH_FIRE_FRAMES],
                                   (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(DR_ICE_PATH_FIRE_TILE)),
                                   DR_ICE_PATH_FIRE_TILES * TILE_SIZE_4BPP);
+    if (timer % 8 == 1)
+        AppendTilesetAnimToBuffer(gTilesetAnims_PellucaIcePath_FireTip[(timer / 8) % DR_ICE_PATH_FIRE_FRAMES],
+                                  (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(DR_ICE_PATH_FIRE_TIP_TILE)),
+                                  2 * TILE_SIZE_4BPP);
 }
 
 void InitTilesetAnim_PellucaIcePath(void)
@@ -1484,26 +1498,29 @@ void InitTilesetAnim_KimarisChamber(void)
 }
 // --- end KimarisChamber ---
 
-// --- NecropolisLake bonfires (build_lake.py) ---
+// --- NecropolisLake bonfires (build_lake.py; the flame since 2026-12-22: tools/art/fire/install_fires.py,
+// MonoMyth's Tarragon fire in blue and white, 4 frames) ---
 static const u16 sTilesetAnims_NecropolisLake_Flame0[] = INCBIN_U16("data/tilesets/secondary/necropolis_lake/anim/flame/0.4bpp");
 static const u16 sTilesetAnims_NecropolisLake_Flame1[] = INCBIN_U16("data/tilesets/secondary/necropolis_lake/anim/flame/1.4bpp");
 static const u16 sTilesetAnims_NecropolisLake_Flame2[] = INCBIN_U16("data/tilesets/secondary/necropolis_lake/anim/flame/2.4bpp");
+static const u16 sTilesetAnims_NecropolisLake_Flame3[] = INCBIN_U16("data/tilesets/secondary/necropolis_lake/anim/flame/3.4bpp");
 static const u16 *const sTilesetAnims_NecropolisLake_Flame[] = {
     sTilesetAnims_NecropolisLake_Flame0,
     sTilesetAnims_NecropolisLake_Flame1,
     sTilesetAnims_NecropolisLake_Flame2,
+    sTilesetAnims_NecropolisLake_Flame3,
 };
 
 static void TilesetAnim_NecropolisLake(u16 timer)
 {
     if (timer % 8 == 0)
-        AppendTilesetAnimToBuffer(sTilesetAnims_NecropolisLake_Flame[(timer / 8) % 3], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(409)), 8 * TILE_SIZE_4BPP);
+        AppendTilesetAnimToBuffer(sTilesetAnims_NecropolisLake_Flame[(timer / 8) % 4], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(409)), 8 * TILE_SIZE_4BPP);
 }
 
 void InitTilesetAnim_NecropolisLake(void)
 {
     sSecondaryTilesetAnimCounter = 0;
-    sSecondaryTilesetAnimCounterMax = 24;
+    sSecondaryTilesetAnimCounterMax = 32;
     sSecondaryTilesetAnimCallback = TilesetAnim_NecropolisLake;
 }
 // --- end NecropolisLake ---

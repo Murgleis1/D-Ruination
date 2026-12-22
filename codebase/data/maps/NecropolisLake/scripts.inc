@@ -77,52 +77,60 @@ DR_NL_LightTheFires_19:
 
 
 DR_NL_FireFlares::
-# 38 "data/maps/NecropolisLake/scripts.pory"
-	call DR_NL_LightTheFires
 # 39 "data/maps/NecropolisLake/scripts.pory"
-	special DrawWholeMapView
+	setvar VAR_0x8006, 1
 # 40 "data/maps/NecropolisLake/scripts.pory"
 	playse SE_M_EMBER
 # 41 "data/maps/NecropolisLake/scripts.pory"
-	waitse
+	special DrFireBurst
 # 42 "data/maps/NecropolisLake/scripts.pory"
+	delay 34
+# 43 "data/maps/NecropolisLake/scripts.pory"
+	call DR_NL_LightTheFires
+# 44 "data/maps/NecropolisLake/scripts.pory"
+	special DrawWholeMapView
+# 45 "data/maps/NecropolisLake/scripts.pory"
+	delay 26
+# 46 "data/maps/NecropolisLake/scripts.pory"
+	waitse
+# 47 "data/maps/NecropolisLake/scripts.pory"
 	goto_if_set FLAG_DR_NECRO_FIRE_NW, DR_NL_FireFlares_5
 DR_NL_FireFlares_3:
-# 47 "data/maps/NecropolisLake/scripts.pory"
+# 52 "data/maps/NecropolisLake/scripts.pory"
 	msgbox DR_NL_FireFlares_Text_1, MSGBOX_DEFAULT
 DR_NL_FireFlares_1:
 	return
 
 DR_NL_FireFlares_2:
-# 43 "data/maps/NecropolisLake/scripts.pory"
+# 48 "data/maps/NecropolisLake/scripts.pory"
 	msgbox DR_NL_FireFlares_Text_0, MSGBOX_DEFAULT
-# 44 "data/maps/NecropolisLake/scripts.pory"
+# 49 "data/maps/NecropolisLake/scripts.pory"
 	playse SE_ICE_BREAK
-# 45 "data/maps/NecropolisLake/scripts.pory"
+# 50 "data/maps/NecropolisLake/scripts.pory"
 	waitse
 	goto DR_NL_FireFlares_1
 
 DR_NL_FireFlares_4:
-# 42 "data/maps/NecropolisLake/scripts.pory"
+# 47 "data/maps/NecropolisLake/scripts.pory"
 	goto_if_set FLAG_DR_NECRO_FIRE_SW, DR_NL_FireFlares_8
 	goto DR_NL_FireFlares_3
 
 DR_NL_FireFlares_5:
-# 42 "data/maps/NecropolisLake/scripts.pory"
+# 47 "data/maps/NecropolisLake/scripts.pory"
 	goto_if_set FLAG_DR_NECRO_FIRE_NE, DR_NL_FireFlares_4
 	goto DR_NL_FireFlares_3
 
 DR_NL_FireFlares_8:
-# 42 "data/maps/NecropolisLake/scripts.pory"
+# 47 "data/maps/NecropolisLake/scripts.pory"
 	goto_if_set FLAG_DR_NECRO_FIRE_SE, DR_NL_FireFlares_2
 	goto DR_NL_FireFlares_3
 
 
 DR_NL_Arch::
-# 53 "data/maps/NecropolisLake/scripts.pory"
+# 58 "data/maps/NecropolisLake/scripts.pory"
 	goto_if_set FLAG_DR_NECRO_FIRE_NW, DR_NL_Arch_4
 DR_NL_Arch_1:
-# 56 "data/maps/NecropolisLake/scripts.pory"
+# 61 "data/maps/NecropolisLake/scripts.pory"
 	msgbox DR_NL_Arch_Text_0, MSGBOX_SIGN
 	end
 
@@ -130,120 +138,136 @@ DR_NL_Arch_2:
 	end
 
 DR_NL_Arch_3:
-# 53 "data/maps/NecropolisLake/scripts.pory"
+# 58 "data/maps/NecropolisLake/scripts.pory"
 	goto_if_set FLAG_DR_NECRO_FIRE_SW, DR_NL_Arch_7
 	goto DR_NL_Arch_1
 
 DR_NL_Arch_4:
-# 53 "data/maps/NecropolisLake/scripts.pory"
+# 58 "data/maps/NecropolisLake/scripts.pory"
 	goto_if_set FLAG_DR_NECRO_FIRE_NE, DR_NL_Arch_3
 	goto DR_NL_Arch_1
 
 DR_NL_Arch_7:
-# 53 "data/maps/NecropolisLake/scripts.pory"
+# 58 "data/maps/NecropolisLake/scripts.pory"
 	goto_if_set FLAG_DR_NECRO_FIRE_SE, DR_NL_Arch_2
 	goto DR_NL_Arch_1
 
 
 DR_NL_Lugh::
-# 62 "data/maps/NecropolisLake/scripts.pory"
+# 67 "data/maps/NecropolisLake/scripts.pory"
 	trainerbattle_single TRAINER_DR_NECRO_LUGH, DR_NL_Lugh_Text_0, DR_NL_Lugh_Text_1, DR_NL_LughLit
-# 63 "data/maps/NecropolisLake/scripts.pory"
+# 68 "data/maps/NecropolisLake/scripts.pory"
 	msgbox DR_NL_Lugh_Text_2, MSGBOX_NPC
 	end
 
 
 DR_NL_LughLit::
-# 68 "data/maps/NecropolisLake/scripts.pory"
+# 73 "data/maps/NecropolisLake/scripts.pory"
 	setflag FLAG_DR_NECRO_FIRE_SW
-# 69 "data/maps/NecropolisLake/scripts.pory"
+# 74 "data/maps/NecropolisLake/scripts.pory"
+	setvar VAR_0x8004, 3
+# 75 "data/maps/NecropolisLake/scripts.pory"
+	setvar VAR_0x8005, 28
+# 76 "data/maps/NecropolisLake/scripts.pory"
 	call DR_NL_FireFlares
-# 70 "data/maps/NecropolisLake/scripts.pory"
+# 77 "data/maps/NecropolisLake/scripts.pory"
 	msgbox DR_NL_Lugh_Text_2, MSGBOX_DEFAULT
-# 71 "data/maps/NecropolisLake/scripts.pory"
+# 78 "data/maps/NecropolisLake/scripts.pory"
 	release
 	end
 
 
 DR_NL_Felix::
-# 77 "data/maps/NecropolisLake/scripts.pory"
+# 84 "data/maps/NecropolisLake/scripts.pory"
 	trainerbattle_single TRAINER_DR_NECRO_FELIX, DR_NL_Felix_Text_0, DR_NL_Felix_Text_1, DR_NL_FelixLit
-# 78 "data/maps/NecropolisLake/scripts.pory"
+# 85 "data/maps/NecropolisLake/scripts.pory"
 	msgbox DR_NL_Felix_Text_2, MSGBOX_NPC
 	end
 
 
 DR_NL_FelixLit::
-# 83 "data/maps/NecropolisLake/scripts.pory"
+# 90 "data/maps/NecropolisLake/scripts.pory"
 	setflag FLAG_DR_NECRO_FIRE_SE
-# 84 "data/maps/NecropolisLake/scripts.pory"
+# 91 "data/maps/NecropolisLake/scripts.pory"
+	setvar VAR_0x8004, 37
+# 92 "data/maps/NecropolisLake/scripts.pory"
+	setvar VAR_0x8005, 28
+# 93 "data/maps/NecropolisLake/scripts.pory"
 	call DR_NL_FireFlares
-# 85 "data/maps/NecropolisLake/scripts.pory"
+# 94 "data/maps/NecropolisLake/scripts.pory"
 	msgbox DR_NL_Felix_Text_2, MSGBOX_DEFAULT
-# 86 "data/maps/NecropolisLake/scripts.pory"
+# 95 "data/maps/NecropolisLake/scripts.pory"
 	release
 	end
 
 
 DR_NL_Dale::
-# 92 "data/maps/NecropolisLake/scripts.pory"
+# 101 "data/maps/NecropolisLake/scripts.pory"
 	trainerbattle_single TRAINER_DR_NECRO_DALE, DR_NL_Dale_Text_0, DR_NL_Dale_Text_1, DR_NL_DaleLit
-# 93 "data/maps/NecropolisLake/scripts.pory"
+# 102 "data/maps/NecropolisLake/scripts.pory"
 	msgbox DR_NL_Dale_Text_2, MSGBOX_NPC
 	end
 
 
 DR_NL_DaleLit::
-# 98 "data/maps/NecropolisLake/scripts.pory"
+# 107 "data/maps/NecropolisLake/scripts.pory"
 	setflag FLAG_DR_NECRO_FIRE_NW
-# 99 "data/maps/NecropolisLake/scripts.pory"
+# 108 "data/maps/NecropolisLake/scripts.pory"
+	setvar VAR_0x8004, 3
+# 109 "data/maps/NecropolisLake/scripts.pory"
+	setvar VAR_0x8005, 9
+# 110 "data/maps/NecropolisLake/scripts.pory"
 	call DR_NL_FireFlares
-# 100 "data/maps/NecropolisLake/scripts.pory"
+# 111 "data/maps/NecropolisLake/scripts.pory"
 	msgbox DR_NL_Dale_Text_2, MSGBOX_DEFAULT
-# 101 "data/maps/NecropolisLake/scripts.pory"
+# 112 "data/maps/NecropolisLake/scripts.pory"
 	release
 	end
 
 
 DR_NL_Gram::
-# 107 "data/maps/NecropolisLake/scripts.pory"
+# 118 "data/maps/NecropolisLake/scripts.pory"
 	trainerbattle_single TRAINER_DR_NECRO_GRAM, DR_NL_Gram_Text_0, DR_NL_Gram_Text_1, DR_NL_GramLit
-# 108 "data/maps/NecropolisLake/scripts.pory"
+# 119 "data/maps/NecropolisLake/scripts.pory"
 	msgbox DR_NL_Gram_Text_2, MSGBOX_NPC
 	end
 
 
 DR_NL_GramLit::
-# 113 "data/maps/NecropolisLake/scripts.pory"
+# 124 "data/maps/NecropolisLake/scripts.pory"
 	setflag FLAG_DR_NECRO_FIRE_NE
-# 114 "data/maps/NecropolisLake/scripts.pory"
+# 125 "data/maps/NecropolisLake/scripts.pory"
+	setvar VAR_0x8004, 37
+# 126 "data/maps/NecropolisLake/scripts.pory"
+	setvar VAR_0x8005, 9
+# 127 "data/maps/NecropolisLake/scripts.pory"
 	call DR_NL_FireFlares
-# 115 "data/maps/NecropolisLake/scripts.pory"
+# 128 "data/maps/NecropolisLake/scripts.pory"
 	msgbox DR_NL_Gram_Text_2, MSGBOX_DEFAULT
-# 116 "data/maps/NecropolisLake/scripts.pory"
+# 129 "data/maps/NecropolisLake/scripts.pory"
 	release
 	end
 
 
 DR_NL_FireFlares_Text_0:
-# 43 "data/maps/NecropolisLake/scripts.pory"
+# 48 "data/maps/NecropolisLake/scripts.pory"
 	.string "The final bonfire is lit. The sound of a\n"
 	.string "great maw opening echoes through the\l"
 	.string "ice around you from the north.$"
 
 DR_NL_FireFlares_Text_1:
-# 47 "data/maps/NecropolisLake/scripts.pory"
+# 52 "data/maps/NecropolisLake/scripts.pory"
 	.string "The bonfire blazes to life in an eerie\n"
 	.string "eldritch blue.$"
 
 DR_NL_Arch_Text_0:
-# 56 "data/maps/NecropolisLake/scripts.pory"
+# 61 "data/maps/NecropolisLake/scripts.pory"
 	.string "The bronze altar is sealed by a strange\n"
 	.string "barrier. Four bonfires at key leylines\l"
 	.string "around the lake must be lit to lift it.$"
 
 DR_NL_Lugh_Text_0:
-# 62 "data/maps/NecropolisLake/scripts.pory"
+# 67 "data/maps/NecropolisLake/scripts.pory"
 	.string "Welcome to the Lake of Lament,\n"
 	.string "Rainhawk. I am Lugh, a servitor of the\l"
 	.string "Langerin family and an apprentice to\l"
@@ -253,12 +277,12 @@ DR_NL_Lugh_Text_0:
 	.string "hope you will give me a good fight!$"
 
 DR_NL_Lugh_Text_1:
-# 62 "data/maps/NecropolisLake/scripts.pory"
+# 67 "data/maps/NecropolisLake/scripts.pory"
 	.string "You beat me, so the bonfire is now\n"
 	.string "alight! Lord Dale won't be pleased.$"
 
 DR_NL_Lugh_Text_2:
-# 63 "data/maps/NecropolisLake/scripts.pory"
+# 68 "data/maps/NecropolisLake/scripts.pory"
 	.string "Isn't it amazing how Ghosts have\n"
 	.string "natural immunity to Normal- and\l"
 	.string "Fighting-type moves? And in the case\l"
@@ -267,7 +291,7 @@ DR_NL_Lugh_Text_2:
 	.string "their ability to levitate.$"
 
 DR_NL_Felix_Text_0:
-# 77 "data/maps/NecropolisLake/scripts.pory"
+# 84 "data/maps/NecropolisLake/scripts.pory"
 	.string "Greetings challenger, I am Felix. My\n"
 	.string "brother Lugh and I are servitors of the\l"
 	.string "Langerin family, and like them we are\l"
@@ -276,13 +300,13 @@ DR_NL_Felix_Text_0:
 	.string "masters!$"
 
 DR_NL_Felix_Text_1:
-# 77 "data/maps/NecropolisLake/scripts.pory"
+# 84 "data/maps/NecropolisLake/scripts.pory"
 	.string "Congratulations, the bonfire is lit. You\n"
 	.string "won't have such an easy time against\l"
 	.string "Lord Gram, however.$"
 
 DR_NL_Felix_Text_2:
-# 78 "data/maps/NecropolisLake/scripts.pory"
+# 85 "data/maps/NecropolisLake/scripts.pory"
 	.string "A little advice for you. Lord Kimaris's\n"
 	.string "Pokémon often cast Will-O-Wisp, and a\l"
 	.string "burned Pokémon who is physically\l"
@@ -291,7 +315,7 @@ DR_NL_Felix_Text_2:
 	.string "at all.$"
 
 DR_NL_Dale_Text_0:
-# 92 "data/maps/NecropolisLake/scripts.pory"
+# 101 "data/maps/NecropolisLake/scripts.pory"
 	.string "Greetings, foolish challenger. I am Dale\n"
 	.string "Langerin, eldest of the House of\l"
 	.string "Langerin. Eight winters ago, the\l"
@@ -303,14 +327,14 @@ DR_NL_Dale_Text_0:
 	.string "you worthy? We will see right now.$"
 
 DR_NL_Dale_Text_1:
-# 92 "data/maps/NecropolisLake/scripts.pory"
+# 101 "data/maps/NecropolisLake/scripts.pory"
 	.string "Well fought. The fire is yours. It has\n"
 	.string "not had a reason to burn in many\l"
 	.string "months, so consider yourself in rare\l"
 	.string "company.$"
 
 DR_NL_Dale_Text_2:
-# 93 "data/maps/NecropolisLake/scripts.pory"
+# 102 "data/maps/NecropolisLake/scripts.pory"
 	.string "I'll throw you a bone... no pun intended.\n"
 	.string "Kimaris's Shedinja can be harmed only by\l"
 	.string "Fire, Flying, Rock, Ghost or Dark moves.\l"
@@ -318,7 +342,7 @@ DR_NL_Dale_Text_2:
 	.string "immune to all other types.$"
 
 DR_NL_Gram_Text_0:
-# 107 "data/maps/NecropolisLake/scripts.pory"
+# 118 "data/maps/NecropolisLake/scripts.pory"
 	.string "I am Gram Langerin, second son of House\n"
 	.string "Langerin. A few men in grey robes came\l"
 	.string "down to this lake twice since the first\l"
@@ -329,14 +353,14 @@ DR_NL_Gram_Text_0:
 	.string "can deliver.$"
 
 DR_NL_Gram_Text_1:
-# 107 "data/maps/NecropolisLake/scripts.pory"
+# 118 "data/maps/NecropolisLake/scripts.pory"
 	.string "Impressive. The bonfire is now alight.\n"
 	.string "When all four burn, only then will the\l"
 	.string "door to our youngest brother's chamber\l"
 	.string "open.$"
 
 DR_NL_Gram_Text_2:
-# 108 "data/maps/NecropolisLake/scripts.pory"
+# 119 "data/maps/NecropolisLake/scripts.pory"
 	.string "Out of respect for you, I'll share this\n"
 	.string "much. Kimaris leans on Curse, and that\l"
 	.string "blasted Spiritomb of his can use it with\l"

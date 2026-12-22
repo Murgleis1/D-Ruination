@@ -614,3 +614,4 @@ gSpecials::
 	def_special DR_LoganQuizAnswers
 	def_special DR_LoganQuizCheck
 	def_special DR_PartyAnyFainted
+	def_special DrFireBurst

@@ -805,5 +805,8 @@
 #define DR_ICE_PATH_FIRE_TILE                  431
 #define DR_ICE_PATH_FIRE_TILES                 4
 #define DR_ICE_PATH_FIRE_FRAMES                4
+#define DR_ICE_PATH_FIRE_TIP_TILE              448   // the flame's tip, over the cell above each ring (2 tiles; tools/art/fire/install_fires.py)
+#define METATILE_PellucaIcePath_FireLit        0x280
+#define METATILE_PellucaIcePath_FireTip        0x281
 
 #endif // GUARD_METATILE_LABELS_H

@@ -33,11 +33,16 @@ script DR_NL_LightTheFires {
     return
 }
 
-// a keeper beaten: the fire flares up (the fourth: the seal breaks)
+// a keeper beaten: the fire bursts to life (VAR_0x8004/5: its cell; src/dr_fire_burst.c, blue and white: the tiles
+// are lit under the burst's flare, 34 frames in), then flares up (the fourth: the seal breaks)
 script DR_NL_FireFlares {
+    setvar(VAR_0x8006, 1)
+    playse(SE_M_EMBER)
+    special(DrFireBurst)
+    delay(34)
     call(DR_NL_LightTheFires)
     special(DrawWholeMapView)
-    playse(SE_M_EMBER)
+    delay(26)
     waitse
     if (flag(FLAG_DR_NECRO_FIRE_NW) && flag(FLAG_DR_NECRO_FIRE_NE) && flag(FLAG_DR_NECRO_FIRE_SW) && flag(FLAG_DR_NECRO_FIRE_SE)) {
         msgbox(format("The final bonfire is lit. The sound of a great maw opening echoes through the ice around you from the north."), MSGBOX_DEFAULT)
@@ -66,6 +71,8 @@ script DR_NL_Lugh {
 
 script DR_NL_LughLit {
     setflag(FLAG_DR_NECRO_FIRE_SW)
+    setvar(VAR_0x8004, 3)
+    setvar(VAR_0x8005, 28)
     call(DR_NL_FireFlares)
     msgbox(format("Isn't it amazing how Ghosts have natural immunity to Normal- and Fighting-type moves? And in the case of the Gastly line, they often have Ground immunity on top of that due to their ability to levitate."), MSGBOX_DEFAULT)
     release
@@ -81,6 +88,8 @@ script DR_NL_Felix {
 
 script DR_NL_FelixLit {
     setflag(FLAG_DR_NECRO_FIRE_SE)
+    setvar(VAR_0x8004, 37)
+    setvar(VAR_0x8005, 28)
     call(DR_NL_FireFlares)
     msgbox(format("A little advice for you. Lord Kimaris's Pokémon often cast Will-O-Wisp, and a burned Pokémon who is physically inclined strikes with only half its strength. Fire-types cannot be burned at all."), MSGBOX_DEFAULT)
     release
@@ -96,6 +105,8 @@ script DR_NL_Dale {
 
 script DR_NL_DaleLit {
     setflag(FLAG_DR_NECRO_FIRE_NW)
+    setvar(VAR_0x8004, 3)
+    setvar(VAR_0x8005, 9)
     call(DR_NL_FireFlares)
     msgbox(format("I'll throw you a bone... no pun intended. Kimaris's Shedinja can be harmed only by Fire, Flying, Rock, Ghost or Dark moves. The power of its Wonder Guard makes it immune to all other types."), MSGBOX_DEFAULT)
     release
@@ -111,6 +122,8 @@ script DR_NL_Gram {
 
 script DR_NL_GramLit {
     setflag(FLAG_DR_NECRO_FIRE_NE)
+    setvar(VAR_0x8004, 37)
+    setvar(VAR_0x8005, 9)
     call(DR_NL_FireFlares)
     msgbox(format("Out of respect for you, I'll share this much. Kimaris leans on Curse, and that blasted Spiritomb of his can use it with priority thanks to its Prankster ability. Be wary of it."), MSGBOX_DEFAULT)
     release

@@ -12,6 +12,8 @@ and between them).
 Warps: 0 the landing (where the split drops you), 1 the ladder in the shrine's corner and 2 the Templars' rope
 beside the landing, both up to the church hall (its arrival warp, written by tools/art/templar/build_ruined.py).
 Credits as icepath_mock.py.
+The fire rings were replaced (2026-12-22) by MonoMyth's Tarragon fire in orange, with its tip on the cell above:
+after a rebuild run tools/art/fire/install_fires.py again (it needs metatiles 0x21C, 0x215, 0x280 as they are now).
 Usage: ODYSSEY_ROM=/path/Crown.gba python3 tools/art/icepath/build_icepath.py
 """
 import os, sys, re

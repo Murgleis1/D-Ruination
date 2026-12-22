@@ -13,6 +13,8 @@ arch (21, 4) warps up to Kimaris's chamber (solid until the Trial opens it). The
 for the frozen bank. The four bonfires are built unlit; their lit metatiles (the ghost flame, animated by
 InitTilesetAnim_NecropolisLake) are listed in data/maps/NecropolisLake/bonfires.json for the Trial's setmetatile.
 With DR_LAKE_TEST=1 every bonfire is lit on entry (a test build; rebuild without it).
+The flame was replaced (2026-12-22) by MonoMyth's Tarragon fire in blue and white, 4 frames: after a rebuild run
+tools/art/fire/install_fires.py again too (it rewrites the flame's tiles, frames, palette 10 and its anim code).
 After a rebuild run trial_lake.py again (the Trial's keepers, the open arch, the arch's sign; 2026-11-30).
 Usage: python3 tools/art/necropolis/build_lake.py   (then make)
 """

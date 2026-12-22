@@ -131,13 +131,10 @@ script PellucaIcePath_EventScript_Statue {
     waitmoncry
     special(DrEndEchoCry)
     delay(20)
-    call(PellucaIcePath_EventScript_LightLeftFire)
-    special(DrawWholeMapView)
-    playse(SE_M_SACRED_FIRE)
-    delay(30)
-    call(PellucaIcePath_EventScript_LightRightFire)
-    special(DrawWholeMapView)
-    playse(SE_M_SACRED_FIRE)
+    call(PellucaIcePath_EventScript_IgniteLeftFire)
+    delay(10)
+    call(PellucaIcePath_EventScript_IgniteRightFire)
+    delay(24)
     waitse
     delay(30)
     fadedefaultbgm
@@ -302,13 +299,41 @@ script PellucaIcePath_EventScript_Melt4 {
     return
 }
 
+// a lit ring: the ring with the flame over it, and the flame's tip on the cell above (tools/art/fire/install_fires.py)
 script PellucaIcePath_EventScript_LightLeftFire {
-    setmetatile(5, 5, 0x280, TRUE)
+    setmetatile(5, 5, METATILE_PellucaIcePath_FireLit, TRUE)
+    setmetatile(5, 4, METATILE_PellucaIcePath_FireTip, TRUE)
     return
 }
 
 script PellucaIcePath_EventScript_LightRightFire {
-    setmetatile(11, 5, 0x280, TRUE)
+    setmetatile(11, 5, METATILE_PellucaIcePath_FireLit, TRUE)
+    setmetatile(11, 4, METATILE_PellucaIcePath_FireTip, TRUE)
+    return
+}
+
+// the awakening: a ring bursts to life (src/dr_fire_burst.c, orange), its tiles lit under the burst's flare
+script PellucaIcePath_EventScript_IgniteLeftFire {
+    setvar(VAR_0x8004, 5)
+    setvar(VAR_0x8005, 5)
+    setvar(VAR_0x8006, 0)
+    playse(SE_M_SACRED_FIRE)
+    special(DrFireBurst)
+    delay(34)
+    call(PellucaIcePath_EventScript_LightLeftFire)
+    special(DrawWholeMapView)
+    return
+}
+
+script PellucaIcePath_EventScript_IgniteRightFire {
+    setvar(VAR_0x8004, 11)
+    setvar(VAR_0x8005, 5)
+    setvar(VAR_0x8006, 0)
+    playse(SE_M_SACRED_FIRE)
+    special(DrFireBurst)
+    delay(34)
+    call(PellucaIcePath_EventScript_LightRightFire)
+    special(DrawWholeMapView)
     return
 }
 

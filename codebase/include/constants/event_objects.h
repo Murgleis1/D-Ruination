@@ -615,6 +615,8 @@
 #define OBJ_EVENT_PAL_TAG_DR_KNIGHT                  0x11AF
 #define OBJ_EVENT_PAL_TAG_DR_SQUIRE_F                0x11B0
 #define OBJ_EVENT_PAL_TAG_DR_SQUIRE_M                0x11B1
+#define OBJ_EVENT_PAL_TAG_DR_FIRE_BURST_ORANGE       0x11C0   // src/dr_fire_burst.c (user 2026-12-22)
+#define OBJ_EVENT_PAL_TAG_DR_FIRE_BURST_BLUE         0x11C1
 // DR_CAST end [defineOBJ_EVENT_PAL_TAG_TEMPLAR_MALE]
 #define OBJ_EVENT_PAL_TAG_SHUBUBU                 0x1125
 #define OBJ_EVENT_PAL_TAG_GUBUKING                0x1126
