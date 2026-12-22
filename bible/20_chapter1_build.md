@@ -117,6 +117,11 @@ Opt-in per character (the Pokémon Empire model): **dialogue is portrait-less by
 
 7. **Purple is the Empire's main colour** (`[NEW canon — user 2026-11-25]`): the Imperial army wears **purple and
    gold** (the Imperial Officer class first; soldiers, guards and cadets follow it).
+   **Cormorian knights (user 2026-12-21):** three sprites, the main ones for **all Cormorian knights, both local and
+   those that serve the crown**, one rank **below the Royal Officers**: Pokemon Gaia's three Elder Knights (credit: the
+   Pokemon Gaia team), recoloured to the Empire's purple and gold with **a different hair colour each** (user):
+   lilac-purple tabard and blonde; gold tabard and chestnut; deep plum tabard with a gold emblem and black.
+   `assets/knights/`, `tools/art/knights/knights_recolour.py`. Thulemore's household guards are knights.
 
 8. **Marauders** (`[NEW canon — user 2026-11-26]`): a trainer class of **pillagers and thieves who rob and steal from
    travellers**, and on occasion **form gangs to invade towns**. Named Marauders, not Brigands, as the new class.
