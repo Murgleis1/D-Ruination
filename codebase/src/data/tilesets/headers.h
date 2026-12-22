@@ -1290,6 +1290,28 @@ const struct Tileset gTileset_AcademyHall =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_AgustreiHeights =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_AgustreiHeights,
+    .palettes = gTilesetPalettes_AgustreiHeights,
+    .metatiles = gMetatiles_AgustreiHeights,
+    .metatileAttributes = gMetatileAttributes_AgustreiHeights,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_AgustreiHeightsTiles =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_AgustreiHeightsTiles,
+    .palettes = gTilesetPalettes_AgustreiHeightsTiles,
+    .metatiles = gMetatiles_AgustreiHeightsTiles,
+    .metatileAttributes = gMetatileAttributes_AgustreiHeightsTiles,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_UmbraTunnel =
 {
     .isCompressed = TRUE,

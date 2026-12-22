@@ -1574,6 +1574,16 @@
       "blockdata_filepath": "data/layouts/PellucaHarbour/map.bin"
     },
     {
+      "id": "LAYOUT_AGUSTREI_HEIGHTS",
+      "name": "AgustreiHeights_Layout",
+      "width": 70,
+      "height": 54,
+      "primary_tileset": "gTileset_AgustreiHeightsTiles",
+      "secondary_tileset": "gTileset_AgustreiHeights",
+      "border_filepath": "data/layouts/AgustreiHeights/border.bin",
+      "blockdata_filepath": "data/layouts/AgustreiHeights/map.bin"
+    },
+    {
       "id": "LAYOUT_ROUTE11",
       "name": "Route11_Layout",
       "width": 90,

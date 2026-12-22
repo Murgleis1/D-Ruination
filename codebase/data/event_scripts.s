@@ -1287,6 +1287,7 @@ EventScript_VsSeekerChargingDone::
 
 	.include "data/maps/PellucaCity/scripts.inc"
 	.include "data/maps/PellucaHarbour/scripts.inc"
+	.include "data/maps/AgustreiHeights/scripts.inc"
 	.include "data/maps/PellucaReflection/scripts.inc"
 	.include "data/maps/PellucaUmbraLab/scripts.inc"
 	.include "data/maps/PellucaUmbraStorage/scripts.inc"
