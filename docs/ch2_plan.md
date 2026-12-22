@@ -745,9 +745,9 @@ back in the north frames).
   fringe (portraits: dark rim, light and mid steel; front: light over mid steel; overworld: a one-pixel steel line;
   back: from the brow round to the ponytail's root). `tools/art/cleo/circlet_mock.py`, `circlet_sprites.py`.
 - **Her battle back sprite**: MonoMyth has no timeskip Willow back (checked: 11 backs, the same in both uploaded builds);
-  the head and high ponytail come from the user's reference `trback093` (assets/cleo_reference/user_refs; its artist to
-  be credited: ask the user), on Willow's own face, eye, body and four throw frames (back #8), with a steel gorget and
+  the head and high ponytail come from the user's reference `trback093` (assets/cleo_reference/user_refs), on Willow's own face, eye, body and four throw frames (back #8), with a steel gorget and
   pauldron to match her portraits and front sprite (user: "make sure everything's consistent"). `cleo_back_v3.py`.
+  **Credit (user 2026-12-22):** the MonoMyth team for her original art; her back sprite is the user's and Claude's own work.
 - **Installed** (`tools/art/cleo/install_cleo.py`): `OBJ_EVENT_GFX_DR_CLEO` (367, tag 0x11B2), `TRAINER_PIC_DR_CLEO`
   (171), `TRAINER_BACK_PIC_DR_CLEO` (14), `PORTRAIT_CLEO` (8: neutral 222, positive 223, smile 225, negative 229,
   anger 227; the other four kept in the assets). Seen in the game: `assets/cleo_reference/ingame_cleo.png`,

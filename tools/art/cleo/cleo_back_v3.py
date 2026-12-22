@@ -7,7 +7,8 @@ greens -> her pinks, the iris -> her dark pink, skin her tones), set on Willow's
 her surcoat, the cuffs as steel), which already animates through the four throw frames. Each frame places the head so
 its eye sits where Willow's eye is in that frame (the head moves with the throw). Willow's own head and hair are
 removed under it. The circlet goes on last, round her head at the brow, passing under the ponytail's rise.
-Writes assets/cleo_reference/cleo_p6_back.png (64x256) and _sheet.png. Credit: the MonoMyth team; trback093's artist."""
+Writes assets/cleo_reference/cleo_p6_back.png (64x256) and _sheet.png. Credit (user 2026-12-22): the MonoMyth team (Willow, the base); Cleo's back sprite itself is the user's and
+Claude's own work for Dreamstone Ruination."""
 import os
 import numpy as np
 from PIL import Image

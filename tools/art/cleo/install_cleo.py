@@ -8,7 +8,8 @@ Sources (assets/cleo_reference/, MonoMyth's timeskip Willow made into Cleo; tool
              neutral 222, positive 223 (a wave), smile 225 (a wink), negative 229 (a sideways glance), anger 227 (arms
              crossed). The other four (224 puzzled, 226 arms crossed with a grin, 228, 230) stay in the assets for when the
              portrait system has more expressions.
-Idempotent: each edit is skipped when its marker is already there. Credit: the MonoMyth team; trback093's artist."""
+Idempotent: each edit is skipped when its marker is already there. Credit (user 2026-12-22): the MonoMyth team for her original art; her back sprite is the user's and Claude's
+own work for Dreamstone Ruination."""
 import os, shutil
 import numpy as np
 from PIL import Image
