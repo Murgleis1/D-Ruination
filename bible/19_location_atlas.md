@@ -131,9 +131,9 @@ Gated pacing: **Veddev is sealed** by a shadowy barrier until mid-game, forcing 
   prison fortress converted into housing for the poor** `[user 2026-12-18]`: an interior map (halls and courtyards under
   stone, no sky), its outer wall the great wall the breach is knocked through. **Treat it as a multi-floor medieval apartment
   building** `[user 2026-12-18]`. The way down to the Beads' base is a ladder in the flooded old dungeons beneath it,
-  kept behind a wall of the Beads' crates; **a tenant who has watched Acolytes coming and going tips Osrid off and helps
-  him shift the crates** `[user 2026-12-19]`: **an old washerwoman on the ground floor whose grandson joined the Beads as
-  an Acolyte and hasn't come back up** `[user 2026-12-19]` (the East End's first named character; her name is open). **North of the
+  kept behind a wall of the Beads' crates. **An old washerwoman** on the ground floor, a minor figure, tells Osrid and
+  Cleo she has seen **strange people going further down into the dark** `[user 2026-12-21; supersedes the 2026-12-19
+  tenant who helped shift the crates and whose grandson had joined the Beads]`. **North of the
   Heights a route leads to the Ashland Labyrinth; through the Labyrinth lies Mt. Ceram itself, and House Ashland's
   fiery fortress is built into the mountain as their base.** (This supersedes "the Ashland Labyrinth inside Mt. Ceram"
   as the description of the venue; where the lava-pool room sits is left for the Act III design.)

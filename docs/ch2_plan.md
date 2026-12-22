@@ -274,9 +274,9 @@ This supersedes the outline below (kept for the record). The user's beats, conde
    side quests in between.
 4. **The discovery.** Osrid and Cleo both suspect that the Beads, planning their heist, would most likely hold up in a
    makeshift base in the squalor of the East End fortress; Cleo wants to investigate it, and they go in together
-   (user 2026-12-19). Neither knows anyone there. Nobody will talk, until an old washerwoman on the ground floor, whose
-   grandson joined the Beads as an Acolyte and hasn't come back up, tips them off and helps shift the crates in front of
-   the ladder in the flooded dungeons. Below lies the base, and Amethyst's plot.
+   (user 2026-12-19). Neither knows anyone there. Nobody will talk, until an old washerwoman on the ground floor tells them she
+   has seen strange people going further down into the dark (made minor, user 2026-12-21); the ladder is in the
+   flooded dungeons, behind the Beads' crates. Below lies the base, and Amethyst's plot.
 5. **Osrid tells Cleo** the mission and the fears about both cults, after a few incidents together; she sees that it is
    tied to the fate of the whole Empire, and chooses to help, though it puts her and her family at risk with the Thulemores.
 6. **The swap.** They take the real "Unknown Mega-Stone" and leave a similar fake.
@@ -693,12 +693,10 @@ the water to an island and on to the far platform. In that platform's corner, a 
 stands behind a wall of crates and barrels the Beads keep in front of it. The water is clear dark blue-green with
 ripples and shade under every ledge, in place of the template's murk (user: "what's all this black ground stuff?").
 
-**Decided (user 2026-12-19): a tenant who has watched Acolytes coming and going tips Osrid off and helps him shift the
-crates.** It ties the way down to the story and gives the East End its first character (recorded in bible 19).
-**The tenant (user 2026-12-19): an old washerwoman on the ground floor whose grandson joined the Beads as an Acolyte
-and hasn't come back up.** That is why she talks when nobody else will. Osrid and Cleo know no one in the East End.
-Open (stage 2): her name; the grandson's part below (if any); the Beads' base itself
-(1-2 maps below this one).
+**The washerwoman (user 2026-12-21, superseding 2026-12-19): "isn't that important".** An old washerwoman on the
+ground floor just tells Osrid and Cleo she has seen strange people going further down into the dark. (The earlier
+version, a tenant whose grandson had joined the Beads and who helped shift the crates, is dropped.) Osrid and Cleo
+know no one in the East End. Open (stage 2): the Beads' base itself (1-2 maps below this one).
 
 ## Cleo's sprites and portraits (user 2026-12-19)
 
