@@ -738,6 +738,21 @@ her arm there entirely"; a heater shield there first did not look natural), the 
 hair a lighter rose so it parts from the surcoat; the hair clip removed. Overworld the same at 16x32 (sash down her
 back in the north frames).
 
+**Settled and in the game (user 2026-12-22: "lets go with this for now. Its good enough"):**
+- Face (portraits): eyes a pixel slimmer, the long nose shadow line taken out (`tools/art/cleo/face_tweak.py`).
+- **Her circlet** (user: "some kind of medieval knight-like headgear ... just something that would be atop her head in
+  a natural way"): a slim steel circlet with a House Zedras pink stone at the brow, ringing her head at the top of the
+  fringe (portraits: dark rim, light and mid steel; front: light over mid steel; overworld: a one-pixel steel line;
+  back: from the brow round to the ponytail's root). `tools/art/cleo/circlet_mock.py`, `circlet_sprites.py`.
+- **Her battle back sprite**: MonoMyth has no timeskip Willow back (checked: 11 backs, the same in both uploaded builds);
+  the head and high ponytail come from the user's reference `trback093` (assets/cleo_reference/user_refs; its artist to
+  be credited: ask the user), on Willow's own face, eye, body and four throw frames (back #8), with a steel gorget and
+  pauldron to match her portraits and front sprite (user: "make sure everything's consistent"). `cleo_back_v3.py`.
+- **Installed** (`tools/art/cleo/install_cleo.py`): `OBJ_EVENT_GFX_DR_CLEO` (367, tag 0x11B2), `TRAINER_PIC_DR_CLEO`
+  (171), `TRAINER_BACK_PIC_DR_CLEO` (14), `PORTRAIT_CLEO` (8: neutral 222, positive 223, smile 225, negative 229,
+  anger 227; the other four kept in the assets). Seen in the game: `assets/cleo_reference/ingame_cleo.png`,
+  `ingame_cleo_ow.png`, `built_battle_pics.png`.
+
 **Easter egg (user 2026-12-19; bible 01):** Cleo says the Zedras bloodline originally came from the lands of Athanto;
 so MonoMyth's Willow, two thousand years on, looks like Cleo's spitting image because her ancestors were probably Zedras
 nobility. **Settled (user 2026-12-19): Cleo says that a lot of people don't know the Zedras family has roots in Athanto

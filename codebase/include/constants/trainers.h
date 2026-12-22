@@ -196,7 +196,8 @@
 #define TRAINER_PIC_DR_KNIGHT             168   // Knight: the gold tabard (Cormorian knights (user 2026-12-21; Gaia Elder Knights recoloured, tools/art/knights))
 #define TRAINER_PIC_DR_SQUIRE_F           169   // Squire, female: the lilac-purple tabard (Cormorian knights (user 2026-12-21; Gaia Elder Knights recoloured, tools/art/knights))
 #define TRAINER_PIC_DR_SQUIRE_M           170   // Squire, male: the deep plum tabard (Cormorian knights (user 2026-12-21; Gaia Elder Knights recoloured, tools/art/knights))
-#define TRAINER_PIC_COUNT                 171
+#define TRAINER_PIC_DR_CLEO               171   // Cleo Zedras (user 2026-12-22; MonoMyth timeskip Willow made into Cleo, tools/art/cleo)
+#define TRAINER_PIC_COUNT                 172
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
@@ -217,6 +218,7 @@
 #define TRAINER_BACK_PIC_STEVEN                 11
 #define TRAINER_BACK_PIC_OSRID                  12
 #define TRAINER_BACK_PIC_EDEN                   13   // Dreamstone Ruination: Eden beside the player (the slip's double; user's sprite recoloured, tools/art/eden_back)
+#define TRAINER_BACK_PIC_DR_CLEO                14   // Cleo Zedras (user 2026-12-22; MonoMyth timeskip Willow made into Cleo, tools/art/cleo): beside the player in partner battles
 
 
 #define FACILITY_CLASS_HIKER                 0x0

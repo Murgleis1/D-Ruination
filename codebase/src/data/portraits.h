@@ -44,6 +44,16 @@ static const u32 sPortraitGfx_AmbrosePositive[] = INCBIN_U32("graphics/portraits
 static const u16 sPortraitPal_AmbrosePositive[] = INCBIN_U16("graphics/portraits/ambrose_positive.gbapal");
 static const u32 sPortraitGfx_AmbroseNegative[] = INCBIN_U32("graphics/portraits/ambrose_negative.4bpp.lz");
 static const u16 sPortraitPal_AmbroseNegative[] = INCBIN_U16("graphics/portraits/ambrose_negative.gbapal");
+static const u32 sPortraitGfx_CleoNeutral[] = INCBIN_U32("graphics/portraits/cleo_neutral.4bpp.lz");
+static const u16 sPortraitPal_CleoNeutral[] = INCBIN_U16("graphics/portraits/cleo_neutral.gbapal");
+static const u32 sPortraitGfx_CleoPositive[] = INCBIN_U32("graphics/portraits/cleo_positive.4bpp.lz");
+static const u16 sPortraitPal_CleoPositive[] = INCBIN_U16("graphics/portraits/cleo_positive.gbapal");
+static const u32 sPortraitGfx_CleoSmile[] = INCBIN_U32("graphics/portraits/cleo_smile.4bpp.lz");
+static const u16 sPortraitPal_CleoSmile[] = INCBIN_U16("graphics/portraits/cleo_smile.gbapal");
+static const u32 sPortraitGfx_CleoNegative[] = INCBIN_U32("graphics/portraits/cleo_negative.4bpp.lz");
+static const u16 sPortraitPal_CleoNegative[] = INCBIN_U16("graphics/portraits/cleo_negative.gbapal");
+static const u32 sPortraitGfx_CleoAnger[] = INCBIN_U32("graphics/portraits/cleo_anger.4bpp.lz");
+static const u16 sPortraitPal_CleoAnger[] = INCBIN_U16("graphics/portraits/cleo_anger.gbapal");
 
 // Default nameplate strings (edit freely). Osrid is scene-dependent
 // (Prince ??? -> Nomad Alban -> true name), so his default is NULL and scripts
@@ -55,6 +65,7 @@ static const u8 sPortraitName_Glaive[]  = _("Glaive");
 static const u8 sPortraitName_Baradus[] = _("Baradus");
 static const u8 sPortraitName_Kimaris[] = _("Kimaris");
 static const u8 sPortraitName_Ambrose[] = _("Ambrose");
+static const u8 sPortraitName_Cleo[]    = _("Cleo");
 
 static const struct PortraitExpr sPortraitExpr_Osrid[] = {
     { PORTRAIT_EXPR_NEUTRAL,  sPortraitGfx_Osrid,          sPortraitPal_Osrid          },
@@ -97,6 +108,14 @@ static const struct PortraitExpr sPortraitExpr_Ambrose[] = {
     { PORTRAIT_EXPR_NEGATIVE, sPortraitGfx_AmbroseNegative, sPortraitPal_AmbroseNegative },
 };
 
+static const struct PortraitExpr sPortraitExpr_Cleo[] = {
+    { PORTRAIT_EXPR_NEUTRAL,  sPortraitGfx_CleoNeutral, sPortraitPal_CleoNeutral },
+    { PORTRAIT_EXPR_POSITIVE, sPortraitGfx_CleoPositive, sPortraitPal_CleoPositive },
+    { PORTRAIT_EXPR_SMILE,    sPortraitGfx_CleoSmile, sPortraitPal_CleoSmile },
+    { PORTRAIT_EXPR_NEGATIVE, sPortraitGfx_CleoNegative, sPortraitPal_CleoNegative },
+    { PORTRAIT_EXPR_ANGER,    sPortraitGfx_CleoAnger, sPortraitPal_CleoAnger },
+};
+
 const struct Portrait gPortraits[PORTRAIT_COUNT] = {
     [PORTRAIT_OSRID]   = { sPortraitName_Osrid,   sPortraitExpr_Osrid,   ARRAY_COUNT(sPortraitExpr_Osrid)   },
     [PORTRAIT_CADMUS]  = { sPortraitName_Cadmus,  sPortraitExpr_Cadmus,  ARRAY_COUNT(sPortraitExpr_Cadmus)  },
@@ -105,4 +124,5 @@ const struct Portrait gPortraits[PORTRAIT_COUNT] = {
     [PORTRAIT_BARADUS] = { sPortraitName_Baradus, sPortraitExpr_Baradus, ARRAY_COUNT(sPortraitExpr_Baradus) },
     [PORTRAIT_KIMARIS] = { sPortraitName_Kimaris, sPortraitExpr_Kimaris, ARRAY_COUNT(sPortraitExpr_Kimaris) },
     [PORTRAIT_AMBROSE] = { sPortraitName_Ambrose, sPortraitExpr_Ambrose, ARRAY_COUNT(sPortraitExpr_Ambrose) },
+    [PORTRAIT_CLEO]    = { sPortraitName_Cleo,    sPortraitExpr_Cleo,    ARRAY_COUNT(sPortraitExpr_Cleo)    },
 };

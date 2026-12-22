@@ -697,3 +697,6 @@ const u32 gObjectEventPic_DrSquireF[] = INCBIN_U32("graphics/object_events/pics/
 const u16 gObjectEventPal_DrSquireF[] = INCBIN_U16("graphics/object_events/pics/people/dr_squire_f.gbapal");
 const u32 gObjectEventPic_DrSquireM[] = INCBIN_U32("graphics/object_events/pics/people/dr_squire_m.4bpp");
 const u16 gObjectEventPal_DrSquireM[] = INCBIN_U16("graphics/object_events/pics/people/dr_squire_m.gbapal");
+// Cleo Zedras (user 2026-12-22; MonoMyth timeskip Willow made into Cleo, tools/art/cleo)
+const u32 gObjectEventPic_DrCleo[] = INCBIN_U32("graphics/object_events/pics/people/dr_cleo.4bpp");
+const u16 gObjectEventPal_DrCleo[] = INCBIN_U16("graphics/object_events/pics/people/dr_cleo.gbapal");

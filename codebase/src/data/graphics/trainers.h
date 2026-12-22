@@ -285,6 +285,8 @@ const u8 gTrainerBackPic_Osrid[] = INCBIN_U8("graphics/trainers/back_pics/osrid.
 const u32 gTrainerPalette_Osrid_Back[] = INCBIN_U32("graphics/trainers/back_pics/osrid.gbapal.lz");
 const u8 gTrainerBackPic_Eden[] = INCBIN_U8("graphics/trainers/back_pics/eden.4bpp");
 const u32 gTrainerPalette_Eden_Back[] = INCBIN_U32("graphics/trainers/back_pics/eden.gbapal.lz");
+const u8 gTrainerBackPic_DrCleo[] = INCBIN_U8("graphics/trainers/back_pics/dr_cleo.4bpp");
+const u32 gTrainerPalette_DrCleo_Back[] = INCBIN_U32("graphics/trainers/back_pics/dr_cleo.gbapal.lz");
 const u32 gTrainerPalette_Brendan_Back[] = INCBIN_U32("graphics/trainers/back_pics/brendan.gbapal.lz");
 const u8 gTrainerBackPic_May[] = INCBIN_U8("graphics/trainers/back_pics/may.4bpp");
 const u32 gTrainerPalette_May_Back[] = INCBIN_U32("graphics/trainers/back_pics/may.gbapal.lz");
@@ -439,6 +441,8 @@ const u32 gTrainerFrontPic_DrSquireF[] = INCBIN_U32("graphics/trainers/front_pic
 const u32 gTrainerPalette_DrSquireF[] = INCBIN_U32("graphics/trainers/front_pics/dr_squire_f.gbapal.lz");
 const u32 gTrainerFrontPic_DrSquireM[] = INCBIN_U32("graphics/trainers/front_pics/dr_squire_m.4bpp.lz");
 const u32 gTrainerPalette_DrSquireM[] = INCBIN_U32("graphics/trainers/front_pics/dr_squire_m.gbapal.lz");
+const u32 gTrainerFrontPic_DrCleo[] = INCBIN_U32("graphics/trainers/front_pics/dr_cleo.4bpp.lz");
+const u32 gTrainerPalette_DrCleo[] = INCBIN_U32("graphics/trainers/front_pics/dr_cleo.gbapal.lz");
 const u32 gTrainerFrontPic_DrRoyalOfficer[] = INCBIN_U32("graphics/trainers/front_pics/dr_royal_officer.4bpp.lz");
 const u32 gTrainerPalette_DrRoyalOfficer[] = INCBIN_U32("graphics/trainers/front_pics/dr_royal_officer.gbapal.lz");
 const u32 gTrainerFrontPic_DrMinstrel[] = INCBIN_U32("graphics/trainers/front_pics/dr_minstrel.4bpp.lz");
@@ -723,6 +727,7 @@ const struct TrainerSprite gTrainerSprites[] =
     TRAINER_SPRITE(TRAINER_PIC_DR_KNIGHT, gTrainerFrontPic_DrKnight, gTrainerPalette_DrKnight),
     TRAINER_SPRITE(TRAINER_PIC_DR_SQUIRE_F, gTrainerFrontPic_DrSquireF, gTrainerPalette_DrSquireF),
     TRAINER_SPRITE(TRAINER_PIC_DR_SQUIRE_M, gTrainerFrontPic_DrSquireM, gTrainerPalette_DrSquireM),
+    TRAINER_SPRITE(TRAINER_PIC_DR_CLEO, gTrainerFrontPic_DrCleo, gTrainerPalette_DrCleo),
 // DR_CAST end [TRAINER_SPRITETRAINER_PIC_TEMPLAR_MALE]
 };
 
@@ -794,6 +799,14 @@ const struct SpriteFrameImage gTrainerBackPicTable_Eden[] =
     {gTrainerBackPic_Eden + TRAINER_PIC_SIZE * 1, TRAINER_PIC_SIZE},
     {gTrainerBackPic_Eden + TRAINER_PIC_SIZE * 2, TRAINER_PIC_SIZE},
     {gTrainerBackPic_Eden + TRAINER_PIC_SIZE * 3, TRAINER_PIC_SIZE},
+};
+
+const struct SpriteFrameImage gTrainerBackPicTable_DrCleo[] =
+{
+    {gTrainerBackPic_DrCleo + TRAINER_PIC_SIZE * 0, TRAINER_PIC_SIZE},
+    {gTrainerBackPic_DrCleo + TRAINER_PIC_SIZE * 1, TRAINER_PIC_SIZE},
+    {gTrainerBackPic_DrCleo + TRAINER_PIC_SIZE * 2, TRAINER_PIC_SIZE},
+    {gTrainerBackPic_DrCleo + TRAINER_PIC_SIZE * 3, TRAINER_PIC_SIZE},
 };
 
 const struct SpriteFrameImage gTrainerBackPicTable_Brendan[] =
@@ -919,6 +932,7 @@ const struct TrainerBacksprite gTrainerBacksprites[] =
     TRAINER_BACK_SPRITE(TRAINER_BACK_PIC_MAY, 4, gTrainerBackPic_May, gTrainerBackPicTable_May, gTrainerPalette_May_Back, sBackAnims_Hoenn),
     TRAINER_BACK_SPRITE(TRAINER_BACK_PIC_OSRID, 4, gTrainerBackPic_Osrid, gTrainerBackPicTable_Osrid, gTrainerPalette_Osrid_Back, sBackAnims_Hoenn),
     TRAINER_BACK_SPRITE(TRAINER_BACK_PIC_EDEN, 4, gTrainerBackPic_Eden, gTrainerBackPicTable_Eden, gTrainerPalette_Eden_Back, sBackAnims_Hoenn),
+    TRAINER_BACK_SPRITE(TRAINER_BACK_PIC_DR_CLEO, 4, gTrainerBackPic_DrCleo, gTrainerBackPicTable_DrCleo, gTrainerPalette_DrCleo_Back, sBackAnims_Hoenn),
 
     //Custom characters
     TRAINER_BACK_SPRITE(TRAINER_BACK_PIC_MUNUCU, 4, gTrainerBackPic_Munucu, gTrainerBackPicTable_Munucu, gTrainerPalette_Munucu, sBackAnims_Hoenn),

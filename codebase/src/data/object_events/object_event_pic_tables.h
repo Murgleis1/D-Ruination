@@ -1720,3 +1720,5 @@ static const struct SpriteFrameImage sPicTable_ProfTenebris[] = {
 static const struct SpriteFrameImage sPicTable_DrKnight[] = { overworld_ascending_frames(gObjectEventPic_DrKnight, 2, 4), };
 static const struct SpriteFrameImage sPicTable_DrSquireF[] = { overworld_ascending_frames(gObjectEventPic_DrSquireF, 2, 4), };
 static const struct SpriteFrameImage sPicTable_DrSquireM[] = { overworld_ascending_frames(gObjectEventPic_DrSquireM, 2, 4), };
+// Cleo Zedras (user 2026-12-22; MonoMyth timeskip Willow made into Cleo, tools/art/cleo)
+static const struct SpriteFrameImage sPicTable_DrCleo[] = { overworld_ascending_frames(gObjectEventPic_DrCleo, 2, 4), };

@@ -12,7 +12,8 @@
 #define PORTRAIT_BARADUS    5
 #define PORTRAIT_KIMARIS    6
 #define PORTRAIT_AMBROSE    7
-#define PORTRAIT_COUNT      8
+#define PORTRAIT_CLEO       8   // Cleo Zedras (user 2026-12-22)
+#define PORTRAIT_COUNT      9
 
 // Expressions. A portrait renders the requested expression if the character
 // defines it; otherwise it falls back to that character's first (default) entry.
