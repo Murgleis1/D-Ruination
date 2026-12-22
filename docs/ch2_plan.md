@@ -678,3 +678,7 @@ The thieves: two Brigands (Eden's class), two Pokemon each, about Lv 24-25 under
 **Cleo (user 2026-12-21):** special: a noble, a woman and a Knight at the same time, already almost able to qualify as a
 Royal Officer should she take the exams, despite her youth; an extremely talented swordswoman even without her
 Pokemon. Her class in battle: Knight. Open: how that sits with "Cleo is Sir Novan's squire only" (fifth answers).
+**Cleo's battles (user 2026-12-21):** the partner battle at the north gate; **a friendly fight with her as an enemy
+trainer later in Chapter 2** (where: to place in the outline); a potential late-game sidequest rematch once she is
+**Grand Master of all of Silversun's knights**. (Her team stays Ears the shiny Diggersby, a Galarian Farfetch'd and a
+Bruxish; the friendly fight's levels to fit the cap of 29.)
