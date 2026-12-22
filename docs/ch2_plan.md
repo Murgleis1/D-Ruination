@@ -250,6 +250,10 @@ This supersedes the outline below (kept for the record). The user's beats, conde
 - **Part 2:** **the Trial fight** (the sisters' gauntlet, then Reid), **the aftermath**, and finally **a rematch with
   Glaive**, who **also defeated Reid before Osrid** (as he beat Kimaris first in Chapter 1). Beating him **lets Osrid fly
   back to Pelluca Valley** to reconvene with **Cadmus, Ambrose and now Cleo** (Chapter 3 opens there).
+- **The scene (user 2026-12-21):** **a Templar sends Osrid a letter by Braviary at the Ashland fortress** to return to
+  Pelluca Valley. Before he can head back, as he tries to **cross the metal drawbridge over the lava**, **Glaive stops
+  him** and fights him, **with Reid as a witness**. (The Templar's message stays; Glaive is the last thing before Osrid
+  can leave.)
 - This is Glaive's **G2** (bible 07): Bagon (Blackthorn), Turtonator and Scraggy at higher levels; afterwards he heads
   for "a true dragon in the desert", which fits Mt. Ceram, the edge of the Seregmorn Desert and its Dune Path. It
   answers the old "can wait" question (Glaive's G2 in this chapter or not): yes. Levels to fit the cap after Trial 2
