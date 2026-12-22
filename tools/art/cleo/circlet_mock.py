@@ -12,19 +12,21 @@ from scipy import ndimage
 REF = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../assets/cleo_reference/')
 HAIR = (2, 3, 8)
 BLACK, DARK, STEEL, LIGHT, PINK_D, PINK, HAIR_SH = 1, 4, 9, 0xA, 5, 0xB, 3
-XC, YC = 31, 27                     # the brow: the arc's lowest point
+XC, YC = 30, 29                     # the brow: the band's lowest point, just above the fringe's ends
+X0, Y0, X1, Y1 = 16, 27, 52, 23     # (mock 3) where it meets the head's edge: the temple on the face's side, and on the
+                                    # far side, round toward the back of the head (higher: the head is seen from a little above)
 
 def arc_y(x):
-    k = 0.045 if x < XC else 0.026
-    return YC - k * (x - XC) ** 2
+    if x < XC: return YC + (Y0 - YC) * ((XC - x) / (XC - X0)) ** 2
+    return YC + (Y1 - YC) * ((x - XC) / (X1 - XC)) ** 1.6
 
 def draw(a, weight):
     out = a.copy()
-    hair = np.isin(a, HAIR); hair[34:] = False
-    inside = ndimage.binary_erosion(hair | np.isin(a, (BLACK,)) & (np.arange(a.shape[0])[:, None] < 34), iterations=1) & hair
-    def put(y, x, v):
-        if 0 <= y < 34 and inside[y, x]: out[y, x] = v
-    for x in range(19, 47):
+    edge = lambda y, x: a[y, x] == BLACK
+    head = (a != 0); head[36:] = False                 # (mock 3: over the head's whole width, its outline too, so the
+    def put(y, x, v):                                  #  band reaches the edge of the head on both sides)
+        if 0 <= y < 36 and head[y, x]: out[y, x] = v
+    for x in range(X0 - 2, X1 + 3):
         y = int(round(arc_y(x)))
         if weight == 2: put(y - 1, x, BLACK)
         put(y, x, LIGHT); put(y + 1, x, STEEL); put(y + 2, x, HAIR_SH)
