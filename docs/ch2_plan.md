@@ -650,3 +650,27 @@ representative: Cleo is not told who Osrid really is (third answers, 1). **The d
 (`multi_2_vs_2`, as Route 6; Eden fights beside the player the same way in the Slip, `PARTNER_DR_EDEN_SLIP_*`): **Cleo
 needs a team now, and a battle back sprite** (the partner is shown from behind; Eden's was made by `tools/art/eden_back`).
 The thieves' class: Brigand exists (Eden's). Chapter 2's cap is 29.
+
+### The user's answers on the first event (2026-12-21)
+
+1. **Cleo learns his cover right after the double battle** against the two thieves (they were trying to skip town).
+2. **Cleo's team:** her ace and partner, **a shiny Diggersby named Ears** ("Pure Power": see below); **a Galarian
+   Farfetch'd**; **a Bruxish.** **No one else may use Diggersby as a major Pokemon in a key fight** (checked 2026-12-21:
+   neither Diggersby nor Bunnelby is on any trainer's or partner's team, nor in the bible).
+   *Ability (Claude):* the build's Diggersby has Pickup / Cheek Pouch / Huge Power; a trainer's Pokemon given an ability
+   its species lacks falls back to its first (Pickup: `src/battle_main.c`, the party's ability is looked up in the
+   species' list). Huge Power does exactly what Pure Power does; the user to choose (Huge Power, or Diggersby's hidden
+   ability changed to Pure Power for every Diggersby).
+3. **The guards are Thulemore's household guards.** The user offered the knight sprites from **Pokemon Gaia** for the
+   guards and knights of the town (the ROM did not come through; to be re-sent).
+4. **After the event the north entrance is blocked by more of the guards.** **Thulemore tasks Osrid to work with Cleo to
+   smoke out the other thieves and whoever they are connected to:** he is obsessed with his upcoming auction (with all
+   the other nobles) going off without a hitch; he wants security perfect and every potential thief and dissident in
+   his city suppressed. **He enlists Osrid after hearing who he is, and promises a letter of recommendation for the next
+   Trial: the Ashlands answer to few but the royal family and powerful local neighbours like the Thulemores, who trade
+   with them and collaborate on large-scale mining operations.** (Fits the bible: House Ashland's decade of political
+   isolation after Eldred's death; Reid's Trial a conditional empire concession. The shard came from a Thulemore mining
+   survey in the Seregmorn Desert.)
+
+**Notes (Claude):** in a partner battle the player brings three Pokemon (the game asks which), as Cleo brings her three.
+The thieves: two Brigands (Eden's class), two Pokemon each, about Lv 24-25 under the cap of 29 (to be set when built).

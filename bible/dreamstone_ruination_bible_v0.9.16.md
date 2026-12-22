@@ -349,7 +349,11 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   paranoid and keeps a great deal of security around his valuables. He holds an auction in Chapter 2. Wily as well as
   paranoid, always trying to think three steps ahead: he keeps the stone in **a vault in his house** and moves it to the
   auction house only **a few hours before the sale** `[user 2026-12-12]`. His risk aversion is why the Beads Cult
-  struggles to get it.
+  struggles to get it. **Thulemore trades with House Ashland and collaborates with them on large-scale mining operations; the
+  Ashlands answer to few but the royal family and powerful neighbours like the Thulemores.** He keeps **household
+  guards** (they block Agustrei's north entrance once the Chapter 2 opening has played). He enlists Osrid (as Cadmus's
+  representative) to work with Cleo smoking out thieves and dissidents before his auction, and promises him **a letter
+  of recommendation for Trial 2** `[user 2026-12-21]`.
 - **House Zedras** — a **minor** noble house, the second most powerful in the southeast of Cormoria, **in debt to the
   Thulemores**. **The Zedras are known for their pink hair; the house colours are pink with dark brown trim**
   `[user 2026-12-19]`. **Easter egg (user 2026-12-19): the Zedras bloodline originally came from the lands of Athanto**,
@@ -357,7 +361,10 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   portraits are drawn from Willow's) because **Willow's ancestors were probably Zedras nobility**. **The Zedras have roots
   in Athanto from before the kingdom closed itself off**, and **a lot of people don't know it**; Cleo says so
   `[user 2026-12-19]`. (The kingdom stands in her day and is closed and secretive: bible 20.) **Claiomh "Cleo" Zedras**, a young unmarried knight, serves Sir Novan as his **squire** because of that
-  debt, and heads security for his auction. A portrait character. **24.** She believes in the tenets of a true
+  debt, and heads security for his auction. A portrait character. **24.** **Her team `[user 2026-12-21]`: her ace and
+  partner, a shiny Diggersby named Ears; a Galarian Farfetch'd; a Bruxish.** No one else uses Diggersby as a major
+  Pokemon in a key fight. She first fights beside Osrid (a partner battle) against two thieves at the Heights' north
+  entrance, the opening of Chapter 2, and learns his cover right after. She believes in the tenets of a true
   Cormorian knight who strives to do the right thing. **Osrid tells her his mission** (not who he is) after a few
   incidents together; once she sees it is tied to the fate of the whole Empire, she helps him, though it puts her and
   her family at risk with the Thulemores. **She and Cadmus Umbra (44)**, a May-December romance: her ethics and strategic
