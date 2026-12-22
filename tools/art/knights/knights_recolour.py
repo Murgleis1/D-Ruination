@@ -82,7 +82,8 @@ def main(outdir=OUT):
     # the classes (user 2026-12-21: Royal Officer > Knight > Apprentice-Knight > Squire; "you need to decide which
     # sprite is which trainer class"), by armour and age: the bearded veteran in full plate and gold, the Knight; the
     # young one in full kit and plum, the Apprentice-Knight; the lightest kit (no pauldrons) and lilac, the Squire
-    for name, (o, t) in (('squire', (75, 132)), ('knight', (76, 133)), ('apprentice_knight', (77, 134))):
+    for name, (o, t) in (('squire_f', (75, 132)), ('knight', (76, 133)), ('squire_m', (77, 134))):   # (user: the gold one
+        # is the Knight, the two purple ones the female and male Squires)
         recolour_ow(o).save(os.path.join(outdir, '%s_ow.png' % name))
         recolour_trainer(t).save(os.path.join(outdir, '%s_trainer.png' % name))
     print('saved to', outdir)

@@ -314,7 +314,11 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   friendly fight with her as an enemy trainer**; and **a potential late-game sidequest rematch**, after she **rises to
   Grand Master of all the knights in the country** (late game, as both cults become more visible threats and things
   spill out into the open): the knighthood's highest rank, the domestic general of all Cormoria's knights, directly
-  below the Vizier of War (Glaive, by then); see the knighthood hierarchy. **Her rank (user 2026-12-21):
+  below the Vizier of War (Glaive, by then); see the knighthood hierarchy. **Her later life (user 2026-12-21):**
+  **she becomes the youngest Grand Master in the nation's history.** In the second half of the game, after her
+  promotion, **she pushes hard for her romantic relationship with Cadmus while serving under a different Vizier's office**
+  (the Vizier of War's). **Since Glaive and Cadmus are both ultimately on Osrid's side, she becomes useful as both of
+  their agents, in a sense, assisting him in various ways throughout the game.** **Her rank (user 2026-12-21):
   technically a Knight, but her family's debts have forced her into a long-term contract of service with the
   Thulemores** (hence a squire's duties to Sir Novan). **Once the contract is fully served, any remaining debt is waived
   and she receives a formal recommendation to become a Royal Officer in the capital.** **Her team `[user 2026-12-21]`: her ace and

@@ -686,3 +686,6 @@ Bruxish; the friendly fight's levels to fit the cap of 29.)
 to a long-term contract of service with the Thulemores; once it is fully served, any remaining debt is waived and she
 receives a formal recommendation to become a Royal Officer in the capital. The knight sprites and the new trainer
 classes go into the game now.
+**Cleo later (user 2026-12-21; bible 01):** the youngest Grand Master in the nation's history; in the second half, while
+serving under the Vizier of War's office, she pushes hard for her romance with Cadmus; with Glaive and Cadmus both on
+Osrid's side, she acts as an agent of both, helping him in various ways through the rest of the game.
