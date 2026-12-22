@@ -5035,12 +5035,17 @@ Per Section 7 — Nemo Korolev: **Nemo's interception of Ting-Lu is the single a
 **Goma's two Cardinals `[user 2026-12-12]`:** Goma has **two Cardinals**. One is **Amethyst**, who leads the Beads Cult's
 operation in **Agustrei Heights** in Chapter 2 (Goma is not there); **a good strategist** `[user 2026-12-12]`, yet Lord
 Thulemore's risk aversion keeps the stone out of her reach: a heist to take the "Unknown Mega-Stone" from Lord
-Thulemore's auction. The Beads are **not sure** what the stone is; they want it whatever it is, without alerting anyone
-to what they are after, and Lord Thulemore's paranoia and security keep them from forcing it. The player undermines the
+Thulemore's auction. **Both cults know of the shards and hunt them; what the Beads are not sure of is whether
+Thulemore's stone *is* one** `[user 2026-12-21]`: Amethyst's own network, investigating Thulemore and his mining
+business, reported that it matches the description of what Goma, and their enemies the Swords of Ruin, are looking for.
+They want it without alerting anyone to what they are after, and Lord Thulemore's paranoia and security keep them from forcing it. The player undermines the
 heist from under her nose, and she and her acolytes pursue him north through the Ashland Labyrinth to the Ashlands'
 fortress in Mt. Ceram (`docs/ch2_plan.md`). The second Cardinal is `[OPEN]`.
 **How it goes `[user 2026-12-12]`:** the Beads steal the fake and do not realise at once that the real stone was taken
-by someone else (the player). One of the Beads members is caught by Thulemore's retinue, and the Beads Cult suddenly
+by someone else (the player). **The fake is a look-alike stone from the Zedras family's own jewel vault** (Cleo's),
+and the doubt over whether the stone was ever a shard is what makes a swap workable: **the Beads will not recognise
+that it is no shard until they try to bring it together with other shards to make them resonate** `[user 2026-12-21]`.
+One of the Beads members is caught by Thulemore's retinue, and the Beads Cult suddenly
 becomes public enemy number one to Sir Novan and the other nobles who lead Agustrei Heights. The Beads already hold key
 positions between the city and the Labyrinth, so the player's movements are not covert for long. **On the route
 before the Labyrinth, the player tells Cleo he will lead their Beads pursuers into the Labyrinth while she takes what
@@ -5507,7 +5512,7 @@ The intelligence on the shard locations comes from **Nemo Korolev's private merc
 | Shard | Location | Custodian | Recovery |
 |---|---|---|---|
 | Mt. Mirroh (Chapter 1) | Mt. Mirroh 1F, under rubble at the old Peak exit (Chapter 1 build, 8b) | none; overlooked by the Sword Cult | Found by the player before the summit; given to Cadmus in the chapel (8f) |
-| Agustrei Heights (Chapter 2) `[user 2026-12-12]` | **Lord Novan Thulemore's** auction in Agustrei Heights | **Lord Thulemore**, who found it far up in the **Seregmorn Desert** while surveying a site for a mineral excavation. He does not know what it is: it glows, and he takes it for **an unknown Mega Stone**, so the auction list calls it **"Unknown Mega-Stone"** | The player and **Cleo Zedras** swap it for a similar fake before the Beads Cult can steal it (`docs/ch2_plan.md`) |
+| Agustrei Heights (Chapter 2) `[user 2026-12-12]` | **Lord Novan Thulemore's** auction in Agustrei Heights | **Lord Thulemore**, who found it far up in the **Seregmorn Desert** while surveying a site for a mineral excavation. He does not know what it is: it glows, and he takes it for **an unknown Mega Stone**, so the auction list calls it **"Unknown Mega-Stone"** | The player and **Cleo Zedras** swap it for a similar fake before the Beads Cult can steal it (`docs/ch2_plan.md`). The Beads know of the shards; their network only suspects this stone is one. The fake comes from the Zedras family's jewel vault, and the Beads find it out only when they try it in resonance with other shards `[user 2026-12-21]` |
 
 **Remaining 5 shards: `[OPEN]`** — locations and custodians to be distributed across the 9 chapters of the game in parallel with the Trial circuit progression. **The 7 remaining shards' design will integrate with major story beats:**
 - Some shards may be in cult-controlled locations the player penetrates as part of cult-war operations

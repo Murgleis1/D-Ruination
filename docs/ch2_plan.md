@@ -144,11 +144,19 @@ This supersedes the third answers' "Chapter 2 culminates with facing Amethyst". 
 
 ## Things that need care (checked against the bible)
 
-1. **Secrecy of the shard quest.** The cults must not learn that the Mt. Mirroh Dreamstone was broken into shards that
-   the Empire is gathering. The Sword Cult already knows something was on Mt. Mirroh (Baradus came for it). Unless the user decides otherwise, the cleanest reading:
+1. **Secrecy of the shard quest.** **Corrected (user 2026-12-21): both cults know of the shards and want them**
+   (bible 13 already has the nine shards "hunted by Osrid *and* by both surviving cults"); what must stay hidden is
+   **the Empire's own quest** to gather them (bible 13). Claude's earlier wording here, that the cults must not learn
+   the Dreamstone broke into shards, was wrong. The old reading below is kept for the record: the cults must not learn that the Empire is gathering the shards. The Sword Cult already knows something was on Mt. Mirroh (Baradus came for it). Unless the user decides otherwise, the cleanest reading:
    the auction lists it as a curio (a dreamstone of rare clarity); the Beads Cardinal wants it because the Beads hunt
    any strong dreamstone for Chi-Yu; only Osrid (and Cadmus) know it is a Shard. **Settled by the user: listed as an
    "Unknown Mega-Stone"; the Beads are not sure what it is; Cleo learns early in the chapter.**
+   **Made precise (user 2026-12-21):** Amethyst does not know *for certain* that Thulemore's stone is a shard. Her own
+   network, investigating Thulemore and his mining business, told her it matches the description of what Goma and the
+   Swords of Ruin are looking for. So she can speak of "the shard" in the sewers; the doubt is only over whether this
+   stone *is* one. **That doubt is also what lets Osrid and Cleo think of the swap**, using **a look-alike stone Cleo
+   already has in her own family's jewel vault**; **the cult will not recognise it is no shard until they try to put it
+   together with other shards to create a resonance.**
 2. **The Beads' later raid on the Labyrinth (Act III, ~70%).** A Chapter 2 chase into the Labyrinth must not reach the
    lava-pool room or reveal it. It could, though, be where the Beads first learn the Labyrinth's ways, which would give
    Goma's later choice of Mt. Ceram a cause the player has seen.
@@ -194,7 +202,8 @@ This supersedes the outline below (kept for the record). The user's beats, conde
 7. **Osrid tells Cleo part of the truth**: the Beads and the Swords of Ruin, and the real quest to recover the shards
    before the cults do. She risks her family's livelihood to help. **The plan:** swap the shard the night before the
    auction. Even as heads of security they must get in unseen, so **Cleo makes a diversion** that opens gaps in the
-   manor's security, giving Osrid a path to the auction room to **swap in a fake purple jewel** much like a shard.
+   manor's security, giving Osrid a path to the auction room to **swap in a fake purple jewel** much like a shard (from **the Zedras
+   family's own jewel vault**, user 2026-12-21).
 8. **The night before the auction.** They meet beside the manor. Cleo goes in and persuades Novan to hold **a small
    banquet** (a few nobles as guests, and many of his guards), thinning the guard in the manor.
    - **The stealth section:** Osrid sneaks in the back and must stay out of every guard's line of sight (some walk
@@ -299,7 +308,7 @@ Answers are recorded here when given.
 
 **Character basics:**
 6. **"Paramour/squire".** Paramour means lover. Is Cleo Sir Novan's lover as well as his squire, or his squire only?
-7. **Who knows it is a Shard.** Recommendation: nobody but Osrid; the catalogue calls it a dreamstone of rare clarity,
+7. ~~**Who knows it is a Shard.**~~ (Superseded 2026-12-21: the cults know of the shards; see "Things that need care", 1.) Recommendation: nobody but Osrid; the catalogue calls it a dreamstone of rare clarity,
    and the Cardinal wants it as a strong dreamstone for Chi-Yu (keeps the bible's secrecy rule).
 
 **Can wait (noted, not urgent):** ~~cap 26 for the whole chapter~~ (settled: 29 from Chapter 2's start);
