@@ -143,3 +143,35 @@ Ability: Corrosion
 - Ancient Power
 - Acid Spray
 - Mortal Spin
+
+=== PARTNER_DR_CLEO_GATE ===
+Name: Cleo
+Class: Knight
+Pic: DR Cleo
+Gender: Female
+Music: Female
+
+Ears (Diggersby) (M)
+Level: 26
+Ability: Huge Power
+Shiny: Yes
+- Quick Attack
+- Mud Shot
+- Double Kick
+- Take Down
+
+Farfetch'd-Galar (M) @ Leek
+Level: 25
+Ability: Steadfast
+- Brick Break
+- Fury Cutter
+- Detect
+- Leer
+
+Bruxish (F)
+Level: 25
+Ability: Strong Jaw
+- Bite
+- Aqua Jet
+- Confusion
+- Disable

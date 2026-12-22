@@ -26457,3 +26457,221 @@ F_TRAINER_FEMALE |
             },
         },
     },
+#line 12417
+    [DIFFICULTY_NORMAL][TRAINER_DR_GATE_ROBBER_HOBB] =
+    {
+#line 12418
+        .trainerName = _("Hobb"),
+#line 12419
+        .trainerClass = TRAINER_CLASS_ROBBER,
+#line 12420
+        .trainerPic = TRAINER_PIC_DR_GOON,
+        .encounterMusic_gender =
+#line 12422
+            TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
+#line 12423
+        .doubleBattle = FALSE,
+#line 12424
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 12426
+            .species = SPECIES_LIEPARD,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12429
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 12428
+            .ability = ABILITY_PRANKSTER,
+#line 12427
+            .lvl = 25,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 12430
+                MOVE_FAKE_OUT,
+                MOVE_PURSUIT,
+                MOVE_TORMENT,
+                MOVE_SAND_ATTACK,
+            },
+            },
+            {
+#line 12435
+            .species = SPECIES_STUNKY,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12438
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 12437
+            .ability = ABILITY_STENCH,
+#line 12436
+            .lvl = 24,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 12439
+                MOVE_POISON_GAS,
+                MOVE_SCREECH,
+                MOVE_FURY_SWIPES,
+                MOVE_FEINT,
+            },
+            },
+        },
+    },
+#line 12444
+    [DIFFICULTY_NORMAL][TRAINER_DR_GATE_ROBBER_GERRIT] =
+    {
+#line 12445
+        .trainerName = _("Gerrit"),
+#line 12446
+        .trainerClass = TRAINER_CLASS_ROBBER,
+#line 12447
+        .trainerPic = TRAINER_PIC_DR_MARAUDER,
+        .encounterMusic_gender =
+#line 12449
+            TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
+#line 12450
+        .doubleBattle = FALSE,
+#line 12451
+        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 12453
+            .species = SPECIES_SANDILE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12456
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 12455
+            .ability = ABILITY_INTIMIDATE,
+#line 12454
+            .lvl = 25,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 12457
+                MOVE_BITE,
+                MOVE_SAND_TOMB,
+                MOVE_ASSURANCE,
+                MOVE_MUD_SLAP,
+            },
+            },
+            {
+#line 12462
+            .species = SPECIES_HONCHKROW,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 12465
+            .iv = TRAINER_PARTY_IVS(10, 10, 10, 10, 10, 10),
+#line 12464
+            .ability = ABILITY_SUPER_LUCK,
+#line 12463
+            .lvl = 25,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 12466
+                MOVE_WING_ATTACK,
+                MOVE_ASSURANCE,
+                MOVE_HAZE,
+                MOVE_NIGHT_SHADE,
+            },
+            },
+        },
+    },
+#line 12471
+    [DIFFICULTY_NORMAL][TRAINER_DR_CLEO_BANQUET] =
+    {
+#line 12472
+        .trainerName = _("Cleo"),
+#line 12473
+        .trainerClass = TRAINER_CLASS_KNIGHT,
+#line 12474
+        .trainerPic = TRAINER_PIC_DR_CLEO,
+        .encounterMusic_gender =
+#line 12475
+F_TRAINER_FEMALE | 
+#line 12476
+            TRAINER_ENCOUNTER_MUSIC_FEMALE,
+#line 12477
+        .doubleBattle = FALSE,
+#line 12478
+        .aiFlags = AI_FLAG_SMART_TRAINER,
+        .partySize = 3,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 12480
+            .species = SPECIES_FARFETCHD_GALAR,
+#line 12480
+            .gender = TRAINER_MON_MALE,
+#line 12480
+            .heldItem = ITEM_LEEK,
+#line 12483
+            .iv = TRAINER_PARTY_IVS(25, 25, 25, 25, 25, 25),
+#line 12482
+            .ability = ABILITY_SCRAPPY,
+#line 12481
+            .lvl = 27,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 12484
+                MOVE_BRUTAL_SWING,
+                MOVE_BRICK_BREAK,
+                MOVE_DETECT,
+                MOVE_KNOCK_OFF,
+            },
+            },
+            {
+#line 12489
+            .species = SPECIES_BRUXISH,
+#line 12489
+            .gender = TRAINER_MON_FEMALE,
+#line 12489
+            .heldItem = ITEM_MYSTIC_WATER,
+#line 12492
+            .iv = TRAINER_PARTY_IVS(25, 25, 25, 25, 25, 25),
+#line 12491
+            .ability = ABILITY_STRONG_JAW,
+#line 12490
+            .lvl = 27,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 12493
+                MOVE_CRUNCH,
+                MOVE_AQUA_JET,
+                MOVE_PSYCHIC_FANGS,
+                MOVE_DISABLE,
+            },
+            },
+            {
+#line 12498
+            .nickname = COMPOUND_STRING("Ears"),
+#line 12498
+            .species = SPECIES_DIGGERSBY,
+#line 12498
+            .gender = TRAINER_MON_MALE,
+#line 12498
+            .heldItem = ITEM_SILK_SCARF,
+#line 12502
+            .iv = TRAINER_PARTY_IVS(25, 25, 25, 25, 25, 25),
+#line 12500
+            .ability = ABILITY_HUGE_POWER,
+#line 12499
+            .lvl = 28,
+            .nature = NATURE_HARDY,
+#line 12501
+            .isShiny = TRUE,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 12503
+                MOVE_SWORDS_DANCE,
+                MOVE_QUICK_ATTACK,
+                MOVE_BULLDOZE,
+                MOVE_DOUBLE_KICK,
+            },
+            },
+        },
+    },

@@ -1,6 +1,16 @@
-# Chapter 2, the opening: teams (DRAFT for the user, 2026-12-22)
+# Chapter 2, the opening: teams (settled by the user 2026-12-22, in the game)
 
-Nothing here is in the game yet. Levels: the player starts Chapter 2 at about 26 under a cap of 29; Reid's team sits
+**The user's answers (2026-12-22):** 1. the Robbers as drafted ("That's correct for the robbers"); 2. **Ears is male;
+only her Bruxish is female** (so her Farfetch'd is male); 3. **Robber Gerrit has Sandile and a Honchkrow** (no
+Pawniard); 4. the banquet levels and the early moves stand ("Yeah Im happy with those"); 5. **the banquet fight plays
+MonoMyth's Elite Four battle music** ("or something"): its song 704, "Battle: Elite Four" (CCChiPtunes), reworked onto
+the game's piano and orchestra as `MUS_DR_VS_CLEO` (`tools/music/cleo_battle.py`; preview
+`assets/music_previews/mus_dr_vs_cleo_v1.mp3`), played for `TRAINER_DR_CLEO_BANQUET` only (`GetBattleBGM`: other
+Knights keep the normal trainer theme).
+
+**In the game (2026-12-22):** `TRAINER_DR_GATE_ROBBER_HOBB` (288), `TRAINER_DR_GATE_ROBBER_GERRIT` (289),
+`TRAINER_DR_CLEO_BANQUET` (290), `PARTNER_DR_CLEO_GATE` (6). The scenes that start them come with the Agustrei Heights
+map. The text below is the draft as it was, with Gerrit's team corrected. Levels: the player starts Chapter 2 at about 26 under a cap of 29; Reid's team sits
 at 27-29 (`docs/trial_teams_relevel.md`), Amethyst about 27-28. So the gate fight is gentle (an opening scene), and
 Cleo's banquet team sits a step under Reid.
 
@@ -24,7 +34,7 @@ by side. Names are placeholders.
 
 **Robber Gerrit** (pic: DR Marauder), the brute
 - Sandile, Lv 25, Intimidate: Bite / Sand Tomb / Assurance / Mud-Slap
-- Pawniard, Lv 25, Inner Focus: Metal Claw / Feint Attack / Torment / Fury Cutter
+- Honchkrow, Lv 25, Super Luck: Wing Attack / Assurance / Haze / Night Shade (user: in place of Pawniard)
 
 Thieves' Pokémon, low IVs (10s, as Chapter 1's Bandits), no items: four Pokémon against six, an opening the player
 should win while getting to know Cleo's team. Intimidate and Fake Out make it a real double battle.

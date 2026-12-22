@@ -392,3 +392,91 @@ F_TRAINER_FEMALE |
             },
         },
     },
+#line 147
+    [DIFFICULTY_NORMAL][PARTNER_DR_CLEO_GATE] =
+    {
+#line 148
+        .trainerName = _("Cleo"),
+#line 149
+        .trainerClass = TRAINER_CLASS_KNIGHT,
+#line 150
+        .trainerPic = TRAINER_BACK_PIC_DR_CLEO,
+        .encounterMusic_gender =
+#line 151
+F_TRAINER_FEMALE | 
+#line 152
+            TRAINER_ENCOUNTER_MUSIC_FEMALE,
+        .partySize = 3,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 154
+            .nickname = COMPOUND_STRING("Ears"),
+#line 154
+            .species = SPECIES_DIGGERSBY,
+#line 154
+            .gender = TRAINER_MON_MALE,
+#line 158
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 156
+            .ability = ABILITY_HUGE_POWER,
+#line 155
+            .lvl = 26,
+            .nature = NATURE_HARDY,
+#line 157
+            .isShiny = TRUE,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 158
+                MOVE_QUICK_ATTACK,
+                MOVE_MUD_SHOT,
+                MOVE_DOUBLE_KICK,
+                MOVE_TAKE_DOWN,
+            },
+            },
+            {
+#line 163
+            .species = SPECIES_FARFETCHD_GALAR,
+#line 163
+            .gender = TRAINER_MON_MALE,
+#line 163
+            .heldItem = ITEM_LEEK,
+#line 166
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 165
+            .ability = ABILITY_STEADFAST,
+#line 164
+            .lvl = 25,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 166
+                MOVE_BRICK_BREAK,
+                MOVE_FURY_CUTTER,
+                MOVE_DETECT,
+                MOVE_LEER,
+            },
+            },
+            {
+#line 171
+            .species = SPECIES_BRUXISH,
+#line 171
+            .gender = TRAINER_MON_FEMALE,
+#line 174
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 173
+            .ability = ABILITY_STRONG_JAW,
+#line 172
+            .lvl = 25,
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 174
+                MOVE_BITE,
+                MOVE_AQUA_JET,
+                MOVE_CONFUSION,
+                MOVE_DISABLE,
+            },
+            },
+        },
+    },

@@ -12412,3 +12412,95 @@ Level: 23
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 
 /* DR_SPARRING END */
+
+/* DR_CH2: Agustrei Heights, the north gate and the banquet (user 2026-12-22; docs/ch2_opening_teams_draft.md) */
+=== TRAINER_DR_GATE_ROBBER_HOBB ===
+Name: Hobb
+Class: Robber
+Pic: DR Goon
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+Liepard
+Level: 25
+Ability: Prankster
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Fake Out
+- Pursuit
+- Torment
+- Sand Attack
+
+Stunky
+Level: 24
+Ability: Stench
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Poison Gas
+- Screech
+- Fury Swipes
+- Feint
+
+=== TRAINER_DR_GATE_ROBBER_GERRIT ===
+Name: Gerrit
+Class: Robber
+Pic: DR Marauder
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+Sandile
+Level: 25
+Ability: Intimidate
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Bite
+- Sand Tomb
+- Assurance
+- Mud-Slap
+
+Honchkrow
+Level: 25
+Ability: Super Luck
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Wing Attack
+- Assurance
+- Haze
+- Night Shade
+
+=== TRAINER_DR_CLEO_BANQUET ===
+Name: Cleo
+Class: Knight
+Pic: DR Cleo
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Farfetch'd-Galar (M) @ Leek
+Level: 27
+Ability: Scrappy
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Brutal Swing
+- Brick Break
+- Detect
+- Knock Off
+
+Bruxish (F) @ Mystic Water
+Level: 27
+Ability: Strong Jaw
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Crunch
+- Aqua Jet
+- Psychic Fangs
+- Disable
+
+Ears (Diggersby) (M) @ Silk Scarf
+Level: 28
+Ability: Huge Power
+Shiny: Yes
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Swords Dance
+- Quick Attack
+- Bulldoze
+- Double Kick

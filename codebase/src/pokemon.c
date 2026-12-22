@@ -5970,6 +5970,10 @@ u16 GetBattleBGM(void)
             return MUS_VS_FRONTIER_BRAIN;
         case TRAINER_CLASS_ACE_ROOKIE:
             return MUS_VS_RIVAL; //MUS_RG_VS_TRAINER
+        case TRAINER_CLASS_KNIGHT:      // Dreamstone Ruination: Cleo's friendly fight at the banquet has her own theme (user 2026-12-22)
+            if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_DR_CLEO_BANQUET)
+                return MUS_DR_VS_CLEO;
+            return MUS_DR_TRAINER_BATTLE;
         case TRAINER_CLASS_ACOLYTE:     // Dreamstone Ruination: the Sword Cult's Acolytes (a Beads Acolyte is above) and Cardinals (user 2026-12-09)
         case TRAINER_CLASS_CARDINAL:
             return MUS_DR_VS_SWORD_CULT;

@@ -11,6 +11,7 @@
 #define PARTNER_DR_EDEN_SLIP_1 3   // (she stole Tinkatink)
 #define PARTNER_DR_EDEN_SLIP_2 4   // (Frigibax)
 #define PARTNER_DR_EDEN_SLIP_3 5   // (Teddiursa)
-#define PARTNER_COUNT 6
+#define PARTNER_DR_CLEO_GATE 6   // Cleo beside Osrid at Agustrei's north gate (user 2026-12-22)
+#define PARTNER_COUNT 7
 
 #endif  // GUARD_CONSTANTS_BATTLE_PARTNERS_H
