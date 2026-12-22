@@ -164,7 +164,87 @@ This supersedes the third answers' "Chapter 2 culminates with facing Amethyst". 
 6. **The atlas still describes the old Trial 2 approach** (a northern Shadowmarsh side-route while Veddev is sealed).
    The Braviary ending superseded it; the atlas line needs updating, and Route 0 west needs a reason to be closed.
 
-## The outline (after the third answers; still for discussion)
+## The first half of Chapter 2, in order (user 2026-12-21: "everything leading up to the trial itself")
+
+This supersedes the outline below (kept for the record). The user's beats, condensed:
+
+1. **The north gate.** Osrid tries to go north; two thieves make a scene getting ahead of him; he and Cleo team up on
+   the spot: **the partner double battle** (Osrid and Cleo against both thieves).
+2. **The arrest.** Two Squires (male and female) arrest the thieves on Cleo's orders. She realises Osrid is **the
+   Rainhawk**; he identifies himself formally as **Nomad Alban**, with his public-facing post under Vizier Umbra. She is
+   a little starstruck, and says he must come to be formally greeted by **Novan Thulemore, who in effect governs the
+   city**. (Afterwards more guards block the north gate.)
+3. **Thulemore.** A run of **larcenies** across the city; **strange robed women** seen in and around the crime scenes.
+   He suspects someone has hired individual mercenaries for the thefts, to bleed his security away from his own
+   property, where the auction goods are stored: **the auction is the real target**, the thefts a coordinated scheme.
+   Knowing who Osrid is (from various sources) and his bid for the Trials, he offers a deal: **help Cleo clean up the
+   city and guard his treasures through the day of the auction**, and he writes **letters of recommendation to the
+   Ashlands** (so they accept Osrid's bid to challenge Reid) **and to the Knights' Order** (so the way to Silversun is
+   far less laborious later). Osrid agrees: the partnership with Cleo begins.
+4. **Three thieves**, fought by Osrid alone with Cleo as backup. After the third arrest they spy **two robed women**
+   leaving a noble house for **the bridge to the shantytown**.
+5. **The shantytown.** Fights: a few bums, other thieves, **a drunk former Knight**, and **a female Revenant** (like
+   Hollow Hill's). Down to the sewers: **Cardinal Amethyst laying out her plan** to steal the stone: kidnap a few
+   **female Squires** and take their places in the auction-day security; at the same time **kidnap Novan Thulemore for
+   ransom** and steal all the auction items; and **pin it all on Cleo Zedras** as the "mastermind" with a grudge over
+   the Thulemores forcing her family into debt.
+6. **Two strong Acolytes** catch them sneaking out: **a partner double battle**; Osrid and Cleo knock them out and get
+   away before Amethyst is alerted. Cleo warns they will wake and tell her someone was looking around, which may put
+   the Beads on guard.
+7. **Osrid tells Cleo part of the truth**: the Beads and the Swords of Ruin, and the real quest to recover the shards
+   before the cults do. She risks her family's livelihood to help. **The plan:** swap the shard the night before the
+   auction. Even as heads of security they must get in unseen, so **Cleo makes a diversion** that opens gaps in the
+   manor's security, giving Osrid a path to the auction room to **swap in a fake purple jewel** much like a shard.
+8. **The night before the auction.** They meet beside the manor. Cleo goes in and persuades Novan to hold **a small
+   banquet** (a few nobles as guests, and many of his guards), thinning the guard in the manor.
+   - **The stealth section:** Osrid sneaks in the back and must stay out of every guard's line of sight (some walk
+     back and forth); **spotted at any time, he starts again from the beginning.**
+   - **The swap**, and a reward: **the Dirigible Harness**, one of a kind: held, it makes the Pokemon float (an
+     effect like Levitate); it can be popped, but it is blown up again after the battle, so it is a permanent item, not
+     a consumable.
+   - **The alibi:** he makes his way unseen to the banquet hall; once there his alibi is locked in. Cleo and Thulemore
+     greet him; Thulemore asks for entertainment: **the friendly fight with Cleo** (an enemy trainer).
+   - After the win, **a cutscene**: guards up around the auction hall are knocked out and replaced by Beads members in
+     their knight gear.
+9. **The day of the auction.** After the banquet Osrid and Cleo told Thulemore an edited version of what they had
+   learned; he made secret preparations with them. They **get the jump on Amethyst and a few cultists** sneaking in the
+   back, and Thulemore is brought in. In the chaos **Amethyst fights Thulemore** while her Acolytes break into the
+   storage room for the (fake) shard.
+10. **North.** Cleo says this is the chance to head north: she will help Osrid out and **lead him through the Labyrinth,
+    since she knows the way**. Things go wrong: **cultists ambush them**, run back and tell Amethyst, who works out
+    that these two overheard her in the shantytown depths; she and her cultists break off from Thulemore and pursue.
+    She sets the other cult members near Mt. Ceram on watch to stop them; Osrid and Cleo beat them.
+11. **The parting.** Just before the top, Osrid and Cleo **discover a secret path back to the basement of the Tavern in
+    Agustrei Heights** (the cult has not seen it). Osrid makes the hard choice: he takes on the rest of the cultists
+    and **pretends he has the shard**, while **Cleo takes the shard to Cadmus Umbra**. She wishes him luck with the
+    fight and the Trial, and goes.
+12. **The stand.** **A double battle against two Beads cultists, then Amethyst herself.** Beaten, she tries to mob him
+    with all her cultists in a fit of prideful rage; **Reid Ashland emerges and blasts them all away with his Heatran**,
+    a spectacle. He thanks Osrid for the chance to blast the pests that have hung around for over a month, and chides
+    him for leading them all to his doorstep. He learns who Osrid is and will hear the whole story, but only if Osrid
+    beats him.
+13. **The fortress.** Reid lets him in to rest. Osrid can walk around, meet the other Ashland clan members, the branch
+    family and others who call Mt. Ceram home.
+14. **Trial 2.** A gauntlet: **Reid's sisters** (Rain, Brook and River) one after another, then **Reid**.
+
+"We'll map out the rest after this."
+
+**What this settles or supersedes:**
+- **The friendly Cleo fight:** the banquet, the night before the auction.
+- **Cleo meets Osrid at the north gate**, not over a service contract: the deal is **Thulemore's** (letters to the
+  Ashlands and the Knights' Order), not a contract with Cleo.
+- **Osrid tells Cleo after the sewers** (the old outline's step 5 stays in place); the swap is now a stealth mission
+  the night before, and the Beads steal the fake on the day while Thulemore, forewarned, springs the trap.
+- **The parting** is near the top, by the secret path to the Tavern's basement; Cleo carries the shard **to Cadmus**
+  (the old plan said Pelluca Valley; the way back runs through the Heights). **The stand** is Osrid's alone, ended by
+  Reid's arrival, so Reid and the sisters are met here, which answers bible 10's open point that the sisters should
+  not be strangers before the Act III raid.
+- **Reid's display is his Heatran**, not his own fire: his pyrokinesis stays unseen until the Act III raid (bible 10).
+- **Engine note on the Dirigible Harness:** this build already restores every non-berry held item after battle
+  (`B_RESTORE_HELD_BATTLE_ITEMS`, Gen 9), so a popped Air Balloon refills too. The Harness stays one of a kind only if
+  the player never gets an Air Balloon (none is placed in Dreamstone Ruination today; trainers such as Manus keep theirs).
+
+## The outline (after the third answers; superseded 2026-12-21 by the section above)
 
 1. **Arrival.** The "Previously..." card; the Braviary lands at Agustrei Heights.
 2. **Cleo.** The meeting, the bond over the two security roles, the service contract.
@@ -679,7 +759,7 @@ The thieves: two Brigands (Eden's class), two Pokemon each, about Lv 24-25 under
 Royal Officer should she take the exams, despite her youth; an extremely talented swordswoman even without her
 Pokemon. Her class in battle: Knight. Open: how that sits with "Cleo is Sir Novan's squire only" (fifth answers).
 **Cleo's battles (user 2026-12-21):** the partner battle at the north gate; **a friendly fight with her as an enemy
-trainer later in Chapter 2** (where: to place in the outline); a potential late-game sidequest rematch once she is
+trainer later in Chapter 2** (placed, user 2026-12-21: at Thulemore's banquet, the night before the auction); a potential late-game sidequest rematch once she is
 **Grand Master of all Cormoria's knights** (the knighthood's highest rank: the domestic general of all the knights, directly below the Vizier of War; user 2026-12-21). (Her team stays Ears the shiny Diggersby, a Galarian Farfetch'd and a
 Bruxish; the friendly fight's levels to fit the cap of 29.)
 **Settled (user 2026-12-21):** Ears has **Huge Power**. Cleo's rank: technically a Knight, bound by her family's debts

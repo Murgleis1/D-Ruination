@@ -392,7 +392,8 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   and a Knight at once, and already almost at the point where she could qualify as a Royal Officer, should she take the
   exams, despite her youth; an extremely talented swordswoman even without her Pokemon's help.** **Battles (user
   2026-12-21):** she fights beside Osrid first (the partner battle that opens Chapter 2); **later in Chapter 2 Osrid has a
-  friendly fight with her as an enemy trainer**; and **a potential late-game sidequest rematch**, after she **rises to
+  friendly fight with her as an enemy trainer** (at Thulemore's banquet, the night before the auction, as the
+  night's entertainment: user 2026-12-21); and **a potential late-game sidequest rematch**, after she **rises to
   Grand Master of all the knights in the country** (late game, as both cults become more visible threats and things
   spill out into the open): the knighthood's highest rank, the domestic general of all Cormoria's knights, directly
   below the Vizier of War (Glaive, by then); see the knighthood hierarchy. **Her later life (user 2026-12-21):**
