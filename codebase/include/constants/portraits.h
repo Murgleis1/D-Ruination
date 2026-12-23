@@ -14,7 +14,8 @@
 #define PORTRAIT_AMBROSE    7
 #define PORTRAIT_CLEO       8   // Cleo Zedras (user 2026-12-22)
 #define PORTRAIT_VALKEERIN  9   // Valkeerin, when she speaks (user 2026-12-22; tools/art/valkeerin/portrait_refine.py)
-#define PORTRAIT_COUNT      10
+#define PORTRAIT_NOVAN     10   // Sir Novan Thulemore (user 2026-12-22; tools/art/novan/novan_portraits.py, pass 3)
+#define PORTRAIT_COUNT      11
 
 // Expressions. A portrait renders the requested expression if the character
 // defines it; otherwise it falls back to that character's first (default) entry.

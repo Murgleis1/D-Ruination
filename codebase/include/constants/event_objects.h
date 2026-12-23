@@ -389,7 +389,8 @@
 #define OBJ_EVENT_GFX_DR_SQUIRE_F                    365   // Squire, female: the lilac-purple tabard (Cormorian knights (user 2026-12-21; Gaia Elder Knights recoloured, tools/art/knights))
 #define OBJ_EVENT_GFX_DR_SQUIRE_M                    366   // Squire, male: the deep plum tabard (Cormorian knights (user 2026-12-21; Gaia Elder Knights recoloured, tools/art/knights))
 #define OBJ_EVENT_GFX_DR_CLEO                        367   // Cleo Zedras (user 2026-12-22; MonoMyth timeskip Willow made into Cleo, tools/art/cleo)
-#define NUM_OBJ_EVENT_GFX                          368
+#define OBJ_EVENT_GFX_DR_NOVAN                       368   // Sir Novan Thulemore (user 2026-12-22; MonoMyth Locke made into Novan, tools/art/novan)
+#define NUM_OBJ_EVENT_GFX                          369
 
 
 // These are dynamic object gfx ids.
@@ -617,6 +618,7 @@
 #define OBJ_EVENT_PAL_TAG_DR_SQUIRE_F                0x11B0
 #define OBJ_EVENT_PAL_TAG_DR_SQUIRE_M                0x11B1
 #define OBJ_EVENT_PAL_TAG_DR_CLEO                    0x11B2
+#define OBJ_EVENT_PAL_TAG_DR_NOVAN                   0x11B3
 #define OBJ_EVENT_PAL_TAG_DR_FIRE_BURST_ORANGE       0x11C0   // src/dr_fire_burst.c (user 2026-12-22)
 #define OBJ_EVENT_PAL_TAG_DR_FIRE_BURST_BLUE         0x11C1
 // DR_CAST end [defineOBJ_EVENT_PAL_TAG_TEMPLAR_MALE]

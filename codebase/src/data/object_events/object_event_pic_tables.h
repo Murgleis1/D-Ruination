@@ -1722,3 +1722,5 @@ static const struct SpriteFrameImage sPicTable_DrSquireF[] = { overworld_ascendi
 static const struct SpriteFrameImage sPicTable_DrSquireM[] = { overworld_ascending_frames(gObjectEventPic_DrSquireM, 2, 4), };
 // Cleo Zedras (user 2026-12-22; MonoMyth timeskip Willow made into Cleo, tools/art/cleo)
 static const struct SpriteFrameImage sPicTable_DrCleo[] = { overworld_ascending_frames(gObjectEventPic_DrCleo, 2, 4), };
+// Sir Novan Thulemore (user 2026-12-22; MonoMyth Locke made into Novan, tools/art/novan)
+static const struct SpriteFrameImage sPicTable_DrNovan[] = { overworld_ascending_frames(gObjectEventPic_DrNovan, 2, 4), };

@@ -1,6 +1,6 @@
 """Sir Novan Thulemore's overworld sprite, from MonoMyth's Locke (overworld #92; tools/monomyth/mm_overworld.py
-extract 92), to match his approved portrait (novan_portraits.py, pass 3): grey hair streaked black and white, a black
-moustache and chin beard, harsh brows, a charcoal coat with gold trim over a crimson collar, a gold brooch.
+extract 92), to match his approved portrait (novan_portraits.py, pass 3): grey hair streaked black and white, a small
+grey moustache, harsh brows, a charcoal coat with gold trim over a crimson collar, a gold brooch.
 
 Frames as MonoMyth stores them: S, N, W, walk S x2, walk N x2, walk W x2 (Locke's 10th, a special pose, is dropped).
 
@@ -37,18 +37,15 @@ def edit_front(f):
     f[y - 1, x - 1:x + 5] = 8
     f[y - 1, x - 1] = 4; f[y - 1, x] = 4; f[y - 1, x + 3] = 4; f[y - 1, x + 4] = 4
     f[y, x + 1] = 8; f[y, x + 2] = 8
-    # moustache across the chin row (black at the middle, grey at the ends), the chin's outline below it, and the
-    # beard's tip hanging past it onto the collar
-    f[y + 2, x] = 4; f[y + 2, x + 1] = 6; f[y + 2, x + 2] = 6; f[y + 2, x + 3] = 4
-    f[y + 4, x + 1] = 6; f[y + 4, x + 2] = 6
+    # a small grey moustache over the chin row (user 2026-12-22: option 3 of novan_ow_mouth_options.png)
+    f[y + 2, x + 1] = 4; f[y + 2, x + 2] = 4
     return f
 
 
 def edit_west(f):
     y = next(r for r in range(16, 24) if f[r, 5] == 5 and f[r, 4] == 7)    # the eye
     f[y - 1, 4] = 4; f[y - 1, 5] = 4                 # brow
-    f[y + 1, 4] = 6; f[y + 1, 5] = 6                 # moustache, over Locke's mouth pixel
-    f[y + 2, 5] = 6                                  # chin beard on the near jaw
+    f[y + 1, 4] = 4                                  # the small moustache, at the lip
     return f
 
 

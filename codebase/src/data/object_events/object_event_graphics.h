@@ -700,3 +700,6 @@ const u16 gObjectEventPal_DrSquireM[] = INCBIN_U16("graphics/object_events/pics/
 // Cleo Zedras (user 2026-12-22; MonoMyth timeskip Willow made into Cleo, tools/art/cleo)
 const u32 gObjectEventPic_DrCleo[] = INCBIN_U32("graphics/object_events/pics/people/dr_cleo.4bpp");
 const u16 gObjectEventPal_DrCleo[] = INCBIN_U16("graphics/object_events/pics/people/dr_cleo.gbapal");
+// Sir Novan Thulemore (user 2026-12-22; MonoMyth Locke made into Novan, tools/art/novan)
+const u32 gObjectEventPic_DrNovan[] = INCBIN_U32("graphics/object_events/pics/people/dr_novan.4bpp");
+const u16 gObjectEventPal_DrNovan[] = INCBIN_U16("graphics/object_events/pics/people/dr_novan.gbapal");
