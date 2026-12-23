@@ -2574,6 +2574,10 @@ Cry_Armaldo::
 	.align 2
 Cry_ArmaldoPrimal::     @ Dreamstone Ruination: Armaldo-P, from the user's TRE.gba (user 2026-12-03)
 	.incbin "sound/direct_sound_samples/cries/armaldo_primal.bin"
+
+	.align 2
+Cry_Valkeerin::     @ Dreamstone Ruination: Valkeerin (user 2026-12-22): Arceus's cry an octave down, slowed, haloed, reversed
+	.incbin "sound/direct_sound_samples/cries/valkeerin.bin"
 .endif @ P_FAMILY_ANORITH
 
 .if P_FAMILY_FEEBAS == TRUE

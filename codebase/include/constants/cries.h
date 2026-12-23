@@ -2427,6 +2427,7 @@ enum {
     CRY_PECHARUNT,
 #endif //P_FAMILY_PECHARUNT
     CRY_ARMALDO_PRIMAL,     // Dreamstone Ruination: Armaldo-P (from the user's TRE.gba; user 2026-12-03)
+    CRY_VALKEERIN,          // Dreamstone Ruination: Arceus's cry an octave down, slowed, haloed and reversed (user 2026-12-22)
     CRY_COUNT,
 };
 

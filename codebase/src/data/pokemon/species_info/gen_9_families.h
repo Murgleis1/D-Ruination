@@ -8295,7 +8295,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         // Osrid at birth. Normal/Ghost: weak only to Dark, immune to Normal, Fighting and Ghost. BST 720 (Arceus's),
         // the observer spread (user-chosen). Female. Abilities by game mode (set by the post-game gift): Opportunist
         // (Elite), Wonder Guard (Paragon, the hidden slot). The Ability Patch is refused for her (party_menu.c).
-        // Height, weight, category and entry: DRAFT for the user. Cry: a placeholder until her own is approved.
+        // Height, weight, category and entry: DRAFT for the user. Cry: tools/audio/valkeerin_cry.py ("FINAL").
         .baseHP        = 120,
         .baseAttack    = 100,
         .baseDefense   = 130,
@@ -8316,7 +8316,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .abilities = { ABILITY_OPPORTUNIST, ABILITY_NONE, ABILITY_WONDER_GUARD },
         .bodyColor = BODY_COLOR_WHITE,
         .speciesName = _("Valkeerin"),
-        .cryId = CRY_XERNEAS,   // placeholder; her own cry to follow
+        .cryId = CRY_VALKEERIN,   // Arceus's cry an octave down, slowed, haloed and reversed (user 2026-12-22)
         .natDexNum = NATIONAL_DEX_VALKEERIN,
         .categoryName = _("Firstborn"),
         .height = 19,

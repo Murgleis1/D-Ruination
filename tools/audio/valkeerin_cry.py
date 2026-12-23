@@ -166,7 +166,16 @@ def reversed_variants(src):
         v = stretch(pitch(src, -10), extra)
         y = norm(fade(hall(shimmer(chorus(v)), tail=0.9), a=0.004, b=0.12))[::-1]
         return norm(fade(y, a=0.02, b=0.06))
-    return {'R1': r(1.35), 'R2': r(1.7)}
+    out = {'R1': r(1.35), 'R2': r(1.7)}
+    # FINAL (user 2026-12-22: "speed up R2 by 8% and lower the pitch"): an octave below Arceus (two semitones
+    # below R2), and 8% shorter than R2: R2's voice is 2^(10/12) x 1.7 the source; this one is 2 x s = that / 1.08.
+    def final():
+        k = 2 ** (10 / 12) * 1.7 / 1.08 / 2.0
+        v = stretch(pitch(src, -12), k)
+        y = norm(fade(hall(shimmer(chorus(v)), tail=0.9), a=0.004, b=0.12))[::-1]
+        return norm(fade(y, a=0.02, b=0.06))
+    out['FINAL'] = final()
+    return out
 
 
 def variants(src):
