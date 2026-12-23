@@ -467,6 +467,11 @@ void PlayCryInternal(u16 species, s8 pan, s8 volume, u8 priority, u8 mode)
         break;
     }
 
+    // Dreamstone Ruination (user 2026-12-22): Valkeerin's cry runs about 5.3 s; the default length (210 ticks, about
+    // 3.7 s) cut off its end. Modes that set a shorter length of their own keep it.
+    if (length == 210 && GetCryIdBySpecies(species) == CRY_VALKEERIN)
+        length = 310;
+
     SetPokemonCryVolume(volume);
     SetPokemonCryPanpot(pan);
     SetPokemonCryPitch(pitch);
