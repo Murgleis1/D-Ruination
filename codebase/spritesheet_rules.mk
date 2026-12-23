@@ -4068,10 +4068,14 @@ $(POKEMONGFXDIR)/orbeetle/overworld.4bpp: %.4bpp: %.png
 
 $(POKEMONGFXDIR)/nickit/overworld.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 12 -mheight 12
+# Dreamstone Ruination (2026-12-22): Jousteel's follower is 32x32 frames; the 12x12 rule fails on it ("height in
+# tiles (4) isn't a multiple of 12") the moment its sheet is rebuilt. 4x4 reproduces the built file byte for byte.
 $(POKEMONGFXDIR)/jousteel/overworld.4bpp: %.4bpp: %.png
-	$(GFX) $< $@ -mwidth 12 -mheight 12
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+# Dreamstone Ruination (2026-12-22): Joustroll's follower is 32x32 frames; the 12x12 rule fails on it ("height in
+# tiles (4) isn't a multiple of 12") the moment its sheet is rebuilt. 4x4 reproduces the built file byte for byte.
 $(POKEMONGFXDIR)/joustroll/overworld.4bpp: %.4bpp: %.png
-	$(GFX) $< $@ -mwidth 12 -mheight 12
+	$(GFX) $< $@ -mwidth 4 -mheight 4
 
 $(POKEMONGFXDIR)/thievul/overworld.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 12 -mheight 12
