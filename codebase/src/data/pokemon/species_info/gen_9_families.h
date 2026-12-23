@@ -8295,7 +8295,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         // Osrid at birth. Normal/Ghost: weak only to Dark, immune to Normal, Fighting and Ghost. BST 720 (Arceus's),
         // the observer spread (user-chosen). Female. Abilities by game mode (set by the post-game gift): Opportunist
         // (Elite), Wonder Guard (Paragon, the hidden slot). The Ability Patch is refused for her (party_menu.c).
-        // Height, weight, category and entry: DRAFT for the user. Cry: tools/audio/valkeerin_cry.py ("FINAL").
+        // Entry: the user's (2026-12-22). Height, weight, category: drafts. Cry: tools/audio/valkeerin_cry.py ("FINAL").
         .baseHP        = 120,
         .baseAttack    = 100,
         .baseDefense   = 130,
@@ -8322,10 +8322,10 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .height = 19,
         .weight = 1550,
         .description = COMPOUND_STRING(
-            "The firstborn of creation. It watches\n"
-            "over the world in Arceus's stead, and\n"
-            "acts only when a crisis lies beyond\n"
-            "the reach of mortal will."),
+            "The firstborn of creation. It manages and\n"
+            "preserves the memory of the world in\n"
+            "Arceus's stead, and acts only when a crisis\n"
+            "lies beyond the reach of mortal will."),   // the user's words (2026-12-22)
         .pokemonScale = 256,
         .pokemonOffset = 1,
         .trainerScale = 312,
