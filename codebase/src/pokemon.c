@@ -1004,7 +1004,27 @@ static const struct SpriteTemplate sTrainerBackSpriteTemplates[] =
         .images = gTrainerBackPicTable_Gabrielle,
         .affineAnims = gAffineAnims_BattleSpritePlayerSide,
         .callback = SpriteCB_BattleSpriteStartSlideLeft,
-    },    
+    },
+    // Dreamstone Ruination's partners: without an entry here SetMultiuseSpriteTemplateToTrainerBack read past the
+    // table's end and the partner slid in as garbage (seen 2026-12-23 in the Agustrei gate's 2-vs-2)
+    [TRAINER_BACK_PIC_EDEN] = {
+        .tileTag = TAG_NONE,
+        .paletteTag = 0,
+        .oam = &gOamData_BattleSpritePlayerSide,
+        .anims = NULL,
+        .images = gTrainerBackPicTable_Eden,
+        .affineAnims = gAffineAnims_BattleSpritePlayerSide,
+        .callback = SpriteCB_BattleSpriteStartSlideLeft,
+    },
+    [TRAINER_BACK_PIC_DR_CLEO] = {
+        .tileTag = TAG_NONE,
+        .paletteTag = 0,
+        .oam = &gOamData_BattleSpritePlayerSide,
+        .anims = NULL,
+        .images = gTrainerBackPicTable_DrCleo,
+        .affineAnims = gAffineAnims_BattleSpritePlayerSide,
+        .callback = SpriteCB_BattleSpriteStartSlideLeft,
+    },
 };
 
 #define NUM_SECRET_BASE_CLASSES 5

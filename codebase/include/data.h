@@ -162,6 +162,8 @@ extern const struct SpriteFrameImage gTrainerBackPicTable_RubySapphireMay[];
 extern const struct SpriteFrameImage gTrainerBackPicTable_Wally[];
 extern const struct SpriteFrameImage gTrainerBackPicTable_Steven[];
 extern const struct SpriteFrameImage gTrainerBackPicTable_Gabrielle[];
+extern const struct SpriteFrameImage gTrainerBackPicTable_Eden[];
+extern const struct SpriteFrameImage gTrainerBackPicTable_DrCleo[];
 extern const struct SpriteFrameImage gTrainerBackPicTable_Munucu[];
 extern const struct SpriteFrameImage gTrainerBackPicTable_Shububu[];
 extern const struct SpriteFrameImage gTrainerBackPicTable_Gubuking[];
