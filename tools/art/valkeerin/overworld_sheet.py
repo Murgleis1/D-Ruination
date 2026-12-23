@@ -46,11 +46,26 @@ def place(frames, anchor='bbox0'):
     return cells
 
 
+def side_frames():
+    """The user's true-profile walk (overworld_trace_profile2.py), facing right, in the user's own 64x64 panels.
+    Panel 0's grid starts one cell later than panels 1-2 (offset 8.05 = -0.70 against 0.55/0.80): one column of
+    padding on its left puts all three where the user placed them. Returned facing LEFT (mirrored) for the sheet."""
+    z = np.load('/tmp/valk/profile2_frames.npz')
+    fr = [z['arr_0'], z['arr_1'], z['arr_2']]
+    fr[0] = np.pad(fr[0], ((0, 0), (1, 0)))
+    out = []
+    for f in fr:
+        c = np.zeros((64, 64), np.uint8)
+        h, w = min(64, f.shape[0]), min(64, f.shape[1])
+        c[:h, :w] = f[:h, :w]
+        out.append(c[:, ::-1])
+    return out
+
+
 def sheet():
     du = down_up()
-    side = np.load('/tmp/valk/side_frames_ol.npz')
     down = place(du['down']); up = place(du['up'])
-    left = place([side['left0'], side['left1'], side['left2']])
+    left = place(side_frames())
     order = [down[0], up[0], left[0], down[1], down[2], up[1], up[2], left[1], left[2]]
     return np.concatenate(order, axis=1)
 
@@ -71,4 +86,4 @@ if __name__ == '__main__':
     for c, i in enumerate([2, 7, 8]):
         rv[3 * 67:3 * 67 + 64, c * 68:c * 68 + 64] = cell(i)[:, ::-1]
     Image.fromarray(rv).resize((rv.shape[1] * 4, rv.shape[0] * 4), Image.NEAREST).save(
-        '/home/claude/repo/assets/valkeerin_reference/ow_sheet_review_v1.png')
+        '/home/claude/repo/assets/valkeerin_reference/ow_sheet_review_v2.png')
