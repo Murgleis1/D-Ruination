@@ -1,4 +1,10 @@
-"""Valkeerin's cry, from Xerneas's (user 2026-12-22: "Give her a reversed or modified version of Xerneas's cry").
+"""Valkeerin's cry (user 2026-12-22). First from Xerneas's (variants A-D, kept below as xerneas_variants); the user
+did not like Xerneas's call as a base: "maybe Arceus's call but tuned down slightly or more ethereal?". Arceus's:
+  A  a whole tone lower
+  B  a whole tone lower, in a soft hall (a few long, fading echoes)
+  C  a whole tone lower, with a faint shimmer an octave above (a choir-like halo)
+  D  a minor third lower, a slow chorus, the hall and the shimmer together
+(Xerneas's notes follow.)
 
 Source: sound/direct_sound_samples/cries/xerneas.aif (8-bit signed mono, 13379 Hz). Variants:
   A  reversed
@@ -17,7 +23,8 @@ import sys
 import numpy as np
 
 ROOT = '/home/claude/repo/codebase/'
-SRC = ROOT + 'sound/direct_sound_samples/cries/xerneas.aif'
+SRC = ROOT + 'sound/direct_sound_samples/cries/arceus.aif'
+SRC_XERNEAS = ROOT + 'sound/direct_sound_samples/cries/xerneas.aif'
 OUT = '/home/claude/repo/assets/valkeerin_reference/'
 RATE = 13379
 
@@ -72,7 +79,7 @@ def norm(x, peak=0.95):
     return x / max(1e-6, np.abs(x).max()) * peak
 
 
-def variants(src):
+def xerneas_variants(src):
     src = trim(src)
     rev = src[::-1]
     A = rev
@@ -87,6 +94,45 @@ def variants(src):
     return {k: norm(fade(v, a=0.004, b=0.03)) for k, v in dict(A=A, B=B, C=C, D=D).items()}
 
 
+def hall(x, taps=((0.11, 0.45), (0.23, 0.30), (0.37, 0.18), (0.55, 0.10)), tail=0.6):
+    """A soft hall: a few long echoes, each duller (a 3-point smoothing per tap) and quieter."""
+    n = len(x) + int(tail * RATE)
+    y = np.zeros(n, np.float32); y[:len(x)] += x
+    e = x.copy()
+    for d, g in taps:
+        e = np.convolve(e, np.ones(3) / 3, mode='same')
+        k = int(d * RATE)
+        y[k:k + len(e)] += e[:n - k] * g
+    return y
+
+
+def shimmer(x, gain=0.18):
+    """An octave above, faint and softened: a halo over the voice."""
+    up = pitch(x, 12)
+    up = np.convolve(up, np.ones(4) / 4, mode='same') * gain
+    y = x.copy(); y[:len(up)] += up
+    return y
+
+
+def chorus(x, depth=0.004, rate=0.6, gain=0.5):
+    """A second voice drifting a few milliseconds around the first: a slow, wide chorus."""
+    t = np.arange(len(x)) / RATE
+    delay = (depth * (1 + np.sin(2 * np.pi * rate * t))) * RATE
+    idx = np.clip(np.arange(len(x)) - delay, 0, len(x) - 1)
+    return x + np.interp(idx, np.arange(len(x)), x) * gain
+
+
+def variants(src):
+    src = trim(src)
+    low2 = pitch(src, -2)
+    low3 = pitch(src, -3)
+    A = low2
+    B = hall(low2)
+    C = shimmer(low2)
+    D = hall(shimmer(chorus(low3)))
+    return {k: norm(fade(v, a=0.004, b=0.05)) for k, v in dict(A=A, B=B, C=C, D=D).items()}
+
+
 def preview(name, x):
     wav = f'/tmp/valk_cry_{name}.wav'
     s = (np.clip(np.round(x * 127), -128, 127).astype(np.int16) * 256).tobytes()
@@ -94,7 +140,7 @@ def preview(name, x):
         + b'data' + struct.pack('<I', len(s))
     open(wav, 'wb').write(hdr + s)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', wav, '-ar', '44100', '-b:a', '160k',
-                    OUT + f'cry_preview_{name}.mp3'], check=True)
+                    OUT + f'cry_arceus_{name}.mp3'], check=True)
 
 
 if __name__ == '__main__':
@@ -103,7 +149,7 @@ if __name__ == '__main__':
         write_aif(ROOT + 'sound/direct_sound_samples/cries/valkeerin.aif', v[sys.argv[2]])
         print('installed', sys.argv[2], '%.2f s' % (len(v[sys.argv[2]]) / RATE))
     else:
-        preview('xerneas_original', norm(trim(read_aif(SRC))))
+        preview('arceus_original', norm(trim(read_aif(SRC))))
         for k, x in v.items():
             preview(k, x)
             print(k, '%.2f s' % (len(x) / RATE))
