@@ -401,13 +401,13 @@ script AgustreiHeights_EventScript_GateGuard {
     end
 }
 
-// Cleo at the manor's door, until the meeting with Thulemore (the manor's interior is a later stage). Her line is
-// Claude's DRAFT for the user.
+// Cleo at the manor's door, until the meeting with Thulemore (the manor's interior is a later stage). Her line is the
+// user's (2026-12-23).
 script AgustreiHeights_EventScript_CleoAtManor {
     lock
     faceplayer
     showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
-    msgbox(format("Lord Thulemore is within, and will see you presently. Bear with me a little longer, Master Alban."))
+    msgbox(format("Lord Thulemore is with his attendants at the banquet hall. Let's go in, Master Alban."))
     closemessage
     hideportrait
     release

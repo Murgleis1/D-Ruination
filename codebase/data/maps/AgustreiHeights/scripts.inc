@@ -1260,6 +1260,6 @@ AgustreiHeights_EventScript_GateShut_Text_1:
 
 AgustreiHeights_EventScript_CleoAtManor_Text_0:
 # 410 "data/maps/AgustreiHeights/scripts.pory"
-	.string "Lord Thulemore is within, and will see\n"
-	.string "you presently. Bear with me a little\l"
-	.string "longer, Master Alban.$"
+	.string "Lord Thulemore is with his attendants\n"
+	.string "at the banquet hall. Let's go in, Master\l"
+	.string "Alban.$"

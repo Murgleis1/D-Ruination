@@ -24,8 +24,8 @@ choosing screen) and lose (the scene starts over, the party healed), each ALL OK
   posts in the gate's north row, (6,9) and (8,9). The step between them is refused with the guard's line, and they say
   it when spoken to. `FLAG_DR_AGUSTREI_NORTH_GATE_SHUT` holds them there until the thieves are caught.
 - **Cleo at the manor's door:** at (38,15), by the west door, until the meeting with Thulemore (`VAR_DR_CH2_STATE` 2).
-  Her line there is Claude's **DRAFT**: "Lord Thulemore is within, and will see you presently. Bear with me a little
-  longer, Master Alban."
+  Her line there (the user's, 2026-12-23; "Lore" read as "Lord"): "Lord Thulemore is with his attendants at the
+  banquet hall. Let's go in, Master Alban."
 - **Found and fixed on the way:** a partner's back sprite came out as garbage in the battle. The battle sprite
   templates (`sTrainerBackSpriteTemplates`, `src/pokemon.c`) had no entries for Eden's and Cleo's back pictures, so the
   game read past the table's end. Both added; Cleo now slides in beside Osrid. (Eden's partner battles in the
