@@ -133,9 +133,68 @@ def pass2_sheet():
     sh.save(OUT + 'novan_p2_neutral.png')
 
 
+# ---- Pass 3 (user 2026-12-22: "this is the right direction. Fix the clothes and make sure there's no weird
+# horizonal line below his eyes"; "horizonatally swap his pose so he's looking left"; the result: "very good") ----
+# Noble clothes on Locke's silhouette: the coat charcoal (14, 15), the high collar and the doublet front crimson
+# (11-13), gold trim (slot 10, free once Stenvard's eyes replace Locke's) on the coat's edges where they meet the
+# collar's outline, and Locke's lapel pin a gold brooch. Proposed House Thulemore colours: charcoal, crimson, gold.
+CLOTHES_PAL = {15: (72, 76, 96), 14: (48, 50, 66), 11: (184, 64, 64), 12: (144, 40, 48), 13: (88, 24, 36),
+               10: (224, 176, 64)}
+COAT, COLLAR = (14, 15), (11, 12, 13)
+
+
+def under_eye_fix(idx):
+    """Pass 1's under-eye shading below Stenvard's block (row 44) and Locke's own cheek stub there made a stray line."""
+    lk = load(90)[0]; o = idx.copy()
+    for (y, x) in UNDER_EYE_90:
+        if y >= 44: o[y, x] = lk[y, x]
+    for x in (48, 49):
+        if o[44, x] == 7: o[44, x] = 8
+    return o
+
+
+def noble_clothes(idx, pal):
+    o = idx.copy(); p = pal.copy()
+    for k, c in CLOTHES_PAL.items(): p[k] = c
+    H, W = o.shape; gold = []
+    for y in range(54, 80):
+        for x in range(W):
+            if o[y, x] not in COAT: continue
+            for dy, dx in ((0, 1), (0, -1), (1, 0), (-1, 0)):
+                yy, xx = y + dy, x + dx
+                if 0 <= yy < H and 0 <= xx < W and o[yy, xx] == 2:
+                    if np.isin(o[max(0, yy - 1):yy + 2, max(0, xx - 1):xx + 2], COLLAR).any():
+                        gold.append((y, x)); break
+    for y, x in gold: o[y, x] = 10
+    for y in range(74, 80):                 # the pin -> a gold brooch
+        for x in range(56, 66):
+            if o[y, x] in (3, 7): o[y, x] = 10
+            elif o[y, x] == 8: o[y, x] = 5
+    return o, p
+
+
+def novan3(n):
+    """The approved neutral: pass 2, the under-eye fix, the clothes, mirrored to look left."""
+    idx, pal = novan2(n)
+    if n == 90:
+        idx = under_eye_fix(idx)
+        idx, pal = noble_clothes(idx, pal)
+    return idx[:, ::-1].copy(), pal
+
+
+def save_indexed(idx, pal, path):
+    im = Image.fromarray(idx.astype(np.uint8), 'P')
+    flat = [int(v) for v in pal.reshape(-1)]
+    flat[0:3] = [255, 0, 255]               # index 0 is the portrait's background (magenta), as in Ruination's set
+    im.putpalette(flat + [0] * (768 - len(flat))); im.save(path)
+
+
 if __name__ == '__main__':
     import os; os.makedirs(OUT, exist_ok=True)
     a = render(*load(90)); b = render(*novan(90))
     sh = Image.new('RGB', (a.width * 2 + 16, a.height), (40, 40, 40)); sh.paste(a, (0, 0)); sh.paste(b, (a.width + 16, 0))
     sh.save(OUT + 'novan_p1_neutral.png')
     pass2_sheet()
+    i3, p3 = novan3(90)
+    render(i3, p3, 5).save(OUT + 'novan_p3_neutral.png')
+    save_indexed(i3, p3, OUT + 'novan_neutral_80.png')
