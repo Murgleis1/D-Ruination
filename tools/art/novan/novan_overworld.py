@@ -1,6 +1,6 @@
 """Sir Novan Thulemore's overworld sprite, from MonoMyth's Locke (overworld #92; tools/monomyth/mm_overworld.py
-extract 92), to match his approved portrait (novan_portraits.py, pass 3): grey hair streaked black and white, a small
-grey moustache, harsh brows, a charcoal coat with gold trim over a crimson collar, a gold brooch.
+extract 92), to match his approved portrait (novan_portraits.py, pass 3): grey hair streaked black and white, Patchy's
+three-pixel mouth, harsh brows, a charcoal coat with gold trim over a crimson collar, a gold brooch.
 
 Frames as MonoMyth stores them: S, N, W, walk S x2, walk N x2, walk W x2 (Locke's 10th, a special pose, is dropped).
 
@@ -37,15 +37,21 @@ def edit_front(f):
     f[y - 1, x - 1:x + 5] = 8
     f[y - 1, x - 1] = 4; f[y - 1, x] = 4; f[y - 1, x + 3] = 4; f[y - 1, x + 4] = 4
     f[y, x + 1] = 8; f[y, x + 2] = 8
-    # a small grey moustache over the chin row (user 2026-12-22: option 3 of novan_ow_mouth_options.png)
-    f[y + 2, x + 1] = 4; f[y + 2, x + 2] = 4
+    # the mouth: Patchy's (MonoMyth #179) three dark pixels (user 2026-12-22, user_mouth_three_pixels*.png: "these three
+    # black pixels is all you need"): a 2-pixel dark over the lip, a dark pixel at each corner a row lower, drooping.
+    # Locke's eyes are 2 rows tall; their lower row becomes skin to make the room, as Patchy's eyes are one row.
+    f[y + 1, x] = 8; f[y + 1, x + 3] = 8
+    f[y + 1, x + 1] = 6; f[y + 1, x + 2] = 6
+    f[y + 2, x] = 6; f[y + 2, x + 3] = 6
     return f
 
 
 def edit_west(f):
     y = next(r for r in range(16, 24) if f[r, 5] == 5 and f[r, 4] == 7)    # the eye
     f[y - 1, 4] = 4; f[y - 1, 5] = 4                 # brow
-    f[y + 1, 4] = 4                                  # the small moustache, at the lip
+    f[y + 1, 5] = 8                                  # the eye one row tall
+    f[y + 1, 4] = 6                                  # the mouth over the lip, as Patchy's side view
+    f[y + 2, 5] = 6                                  # its corner, a row lower
     return f
 
 
