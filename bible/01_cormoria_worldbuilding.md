@@ -310,7 +310,12 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   Ashlands answer to few but the royal family and powerful neighbours like the Thulemores.** He keeps **household
   guards** (they block Agustrei's north entrance once the Chapter 2 opening has played). He enlists Osrid (as Cadmus's
   representative) to work with Cleo smoking out thieves and dissidents before his auction, and promises him **a letter
-  of recommendation for Trial 2** `[user 2026-12-21]`.
+  of recommendation for Trial 2** `[user 2026-12-21]`. **His look `[user 2026-12-22]`:** greying hair streaked with
+  black and white, hard eyes, a black moustache and chin beard, slight shadows under his eyes; a charcoal coat with gold
+  trim over a crimson high collar, a gold brooch (Claude's proposal for **the house colours: charcoal, crimson and gold**,
+  shown to the user with the approved portrait). A portrait character, one expression (neutral; "we don't need a bunch of
+  expressions for Thulemore"). His art comes from MonoMyth's **Locke**, with **Stenvard's** eyes and **Patchy's** beard
+  (portrait) and mouth (overworld): `PORTRAIT_NOVAN`, `OBJ_EVENT_GFX_DR_NOVAN`; `tools/art/novan/`.
 - **House Zedras** — a **minor** noble house, the second most powerful in the southeast of Cormoria, **in debt to the
   Thulemores**. **The Zedras are known for their pink hair; the house colours are pink with dark brown trim**
   `[user 2026-12-19]`. **Easter egg (user 2026-12-19): the Zedras bloodline originally came from the lands of Athanto**,
