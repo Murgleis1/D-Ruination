@@ -9,6 +9,26 @@ user's, with these small fixes by Claude, each flagged `[fix]` where it falls, f
 - "..Yes" -> "...Yes";
 - B9's "my lady" -> **"Dame Claiomh"**, per the user's answer 1.
 
+**Built (2026-12-23):** `data/maps/AgustreiHeights/scripts.pory` (`AgustreiHeights_EventScript_GateScene` and the
+rest), walked in the emulator by `tools/playtest/gate_scene_walk.py` with MODE=fixed (3 Pokémon), choose (4: the
+choosing screen) and lose (the scene starts over, the party healed), each ALL OK; shot sheets
+`assets/agustrei_reference/ingame_gate_*.png`. Staging (Claude's, for the user to look over):
+- **Who comes from where:** the thieves and Cleo run up the road from the south-east (off-screen at (12,17)) and stop
+  at (7,11), (6,11) and (7,13); the Squires come the same way; Ears pops out beside Cleo; Cleo walks off east.
+- **Music:** the thieves come on to the suspicious-encounter theme; the town's music comes back once they are led off.
+- **The battle:** with more than three Pokémon the player chooses three ("Choose three of your Pokémon to fight beside
+  her.", Claude's line); with three or fewer, all of them. A loss costs no money and starts the scene over.
+- **The guards:** two of Thulemore's household guards (the Gaia knight sprite) come out of the guardhouse and take
+  posts in the gate's north row, (6,9) and (8,9). The step between them is refused with the guard's line, and they say
+  it when spoken to. `FLAG_DR_AGUSTREI_NORTH_GATE_SHUT` holds them there until the thieves are caught.
+- **Cleo at the manor's door:** at (38,15), by the west door, until the meeting with Thulemore (`VAR_DR_CH2_STATE` 2).
+  Her line there is Claude's **DRAFT**: "Lord Thulemore is within, and will see you presently. Bear with me a little
+  longer, Master Alban."
+- **Found and fixed on the way:** a partner's back sprite came out as garbage in the battle. The battle sprite
+  templates (`sTrainerBackSpriteTemplates`, `src/pokemon.c`) had no entries for Eden's and Cleo's back pictures, so the
+  game read past the table's end. Both added; Cleo now slides in beside Osrid. (Eden's partner battles in the
+  Chapter 1 Slip used the same missing entry.)
+
 Rules checked: medieval manner, no "if X then Y", no em dashes, at most 3-4 sentences a box.
 Nameplates: Osrid is "Nomad" (as in Chapter 1). Cleo is "???" until she gives her name, then "Cleo".
 

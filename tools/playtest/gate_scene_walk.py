@@ -94,6 +94,11 @@ def battle(win):
     for k in range(80):
         if cb2() == CB2_BATTLE: break
         g.run(10)
+    if not win:
+        # the loss made short: every Pokémon but each side's lead starts fainted (gPlayerParty: ours 0-2, hers 3-5),
+        # so no "send out" choices come up; the two leads are then held at 1 HP
+        for i in (1, 2, 4, 5):
+            poke(SYM['gPlayerParty'] + i * 100 + 86, struct.pack('<H', 0))
     g.run(200); shot('battle start')
     for k in range(900):
         if cb2() == CB2_OW: break
