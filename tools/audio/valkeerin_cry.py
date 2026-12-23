@@ -157,6 +157,18 @@ def slow_variants(src):
     return {'D1': d(-7), 'D2': d(-7, 1.35), 'D3': d(-10)}
 
 
+def reversed_variants(src):
+    """D3 reversed and slower still (user 2026-12-22: "I like cry arceus D3, but let's completely reverse it and
+    make it even slower"): D3's voice stretched (pitch kept), its chorus, hall and shimmer added, then the whole
+    reversed, so the hall's fade becomes a rising swell before the voice."""
+    src = trim(src)
+    def r(extra):
+        v = stretch(pitch(src, -10), extra)
+        y = norm(fade(hall(shimmer(chorus(v)), tail=0.9), a=0.004, b=0.12))[::-1]
+        return norm(fade(y, a=0.02, b=0.06))
+    return {'R1': r(1.35), 'R2': r(1.7)}
+
+
 def variants(src):
     src = trim(src)
     low2 = pitch(src, -2)
@@ -180,10 +192,14 @@ def preview(name, x):
 
 if __name__ == '__main__':
     v = variants(read_aif(SRC))
-    v.update(slow_variants(read_aif(SRC)))
+    v.update(slow_variants(read_aif(SRC))); v.update(reversed_variants(read_aif(SRC)))
     if len(sys.argv) > 2 and sys.argv[1] == 'install':
         write_aif(ROOT + 'sound/direct_sound_samples/cries/valkeerin.aif', v[sys.argv[2]])
         print('installed', sys.argv[2], '%.2f s' % (len(v[sys.argv[2]]) / RATE))
+    elif len(sys.argv) > 1 and sys.argv[1] == 'reversed':
+        for k, x in reversed_variants(read_aif(SRC)).items():
+            preview(k, x)
+            print(k, '%.2f s' % (len(x) / RATE))
     elif len(sys.argv) > 1 and sys.argv[1] == 'slow':
         for k, x in slow_variants(read_aif(SRC)).items():
             preview(k, x)
