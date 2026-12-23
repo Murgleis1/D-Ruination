@@ -122,6 +122,41 @@ def chorus(x, depth=0.004, rate=0.6, gain=0.5):
     return x + np.interp(idx, np.arange(len(x)), x) * gain
 
 
+def stretch(x, factor, win=0.06):
+    """Slower without lowering: overlapping windows read at 1/factor speed, each aligned to the last by
+    cross-correlation (WSOLA), so the voice keeps its pitch."""
+    n = int(win * RATE); hop_out = n // 2; hop_in = hop_out / factor
+    w = np.hanning(n).astype(np.float32)
+    out = np.zeros(int(len(x) * factor) + n, np.float32); norm_w = np.zeros_like(out)
+    pos_in = 0.0; pos_out = 0; prev = None; search = n // 4
+    while int(pos_in) + n + search < len(x) and pos_out + n < len(out):
+        c = int(pos_in)
+        if prev is not None:
+            best, bo = -1e9, 0
+            for o in range(-search, search + 1, 2):
+                if c + o < 0: continue
+                seg = x[c + o:c + o + hop_out]
+                v = float(np.dot(seg, prev))
+                if v > best: best, bo = v, o
+            c += bo
+        frame = x[c:c + n] * w
+        out[pos_out:pos_out + n] += frame; norm_w[pos_out:pos_out + n] += w
+        prev = x[c + hop_out:c + hop_out + hop_out]
+        pos_in += hop_in; pos_out += hop_out
+    norm_w[norm_w < 1e-3] = 1
+    return (out / norm_w)[:pos_out]
+
+
+def slow_variants(src):
+    """D, lower and much slower (user 2026-12-22: "do D but slow it down a lot and make it lower")."""
+    src = trim(src)
+    def d(semis, extra=1.0):
+        v = pitch(src, semis)
+        if extra != 1.0: v = stretch(v, extra)
+        return norm(fade(hall(shimmer(chorus(v)), tail=0.9), a=0.004, b=0.12))
+    return {'D1': d(-7), 'D2': d(-7, 1.35), 'D3': d(-10)}
+
+
 def variants(src):
     src = trim(src)
     low2 = pitch(src, -2)
@@ -145,9 +180,14 @@ def preview(name, x):
 
 if __name__ == '__main__':
     v = variants(read_aif(SRC))
+    v.update(slow_variants(read_aif(SRC)))
     if len(sys.argv) > 2 and sys.argv[1] == 'install':
         write_aif(ROOT + 'sound/direct_sound_samples/cries/valkeerin.aif', v[sys.argv[2]])
         print('installed', sys.argv[2], '%.2f s' % (len(v[sys.argv[2]]) / RATE))
+    elif len(sys.argv) > 1 and sys.argv[1] == 'slow':
+        for k, x in slow_variants(read_aif(SRC)).items():
+            preview(k, x)
+            print(k, '%.2f s' % (len(x) / RATE))
     else:
         preview('arceus_original', norm(trim(read_aif(SRC))))
         for k, x in v.items():
