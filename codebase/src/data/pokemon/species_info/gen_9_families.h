@@ -8287,6 +8287,78 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .levelUpLearnset = sJousteelLevelUpLearnset,
         .teachableLearnset = sJousteelTeachableLearnset,
     },
+
+    [SPECIES_VALKEERIN] =
+    {
+        // === DREAMSTONE RUINATION CUSTOM SPECIES (user 2026-12-22; bible 13) ===
+        // Valkeerin, Arceus's firstborn and observer: Cormoria's own legendary, Cormor's pact-partner, who blessed
+        // Osrid at birth. Normal/Ghost: weak only to Dark, immune to Normal, Fighting and Ghost. BST 720 (Arceus's),
+        // the observer spread (user-chosen). Female. Abilities by game mode (set by the post-game gift): Opportunist
+        // (Elite), Wonder Guard (Paragon, the hidden slot). The Ability Patch is refused for her (party_menu.c).
+        // Height, weight, category and entry: DRAFT for the user. Cry: a placeholder until her own is approved.
+        .baseHP        = 120,
+        .baseAttack    = 100,
+        .baseDefense   = 130,
+        .baseSpeed     = 110,
+        .baseSpAttack  = 130,
+        .baseSpDefense = 130,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_GHOST),
+        .catchRate = 3,
+        .expYield = 340,
+        .evYield_Defense = 1,
+        .evYield_SpAttack = 1,
+        .evYield_SpDefense = 1,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 120,
+        .friendship = 0,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_OPPORTUNIST, ABILITY_NONE, ABILITY_WONDER_GUARD },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Valkeerin"),
+        .cryId = CRY_XERNEAS,   // placeholder; her own cry to follow
+        .natDexNum = NATIONAL_DEX_VALKEERIN,
+        .categoryName = _("Firstborn"),
+        .height = 19,
+        .weight = 1550,
+        .description = COMPOUND_STRING(
+            "The firstborn of creation. It watches\n"
+            "over the world in Arceus's stead, and\n"
+            "acts only when a crisis lies beyond\n"
+            "the reach of mortal will."),
+        .pokemonScale = 256,
+        .pokemonOffset = 1,
+        .trainerScale = 312,
+        .trainerOffset = 4,
+        .frontPic = gMonFrontPic_Valkeerin,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .frontAnimId = ANIM_GLOW_BLUE,
+        .backPic = gMonBackPic_Valkeerin,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_SHRINK_GROW,
+        .palette = gMonPalette_Valkeerin,
+        .shinyPalette = gMonShinyPalette_Valkeerin,
+        .iconSprite = gMonIcon_Valkeerin,
+        .iconPalIndex = 6,   // MON_ICON_PAL_VALKEERIN (constants/pokemon_icon.h): her own icon palette
+        SHADOW(0, 12, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Valkeerin)
+        OVERWORLD(
+            sPicTable_Valkeerin,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following_3F,
+            gOverworldPalette_Valkeerin,
+            gShinyOverworldPalette_Valkeerin
+        )
+        .isLegendary = TRUE,
+        .perfectIVCount = 3,
+        .levelUpLearnset = sValkeerinLevelUpLearnset,
+        .teachableLearnset = sValkeerinTeachableLearnset,
+    },
 // === END RUINATION CUSTOM SPECIES ===
 
 #ifdef __INTELLISENSE__

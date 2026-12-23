@@ -12,6 +12,8 @@ u16 GetIconSpecies(u16 species, u32 personality);
 u16 GetUnownLetterByPersonality(u32 personality);
 u16 GetIconSpeciesNoPersonality(u16 speciesId);
 void LoadMonIconPalettes(void);
+void LoadOwnMonIconPaletteByTag(u16 tag);
+u8 GetSharedMonIconPalIndex(u16 species);
 u8 LoadMonIconPaletteGetIndex(u16 species, u32 personality);
 void LoadMonIconPalette(u16 species);
 void FreeMonIconPalettes(void);

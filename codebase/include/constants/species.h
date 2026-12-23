@@ -1656,8 +1656,10 @@
 #define SPECIES_GOROCHU                                 1531
 // Mega Eelektross (user 2026-12-04; Legends: Z-A's, the sprites from the user's Elite_Redux.gba): Eelevate.
 #define SPECIES_EELEKTROSS_MEGA                         1532
+// Valkeerin (user 2026-12-22): Cormoria's own legendary, Arceus's firstborn; Normal/Ghost (bible 13).
+#define SPECIES_VALKEERIN                               1533
 
-#define SPECIES_EGG                                     (SPECIES_EELEKTROSS_MEGA + 1)
+#define SPECIES_EGG                                     (SPECIES_VALKEERIN + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 

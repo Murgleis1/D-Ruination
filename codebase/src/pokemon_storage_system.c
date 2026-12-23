@@ -236,6 +236,7 @@ enum {
     PALTAG_MON_ICON_3, // Used implicitly in CreateMonIconSprite
     PALTAG_MON_ICON_4, // Used implicitly in CreateMonIconSprite
     PALTAG_MON_ICON_5, // Used implicitly in CreateMonIconSprite
+    PALTAG_MON_ICON_6, // Dreamstone Ruination: Valkeerin's own icon palette (loaded on demand)
     PALTAG_DISPLAY_MON,
     PALTAG_MISC_1,
     PALTAG_MARKING_COMBO,
@@ -5181,6 +5182,7 @@ static struct Sprite *CreateMonIconSprite(u16 species, u32 personality, s16 x, s
     {
         template.paletteTag = PALTAG_MON_ICON_0 + gSpeciesInfo[species].iconPalIndex;
     }
+    LoadOwnMonIconPaletteByTag(template.paletteTag);   // Dreamstone Ruination: Valkeerin's own palette
 
     tileNum = TryLoadMonIconTiles(species, personality);
     if (tileNum == 0xFFFF)
@@ -8520,7 +8522,7 @@ static void MultiMove_SetIconToBg(u8 x, u8 y)
     if (species != SPECIES_NONE)
     {
         const u8 *iconGfx = GetMonIconPtr(species, personality);
-        u8 index = GetValidMonIconPalIndex(species) + 8;
+        u8 index = GetSharedMonIconPalIndex(species) + 8;   // background slots exist for the six shared palettes only
 
         BlitBitmapRectToWindow4BitTo8Bit(sStorage->multiMoveWindowId,
                                          iconGfx,

@@ -22503,6 +22503,26 @@ static const struct LevelUpMove sJoustrollLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
+// Valkeerin (user 2026-12-22; bible 13: Normal and Ghost STAB, defence and support, coverage against Dark;
+// existing moves now, a signature move later).
+static const struct LevelUpMove sValkeerinLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_ASTONISH),
+    LEVEL_UP_MOVE( 1, MOVE_GROWL),
+    LEVEL_UP_MOVE( 1, MOVE_SAFEGUARD),
+    LEVEL_UP_MOVE( 1, MOVE_MOONLIGHT),
+    LEVEL_UP_MOVE( 8, MOVE_SHADOW_SNEAK),
+    LEVEL_UP_MOVE(16, MOVE_HEX),
+    LEVEL_UP_MOVE(24, MOVE_EXTRASENSORY),
+    LEVEL_UP_MOVE(32, MOVE_CALM_MIND),
+    LEVEL_UP_MOVE(40, MOVE_SHADOW_BALL),
+    LEVEL_UP_MOVE(48, MOVE_MOONBLAST),
+    LEVEL_UP_MOVE(56, MOVE_HYPER_VOICE),
+    LEVEL_UP_MOVE(64, MOVE_RECOVER),
+    LEVEL_UP_MOVE(72, MOVE_WISH),
+    LEVEL_UP_MOVE(80, MOVE_BOOMBURST),
+    LEVEL_UP_END
+};
+
 static const struct LevelUpMove sJousteelLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 0, MOVE_TACHYON_CUTTER),
     LEVEL_UP_MOVE( 0, MOVE_KINGS_SHIELD),

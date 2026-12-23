@@ -29,6 +29,7 @@ const struct SpritePalette gMonIconPaletteTable[] =
     { gMonIconPalettes[3], POKE_ICON_BASE_PAL_TAG + 3 },
     { gMonIconPalettes[4], POKE_ICON_BASE_PAL_TAG + 4 },
     { gMonIconPalettes[5], POKE_ICON_BASE_PAL_TAG + 5 },
+    { gMonIconPalettes[MON_ICON_PAL_VALKEERIN], POKE_ICON_BASE_PAL_TAG + MON_ICON_PAL_VALKEERIN },   // on demand only
 };
 
 static const struct OamData sMonIconOamData =
@@ -222,8 +223,27 @@ void FreeAndDestroyMonIconSprite(struct Sprite *sprite)
 void LoadMonIconPalettes(void)
 {
     u8 i;
-    for (i = 0; i < ARRAY_COUNT(gMonIconPaletteTable); i++)
+    for (i = 0; i < NUM_SHARED_MON_ICON_PALETTES; i++)   // the shared six; a species' own palette loads on demand
         LoadSpritePalette(&gMonIconPaletteTable[i]);
+}
+
+// Dreamstone Ruination: a species' own icon palette (index >= NUM_SHARED_MON_ICON_PALETTES) is loaded when one of its
+// icons is created, so screens that never show it spend no palette slot on it.
+void LoadOwnMonIconPaletteByTag(u16 tag)
+{
+    if (tag >= POKE_ICON_BASE_PAL_TAG + NUM_SHARED_MON_ICON_PALETTES
+     && tag < POKE_ICON_BASE_PAL_TAG + ARRAY_COUNT(gMonIconPaletteTable)
+     && IndexOfSpritePaletteTag(tag) == 0xFF)
+        LoadSpritePalette(&gMonIconPaletteTable[tag - POKE_ICON_BASE_PAL_TAG]);
+}
+
+// For icons drawn into the background, where only the six shared palettes have slots.
+u8 GetSharedMonIconPalIndex(u16 species)
+{
+    u8 palIndex = gSpeciesInfo[SanitizeSpeciesId(species)].iconPalIndex;
+    if (palIndex >= NUM_SHARED_MON_ICON_PALETTES)
+        palIndex = MON_ICON_PAL_FALLBACK_VALKEERIN;
+    return palIndex;
 }
 
 // unused
@@ -328,9 +348,9 @@ const u8 *GetMonIconTiles(u16 species, u32 personality)
 void TryLoadAllMonIconPalettesAtOffset(u16 offset)
 {
     s32 i;
-    if (offset <= BG_PLTT_ID(16 - ARRAY_COUNT(gMonIconPaletteTable)))
+    if (offset <= BG_PLTT_ID(16 - NUM_SHARED_MON_ICON_PALETTES))
     {
-        for (i = 0; i < (int)ARRAY_COUNT(gMonIconPaletteTable); i++)
+        for (i = 0; i < NUM_SHARED_MON_ICON_PALETTES; i++)
         {
             LoadPalette(gMonIconPaletteTable[i].data, offset, PLTT_SIZE_4BPP);
             offset += 16;
@@ -391,6 +411,7 @@ u8 UpdateMonIconFrame(struct Sprite *sprite)
 
 static u8 CreateMonIconSprite(struct MonIconSpriteTemplate *iconTemplate, s16 x, s16 y, u8 subpriority)
 {
+    LoadOwnMonIconPaletteByTag(iconTemplate->paletteTag);   // Dreamstone Ruination: Valkeerin's own palette
     u8 spriteId;
 
     struct SpriteFrameImage image = { NULL, sSpriteImageSizes[iconTemplate->oam->shape][iconTemplate->oam->size] };

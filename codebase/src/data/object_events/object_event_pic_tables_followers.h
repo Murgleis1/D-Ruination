@@ -6748,6 +6748,10 @@ static const struct SpriteFrameImage sPicTable_Joustroll[] = {
 static const struct SpriteFrameImage sPicTable_Jousteel[] = {
     overworld_ascending_frames(gObjectEventPic_Jousteel, 4, 4),
 };
+// Valkeerin: nine frames in the standard layout (stand + two steps a direction), for sAnimTable_Following_3F.
+static const struct SpriteFrameImage sPicTable_Valkeerin[] = {
+    overworld_ascending_frames(gObjectEventPic_Valkeerin, 4, 4),
+};
 // === END RUINATION CUSTOM SPECIES ===
 
 

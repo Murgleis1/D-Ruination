@@ -37834,6 +37834,39 @@ static const u16 sJoustrollTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+// Valkeerin (user 2026-12-22): hand-written (no porymoves data), so teachable.py leaves it as it is.
+static const u16 sValkeerinTeachableLearnset[] = {
+    MOVE_BODY_PRESS,
+    MOVE_BLIZZARD,
+    MOVE_CALM_MIND,
+    MOVE_DAZZLING_GLEAM,
+    MOVE_EARTH_POWER,
+    MOVE_ENERGY_BALL,
+    MOVE_FIRE_BLAST,
+    MOVE_FLAMETHROWER,
+    MOVE_FOCUS_BLAST,
+    MOVE_HYPER_BEAM,
+    MOVE_ICE_BEAM,
+    MOVE_ICY_WIND,
+    MOVE_LIGHT_SCREEN,
+    MOVE_PHANTOM_FORCE,
+    MOVE_PROTECT,
+    MOVE_PSYCHIC,
+    MOVE_PSYSHOCK,
+    MOVE_REFLECT,
+    MOVE_REST,
+    MOVE_SHADOW_BALL,
+    MOVE_SLEEP_TALK,
+    MOVE_SUBSTITUTE,
+    MOVE_THUNDER,
+    MOVE_THUNDERBOLT,
+    MOVE_THUNDER_WAVE,
+    MOVE_TRICK_ROOM,
+    MOVE_WILL_O_WISP,
+    MOVE_ZEN_HEADBUTT,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sJousteelTeachableLearnset[] = {
     MOVE_ACID_SPRAY,
     MOVE_ENDURE,

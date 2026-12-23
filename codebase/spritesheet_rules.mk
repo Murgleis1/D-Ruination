@@ -1140,6 +1140,10 @@ $(POKEMONGFXDIR)/raichu/overworld.4bpp: %.4bpp: %.png
 $(POKEMONGFXDIR)/gorochu/overworld.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 4 -mheight 4
 
+# Dreamstone Ruination: Valkeerin's follower (tools/art/valkeerin/follower32_user.py): nine 32x32 frames
+$(POKEMONGFXDIR)/valkeerin/overworld.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+
 $(POKEMONGFXDIR)/raichu/overworldf.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 12 -mheight 12
 

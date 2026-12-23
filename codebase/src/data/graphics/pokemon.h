@@ -26833,6 +26833,25 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u32 gOverworldPalette_Jousteel[] = INCBIN_U32("graphics/pokemon/jousteel/overworld_normal.gbapal.lz");
     const u32 gShinyOverworldPalette_Jousteel[] = INCBIN_U32("graphics/pokemon/jousteel/overworld_shiny.gbapal.lz");
+
+    // Dreamstone Ruination: Valkeerin (user 2026-12-22). Battle sprites: the user's 80x80 fitted to 64x64
+    // (tools/art/valkeerin/reduce.py); overworld: the user's 32x32 sheet, nine frames (follower32_user.py); icon on
+    // her own icon palette (pal6); shiny: black fur, copper face, saffron horns.
+    const u32 gMonFrontPic_Valkeerin[] = INCBIN_U32("graphics/pokemon/valkeerin/front.4bpp.lz");
+    const u32 gMonPalette_Valkeerin[] = INCBIN_U32("graphics/pokemon/valkeerin/normal.gbapal.lz");
+    const u32 gMonBackPic_Valkeerin[] = INCBIN_U32("graphics/pokemon/valkeerin/back.4bpp.lz");
+    const u32 gMonShinyPalette_Valkeerin[] = INCBIN_U32("graphics/pokemon/valkeerin/shiny.gbapal.lz");
+    const u8 gMonIcon_Valkeerin[] = INCBIN_U8("graphics/pokemon/valkeerin/icon.4bpp");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Valkeerin[] = INCBIN_U8("graphics/pokemon/valkeerin/footprint.1bpp");
+#endif //P_FOOTPRINTS
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Valkeerin[] = INCBIN_COMP("graphics/pokemon/valkeerin/overworld.4bpp");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+    const u32 gOverworldPalette_Valkeerin[] = INCBIN_U32("graphics/pokemon/valkeerin/overworld_normal.gbapal.lz");
+    const u32 gShinyOverworldPalette_Valkeerin[] = INCBIN_U32("graphics/pokemon/valkeerin/overworld_shiny.gbapal.lz");
+#endif //OW_PKMN_OBJECTS_SHARE_PALETTES
+#endif //OW_POKEMON_OBJECT_EVENTS
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
 

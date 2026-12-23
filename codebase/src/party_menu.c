@@ -5021,6 +5021,7 @@ void Task_AbilityPatch(u8 taskId)
         // Can't use.
         if (gSpeciesInfo[tSpecies].abilities[tAbilityNum] == 0
             || !tSpecies
+            || tSpecies == SPECIES_VALKEERIN   // Dreamstone Ruination: her ability is set by the game mode (bible 13)
             )
         {
             gPartyMenuUseExitCallback = FALSE;
