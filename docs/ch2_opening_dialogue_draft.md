@@ -15,6 +15,8 @@ choosing screen) and lose (the scene starts over, the party healed), each ALL OK
 `assets/agustrei_reference/ingame_gate_*.png`. Staging (Claude's, for the user to look over):
 - **Who comes from where:** the thieves and Cleo run up the road from the south-east (off-screen at (12,17)) and stop
   at (7,11), (6,11) and (7,13); the Squires come the same way; Ears pops out beside Cleo; Cleo walks off east.
+- **The thieves' look (user 2026-12-23):** both are thieves like Fenwick, the burglar who robbed the house in Pelluca
+  Valley: his walking sprite (`OBJ_EVENT_GFX_DR_BURGLAR`) and battle picture (DR Burglar), not the Goon and Marauder.
 - **Music:** the thieves come on to the suspicious-encounter theme; the town's music comes back once they are led off.
 - **The battle:** with more than three Pokémon the player chooses three ("Choose three of your Pokémon to fight beside
   her.", Claude's line); with three or fewer, all of them. A loss costs no money and starts the scene over.

@@ -12417,7 +12417,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 === TRAINER_DR_GATE_ROBBER_HOBB ===
 Name: Hobb
 Class: Robber
-Pic: DR Goon
+Pic: DR Burglar
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -12444,7 +12444,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 === TRAINER_DR_GATE_ROBBER_GERRIT ===
 Name: Gerrit
 Class: Robber
-Pic: DR Marauder
+Pic: DR Burglar
 Gender: Male
 Music: Suspicious
 Double Battle: No

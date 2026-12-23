@@ -26465,7 +26465,7 @@ F_TRAINER_FEMALE |
 #line 12419
         .trainerClass = TRAINER_CLASS_ROBBER,
 #line 12420
-        .trainerPic = TRAINER_PIC_DR_GOON,
+        .trainerPic = TRAINER_PIC_DR_BURGLAR,
         .encounterMusic_gender =
 #line 12422
             TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
@@ -26526,7 +26526,7 @@ F_TRAINER_FEMALE |
 #line 12446
         .trainerClass = TRAINER_CLASS_ROBBER,
 #line 12447
-        .trainerPic = TRAINER_PIC_DR_MARAUDER,
+        .trainerPic = TRAINER_PIC_DR_BURGLAR,
         .encounterMusic_gender =
 #line 12449
             TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
