@@ -9,8 +9,9 @@ smoothing (2,274 colours). Work done, and only this:
      pixels darker or lighter than all four (eyes, outline dots, glints) stay;
   3. left = the user's right row mirrored (the two rows are the same drawing resampled separately, 85% alike;
      the right row is the user's profile drawing), as the game flips one side for the other;
-  4. one ground line: every direction's standing frame puts its lowest foot on FOOT (the steps keep their
-     offsets from their standing frame, as the user drew them).
+  4. one ground line: EVERY frame puts its lowest foot on FOOT, as every frame of Chien-Pao's does (the game
+     bobs followers itself, OW_FOLLOWERS_BOBBING; a bob drawn into the steps doubled it and lifted her off
+     Osrid's ground line: user 2026-12-22, "her body is not directly behind Osrid").
 Nine frames, the standard (NPC) layout for sAnimTable_Following_3F: 0 down, 1 up, 2 left, 3-4 down steps,
 5-6 up steps, 7-8 left steps.
 """
@@ -18,7 +19,7 @@ import numpy as np
 from PIL import Image
 
 SRC = '/home/claude/repo/assets/valkeerin_reference/user_valkeerin32x32.png'
-FOOT = 29
+FOOT = 30          # Chien-Pao's foot row (every frame); user 2026-12-22: she stood behind and above Osrid
 
 
 def palette():
@@ -57,8 +58,7 @@ def frames():
     d = {'down': [get(0, c) for c in range(3)], 'up': [get(1, c) for c in range(3)],
          'left': [get(3, c)[:, ::-1] for c in range(3)]}
     for k, fs in d.items():
-        dy = FOOT - np.where(fs[0] > 0)[0].max()
-        d[k] = [np.roll(f, dy, axis=0) for f in fs]
+        d[k] = [np.roll(f, FOOT - np.where(f > 0)[0].max(), axis=0) for f in fs]
     return d
 
 
