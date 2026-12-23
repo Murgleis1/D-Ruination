@@ -6163,14 +6163,14 @@ She loves **Osrid to a lesser extent because of his heritage** — Osrid is Corm
 |---|---|---|
 | **Typing** | Normal/Ghost | Normal = Arceus's default-creation type; Ghost = the cosmic boundary-crosser type |
 | **BST** | ~720 | Matches Arceus exactly; "second only to Arceus" is *relational hierarchy*, not statistical |
-| **Stat distribution** | `[OPEN]` | Suggested: 120 HP / 100 Atk / 130 Def / 130 SpA / 130 SpD / 110 Spe for cosmic-observer defensive profile, OR 120/120/120/120/120/120 to mirror Arceus exactly |
+| **Stat distribution** | **120 HP / 100 Atk / 130 Def / 130 SpA / 130 SpD / 110 Spe** `[user 2026-12-22]` | The cosmic-observer profile (chosen over 120 across the board). |
 | **Ability (Paragon mode)** | **Wonder Guard** | Immune to all attacks except super-effective. Combined with Normal/Ghost = effectively invincible to all but Dark. |
 | **Ability (Elite mode)** | **Opportunist** | Copies any stat boost the opponent gains. Strong competitive ability; not near-invincibility. |
 | **Type matchups** | Only weakness: Dark (×2 from Ghost). Immune to: Fighting, Ghost, Normal. | The single Dark vulnerability is *cosmologically calibrated* — Dark is precisely the typing of the four corrupted Treasures of Ruin |
 
 **The Wonder Guard mechanic is the project's mechanical apex.** Combined with Normal/Ghost typing, Valkeerin in Paragon mode is **immune to all attacks except Dark-type** — including Mega Rayquaza's Dragon Ascent, Mewtwo's most powerful psychic moves, Eternatus's signature attacks. The ONLY thing that can hurt her is Dark. This is *cosmologically resonant* — her vulnerability is precisely targeted to the cosmic threat she was reawakened to fight.
 
-**Moveset `[OPEN]`** — likely includes:
+**Moveset `[user 2026-12-22: existing moves now, a signature move later]`** — in the game (`sValkeerinLevelUpLearnset`): Astonish, Growl, Safeguard, Moonlight (1), Shadow Sneak 8, Hex 16, Extrasensory 24, Calm Mind 32, Shadow Ball 40, Moonblast 48, Hyper Voice 56, Recover 64, Wish 72, Boomburst 80; TMs: special coverage and support (no Dark Pulse). The original notes:
 - A signature cosmic-tier Normal STAB (possibly Hyper Voice, Boomburst, or a custom move)
 - A signature cosmic-tier Ghost STAB (possibly Shadow Ball, Astral Barrage, or a custom move)
 - Defensive/support options (Recover, Moonlight, Calm Mind)
@@ -6203,7 +6203,9 @@ See Section 7 — Future-Red entry for the full sidequest specification. Summary
 
 Valkeerin has been provided as user-generated sprite content in the asset library:
 - `VALKEERIN - Front.png` / `VALKEERIN - Back.png` / `VALKEERIN - Icon.png` (normal palette: moonlit blue + white)
-- `VALKEERIN - Shiny Front.png` / `VALKEERIN - Shiny Back.png` / `VALKEERIN - Shiny Icon.png` (shiny palette: pale pink + white)
+- `VALKEERIN - Shiny Front.png` / `VALKEERIN - Shiny Back.png` / `VALKEERIN - Shiny Icon.png` (shiny palette: pale pink + white) — **superseded (user 2026-12-22): the shiny is black fur, a vibrant orange/copper face and saffron horns** ("something very striking").
+
+**In the game `[2026-12-22]`:** `SPECIES_VALKEERIN` (1533), national dex 1030 (after Gorochu), Normal/Ghost, female, catch rate 3, abilities **Opportunist / — / Wonder Guard (hidden)** (the post-game gift sets the slot by mode; the Ability Patch is refused for her). Battle sprites: the user's 80x80 fitted to 64x64 pixel for pixel (`tools/art/valkeerin/reduce.py`); the shiny face has its own shading slots. **Follower: the user's own 32x32 sheet** (cleaned: its 15 colours, resize blends removed; three frames a direction with `sAnimTable_Following_3F`; about Chien-Pao's size, after the larger 64x64 trace proved twice its size in the game). **Menu icon on her own seventh icon palette** (pal6, loaded on demand). Height 1.9 m, weight 155.0 kg, category "Firstborn" and the dex entry are drafts for the user; her own cry and a neutral portrait to follow.
 - See `/home/claude/assets/ASSET_LIBRARY_INVENTORY.md` for full sprite specifications
 
 **Missing sprite work:**
