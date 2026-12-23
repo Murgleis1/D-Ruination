@@ -73,8 +73,69 @@ def render(idx, pal, k=4, bg=(200, 200, 168)):
     return Image.fromarray(rgb).resize((80 * k, 80 * k), Image.NEAREST)
 
 
+# ---- Pass 2 (user 2026-12-22: "He needs meaner eyes ... the goatees doesn't look right"; "I like this style of
+# facial hair for him" = MonoMyth #164's; "give him stenvard's eyes" = MonoMyth #156-163, the crop matches #160) ----
+STENVARD = 160
+# Stenvard slot -> Novan slot: his skin ramp onto Locke's (one step lighter, as Locke's face sits on slot 8), his grey
+# brows onto Novan's charcoal hair, his glint onto white
+STEN_MAP = {2: 2, 9: 5, 15: 8, 7: 8, 13: 7, 10: 6, 3: 2, 12: 3, 5: 1, 14: 1, 6: 1, 1: 6, 11: 11, 4: 2, 8: 6}
+STEN_BOX = (20, 30, 27, 47)     # Stenvard's rows 20-29, columns 27-46: brows, eyes, the shadow beneath
+STEN_DY, STEN_X = 14, 43        # mirrored (he looks to our left, Locke to our right); his near eye onto Locke's
+FACE = (2, 5, 6, 7, 8, 10, 11)  # only Locke's face pixels are replaced; his hair and the face's far edge stay
+
+
+def stenvard_eyes(idx, dy=STEN_DY, xa=STEN_X, xmax=57):
+    st = load(STENVARD)[0]
+    y0, y1, x0, x1 = STEN_BOX
+    blk = st[y0:y1, x0:x1][:, ::-1]
+    out = idx.copy()
+    for r in range(blk.shape[0]):
+        for c in range(blk.shape[1]):
+            y = y0 + r + dy; x = c + xa - (x1 - 1 - 44)
+            if 0 <= x <= xmax and idx[y, x] in FACE and blk[r, c] != 0:
+                out[y, x] = STEN_MAP[int(blk[r, c])]
+    return out
+
+
+# #164's moustache and chin beard, mirrored to Locke's facing and drawn at Locke's scale: a heavy moustache over the
+# lip, its ends dropping to the lip line, the lips bare, a separate chin beard; black with charcoal and grey flecks
+BEARD_90 = {}
+def _brow(y, x0, s):
+    for i, c in enumerate(s):
+        if c != '.': BEARD_90[(y, x0 + i)] = int(c, 16)
+_brow(49, 49, "2222")
+_brow(50, 47, "2212123222")
+_brow(51, 45, "22221222212")
+_brow(52, 45, "27888888872")
+_brow(53, 46, "7888887")
+_brow(54, 47, "2221222")
+_brow(55, 46, "221232122")
+_brow(56, 46, "212221312")
+_brow(57, 47, "2123122")
+_brow(58, 48, "22222")
+
+
+def novan2(n):
+    idx, pal = novan(n)
+    if n == 90:
+        lk = load(90)[0]
+        for (y, x) in GOATEE_90: idx[y, x] = lk[y, x]     # pass 1's goatee off
+        idx = stenvard_eyes(idx)
+        for (y, x), v in BEARD_90.items(): idx[y, x] = v
+    return idx, pal
+
+
+def pass2_sheet():
+    k = 5
+    ims = [render(*load(90), k), render(*novan(90), k), render(*novan2(90), k)]
+    sh = Image.new('RGB', (80 * k * 3 + 20, 80 * k), (40, 40, 40))
+    for i, im in enumerate(ims): sh.paste(im, (i * (80 * k + 10), 0))
+    sh.save(OUT + 'novan_p2_neutral.png')
+
+
 if __name__ == '__main__':
     import os; os.makedirs(OUT, exist_ok=True)
     a = render(*load(90)); b = render(*novan(90))
     sh = Image.new('RGB', (a.width * 2 + 16, a.height), (40, 40, 40)); sh.paste(a, (0, 0)); sh.paste(b, (a.width + 16, 0))
     sh.save(OUT + 'novan_p1_neutral.png')
+    pass2_sheet()
