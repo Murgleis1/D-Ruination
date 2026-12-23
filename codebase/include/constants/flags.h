@@ -1930,6 +1930,7 @@
 #define FLAG_DR_UMBRA_MANOR_OPEN                    (DR_FLAGS_START + 0x9E)   // the manor unlocked (mid-game, the sigil quest; to be set there): the lab's storage hatch is no longer barred from below
 #define FLAG_DR_CHAPTER2_STARTED                    (DR_FLAGS_START + 0x9F)   // Chapter 2 has begun: the card led into the flight to Agustrei Heights (src/dr_finale.c)
 #define FLAG_DR_HIDE_AGUSTREI_BRAVIARY              (DR_FLAGS_START + 0xA0)   // the Templar's Braviary has left Agustrei's deck after the arrival
+#define FLAG_DR_AGUSTREI_NORTH_GATE_SHUT            (DR_FLAGS_START + 0xA1)   // Thulemore's guards hold Agustrei's north gate (set by the gate scene; cleared once the thieves are caught)
 // DR_FLAGS_START + 0x100 .. 0x1FF: the PokéLog's route notes (src/dr_route_notes.c). For each map of the DR map group
 // (mapNum 0-127), two flags: its land table's two 1% slots (10 and 11), set when the player meets that slot wild there.
 #define FLAG_DR_ROUTE_NOTES_START                   (DR_FLAGS_START + 0x100)

@@ -2,11 +2,35 @@
 // Until their interiors are built, every door is shut (a sign on the door's cell; the door becomes a warp later).
 raw `
     .set LOCALID_AG_BRAVIARY, 1     // the Templar's Braviary on the deck (src/dr_finale.c's LOCALID_AG_BRAVIARY)
+    .set LOCALID_AG_HOBB, 2         // the north-gate scene (Chapter 2 opening; docs/ch2_opening_dialogue_draft.md, approved)
+    .set LOCALID_AG_GERRIT, 3
+    .set LOCALID_AG_CLEO, 4
+    .set LOCALID_AG_SQUIRE_F, 5
+    .set LOCALID_AG_SQUIRE_M, 6
+    .set LOCALID_AG_EARS, 7
+    .set LOCALID_AG_GUARD_E, 8
+    .set LOCALID_AG_GUARD_W, 9
+    .set LOCALID_AG_CLEO_MANOR, 10  // Cleo waiting at the manor's door after the scene
 `
 
 mapscripts AgustreiHeights_MapScripts {
     MAP_SCRIPT_ON_TRANSITION {
         setflag(FLAG_VISITED_GASTREE_CITY)      // (Dreamstone Mysteries' flag for this region-map section: Agustrei's fly point)
+        // the north-gate scene's actors stay hidden until the scene adds them
+        setflag(FLAG_TEMP_11)
+        setflag(FLAG_TEMP_12)
+        setflag(FLAG_TEMP_13)
+        setflag(FLAG_TEMP_14)
+        setflag(FLAG_TEMP_15)
+        setflag(FLAG_TEMP_16)
+        // Thulemore's guards hold the north gate once the scene has played, until the thieves are caught
+        if (!flag(FLAG_DR_AGUSTREI_NORTH_GATE_SHUT)) {
+            setflag(FLAG_TEMP_17)
+        }
+        // Cleo waits at the manor's door until the meeting with Thulemore (its interior is a later stage)
+        if (var(VAR_DR_CH2_STATE) != 2) {
+            setflag(FLAG_TEMP_18)
+        }
     }
 }
 
@@ -75,6 +99,317 @@ script AgustreiHeights_EventScript_Braviary {
     faceplayer
     playmoncry(SPECIES_BRAVIARY, CRY_MODE_NORMAL)
     waitmoncry
+    release
+    end
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+// The north gate (the user's own lines, approved 2026-12-23: docs/ch2_opening_dialogue_draft.md). Osrid steps into the
+// gate heading north; two thieves run up the road, a knight behind them; Osrid and the knight fight them together
+// (a partner battle); her Squires take the thieves away; she knows him for the Rainhawk of Sevii, gives her name and
+// leads him to Thulemore's manor; Thulemore's household guards shut the north gate behind them.
+// Positions: Osrid at (7,10) facing south; the thieves come up the road at (12,13-17) and stop at (7,11) and (6,11);
+// Cleo stops at (7,13); the Squires stop at (8,11) and (6,12).
+script AgustreiHeights_EventScript_GateScene {
+    lockall
+    hidefollower
+    getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+    if (var(VAR_TEMP_0) == 6) {
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_right))
+    } elif (var(VAR_TEMP_0) == 8) {
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_left))
+    }
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    setvar(VAR_TEMP_0, 0)
+
+    // B1: a cry from down the road
+    speakername("???")
+    msgbox(format("Stop those men! Thieves!"))
+    closemessage
+    speakername(NULL)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_down))
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    playbgm(MUS_ENCOUNTER_SUSPICIOUS, FALSE)
+
+    // the thieves run up the road and pull up short in front of him
+    clearflag(FLAG_TEMP_11)
+    addobject(LOCALID_AG_HOBB)
+    clearflag(FLAG_TEMP_12)
+    addobject(LOCALID_AG_GERRIT)
+    applymovement(LOCALID_AG_HOBB, moves(walk_fast_up * 4 walk_fast_left * 5 walk_fast_up * 2))
+    applymovement(LOCALID_AG_GERRIT, moves(walk_fast_up * 5 walk_fast_left * 6 walk_fast_up * 2))
+    waitmovement(0)
+    applymovement(LOCALID_AG_HOBB, moves(emote_exclamation_mark))
+    waitmovement(0)
+
+    // B2, B3
+    speakername("Hobb")
+    msgbox(format("Stand aside, mask! We have no quarrel with you."))
+    speakername("Gerrit")
+    msgbox(format("He's not moving, Hobb. He's like a durned wall."))
+    closemessage
+    speakername(NULL)
+
+    // the knight runs up behind them
+    clearflag(FLAG_TEMP_13)
+    addobject(LOCALID_AG_CLEO)
+    applymovement(LOCALID_AG_CLEO, moves(walk_fast_up * 4 walk_fast_left * 5 face_up))
+    waitmovement(0)
+    applymovement(LOCALID_AG_HOBB, moves(face_down))
+    applymovement(LOCALID_AG_GERRIT, moves(face_down))
+    waitmovement(0)
+
+    // B4, B5
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_ANGER)
+    speakername("???")
+    msgbox(format("There is nowhere left to run! You there, by the gate! Are you a trainer?"))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("I am. Need a hand?"))
+    closemessage
+    hideportrait
+    speakername(NULL)
+
+    // B6
+    applymovement(LOCALID_AG_HOBB, moves(face_up))
+    waitmovement(0)
+    speakername("Hobb")
+    msgbox(format("So it's a fight the lady wants. Two against two, and we leave you both in the dirt!"))
+    closemessage
+    speakername(NULL)
+    applymovement(LOCALID_AG_HOBB, moves(face_down))
+    waitmovement(0)
+
+    // B7, B7a
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
+    speakername("???")
+    msgbox(format("Lend me your strength, stranger. We bring these two down together!"))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("Fine with me."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+
+    // the partner battle: three of the player's beside her three (with three or fewer, all of them, no choosing:
+    // the choosing screen would not let a smaller party confirm; as Eden's in the Slip)
+    setflag(FLAG_DR_STORY_BATTLE)
+    specialvar(VAR_RESULT, CountPartyNonEggMons)
+    if (var(VAR_RESULT) > 3) {
+        msgbox(format("Choose three of your Pokémon to fight beside her."))
+        closemessage
+        setvar(VAR_RESULT, 0)
+        while (var(VAR_RESULT) == 0) {
+            special(SavePlayerParty)
+            fadescreen(FADE_TO_BLACK)
+            special(ChooseHalfPartyForBattle)
+            waitstate
+            if (var(VAR_RESULT) == 0) {
+                special(LoadPlayerParty)
+                fadescreen(FADE_FROM_BLACK)
+            }
+        }
+        multi_2_vs_2(TRAINER_DR_GATE_ROBBER_HOBB, "Bested by a filthy rabbit. A rabbit!", TRAINER_DR_GATE_ROBBER_GERRIT, "A pox on ye both!", PARTNER_DR_CLEO_GATE)
+    } else {
+        multi_fixed_2_vs_2(TRAINER_DR_GATE_ROBBER_HOBB, "Bested by a filthy rabbit. A rabbit!", TRAINER_DR_GATE_ROBBER_GERRIT, "A pox on ye both!", PARTNER_DR_CLEO_GATE)
+    }
+    clearflag(FLAG_DR_STORY_BATTLE)
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) != B_OUTCOME_WON) {
+        goto(AgustreiHeights_EventScript_GateRetry)
+    }
+    lockall
+    hidefollower
+
+    // the Squires run up from the south
+    clearflag(FLAG_TEMP_15)
+    addobject(LOCALID_AG_SQUIRE_M)
+    clearflag(FLAG_TEMP_14)
+    addobject(LOCALID_AG_SQUIRE_F)
+    applymovement(LOCALID_AG_SQUIRE_M, moves(walk_fast_up * 5 walk_fast_left * 6 face_up))
+    applymovement(LOCALID_AG_SQUIRE_F, moves(walk_fast_up * 6 walk_fast_left * 4 walk_fast_up face_left))
+    waitmovement(0)
+
+    // B8, B9, B10
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
+    speakername("???")
+    msgbox(format("Squires! Take these two in hand and bring them to the guardhouse for interrogation."))
+    closemessage
+    hideportrait
+    speakername("Squire")
+    msgbox(format("At once, Dame Claiomh. These are the two who set upon Lord Thulemore's attendant in the market. He is shaken, but unharmed, thanks to you."))
+    applymovement(LOCALID_AG_SQUIRE_M, moves(face_left))
+    waitmovement(0)
+    msgbox(format("His lordship will hear of this. Come along, you two."))
+    closemessage
+    speakername(NULL)
+
+    // the Squires march the thieves off to the south
+    applymovement(LOCALID_AG_SQUIRE_F, moves(walk_down walk_right * 4 walk_down * 6))
+    applymovement(LOCALID_AG_HOBB, moves(walk_right walk_down walk_right * 4 walk_down * 6))
+    applymovement(LOCALID_AG_GERRIT, moves(walk_right * 2 walk_down walk_right * 4 walk_down * 6))
+    applymovement(LOCALID_AG_SQUIRE_M, moves(delay_16 * 3 walk_right * 2 walk_right * 4 walk_down * 6))
+    waitmovement(0)
+    removeobject(LOCALID_AG_SQUIRE_F)
+    removeobject(LOCALID_AG_HOBB)
+    removeobject(LOCALID_AG_GERRIT)
+    removeobject(LOCALID_AG_SQUIRE_M)
+    setflag(FLAG_TEMP_11)
+    setflag(FLAG_TEMP_12)
+    setflag(FLAG_TEMP_14)
+    setflag(FLAG_TEMP_15)
+    fadedefaultbgm
+
+    // she comes up to him
+    applymovement(LOCALID_AG_CLEO, moves(walk_up * 2))
+    waitmovement(0)
+
+    // B11
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_POSITIVE)
+    speakername("???")
+    msgbox(format("My thanks, traveller. Those two are the latest culprits in the widespread marauding plaguing this city. Your Pokémon fought well beside mine, and Ears barely had to lift a foot."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+
+    // Ears pops out of his Poké Sphere, hops about happily, and goes back in
+    playse(SE_BALL_OPEN)
+    clearflag(FLAG_TEMP_16)
+    addobject(LOCALID_AG_EARS)
+    playmoncry(SPECIES_DIGGERSBY, CRY_MODE_NORMAL)
+    applymovement(LOCALID_AG_EARS, moves(jump_in_place_left jump_in_place_up face_down jump_in_place_down jump_in_place_left))
+    waitmovement(0)
+    waitmoncry
+
+    // B11a
+    applymovement(LOCALID_AG_CLEO, moves(face_right))
+    waitmovement(0)
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_SMILE)
+    speakername("???")
+    msgbox(format("Sorry, he's very excitable."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+    playse(SE_BALL_TRADE)
+    removeobject(LOCALID_AG_EARS)
+    setflag(FLAG_TEMP_16)
+    applymovement(LOCALID_AG_CLEO, moves(face_up))
+    waitmovement(0)
+
+    // she looks at him more closely
+    delay(20)
+    applymovement(LOCALID_AG_CLEO, moves(emote_exclamation_mark))
+    waitmovement(0)
+
+    // B12, B13
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
+    speakername("???")
+    msgbox(format("Hold on... that mask... You are the Rainhawk who saved all those men at Sevii, are you not?"))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("...Yes. My name is Nomad Alban, and I have ventured out here on the business of Vizier Cadmus Umbra. I am also here to challenge the next Trial at Mt. Ceram."))
+
+    // B14, B14a, B15, B16 (her name given: her own nameplate from here)
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_SMILE)
+    msgbox(format("The Rainhawk of Sevii, here in Agustrei! Forgive me, I forget my manners. I am Claiomh Zedras, Knight... and currently in the service of Lord Novan Thulemore. Call me Cleo."))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("A pleasure."))
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_POSITIVE)
+    msgbox(format("You are well met, Master Alban. Lord Thulemore has been the resident governor here in Agustrei for a few years now, and he will want to greet someone of your station himself.\pCome with me to his manor. It stands to the east, behind the walled garden."))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("Lead on."))
+    closemessage
+    hideportrait
+    speakername(NULL)
+
+    // she goes on ahead, east, to wait at the manor's door
+    applymovement(LOCALID_AG_CLEO, moves(walk_down walk_right * 8))
+    waitmovement(0)
+    removeobject(LOCALID_AG_CLEO)
+    setflag(FLAG_TEMP_13)
+
+    // two of Thulemore's household guards come out of the guardhouse and take their posts in the north gate
+    setobjectxyperm(LOCALID_AG_GUARD_E, 12, 11)
+    setobjectxyperm(LOCALID_AG_GUARD_W, 12, 11)
+    clearflag(FLAG_TEMP_17)
+    addobject(LOCALID_AG_GUARD_E)
+    applymovement(LOCALID_AG_GUARD_E, moves(walk_down walk_left * 4 walk_up * 3 face_down))
+    delay(32)
+    addobject(LOCALID_AG_GUARD_W)
+    applymovement(LOCALID_AG_GUARD_W, moves(walk_down walk_left * 6 walk_up * 3 face_down))
+    waitmovement(0)
+    setobjectxyperm(LOCALID_AG_GUARD_E, 8, 9)
+    setobjectxyperm(LOCALID_AG_GUARD_W, 6, 9)
+
+    setflag(FLAG_DR_AGUSTREI_NORTH_GATE_SHUT)
+    setvar(VAR_DR_CH2_STATE, 2)
+    clearflag(FLAG_TEMP_18)
+    releaseall
+    end
+}
+
+// A loss: the scene starts over (the party healed; Osrid a step back from the gate; the thieves and the knight gone
+// until he steps into the gate again).
+script AgustreiHeights_EventScript_GateRetry {
+    lockall
+    fadescreen(FADE_TO_BLACK)
+    special(HealPlayerParty)
+    removeobject(LOCALID_AG_HOBB)
+    removeobject(LOCALID_AG_GERRIT)
+    removeobject(LOCALID_AG_CLEO)
+    setflag(FLAG_TEMP_11)
+    setflag(FLAG_TEMP_12)
+    setflag(FLAG_TEMP_13)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down face_up))
+    waitmovement(0)
+    fadedefaultbgm
+    fadescreen(FADE_FROM_BLACK)
+    releaseall
+    end
+}
+
+// The north gate, shut: the one open step between the guards
+script AgustreiHeights_EventScript_GateShut {
+    if (!flag(FLAG_DR_AGUSTREI_NORTH_GATE_SHUT)) {
+        end
+    }
+    lockall
+    applymovement(LOCALID_AG_GUARD_W, moves(face_right))
+    waitmovement(0)
+    speakername("Guard")
+    msgbox(format("By Lord Thulemore's order the north gate is shut until these thieves are caught. Forgive me, traveller."))
+    closemessage
+    speakername(NULL)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down))
+    waitmovement(0)
+    applymovement(LOCALID_AG_GUARD_W, moves(face_down))
+    waitmovement(0)
+    releaseall
+    end
+}
+
+script AgustreiHeights_EventScript_GateGuard {
+    lock
+    faceplayer
+    speakername("Guard")
+    msgbox(format("By Lord Thulemore's order the north gate is shut until these thieves are caught. Forgive me, traveller."))
+    closemessage
+    speakername(NULL)
+    release
+    end
+}
+
+// Cleo at the manor's door, until the meeting with Thulemore (the manor's interior is a later stage). Her line is
+// Claude's DRAFT for the user.
+script AgustreiHeights_EventScript_CleoAtManor {
+    lock
+    faceplayer
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
+    msgbox(format("Lord Thulemore is within, and will see you presently. Bear with me a little longer, Master Alban."))
+    closemessage
+    hideportrait
     release
     end
 }
