@@ -54,6 +54,9 @@ static const u32 sPortraitGfx_CleoNegative[] = INCBIN_U32("graphics/portraits/cl
 static const u16 sPortraitPal_CleoNegative[] = INCBIN_U16("graphics/portraits/cleo_negative.gbapal");
 static const u32 sPortraitGfx_CleoAnger[] = INCBIN_U32("graphics/portraits/cleo_anger.4bpp.lz");
 static const u16 sPortraitPal_CleoAnger[] = INCBIN_U16("graphics/portraits/cleo_anger.gbapal");
+// Valkeerin: the user's starting point, refined (outline, shading, a level mouth); one calm expression.
+static const u32 sPortraitGfx_ValkeerinNeutral[] = INCBIN_U32("graphics/portraits/valkeerin_neutral.4bpp.lz");
+static const u16 sPortraitPal_ValkeerinNeutral[] = INCBIN_U16("graphics/portraits/valkeerin_neutral.gbapal");
 
 // Default nameplate strings (edit freely). Osrid is scene-dependent
 // (Prince ??? -> Nomad Alban -> true name), so his default is NULL and scripts
@@ -66,6 +69,7 @@ static const u8 sPortraitName_Baradus[] = _("Baradus");
 static const u8 sPortraitName_Kimaris[] = _("Kimaris");
 static const u8 sPortraitName_Ambrose[] = _("Ambrose");
 static const u8 sPortraitName_Cleo[]    = _("Cleo");
+static const u8 sPortraitName_Valkeerin[] = _("Valkeerin");
 
 static const struct PortraitExpr sPortraitExpr_Osrid[] = {
     { PORTRAIT_EXPR_NEUTRAL,  sPortraitGfx_Osrid,          sPortraitPal_Osrid          },
@@ -116,6 +120,10 @@ static const struct PortraitExpr sPortraitExpr_Cleo[] = {
     { PORTRAIT_EXPR_ANGER,    sPortraitGfx_CleoAnger, sPortraitPal_CleoAnger },
 };
 
+static const struct PortraitExpr sPortraitExpr_Valkeerin[] = {
+    { PORTRAIT_EXPR_NEUTRAL,  sPortraitGfx_ValkeerinNeutral, sPortraitPal_ValkeerinNeutral },
+};
+
 const struct Portrait gPortraits[PORTRAIT_COUNT] = {
     [PORTRAIT_OSRID]   = { sPortraitName_Osrid,   sPortraitExpr_Osrid,   ARRAY_COUNT(sPortraitExpr_Osrid)   },
     [PORTRAIT_CADMUS]  = { sPortraitName_Cadmus,  sPortraitExpr_Cadmus,  ARRAY_COUNT(sPortraitExpr_Cadmus)  },
@@ -125,4 +133,5 @@ const struct Portrait gPortraits[PORTRAIT_COUNT] = {
     [PORTRAIT_KIMARIS] = { sPortraitName_Kimaris, sPortraitExpr_Kimaris, ARRAY_COUNT(sPortraitExpr_Kimaris) },
     [PORTRAIT_AMBROSE] = { sPortraitName_Ambrose, sPortraitExpr_Ambrose, ARRAY_COUNT(sPortraitExpr_Ambrose) },
     [PORTRAIT_CLEO]    = { sPortraitName_Cleo,    sPortraitExpr_Cleo,    ARRAY_COUNT(sPortraitExpr_Cleo)    },
+    [PORTRAIT_VALKEERIN] = { sPortraitName_Valkeerin, sPortraitExpr_Valkeerin, ARRAY_COUNT(sPortraitExpr_Valkeerin) },
 };
