@@ -12,7 +12,7 @@ the breach in its wall past the east bridge (user 2026-12-15; the town's breach 
 **Kept back:** nobody names the Beads; the thieves know only "a woman in a hood" paid them (Novan: each hired on his
 own, through a different go-between).
 **Thieves' look (user 2026-12-23):** all three are thieves like the gate's Hobb and Gerrit and Pelluca's Fenwick: the
-burglar walking sprite and the DR Burglar battle picture; class Robber. Names: Nima, Dago and Corzo (the user,
+burglar walking sprite and the DR Burglar battle picture; class Robber. Names: Nima, Dacob and Corzo (the user,
 2026-12-24).
 
 ## Staging (on the Agustrei Heights map as built)
@@ -93,32 +93,37 @@ burglar walking sprite and the DR Burglar battle picture; class Robber. Names: N
   you there."
 - *(Cleo walks off east over the bridge. Beat 5, the East End, starts at the breach.)*
 
-## The thieves' teams (levels: the player about 26-29, the cap 29; the gate's thieves were 24-25)
+## The thieves' teams (the user's species, 2026-12-24: "Nima would have Fearow and Sandshrew, Dacob ... Sableye and
+Onix and Corzo would have a single stronger pokemon, a Grumpig with Choice Specs")
 
-Thieves' Pokémon: low IVs (the 10s, as Chapter 1's Bandits and the gate's thieves), no items. Every species below is
-new to Dreamstone Ruination's trainers (checked 2026-12-23; Croagunk, Galarian Meowth and Galarian Linoone are taken).
-Moves are to be checked against the learnsets at the build.
+Levels: the player about 26-29, the cap 29; the gate's thieves were 24-25. Nima's and Dacob's Pokémon have thieves' low
+IVs (the 10s, as Chapter 1's Bandits and the gate's thieves) and no items; Corzo's Grumpig is the hard one, so it has
+better IVs (the 20s). Moves from each species' own level-up list at that level unless marked TM (checked against the
+learnsets, 2026-12-24).
 
 **1. Robber Nima** (the market cutpurse)
-- Thievul, Lv 25, Unburden: Thief / Snarl / Quick Attack / Assurance
-- Purrloin, Lv 24, Prankster: Fake Tears / Assurance / Pursuit / Sand Attack
+- Fearow, Lv 25, Keen Eye: Drill Run / Aerial Ace / Assurance / Take Down (Drill Run is the move a Spearow learns on
+  evolving)
+- Sandshrew, Lv 24, Sand Veil: Fury Swipes / Bulldoze / Rapid Spin / Sand Attack
 
-**2. Robber Dago** (the docks fence)
-- Sableye, Lv 26, Keen Eye: Fake Out / Knock Off / Shadow Sneak / Confuse Ray
-- Krokorok, Lv 25, Intimidate: Bite / Sand Tomb / Swagger / Torment
+**2. Robber Dacob** (the docks fence)
+- Sableye, Lv 26, Keen Eye: Fake Out / Shadow Sneak / Night Shade / Fury Swipes
+- Onix, Lv 26, Sturdy: Rock Slide / Dragon Breath / Smack Down / Screech
 
-**3. Robber Corzo** (the east housebreaker)
-- Sneasel, Lv 27, Inner Focus: Ice Shard / Metal Claw / Snarl / Agility
-- Inkay, Lv 26, Contrary: Psybeam / Pluck / Swagger / Topsy-Turvy
-- Scraggy, Lv 26, Shed Skin: Low Kick / Headbutt / Payback / Sand Attack
+**3. Robber Corzo** (the east housebreaker): one Pokémon
+- Grumpig, Lv 28, Thick Fat, @ **Choice Specs**: Psyshock (TM) / Shadow Ball (TM) / Power Gem (TM) / Icy Wind (TM)
+  Four attacking moves, so being locked into one by the Specs costs it nothing; one type for each answer the player
+  might send in (Psychic; Ghost for other Psychic-types; Rock for Flying, Fire and Bug; Ice for Grass, Dragon and Ground).
+  Thick Fat halves Fire and Ice damage.
 
 ## Questions for the user
 
 1. **The fixed order** (the market, the docks, the east houses), with Cleo handing out each lead, or the three in any
    order (the robed women would then need their own trigger by the east houses)?
-2. **The names:** the thieves are **Nima, Dago and Corzo** (the user, 2026-12-24). Lady Merrow, whose silver it was,
+2. **The names:** the thieves are **Nima, Dacob and Corzo** (the user, 2026-12-24). Lady Merrow, whose silver it was,
    is still a placeholder.
-3. **The teams** above.
+3. **The teams:** the user's species (2026-12-24); the levels, abilities and moves above are Claude's, for the user to
+   check.
 4. **Where Cleo waits:** outside the guardhouse door, or inside the guardhouse (an interior the plan already wants, the
    watch's post with a cell, where the Beads member is held later)?
 5. **The end:** Cleo goes ahead to the breach and waits; beat 5 (the East End) is next to draft.
