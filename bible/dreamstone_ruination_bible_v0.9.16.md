@@ -385,7 +385,10 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   trim over a crimson high collar, a gold brooch (Claude's proposal for **the house colours: charcoal, crimson and gold**,
   shown to the user with the approved portrait). A portrait character, one expression (neutral; "we don't need a bunch of
   expressions for Thulemore"). His art comes from MonoMyth's **Locke**, with **Stenvard's** eyes and **Patchy's** beard
-  (portrait) and mouth (overworld): `PORTRAIT_NOVAN`, `OBJ_EVENT_GFX_DR_NOVAN`; `tools/art/novan/`.
+  (portrait) and mouth (overworld): `PORTRAIT_NOVAN`, `OBJ_EVENT_GFX_DR_NOVAN`; `tools/art/novan/`. **Novan is a potential contender in the Paragon Gauntlet** `[user 2026-12-23]` (Cleo: neither she nor Osrid is a
+  match for him yet), and is known to have the measure of Osrid already when they meet ("Hero of Sevii, guardsman of the
+  Umbra scion"). His voice `[user 2026-12-23]`: a little type A, a little intense, very cautious but calculating; petty,
+  but not corrupt.
 - **House Zedras** — a **minor** noble house, the second most powerful in the southeast of Cormoria, **in debt to the
   Thulemores**. **The Zedras are known for their pink hair; the house colours are pink with dark brown trim**
   `[user 2026-12-19]`. **Easter egg (user 2026-12-19): the Zedras bloodline originally came from the lands of Athanto**,
@@ -393,7 +396,17 @@ Cormoria is a meritocratic empire, but it has historical noble houses — extend
   portraits are drawn from Willow's) because **Willow's ancestors were probably Zedras nobility**. **The Zedras have roots
   in Athanto from before the kingdom closed itself off**, and **a lot of people don't know it**; Cleo says so
   `[user 2026-12-19]`. (The kingdom stands in her day and is closed and secretive: bible 20.) **Claiomh "Cleo" Zedras**, a young unmarried knight, serves Sir Novan as his **squire** because of that
-  debt, and heads security for his auction. A portrait character. **24.** **Special (user 2026-12-21): a noble, a woman
+  debt, and heads security for his auction. **The Zedras debt and Cleo's contract `[user 2026-12-23]`:** her parents borrowed a substantial sum from the
+  Thulemore treasury to found a settlement where Mt. Ceram meets the Seregmorn Desert, as a trading post and waypoint; it
+  fell short of its census and trade goals and was abandoned, and **her parents fled Cormoria, leaving the debt to
+  her**. Her service contract runs **five years** (nearly done; her wages partly garnished); served without fault, the
+  rest of the debt is annulled and **Novan writes her letters of recommendation for the Royal Officer exam in
+  Silversun**. **Novan is like a second father to her:** the contract was his way of helping her without drawing undue
+  scrutiny from the other noble houses and the Concordance. **The house now:** still powerful, with substantial political
+  capital, but in financial peril for the time being. **Cleo is its head; her grandfather holds the second most
+  authority, and he has the key to the Zedras jewel vault** (where the look-alike stone for the swap comes from).
+  Distant relatives in Silversun (her father's uncle, who took his wife's name, and his family) have claims to the
+  family's wealth, shaky ones, being far from the main line. A portrait character. **24.** **Special (user 2026-12-21): a noble, a woman
   and a Knight at once, and already almost at the point where she could qualify as a Royal Officer, should she take the
   exams, despite her youth; an extremely talented swordswoman even without her Pokemon's help.** **Battles (user
   2026-12-21):** she fights beside Osrid first (the partner battle that opens Chapter 2); **later in Chapter 2 Osrid has a

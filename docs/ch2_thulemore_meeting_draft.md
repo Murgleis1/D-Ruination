@@ -1,10 +1,11 @@
-# Chapter 2: meeting Lord Thulemore in the banquet hall (the user's revision of 2026-12-23)
+# Chapter 2: meeting Lord Thulemore in the banquet hall (APPROVED, the user's revision of 2026-12-23)
 
 The user rewrote Claude's first draft (2026-12-23). The lines below are the user's. Claude's changes are marked:
 - `[fix]`: spelling, a missing word, a dash turned into a colon, a speaker plate, one slip ("my auction" in Osrid's
   mouth), and long boxes split at a sentence break (the 3-4 sentences a box rule). Overrule any of them.
-- `[ask]`: the few places that brush against a house rule or the bible. **They are left as the user wrote them** until
-  the user decides; Claude's suggestion is beside each.
+- `[ask]`: the few places that brushed against a house rule or the bible. **The user agreed to all of Claude's
+  suggestions (2026-12-23, "I agree with all your changes")**, so each line now reads as suggested; the note stays
+  beside it for the record.
 
 **Novan's voice (the user, 2026-12-23):** a little type A, a little intense, very cautious but calculating; petty, but
 not corrupt.
@@ -32,7 +33,7 @@ the table.
   thieves at the north gate."
 - **T2 Novan:** "Ah... yes, Rainhawk Alban. Hero of Sevii, guardsman of the Umbra scion and the latest holder of Lord
   Kimaris's Wraith Badge. If I'm not mistaken, you arrived just a short time ago in the city."
-  `[ask]` "If I'm not mistaken" is an idiom, not an "if X then Y", so I'd keep it; or "Unless I am mistaken".
+  `[ask]` "If I'm not mistaken" is an idiom, not an "if X then Y": kept, as suggested.
 - **T3 Nomad:** "You are well informed, my lord."
 - **T3a Novan:** "Very little happens in the Empire that I do not know about. And when something does evade my eyes, it
   is usually because it is something best left in the darkness where it belongs, undisturbed." `[fix]` ("it it because
@@ -89,11 +90,9 @@ asked; the deal follows when all three are done.
 - **Q2b Nomad:** "So now she runs security for you and the entire city of Agustrei Heights?" `[fix]` ("Augustrei")
 - **Q2c Novan:** "This is correct. Her contract is fulfilled after five full years of service, a time frame which she
   has nearly completed. Her wages are partially garnished during this period." `[fix]` ("fullfilled"; split)
-- **Q2d Novan:** "If she meets these terms of service with no issue, the remaining debt shall be annulled, and I will
-  be issuing letters of recommendation for her to take the exam in Silversun to become a Royal Officer under the command
-  of the Crown directly." `[fix]` ("debut")
-  `[ask]` This is an "if X then Y". Suggested: "Once she meets these terms of service without fault, the remaining
-  debt shall be annulled, and I will issue her letters of recommendation..."
+- **Q2d Novan:** "Once she meets these terms of service without fault, the remaining debt shall be annulled, and I
+  will issue her letters of recommendation to take the exam in Silversun to become a Royal Officer under the command of
+  the Crown directly." `[ask]` (was "If she meets ... I will be issuing": an "if X then Y")
 - **Q2e Nomad:** "That's a fairer deal than I would have anticipated."
 - **Q3 Cleo:** "Indeed it is. My family's debts are certainly mine to answer for, Master Alban. I have never asked for
   leniency in this matter, and that is the best I could ask for."
@@ -149,36 +148,42 @@ asked; the deal follows when all three are done.
   detail. It wastes valuable time." `[fix]` ("deceisive")
 - **D9 Novan:** "You will lodge at the Tavern on the square, at my expense. I let no one sleep under this roof whom I
   have known for less than a year. Your board is paid. Your ale is not."
-- **D9a Novan:** "If you need other assistance, I would be happy to consider it, depending on how things proceed. Take
-  care, and I expect good news from you soon. Did I miss anything, Claiomh?" `[fix]` (split from D9)
-  `[ask]` "If you need ..., I would ..." is an "if X then Y". Suggested: "Should you need other assistance, I will
-  consider it, depending on how things proceed."
+- **D9a Novan:** "Should you need other assistance, I will consider it, depending on how things proceed. Take care, and
+  I expect good news from you soon. Did I miss anything, Claiomh?" `[fix]` (split from D9) `[ask]` (was "If you need
+  other assistance, I would be happy to consider it")
 - **D9b Cleo:** "No, sir. I will keep you informed. Master Alban and I will get to the bottom of everything before the
   auction."
 - **D9c Novan:** "Good. You are both dismissed."
 - *(Novan walks out of the banquet hall into the entrance hall.)*
-- **D9d Nomad:** "Interesting guy. I wonder if he likes to battle?"
-  `[ask]` "Guy" is modern. Suggested: "An interesting man."
-- **D9e Cleo:** "He is a potential contender in the upcoming Gauntlet later this year, so I would say neither you nor I
-  are a match for him at the moment."
-  `[ask]` The bible's only Gauntlet is **the Paragon Gauntlet** (bible 03): the three marquee rivals fought back to back
-  at the end of Osrid's own run. Is "the upcoming Gauntlet later this year" that, or another tournament (annual, open to
-  nobles like Novan)?
+- **D9d Nomad:** "An interesting man. I wonder if he likes to battle?" `[ask]` (was "Interesting guy")
+- **D9e Cleo:** "He is a potential contender in the Paragon Gauntlet later this year, so I would say neither you nor I
+  are a match for him at the moment." `[ask]` (the user: the Gauntlet is **the Paragon Gauntlet**, and Thulemore is a
+  potential contender; "upcoming Gauntlet" named, so the player knows which)
 - **D9f Nomad:** "Pity."
 - **D10 Cleo:** "Haha. Anyway, rest when you can, Master Alban. When you are ready, find me at the guardhouse by the
   north gate, and we will get started on our investigation." `[fix]` ("investigaton")
-- **D10a Nomad:** "Sounds like a plan. See you soon." `[fix]` (plate "Osrid" made "Nomad")
-  `[ask]` "Sounds like a plan" is modern. Suggested: "A sound plan. Until then."
+- **D10a Nomad:** "A sound plan. Until then." `[fix]` (plate "Osrid" made "Nomad") `[ask]` (was "Sounds like a plan.
+  See you soon.")
 - *(Cleo bows towards the entrance hall and leaves. Osrid is free to walk out.)*
 
 **Afterwards in the entrance hall (Novan, spoken to):** "Twelve days, Rainhawk. I am counting them, and so should you."
 **Afterwards in the banquet hall (Pell):** "His lordship has not smiled in many a moon. I hope that changes one day."
 
-## Open for the user
+## The user's answers (2026-12-23)
 
-1. The five `[ask]` lines above (two "if" sentences, "guy", "Sounds like a plan", and which Gauntlet).
-2. **House Zedras now:** with her parents fled abroad, does the house still stand as "the second most powerful in the
-   southeast" (bible 01), and who holds its seat and its jewel vault (the look-alike stone for the swap comes from
-   it)?
-3. **Building it:** the manor's interior (an entrance hall and the banquet hall, which the banquet the night before the
-   auction uses again), Novan and Pell on the map, the scene, and the menu.
+1. **The `[ask]` lines:** all of Claude's suggestions taken. **The Gauntlet is the Paragon Gauntlet**; Thulemore is a
+   potential contender.
+2. **House Zedras still stands, powerful but in financial peril.** Its political capital is still substantial. Other
+   members: **Cleo's grandfather**, and more distant relatives in Silversun (her father's uncle, who took his wife's name,
+   and his family). **Cleo is the head of the house; her grandfather holds the second most authority.** The distant
+   relatives have claims to the family's wealth and more, but shaky ones, being far from the main line.
+3. **Novan is like a second father to Cleo.** His service contract with her was his way of helping her **without
+   drawing undue scrutiny from the other noble houses and the Concordance**.
+4. **The Zedras jewel vault: Cleo's grandfather has the key** (the look-alike stone for the swap comes from it).
+
+Recorded in bible 01 (the split file and the canonical file).
+
+## Still to do
+
+**Building it:** the manor's interior (an entrance hall and the banquet hall, which the banquet the night before the
+auction uses again), Novan and Pell on the map, the scene and the menu.
