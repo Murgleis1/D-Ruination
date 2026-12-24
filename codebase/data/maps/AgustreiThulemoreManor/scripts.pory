@@ -257,3 +257,17 @@ script AgustreiThulemoreManor_EventScript_Pell {
     release
     end
 }
+
+// The household guards at the doorway (the user, 2026-12-23: "The guards should just have ... as their lines.")
+script AgustreiThulemoreManor_EventScript_Guard {
+    lock
+    faceplayer
+    speakername("Guard")
+    msgbox(format("..."))
+    closemessage
+    speakername(NULL)
+    applymovement(VAR_LAST_TALKED, moves(face_down))
+    waitmovement(0)
+    release
+    end
+}

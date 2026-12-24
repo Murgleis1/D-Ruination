@@ -205,8 +205,8 @@ going")
 - **People:** Novan (his approved sprite) at the table for the meeting, then in the entrance hall (4,16) with his
   after-line; Pell by the table with his after-line, in **Crown's walker 71** (the user's pick, 2026-12-23: an older
   man, swept-back white hair, a red-and-gold coat; `OBJ_EVENT_GFX_DR_PELL`, `tools/npc/pell/install_pell.py`); two household guards (the Gaia knight)
-  inside the doorway, silent for now.
+  inside the doorway; spoken to, each says "..." (the user, 2026-12-23) and faces front again.
 - **Walked:** `tools/playtest/thulemore_meeting_walk.py` ALL OK (the shut door, Cleo, the whole meeting with all three
   questions, both after-lines, out by the mat, back in by the door); `assets/agustrei_reference/ingame_thulemore_meeting.png`,
   the menu `ingame_thulemore_menu.png`.
-- **Not yet:** the guards' lines; Cleo at the guardhouse (the next part).
+- **Not yet:** Cleo at the guardhouse (the next part).

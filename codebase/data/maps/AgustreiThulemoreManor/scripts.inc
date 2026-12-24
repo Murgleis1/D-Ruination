@@ -452,6 +452,28 @@ AgustreiThulemoreManor_EventScript_Pell::
 	end
 
 
+AgustreiThulemoreManor_EventScript_Guard::
+# 263 "data/maps/AgustreiThulemoreManor/scripts.pory"
+	lock
+# 264 "data/maps/AgustreiThulemoreManor/scripts.pory"
+	faceplayer
+# 265 "data/maps/AgustreiThulemoreManor/scripts.pory"
+	speakername AgustreiThulemoreManor_EventScript_Guard_Text_0
+# 266 "data/maps/AgustreiThulemoreManor/scripts.pory"
+	msgbox AgustreiThulemoreManor_EventScript_Meeting_Text_6
+# 267 "data/maps/AgustreiThulemoreManor/scripts.pory"
+	closemessage
+# 268 "data/maps/AgustreiThulemoreManor/scripts.pory"
+	speakername NULL
+# 269 "data/maps/AgustreiThulemoreManor/scripts.pory"
+	applymovement VAR_LAST_TALKED, AgustreiThulemoreManor_EventScript_Guard_Movement_0
+# 270 "data/maps/AgustreiThulemoreManor/scripts.pory"
+	waitmovement 0
+# 271 "data/maps/AgustreiThulemoreManor/scripts.pory"
+	release
+	end
+
+
 # 33 "data/maps/AgustreiThulemoreManor/scripts.pory"
 AgustreiThulemoreManor_EventScript_Meeting_Movement_0:
 # 33 "data/maps/AgustreiThulemoreManor/scripts.pory"
@@ -546,6 +568,12 @@ AgustreiThulemoreManor_EventScript_Meeting_Movement_4:
 	walk_down
 # 160 "data/maps/AgustreiThulemoreManor/scripts.pory"
 	walk_down
+	step_end
+
+# 269 "data/maps/AgustreiThulemoreManor/scripts.pory"
+AgustreiThulemoreManor_EventScript_Guard_Movement_0:
+# 269 "data/maps/AgustreiThulemoreManor/scripts.pory"
+	face_down
 	step_end
 
 AgustreiThulemoreManor_EventScript_Meeting_Text_0:
@@ -1003,3 +1031,7 @@ AgustreiThulemoreManor_EventScript_Pell_Text_0:
 # 254 "data/maps/AgustreiThulemoreManor/scripts.pory"
 	.string "His lordship has not smiled in many a\n"
 	.string "moon. I hope that changes one day.$"
+
+AgustreiThulemoreManor_EventScript_Guard_Text_0:
+# 265 "data/maps/AgustreiThulemoreManor/scripts.pory"
+	.string "Guard$"
