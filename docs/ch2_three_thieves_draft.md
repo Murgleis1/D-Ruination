@@ -1,0 +1,122 @@
+# Chapter 2: the three thieves (DRAFT for the user's approval)
+
+Claude, 2026-12-23 (user: "go ahead and set it up", after the meeting with Thulemore). Nothing below is final until
+the user approves it; nothing is built yet.
+
+**The beat (docs/ch2_plan.md, the first half of Chapter 2, beat 4):** "Three thieves, fought by Osrid alone with Cleo
+as backup. After the third arrest they spy two robed women leaving a noble house for the bridge to the shantytown."
+**Leads in from:** Cleo's approved D10, "When you are ready, find me at the guardhouse by the north gate, and we will
+get started on our investigation." **Leads out to:** beat 5, the East End (the prison fortress), whose only way in is
+the breach in its wall past the east bridge (user 2026-12-15; the town's breach at (68,30)).
+**Rules:** medieval manner, no "if X then Y", no em dashes, at most 3-4 sentences a box; Osrid's lines short.
+**Kept back:** nobody names the Beads; the thieves know only "a woman in a hood" paid them (Novan: each hired on his
+own, through a different go-between).
+**Thieves' look (user 2026-12-23):** all three are thieves like the gate's Hobb and Gerrit and Pelluca's Fenwick: the
+burglar walking sprite and the DR Burglar battle picture; class Robber. Names are placeholders.
+
+## Staging (on the Agustrei Heights map as built)
+
+- **Cleo** waits outside the guardhouse door (the watchtower by the north gate, door (12,11)), at (13,12), from the
+  meeting on (`VAR_DR_CH2_STATE` 3).
+- **The order is fixed** and gets harder: the market, then the docks, then the east houses. Cleo gives each lead after
+  the last arrest, so the player crosses the whole city (market, square, docks, the east quarter, the bridge).
+  1. **The market** (the stalls west of the square, around (14,27)): a cutpurse among the stalls.
+  2. **The docks** (the boardwalk at the city's south-west foot, around (8,48)): a fence selling stolen silver by the
+     crates.
+  3. **The east houses** (the fine houses by the east bridge, the door at (49,32)): a housebreaker coming out with a
+     sack.
+- Each thief stands in plain sight; speaking to him starts the exchange and the battle. Osrid fights alone. After the
+  battle **Cleo runs up with a Squire** (the Squire sprites from the gate), the Squire leads the thief away, and Cleo
+  gives the next lead.
+- **After the third:** the door of the house at (49,32) opens; **two robed women** step out, look about, and walk east
+  over the bridge toward the old fortress wall. Cleo and Osrid decide to follow: beat 5 starts at the breach.
+- `VAR_DR_CH2_STATE`: 4 briefed, 5 the market done, 6 the docks done, 7 the east houses done and the women seen.
+
+## G. Cleo at the guardhouse
+
+- **G1 Cleo:** "Master Alban, you came. The watch has three fresh reports from this morning alone, and every one of
+  them in broad daylight."
+- **G2 Cleo:** "A cutpurse working the stalls in the market, a fence selling stolen plate down on the docks, and a
+  break-in at the houses by the east bridge."
+- **G3 Cleo:** "We take them one at a time, starting with the market. You corner him, and I will be right behind you
+  with a Squire to clap him in irons."
+- **G4 Nomad:** "Understood."
+- **Spoken to again (before each thief), Cleo:** the market: "The market first, Master Alban. West of the square, among
+  the stalls." The docks: "The docks next. Take the stairs down past the houses on the south side." The east houses:
+  "The houses by the east bridge. Mind yourself with this one."
+
+## 1. The market: the cutpurse
+
+- **M1 Robber:** "Eh? I'm only browsing, mask. A man can browse, can't he?"
+- **M2 Nomad:** "Then empty your sleeves."
+- **M3 Robber:** "...Blast it all!"
+- *(The battle.)* **Defeat line:** "Quick hands, slow Pokémon. The story of my life."
+- *(Cleo runs up with a Squire.)*
+- **M4 Cleo:** "Well caught! Four purses up one sleeve and a lady's brooch up the other. Squire, take him to the
+  guardhouse."
+- **M5 Cleo:** "The docks next, Master Alban. The fence works the boardwalk by the crates, and he sells to anyone who
+  doesn't ask questions."
+
+## 2. The docks: the fence
+
+- **D1 Robber:** "Silver plate, as fine as any in the capital, at half the price. No questions asked, and none
+  answered."
+- **D2 Nomad:** "One question. Whose plate is it?"
+- **D3 Robber:** "Not yours, and that's all you need to know!"
+- *(The battle.)* **Defeat line:** "I only sell it, I never steal it! Doesn't that count for something?"
+- *(Cleo runs up with a Squire.)*
+- **D4 Cleo:** "Lady Merrow's silver, every last spoon of it. She will be delighted, and quite insufferable about it.
+  Squire, if you please."
+- **D5 Cleo:** "One report left: a break-in at the houses by the east bridge. Mind yourself, Master Alban. They say this
+  one fights back."
+
+## 3. The east houses: the housebreaker
+
+- **E1 Robber:** "Back off, mask. I've been paid for this job, and I mean to finish it."
+- **E2 Nomad:** "Paid by whom?"
+- **E3 Robber:** "By someone who pays better than your lord! Enough talk!"
+- *(The battle.)* **Defeat line:** "All right, all right! A woman in a hood paid me. That's all I know, I swear it!"
+- *(Cleo runs up with a Squire.)*
+- **E4 Cleo:** "A woman in a hood. That makes three thieves now who have told us the very same thing. Squire, take him
+  away."
+
+## 4. The robed women
+
+- *(The door of the house opens. Two women in long hooded robes step out, look about, and walk east over the bridge.)*
+- **R1 Cleo:** "Master Alban, look there. By the door."
+- **R2 Nomad:** "Two of them. Robed."
+- **R3 Cleo:** "That house was robbed four days ago. What business could they have there now?"
+- **R4 Cleo:** "They are making for the East End. Nobody goes there who has any choice in the matter."
+- **R5 Nomad:** "Then we follow them."
+- **R6 Cleo:** "Quietly, then. There is a hole in the old wall past the bridge, and it is the only way in. I will meet
+  you there."
+- *(Cleo walks off east over the bridge. Beat 5, the East End, starts at the breach.)*
+
+## The thieves' teams (levels: the player about 26-29, the cap 29; the gate's thieves were 24-25)
+
+Thieves' Pokémon: low IVs (the 10s, as Chapter 1's Bandits and the gate's thieves), no items. Every species below is
+new to Dreamstone Ruination's trainers (checked 2026-12-23; Croagunk, Galarian Meowth and Galarian Linoone are taken).
+Moves are to be checked against the learnsets at the build.
+
+**1. Robber Nim** (the market cutpurse)
+- Thievul, Lv 25, Unburden: Thief / Snarl / Quick Attack / Assurance
+- Purrloin, Lv 24, Prankster: Fake Tears / Assurance / Pursuit / Sand Attack
+
+**2. Robber Dace** (the docks fence)
+- Sableye, Lv 26, Keen Eye: Fake Out / Knock Off / Shadow Sneak / Confuse Ray
+- Krokorok, Lv 25, Intimidate: Bite / Sand Tomb / Swagger / Torment
+
+**3. Robber Corvin** (the east housebreaker)
+- Sneasel, Lv 27, Inner Focus: Ice Shard / Metal Claw / Snarl / Agility
+- Inkay, Lv 26, Contrary: Psybeam / Pluck / Swagger / Topsy-Turvy
+- Scraggy, Lv 26, Shed Skin: Low Kick / Headbutt / Payback / Sand Attack
+
+## Questions for the user
+
+1. **The fixed order** (the market, the docks, the east houses), with Cleo handing out each lead, or the three in any
+   order (the robed women would then need their own trigger by the east houses)?
+2. **The names** (Nim, Dace, Corvin; Lady Merrow, whose silver it was): placeholders.
+3. **The teams** above.
+4. **Where Cleo waits:** outside the guardhouse door, or inside the guardhouse (an interior the plan already wants, the
+   watch's post with a cell, where the Beads member is held later)?
+5. **The end:** Cleo goes ahead to the breach and waits; beat 5 (the East End) is next to draft.
