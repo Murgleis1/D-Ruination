@@ -183,7 +183,29 @@ asked; the deal follows when all three are done.
 
 Recorded in bible 01 (the split file and the canonical file).
 
-## Still to do
+## Built (2026-12-23; user: "Go look at relevant wealthy interiors in mansions of games like MonoMyth and Crown and get
+going")
 
-**Building it:** the manor's interior (an entrance hall and the banquet hall, which the banquet the night before the
-auction uses again), Novan and Pell on the map, the scene and the menu.
+- **The manor's interior** (`MAP_AGUSTREI_THULEMORE_MANOR`, 20x22; `tools/art/thulemore/thulemore_mock.py` and
+  `build_manor.py`; mock `assets/agustrei_reference/mock_thulemore_manor_v1.png`, with the cast placed
+  `..._annotated.png`). Surveyed: Crown's manor set (map group 4 #0-2, 5 #1, 6 #9) and MonoMyth's halls (Fort
+  Elderflower's dining and library halls, its town halls; all its indoor maps rendered). Built from Crown's manor set,
+  told apart from Cadmus's manor (navy and cream) by House Thulemore's colours: crimson damask walls, charcoal banners
+  with gold, a crimson rug with gold under the long table, a crimson runner from the door. One map: the banquet hall
+  (stone hearth, sconces, bookcase, clock, sideboards, standing candelabras; the table with candelabras and open
+  ledgers) above, a papered wall with an open doorway, the entrance hall (paintings, candelabras by the runner, side
+  tables, coat stand) below. Its own tileset pair (202 tiles, 88 metatiles, 11 palettes).
+- **The way in:** the town's west manor door (39,14) is a warp now (its "shut" sign removed); before the meeting a step
+  in front of it shows the sign's old words and turns Osrid back. Speaking to Cleo at the door: her line, then the
+  door, and the banquet hall. From the meeting on the door opens like any other; the mat leads back out.
+- **The scene** (`AgustreiThulemoreManor_EventScript_Meeting`, on entering with `VAR_DR_CH2_STATE` 2): Osrid and Cleo
+  walk up the runner to the table, where Novan stands at its head with Pell beside him; every approved line in order;
+  **the three questions as a menu** (top left; each leaves the list once asked); the deal; Novan walks round the
+  table's east end and out past the guards into the entrance hall; D9d-D10a; Cleo leaves; `VAR_DR_CH2_STATE` 3.
+- **People:** Novan (his approved sprite) at the table for the meeting, then in the entrance hall (4,16) with his
+  after-line; Pell (the commoner man B sprite) by the table with his after-line; two household guards (the Gaia knight)
+  inside the doorway, silent for now.
+- **Walked:** `tools/playtest/thulemore_meeting_walk.py` ALL OK (the shut door, Cleo, the whole meeting with all three
+  questions, both after-lines, out by the mat, back in by the door); `assets/agustrei_reference/ingame_thulemore_meeting.png`,
+  the menu `ingame_thulemore_menu.png`.
+- **Not yet:** the guards' lines; Cleo at the guardhouse (the next part); Pell's sprite is a stand-in.
