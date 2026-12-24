@@ -12,7 +12,8 @@ the breach in its wall past the east bridge (user 2026-12-15; the town's breach 
 **Kept back:** nobody names the Beads; the thieves know only "a woman in a hood" paid them (Novan: each hired on his
 own, through a different go-between).
 **Thieves' look (user 2026-12-23):** all three are thieves like the gate's Hobb and Gerrit and Pelluca's Fenwick: the
-burglar walking sprite and the DR Burglar battle picture; class Robber. Names are placeholders.
+burglar walking sprite and the DR Burglar battle picture; class Robber. Names: Nima, Dago and Corzo (the user,
+2026-12-24).
 
 ## Staging (on the Agustrei Heights map as built)
 
@@ -98,15 +99,15 @@ Thieves' Pokémon: low IVs (the 10s, as Chapter 1's Bandits and the gate's thiev
 new to Dreamstone Ruination's trainers (checked 2026-12-23; Croagunk, Galarian Meowth and Galarian Linoone are taken).
 Moves are to be checked against the learnsets at the build.
 
-**1. Robber Nim** (the market cutpurse)
+**1. Robber Nima** (the market cutpurse)
 - Thievul, Lv 25, Unburden: Thief / Snarl / Quick Attack / Assurance
 - Purrloin, Lv 24, Prankster: Fake Tears / Assurance / Pursuit / Sand Attack
 
-**2. Robber Dace** (the docks fence)
+**2. Robber Dago** (the docks fence)
 - Sableye, Lv 26, Keen Eye: Fake Out / Knock Off / Shadow Sneak / Confuse Ray
 - Krokorok, Lv 25, Intimidate: Bite / Sand Tomb / Swagger / Torment
 
-**3. Robber Corvin** (the east housebreaker)
+**3. Robber Corzo** (the east housebreaker)
 - Sneasel, Lv 27, Inner Focus: Ice Shard / Metal Claw / Snarl / Agility
 - Inkay, Lv 26, Contrary: Psybeam / Pluck / Swagger / Topsy-Turvy
 - Scraggy, Lv 26, Shed Skin: Low Kick / Headbutt / Payback / Sand Attack
@@ -115,7 +116,8 @@ Moves are to be checked against the learnsets at the build.
 
 1. **The fixed order** (the market, the docks, the east houses), with Cleo handing out each lead, or the three in any
    order (the robed women would then need their own trigger by the east houses)?
-2. **The names** (Nim, Dace, Corvin; Lady Merrow, whose silver it was): placeholders.
+2. **The names:** the thieves are **Nima, Dago and Corzo** (the user, 2026-12-24). Lady Merrow, whose silver it was,
+   is still a placeholder.
 3. **The teams** above.
 4. **Where Cleo waits:** outside the guardhouse door, or inside the guardhouse (an interior the plan already wants, the
    watch's post with a cell, where the Beads member is held later)?
