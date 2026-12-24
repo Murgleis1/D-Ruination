@@ -1335,6 +1335,7 @@ EventScript_VsSeekerChargingDone::
 	.include "data/maps/PellucaAcademyClassroom/scripts.inc"
 	.include "data/maps/PellucaAcademyLounge/scripts.inc"
 	.include "data/maps/PellucaUmbraManor/scripts.inc"
+	.include "data/maps/AgustreiThulemoreManor/scripts.inc"
 	.include "data/maps/PellucaHouse1/scripts.inc"
 	.include "data/maps/PellucaHouse2/scripts.inc"
 	.include "data/maps/PellucaHouse3/scripts.inc"

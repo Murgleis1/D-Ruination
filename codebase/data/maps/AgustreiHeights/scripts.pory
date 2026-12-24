@@ -401,8 +401,8 @@ script AgustreiHeights_EventScript_GateGuard {
     end
 }
 
-// Cleo at the manor's door, until the meeting with Thulemore (the manor's interior is a later stage). Her line is the
-// user's (2026-12-23).
+// Cleo at the manor's door, until the meeting with Thulemore. Her line is the user's (2026-12-23); then she takes
+// Osrid in: the banquet hall, where the meeting plays (AgustreiThulemoreManor_EventScript_Meeting).
 script AgustreiHeights_EventScript_CleoAtManor {
     lock
     faceplayer
@@ -410,6 +410,26 @@ script AgustreiHeights_EventScript_CleoAtManor {
     msgbox(format("Lord Thulemore is with his attendants at the banquet hall. Let's go in, Master Alban."))
     closemessage
     hideportrait
+    applymovement(LOCALID_AG_CLEO_MANOR, moves(face_up))
+    waitmovement(0)
+    playse(SE_DOOR)
+    warp(MAP_AGUSTREI_THULEMORE_MANOR, 9, 13)
+    waitstate
     release
+    end
+}
+
+// The step in front of the manor's west door, before the meeting: the door stays shut (its sign's words), and Osrid
+// steps back. From the meeting on, the door opens like any other.
+script AgustreiHeights_EventScript_ManorShut {
+    if (var(VAR_DR_CH2_STATE) >= 3) {
+        end
+    }
+    lockall
+    msgbox(format("The Thulemore manor. The door is shut fast, and guarded from within."))
+    closemessage
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down))
+    waitmovement(0)
+    releaseall
     end
 }

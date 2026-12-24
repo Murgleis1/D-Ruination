@@ -13,7 +13,15 @@
   "show_map_name": true,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": null,
-  "warp_events": [],
+  "warp_events": [
+    {
+      "x": 39,
+      "y": 14,
+      "elevation": 0,
+      "dest_map": "MAP_AGUSTREI_THULEMORE_MANOR",
+      "dest_warp_id": "0"
+    }
+  ],
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(BRAVIARY)",
@@ -182,6 +190,15 @@
       "var": "VAR_TEMP_0",
       "var_value": "0",
       "script": "AgustreiHeights_EventScript_GateShut"
+    },
+    {
+      "type": "trigger",
+      "x": 39,
+      "y": 15,
+      "elevation": 3,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "AgustreiHeights_EventScript_ManorShut"
     }
   ],
   "bg_events": [
@@ -240,14 +257,6 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "AgustreiHeights_EventScript_DoorHouse"
-    },
-    {
-      "type": "sign",
-      "x": 39,
-      "y": 14,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
-      "script": "AgustreiHeights_EventScript_DoorManor"
     },
     {
       "type": "sign",

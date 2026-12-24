@@ -1290,6 +1290,28 @@ const struct Tileset gTileset_AcademyHall =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_ThulemoreManor =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_ThulemoreManor,
+    .palettes = gTilesetPalettes_ThulemoreManor,
+    .metatiles = gMetatiles_ThulemoreManor,
+    .metatileAttributes = gMetatileAttributes_ThulemoreManor,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_ThulemoreManorTiles =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_ThulemoreManorTiles,
+    .palettes = gTilesetPalettes_ThulemoreManorTiles,
+    .metatiles = gMetatiles_ThulemoreManorTiles,
+    .metatileAttributes = gMetatileAttributes_ThulemoreManorTiles,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_AgustreiHeights =
 {
     .isCompressed = TRUE,

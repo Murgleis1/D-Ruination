@@ -663,7 +663,39 @@ AgustreiHeights_EventScript_CleoAtManor::
 # 412 "data/maps/AgustreiHeights/scripts.pory"
 	hideportrait
 # 413 "data/maps/AgustreiHeights/scripts.pory"
+	applymovement LOCALID_AG_CLEO_MANOR, AgustreiHeights_EventScript_GateScene_Movement_7
+# 414 "data/maps/AgustreiHeights/scripts.pory"
+	waitmovement 0
+# 415 "data/maps/AgustreiHeights/scripts.pory"
+	playse SE_DOOR
+# 416 "data/maps/AgustreiHeights/scripts.pory"
+	warp MAP_AGUSTREI_THULEMORE_MANOR, 9, 13
+# 417 "data/maps/AgustreiHeights/scripts.pory"
+	waitstate
+# 418 "data/maps/AgustreiHeights/scripts.pory"
 	release
+	end
+
+
+AgustreiHeights_EventScript_ManorShut::
+# 425 "data/maps/AgustreiHeights/scripts.pory"
+	compare VAR_DR_CH2_STATE, 3
+	goto_if_ge AgustreiHeights_EventScript_ManorShut_2
+# 428 "data/maps/AgustreiHeights/scripts.pory"
+	lockall
+# 429 "data/maps/AgustreiHeights/scripts.pory"
+	msgbox AgustreiHeights_EventScript_DoorManor_Text_0
+# 430 "data/maps/AgustreiHeights/scripts.pory"
+	closemessage
+# 431 "data/maps/AgustreiHeights/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, AgustreiHeights_EventScript_GateShut_Movement_0
+# 432 "data/maps/AgustreiHeights/scripts.pory"
+	waitmovement 0
+# 433 "data/maps/AgustreiHeights/scripts.pory"
+	releaseall
+	end
+
+AgustreiHeights_EventScript_ManorShut_2:
 	end
 
 

@@ -2934,6 +2934,16 @@
       "blockdata_filepath": "data/layouts/PellucaUmbraManor/map.bin"
     },
     {
+      "id": "LAYOUT_AGUSTREI_THULEMORE_MANOR",
+      "name": "AgustreiThulemoreManor_Layout",
+      "width": 20,
+      "height": 22,
+      "primary_tileset": "gTileset_ThulemoreManorTiles",
+      "secondary_tileset": "gTileset_ThulemoreManor",
+      "border_filepath": "data/layouts/AgustreiThulemoreManor/border.bin",
+      "blockdata_filepath": "data/layouts/AgustreiThulemoreManor/map.bin"
+    },
+    {
       "id": "LAYOUT_PELLUCA_HOUSE_1",
       "name": "PellucaHouse1_Layout",
       "width": 19,
