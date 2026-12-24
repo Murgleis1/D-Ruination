@@ -1724,3 +1724,5 @@ static const struct SpriteFrameImage sPicTable_DrSquireM[] = { overworld_ascendi
 static const struct SpriteFrameImage sPicTable_DrCleo[] = { overworld_ascending_frames(gObjectEventPic_DrCleo, 2, 4), };
 // Sir Novan Thulemore (user 2026-12-22; MonoMyth Locke made into Novan, tools/art/novan)
 static const struct SpriteFrameImage sPicTable_DrNovan[] = { overworld_ascending_frames(gObjectEventPic_DrNovan, 2, 4), };
+// Pell, Lord Thulemore's attendant (user 2026-12-23; Crown walker 71, tools/npc/pell)
+static const struct SpriteFrameImage sPicTable_DrPell[] = { overworld_ascending_frames(gObjectEventPic_DrPell, 2, 4), };

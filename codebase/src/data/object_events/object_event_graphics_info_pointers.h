@@ -38,6 +38,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrSquireF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrSquireM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrCleo;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrNovan;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrPell;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrMinstrel;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrWitch;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DrRevenant;
@@ -495,6 +496,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DR_SQUIRE_M] = &gObjectEventGraphicsInfo_DrSquireM,
     [OBJ_EVENT_GFX_DR_CLEO] = &gObjectEventGraphicsInfo_DrCleo,
     [OBJ_EVENT_GFX_DR_NOVAN] = &gObjectEventGraphicsInfo_DrNovan,
+    [OBJ_EVENT_GFX_DR_PELL] = &gObjectEventGraphicsInfo_DrPell,
     [OBJ_EVENT_GFX_DR_BEADS_CARDINAL] = &gObjectEventGraphicsInfo_DrBeadsCardinal,
     [OBJ_EVENT_GFX_OSRID_WAVETREADER] = &gObjectEventGraphicsInfo_OsridWavetreader,
     [OBJ_EVENT_GFX_OSRID_RIDING] = &gObjectEventGraphicsInfo_OsridRiding,

@@ -126,6 +126,9 @@ $(OBJEVENTGFXDIR)/people/dr_cleo.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/dr_novan.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/dr_pell.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 $(OBJEVENTGFXDIR)/people/dr_minstrel.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
