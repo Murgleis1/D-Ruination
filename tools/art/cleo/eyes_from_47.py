@@ -3,7 +3,11 @@ instead of the brown"). The eyes of #47 are traced pixel for pixel onto Cleo (#4
 colours change:  #47 3 (black) -> 1;  5 (dark brown) -> 1 as lash/outline, DARK purple inside the iris;  7 (brown) -> 7
 (skin shadow) as lash end, LIGHT purple inside the iris;  c (grey-white) -> 10;  f (white) -> 15.
 Cleo's old eye pixels are cleared to her skin first; her hair stays in front of the new eyes.
-Slot 14 was used only by the old eye whites, so it is free for the purple."""
+Slot 14 was used only by the old eye whites, so it is free for the purple.
+User picked the plum option (2026-12-24 "Plum eyes look great on her"): iris DARK = 2 (plum), LIGHT = 14 (violet 168,104,216).
+Brows (user: "the same kinda eyebrows as #47 since she's lacking the original's nice eyelashes"): #47's two arched brows and
+the skin band around them (its rows 31-33) are grafted in above the eyes; the fringe there is trimmed back so the brows sit on
+skin as in #47 (#47 skin a -> 12, d -> 13, brow -> BROW). The lashes are no longer hidden by the fringe."""
 import os, sys
 import numpy as np
 from PIL import Image
@@ -50,6 +54,26 @@ def apply(a, src, dark, light, hair_front=True):
                 if hair_front and not om[ty, x] and a[ty, x] not in SKIN: continue   # her hair is in front
                 out[ty, x] = c
     return out
+
+# #47 brows (its coordinates): an arch over each eye
+LB = [(25, 33), (26, 33), (27, 32), (28, 32), (29, 32), (30, 33)]
+RB = [(36, 33), (37, 33), (38, 33), (37, 32), (38, 32), (39, 32), (40, 32), (41, 32), (42, 32), (43, 32)]
+BROW_REGION = ((25, 30), (35, 45)); BROW_ROWS = (31, 33)
+VIOLET = (168, 104, 216)
+
+def brows(b, src, brow=2):
+    out = b.copy()
+    for x0, x1 in BROW_REGION:
+        for y in range(BROW_ROWS[0], BROW_ROWS[1] + 1):
+            for x in range(x0, x1 + 1):
+                v = src[y, x]; ty = y + DY
+                if (x, y) in LB + RB: out[ty, x] = brow
+                elif v == 0xa: out[ty, x] = 12
+                elif v == 0xd: out[ty, x] = 13
+    return out
+
+def new_face(a, src, brow=2):
+    return brows(apply(a, src, 2, 14, hair_front=False), src, brow)
 
 def save(arr, pal, path):
     o = Image.fromarray(arr.astype(np.uint8), 'P'); o.putpalette(pal + [0] * (768 - len(pal))); o.save(path, transparency=0)
