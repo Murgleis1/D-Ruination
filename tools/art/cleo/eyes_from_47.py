@@ -78,6 +78,73 @@ def new_face(a, src, brow=2):
 def save(arr, pal, path):
     o = Image.fromarray(arr.astype(np.uint8), 'P'); o.putpalette(pal + [0] * (768 - len(pal))); o.save(path, transparency=0)
 
+MMDIR = os.path.dirname(MM)
+def mm(n): return np.array(Image.open(os.path.join(MMDIR, 'mm_%03d.png' % n)))
+
+# --- the other expressions. Each starts from the new neutral face (so the eyes are the same size and place in every
+# expression), then takes back that expression's own pixels outside the eyes (mouth, hand, shading), then its eyes:
+#   smile (a wink): #47's open left eye; the right eye is #51's closed arch (#51 = #47's happy closed-eyes portrait),
+#                   with #51's brows (a touch more arched);
+#   anger / negative: #50's eyes (= #47's with the upper lids two rows lower; a gleam on the lid), #47's brows re-angled:
+#                   anger, the inner ends down; negative, the inner ends raised.
+EYE_ZONE = (20, 30, 47, 42)          # Cleo coords x0 y0 x1 y1: an expression's own pixels are kept outside this
+RB51 = [(36, 33), (37, 33), (38, 33), (37, 32), (38, 32), (39, 32), (40, 32), (41, 32), (42, 33), (43, 33)]
+CLOSED51 = dict(box=(35, 34, 45, 39))   # #51 right eye, closed: 3/5 -> 1, 7 -> 7, a -> 12
+LB_ANGER = [(25, 32), (26, 32), (27, 32), (28, 33), (29, 33), (29, 34), (30, 34)]
+RB_ANGER = [(36, 34), (37, 34), (37, 33), (38, 33), (39, 33), (40, 32), (41, 32), (42, 32), (43, 32)]
+LB_SAD = [(25, 34), (26, 33), (27, 33), (28, 33), (29, 32), (30, 32)]
+RB_SAD = [(36, 32), (37, 32), (38, 32), (39, 32), (40, 33), (41, 33), (42, 33), (43, 34)]
+
+def brows_custom(b, src, lb, rb, brow=2):
+    out = b.copy()
+    for x0, x1 in BROW_REGION:
+        for y in range(BROW_ROWS[0], BROW_ROWS[1] + 1):
+            for x in range(x0, x1 + 1):
+                v = src[y, x]; ty = y + DY
+                if v == 0xa: out[ty, x] = 12
+                elif v == 0xd: out[ty, x] = 13
+                elif (x, y) in LB + RB + RB51: out[ty, x] = 12      # #47's own brow pixels become skin first
+    for x, y in lb + rb: out[y + DY, x] = brow
+    return out
+
+def eyes_only(a, src, which=(0, 1)):
+    """apply() for chosen eyes only (0 left, 1 right), on an already cleared face."""
+    global EYES
+    keep = EYES; EYES = [keep[i] for i in which]
+    try: return apply(a, src, 2, 14, hair_front=False)
+    finally: EYES = keep
+
+def cleared(a):
+    """Cleo's neutral face with the old eyes cleared to skin (apply() with no eyes)."""
+    global EYES
+    keep = EYES; EYES = []
+    try: return apply(a, None, 2, 14)
+    finally: EYES = keep
+
+def closed_right(b, src):
+    out = b.copy(); x0, y0, x1, y1 = CLOSED51['box']
+    for y in range(y0, y1 + 1):
+        for x in range(x0, x1 + 1):
+            c = {3: 1, 5: 1, 7: 7, 0xa: 12}.get(int(src[y, x]))
+            if c is not None: out[y + DY, x] = c
+    return out
+
+def own_pixels(face, expr, neutral):
+    out = face.copy(); x0, y0, x1, y1 = EYE_ZONE
+    m = expr != neutral; m[y0:y1 + 1, x0:x1 + 1] = False
+    out[m] = expr[m]; return out
+
+def expression(kind, expr, neutral):
+    s47 = mm(47)
+    if kind == 'smile':
+        f = cleared(neutral); f = eyes_only(f, s47, (0,)); f = closed_right(f, mm(51))
+        f = brows_custom(f, mm(51), LB, RB51)
+    elif kind in ('anger', 'negative'):
+        s50 = mm(50); f = eyes_only(cleared(neutral), s50)
+        lb, rb = (LB_ANGER, RB_ANGER) if kind == 'anger' else (LB_SAD, RB_SAD)
+        f = brows_custom(f, s50, lb, rb)
+    return own_pixels(f, expr, neutral)
+
 REF = os.path.join(ROOT, 'assets/cleo_reference/')
 DONE = {222: 'neutral', 223: 'positive'}      # approved; positive has neutral's eyes
 
