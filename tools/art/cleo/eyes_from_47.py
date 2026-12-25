@@ -78,5 +78,16 @@ def new_face(a, src, brow=2):
 def save(arr, pal, path):
     o = Image.fromarray(arr.astype(np.uint8), 'P'); o.putpalette(pal + [0] * (768 - len(pal))); o.save(path, transparency=0)
 
+REF = os.path.join(ROOT, 'assets/cleo_reference/')
+DONE = {222: 'neutral', 223: 'positive'}      # approved; positive has neutral's eyes
+
+def main():
+    src = np.array(Image.open(MM))
+    for n in DONE:
+        im = Image.open(REF + 'cleo_circlet2_%d.png' % n); pal = im.getpalette()[:48]
+        pal[14 * 3:14 * 3 + 3] = VIOLET
+        save(new_face(np.array(im), src), pal, REF + 'cleo_circlet3_%d.png' % n)
+        print('wrote cleo_circlet3_%d.png' % n)
+
 if __name__ == '__main__':
-    pass
+    main()

@@ -38,7 +38,8 @@ def pngs():
     copy_indexed('cleo_p4_front.png', 'graphics/trainers/front_pics/dr_cleo.png')
     copy_indexed('cleo_p6_back.png', 'graphics/trainers/back_pics/dr_cleo.png')
     for _, camel, n in PORTRAITS:
-        copy_indexed('cleo_circlet2_%d.png' % n, 'graphics/portraits/cleo_%s.png' % camel.lower(), bg=[255, 0, 255])
+        v3 = 'cleo_circlet3_%d.png' % n     # #47's eyes and brows (eyes_from_47.py), where done
+        copy_indexed(v3 if os.path.exists(os.path.join(A, v3)) else 'cleo_circlet2_%d.png' % n, 'graphics/portraits/cleo_%s.png' % camel.lower(), bg=[255, 0, 255])
 
 
 def main():
