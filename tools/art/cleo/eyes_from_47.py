@@ -150,12 +150,19 @@ REF = os.path.join(ROOT, 'assets/cleo_reference/')
 DONE = {222: 'neutral', 223: 'positive'}      # approved; positive has neutral's eyes
 OTHERS = {225: 'smile', 227: 'anger', 229: 'negative'}   # approved 2026-12-25 ("the new ones are all perfect")
 
+# Neutral's mouth made a straight line (user 2026-12-25: "flatten it more as a straight line"): the three mid-tone
+# pixels that turned its right end up are skin again, which leaves the mouth her negative portrait already has.
+NEUTRAL_MOUTH = [(39, 48), (37, 49), (38, 49)]   # -> 13
+
 def main():
     src = np.array(Image.open(MM))
     for n in DONE:
         im = Image.open(REF + 'cleo_circlet2_%d.png' % n); pal = im.getpalette()[:48]
         pal[14 * 3:14 * 3 + 3] = VIOLET
-        save(new_face(np.array(im), src), pal, REF + 'cleo_circlet3_%d.png' % n)
+        f = new_face(np.array(im), src)
+        if n == 222:
+            for x, y in NEUTRAL_MOUTH: f[y, x] = 13
+        save(f, pal, REF + 'cleo_circlet3_%d.png' % n)
         print('wrote cleo_circlet3_%d.png' % n)
     neu = np.array(Image.open(REF + 'cleo_circlet2_222.png'))
     for n, kind in OTHERS.items():
