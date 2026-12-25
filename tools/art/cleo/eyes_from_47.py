@@ -148,6 +148,7 @@ def expression(kind, expr, neutral):
 
 REF = os.path.join(ROOT, 'assets/cleo_reference/')
 DONE = {222: 'neutral', 223: 'positive'}      # approved; positive has neutral's eyes
+OTHERS = {225: 'smile', 227: 'anger', 229: 'negative'}   # approved 2026-12-25 ("the new ones are all perfect")
 
 def main():
     src = np.array(Image.open(MM))
@@ -156,6 +157,12 @@ def main():
         pal[14 * 3:14 * 3 + 3] = VIOLET
         save(new_face(np.array(im), src), pal, REF + 'cleo_circlet3_%d.png' % n)
         print('wrote cleo_circlet3_%d.png' % n)
+    neu = np.array(Image.open(REF + 'cleo_circlet2_222.png'))
+    for n, kind in OTHERS.items():
+        im = Image.open(REF + 'cleo_circlet2_%d.png' % n); pal = im.getpalette()[:48]
+        pal[14 * 3:14 * 3 + 3] = VIOLET
+        save(expression(kind, np.array(im), neu), pal, REF + 'cleo_circlet3_%d.png' % n)
+        print('wrote cleo_circlet3_%d.png (%s)' % (n, kind))
 
 if __name__ == '__main__':
     main()
