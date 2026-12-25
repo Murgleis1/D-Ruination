@@ -235,7 +235,7 @@ AgustreiHeights_EventScript_GateScene_1:
 # 160 "data/maps/AgustreiHeights/scripts.pory"
 	waitmovement 0
 # 163 "data/maps/AgustreiHeights/scripts.pory"
-	showportrait PORTRAIT_CLEO, PORTRAIT_EXPR_ANGER
+	showportrait PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL
 # 164 "data/maps/AgustreiHeights/scripts.pory"
 	speakername AgustreiHeights_EventScript_GateScene_Text_0
 # 165 "data/maps/AgustreiHeights/scripts.pory"

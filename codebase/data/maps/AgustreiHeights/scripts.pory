@@ -160,7 +160,7 @@ script AgustreiHeights_EventScript_GateScene {
     waitmovement(0)
 
     // B4, B5
-    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_ANGER)
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
     speakername("???")
     msgbox(format("There is nowhere left to run! You there, by the gate! Are you a trainer?"))
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
