@@ -86,7 +86,8 @@ def mm(n): return np.array(Image.open(os.path.join(MMDIR, 'mm_%03d.png' % n)))
 #   smile (a wink): #47's open left eye; the right eye is #51's closed arch (#51 = #47's happy closed-eyes portrait),
 #                   with #51's brows (a touch more arched);
 #   anger / negative: #50's eyes (= #47's with the upper lids two rows lower; a gleam on the lid), #47's brows re-angled:
-#                   anger, the inner ends down; negative, the inner ends raised.
+#                   negative, the inner ends raised. The ANGER slot holds her unimpressed look (user 2026-12-25:
+#                   "unimpressed is probably right"), so it takes #50 exactly, brows unchanged.
 EYE_ZONE = (20, 30, 47, 42)          # Cleo coords x0 y0 x1 y1: an expression's own pixels are kept outside this
 RB51 = [(36, 33), (37, 33), (38, 33), (37, 32), (38, 32), (39, 32), (40, 32), (41, 32), (42, 33), (43, 33)]
 CLOSED51 = dict(box=(35, 34, 45, 39))   # #51 right eye, closed: 3/5 -> 1, 7 -> 7, a -> 12
@@ -141,7 +142,7 @@ def expression(kind, expr, neutral):
         f = brows_custom(f, mm(51), LB, RB51)
     elif kind in ('anger', 'negative'):
         s50 = mm(50); f = eyes_only(cleared(neutral), s50)
-        lb, rb = (LB_ANGER, RB_ANGER) if kind == 'anger' else (LB_SAD, RB_SAD)
+        lb, rb = (LB, RB) if kind == 'anger' else (LB_SAD, RB_SAD)   # anger slot = her unimpressed look (user): #50 as is
         f = brows_custom(f, s50, lb, rb)
     return own_pixels(f, expr, neutral)
 
