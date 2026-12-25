@@ -1,0 +1,58 @@
+"""Cleo's portraits, new eyes (user 2026-12-24: "I like this girls' eyes" = MonoMyth #47; "give her purple-coloured eyes
+instead of the brown"). The eyes of #47 are traced pixel for pixel onto Cleo (#47 (x,y) -> Cleo (x, y+DY)); only the
+colours change:  #47 3 (black) -> 1;  5 (dark brown) -> 1 as lash/outline, DARK purple inside the iris;  7 (brown) -> 7
+(skin shadow) as lash end, LIGHT purple inside the iris;  c (grey-white) -> 10;  f (white) -> 15.
+Cleo's old eye pixels are cleared to her skin first; her hair stays in front of the new eyes.
+Slot 14 was used only by the old eye whites, so it is free for the purple."""
+import os, sys
+import numpy as np
+from PIL import Image
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.join(HERE, '../../../')
+MM = os.environ.get('MM47', '/tmp/mmp/mm_047.png')
+DY = 1
+# #47 coordinates
+EYES = [dict(box=(24, 34, 30, 40), iris=(25, 35, 27, 39), skip=[(24, y) for y in range(37, 41)]),
+        dict(box=(37, 34, 44, 40), iris=(37, 35, 40, 39), skip=[])]
+# Cleo's old eye pixels (Cleo coordinates): row -> x range
+OLD = {36: [(24, 28), (37, 45)], 37: [(24, 31), (36, 45)], 38: [(25, 31), (36, 45)], 39: [(25, 30), (38, 45)],
+       40: [(25, 29), (38, 45)], 41: [(40, 44)]}
+SKIN = (7, 12, 13)
+
+def old_mask():
+    m = np.zeros((80, 80), bool)
+    for y, rs in OLD.items():
+        for x0, x1 in rs: m[y, x0:x1 + 1] = True
+    return m
+
+def apply(a, src, dark, light, hair_front=True):
+    out = a.copy(); om = old_mask()
+    # 1. clear the old eyes to the skin beside them (the nearest skin pixel in the row, outside the old eyes)
+    for y, x in zip(*np.where(om)):
+        best = None
+        for d in range(1, 12):
+            for xx in (x - d, x + d):
+                if 0 <= xx < 80 and not om[y, xx] and a[y, xx] in (12, 13):
+                    best = a[y, xx]; break
+            if best is not None: break
+        out[y, x] = best if best is not None else 12
+    # 2. the new eyes
+    for e in EYES:
+        x0, y0, x1, y1 = e['box']; ix0, iy0, ix1, iy1 = e['iris']
+        for y in range(y0, y1 + 1):
+            for x in range(x0, x1 + 1):
+                if (x, y) in e['skip']: continue
+                v = src[y, x]; iris = ix0 <= x <= ix1 and iy0 <= y <= iy1
+                if v in (0xa, 0xd): continue                      # #47's skin: Cleo's skin stays
+                c = {3: 1, 5: dark if iris else 1, 7: light if iris else 7, 0xc: 10, 0xf: 15}.get(int(v))
+                if c is None: continue
+                ty = y + DY
+                if hair_front and not om[ty, x] and a[ty, x] not in SKIN: continue   # her hair is in front
+                out[ty, x] = c
+    return out
+
+def save(arr, pal, path):
+    o = Image.fromarray(arr.astype(np.uint8), 'P'); o.putpalette(pal + [0] * (768 - len(pal))); o.save(path, transparency=0)
+
+if __name__ == '__main__':
+    pass
