@@ -1,7 +1,8 @@
-# Chapter 2: the three thieves (DRAFT for the user's approval)
+# Chapter 2: the three thieves (APPROVED 2026-12-26)
 
-Claude, 2026-12-23 (user: "go ahead and set it up", after the meeting with Thulemore). Nothing below is final until
-the user approves it; nothing is built yet.
+Claude, 2026-12-23 (user: "go ahead and set it up", after the meeting with Thulemore). The lines are the user's
+revision (2026-12-26) with Claude's fixes marked [fix]; the user: "Fix it all and start building". Cleo waits outside
+the guardhouse door (no answer to question 4, so the draft's default). The order is fixed; Lady Merrow is her name.
 
 **The beat (docs/ch2_plan.md, the first half of Chapter 2, beat 4):** "Three thieves, fought by Osrid alone with Cleo
 as backup. After the third arrest they spy two robed women leaving a noble house for the bridge to the shantytown."
@@ -35,62 +36,68 @@ burglar walking sprite and the DR Burglar battle picture; class Robber. Names: N
 
 ## G. Cleo at the guardhouse
 
-- **G1 Cleo:** "Master Alban, you came. The watch has three fresh reports from this morning alone, and every one of
-  them in broad daylight."
-- **G2 Cleo:** "A cutpurse working the stalls in the market, a fence selling stolen plate down on the docks, and a
-  break-in at the houses by the east bridge."
+- **G1 Cleo:** "Rainhawk! You came. The watch has three fresh reports from this morning alone, and every one of them
+  in broad daylight."
+- **G2 Cleo:** "A cutpurse was seen working the stalls in the market, and a fence selling stolen plate down on the
+  docks... and then a break-in at the houses by the east bridge, on top of it all!" [fix: "plus" and the second "was
+  seen"]
 - **G3 Cleo:** "We take them one at a time, starting with the market. You corner him, and I will be right behind you
   with a Squire to clap him in irons."
-- **G4 Nomad:** "Understood."
-- **Spoken to again (before each thief), Cleo:** the market: "The market first, Master Alban. West of the square, among
-  the stalls." The docks: "The docks next. Take the stairs down past the houses on the south side." The east houses:
-  "The houses by the east bridge. Mind yourself with this one."
+- **G4 Nomad:** "Understood. A sound stratagem." [fix: "solid"]
+- **Spoken to again (before each thief), Cleo:** the market: "So, the market first. West of the square, among the
+  stalls." The docks: "The docks next. Take the stairs down past the houses on the south side." The east houses: "The
+  houses by the east bridge. Mind yourself with this one."
 
 ## 1. The market: the cutpurse
 
 - **M1 Robber:** "Eh? I'm only browsing, mask. A man can browse, can't he?"
-- **M2 Nomad:** "Then empty your sleeves."
+- **M2 Nomad:** "Then you will not mind emptying your sleeves." [fix: no "if"]
 - **M3 Robber:** "...Blast it all!"
 - *(The battle.)* **Defeat line:** "Quick hands, slow Pokémon. The story of my life."
 - *(Cleo runs up with a Squire.)*
 - **M4 Cleo:** "Well caught! Four purses up one sleeve and a lady's brooch up the other. Squire, take him to the
   guardhouse."
-- **M5 Cleo:** "The docks next, Master Alban. The fence works the boardwalk by the crates, and he sells to anyone who
-  doesn't ask questions."
+- **Squire:** "At once, Dame Claiomh!" [fix: as the Squires address her at the gate] *(The Squire leads the cutpurse
+  away.)*
+- **M5 Cleo:** "The docks next, Master Alban. The fence works the boardwalk by the crates, and he is likely assisting
+  the other thieves with their own stolen wares as well." [fix: "fares"]
 
 ## 2. The docks: the fence
 
-- **D1 Robber:** "Silver plate, as fine as any in the capital, at half the price. No questions asked, and none
-  answered."
-- **D2 Nomad:** "One question. Whose plate is it?"
-- **D3 Robber:** "Not yours, and that's all you need to know!"
+- **D1 Robber:** "Silver plates, as fine as any in the capital. Half price for a full set. What say you two?"
+- **D2 Nomad:** "One question. Where did you come by these plates?" [fix: the closing quote; "actually get"]
+- **D3 Robber:** "You question my wares? Then a brawl is what you'll get!"
 - *(The battle.)* **Defeat line:** "I only sell it, I never steal it! Doesn't that count for something?"
 - *(Cleo runs up with a Squire.)*
-- **D4 Cleo:** "Lady Merrow's silver, every last spoon of it. She will be delighted, and quite insufferable about it.
-  Squire, if you please."
-- **D5 Cleo:** "One report left: a break-in at the houses by the east bridge. Mind yourself, Master Alban. They say this
-  one fights back."
+- **D4 Cleo:** "Lady Merrow's silver plates, unless I am much mistaken. She will be delighted they have been
+  recovered, but will be quite insufferable about it nevertheless. Squire, if you please." [fix: "huh"]
+- *(The Squire leads the fence away.)*
+- **D5 Cleo:** "One incident left: a break-in at the houses by the east bridge. Mind yourself, Master Alban. By the
+  watch's reports, this one is stronger than the rest." [fix: "based on what I've read here"]
 
 ## 3. The east houses: the housebreaker
 
-- **E1 Robber:** "Back off, mask. I've been paid for this job, and I mean to finish it."
+- **E1 Robber:** "Back off, freak. I've been paid for this job, and I mean to finish it."
 - **E2 Nomad:** "Paid by whom?"
 - **E3 Robber:** "By someone who pays better than your lord! Enough talk!"
 - *(The battle.)* **Defeat line:** "All right, all right! A woman in a hood paid me. That's all I know, I swear it!"
 - *(Cleo runs up with a Squire.)*
-- **E4 Cleo:** "A woman in a hood. That makes three thieves now who have told us the very same thing. Squire, take him
-  away."
+- **E4 Cleo:** "A woman in a hood. The other two told the watch the very same thing. Squire, take him away." [fix: only
+  this thief says it on screen]
+- *(The Squire leads the housebreaker away.)*
 
 ## 4. The robed women
 
 - *(The door of the house opens. Two women in long hooded robes step out, look about, and walk east over the bridge.)*
 - **R1 Cleo:** "Master Alban, look there. By the door."
-- **R2 Nomad:** "Two of them. Robed."
-- **R3 Cleo:** "That house was robbed four days ago. What business could they have there now?"
-- **R4 Cleo:** "They are making for the East End. Nobody goes there who has any choice in the matter."
+- **R2 Nomad:** "Two of them, hooded and robed. Just as the thieves described." [fix: "Furtheremore"; shorter]
+- **R3 Cleo:** "...That house was ransacked four days ago. What business could they have there now?"
+- *(Osrid and Cleo watch them leave.)*
+- **R4 Cleo:** "They are making for the East End. Nobody goes there save those who live there... or those up to no
+  good." [fix: "an actual resident"]
 - **R5 Nomad:** "Then we follow them."
-- **R6 Cleo:** "Quietly, then. There is a hole in the old wall past the bridge, and it is the only way in. I will meet
-  you there."
+- **R6 Cleo:** "Quietly. There is a hole in the old wall past the bridge, and it is the only way in. I will meet you
+  there."
 - *(Cleo walks off east over the bridge. Beat 5, the East End, starts at the breach.)*
 
 ## The thieves' teams (the user's species, 2026-12-24: "Nima would have Fearow and Sandshrew, Dacob ... Sableye and
@@ -116,14 +123,10 @@ learnsets, 2026-12-24).
   might send in (Psychic; Ghost for other Psychic-types; Rock for Flying, Fire and Bug; Ice for Grass, Dragon and Ground).
   Thick Fat halves Fire and Ice damage.
 
-## Questions for the user
+## Answers (2026-12-26)
 
-1. **The fixed order** (the market, the docks, the east houses), with Cleo handing out each lead, or the three in any
-   order (the robed women would then need their own trigger by the east houses)?
-2. **The names:** the thieves are **Nima, Dacob and Corzo** (the user, 2026-12-24). Lady Merrow, whose silver it was,
-   is still a placeholder.
-3. **The teams:** the user's species (2026-12-24); the levels, abilities and moves above are Claude's, for the user to
-   check.
-4. **Where Cleo waits:** outside the guardhouse door, or inside the guardhouse (an interior the plan already wants, the
-   watch's post with a cell, where the Beads member is held later)?
-5. **The end:** Cleo goes ahead to the breach and waits; beat 5 (the East End) is next to draft.
+1. The order is fixed: the market, the docks, the east houses.
+2. Names: Nima, Dacob, Corzo; Lady Merrow.
+3. The teams as above.
+4. Cleo waits outside the guardhouse door.
+5. Beat 5 (the East End) is next to draft.
