@@ -402,7 +402,11 @@
 #define TRAINER_DR_GATE_ROBBER_HOBB          288  // the north gate, the partner battle (with Gerrit)
 #define TRAINER_DR_GATE_ROBBER_GERRIT        289
 #define TRAINER_DR_CLEO_BANQUET              290  // the friendly fight at Thulemore's banquet (her own music: MUS_DR_VS_CLEO)
-#define TRAINERS_COUNT                      291
+// the three thieves (user 2026-12-26; docs/ch2_three_thieves_draft.md): Osrid alone, Cleo as backup
+#define TRAINER_DR_ROBBER_NIMA               291  // the market cutpurse
+#define TRAINER_DR_ROBBER_DACOB              292  // the docks fence
+#define TRAINER_DR_ROBBER_CORZO              293  // the east housebreaker
+#define TRAINERS_COUNT                      294
 #define MAX_TRAINERS_COUNT                  1024 // Dreamstone Ruination (user 2026-11-27): raised from 864; old saves need not load
 #define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)
 

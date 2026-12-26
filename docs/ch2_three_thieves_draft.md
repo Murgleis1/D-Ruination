@@ -123,6 +123,27 @@ learnsets, 2026-12-24).
   might send in (Psychic; Ghost for other Psychic-types; Rock for Flying, Fire and Bug; Ice for Grass, Dragon and Ground).
   Thick Fat halves Fire and Ice damage.
 
+## Built (2026-12-26)
+
+- **Trainers** (`include/constants/opponents.h`, `src/data/trainers.party`): `TRAINER_DR_ROBBER_NIMA` 291,
+  `TRAINER_DR_ROBBER_DACOB` 292, `TRAINER_DR_ROBBER_CORZO` 293 (class Robber, DR Burglar picture, suspicious music,
+  the teams above). Each is a story battle: a loss heals the party and the thief stays to be fought again.
+- **Agustrei Heights objects:** 11 Cleo at the guardhouse (13,12), states 3-6; 12 Nima (13,23) state 4; 13 Dacob
+  (23,49) state 5; 14 Corzo (49,33) state 6; 15-16 the robed women (`OBJ_EVENT_GFX_DR_BEADS_F`), only in their scene.
+  The run-ups reuse the gate scene's Cleo (4) and Squires (5, 6), moved with `setobjectxyperm`.
+- **Staging:** after each win Osrid steps round to a set place (the market (13,24), the docks (23,50), the east houses
+  (50,33)); Cleo and a Squire run up (from the east along the market lane; from the west along the boardwalk; from the
+  west along the street); the Squire leads the thief away; Cleo gives the next lead and goes. At the east houses he and
+  Cleo stand back at (47,35) and (46,35); the women come out of the door at (49,32), stand looking about through R1-R3
+  (clear of the portraits), then walk east over the bridge; after R4-R6 Cleo follows them east. State 7: Cleo gone
+  from the guardhouse.
+- **Portraits:** G1 positive, the rest of Cleo's lines neutral, except M4 positive, D4 smile, E4 and R3 negative.
+- **Playtest:** `tools/playtest/three_thieves_walk.py`: ALL OK (the briefing; Cleo's repeat lines; a loss to Nima and
+  the retry; the three wins from three different sides; the robed women; a reload). Shots:
+  `assets/agustrei_reference/ingame_thieves.png`. ROM 85.61% (about 4,716 KB free).
+- **Still to come:** beat 5, the East End (the breach at (68,30) is still a sign). The north gate's guards still say
+  it is shut "until these thieves are caught"; whether it opens now is for the user.
+
 ## Answers (2026-12-26)
 
 1. The order is fixed: the market, the docks, the east houses.

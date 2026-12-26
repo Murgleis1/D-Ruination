@@ -12504,3 +12504,78 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Quick Attack
 - Bulldoze
 - Double Kick
+
+=== TRAINER_DR_ROBBER_NIMA ===
+Name: Nima
+Class: Robber
+Pic: DR Burglar
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+Fearow
+Level: 25
+Ability: Keen Eye
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Drill Run
+- Aerial Ace
+- Assurance
+- Take Down
+
+Sandshrew
+Level: 24
+Ability: Sand Veil
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Fury Swipes
+- Bulldoze
+- Rapid Spin
+- Sand Attack
+
+
+=== TRAINER_DR_ROBBER_DACOB ===
+Name: Dacob
+Class: Robber
+Pic: DR Burglar
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+Sableye
+Level: 26
+Ability: Keen Eye
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Fake Out
+- Shadow Sneak
+- Night Shade
+- Fury Swipes
+
+Onix
+Level: 26
+Ability: Sturdy
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Rock Slide
+- Dragon Breath
+- Smack Down
+- Screech
+
+
+=== TRAINER_DR_ROBBER_CORZO ===
+Name: Corzo
+Class: Robber
+Pic: DR Burglar
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+Grumpig @ Choice Specs
+Level: 28
+Ability: Thick Fat
+IVs: 22 HP / 20 Atk / 22 Def / 24 SpA / 22 SpD / 20 Spe
+- Psyshock
+- Shadow Ball
+- Power Gem
+- Icy Wind
+

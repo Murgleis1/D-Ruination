@@ -11,6 +11,12 @@ raw `
     .set LOCALID_AG_GUARD_E, 8
     .set LOCALID_AG_GUARD_W, 9
     .set LOCALID_AG_CLEO_MANOR, 10  // Cleo waiting at the manor's door after the scene
+    .set LOCALID_AG_CLEO_GUARD, 11  // the three thieves (docs/ch2_three_thieves_draft.md, approved 2026-12-26)
+    .set LOCALID_AG_NIMA, 12
+    .set LOCALID_AG_DACOB, 13
+    .set LOCALID_AG_CORZO, 14
+    .set LOCALID_AG_ROBED_A, 15
+    .set LOCALID_AG_ROBED_B, 16
 `
 
 mapscripts AgustreiHeights_MapScripts {
@@ -31,6 +37,21 @@ mapscripts AgustreiHeights_MapScripts {
         if (var(VAR_DR_CH2_STATE) != 2) {
             setflag(FLAG_TEMP_18)
         }
+        // the three thieves: Cleo waits at the guardhouse from the meeting until the third arrest; one thief at a time,
+        // in the fixed order; the robed women only in their scene
+        if (var(VAR_DR_CH2_STATE) < 3 || var(VAR_DR_CH2_STATE) > 6) {
+            setflag(FLAG_TEMP_19)
+        }
+        if (var(VAR_DR_CH2_STATE) != 4) {
+            setflag(FLAG_TEMP_1A)
+        }
+        if (var(VAR_DR_CH2_STATE) != 5) {
+            setflag(FLAG_TEMP_1B)
+        }
+        if (var(VAR_DR_CH2_STATE) != 6) {
+            setflag(FLAG_TEMP_1C)
+        }
+        setflag(FLAG_TEMP_1D)
     }
 }
 
@@ -430,6 +451,329 @@ script AgustreiHeights_EventScript_ManorShut {
     closemessage
     applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down))
     waitmovement(0)
+    releaseall
+    end
+}
+
+// =====================================================================================================================
+// The three thieves (Chapter 2, beat 4; docs/ch2_three_thieves_draft.md, the user's lines, approved 2026-12-26).
+// VAR_DR_CH2_STATE: 3 the meeting done, 4 briefed, 5 the market done, 6 the docks done, 7 the east houses done and the
+// robed women seen. Osrid fights each thief alone (a story battle: a loss heals the party and the thief stays); Cleo
+// runs up with a Squire after each win (the gate scene's Cleo and Squires, moved by setobjectxyperm).
+// =====================================================================================================================
+
+script AgustreiHeights_EventScript_CleoGuardhouse {
+    lock
+    faceplayer
+    if (var(VAR_DR_CH2_STATE) == 3) {
+        showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_POSITIVE)
+        msgbox(format("Rainhawk! You came. The watch has three fresh reports from this morning alone, and every one of them in broad daylight."))
+        showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
+        msgbox(format("A cutpurse was seen working the stalls in the market, and a fence selling stolen plate down on the docks... and then a break-in at the houses by the east bridge, on top of it all!"))
+        msgbox(format("We take them one at a time, starting with the market. You corner him, and I will be right behind you with a Squire to clap him in irons."))
+        showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+        speakername("Nomad")
+        msgbox(format("Understood. A sound stratagem."))
+        closemessage
+        hideportrait
+        speakername(NULL)
+        setvar(VAR_DR_CH2_STATE, 4)
+        clearflag(FLAG_TEMP_1A)
+    } else {
+        showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
+        if (var(VAR_DR_CH2_STATE) == 4) {
+            msgbox(format("So, the market first. West of the square, among the stalls."))
+        } elif (var(VAR_DR_CH2_STATE) == 5) {
+            msgbox(format("The docks next. Take the stairs down past the houses on the south side."))
+        } else {
+            msgbox(format("The houses by the east bridge. Mind yourself with this one."))
+        }
+        closemessage
+        hideportrait
+    }
+    release
+    end
+}
+
+// A loss to a thief: the party healed, the thief stays to be fought again.
+script AgustreiHeights_EventScript_ThiefRetry {
+    fadescreen(FADE_TO_BLACK)
+    special(HealPlayerParty)
+    fadescreen(FADE_FROM_BLACK)
+    releaseall
+    end
+}
+
+// ---- 1. The market: the cutpurse (Robber Nima) at (13,23); Osrid ends at (13,24) ----
+script AgustreiHeights_EventScript_Nima {
+    lockall
+    faceplayer
+    speakername("Robber")
+    msgbox(format("Eh? I'm only browsing, mask. A man can browse, can't he?"))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("Then you will not mind emptying your sleeves."))
+    hideportrait
+    speakername("Robber")
+    msgbox(format("...Blast it all!"))
+    closemessage
+    speakername(NULL)
+    setflag(FLAG_DR_STORY_BATTLE)
+    cleartrainerflag(TRAINER_DR_ROBBER_NIMA)
+    trainerbattle_no_intro(TRAINER_DR_ROBBER_NIMA, "Quick hands, slow Pokémon. The story of my life.")
+    clearflag(FLAG_DR_STORY_BATTLE)
+    lockall
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) != B_OUTCOME_WON) {
+        goto(AgustreiHeights_EventScript_ThiefRetry)
+    }
+    hidefollower
+    // Osrid steps round to the south of him
+    getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+    if (var(VAR_TEMP_0) == 12) {
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down walk_right face_up))
+    } elif (var(VAR_TEMP_0) == 14) {
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down walk_left face_up))
+    } else {
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
+    }
+    applymovement(LOCALID_AG_NIMA, moves(face_down))
+    waitmovement(0)
+    setvar(VAR_TEMP_0, 0)
+    setvar(VAR_TEMP_1, 0)
+    // Cleo and a Squire run up the lane from the east
+    setobjectxyperm(LOCALID_AG_CLEO, 22, 24)
+    setobjectxyperm(LOCALID_AG_SQUIRE_M, 22, 23)
+    clearflag(FLAG_TEMP_13)
+    clearflag(FLAG_TEMP_15)
+    addobject(LOCALID_AG_CLEO)
+    addobject(LOCALID_AG_SQUIRE_M)
+    applymovement(LOCALID_AG_CLEO, moves(walk_fast_left * 8 face_left))
+    applymovement(LOCALID_AG_SQUIRE_M, moves(walk_fast_left * 8 face_left))
+    waitmovement(0)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_right))
+    waitmovement(0)
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_POSITIVE)
+    msgbox(format("Well caught! Four purses up one sleeve and a lady's brooch up the other. Squire, take him to the guardhouse."))
+    closemessage
+    hideportrait
+    speakername("Squire")
+    msgbox(format("At once, Dame Claiomh!"))
+    closemessage
+    speakername(NULL)
+    applymovement(LOCALID_AG_SQUIRE_M, moves(walk_right * 9))
+    applymovement(LOCALID_AG_NIMA, moves(face_right delay_16 walk_right * 9))
+    waitmovement(0)
+    removeobject(LOCALID_AG_SQUIRE_M)
+    removeobject(LOCALID_AG_NIMA)
+    setflag(FLAG_TEMP_15)
+    setflag(FLAG_TEMP_1A)
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
+    msgbox(format("The docks next, Master Alban. The fence works the boardwalk by the crates, and he is likely assisting the other thieves with their own stolen wares as well."))
+    closemessage
+    hideportrait
+    applymovement(LOCALID_AG_CLEO, moves(walk_right * 8))
+    waitmovement(0)
+    removeobject(LOCALID_AG_CLEO)
+    setflag(FLAG_TEMP_13)
+    setvar(VAR_DR_CH2_STATE, 5)
+    clearflag(FLAG_TEMP_1B)
+    releaseall
+    end
+}
+
+// ---- 2. The docks: the fence (Robber Dacob) at (23,49); Osrid ends at (23,50) ----
+script AgustreiHeights_EventScript_Dacob {
+    lockall
+    faceplayer
+    speakername("Robber")
+    msgbox(format("Silver plates, as fine as any in the capital. Half price for a full set. What say you two?"))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("One question. Where did you come by these plates?"))
+    hideportrait
+    speakername("Robber")
+    msgbox(format("You question my wares? Then a brawl is what you'll get!"))
+    closemessage
+    speakername(NULL)
+    setflag(FLAG_DR_STORY_BATTLE)
+    cleartrainerflag(TRAINER_DR_ROBBER_DACOB)
+    trainerbattle_no_intro(TRAINER_DR_ROBBER_DACOB, "I only sell it, I never steal it! Doesn't that count for something?")
+    clearflag(FLAG_DR_STORY_BATTLE)
+    lockall
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) != B_OUTCOME_WON) {
+        goto(AgustreiHeights_EventScript_ThiefRetry)
+    }
+    hidefollower
+    getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+    if (var(VAR_TEMP_0) == 22) {
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down walk_right face_up))
+    } elif (var(VAR_TEMP_0) == 24) {
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down walk_left face_up))
+    } else {
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
+    }
+    applymovement(LOCALID_AG_DACOB, moves(face_down))
+    waitmovement(0)
+    setvar(VAR_TEMP_0, 0)
+    setvar(VAR_TEMP_1, 0)
+    // Cleo and a Squire run along the boardwalk from the west (from the stairs)
+    setobjectxyperm(LOCALID_AG_SQUIRE_F, 15, 49)
+    setobjectxyperm(LOCALID_AG_CLEO, 14, 49)
+    clearflag(FLAG_TEMP_14)
+    clearflag(FLAG_TEMP_13)
+    addobject(LOCALID_AG_SQUIRE_F)
+    addobject(LOCALID_AG_CLEO)
+    applymovement(LOCALID_AG_SQUIRE_F, moves(walk_fast_right * 7 face_right))
+    applymovement(LOCALID_AG_CLEO, moves(walk_fast_right * 7 walk_fast_down walk_fast_right face_right))
+    waitmovement(0)
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_left))
+    waitmovement(0)
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_SMILE)
+    msgbox(format("Lady Merrow's silver plates, unless I am much mistaken. She will be delighted they have been recovered, but will be quite insufferable about it nevertheless. Squire, if you please."))
+    closemessage
+    hideportrait
+    applymovement(LOCALID_AG_SQUIRE_F, moves(walk_left * 8))
+    applymovement(LOCALID_AG_DACOB, moves(face_left delay_16 walk_left * 8))
+    waitmovement(0)
+    removeobject(LOCALID_AG_SQUIRE_F)
+    removeobject(LOCALID_AG_DACOB)
+    setflag(FLAG_TEMP_14)
+    setflag(FLAG_TEMP_1B)
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
+    msgbox(format("One incident left: a break-in at the houses by the east bridge. Mind yourself, Master Alban. By the watch's reports, this one is stronger than the rest."))
+    closemessage
+    hideportrait
+    applymovement(LOCALID_AG_CLEO, moves(walk_left walk_up walk_left * 7))
+    waitmovement(0)
+    removeobject(LOCALID_AG_CLEO)
+    setflag(FLAG_TEMP_13)
+    setvar(VAR_DR_CH2_STATE, 6)
+    clearflag(FLAG_TEMP_1C)
+    releaseall
+    end
+}
+
+// ---- 3. The east houses: the housebreaker (Robber Corzo) at (49,33), by the door at (49,32); Osrid ends at (50,33),
+// then he and Cleo stand back at (47,35) and (46,35), and the robed women come out of the house ----
+script AgustreiHeights_EventScript_Corzo {
+    lockall
+    faceplayer
+    speakername("Robber")
+    msgbox(format("Back off, freak. I've been paid for this job, and I mean to finish it."))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("Paid by whom?"))
+    hideportrait
+    speakername("Robber")
+    msgbox(format("By someone who pays better than your lord! Enough talk!"))
+    closemessage
+    speakername(NULL)
+    setflag(FLAG_DR_STORY_BATTLE)
+    cleartrainerflag(TRAINER_DR_ROBBER_CORZO)
+    trainerbattle_no_intro(TRAINER_DR_ROBBER_CORZO, "All right, all right! A woman in a hood paid me. That's all I know, I swear it!")
+    clearflag(FLAG_DR_STORY_BATTLE)
+    lockall
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) != B_OUTCOME_WON) {
+        goto(AgustreiHeights_EventScript_ThiefRetry)
+    }
+    hidefollower
+    getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+    if (var(VAR_TEMP_0) == 48) {
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down walk_right * 2 walk_up face_left))
+    } elif (var(VAR_TEMP_1) == 34) {
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_right walk_up face_left))
+    } else {
+        applymovement(OBJ_EVENT_ID_PLAYER, moves(face_left))
+    }
+    applymovement(LOCALID_AG_CORZO, moves(face_right))
+    waitmovement(0)
+    setvar(VAR_TEMP_0, 0)
+    setvar(VAR_TEMP_1, 0)
+    // Cleo and a Squire run up the street from the west
+    setobjectxyperm(LOCALID_AG_CLEO, 42, 34)
+    setobjectxyperm(LOCALID_AG_SQUIRE_M, 41, 34)
+    clearflag(FLAG_TEMP_13)
+    clearflag(FLAG_TEMP_15)
+    addobject(LOCALID_AG_CLEO)
+    addobject(LOCALID_AG_SQUIRE_M)
+    applymovement(LOCALID_AG_CLEO, moves(walk_fast_right * 7 face_up))
+    applymovement(LOCALID_AG_SQUIRE_M, moves(walk_fast_right * 7 walk_fast_up face_right))
+    waitmovement(0)
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEGATIVE)
+    msgbox(format("A woman in a hood. The other two told the watch the very same thing. Squire, take him away."))
+    closemessage
+    hideportrait
+    applymovement(LOCALID_AG_SQUIRE_M, moves(walk_down walk_left * 7))
+    applymovement(LOCALID_AG_CORZO, moves(face_left delay_16 walk_left walk_down walk_left * 6))
+    waitmovement(0)
+    removeobject(LOCALID_AG_SQUIRE_M)
+    removeobject(LOCALID_AG_CORZO)
+    setflag(FLAG_TEMP_15)
+    setflag(FLAG_TEMP_1C)
+
+    // he and Cleo stand back to the south-west of the house, where the door is in plain view (and clear of the
+    // portraits, which cover the right of the screen)
+    applymovement(LOCALID_AG_CLEO, moves(walk_down walk_left * 3 face_up))
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down * 2 walk_left * 3 face_up))
+    waitmovement(0)
+    delay(30)
+
+    // the door opens: two women in long hooded robes step out and look about
+    playse(SE_DOOR)
+    setobjectxyperm(LOCALID_AG_ROBED_A, 49, 32)
+    setobjectxyperm(LOCALID_AG_ROBED_B, 49, 32)
+    clearflag(FLAG_TEMP_1D)
+    addobject(LOCALID_AG_ROBED_A)
+    applymovement(LOCALID_AG_ROBED_A, moves(walk_down walk_right face_left delay_16 * 2 face_down delay_16 face_right))
+    delay(16)
+    addobject(LOCALID_AG_ROBED_B)
+    applymovement(LOCALID_AG_ROBED_B, moves(delay_16 * 2 walk_down face_left delay_16 face_right))
+    waitmovement(LOCALID_AG_ROBED_A)
+    waitmovement(LOCALID_AG_ROBED_B)
+    applymovement(LOCALID_AG_CLEO, moves(emote_exclamation_mark))
+    waitmovement(LOCALID_AG_CLEO)
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
+    msgbox(format("Master Alban, look there. By the door."))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("Two of them, hooded and robed. Just as the thieves described."))
+    speakername(NULL)
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEGATIVE)
+    msgbox(format("...That house was ransacked four days ago. What business could they have there now?"))
+    closemessage
+    hideportrait
+    // they watch them go, east over the bridge
+    applymovement(LOCALID_AG_ROBED_A, moves(walk_down walk_right * 13))
+    applymovement(LOCALID_AG_ROBED_B, moves(delay_16 walk_right walk_down walk_right * 13))
+    waitmovement(LOCALID_AG_ROBED_A)
+    waitmovement(LOCALID_AG_ROBED_B)
+    removeobject(LOCALID_AG_ROBED_A)
+    removeobject(LOCALID_AG_ROBED_B)
+    setflag(FLAG_TEMP_1D)
+    delay(20)
+    applymovement(LOCALID_AG_CLEO, moves(face_right))
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_left))
+    waitmovement(0)
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
+    msgbox(format("They are making for the East End. Nobody goes there save those who live there... or those up to no good."))
+    showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
+    speakername("Nomad")
+    msgbox(format("Then we follow them."))
+    speakername(NULL)
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
+    msgbox(format("Quietly. There is a hole in the old wall past the bridge, and it is the only way in. I will meet you there."))
+    closemessage
+    hideportrait
+    // she goes on ahead, east over the bridge (beat 5, the East End, starts at the breach)
+    applymovement(LOCALID_AG_CLEO, moves(walk_up walk_right * 17))
+    waitmovement(0)
+    removeobject(LOCALID_AG_CLEO)
+    setflag(FLAG_TEMP_13)
+    setflag(FLAG_TEMP_19)
+    setvar(VAR_DR_CH2_STATE, 7)
     releaseall
     end
 }
