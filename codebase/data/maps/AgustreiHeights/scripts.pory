@@ -171,10 +171,13 @@ script AgustreiHeights_EventScript_GateScene {
     closemessage
     speakername(NULL)
 
-    // the knight runs up behind them
+    // the knight runs up behind them; the camera comes down two tiles with her, so she is in view behind the thieves
+    // (at (7,13) she would stand under the text box) (user 2026-12-29)
     clearflag(FLAG_TEMP_13)
     addobject(LOCALID_AG_CLEO)
+    special(SpawnCameraObject)
     applymovement(LOCALID_AG_CLEO, moves(walk_fast_up * 4 walk_fast_left * 5 face_up))
+    applymovement(OBJ_EVENT_ID_CAMERA, moves(delay_16 walk_down * 2))
     waitmovement(0)
     applymovement(LOCALID_AG_HOBB, moves(face_down))
     applymovement(LOCALID_AG_GERRIT, moves(face_down))
@@ -212,6 +215,10 @@ script AgustreiHeights_EventScript_GateScene {
     hideportrait
     speakername(NULL)
 
+    applymovement(OBJ_EVENT_ID_CAMERA, moves(walk_up * 2))
+    waitmovement(0)
+    special(RemoveCameraObject)
+
     // the partner battle: three of the player's beside her three (with three or fewer, all of them, no choosing:
     // the choosing screen would not let a smaller party confirm; as Eden's in the Slip)
     setflag(FLAG_DR_STORY_BATTLE)
@@ -242,7 +249,9 @@ script AgustreiHeights_EventScript_GateScene {
     lockall
     hidefollower
 
-    // the Squires run up from the south
+    // the Squires run up from the south (the camera down with Cleo again)
+    special(SpawnCameraObject)
+    applymovement(OBJ_EVENT_ID_CAMERA, moves(walk_down * 2))
     clearflag(FLAG_TEMP_15)
     addobject(LOCALID_AG_SQUIRE_M)
     clearflag(FLAG_TEMP_14)
@@ -265,15 +274,21 @@ script AgustreiHeights_EventScript_GateScene {
     closemessage
     speakername(NULL)
 
-    // the Squires march the thieves off to the south
-    applymovement(LOCALID_AG_SQUIRE_F, moves(walk_down walk_right * 4 walk_down * 6))
-    applymovement(LOCALID_AG_HOBB, moves(walk_right walk_down walk_right * 4 walk_down * 6))
-    applymovement(LOCALID_AG_GERRIT, moves(walk_right * 2 walk_down walk_right * 4 walk_down * 6))
-    applymovement(LOCALID_AG_SQUIRE_M, moves(delay_16 * 3 walk_right * 2 walk_right * 4 walk_down * 6))
-    waitmovement(0)
+    // the Squires take the thieves into the guardhouse, as Cleo ordered: along the road to its door at (12,11), one
+    // after another (user 2026-12-29: they had marched them off to the south)
+    applymovement(LOCALID_AG_SQUIRE_F, moves(walk_down walk_right * 4 walk_up))
+    applymovement(LOCALID_AG_HOBB, moves(walk_right walk_down walk_right * 4 walk_up))
+    applymovement(LOCALID_AG_GERRIT, moves(walk_right * 2 walk_down walk_right * 4 walk_up))
+    applymovement(LOCALID_AG_SQUIRE_M, moves(delay_16 * 3 walk_right * 6 walk_up))
+    waitmovement(LOCALID_AG_SQUIRE_F)
+    playse(SE_DOOR)
     removeobject(LOCALID_AG_SQUIRE_F)
+    waitmovement(LOCALID_AG_HOBB)
     removeobject(LOCALID_AG_HOBB)
+    waitmovement(LOCALID_AG_GERRIT)
     removeobject(LOCALID_AG_GERRIT)
+    waitmovement(LOCALID_AG_SQUIRE_M)
+    playse(SE_DOOR)
     removeobject(LOCALID_AG_SQUIRE_M)
     setflag(FLAG_TEMP_11)
     setflag(FLAG_TEMP_12)
@@ -281,9 +296,11 @@ script AgustreiHeights_EventScript_GateScene {
     setflag(FLAG_TEMP_15)
     fadedefaultbgm
 
-    // she comes up to him
+    // she comes up to him, and the camera back up to him
     applymovement(LOCALID_AG_CLEO, moves(walk_up * 2))
+    applymovement(OBJ_EVENT_ID_CAMERA, moves(walk_up * 2))
     waitmovement(0)
+    special(RemoveCameraObject)
 
     // B11
     showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_POSITIVE)
@@ -656,7 +673,7 @@ script AgustreiHeights_EventScript_Dacob {
 }
 
 // ---- 3. The east houses: the housebreaker (Robber Corzo) at (49,33), by the door at (49,32); Osrid ends at (50,33),
-// then he and Cleo stand back at (47,35) and (46,35), and the robed women come out of the house ----
+// then he and Cleo hide in the lane round the corner, (42,31) and (42,30), and the robed women come out ----
 script AgustreiHeights_EventScript_Corzo {
     lockall
     faceplayer
@@ -714,12 +731,22 @@ script AgustreiHeights_EventScript_Corzo {
     setflag(FLAG_TEMP_15)
     setflag(FLAG_TEMP_1C)
 
-    // he and Cleo stand back to the south-west of the house, where the door is in plain view (and clear of the
-    // portraits, which cover the right of the screen)
-    applymovement(LOCALID_AG_CLEO, moves(walk_down walk_left * 3 face_up))
-    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down * 2 walk_left * 3 face_up))
+    // a latch clicks inside the house: Cleo hears it, and they hurry round the corner of the house next door, into
+    // the lane along its west wall, where that house stands between them and the door (user 2026-12-29: "they would
+    // need to hide around the corner so that the two robed Beads cultists don't see them"). Osrid at the corner
+    // (42,31), Cleo behind him (42,30).
+    delay(20)
+    playse(SE_CLICK)
+    applymovement(LOCALID_AG_CLEO, moves(face_up emote_exclamation_mark))
     waitmovement(0)
-    delay(30)
+    applymovement(LOCALID_AG_CLEO, moves(walk_fast_left * 8 walk_fast_up * 4 walk_fast_right face_down))
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_fast_down walk_fast_left * 9 walk_fast_up * 3 walk_fast_right face_right))
+    waitmovement(0)
+    // the camera looks round the corner for them: the door left of the middle, clear of the portraits
+    special(SpawnCameraObject)
+    applymovement(OBJ_EVENT_ID_CAMERA, moves(walk_right * 6 walk_down))
+    waitmovement(0)
+    delay(20)
 
     // the door opens: two women in long hooded robes step out and look about
     playse(SE_DOOR)
@@ -733,8 +760,6 @@ script AgustreiHeights_EventScript_Corzo {
     applymovement(LOCALID_AG_ROBED_B, moves(delay_16 * 2 walk_down face_left delay_16 face_right))
     waitmovement(LOCALID_AG_ROBED_A)
     waitmovement(LOCALID_AG_ROBED_B)
-    applymovement(LOCALID_AG_CLEO, moves(emote_exclamation_mark))
-    waitmovement(LOCALID_AG_CLEO)
     showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
     msgbox(format("Master Alban, look there. By the door."))
     showportrait(PORTRAIT_OSRID, PORTRAIT_EXPR_NEUTRAL)
@@ -754,8 +779,11 @@ script AgustreiHeights_EventScript_Corzo {
     removeobject(LOCALID_AG_ROBED_B)
     setflag(FLAG_TEMP_1D)
     delay(20)
-    applymovement(LOCALID_AG_CLEO, moves(face_right))
-    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_left))
+    applymovement(OBJ_EVENT_ID_CAMERA, moves(walk_up walk_left * 6))
+    waitmovement(0)
+    special(RemoveCameraObject)
+    applymovement(LOCALID_AG_CLEO, moves(face_down))
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
     waitmovement(0)
     showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
     msgbox(format("They are making for the East End. Nobody goes there save those who live there... or those up to no good."))
@@ -768,7 +796,7 @@ script AgustreiHeights_EventScript_Corzo {
     closemessage
     hideportrait
     // she goes on ahead, east over the bridge (beat 5, the East End, starts at the breach)
-    applymovement(LOCALID_AG_CLEO, moves(walk_up walk_right * 17))
+    applymovement(LOCALID_AG_CLEO, moves(walk_left walk_down * 4 walk_right * 22))
     waitmovement(0)
     removeobject(LOCALID_AG_CLEO)
     setflag(FLAG_TEMP_13)

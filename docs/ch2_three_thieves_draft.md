@@ -132,16 +132,21 @@ learnsets, 2026-12-24).
   (23,49) state 5; 14 Corzo (49,33) state 6; 15-16 the robed women (`OBJ_EVENT_GFX_DR_BEADS_F`), only in their scene.
   The run-ups reuse the gate scene's Cleo (4) and Squires (5, 6), moved with `setobjectxyperm`.
 - **Staging:** after each win Osrid steps round to a set place (the market (13,24), the docks (23,50), the east houses
-  (50,33)); Cleo and a Squire run up (from the east along the market lane; from the west along the boardwalk; from the
-  west along the street); the Squire leads the thief away; Cleo gives the next lead and goes. At the east houses he and
-  Cleo stand back at (47,35) and (46,35); the women come out of the door at (49,32), stand looking about through R1-R3
-  (clear of the portraits), then walk east over the bridge; after R4-R6 Cleo follows them east. State 7: Cleo gone
-  from the guardhouse.
+  (50,33)); Cleo and a Squire run up (from the east along the market lane, the way from the guardhouse by the avenue;
+  from the west along the boardwalk, from the stairs; from the west along the street, from the square); the Squire
+  leads the thief back the way they came; Cleo gives the next lead and goes. At the east houses (revised 2026-12-29,
+  user: "they would need to hide around the corner"): a latch clicks inside the house, Cleo hears it ("!"), and they
+  hurry into the lane along the west wall of the house next door, Osrid at the corner (42,31), Cleo behind him (42,30),
+  where that house stands between them and the door. The camera looks round the corner (six tiles east, one down) so
+  the door is left of the middle, clear of the portraits; the women come out of the door at (49,32), stand looking
+  about through R1-R3, then walk east over the bridge; the camera comes back; after R4-R6 Cleo slips out of the lane
+  and follows them east. State 7: Cleo gone from the guardhouse.
 - **Portraits:** G1 positive, the rest of Cleo's lines neutral, except M4 positive, D4 smile, E4 and R3 negative.
 - **Playtest:** `tools/playtest/three_thieves_walk.py`: ALL OK (the briefing; Cleo's repeat lines; a loss to Nima and
   the retry; the three wins from three different sides; the robed women; a reload). Shots:
   `assets/agustrei_reference/ingame_thieves.png`. ROM 85.61% (about 4,716 KB free).
-- **Still to come:** beat 5, the East End (the breach at (68,30) is still a sign). The north gate's guards still say
+- **Still to come:** beat 5, the East End (the breach at (68,30) is still a sign). Cleo says "I will meet you
+  there", but nobody waits at the breach yet (whether she gets a holding line there before beat 5: the user's call). The north gate's guards still say
   it is shut "until these thieves are caught"; whether it opens now is for the user.
 
 ## Answers (2026-12-26)

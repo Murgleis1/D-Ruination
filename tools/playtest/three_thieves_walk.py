@@ -122,7 +122,7 @@ def east_done():
     return var('VAR_DR_CH2_STATE') == 7 and not boxopen(g.frame())
 drive('east after', east_done, maxk=200)
 g.run(60); shot('east done'); o = objs()
-check('east: state 7; Osrid stood back at (47,35)', var('VAR_DR_CH2_STATE') == 7 and where()[1:] == (47, 35), str(where()))
+check('east: state 7; Osrid hid at the corner (42,31)', var('VAR_DR_CH2_STATE') == 7 and where()[1:] == (42, 31), str(where()))
 check('east: the robed women came out', seen['robed'])
 check('east: everyone gone', not any(k in o for k in (4, 6, 11, 14, 15, 16)), str(o))
 
