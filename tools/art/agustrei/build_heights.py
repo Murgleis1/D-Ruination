@@ -32,7 +32,7 @@ BREACH = (68, 30)
 DOORS = {(39, 14): 'the Thulemore manor', (45, 14): 'the Thulemore manor', (2, 24): 'the noble mansion',
          (12, 11): 'the guardhouse', (34, 30): 'the Tavern', (25, 41): 'the auction house',
          (10, 37): 'a house', (16, 37): 'a house', (38, 41): 'a house', (45, 31): 'a house', (49, 32): 'a house'}
-LANDING = (3, 12)                         # the Braviary's landing (open grass; the deck was removed 2026-12-29)
+LANDING = (24, 27)                        # the Braviary's landing: the town square, north of the fountain (user 2026-12-29)
 NORTH_GATE = [(6, 10), (7, 10), (8, 10)]  # the gap in the low north wall the sand road runs through (the opening's trigger)
 # fixes after the walk check (2026-12-22): the far bank's clifftop along the channel (x 58) reached up to the map's
 # top edge from the bridge; the breach's strip ran on past the breach to the east edge; west of the deck, open grass

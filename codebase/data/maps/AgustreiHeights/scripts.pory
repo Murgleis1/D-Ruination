@@ -90,7 +90,8 @@ script AgustreiHeights_EventScript_Breach {
     end
 }
 
-// The arrival (Chapter 2 opens): src/dr_finale.c lands the Braviary and the player on the deck, then runs this.
+// The arrival (Chapter 2 opens): src/dr_finale.c lands the Braviary and the player in the town square, north of the
+// fountain (the player at (24,27), the bird at (25,27); user 2026-12-29), then runs this.
 // The line is a DRAFT for the user (docs/ch2_opening_dialogue_draft.md).
 script AgustreiHeights_EventScript_Arrival {
     lockall

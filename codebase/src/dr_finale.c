@@ -7,7 +7,7 @@
 //     begun) is continued (hooked in CB2_ContinueSavedGame). After the card, DrStartChapter2.
 //   DrStartChapter2 (2026-12-22): sets FLAG_DR_CHAPTER2_STARTED and flies the player to Agustrei Heights: the map
 //     loads with the player and the Templar's Braviary hidden, then the two come down from the upper left onto the
-//     Braviary deck (Task_DrBraviaryFlyIn), he steps off, and AgustreiHeights_EventScript_Arrival runs.
+//     town square, north of the fountain (Task_DrBraviaryFlyIn), he steps off, and AgustreiHeights_EventScript_Arrival runs.
 //   DrBraviaryFlyOff with VAR_0x8005 = 1: the bird leaves alone (the camera and the player stay).
 #include "global.h"
 #include "main.h"
@@ -45,7 +45,7 @@ void DrChapter1End(void);
 void CB2_DrChapterCard(void);
 void DrStartChapter2(void);
 extern const u8 AgustreiHeights_EventScript_Arrival[];
-#define LOCALID_AG_BRAVIARY 1   // AgustreiHeights' first object: the Templar's Braviary on the deck
+#define LOCALID_AG_BRAVIARY 1   // AgustreiHeights' first object: the Templar's Braviary, landed in the town square
 
 // ---------------------------------------------------------------- the fly-off
 #define tState    data[0]
@@ -154,7 +154,7 @@ static void Task_DrBraviaryFlyIn(u8 taskId)
 
     switch (tState)
     {
-    case 0:     // both start high off to the upper left; the camera holds on the deck
+    case 0:     // both start high off to the upper left; the camera holds on the landing
         CameraObjectFreeze();
         bird->fixedPriority = TRUE;
         player->fixedPriority = TRUE;
@@ -181,7 +181,7 @@ static void Task_DrBraviaryFlyIn(u8 taskId)
         tTimer = 0;
         tState++;
         break;
-    case 1:     // a long glide down to the deck, slowing as it comes in, a flap now and then
+    case 1:     // a long glide down to the landing, slowing as it comes in, a flap now and then
         tTimer++;
         dx = tGoalBX * 16 - tX;
         dy = tGoalBY * 16 - tY;
@@ -243,7 +243,7 @@ void DrStartChapter2(void)
     FlagSet(FLAG_DR_CHAPTER2_STARTED);
     FlagClear(FLAG_DR_HIDE_AGUSTREI_BRAVIARY);
     VarSet(VAR_DR_CH2_STATE, 0);
-    SetWarpDestination(MAP_GROUP(AGUSTREI_HEIGHTS), MAP_NUM(AGUSTREI_HEIGHTS), WARP_ID_NONE, 3, 12);
+    SetWarpDestination(MAP_GROUP(AGUSTREI_HEIGHTS), MAP_NUM(AGUSTREI_HEIGHTS), WARP_ID_NONE, 24, 27);   // the town square, north of the fountain (user 2026-12-29)
     WarpIntoMap();
     PlayTimeCounter_Start();
     gFieldCallback = FieldCB_DrChapter2Arrival;

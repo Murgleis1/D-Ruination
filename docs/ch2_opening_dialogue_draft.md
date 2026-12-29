@@ -49,9 +49,10 @@ Nameplates: Osrid is "Nomad" (as in Chapter 1). Cleo is "???" until she gives he
 
 ## A. The arrival (in the game now)
 
-The card "Chapter 2: A Thousand Fires" fades into Agustrei Heights. The Braviary comes down from the upper left onto the
-open grass inside the north wall (the timber deck there was removed 2026-12-29, user: "It looks bad") with Osrid on
-its back; he climbs down beside it.
+The card "Chapter 2: A Thousand Fires" fades into Agustrei Heights. The Braviary comes down from the upper left into
+the town square, onto the open street just north of the fountain, with Osrid on its back; he climbs down beside it
+(Osrid (24,27), the bird (25,27); also the Fly point). Moved there 2026-12-29 (user: "landing in the middle of town
+square is fine"); it was a timber deck by the north wall, removed that day ("It looks bad").
 
 - **A1 Nomad:** "Agustrei Heights at last. My thanks, friend. Fly safe back to Pelluca."
 - *(The Braviary cries and flies off alone, to the upper right.)*
