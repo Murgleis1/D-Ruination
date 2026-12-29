@@ -50,7 +50,8 @@ Nameplates: Osrid is "Nomad" (as in Chapter 1). Cleo is "???" until she gives he
 ## A. The arrival (in the game now)
 
 The card "Chapter 2: A Thousand Fires" fades into Agustrei Heights. The Braviary comes down from the upper left onto the
-Braviary deck with Osrid on its back; he climbs down beside it.
+open grass inside the north wall (the timber deck there was removed 2026-12-29, user: "It looks bad") with Osrid on
+its back; he climbs down beside it.
 
 - **A1 Nomad:** "Agustrei Heights at last. My thanks, friend. Fly safe back to Pelluca."
 - *(The Braviary cries and flies off alone, to the upper right.)*
@@ -79,7 +80,7 @@ Braviary deck with Osrid on its back; he climbs down beside it.
 - **B9 Squire (f):** "At once, Dame Claiomh. `[fix]` These are the two who set upon Lord Thulemore's attendant in the
   market. He is shaken, but unharmed, thanks to you."
 - **B10 Squire (m):** "His lordship will hear of this. Come along, you two."
-- *(The Squires march the robbers off to the south.)*
+- *(The Squires take the robbers into the guardhouse; revised 2026-12-29 from "march them off to the south".)*
 - **B11 ???:** "My thanks, traveller. `[fix]` Those two are the latest culprits in the widespread marauding plaguing
   this city. Your Pokemon fought well beside mine, and Ears barely had to lift a foot."
 - *(Ears, her shiny Diggersby, pops out of his Poké Sphere, hops around happily, then goes back in.)*

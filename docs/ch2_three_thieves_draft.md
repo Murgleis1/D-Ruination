@@ -146,8 +146,8 @@ learnsets, 2026-12-24).
   the retry; the three wins from three different sides; the robed women; a reload). Shots:
   `assets/agustrei_reference/ingame_thieves.png`. ROM 85.61% (about 4,716 KB free).
 - **Still to come:** beat 5, the East End (the breach at (68,30) is still a sign). Cleo says "I will meet you
-  there", but nobody waits at the breach yet (whether she gets a holding line there before beat 5: the user's call). The north gate's guards still say
-  it is shut "until these thieves are caught"; whether it opens now is for the user.
+  there", but nobody waits at the breach yet (whether she gets a holding line there before beat 5: the user's call).
+  The north gate's guards still say it is shut "until these thieves are caught"; whether it opens now is for the user.
 
 ## Answers (2026-12-26)
 
