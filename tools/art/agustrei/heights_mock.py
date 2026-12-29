@@ -64,23 +64,10 @@ def main(outdir):
     paste(out, path, 39, 15)
     paste(out, path, 45, 15)
 
-    # --- The Braviary landing ---------------------------------------------------------------------------------
-    # a raised timber landing deck in the docks' own planks (5x4), on the open ground inside the north wall
-    plank, ledge, tedge, corner = tile(sea, 4, 40), tile(sea, 3, 39), tile(sea, 4, 37), tile(sea, 3, 37)
-    flipx, flipy = ImageOps.mirror, ImageOps.flip
-    x0, y0, w, h = 2, 11, 4, 4   # v3: clear of the rock ridge at x6 and the pines below (y15)
-    for y in range(y0, y0 + h):
-        for x in range(x0, x0 + w):
-            t = plank
-            if y == y0:
-                t = corner if x == x0 else flipx(corner) if x == x0 + w - 1 else tedge
-            elif y == y0 + h - 1:
-                t = flipy(corner) if x == x0 else flipy(flipx(corner)) if x == x0 + w - 1 else flipy(tedge)
-            elif x == x0:
-                t = ledge
-            elif x == x0 + w - 1:
-                t = flipx(ledge)
-            paste(out, t, x, y)
+    # --- The Braviary landing --------------------------------------------------------------------------------
+    # The timber deck that stood here (x2-5, y11-14) was removed (user 2026-12-29: "It looks bad"): the Braviary lands
+    # on the open grass inside the north wall, at the same spot (3,12). The built map was edited to match (the deck's
+    # cells to grass 0x202; the pines west of it back to their own lower halves 0x20a/0x20b).
 
     # --- v4 (user 2026-12-18: the dock area and cliffs "weirdly laid out", the rocks' east end "broken looking"):
     # Crown's own south side is restored as Seaside City has it (the stone quay walls with their corners, the main stair
