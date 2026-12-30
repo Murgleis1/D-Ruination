@@ -145,9 +145,14 @@ learnsets, 2026-12-24).
 - **Playtest:** `tools/playtest/three_thieves_walk.py`: ALL OK (the briefing; Cleo's repeat lines; a loss to Nima and
   the retry; the three wins from three different sides; the robed women; a reload). Shots:
   `assets/agustrei_reference/ingame_thieves.png`. ROM 85.61% (about 4,716 KB free).
-- **Still to come:** beat 5, the East End (the breach at (68,30) is still a sign). Cleo says "I will meet you
-  there", but nobody waits at the breach yet (whether she gets a holding line there before beat 5: the user's call).
-  The north gate's guards still say it is shut "until these thieves are caught"; whether it opens now is for the user.
+- **Cleo at the breach (2026-12-30, the user's "Sounds good"):** from state 7 she waits beside the hole in the old
+  wall, at (67,31), facing it (object 17). Her holding line until beat 5 is built (then speaking to her starts it):
+  "Keep your voice low, Master Alban. They went in through here."
+- **The north gate stays shut until the flight north with the shard** (user 2026-12-30: "You aren't really supposed to
+  be able to head north at all until you and Cleo are forced to flee with the dreamstone shard"). The guards' line now
+  (both the step into the gate and speaking to them): "By Lord Thulemore's order, the north gate is shut while thieves
+  are about and the auction draws near. None may leave the city until it is done. Forgive me, traveller."
+- **Still to come:** beat 5, the East End.
 
 ## Answers (2026-12-26)
 

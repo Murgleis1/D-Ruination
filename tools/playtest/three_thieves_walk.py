@@ -132,6 +132,17 @@ o = objs(); check('no Cleo at the guardhouse after state 7', 11 not in o, str(o)
 check('reloaded at the east houses', warp_to(49, 34, 'UP'), str(where()))
 o = objs(); check('no thief, no robed women', not any(k in o for k in (12, 13, 14, 15, 16)), str(o))
 
+# ---- Cleo waits by the hole in the old wall (user 2026-12-30) ----
+check('west of Cleo at the breach (66,31)', warp_to(66, 31, 'RIGHT'), str(where()))
+o = objs(); check('Cleo by the hole at (67,31)', o.get(17, (0, 0))[:2] == (67, 31), str(o))
+g.run(2, 'A'); g.run(50); shot('Cleo at the breach'); check('her holding line', boxopen(g.frame()))
+for _ in range(3): g.run(2, 'A'); g.run(30)
+
+# ---- a gate guard's line: shut until the auction is done ----
+check('below the gate guard (8,10)', warp_to(8, 10, 'UP'), str(where()))
+g.run(2, 'A'); g.run(50); shot('the gate guard'); check('the guard speaks', boxopen(g.frame()))
+for _ in range(4): g.run(2, 'A'); g.run(30)
+
 cols = 4
 S = Image.new('RGB', (240 * cols, 172 * ((len(shots) + cols - 1) // cols))); d = ImageDraw.Draw(S)
 for k, (n, f) in enumerate(shots):

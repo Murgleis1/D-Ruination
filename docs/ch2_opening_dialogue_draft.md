@@ -26,7 +26,7 @@ choosing screen) and lose (the scene starts over, the party healed), each ALL OK
   her.", Claude's line); with three or fewer, all of them. A loss costs no money and starts the scene over.
 - **The guards:** two of Thulemore's household guards (the Gaia knight sprite) come out of the guardhouse and take
   posts in the gate's north row, (6,9) and (8,9). The step between them is refused with the guard's line, and they say
-  it when spoken to. `FLAG_DR_AGUSTREI_NORTH_GATE_SHUT` holds them there until the thieves are caught.
+  it when spoken to. `FLAG_DR_AGUSTREI_NORTH_GATE_SHUT` holds them there until the flight north with the shard.
 - **Cleo at the manor's door:** at (38,15), by the west door, until the meeting with Thulemore (`VAR_DR_CH2_STATE` 2).
   Her line there (the user's, 2026-12-23; "Lore" read as "Lord"): "Lord Thulemore is with his attendants at the
   banquet hall. Let's go in, Master Alban."
@@ -99,5 +99,6 @@ square is fine"); it was a timber deck by the north wall, removed that day ("It 
 - **B16 Nomad:** "Lead on."
 - *(Cleo walks off east and waits at the manor's door. Two household guards take their posts in the north gate.)*
 
-**Afterwards, at the north gate (a household guard):** "By Lord Thulemore's order the north gate is shut until these
-thieves are caught. Forgive me, traveller."
+**Afterwards, at the north gate (a household guard; revised 2026-12-30, the user's yes, since the gate stays shut until
+the flight north with the shard):** "By Lord Thulemore's order, the north gate is shut while thieves are about and the
+auction draws near. None may leave the city until it is done. Forgive me, traveller."

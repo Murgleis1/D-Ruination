@@ -17,6 +17,7 @@ raw `
     .set LOCALID_AG_CORZO, 14
     .set LOCALID_AG_ROBED_A, 15
     .set LOCALID_AG_ROBED_B, 16
+    .set LOCALID_AG_CLEO_BREACH, 17 // Cleo waiting by the hole in the old wall, after the robed women (state 7)
 `
 
 mapscripts AgustreiHeights_MapScripts {
@@ -52,6 +53,9 @@ mapscripts AgustreiHeights_MapScripts {
             setflag(FLAG_TEMP_1C)
         }
         setflag(FLAG_TEMP_1D)
+        if (var(VAR_DR_CH2_STATE) != 7) {
+            setflag(FLAG_TEMP_1E)
+        }
     }
 }
 
@@ -418,7 +422,7 @@ script AgustreiHeights_EventScript_GateShut {
     applymovement(LOCALID_AG_GUARD_W, moves(face_right))
     waitmovement(0)
     speakername("Guard")
-    msgbox(format("By Lord Thulemore's order the north gate is shut until these thieves are caught. Forgive me, traveller."))
+    msgbox(format("By Lord Thulemore's order, the north gate is shut while thieves are about and the auction draws near. None may leave the city until it is done. Forgive me, traveller."))
     closemessage
     speakername(NULL)
     applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down))
@@ -433,7 +437,7 @@ script AgustreiHeights_EventScript_GateGuard {
     lock
     faceplayer
     speakername("Guard")
-    msgbox(format("By Lord Thulemore's order the north gate is shut until these thieves are caught. Forgive me, traveller."))
+    msgbox(format("By Lord Thulemore's order, the north gate is shut while thieves are about and the auction draws near. None may leave the city until it is done. Forgive me, traveller."))
     closemessage
     speakername(NULL)
     release
@@ -803,6 +807,22 @@ script AgustreiHeights_EventScript_Corzo {
     setflag(FLAG_TEMP_13)
     setflag(FLAG_TEMP_19)
     setvar(VAR_DR_CH2_STATE, 7)
+    clearflag(FLAG_TEMP_1E)         // she waits by the hole in the old wall (the breach)
     releaseall
+    end
+}
+
+// Cleo by the hole in the old wall, as she said ("I will meet you there"), from state 7 until the East End (beat 5)
+// is built; then speaking to her starts it. Her line is a holding line (user 2026-12-30: "Sounds good").
+script AgustreiHeights_EventScript_CleoBreach {
+    lock
+    faceplayer
+    showportrait(PORTRAIT_CLEO, PORTRAIT_EXPR_NEUTRAL)
+    msgbox(format("Keep your voice low, Master Alban. They went in through here."))
+    closemessage
+    hideportrait
+    applymovement(LOCALID_AG_CLEO_BREACH, moves(face_up))
+    waitmovement(0)
+    release
     end
 }
