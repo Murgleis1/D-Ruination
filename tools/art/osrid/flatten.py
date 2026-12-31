@@ -1,4 +1,9 @@
-"""Osrid's portrait flattened to MonoMyth's cel shading (user 2026-12-31: "Osrid's portrait looks just a tad too AI
+"""REJECTED 2026-12-31 (the user: "He looks really bad now" ... "look at how much better definition the mask lines and
+everything else looks like on the left"). The pixels this treated as noise (the mask edge's dark and colour pixels, the
+ear's detail, the scarf's mid-green fold lines, the pauldron's extra tones) were what drew those forms; removing them
+lost definition. Kept only as a record of what not to do; Osrid's installed portrait was never changed.
+
+Osrid's portrait flattened to MonoMyth's cel shading (user 2026-12-31: "Osrid's portrait looks just a tad too AI
 generated.. There are lines of shading underneath the colors that look too sophisticated compared to the MonoMyth colors
 and shading ... refine it so the AI-ness goes away and it has the flair of the MonoMyth portrait style without changing
 the mask eye symbol or the core design").
