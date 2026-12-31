@@ -1,5 +1,6 @@
 """Glaive's eyes: his own eyes kept, their linework made MonoMyth's (user 2026-12-31: "You can keep Glaive's existing
 eyes, just make them a bit more distinctive on the lines of the eyes to make them closer to Monomyth's linework").
+Also the chin's tip cleaned (see the last EDITS).
 
 What MonoMyth's eyes have that his lacked (#109, the eyes the user first picked, as the model):
 - the upper lash line in near-black across the whole eye, not his dark red-brown (64,24,19);
@@ -15,6 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, '..
 PORT = os.path.join(ROOT, 'codebase/graphics/portraits/')
 FILES = ['glaive_neutral', 'glaive_positive', 'glaive_negative']
 BLACK, BROWN, SHADOW = (29, 26, 29), (64, 24, 19), (181, 114, 89)
+RED, SKIN, MID = (97, 37, 29), (243, 197, 172), (209, 155, 123)
 # (pixels, the colour they must be now, the colour they become)
 EDITS = [
     # the near eye (screen left; its outer corner is at x40)
@@ -25,6 +27,14 @@ EDITS = [
     ([(x, 52) for x in range(59, 63)], BROWN, BLACK),         # the lash line
     ([(63, 52)], SHADOW, BLACK),                              # the outer corner, joining the face's outline
     ([(58, 52), (58, 53)], SHADOW, BROWN),                    # the inner end, tapered
+    # the chin's tip (user: "his chin's flesh and bone are sticking out with a black beard on em"): its last two rows
+    # alternated skin with his dark red-browns, which read as stubble poking below the jaw. Now: lit skin on row 73,
+    # the chin's underside in his skin shadow on row 74, ending on the outline (row 75) as before.
+    ([(45, 73), (48, 73)], RED, SKIN),
+    ([(50, 73)], RED, MID),
+    ([(44, 74), (46, 74), (49, 74)], RED, SHADOW),
+    ([(45, 74), (48, 74), (50, 74)], BROWN, SHADOW),
+    ([(47, 74)], SKIN, SHADOW),
 ]
 
 def slot(pal, rgb):
