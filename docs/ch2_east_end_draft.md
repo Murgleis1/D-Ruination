@@ -4,11 +4,11 @@ Claude, 2026-12-30 (user: "lets go and write it out"). Nothing below is built. T
 to revise; `[ask]` marks a choice that is the user's.
 
 **The beats (docs/ch2_plan.md):** "5. The shantytown. Fights: a few bums, other thieves, a drunk former Knight, and a
-female Revenant (like Hollow Hill's). Down to the sewers: Cardinal Amethyst laying out her plan to steal the stone:
+female Revenant (like Hollow Hill's). Down to the sewers: Cardinal Agate laying out her plan to steal the stone:
 kidnap a few female Squires and take their places in the auction-day security; at the same time kidnap Novan Thulemore
 for ransom and steal all the auction items; and pin it all on Cleo Zedras as the 'mastermind' with a grudge over the
 Thulemores forcing her family into debt." "6. Two strong Acolytes catch them sneaking out: a partner double battle;
-Osrid and Cleo knock them out and get away before Amethyst is alerted. Cleo warns they will wake and tell her someone
+Osrid and Cleo knock them out and get away before Agate is alerted. Cleo warns they will wake and tell her someone
 was looking around, which may put the Beads on guard."
 **Leads in from:** Cleo waiting by the breach (her holding line, built). Speaking to her starts this.
 **Leads out to:** beat 7, Osrid tells Cleo part of the truth (the Beads, the Swords, the shards).
@@ -18,10 +18,10 @@ was looking around, which may put the Beads on guard."
   2F-3F the cell blocks, B1 the flooded old dungeons). Osrid and Cleo know no one there.
 - An old washerwoman on the ground floor is the one who talks: she has seen strange people going further down into the
   dark. The ladder down is in the flooded dungeons, behind a wall of the Beads' crates. Below it, the Beads' base.
-- Amethyst: Goma's Cardinal in Agustrei, a good strategist; a woman, blindfolded (the Beads Cardinals' training); the
+- Agate: Goma's Cardinal in Agustrei, a good strategist; a woman, blindfolded (the Beads Cardinals' training); the
   Beads are mostly women. She is not sure the stone is a shard, so she may speak of "the shard" with doubt in it.
 - **The Acolytes must not know who caught them** (beat 10: only later, when cultists ambush the pair on the road north,
-  does Amethyst work out "that these two overheard her in the shantytown depths"). So in the dark at the ladder the
+  does Agate work out "that these two overheard her in the shantytown depths"). So in the dark at the ladder the
   Acolytes see two intruders, not the knight and the Rainhawk.
 - Cleo learns of the shards here, by overhearing; Osrid explains in beat 7.
 
@@ -114,32 +114,32 @@ Beads' banners, a ledge or pillar to hide behind; designed when the maps are bui
 ## S. The Beads' base (below B1)
 
 *(They climb down. A cistern hall: dark water channels, crates, the Beads' gold banners with their dark-blue beads.
-Voices ahead. They creep behind a pillar; the camera looks past it to Cardinal Amethyst, blindfolded, with four
+Voices ahead. They creep behind a pillar; the camera looks past it to Cardinal Agate, blindfolded, with four
 Acolytes gathered before her.)*
 
-- **A1 Amethyst:** "Gather close, my sisters. Lord Thulemore still sleeps behind his walls like a dragon on his hoard,
+- **A1 Agate:** "Gather close, my sisters. Lord Thulemore still sleeps behind his walls like a dragon on his hoard,
   and his auction draws near."
-- **A2 Amethyst:** "Our hirelings served us well. Every theft drew his guards a little farther from the manor, and every
+- **A2 Agate:** "Our hirelings served us well. Every theft drew his guards a little farther from the manor, and every
   report made him a little more afraid."
 - **A3 Acolyte:** "But all three were caught, Your Eminence. The knight and that masked stranger took every one of them."
-- **A4 Amethyst:** "Let them. Hired hands know nothing worth telling. Now listen, for this is how we take what is owed to
+- **A4 Agate:** "Let them. Hired hands know nothing worth telling. Now listen, for this is how we take what is owed to
   us."
-- **A5 Amethyst:** "On auction day, Thulemore's Squires guard the hall in helm and tabard. The night before, we take
+- **A5 Agate:** "On auction day, Thulemore's Squires guard the hall in helm and tabard. The night before, we take
   a few of the women among them, and you will stand in their places wearing their colours."
-- **A6 Amethyst:** "When the hall is full, we seize Lord Thulemore himself. His house will pay a fortune for his return,
+- **A6 Agate:** "When the hall is full, we seize Lord Thulemore himself. His house will pay a fortune for his return,
   and every treasure on his list leaves with us. The stone above all."
 - **A7 Acolyte:** "The Unknown Mega-Stone, Your Eminence... Is it truly a shard?"
-- **A8 Amethyst:** "The Harbinger believes it may be. Shard or no, it will be ours, and in her hands long before the
+- **A8 Agate:** "The Harbinger believes it may be. Shard or no, it will be ours, and in her hands long before the
   Swords hear a whisper of it."
-- **A9 Amethyst:** "And when the dust settles, Agustrei will want someone to blame. Claiomh Zedras will do nicely."
+- **A9 Agate:** "And when the dust settles, Agustrei will want someone to blame. Claiomh Zedras will do nicely."
 - **A10 Acolyte:** "The knight?"
-- **A11 Amethyst:** "A Zedras, chained to Thulemore by her family's debts. Who would doubt she finally bit the hand that
+- **A11 Agate:** "A Zedras, chained to Thulemore by her family's debts. Who would doubt she finally bit the hand that
   holds her leash? We leave the proof where the watch will find it."
 - *(Behind the pillar.)*
 - **A12 Cleo (whispering):** "...Me?"
 - **A13 Nomad (whispering):** "Steady."
-- **A14 Amethyst:** "Go now. Speak of this to no one, not even in your prayers."
-- *(The Acolytes scatter down the passages; Amethyst leaves by another way. The hall is empty.)*
+- **A14 Agate:** "Go now. Speak of this to no one, not even in your prayers."
+- *(The Acolytes scatter down the passages; Agate leaves by another way. The hall is empty.)*
 - **A15 Cleo:** "She means to drag my name through the mud, and my family's with it. And Lord Thulemore... she would
   sell him back to his own house like a sack of grain."
 - **A16 Cleo:** "And what was that about a shard? Master Alban, you know something of this. I saw it in your face."

@@ -11,7 +11,7 @@ Knights keep the normal trainer theme).
 **In the game (2026-12-22):** `TRAINER_DR_GATE_ROBBER_HOBB` (288), `TRAINER_DR_GATE_ROBBER_GERRIT` (289),
 `TRAINER_DR_CLEO_BANQUET` (290), `PARTNER_DR_CLEO_GATE` (6). The scenes that start them come with the Agustrei Heights
 map. The text below is the draft as it was, with Gerrit's team corrected. Levels: the player starts Chapter 2 at about 26 under a cap of 29; Reid's team sits
-at 27-29 (`docs/trial_teams_relevel.md`), Amethyst about 27-28. So the gate fight is gentle (an opening scene), and
+at 27-29 (`docs/trial_teams_relevel.md`), Agate about 27-28. So the gate fight is gentle (an opening scene), and
 Cleo's banquet team sits a step under Reid.
 
 **A rule for the partner sets:** in a double battle some moves hit every Pokémon next to the user, the ally too.

@@ -30,7 +30,7 @@ cultists try to stop him reaching Mt. Ceram. Other plot details come later.
 - **The stone in public.** It is never listed as a Dreamstone Shard. **The Beads Cult plans a heist precisely because
   they are not sure what it is**: they want it whatever it is, without alerting anyone to what they are after. That is
   the player's chance to pull the rug out from under them, all the more because **Goma is not there**: the operation is
-  led by **Amethyst, one of her two Cardinals**.
+  led by **Agate, one of her two Cardinals**.
 - **Names:** Agustrei Heights; Thulemore.
 - **The owner:** **Lord Thulemore owns the shard.** He found it far up in the **Seregmorn Desert** during a mining
   survey for a mineral excavation site. He doesn't know what it is; it glows and fits the description of a dreamstone,
@@ -46,7 +46,7 @@ cultists try to stop him reaching Mt. Ceram. Other plot details come later.
   game she and Cadmus fall in love.**
 - **Who knows it is a Shard:** only Osrid at first; Cleo learns during the first part of Chapter 2.
 
-Recorded in the bible (split files and the canonical file): the shard row (13), Amethyst and Goma's two Cardinals (12),
+Recorded in the bible (split files and the canonical file): the shard row (13), Agate and Goma's two Cardinals (12),
 Agustrei / Route 0 / the Labyrinth (19), Houses Thulemore and Zedras with Cleo (01).
 
 ## The user's answers (2026-12-12, third message)
@@ -61,7 +61,7 @@ Agustrei / Route 0 / the Labyrinth (19), Houses Thulemore and Zedras with Cleo (
    Thulemore's retinue**, and the Beads Cult suddenly becomes **public enemy number one** to Novan and the other nobles
    who lead Agustrei Heights. That sudden rise in factional conflict gives Osrid and Cleo the chance to **head north**.
    But Beads members already hold **key positions throughout the area** between the city and the Labyrinth, so Osrid's
-   existence isn't covert for long. **Chapter 2 culminates with Osrid facing Amethyst and her attendants alone, as a
+   existence isn't covert for long. **Chapter 2 culminates with Osrid facing Agate and her attendants alone, as a
    decoy, while Cleo takes the shard all the way back to Pelluca Valley.** The Beads think Osrid has it, and he faces
    one of their strongest leaders alone: "a cool hype moment".
 3. **The city:** a mix of very nice houses, a few isolated mansions, and a slightly run-down **eastern shantytown**
@@ -80,10 +80,10 @@ superseding "the Labyrinth inside Mt. Ceram"), 10 (the Trial 2 venue note).
 - **The parting:** in the run-up to the Labyrinth, before Mt. Ceram and the Ashland fortress, Osrid tells Cleo (who is
   with him) that **he will lead their Beads pursuers into the Labyrinth** while **she takes what they are really after
   back to Cadmus in Pelluca Valley**, on Osrid's behalf.
-- (Claude's reading, to confirm: so the stand against Amethyst and her attendants happens in the Labyrinth or at its
+- (Claude's reading, to confirm: so the stand against Agate and her attendants happens in the Labyrinth or at its
   far end, before Mt. Ceram, and Trial 2 follows it.)
 
-This supersedes the third answers' "Chapter 2 culminates with facing Amethyst". Bible 12 corrected.
+This supersedes the third answers' "Chapter 2 culminates with facing Agate". Bible 12 corrected.
 
 ## The user's answers (2026-12-12, fifth message: corrections and Cleo)
 
@@ -151,7 +151,7 @@ This supersedes the third answers' "Chapter 2 culminates with facing Amethyst". 
    the auction lists it as a curio (a dreamstone of rare clarity); the Beads Cardinal wants it because the Beads hunt
    any strong dreamstone for Chi-Yu; only Osrid (and Cadmus) know it is a Shard. **Settled by the user: listed as an
    "Unknown Mega-Stone"; the Beads are not sure what it is; Cleo learns early in the chapter.**
-   **Made precise (user 2026-12-21):** Amethyst does not know *for certain* that Thulemore's stone is a shard. Her own
+   **Made precise (user 2026-12-21):** Agate does not know *for certain* that Thulemore's stone is a shard. Her own
    network, investigating Thulemore and his mining business, told her it matches the description of what Goma and the
    Swords of Ruin are looking for. So she can speak of "the shard" in the sewers; the doubt is only over whether this
    stone *is* one. **That doubt is also what lets Osrid and Cleo think of the swap**, using **a look-alike stone Cleo
@@ -192,12 +192,12 @@ This supersedes the outline below (kept for the record). The user's beats, conde
 4. **Three thieves**, fought by Osrid alone with Cleo as backup. After the third arrest they spy **two robed women**
    leaving a noble house for **the bridge to the shantytown**.
 5. **The shantytown.** Fights: a few bums, other thieves, **a drunk former Knight**, and **a female Revenant** (like
-   Hollow Hill's). Down to the sewers: **Cardinal Amethyst laying out her plan** to steal the stone: kidnap a few
+   Hollow Hill's). Down to the sewers: **Cardinal Agate laying out her plan** to steal the stone: kidnap a few
    **female Squires** and take their places in the auction-day security; at the same time **kidnap Novan Thulemore for
    ransom** and steal all the auction items; and **pin it all on Cleo Zedras** as the "mastermind" with a grudge over
    the Thulemores forcing her family into debt.
 6. **Two strong Acolytes** catch them sneaking out: **a partner double battle**; Osrid and Cleo knock them out and get
-   away before Amethyst is alerted. Cleo warns they will wake and tell her someone was looking around, which may put
+   away before Agate is alerted. Cleo warns they will wake and tell her someone was looking around, which may put
    the Beads on guard.
 7. **Osrid tells Cleo part of the truth**: the Beads and the Swords of Ruin, and the real quest to recover the shards
    before the cults do. She risks her family's livelihood to help. **The plan:** swap the shard the night before the
@@ -216,11 +216,11 @@ This supersedes the outline below (kept for the record). The user's beats, conde
    - After the win, **a cutscene**: guards up around the auction hall are knocked out and replaced by Beads members in
      their knight gear.
 9. **The day of the auction.** After the banquet Osrid and Cleo told Thulemore an edited version of what they had
-   learned; he made secret preparations with them. They **get the jump on Amethyst and a few cultists** sneaking in the
-   back, and Thulemore is brought in. In the chaos **Amethyst fights Thulemore** while her Acolytes break into the
+   learned; he made secret preparations with them. They **get the jump on Agate and a few cultists** sneaking in the
+   back, and Thulemore is brought in. In the chaos **Agate fights Thulemore** while her Acolytes break into the
    storage room for the (fake) shard.
 10. **North.** Cleo says this is the chance to head north: she will help Osrid out and **lead him through the Labyrinth,
-    since she knows the way**. Things go wrong: **cultists ambush them**, run back and tell Amethyst, who works out
+    since she knows the way**. Things go wrong: **cultists ambush them**, run back and tell Agate, who works out
     that these two overheard her in the shantytown depths; she and her cultists break off from Thulemore and pursue.
     She sets the other cult members near Mt. Ceram on watch to stop them; Osrid and Cleo beat them.
 11. **The parting.** Just before the top, Osrid and Cleo **discover a secret path back to the basement of the Tavern in
@@ -234,7 +234,7 @@ This supersedes the outline below (kept for the record). The user's beats, conde
     (the Ashlands want to keep most people out). Osrid makes the hard choice: he takes on the rest of the cultists
     and **pretends he has the shard**, while **Cleo takes the shard to Cadmus Umbra**. She wishes him luck with the
     fight and the Trial, and goes.
-12. **The stand,** at the drawbridge gate (user 2026-12-21: the reading confirmed). **A double battle against two Beads cultists, then Amethyst herself.** Beaten, she tries to mob him
+12. **The stand,** at the drawbridge gate (user 2026-12-21: the reading confirmed). **A double battle against two Beads cultists, then Agate herself.** Beaten, she tries to mob him
     with all her cultists in a fit of prideful rage; **Reid Ashland emerges and blasts them all away with his Heatran**,
     a spectacle. He thanks Osrid for the chance to blast the pests that have hung around for over a month, and chides
     him for leading them all to his doorstep. He learns who Osrid is and will hear the whole story, but only if Osrid
@@ -290,7 +290,7 @@ This supersedes the outline below (kept for the record). The user's beats, conde
    makeshift base in the squalor of the East End fortress; Cleo wants to investigate it, and they go in together
    (user 2026-12-19). Neither knows anyone there. Nobody will talk, until an old washerwoman on the ground floor tells them she
    has seen strange people going further down into the dark (made minor, user 2026-12-21); the ladder is in the
-   flooded dungeons, behind the Beads' crates. Below lies the base, and Amethyst's plot.
+   flooded dungeons, behind the Beads' crates. Below lies the base, and Agate's plot.
 5. **Osrid tells Cleo** the mission and the fears about both cults, after a few incidents together; she sees that it is
    tied to the fate of the whole Empire, and chooses to help, though it puts her and her family at risk with the Thulemores.
 6. **The swap.** They take the real "Unknown Mega-Stone" and leave a similar fake.
@@ -300,7 +300,7 @@ This supersedes the outline below (kept for the record). The user's beats, conde
 9. **The Labyrinth.**
 10. **The parting** (on the route, before the Labyrinth). Cleo takes the shard back to Cadmus in Pelluca Valley;
     Osrid leads the pursuers into the Labyrinth.
-11. **The stand.** Amethyst and her attendants, alone, in the Labyrinth (placement to confirm).
+11. **The stand.** Agate and her attendants, alone, in the Labyrinth (placement to confirm).
 12. **Mt. Ceram and the fortress. Trial 2, the climax.** Reid (his sisters, a first meeting, if wanted). Smelt Badge;
     the cap rises to 34.
 13. **The close.** A Templar's message: fly back to Pelluca Valley to meet Cadmus (Chapter 3 opens there). (2026-12-21:
@@ -345,7 +345,7 @@ beside the player; updating the shard table's numbering and the atlas's old Tria
 - ~~How Cadmus tells her~~: answered (fifth message). Osrid tells her himself.
 - **What becomes of the fake:** do the Beads steal it, and does Lord Thulemore ever learn his stone was swapped?
   Cleo works against her lord's profit while her house is in his debt; what she risks should show.
-- **How Amethyst learns she was had,** and how she knows to chase Osrid.
+- **How Agate learns she was had,** and how she knows to chase Osrid.
 - ~~Cleo's age~~: answered. 24; Cadmus is 44 (sixth message).
 - **Two shards from the Seregmorn Desert:** the Tinkaton Matriarch's shard is also in the deep desert. Thulemore's
   survey there could hint at the clan (a survey party that came back short of men?).
@@ -357,7 +357,7 @@ beside the player; updating the shard table's numbering and the atlas's old Tria
 
 - ~~Trial 2 and the chapter's end~~: answered (fourth message). Trial 2 is the climax. (The cap for Chapter 2 is now 29.)
 - ~~Where the stand happens~~: answered (fourth message). They part before the Labyrinth; the stand is in the Labyrinth (to confirm).
-- **Amethyst at the cap.** With hard caps (29 in Chapter 2), her team should sit around 27-28, under Reid, so "one
+- **Agate at the cap.** With hard caps (29 in Chapter 2), her team should sit around 27-28, under Reid, so "one
   of their strongest leaders" has to show through the team's quality and the fight's shape (her attendants first, with
   or without a heal between), not through levels.
 - ~~Who Cleo brings the shard to~~: answered (fourth message). Cadmus, in Pelluca Valley.
@@ -368,7 +368,7 @@ beside the player; updating the shard table's numbering and the atlas's old Tria
 
 - **The stone is kept in a vault in Thulemore's house,** and moved to the auction house only within a few hours of the
   auction. Novan Thulemore is wily but paranoid, always trying to think three steps ahead. **His risk aversion is why
-  the Beads Cult is struggling to get the shard, even under the sharp direction of Amethyst, who is a good strategist.**
+  the Beads Cult is struggling to get the shard, even under the sharp direction of Agate, who is a good strategist.**
 - **Agustrei will be mocked after most of the city's locations are settled** (no reference art).
 
 ## Stage 1: the places (Claude, 2026-12-12; revised after the seventh answers; for the user to confirm or cut)
@@ -426,7 +426,7 @@ Sizes are first guesses against Chapter 1 (Pelluca City 80x42 + Harbour 80x33; M
 11. **The route north** (~40x80; story): from the north gate along the edge of the Ashlands; Beads members in key
     positions along it; at its far end Osrid and Cleo part.
 12. **The Ashland Labyrinth** (~60x60, maybe two floors; story): the front door to Mt. Ceram; Osrid leads the pursuers
-    in; the stand against Amethyst and her attendants.
+    in; the stand against Agate and her attendants.
 13. **Mt. Ceram** (~50x60; story): the mountain beyond the Labyrinth, up to the fortress gate.
 14. **The Ashland fortress** (story), 2-3 maps: the entrance hall, the Trial hall (Reid), the family's quarters (Reid's
     sisters).
