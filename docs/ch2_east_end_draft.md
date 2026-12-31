@@ -29,8 +29,8 @@ was looking around, which may put the Beads on guard."
 
 The maps exist only as mocks: **1F the Yards** (`mock_east_end_1f_v1.png`, 50x40), **2F/3F the cell blocks**
 (`mock_east_end_2f_v1.png`, `_3f_v1.png`), **B1 the old dungeons** (`mock_east_end_b1_v1.png`, 36x26). **The Beads'
-base** below B1 (the plan's "sewers") is not designed yet: one map is enough for this beat (a cistern hall under the
-dungeons, crates and the Beads' banners, a ledge or pillar to hide behind) `[ask]`.
+base** below B1 (the plan's "sewers") is not designed yet: one map for this beat (user 2026-12-31: "One cistern hall"): a cistern hall under the dungeons, crates and the
+Beads' banners, a ledge or pillar to hide behind; designed when the maps are built.
 
 - **Cleo has no follower walk** (the codebase has none for people), so she meets Osrid at set places, as in the thieves'
   scenes: at the breach, inside the Yards' entrance, at the stairs down, at the crate wall, and at the ladder.
@@ -38,7 +38,7 @@ dungeons, crates and the Beads' banners, a ledge or pillar to hide behind) `[ask
   Cleo by the stairs down (top-right hall) -> B1 (the Revenant) -> the crate wall (Ears) -> the ladder -> the base (the
   overheard plan) -> back at the ladder (the two Acolytes) -> up and out through the breach.
 - **Trainers on the way** (the plan's fights; classes and placing are Claude's proposal):
-  - 1F: two **Vagrants** (the plan's "bums"; a new class, or an existing one `[ask]`) and one **Robber**, in the halls
+  - 1F: two **Vagrants** (the plan's "bums"; a new trainer class Vagrant with its own sprite, user 2026-12-31) and one **Robber**, in the halls
     between the entrance and the washerwoman;
   - 2F (off the path, optional): **the drunk former Knight** (class Knight);
   - B1: **the female Revenant**, a prisoner's ghost on the causeway (class Revenant; she needs a female picture,
@@ -107,8 +107,7 @@ dungeons, crates and the Beads' banners, a ledge or pillar to hide behind) `[ask
 - **C2 Nomad:** "They're heavy."
 - **C3 Cleo:** "Not for Ears."
 - *(Ears pops out of his Poké Sphere, sets his huge ears against the stack and shoves it aside with one heave, then
-  hops about proudly and goes back in. Behind the crates, a ladder goes down.)* `[ask]` Ears moving the crates is
-  Claude's idea (Diggersby's strength); the plan only says the ladder is behind them.
+  hops about proudly and goes back in. Behind the crates, a ladder goes down.)* (Kept, user 2026-12-31.)
 - **C4 Cleo:** "Good boy. A ladder, going down... and voices."
 - **C5 Nomad:** "Quietly now."
 
@@ -169,16 +168,16 @@ Acolytes gathered before her.)*
 
 - **Z1 Cleo:** "...We are clear. Master Alban, you knew what that stone was before she ever said a word."
 - **Z2 Cleo:** "No more secrets between us. Not after tonight. But not here; somewhere the walls have no ears."
-- *(Beat 7 follows: Osrid tells her part of the truth.)* `[ask]` Where: straight on (at the breach, the guardhouse, the
-  Tavern), or a little later?
+- *(Beat 7 follows straight on, at the breach (user 2026-12-31): Osrid tells her part of the truth.)*
 
 ## Questions for the user
 
+Answered 2026-12-31: the base is one cistern hall; the drifters are a new class Vagrant; Ears moves the crates; beat 7
+follows straight on, at the breach. (Z2's "But not here; somewhere the walls have no ears" no longer fits: Z1-Z2 to be
+reworked into the start of beat 7.)
+
+Still open:
 1. **The lines:** revise as you like.
-2. **The base** below B1: one cistern hall for this beat, designed when the maps are built?
-3. **The drifters:** a new trainer class "Vagrant" (with a sprite), or an existing one (Bandit, Brigand)?
-4. **The teams** (two Vagrants, the Robber, the drunk Knight, the Revenant, the two Acolytes): your species?
-5. **Names:** the drunk former Knight, the Revenant (a prisoner's name), the two Acolytes (or unnamed).
-6. **Ears moving the crates:** keep?
-7. **How long until the auction** (A1 says only that it "draws near"); a number of days, or leave it vague?
-8. **Beat 7:** straight after Z2, or later? Where?
+2. **The teams** (two Vagrants, the Robber, the drunk Knight, the Revenant, the two Acolytes): your species?
+3. **Names:** the drunk former Knight, the Revenant (a prisoner's name), the two Acolytes (or unnamed).
+4. **How long until the auction** (A1 says only that it "draws near"); a number of days, or leave it vague?
