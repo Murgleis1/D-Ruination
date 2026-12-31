@@ -19,6 +19,7 @@ BLACK = (39, 42, 48)
 BROWNS = [(80, 48, 24), (72, 40, 16), (96, 56, 32)]
 EDITS = [(x, 47) for x in range(41, 46)] + [(41, 48)]          # the near eye: lash x41-45 (x46 stays brown), outer corner
 EDITS += [(x, 51) for x in range(60, 64)] + [(63, 52)]         # the far eye: lash x60-63 (x59 stays brown), outer corner
+MIRROR = True   # user 2026-12-31: "swap his face horizontally" (coordinates above are before the mirror)
 
 def slot(pal, rgb):
     for i in range(1, 16):
@@ -30,6 +31,7 @@ def refine(name):
     out = a.copy(); browns = {slot(pal, c) for c in BROWNS} - {None}; black = slot(pal, BLACK); n = 0
     for x, y in EDITS:
         if a[y, x] in browns: out[y, x] = black; n += 1
+    if MIRROR: out = out[:, ::-1].copy()
     return out, pal, n
 
 def save(arr, pal, path):
