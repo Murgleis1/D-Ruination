@@ -23,7 +23,10 @@ PORT = os.path.join(ROOT, 'codebase/graphics/portraits/')
 MM242 = os.environ.get('MM242', '/tmp/mmp/mm_242.png')
 EXPR = ['neutral', 'positive', 'negative', 'smile']
 
-OUTLINE = (40, 36, 44)
+OUTLINE = tuple(int(v) for v in os.environ.get('OUTLINE', '40,36,44').split(','))
+DEEPEN = os.environ.get('DEEPEN', '1') == '1'
+STRANDS = os.environ.get('STRANDS', '1') == '1'
+FACE_EDGE = os.environ.get('FACE_EDGE', 'line')   # 'brown': line pixels on the skin take his dark skin line (115,61,52)
 LINE_GREY = (148, 151, 159)
 HAIR = {(202, 205, 213), (184, 187, 195), (167, 170, 178), (223, 226, 234), (224, 227, 235), (240, 240, 248)}
 HAIR_SHADOW_OLD, HAIR_SHADOW_NEW = (167, 170, 178), (150, 153, 163)
@@ -45,7 +48,7 @@ def refine(name, iris='light'):
     line = slot(pal, LINE_GREY); shadow = slot(pal, HAIR_SHADOW_OLD)
     hair_slots = {slot(pal, c) for c in HAIR} - {None}
     # 1. strand lines inside the hair -> the hair's shadow; every other line pixel stays on the line slot (now dark)
-    for y in range(1, 79):
+    for y in range(1, 79) if STRANDS else ():
         for x in range(1, 79):
             if a[y, x] == line:
                 nb = [a[y - 1, x], a[y + 1, x], a[y, x - 1], a[y, x + 1]]
@@ -53,7 +56,7 @@ def refine(name, iris='light'):
                     out[y, x] = shadow
     # line pixels in small islands inside the hair (touching nothing but hair and other line pixels) -> the hair's shadow
     seen = np.zeros_like(a, bool)
-    for y0_ in range(80):
+    for y0_ in range(80) if STRANDS else ():
         for x0_ in range(80):
             if out[y0_, x0_] != line or seen[y0_, x0_]: continue
             comp, stack, touches = [], [(y0_, x0_)], False
@@ -70,7 +73,14 @@ def refine(name, iris='light'):
             if not touches:
                 for y, x in comp: out[y, x] = shadow
     pal2[line] = OUTLINE
-    pal2[shadow] = HAIR_SHADOW_NEW
+    if DEEPEN: pal2[shadow] = HAIR_SHADOW_NEW
+    if FACE_EDGE == 'brown':   # the bangs' edge on the face: his skin's own dark line, not the silhouette's black
+        brown = slot(pal, (115, 61, 52)); skins = {slot(pal, c) for c in SKIN} - {None}
+        for y in range(1, 79):
+            for x in range(1, 79):
+                if out[y, x] == line and any(a[y + dy_, x + dx_] in skins for dy_, dx_ in ((1, 0), (0, 1), (0, -1))) \
+                        and not any(a[y + dy_, x + dx_] == 0 for dy_, dx_ in ((1, 0), (-1, 0), (0, 1), (0, -1))):
+                    out[y, x] = brown
     # 3. the eyes
     src = np.array(Image.open(MM242).convert('RGB'))[:, ::-1]
     skin = [slot(pal, c) for c in SKIN if slot(pal, c) is not None]
@@ -110,4 +120,4 @@ def save(arr, pal, path):
 if __name__ == '__main__':
     out = os.path.join(ROOT, 'assets/portrait_rework/kimaris_2026_12/'); os.makedirs(out, exist_ok=True)
     for n in EXPR:
-        arr, pal = refine(n); save(arr, pal, out + 'kimaris_%s_v1.png' % n); print('wrote', n)
+        arr, pal = refine(n); save(arr, pal, out + 'kimaris_%s_%s.png' % (n, os.environ.get('TAG', 'v1'))); print('wrote', n)
