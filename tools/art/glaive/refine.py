@@ -25,7 +25,8 @@ SKIN, MID, MAUVE = (243, 197, 172), (209, 155, 123), (123, 74, 90)
 CHIN = {71: [(51, MID), (52, MAUVE)],
         72: [(50, MID), (51, MAUVE)],
         73: [(45, SKIN), (48, SKIN), (49, MID), (50, SHADOW), (51, MAUVE)],
-        74: [(x, MAUVE) for x in range(44, 52)] + [(52, os.environ.get('CHIN_RIGHT', 'mauve'))],
+        74: [(x, MAUVE) for x in range(44, 52)] + [(52, None)],   # x52: the black edge above ends at row 73; a pixel
+                                                                 # here stuck out past it (user: "what is this edge")
         75: [(x, None) for x in range(45, 52)]}     # None: transparent, as under the original's chin
 # the back of the hair (user 2026-12-31: "you need to fix the back of the hair too"): the outline was open at (14,27), and
 # a tuft stuck out to x11 over a hollow (rows 36-39), the edge jumping in to x16 before bulging out again: a hook. Now one
