@@ -40,6 +40,43 @@ HAIR_BACK = {27: [(14, BLACK)],
              38: [(12, BLACK), (13, H_MID), (14, H_MID), (15, H_MID), (16, H_MID)],
              39: [(12, BLACK), (13, H_MID), (14, H_MID), (15, H_SHADOW)],
              40: [(13, BLACK), (14, H_MID)]}
+# then the whole back edge smoothed (user 2026-12-31: "lets smooth out the lumps on his back hair a bit more"): the left
+# edge column per row, a 7-row running mean of the edge as it stood, rounded; rows 15-16 (the crown) kept as drawn. The
+# lumps it removes: the flat step at row 23, the bulge at rows 31-36, the sudden pull-in at rows 45-47. No row moves more
+# than 2 pixels. Where the edge moves out, the new pixels take the row's first hair colour inside; where it moves in, the
+# pixels go transparent. The black line is then redrawn on every hair pixel that touches the background, and old outline
+# pixels now inside the hair take the row's first hair colour inside them.
+HAIR_EDGE = {17: 26, 18: 24, 19: 23, 20: 21, 21: 20, 22: 18, 23: 17, 24: 16, 25: 15, 26: 14, 27: 14, 28: 14, 29: 13,
+             30: 13, 31: 12, 32: 12, 33: 12, 34: 11, 35: 11, 36: 11, 37: 12, 38: 12, 39: 12, 40: 13, 41: 13, 42: 13,
+             43: 14, 44: 14, 45: 15, 46: 16, 47: 17, 48: 18, 49: 19, 50: 19, 51: 19}
+MIRROR = True   # user 2026-12-31: "then swap his portrait horizontally" (all coordinates above are before the mirror)
+
+def smooth_back(out, pal):
+    black = slot(pal, BLACK); n = 0
+    old = out.copy(); Y0, Y1 = 15, 53
+    def hair_right(row, x):
+        for xx in range(x, 40):
+            if row[xx] not in (0, black): return row[xx]
+        return slot(pal, H_MID)
+    for y, e in HAIR_EDGE.items():
+        oe = int(np.nonzero(old[y, :40])[0].min())
+        for x in range(min(e, oe), max(e, oe)):
+            out[y, x] = 0 if x < e else hair_right(old[y], oe + 1)
+    # the black line: every hair pixel in the edited band touching the background (4-neighbours)
+    band = lambda y: HAIR_EDGE.get(y, 99) + 8 if y in HAIR_EDGE else None
+    mask = out != 0
+    for y in range(Y0, Y1):
+        if y not in HAIR_EDGE: continue
+        for x in range(0, band(y)):
+            if not mask[y, x]: continue
+            nb = [mask[y - 1, x], mask[y + 1, x], mask[y, x - 1] if x else False, mask[y, x + 1]]
+            touches = not all(nb)
+            if touches and out[y, x] != black: out[y, x] = black
+            elif not touches and out[y, x] == black and old[y, x] == black:
+                # an old outline pixel now inside the hair (it touched the background before, not now)
+                o_nb = [old[y - 1, x] != 0, old[y + 1, x] != 0, old[y, x - 1] != 0 if x else False, old[y, x + 1] != 0]
+                if not all(o_nb): out[y, x] = hair_right(out[y], x + 1)
+    return int((out != old).sum())
 # (pixels, the colour they must be now, the colour they become)
 EDITS = [
     # the near eye (screen left; its outer corner is at x40)
@@ -65,6 +102,8 @@ def refine(name):
         for x, c in row:
             v = 0 if c is None else slot(pal, BLACK if c == 'black' else MAUVE if c == 'mauve' else c)
             if out[y, x] != v: out[y, x] = v; n += 1
+    n += smooth_back(out, pal)
+    if MIRROR: out = out[:, ::-1].copy()
     return out, pal, n
 
 def save(arr, pal, path):
