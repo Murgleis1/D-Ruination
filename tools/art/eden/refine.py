@@ -7,6 +7,10 @@ on her own lash line (her near eye's top lash is row 44, her far eye's row 47: h
 188,161,121); its pale blue -> her pale grey (199,199,207); its white -> white, in slot 2, which only her old eyes used
 (48,49,66, 24 pixels); its skin shadow -> her skin shadow. Her old eyes are cleared to the skin beside them first.
 The sharpening: the hair's shadows deepened (palette only), and the brown stroke left from her old near eye removed.
+
+Mirrored afterwards (2026-12-31, the user: "every portrait that isn't Osrid's needs to be mirrored just like Cadmus's"):
+the installed eden.png / eden_positive.png were flipped in place, so they face the viewer's left like every portrait but
+Osrid's. This script reads the installed files: do not re-run it on them (it would apply the eyes twice).
 """
 import os
 import numpy as np
