@@ -15,6 +15,11 @@ color").
    its white -> his white, its sclera shade -> his pale grey, its skin shadow -> his skin shadow. His old eyes are cleared
    to the skin beside them first.
 """
+# v2 (2026-12-31, the user: v1's "lines and shading look over the top now and unnatural"; then of three gentler
+# options, "B looks right if you also make his portrait flipped horizontal"): the defaults are now option B: the outline
+# near-black around his silhouette, but where his bangs meet his face the line takes his own dark skin line (115,61,52)
+# (FACE_EDGE=brown); the hair's shadow no longer deepened (DEEPEN=0); and the whole portrait mirrored (MIRROR=1).
+# v1 is TAG=v1 DEEPEN=1 FACE_EDGE=line MIRROR=0.
 import os, sys
 import numpy as np
 from PIL import Image
@@ -24,9 +29,10 @@ MM242 = os.environ.get('MM242', '/tmp/mmp/mm_242.png')
 EXPR = ['neutral', 'positive', 'negative', 'smile']
 
 OUTLINE = tuple(int(v) for v in os.environ.get('OUTLINE', '40,36,44').split(','))
-DEEPEN = os.environ.get('DEEPEN', '1') == '1'
+DEEPEN = os.environ.get('DEEPEN', '0') == '1'
 STRANDS = os.environ.get('STRANDS', '1') == '1'
-FACE_EDGE = os.environ.get('FACE_EDGE', 'line')   # 'brown': line pixels on the skin take his dark skin line (115,61,52)
+MIRROR = os.environ.get('MIRROR', '1') == '1'   # user 2026-12-31: "B looks right if you also make his portrait flipped horizontal"
+FACE_EDGE = os.environ.get('FACE_EDGE', 'brown')   # 'brown': line pixels on the skin take his dark skin line (115,61,52)
 LINE_GREY = (148, 151, 159)
 HAIR = {(202, 205, 213), (184, 187, 195), (167, 170, 178), (223, 226, 234), (224, 227, 235), (240, 240, 248)}
 HAIR_SHADOW_OLD, HAIR_SHADOW_NEW = (167, 170, 178), (150, 153, 163)
@@ -111,6 +117,7 @@ def refine(name, iris='light'):
                 r = MM_MAP.get(tuple(src[y, x]))
                 if r is None: continue
                 out[y + e['dy'], x + e['dx']] = roles[r]
+    if MIRROR: out = out[:, ::-1].copy()
     return out, pal2
 
 def save(arr, pal, path):
