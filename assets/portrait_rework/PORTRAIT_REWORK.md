@@ -558,3 +558,14 @@ Extending hair, a brim or any other part of a portrait or sprite is done with th
 its own strands, edges and shades into place (and its own shades for anything recoloured). Nothing drawn procedurally
 or in new colours: generated shapes clash with the art. Before drawing bangs, hats or the like, study how MonoMyth
 (`catalogue_*.png`) and Ghost Grey (its trainer-pic busts: tables at 0x277CC0 gfx, 0x288EC0 palettes) do them.
+
+## 2026-12-31: Chapter 1 portrait refinement (all installed, each checked in the real message box)
+Scripts in `tools/art/<name>/`; previews and in-game sheets in `assets/portrait_rework/<name>_2026_12/` and `ingame_*_2026_12.png`.
+- **Kimaris** (`kimaris/refine.py`, option B): #242's eyes in his grey; near-black silhouette outline, his brown skin line where the bangs meet the face; hair shadow left at its original value; mirrored. v1 (all lines near-black, deeper hair shadow) was rejected as over the top.
+- **Eden** (`eden/refine.py`): #115's eyes mirrored, in her beige ramp; hair shadows deepened (palette only).
+- **Glaive** (`glaive/refine.py`): his own eyes kept (the #109 transplant was turned down), lash lines near-black with an outer-corner turn; chin redrawn on the structure of the original (06.png); back of the hair smoothed into one lobe; mirrored.
+- **Ambrose** (`ambrose/refine.py`): his own eyes kept (#211's were turned down), near-black lash lines; mirrored.
+- **Cadmus** (`cadmus/refine.py`): jaw edge cleaned to the outline plus one skin-shadow pixel.
+- **Osrid** (`osrid/mm_palette.py`, `osrid/shading_test.py` B): palette swapped to exact MonoMyth colours (all MonoMyth colours are multiples of 8; `mm_ramps.py` finds the nearest real ramps), scarf S2 (#447's olive with its purple-dark shadows), then MonoMyth's one-pixel rim light on the scarf's fold tops (53 px; the 4-px mask shine merged into the mask colour to free its slot). His overworld sprites' scarf recoloured to the same ramp (`osrid/sprite_scarf.py`).
+- **Lesson (Osrid's rejected `flatten.py`):** an automatic despeckle treated the pixels that drew his mask edge, ear, scarf folds and pauldron as noise and lost their definition. Change only named pixels or palette entries; never filter a finished portrait.
+- `tools/playtest/portrait_check.py`: shows any portraits in the real message box (PORTRAITS="PORTRAIT_X:EXPR,...", OUT=path) from a new game; no savestate needed.
