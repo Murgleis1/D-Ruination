@@ -167,14 +167,14 @@ Acolytes gathered before her.)*
 *(Fade. Outside the breach, on the Heights' side.)*
 
 - **Z1 Cleo:** "...We are clear. Master Alban, you knew what that stone was before she ever said a word."
-- **Z2 Cleo:** "No more secrets between us. Not after tonight. But not here; somewhere the walls have no ears."
+- **Z2 Cleo:** "No more secrets between us. Not after tonight." `[fix]` (was: "...But not here; somewhere the walls
+  have no ears." Cut, since beat 7 now follows here at the breach.)
 - *(Beat 7 follows straight on, at the breach (user 2026-12-31): Osrid tells her part of the truth.)*
 
 ## Questions for the user
 
 Answered 2026-12-31: the base is one cistern hall; the drifters are a new class Vagrant; Ears moves the crates; beat 7
-follows straight on, at the breach. (Z2's "But not here; somewhere the walls have no ears" no longer fits: Z1-Z2 to be
-reworked into the start of beat 7.)
+follows straight on, at the breach (Z2 trimmed to fit, marked `[fix]`).
 
 Still open:
 1. **The lines:** revise as you like.
