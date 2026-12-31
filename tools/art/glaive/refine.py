@@ -89,6 +89,20 @@ EDITS = [
     ([(58, 52), (58, 53)], SHADOW, BROWN),                    # the inner end, tapered
 ]
 
+# the under-lip (user 2026-12-31, after the mirror: "these brown pixel fragments / debris on Glaive's chin are bad
+# looking"; "I gave you the original reference art before"): the original (06.png) draws it as one row of skin shadow,
+# ~3/5 the mouth's length, from the mouth's left end, two rows below it. Glaive's was a 4x2 block (installed, mirrored:
+# x28-31, rows 69-70); its second row becomes skin. Applied to the installed (mirrored) files by fix_underlip().
+UNDERLIP_ROW2 = [(x, 70) for x in range(28, 32)]
+
+def fix_underlip(path):
+    im = Image.open(path); a = np.array(im); pal = np.array(im.getpalette()[:48]).reshape(16, 3)
+    sh, sk = slot(pal, SHADOW), slot(pal, SKIN)
+    for x, y in UNDERLIP_ROW2:
+        assert a[y, x] == sh, (path, x, y, int(a[y, x]))
+        a[y, x] = sk
+    save(a, pal, path)
+
 def slot(pal, rgb):
     return next(i for i in range(1, 16) if tuple(pal[i]) == rgb)
 
