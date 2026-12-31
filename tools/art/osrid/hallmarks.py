@@ -34,6 +34,19 @@ def fix(a, pal):
     strays = [(x, y) for y in range(1, 79) for x in range(1, 79) if a[y, x] == RIM and
               not any(a[y + dy, x + dx] == RIM for dy in (-1, 0, 1) for dx in (-1, 0, 1) if dy or dx)]
     for x, y in strays: out[y, x] = OL
+    # 3. the ear (user 2026-12-31, a screenshot: "do you think this weird orange/red stuff on his ear should be fixed
+    #    too?"): his hair's orange inside the ear, and stray colours from elsewhere in the earlobe (grey, brown, the scarf's
+    #    olive and purple-dark): colour bleed. MonoMyth's ears are skin tones only: lit skin, a shadow for the inner ear,
+    #    a dark line. Nine named pixels, each checked against the colour it must be now. The grey line down his neck's
+    #    edge (x33, rows 51-55) stays: it is part of the definition the user pointed out.
+    EAR_SH, SHADE, LINE = S((184, 120, 96)), SH, S((80, 16, 0))
+    ORANGE, GREY, BROWN, PURPLE = S((176, 80, 24)), S((104, 96, 88)), S((96, 64, 40)), S((40, 32, 48))
+    EAR = [((32, 43), ORANGE, EAR_SH), ((31, 44), ORANGE, EAR_SH), ((32, 44), ORANGE, EAR_SH), ((33, 50), ORANGE, EAR_SH),
+           ((31, 48), GREY, SHADE), ((35, 49), OL, SHADE),
+           ((31, 49), BROWN, LINE), ((32, 50), BROWN, LINE), ((35, 50), PURPLE, LINE)]
+    for (x, y), was, new in EAR:
+        assert a[y, x] == was, (x, y, int(a[y, x]))
+        out[y, x] = new
     return out, halo, strays
 
 if __name__ == '__main__':
